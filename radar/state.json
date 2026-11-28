@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-11-28T14:16:44.143Z",
+ "lastScan": "2026-11-28T21:25:26.637Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -220,47 +220,6 @@
    "attempts": 1,
    "slug": "defender-for-identity-classic-alerts-retire-migrate",
    "resultAt": "2026-11-14T22:52:56.515Z"
-  },
-  "https://claude.com/resources/articles/building-always-on-agents": {
-   "title": "Building always-on agents",
-   "link": "https://claude.com/resources/articles/building-always-on-agents",
-   "source": "claude-articles",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-11-13T12:00:00.000Z",
-   "updated": null,
-   "summary": "Always-on agents run indefinitely, deciding how and when to act across many sessions. This guide walks through their core primitives and how they fit together.",
-   "first": "2026-11-14T17:36:39.812Z",
-   "score": 7,
-   "reasons": [
-    "+1 source claude-articles",
-    "+3 niche (claude, agents)",
-    "+2 user steps \"how to\"",
-    "+1 plans/price/availability \"per user\""
-   ],
-   "status": "below",
-   "hash": "3f12e5d6"
-  },
-  "https://changelog.shopify.com/posts/review-store-changes-in-the-new-store-activity-log": {
-   "title": "Review store changes in the new Store activity log",
-   "link": "https://changelog.shopify.com/posts/review-store-changes-in-the-new-store-activity-log",
-   "source": "shopify-changelog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-11-13T19:00:00.000Z",
-   "updated": null,
-   "summary": "The Store activity log has been rebuilt to help you answer \"who changed what, and when?\" without digging through different pages. From Settings > General > Store activity log , you can now: Review changes in one place: see changes to products, orders, discounts, themes, apps, staff, payments, and st",
-   "first": "2026-11-14T18:02:12.270Z",
-   "score": 2,
-   "reasons": [
-    "-2 source shopify-changelog",
-    "+2 launch \"you can now\"",
-    "+2 user steps \"you can\"",
-    "covered by /blog/tally-prime-edit-log-audit-trail-setup"
-   ],
-   "status": "duplicate",
-   "hash": "d12142cf",
-   "post": "tally-prime-edit-log-audit-trail-setup"
   },
   "https://status.aws.amazon.com/#2026-11-15-multipleservices-us-east-1-service-impact-increased-conne": {
    "title": "Service impact: Increased Connectivity issues in US-EAST-1",
@@ -6652,14 +6611,30 @@
    "families": [
     "cloudflare"
    ]
+  },
+  "https://bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes": {
+   "title": "College Board confirms data breach after unauthorized password changes",
+   "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-11-28T17:45:59.000Z",
+   "updated": null,
+   "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
+   "first": "2026-11-28T21:25:26.637Z",
+   "score": 6,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+3 incident \"breach\"",
+    "+1 user data or credentials exposed",
+    "+1 category (Security)"
+   ],
+   "status": "below",
+   "hash": "e71de1e8"
   }
  },
  "devices": {},
  "trendBudget": {
-  "2026-11-21": [
-   "Google rolls out new search homepage with AI chat history and no search button",
-   "Google Vids now lets you reuse your media in video generation"
-  ],
   "2026-11-22": [],
   "2026-11-23": [],
   "2026-11-24": [
@@ -6677,7 +6652,8 @@
   ],
   "2026-11-28": [
    "SAP confirms a cybersecurity incident; report: hackers obtained its staffers' au"
-  ]
+  ],
+  "2026-11-29": []
  },
  "trends": {
   "ipo:anthropic|63c1035a": {
@@ -6751,30 +6727,6 @@
    "date": "2026-11-26T02:55:02.000Z",
    "score": 11,
    "ref": "https://openai.com/index/introducing-shirudo"
-  },
-  "milestone:xai|64d750df": {
-   "first": "2026-11-24T17:25:02.000Z",
-   "decision": "parked",
-   "key": "milestone:xai",
-   "title": "Three xAI founding members launch Epochal to build AI agents that achieve \"superhuman prediction\"; source: co-founder Guodong Zhang personally invested $100M",
-   "titles": [
-    "Three xAI founding members launch Epochal to build AI agents that achieve \"superhuman prediction\"; source: co-founder Guodong Zhang personally invested $100M"
-   ],
-   "links": [
-    "https://www.bloomberg.com/news/articles/2026-11-24/xai-founders-unveil-new-ai-startup-to-predict-future-events"
-   ],
-   "link": "https://www.bloomberg.com/news/articles/2026-11-24/xai-founders-unveil-new-ai-startup-to-predict-future-events",
-   "outlets": [
-    "Bloomberg"
-   ],
-   "techmeme": true,
-   "category": "launch",
-   "topic": "ai-automation",
-   "parkOnly": false,
-   "last": "2026-11-24T17:25:02.000Z",
-   "date": "2026-11-24T17:25:02.000Z",
-   "score": 11,
-   "ref": "https://bloomberg.com/news/articles/2026-11-24/xai-founders-unveil-new-ai-startup-to-predict-future-events"
   },
   "milestone:anthropic|42dc7e2b": {
    "first": "2026-11-24T22:05:01.000Z",
