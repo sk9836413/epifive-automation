@@ -49,6 +49,14 @@ jobs:
           MAKE_API_KEY: ${{ secrets.MAKE_API_KEY }}
         run: node scripts/social/linkedin-stats.mjs
 
+      # Facebook Page + Reel insights and Instagram posts -> automation/growth/meta-<date>.md (read-only; never fails the run)
+      - name: Facebook + Instagram report
+        env:
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: node scripts/social/meta-stats.mjs
+
       - name: Prompt for Update the strategy (Claude)
         env:
           FILE: ${{steps.report.outputs.file}}
