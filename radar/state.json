@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-11-29T13:16:55.563Z",
+ "lastScan": "2026-11-29T14:16:36.882Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -4369,45 +4369,6 @@
    "skipReason": "RADAR-SKIP: niche enterprise product (eGov DIGIT, used by government platform operators only); CERT-In CIVN-2026-0570 says only \"upgrade to v2.9.3\" and the release has no notes, so there is no reader-",
    "parkedAt": "2026-11-26T14:16:50.172Z"
   },
-  "https://medianama.com/2026/11/223-persistent-systems-employees-data-breached": {
-   "title": "Persistent Systems flags possible employee data breach: What remains unanswered?",
-   "link": "https://www.medianama.com/2026/11/223-persistent-systems-employees-data-breached/",
-   "source": "medianama",
-   "topic": "online-safety",
-   "category": "incident",
-   "date": "2026-11-26T06:42:05.000Z",
-   "updated": null,
-   "summary": "Persistent Systems has disclosed a possible data breach at a US law firm handling employee immigration records, leaving questions about the scale of the leak, employee notification and regulatory compliance. The post Persistent Systems flags possible employee data breach: What remains unanswered? ap",
-   "first": "2026-11-26T13:16:56.472Z",
-   "score": 5,
-   "reasons": [
-    "+1 source medianama",
-    "+3 incident \"breach\"",
-    "+1 user data or credentials exposed",
-    "contains claims: label them as claims"
-   ],
-   "status": "below",
-   "hash": "fc11afe8"
-  },
-  "https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html": {
-   "title": "Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls",
-   "link": "https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-11-26T10:57:55.000Z",
-   "updated": null,
-   "summary": "Every phishing attack has to get past email security, web filtering, and safe browsing before it reaches an employee. Some kits manage that far more often than others, and those are the kits that security teams need to know about. At Push Security, we measure this as breakthrough rate: The share of ",
-   "first": "2026-11-26T13:16:56.472Z",
-   "score": 5,
-   "reasons": [
-    "+1 source thn",
-    "+3 incident \"Phishing\"",
-    "+1 user data or credentials exposed"
-   ],
-   "status": "below",
-   "hash": "195eaf58"
-  },
   "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html": {
    "title": "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",
    "link": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
@@ -4428,164 +4389,6 @@
    "status": "below",
    "hash": "e18c797e"
   },
-  "https://news.samsung.com/global/small-actions-big-impact-give-back-this-holiday-season-with-the-samsung-global-goals-app": {
-   "title": "Small Actions, Big Impact: Give Back This Holiday Season With the Samsung Global Goals App",
-   "link": "https://news.samsung.com/global/small-actions-big-impact-give-back-this-holiday-season-with-the-samsung-global-goals-app",
-   "source": "samsung-global",
-   "topic": "mobiles",
-   "category": "launch",
-   "date": "2026-11-26T21:00:00.000Z",
-   "updated": null,
-   "summary": "The holidays are a time for giving back, and for Galaxy users, one of the easiest ways to take part may already be on their phone. The Samsung Global Goals app, launched in partnership with the United Nations Development Programme (UNDP), gives the global Galaxy user community a simple way to suppor",
-   "first": "2026-11-26T13:16:56.472Z",
-   "score": 3,
-   "reasons": [
-    "+1 niche (galaxy)",
-    "+2 launch \"launched\""
-   ],
-   "status": "below",
-   "hash": "ac02e14c"
-  },
-  "https://news.samsung.com/in/samsung-expands-advanced-health-features-to-galaxy-watch8-series-with-one-ui-9-watch": {
-   "title": "Samsung Expands Advanced Health Features to Galaxy Watch8 Series With One UI 9 Watch",
-   "link": "https://news.samsung.com/in/samsung-expands-advanced-health-features-to-galaxy-watch8-series-with-one-ui-9-watch",
-   "source": "samsung-india",
-   "topic": "mobiles",
-   "category": "launch",
-   "date": "2026-11-26T11:56:26.000Z",
-   "updated": null,
-   "summary": "Samsung Electronics announced that Galaxy Watch8 Classic and Galaxy Watch8 are receiving a set of health features first introduced on Galaxy Watch9 and Galaxy Watch Ultra2. Delivered through the One UI 9 Watch software update and the Samsung Health and Samsung Health Monitor apps, the new features h",
-   "first": "2026-11-26T13:16:56.472Z",
-   "score": 3,
-   "reasons": [
-    "+1 niche (galaxy)",
-    "+2 launch \"introduced\""
-   ],
-   "status": "below",
-   "hash": "1a9689f7"
-  },
-  "https://news.lenovo.com/uk-frontline-technology-research": {
-   "title": "Built for the frontline, but failing the field? Britain’s frontline could be losing around two working weeks every year to fragile technology, new Lenovo research suggests",
-   "link": "https://news.lenovo.com/uk-frontline-technology-research/",
-   "source": "lenovo-news",
-   "topic": "laptops-hardware",
-   "category": "launch",
-   "date": "2026-11-26T09:00:02.000Z",
-   "updated": null,
-   "summary": "Lenovo research reveals how unreliable frontline technology in the UK can disrupt productivity and why devices need to perform in demanding real-world conditions.",
-   "first": "2026-11-26T13:16:56.472Z",
-   "score": -3,
-   "reasons": [
-    "-3 corporate/announcement \"research\""
-   ],
-   "status": "below",
-   "hash": "828c5af2"
-  },
-  "https://news.sap.com/2026/11/sap-planqc-bring-quantum-computing-business-processes": {
-   "title": "SAP and planqc Bring Quantum Computing into Business Processes",
-   "link": "https://news.sap.com/2026/11/sap-planqc-bring-quantum-computing-business-processes/",
-   "source": "sap-news",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-26T12:30:00.000Z",
-   "updated": null,
-   "summary": "MUNICH — With planqc, SAP can develop directly on real quantum hardware and shorten the path to real-world business applications.",
-   "first": "2026-11-26T13:16:56.472Z",
-   "score": -1,
-   "reasons": [
-    "-1 source sap-news"
-   ],
-   "status": "below",
-   "hash": "a9ae8000"
-  },
-  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64050": {
-   "title": "Reserve Money and Money Supply for the fortnight ended on November 15, 2026",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64050",
-   "source": "rbi-press",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-11-26T18:00:00.000Z",
-   "updated": null,
-   "summary": "The Reserve Bank has today released data on Reserve Money and Money Supply for the fortnight ended on November 15, 2026. Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1572",
-   "first": "2026-11-26T13:16:56.472Z",
-   "score": -1,
-   "reasons": [
-    "-1 source rbi-press"
-   ],
-   "status": "below",
-   "hash": "4b9d0d34"
-  },
-  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64049": {
-   "title": "Result: First Conversion/Switch Auction of State Government Securities",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64049",
-   "source": "rbi-press",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-11-26T16:25:00.000Z",
-   "updated": null,
-   "summary": "In terms of the Press Release: 2026-2027/1539 dated November 20, 2026 , the first switch auction of the State Government Securities was conducted today. The results of the same are given below. A. Source Security 7.55% Madhya Pradesh SDL 2027 (Maturing on Oct 11, 2027) 8.05% Madhya Pradesh SDL 2028 ",
-   "first": "2026-11-26T13:16:56.472Z",
-   "score": -1,
-   "reasons": [
-    "-1 source rbi-press"
-   ],
-   "status": "below",
-   "hash": "bb1e44bb"
-  },
-  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64048": {
-   "title": "Underwriting Auction for sale of Government Securities for ₹33,000 crore on November 27, 2026",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64048",
-   "source": "rbi-press",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-11-26T12:15:00.000Z",
-   "updated": null,
-   "summary": "Government of India has announced the sale (re-issue) of Government Securities, as detailed below, through auction to be held on November 27, 2026 (Friday). As per the extant scheme of underwriting commitment notified on November 14, 2007, the amounts of Minimum Underwriting Commitment (MUC) and the",
-   "first": "2026-11-26T13:16:56.472Z",
-   "score": 0,
-   "reasons": [
-    "-1 source rbi-press",
-    "+1 plans/price/availability \"₹3\""
-   ],
-   "status": "below",
-   "hash": "c69c47b8"
-  },
-  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64047": {
-   "title": "Result of the Second Overnight Variable Rate Repo (VRR) auction held on November 26, 2026",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64047",
-   "source": "rbi-press",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-11-26T12:00:00.000Z",
-   "updated": null,
-   "summary": "Tenor 1-day Notified Amount (in ₹ crore) 50,000 Total amount of bids received (in ₹ crore) 45,731 Amount allotted (in ₹ crore) 45,731 Cut off Rate (%) 5.51 Weighted Average Rate (%) 5.65 Partial Allotment Percentage of bids received at cut off rate (%) NA Ajit Prasad Deputy General Manager (Communic",
-   "first": "2026-11-26T13:16:56.472Z",
-   "score": -1,
-   "reasons": [
-    "-1 source rbi-press"
-   ],
-   "status": "below",
-   "hash": "4fa4f38b"
-  },
-  "https://blog.xero.com/data-insights/stronger-together-report-small-businesses": {
-   "title": "You keep small businesses going. Now we have the data to back it",
-   "link": "https://blog.xero.com/data-insights/stronger-together-report-small-businesses/",
-   "source": "xero-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-11-26T09:00:00.000Z",
-   "updated": null,
-   "summary": "It hasn’t been an easy year. Accountants and bookkeepers have guided small businesses through National Insurance rises, frozen tax thresholds, business rates changes and another Budget. You’ve helped sole traders and landlords take their... The post You keep small businesses going. Now we have the d",
-   "first": "2026-11-26T13:16:56.472Z",
-   "score": -1,
-   "reasons": [
-    "-1 source xero-blog",
-    "backlog microsoft-365-backup-does-microsoft-back-up-your-data-small-business"
-   ],
-   "status": "below",
-   "hash": "bc1dfd4b",
-   "backlog": "microsoft-365-backup-does-microsoft-back-up-your-data-small-business"
-  },
   "https://bitdefender.com/en-us/blog/labs/sys010-reloaded-malvertising-campaign-targeting-meta-business-accounts": {
    "title": "SYS010 Reloaded: The new malvertising campaign targeting Meta Business Accounts",
    "link": "https://www.bitdefender.com/en-us/blog/labs/sys010-reloaded-malvertising-campaign-targeting-meta-business-accounts",
@@ -4605,42 +4408,6 @@
    ],
    "status": "below",
    "hash": "536f4494"
-  },
-  "https://ivanti.com/blog/qr-code-security": {
-   "title": "Quick Relief for QR Code Security",
-   "link": "https://www.ivanti.com/blog/qr-code-security",
-   "source": "ivanti-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-26T13:00:07.000Z",
-   "updated": null,
-   "summary": "From scanning a print ad to paying for parking downtown, QR codes help people make the leap from the physical to the digital world. But what happens when evildoers use them to do…well, evil? Earlier this year, Chain Store Age reported 71% of consumers view QR codes a useful part of their daily lives",
-   "first": "2026-11-26T13:16:56.472Z",
-   "score": -2,
-   "reasons": [
-    "-2 source ivanti-blog"
-   ],
-   "status": "below",
-   "hash": "52a4e8ab"
-  },
-  "https://miradore.com/blog/ios-ipados-updates": {
-   "title": "iOS/iPadOS Updates",
-   "link": "https://www.miradore.com/blog/ios-ipados-updates/",
-   "source": "miradore-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-26T06:09:55.000Z",
-   "updated": null,
-   "summary": "In this article, we explain how to use Miradore to identify iOS and iPadOS devices with pending security updates and manage updates on supported devices....",
-   "first": "2026-11-26T13:16:56.472Z",
-   "score": 2,
-   "reasons": [
-    "-2 source miradore-blog",
-    "+2 niche (ipados)",
-    "+2 user steps \"how to\""
-   ],
-   "status": "below",
-   "hash": "2c90b0c3"
   },
   "https://blogs.nvidia.com/blog/geforce-now-thursday-community-war-thunder-reward": {
    "title": "Come for the Games, Stay for the Community With GeForce NOW",
