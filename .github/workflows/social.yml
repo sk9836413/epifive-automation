@@ -148,6 +148,9 @@ jobs:
         if: steps.gate.outputs.ready == 'true'
         env:
           SLUG_INPUT: ${{ inputs.slug }}
+          # pick.mjs ranks unshared fix/how-to posts by Bing search demand after the owner's priority list (growth plan
+          # change M1, 28 Nov 2026). Read-only Bing Webmaster call; without the key it keeps its old order.
+          BING_WEBMASTER_API_KEY: ${{ secrets.BING_WEBMASTER_API_KEY }}
         run: |
           today=$(date -u +%F)
           max=1
