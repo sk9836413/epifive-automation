@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-11-29T10:55:44.519Z",
+ "lastScan": "2026-11-29T13:16:55.563Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -5498,11 +5498,13 @@
    },
    "trendDay": "2026-11-29",
    "hash": "3024dcd3",
-   "status": "writing",
+   "status": "skipped",
    "kind": "new",
    "extra": false,
    "taskAt": "2026-11-29T10:55:44.519Z",
-   "attempts": 1
+   "attempts": 1,
+   "resultAt": "2026-11-29T10:58:06.098Z",
+   "skipReason": "RADAR-SKIP: news only (FT interview with a Google DeepMind executive about recursive self-improvement and the lab's recent Gemini releases; no product launch, setup steps or reader action, and no vend"
   }
  },
  "devices": {},
@@ -5676,8 +5678,8 @@
   }
  },
  "missedCheck": {
-  "day": "2026-11-28",
-  "at": "2026-11-28T13:16:55.919Z",
+  "day": "2026-11-29",
+  "at": "2026-11-29T13:16:55.563Z",
   "checked": 0,
   "covered": 0,
   "items": []
