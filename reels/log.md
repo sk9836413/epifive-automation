@@ -8,3 +8,4 @@
 - 2026-11-25 | claude-ship-set-up-code-review-steward-approvals | ig-en: https://www.instagram.com/reel/DgJl_bkuGuk/
 - 2026-11-27 | laptop-battery-health-report-windows-powercfg | ig-en: https://www.instagram.com/reel/DgOvpMsBZ8S/
 - 2026-11-28 | aadsts53003-blocked-by-conditional-access | ig-en: https://www.instagram.com/reel/DgRUgsIhknW/
+- 2026-11-29 | entra-id-dynamic-groups-rules | ig-en: https://www.instagram.com/reel/DgTxXBFhB7d/
