@@ -9,3 +9,4 @@
 - 2026-11-27 | laptop-battery-health-report-windows-powercfg | ig-en: https://www.instagram.com/reel/DgOvpMsBZ8S/
 - 2026-11-28 | aadsts53003-blocked-by-conditional-access | ig-en: https://www.instagram.com/reel/DgRUgsIhknW/
 - 2026-11-29 | entra-id-dynamic-groups-rules | ig-en: https://www.instagram.com/reel/DgTxXBFhB7d/
+- 2026-11-30 | outlook-autodiscover-microsoft-365-troubleshooting | ig-en: https://www.instagram.com/reel/DgWOQdYRCjN/
