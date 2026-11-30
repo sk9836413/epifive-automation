@@ -1,0 +1,679 @@
+{
+ "date": "2026-12-01",
+ "title": "Tech news today, 1 December 2026",
+ "published": "2026-11-30T23:37:50.937Z",
+ "updated": "2026-11-30T23:37:50.937Z",
+ "items": [
+  {
+   "id": "e16fa188",
+   "key": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
+   "time": "2026-11-30T21:12:27.000Z",
+   "seen": "2026-11-30T23:37:50.937Z",
+   "kind": "retirement",
+   "tier": 1,
+   "headline": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+   "summary": "As of today, November 30, 2026, we have deprecated Claude Opus 4.8 (fast) across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions).… The post Claude Opus 4.8 (fast) deprecated on November 30, 2026 appeared first on The GitHub Blog .",
+   "lines": [
+    "GitHub deprecated Claude Opus 4.8 (fast) across all GitHub Copilot experiences as of November 30, 2026.",
+    "Affected experiences include Copilot Chat, inline edits, ask and agent modes, and code completions.",
+    "Developers and IT admins who use this model in Copilot should review their workflows for the change."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "GitHub Changelog",
+    "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026"
+   },
+   "sourceId": "github-changelog",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": {
+    "model": "Claude Opus 4.8",
+    "kind": "retire"
+   },
+   "score": 8,
+   "story": "ai:claude opus 4.8:retire"
+  },
+  {
+   "id": "2dc368ba",
+   "key": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerability%20in%20Oracle%20OpenJDK%20(Java4Shell)%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+   "time": "2026-11-30T21:31:10.000Z",
+   "seen": "2026-11-30T23:37:50.937Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Vulnerability in Oracle OpenJDK (Java4Shell) Affecting Cisco Products: November 2026",
+   "summary": "On November 17, 2026, Oracle announced the availability of fixes for a vulnerability in OpenJDK that could lead to remote code execution identified by CVE-2026-114938. The vulnerability affects OpenJDK Java 17.0.6 and later on x86-64 platforms when processing Base64 encoded content. For more information, see the Oracle Critical Security Patch Update Advisory - November 2026 and the OpenJDK Vulnerability Advisory: 2026/11/17 . For additional information, see the Talos blog post: Talos Threat Advisory CVE-2026-114938: Critical vulnerability in OpenJDK JAVA This advisory will be updated as additional information becomes available. This advisory is available at the following link: https://sec.cl",
+   "lines": [
+    "Oracle announced on November 17, 2026 the availability of fixes for CVE-2026-114938, a vulnerability in OpenJDK that could lead to remote code execution.",
+    "The vulnerability affects OpenJDK Java 17.0.6 and later on x86-64 platforms when processing Base64 encoded content.",
+    "IT teams running affected OpenJDK versions should review the Oracle Critical Security Patch Update Advisory - November 2026 for the fixes."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Cisco Security Advisories (PSIRT)",
+    "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerability%20in%20Oracle%20OpenJDK%20(Java4Shell)%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1"
+   },
+   "sourceId": "cisco-psirt",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 8,
+   "story": null
+  },
+  {
+   "id": "929253f8",
+   "key": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
+   "time": "2026-11-30T23:04:03.000Z",
+   "seen": "2026-11-30T23:37:50.937Z",
+   "kind": "retirement",
+   "tier": 2,
+   "headline": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
+   "summary": "Starting February 1, 2027, GitHub will reject OAuth authorization requests that use a redirect URI containing a URL fragment. If your app’s callback URL includes a fragment, remove it now… The post Deprecating redirect URI fragments for OAuth and GitHub Apps appeared first on The GitHub Blog .",
+   "lines": [
+    "Starting February 1, 2027, GitHub will reject OAuth authorization requests that use a redirect URI containing a URL fragment.",
+    "App developers whose callback URL includes a fragment should remove it now.",
+    "OAuth and GitHub App integrations with fragments in callback URLs will be affected after that date unless updated."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "GitHub Changelog",
+    "url": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps"
+   },
+   "sourceId": "github-changelog",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 5,
+   "story": null
+  },
+  {
+   "id": "088157e5",
+   "key": "https://blogs.vmware.com/cloud-foundation/2026/11/30/securing-the-agentic-ai-enterprise-with-agentminder-and-vmware-vsphere-kubernetes-service-vks",
+   "time": "2026-11-30T18:06:26.000Z",
+   "seen": "2026-11-30T23:37:50.937Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Securing the Agentic AI Enterprise with AgentMinder and VMware vSphere Kubernetes Service (VKS)",
+   "summary": "The Challenge: Scaling AI Governance at the Speed of Agents In today’s rapidly evolving AI landscape, enterprises are moving beyond chatbots and copilots. AI agents are now taking action interpreting goals, using tools, and executing workflows on behalf of the business. While this accelerates productivity, it also introduces unprecedented business risks, such as ungoverned agents, … Continued The post Securing the Agentic AI Enterprise with AgentMinder and VMware vSphere Kubernetes Service (VKS) appeared first on VMware Blogs .",
+   "lines": [
+    "VMware by Broadcom published a blog post on securing the agentic AI enterprise with AgentMinder and VMware vSphere Kubernetes Service (VKS).",
+    "The post says AI agents now take actions for the business, which introduces risks such as ungoverned agents.",
+    "IT teams responsible for AI governance may find the post relevant to managing those risks."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "VMware by Broadcom Blogs",
+    "url": "https://blogs.vmware.com/cloud-foundation/2026/11/30/securing-the-agentic-ai-enterprise-with-agentminder-and-vmware-vsphere-kubernetes-service-vks/"
+   },
+   "sourceId": "vmware-blog",
+   "sourceMax": 4,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "06fe09c8",
+   "key": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64085",
+   "time": "2026-11-30T18:40:00.000Z",
+   "seen": "2026-11-30T23:37:50.937Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Revision of Effective date of amalgamation of Indian branches of Emirates NBD Bank (P.J.S.C.) with RBL Bank Limited",
+   "summary": "The Reserve Bank of India, vide its Order dated October 16, 2026 , had sanctioned the Scheme of Amalgamation of Indian branches of Emirates NBD Bank (P.J.S.C.) (Transferor Bank) with RBL Bank Limited (Transferee Bank), with December 01, 2026, as the Effective Date of amalgamation. Pursuant to the request received from the banks, the Reserve Bank has now revised the Effective date of amalgamation from December 01, 2026 to April 01, 2027. Accordingly, all the Indian branches of Emirates NBD Bank (P.J.S.C.) will function as branches of RBL Bank Limited with effect from April 01, 2027. (Brij Raj) Chief General Manager Press Release: 2026-2027/1607",
+   "lines": [
+    "The Reserve Bank of India revised the effective date of the amalgamation of Emirates NBD Bank's Indian branches with RBL Bank Limited from December 01, 2026 to April 01, 2027.",
+    "The revision followed a request from the banks; the original scheme was sanctioned by an order dated October 16, 2026.",
+    "From April 01, 2027, all Indian branches of Emirates NBD Bank will function as branches of RBL Bank Limited."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Reserve Bank of India press releases",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64085"
+   },
+   "sourceId": "rbi-press",
+   "sourceMax": 3,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "5980ace6",
+   "key": "https://mc.merill.net/message/MC1562278",
+   "time": "2026-11-30T19:01:16.000Z",
+   "seen": "2026-11-30T23:37:50.937Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "MC1562278: Microsoft Teams: Expanded Markdown support in the compose box",
+   "summary": "Microsoft Teams will expand Markdown support in the compose box, allowing users to write with visible syntax, use a Markdown toolbar, preview messages, and switch between Markdown and rich text. Public preview starts early January 2027; general availability begins mid-January 2027. No admin action required.",
+   "lines": [
+    "Microsoft Teams will expand Markdown support in the compose box, with visible syntax, a Markdown toolbar, message preview, and switching between Markdown and rich text.",
+    "Public preview starts early January 2027, and general availability begins mid-January 2027.",
+    "The announcement states no admin action is required."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Microsoft 365 Message Center (community mirror mc.merill.net)",
+    "url": "https://mc.merill.net/message/MC1562278"
+   },
+   "sourceId": "mc-merill",
+   "sourceMax": 5,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "40030052",
+   "key": "https://mc.merill.net/message/MC1574383",
+   "time": "2026-11-30T18:01:26.000Z",
+   "seen": "2026-11-30T23:37:50.937Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "MC1574383: Maintenance windows for cloud-managed systems",
+   "summary": "What and why:If you manage critical infrastructure, maintenance windows are designed for you. Earlier in the year, you gained the ability to configure maintenance windows policies through Group Policy. Now, an improved configuration experience is also available in Microsoft Intune. Your userless and critical-use devices can remain available and performant while downloading all the updates from Windows Update during a time window you control. Rollout schedule:February 2026 Windows non-security up...",
+   "lines": [
+    "Microsoft added an improved configuration experience for maintenance windows in Microsoft Intune, following earlier Group Policy support.",
+    "Userless and critical-use devices can download all updates from Windows Update during a time window the admin controls.",
+    "IT teams managing critical devices can schedule update downloads for set windows so those devices stay available."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Microsoft 365 Message Center (community mirror mc.merill.net)",
+    "url": "https://mc.merill.net/message/MC1574383"
+   },
+   "sourceId": "mc-merill",
+   "sourceMax": 5,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "21b12de3",
+   "key": "https://mc.merill.net/message/MC1446805",
+   "time": "2026-11-30T17:44:42.000Z",
+   "seen": "2026-11-30T23:37:50.937Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "MC1446805: Microsoft Viva: Targeted audience surveys in the Copilot dashboard",
+   "summary": "Microsoft Viva introduces targeted audience surveys in the Copilot dashboard, allowing authorized users to send Viva Pulse surveys to predefined Copilot user groups without managing recipient lists. Enabled by default for eligible organizations, rollout begins mid-August 2026 (preview) and mid-January 2027 (general availability). Admin controls and role-based permissions apply.",
+   "lines": [
+    "Microsoft Viva adds targeted audience surveys in the Copilot dashboard, letting authorized users send Viva Pulse surveys to predefined Copilot user groups.",
+    "The feature is enabled by default for eligible organizations; preview begins mid-August 2026 and general availability mid-January 2027.",
+    "Admin controls and role-based permissions apply, and recipient lists do not need to be managed manually."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Microsoft 365 Message Center (community mirror mc.merill.net)",
+    "url": "https://mc.merill.net/message/MC1446805"
+   },
+   "sourceId": "mc-merill",
+   "sourceMax": 5,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "e821dd75",
+   "key": "https://mc.merill.net/message/MC1520901",
+   "time": "2026-11-30T17:41:46.000Z",
+   "seen": "2026-11-30T23:37:50.937Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "MC1520901: Insights Agent V2 Frontier",
+   "summary": "Insights Agent usage analytics and feedback are now generally available, enabling agent owners to review ratings, comments, and usage trends in Microsoft 365 Copilot Chat. The Insights Agent V2 (Frontier) preview is retired. Admins must enable Agent Feedback Sharing in the Microsoft 365 admin center.",
+   "lines": [
+    "Insights Agent usage analytics and feedback are now generally available in Microsoft 365 Copilot Chat, letting agent owners review ratings, comments, and usage trends.",
+    "The Insights Agent V2 (Frontier) preview has been retired.",
+    "Admins must enable Agent Feedback Sharing in the Microsoft 365 admin center for owners to see this feedback."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Microsoft 365 Message Center (community mirror mc.merill.net)",
+    "url": "https://mc.merill.net/message/MC1520901"
+   },
+   "sourceId": "mc-merill",
+   "sourceMax": 5,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "89b7757c",
+   "key": "https://aws.amazon.com/about-aws/whats-new/2026/11/interconnect-last-mile-ga-att",
+   "time": "2026-11-30T19:30:00.000Z",
+   "seen": "2026-11-30T23:37:50.937Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "AWS Interconnect - last mile is now generally available with AT&T",
+   "summary": "Today, AWS announced the general availability of AWS Interconnect - last mile with AT&T. You can now connect your data center, branch office, or colocation facility to AWS through AT&T's network. AWS Interconnect - last mile gives you managed, private, resilient connections to AWS, so you don't have to order cross-connects or configure routers. Every connection is provisioned by default across two physically diverse locations with four redundant links. It is backed by a 99.99% availability SLA up to the Direct Connect port, with zero downtime maintenance. Traffic between AWS and partner edge devices is encrypted with MACsec by default. You can scale bandwidth from 1 Gbps to 100 Gbps on deman",
+   "lines": [
+    "AWS announced general availability of AWS Interconnect - last mile with AT&T, which connects data centers, branch offices, or colocation facilities to AWS through AT&T's network.",
+    "Connections are provisioned by default across two physically diverse locations with four redundant links and a 99.99% availability SLA up to the Direct Connect port.",
+    "Traffic between AWS and partner edge devices is encrypted with MACsec by default, and bandwidth scales from 1 Gbps to 100 Gbps.",
+    "Teams can avoid ordering cross-connects or configuring routers for this connectivity."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "AWS What's New",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/interconnect-last-mile-ga-att/"
+   },
+   "sourceId": "aws-whats-new",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "e75b0441",
+   "key": "https://azure.microsoft.com/updates?id=582185",
+   "time": "2026-11-30T22:16:45.000Z",
+   "seen": "2026-11-30T23:37:50.937Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "[In preview] Public Preview: PITR Immutability",
+   "summary": "PITR Immutability enhances data protection in Azure Database for PostgreSQL by preventing point-in-time recovery backups from being deleted or modified during the configured retention period, helping ensure your backups remain available when you need them",
+   "lines": [
+    "Public preview of PITR Immutability is available for Azure Database for PostgreSQL.",
+    "It prevents point-in-time recovery backups from being deleted or modified during the configured retention period.",
+    "This helps keep backups available when database teams need them for recovery."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Azure Updates",
+    "url": "https://azure.microsoft.com/updates?id=582185"
+   },
+   "sourceId": "azure-updates",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "535decdc",
+   "key": "https://azure.microsoft.com/updates?id=582195",
+   "time": "2026-11-30T21:03:47.000Z",
+   "seen": "2026-11-30T23:37:50.937Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "[Launched] Generally Available: Support for Up to Four Geo-Replicas with Hyperscale",
+   "summary": "Azure SQL Database Hyperscale now supports up to four geo-replicas to provide more flexibility for disaster recovery, regional scale-out, and migration scenarios.Learn more.",
+   "lines": [
+    "Azure SQL Database Hyperscale now supports up to four geo-replicas and is generally available.",
+    "The feature supports disaster recovery, regional scale-out, and migration scenarios."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Azure Updates",
+    "url": "https://azure.microsoft.com/updates?id=582195"
+   },
+   "sourceId": "azure-updates",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "d1d97c8a",
+   "key": "https://azure.microsoft.com/updates?id=582067",
+   "time": "2026-11-30T19:59:11.000Z",
+   "seen": "2026-11-30T23:37:50.937Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "[Launched] Generally Available: Major Version Upgrade Validation for 8.0 to 8.4 – Azure Database for MySQL",
+   "summary": "Adds validation to major version upgrades from MySQL 8.0 to 8.4 so problems are caught before the upgrade starts, not during it. The checks look for things 8.4 no longer supports, such as removed or changed server parameters, the mysql_native_password aut",
+   "lines": [
+    "Azure Database for MySQL has generally available validation for major version upgrades from MySQL 8.0 to 8.4.",
+    "The checks run before the upgrade starts and look for features 8.4 no longer supports, such as removed or changed server parameters.",
+    "The validation helps database teams find upgrade problems before the upgrade begins rather than during it."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Azure Updates",
+    "url": "https://azure.microsoft.com/updates?id=582067"
+   },
+   "sourceId": "azure-updates",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "68f53ae2",
+   "key": "https://azure.microsoft.com/updates?id=582247",
+   "time": "2026-11-30T19:57:41.000Z",
+   "seen": "2026-11-30T23:37:50.937Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "[In preview] Public Preview: IPv6 support for Azure Storage",
+   "summary": "Azure Storage now supports IPv6 in public preview in all public Azure regions. You can publish dedicated IPv6 endpoints for your storage accounts, so IPv6-capable applications and devices can connect natively without translation gateways or proxies. Your",
+   "lines": [
+    "Azure Storage now supports IPv6 in public preview in all public Azure regions.",
+    "Storage accounts can publish dedicated IPv6 endpoints, so IPv6-capable applications and devices can connect without translation gateways or proxies."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Azure Updates",
+    "url": "https://azure.microsoft.com/updates?id=582247"
+   },
+   "sourceId": "azure-updates",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "7b2a8069",
+   "key": "https://azure.microsoft.com/updates?id=582307",
+   "time": "2026-11-30T17:41:29.000Z",
+   "seen": "2026-11-30T23:37:50.937Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Azure File Sync in Australia Central, Australia Central 2, Austria East, Chile Central, Denmark East and Mexico Central",
+   "summary": "Azure File Sync enables seamless tiering of data from on-premises Windows Servers to Azure Files for hybrid use cases and simplified migration. It also enables you to leverage the performance, flexibility and compatibility of your on-premises Windows file",
+   "lines": [
+    "Azure Updates announced Azure File Sync in Australia Central, Australia Central 2, Austria East, Chile Central, Denmark East, and Mexico Central.",
+    "Azure File Sync enables tiering of data from on-premises Windows Servers to Azure Files for hybrid use and simplified migration."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Azure Updates",
+    "url": "https://azure.microsoft.com/updates?id=582307"
+   },
+   "sourceId": "azure-updates",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "7d466630",
+   "key": "https://bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach",
+   "time": "2026-11-30T20:18:59.000Z",
+   "seen": "2026-11-30T23:37:50.937Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "German drugstore dm discloses Bazaarvoice customer data breach",
+   "summary": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
+   "lines": [
+    "Reported by BleepingComputer: German drugstore retailer dm told customers their personal information was exposed in a data breach at Bazaarvoice.",
+    "Bazaarvoice is a third-party service that dm uses to collect and manage product reviews.",
+    "The incident shows how a breach at a third-party vendor can expose customer data held by the companies that use it."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 6,
+   "story": null
+  },
+  {
+   "id": "e8d1a870",
+   "key": "https://engadget.com/2331420/sony-wh-1000xm6-cyber-monday-headphone-deal",
+   "time": "2026-11-30T20:08:08.000Z",
+   "seen": "2026-11-30T23:37:50.937Z",
+   "kind": "outage",
+   "tier": 2,
+   "headline": "Our favorite headphones are down $112 for Cyber Monday",
+   "summary": "Cyber Monday has our favorite Sony noise-canceling headphones at a lower price than usual.",
+   "lines": [
+    "Reported by Engadget: Sony noise-canceling headphones are priced lower than usual for Cyber Monday, with the headline citing a $112 reduction.",
+    "This is a consumer shopping deal with limited direct relevance to IT teams."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Engadget",
+    "url": "https://www.engadget.com/2331420/sony-wh-1000xm6-cyber-monday-headphone-deal/"
+   },
+   "sourceId": "engadget",
+   "sourceMax": 3,
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "families": [],
+   "score": 5,
+   "story": null
+  },
+  {
+   "id": "811f4e61",
+   "key": "https://zdnet.com/business/apple-new-red-products-aids-airpods-homepod-airtag-iphone",
+   "time": "2026-11-30T17:38:37.000Z",
+   "seen": "2026-11-30T23:37:50.937Z",
+   "kind": "device",
+   "tier": 2,
+   "headline": "Apple new (RED) lineup includes AirPods, HomePod and AirTag – but the iPhone misses out",
+   "summary": "Apple unveils new Red-branded AirPods, HomePod and AirTag.",
+   "lines": [
+    "Reported by ZDNET: Apple unveiled new Red-branded AirPods, HomePod, and AirTag.",
+    "The headline notes that the iPhone is not part of the new (RED) lineup.",
+    "This is consumer hardware news with limited direct relevance to IT teams."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "ZDNET",
+    "url": "https://www.zdnet.com/business/apple-new-red-products-aids-airpods-homepod-airtag-iphone/"
+   },
+   "sourceId": "zdnet",
+   "sourceMax": 3,
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": {
+    "model": "Apple AirPods",
+    "brand": "Apple",
+    "category": "wearable",
+    "key": "apple airpods"
+   },
+   "ai": null,
+   "score": 5,
+   "story": "device:apple airpods"
+  },
+  {
+   "id": "9482ebc1",
+   "key": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online",
+   "time": "2026-11-30T23:27:25.000Z",
+   "seen": "2026-11-30T23:37:50.937Z",
+   "kind": "outage",
+   "tier": 2,
+   "headline": "Allstate’s tech outage enters second week as some systems come back online",
+   "summary": "Employees are turning to Reddit for tech support as the insurer has yet to publicly explain what caused the outage.",
+   "lines": [
+    "Reported by TechCrunch: Allstate's tech outage has entered its second week, and some systems have come back online.",
+    "Employees are turning to Reddit for tech support, and the insurer has not yet publicly explained the cause.",
+    "The incident shows the business impact of extended outages and the need for clear internal support channels."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/"
+   },
+   "sourceId": "techcrunch",
+   "sourceMax": 3,
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "families": [],
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "05e4d1a6",
+   "key": "https://theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+   "time": "2026-11-30T20:32:52.000Z",
+   "seen": "2026-11-30T23:37:50.937Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "The College Board says SAT test taker data was breached with help from AI",
+   "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI tools\" to access systems used to […]",
+   "lines": [
+    "Reported by The Verge: The College Board says a data breach exposed names and email addresses of students and professionals tied to its SAT and Advanced Placement tests.",
+    "The College Board's blog post says the attacker may have used \"sophisticated AI tools\" to access its systems.",
+    "The incident highlights how AI tools may be used in attacks on organizational systems, which is relevant to security planning."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach"
+   },
+   "sourceId": "the-verge",
+   "sourceMax": 3,
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "bb5b2951",
+   "key": "https://engadget.com/2331303/runescrape-developer-tells-players-to-change-their-passwords-after-a-data-breach",
+   "time": "2026-11-30T19:03:23.000Z",
+   "seen": "2026-11-30T23:37:50.937Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "RuneScape developer tells players to change their passwords after a data breach",
+   "summary": "Jagex temporarily took login servers offline after it detected unauthorized access to some systems.",
+   "lines": [
+    "Reported by Engadget: Jagex, the RuneScape developer, temporarily took login servers offline after detecting unauthorized access to some systems.",
+    "Players were told to change their passwords after the data breach.",
+    "The incident shows why prompt credential resets matter after unauthorized access to systems."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Engadget",
+    "url": "https://www.engadget.com/2331303/runescrape-developer-tells-players-to-change-their-passwords-after-a-data-breach/"
+   },
+   "sourceId": "engadget",
+   "sourceMax": 3,
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "fb29f99a",
+   "key": "https://bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach",
+   "time": "2026-11-30T21:26:26.000Z",
+   "seen": "2026-11-30T23:37:50.937Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Turnitin confirms student data exposed in education platform breach",
+   "summary": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23. [...]",
+   "lines": [
+    "Reported by BleepingComputer: Turnitin confirmed that student data was exposed in a breach of its education platform.",
+    "An update on last week's cyberattack says threat actors gained unauthorized access to certain systems between October 1 and November 23.",
+    "Organizations that use the platform may need to review their exposure and credential practices."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "e1a497f2",
+   "key": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+   "time": "2026-11-30T17:53:41.000Z",
+   "seen": "2026-11-30T23:37:50.937Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+   "summary": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The demonstration, detailed by CertiK, aims to subvert the assumption that two systems loading the same weights get the same model. The Web3 security services provider",
+   "lines": [
+    "Reported by The Hacker News: Researchers disclosed a technique called Weight2Shell that makes two machines running the same AI model with identical weights produce different behavior.",
+    "The demonstration was detailed by CertiK.",
+    "The research challenges the assumption that loading the same model weights produces the same model behavior, which matters for teams deploying AI models."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  }
+ ],
+ "description": "23 technology updates from official sources, updated hourly: Claude Opus 4.8 (fast) deprecated on November 30, 2026; Vulnerability in Oracle OpenJDK (Java4Shell) Affecting Cisco Products: November 2026; German drugstore dm discloses Bazaarvoice customer data breach."
+}
