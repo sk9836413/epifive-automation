@@ -18,3 +18,4 @@
 - 2026-11-27 | backup-windows-11-pc-external-drive-free-vs-paid | slides 6 (recent) | fb: https://www.facebook.com/1428744796978054_122127694743497479 | ig: https://www.instagram.com/p/DgPxSjWEkA8/
 - 2026-11-28 | android-phone-adware-popup-ads-remove | slides 7 (recent) | fb: https://www.facebook.com/1428744796978054_122127995913497479 | ig: https://www.instagram.com/p/DgSWGncjZOq/
 - 2026-11-29 | package-delivery-text-scam-usps-ups-fedex | slides 8 (planned) | fb: https://www.facebook.com/1428744796978054_122128338951497479 | ig: https://www.instagram.com/p/DgUq5YkEZWi/
+- 2026-11-30 | holiday-laptop-buying-checklist-us | slides 7 (planned) | fb: https://www.facebook.com/1428744796978054_122128570563497479 | ig: https://www.instagram.com/p/DgXMzSOEfe_/
