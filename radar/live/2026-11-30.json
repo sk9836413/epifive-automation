@@ -2,7 +2,7 @@
  "date": "2026-11-30",
  "title": "Tech news today, 30 November 2026",
  "published": "2026-11-29T19:07:12.815Z",
- "updated": "2026-11-29T19:07:12.815Z",
+ "updated": "2026-11-30T01:25:03.459Z",
  "items": [
   {
    "id": "9d2282c3",
@@ -91,7 +91,184 @@
    "ai": null,
    "score": 4,
    "story": "device:apple macbook pro"
+  },
+  {
+   "id": "3d1e53fe",
+   "key": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-lineage",
+   "time": "2026-11-29T22:49:00.000Z",
+   "seen": "2026-11-30T01:25:03.459Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "AWS Glue Data Catalog now supports built-in lineage for data and AI assets",
+   "summary": "AWS Glue Data Catalog (GDC) now captures lineage for your data and AI assets automatically, helping you to see how data moves through your pipelines and understand how datasets and models depend on each other. With this capability, you can evaluate data dependencies to make changes without disrupting production applications, troubleshoot pipeline issues, and trace models back to their training data. Lineage is now built into the catalog and on by default for Amazon SageMaker AI and supported versions of Amazon EMR and AWS Glue. When a job runs, GDC records what the job read and produced, down to the column, as OpenLineage events in the catalog. The catalog combines these records into a depen",
+   "lines": [
+    "AWS Glue Data Catalog now captures lineage for data and AI assets automatically, recording what each job reads and produces, down to the column, as OpenLineage events.",
+    "Lineage is on by default for Amazon SageMaker AI and supported versions of Amazon EMR and AWS Glue.",
+    "Teams can evaluate data dependencies before making changes, troubleshoot pipeline issues, and trace models back to their training data."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "AWS What's New",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-lineage/"
+   },
+   "sourceId": "aws-whats-new",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "b114a9f6",
+   "key": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-certificate-manager-essentials-pro-plans",
+   "time": "2026-11-29T22:30:00.000Z",
+   "seen": "2026-11-30T01:25:03.459Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "AWS Certificate Manager announces Essentials and Pro plans",
+   "summary": "Today, AWS Certificate Manager (ACM) announces the general availability of ACM plans, Essentials and Pro. ACM plans give central security and platform teams in multi-account AWS environments one view of the certificates across the accounts and Regions in their AWS organization, and let them act on those certificates from one place. Previously, finding or acting on a certificate meant signing in to each account and Region, or building cross-account scripts. To get started, choose a plan from your organization's management account in the ACM console. With an ACM plan, you see public, private, and imported ACM certificates in one inventory, and you can act on ACM certificates in member accounts",
+   "lines": [
+    "AWS Certificate Manager announced general availability of ACM plans, Essentials and Pro.",
+    "The plans give central security and platform teams in multi-account AWS environments one view of certificates across the accounts and Regions in their AWS organization, and let them act on those certificates from one place.",
+    "Previously, finding or acting on a certificate required signing in to each account and Region or building cross-account scripts. To get started, choose a plan from the organization's management account in the ACM console."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "AWS What's New",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-certificate-manager-essentials-pro-plans/"
+   },
+   "sourceId": "aws-whats-new",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "f7d5ec8b",
+   "key": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-graviton-processors-lower-costs",
+   "time": "2026-11-29T21:00:00.000Z",
+   "seen": "2026-11-30T01:25:03.459Z",
+   "kind": "price",
+   "tier": 2,
+   "headline": "AWS Glue now offers AWS Graviton-based workers, delivering up to 34% lower costs",
+   "summary": "AWS Glue now offers worker types powered by AWS Graviton processors. Compared to x86-based workers, Graviton workers deliver up to 30% faster performance for Apache Spark data integration jobs with a 10% lower price, so you save on every run. These savings come on top of the lower pricing introduced with AWS Glue 6.0. Graviton is available for both general-purpose and memory-optimized workers in every size. You can use them for your full range of workloads, from production ETL pipelines and hourly scheduled jobs to terabyte-scale batch processing and memory-intensive joins and aggregations. AWS Glue notebooks also run faster and cost less, so you can iterate quickly at a lower cost per sessi",
+   "lines": [
+    "AWS Glue now offers worker types powered by AWS Graviton processors.",
+    "Compared with x86-based workers, Graviton workers deliver up to 30% faster performance for Apache Spark data integration jobs at a 10% lower price, on top of the lower pricing introduced with AWS Glue 6.0.",
+    "Graviton is available for both general-purpose and memory-optimized workers in every size. AWS Glue notebooks also run faster and cost less.",
+    "Teams can use these workers for production ETL pipelines, hourly scheduled jobs, and terabyte-scale batch processing."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "AWS What's New",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-graviton-processors-lower-costs/"
+   },
+   "sourceId": "aws-whats-new",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "4f31dfbc",
+   "key": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-files-mount-agents-outside-vpc",
+   "time": "2026-11-29T20:05:00.000Z",
+   "seen": "2026-11-30T01:25:03.459Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Amazon S3 Files now supports mounting from agents outside your VPC",
+   "summary": "You can now mount your Amazon S3 Files file systems from your agents that run outside your virtual private cloud (VPC), so your agents can work directly with your data in Amazon S3 as files. Many agents run in containers on Amazon Bedrock AgentCore Runtime or AWS Lambda MicroVMs, which have no connection to your VPC by default. Previously, to mount your file systems from these agents, you configured AgentCore Runtime and Lambda MicroVM for VPC access. Now, your agents mount your file systems with no VPC configuration, making shared file storage for agents simpler than ever to set up, faster to start using, and easier to scale. Access to your file systems from outside your VPC is off by defau",
+   "lines": [
+    "Amazon S3 Files now supports mounting file systems from agents that run outside your virtual private cloud (VPC).",
+    "Agents running in containers on Amazon Bedrock AgentCore Runtime or AWS Lambda MicroVMs previously needed VPC configuration to mount file systems. Now they mount them with no VPC configuration.",
+    "This makes shared file storage for agents simpler to set up, faster to start using, and easier to scale."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "AWS What's New",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-files-mount-agents-outside-vpc/"
+   },
+   "sourceId": "aws-whats-new",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "7f3c223f",
+   "key": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-third-party-catalog-integrations",
+   "time": "2026-11-29T18:51:00.000Z",
+   "seen": "2026-11-30T01:25:03.459Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "AWS Glue Data Catalog adds Snowflake and Databricks integrations for search and query",
+   "summary": "AWS Glue Data Catalog (GDC) now integrates with Snowflake Horizon Catalog and Databricks Unity Catalog, making the datasets in these catalogs queryable using AWS analytics engines and bringing in any metadata that describes them. You can then annotate these datasets in GDC with additional business context that you define and search them by their meaning, giving your teams and AI agents one understanding of your data, whichever catalog you use. With a few clicks in the AWS Management Console, you can instantiate your Snowflake Horizon Catalog or Databricks Unity Catalog as a new catalog in GDC. Once you provide read credentials and establish the connection, GDC populates it with tables, machi",
+   "lines": [
+    "AWS Glue Data Catalog now integrates with Snowflake Horizon Catalog and Databricks Unity Catalog, making their datasets queryable using AWS analytics engines.",
+    "Users can add business context to these datasets and search them by meaning. Setup takes a few clicks in the AWS Management Console and requires read credentials to establish the connection.",
+    "Teams and AI agents can work from one understanding of their data, whichever catalog holds it."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "AWS What's New",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-third-party-catalog-integrations/"
+   },
+   "sourceId": "aws-whats-new",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "34c393a2",
+   "key": "https://theverge.com/tech/1045947/runescape-breach",
+   "time": "2026-11-29T20:02:26.000Z",
+   "seen": "2026-11-30T01:25:03.459Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "RuneScape breached, dev says change your password ASAP",
+   "summary": "RuneScape and Old School RuneScape went offline Saturday after developer Jagex detected unauthorized access to its systems. It later confirmed a breach that exposed millions of player email addresses and potentially hashed passwords and authenticator information. Service has been restored, and Jagex is recommending that all players immediately change their passwords. While it's very difficult […]",
+   "lines": [
+    "Reported by The Verge: RuneScape and Old School RuneScape went offline Saturday after developer Jagex detected unauthorized access to its systems.",
+    "Jagex later confirmed a breach that exposed millions of player email addresses and potentially hashed passwords and authenticator information.",
+    "Service has been restored, and Jagex recommends that all players immediately change their passwords."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Verge",
+    "url": "https://www.theverge.com/tech/1045947/runescape-breach"
+   },
+   "sourceId": "the-verge",
+   "sourceMax": 3,
+   "reported": true,
+   "also": [
+    "gnews-tech"
+   ],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 5,
+   "story": null
   }
  ],
- "description": "3 technology updates from official sources, updated hourly: New Balance Japan suffers breach exposing 3.7 million customer records; Webz.io launches self-service dark web APIs with free monthly credits; 7 things you should do first when you buy a new MacBook Pro."
+ "description": "9 technology updates from official sources, updated hourly: New Balance Japan suffers breach exposing 3.7 million customer records; Webz.io launches self-service dark web APIs with free monthly credits; RuneScape breached, dev says change your password ASAP."
 }
