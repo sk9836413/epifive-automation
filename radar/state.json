@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-11-30T10:30:06.688Z",
+ "lastScan": "2026-11-30T13:16:55.097Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -6009,12 +6009,31 @@
    "updated": null,
    "summary": "Announcing legal capabilities for AWS Quick, available through specialized plugins that brings legal work into one governed workspace. Legal professionals have long coordinated across disconnected systems, re-establishing context in each one. Now, Quick connects those systems so attorneys can move f",
    "first": "2026-11-30T10:30:06.688Z",
-   "score": -2,
+   "score": 11,
    "reasons": [
-    "-2 source aws-whats-new"
+    "-2 source aws-whats-new",
+    "+1 trending: Techmeme top headline, GeekWire"
    ],
-   "status": "below",
-   "hash": "73698b00"
+   "status": "writing",
+   "hash": "73698b00",
+   "trending": {
+    "key": "milestone:amazon",
+    "titles": [
+     "AWS unveils AI-native document, spreadsheet, and presentation apps in AWS Quick, launching in preview in December and January, taking on Microsoft and Google"
+    ],
+    "links": [
+     "https://www.geekwire.com/2026/amazon-takes-on-microsoft-365-and-google-docs-with-its-own-ai-native-docs-spreadsheets-and-slides/"
+    ],
+    "outlets": [
+     "GeekWire"
+    ],
+    "techmeme": true
+   },
+   "trendDay": "2026-11-30",
+   "kind": "new",
+   "extra": false,
+   "taskAt": "2026-11-30T13:16:55.097Z",
+   "attempts": 1
   },
   "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-docs-preview": {
    "title": "AWS Quick now includes Quick Docs (Preview)",
@@ -6453,6 +6472,497 @@
    ],
    "status": "below",
    "hash": "50b5806d"
+  },
+  "https://apple.com/newsroom/2026/11/apple-unveils-all-new-red-collection-of-products": {
+   "title": "Apple unveils all-new (RED) collection of products",
+   "link": "https://www.apple.com/newsroom/2026/11/apple-unveils-all-new-red-collection-of-products/",
+   "source": "apple-newsroom",
+   "topic": "mobiles",
+   "category": "launch",
+   "date": "2026-11-30T12:59:11.580Z",
+   "updated": "2026-11-30T12:59:11.580Z",
+   "summary": "To mark World Aids Day and 20 years of partnership with (RED) in the fight to end AIDS, Apple unveiled an all-new (RED) collection.",
+   "first": "2026-11-30T13:16:55.097Z",
+   "score": 1,
+   "reasons": [
+    "+1 source apple-newsroom"
+   ],
+   "status": "below",
+   "hash": "690e01a5"
+  },
+  "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html": {
+   "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+   "link": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-11-30T12:23:02.000Z",
+   "updated": null,
+   "summary": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login. The maintainers disclosed the flaw late last week, and fixed releases 4.4.1 and 4",
+   "first": "2026-11-30T13:16:55.097Z",
+   "score": 5,
+   "reasons": [
+    "+1 source thn",
+    "+2 vulnerability \"Flaw\"",
+    "+2 user action \"fixed\"",
+    "covered by /blog/workload-identity-federation-github-actions-azure"
+   ],
+   "status": "duplicate",
+   "hash": "a946179",
+   "post": "workload-identity-federation-github-actions-azure"
+  },
+  "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html": {
+   "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+   "link": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-11-30T10:43:14.000Z",
+   "updated": null,
+   "summary": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload. In local testing, the registry's maintainers chained the flaw with a memory c",
+   "first": "2026-11-30T13:16:55.097Z",
+   "score": 5,
+   "reasons": [
+    "+1 source thn",
+    "+2 vulnerability \"Flaw\"",
+    "+2 user action \"fixed\""
+   ],
+   "status": "below",
+   "hash": "a5426ba"
+  },
+  "https://salesforce.com/news/stories/salesforce-aws-trusted-business-context-for-ai": {
+   "title": "Salesforce and AWS Bring Trusted Business Context to the AI tools Where Teams Work",
+   "link": "https://www.salesforce.com/news/stories/salesforce-aws-trusted-business-context-for-ai/",
+   "source": "salesforce-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-11-30T13:00:00.000Z",
+   "updated": null,
+   "summary": "New integrations bring Salesforce capabilities into AWS Quick and AWS agents into Slack, helping teams access data and take action without switching applications.",
+   "first": "2026-11-30T13:16:55.097Z",
+   "score": 1,
+   "reasons": [
+    "+1 niche (agents)"
+   ],
+   "status": "below",
+   "hash": "bd6a3cad"
+  },
+  "https://salesforce.com/news/stories/informatica-aws-enterprise-ai-workflows": {
+   "title": "Informatica from Salesforce Expands Collaboration with AWS to Accelerate Enterprise AI Workflows",
+   "link": "https://www.salesforce.com/news/stories/informatica-aws-enterprise-ai-workflows/",
+   "source": "salesforce-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-11-30T13:00:00.000Z",
+   "updated": null,
+   "summary": "New innovations embed headless data governance, automated pipelines, and trusted enterprise context directly into Amazon Bedrock AgentCore, AWS Quick, and Kiro",
+   "first": "2026-11-30T13:16:55.097Z",
+   "score": -4,
+   "reasons": [
+    "-4 customer story"
+   ],
+   "status": "below",
+   "hash": "57286a30"
+  },
+  "https://news.samsung.com/in/video-voices-of-galaxy-meet-the-physician-from-mexico-whose-galaxy-watch-helped-him-care-for-his-mother-and-himself": {
+   "title": "[Video] [Voices of Galaxy] Meet the Physician From Mexico Whose Galaxy Watch Helped Him Care for His Mother — and Himself",
+   "link": "https://news.samsung.com/in/video-voices-of-galaxy-meet-the-physician-from-mexico-whose-galaxy-watch-helped-him-care-for-his-mother-and-himself",
+   "source": "samsung-india",
+   "topic": "mobiles",
+   "category": "launch",
+   "date": "2026-11-30T16:29:32.000Z",
+   "updated": null,
+   "summary": "For emergency physician Dr. José Elías Ortega, 37, his smartwatch was once simply used for counting steps, managing notifications, and keeping time. But a few years ago, his Galaxy Watch helped him make a critical decision while he was visiting his mother, who lives alone. One morning after a night ",
+   "first": "2026-11-30T13:16:55.097Z",
+   "score": 2,
+   "reasons": [
+    "+1 niche (galaxy)",
+    "+1 also on samsung-global"
+   ],
+   "status": "below",
+   "hash": "6ae2f862"
+  },
+  "https://news.samsung.com/in/samsung-makes-its-ai-enabled-laptop-series-more-accessible-with-the-latest-additions-to-its-galaxy-book6-lineup-in-india": {
+   "title": "Samsung Makes Its AI-Enabled Laptop Series More Accessible with the Latest Additions to Its Galaxy Book6 Lineup in India",
+   "link": "https://news.samsung.com/in/samsung-makes-its-ai-enabled-laptop-series-more-accessible-with-the-latest-additions-to-its-galaxy-book6-lineup-in-india",
+   "source": "samsung-india",
+   "topic": "mobiles",
+   "category": "launch",
+   "date": "2026-11-30T16:12:51.000Z",
+   "updated": null,
+   "summary": "Samsung India today announced its new 14-inch Galaxy Book6 that expands the Galaxy Book6 lineup with a more accessible model for everyday computing. Starting at INR 74990, the new Galaxy Book6—available in three variants—combines up to 25 hours of video playback, Intel® Core™ 3 and Intel® Core™ 5 pe",
+   "first": "2026-11-30T13:16:55.097Z",
+   "score": 4,
+   "reasons": [
+    "+1 niche (galaxy)",
+    "+2 launch \"available in\"",
+    "+1 plans/price/availability \"India\""
+   ],
+   "status": "below",
+   "hash": "73a93022"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64085": {
+   "title": "Revision of Effective date of amalgamation of Indian branches of Emirates NBD Bank (P.J.S.C.) with RBL Bank Limited",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64085",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-11-30T18:40:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-11-30T13:16:55.097Z",
+   "score": -1,
+   "reasons": [
+    "-1 source rbi-press"
+   ],
+   "status": "below",
+   "hash": "46b48934"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64084": {
+   "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2021-22 Series II due on December 01, 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64084",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-11-30T18:05:00.000Z",
+   "updated": null,
+   "summary": "In terms of GOI notification F. No. 4(5)-B(W&M)/2021 dated May 12, 2021 (SGB 2021-22 Series II - Issue date June 01, 2021) on Sovereign Gold Bond Scheme, premature redemption of Gold Bond may be permitted after fifth year from the date of issue of such Gold Bond on the date on which interest is paya",
+   "first": "2026-11-30T13:16:55.097Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"Price\""
+   ],
+   "status": "below",
+   "hash": "728b4706"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64083": {
+   "title": "Auction of Government of India Dated Securities",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64083",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-11-30T18:00:00.000Z",
+   "updated": null,
+   "summary": "Government of India (GoI) has announced the sale (re-issue) of two dated securities for a notified amount of ₹36,000 crore as per the following details: Sr No Security Date of Repayment Notified Amount (₹ Crore) GoI specific Notification Auction Date Settlement Date 1 7.06% GS 2041 Jul 27, 2041 23,0",
+   "first": "2026-11-30T13:16:55.097Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"India\""
+   ],
+   "status": "below",
+   "hash": "7186e229"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64082": {
+   "title": "Monthly Data on India’s International Trade in Services for the Month of October 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64082",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-11-30T17:55:00.000Z",
+   "updated": null,
+   "summary": "The values of exports and imports of services during October 2026 are presented in the following table. International Trade in Services (US$ million) Month Exports Imports 2025-26 2026-27 2025-26 2026-27 April PR 32,847 (8.6) 36,845 (12.2) 16,912 (0.9) 18,448 (9.1) May PR 32,456 (9.4) 33,196 (2.3) 1",
+   "first": "2026-11-30T13:16:55.097Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"India\""
+   ],
+   "status": "below",
+   "hash": "88999282"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64081": {
+   "title": "RBI issues final Guidelines for ‘on tap’ Licensing of Urban Co-operative Banks",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64081",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-11-30T17:55:00.000Z",
+   "updated": null,
+   "summary": "The Reserve Bank of India had issued the ‘ Draft Guidelines for ‘on tap’ Licensing of Urban Co-operative Banks ’ for stakeholder consultation on August 05, 2026. Feedback received on the draft guidelines has been examined and consequent modifications as deemed appropriate have been suitably incorpor",
+   "first": "2026-11-30T13:16:55.097Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"India\""
+   ],
+   "status": "below",
+   "hash": "b0b4bc7c"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64080": {
+   "title": "Lending and Deposit Rates of Scheduled Commercial Banks – November 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64080",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-11-30T17:35:00.000Z",
+   "updated": null,
+   "summary": "Data on lending and deposit rates of scheduled commercial banks (SCBs) (excluding regional rural banks and small finance banks) received during November 2026 are set out in Tables 1 to 9. Highlights: Lending Rates: The weighted average lending rate (WALR) on outstanding rupee loans of SCBs increased",
+   "first": "2026-11-30T13:16:55.097Z",
+   "score": -1,
+   "reasons": [
+    "-1 source rbi-press"
+   ],
+   "status": "below",
+   "hash": "7b3eb8b5"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64079": {
+   "title": "All-India House Price Index for Q2:2026-27",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64079",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-11-30T17:30:00.000Z",
+   "updated": null,
+   "summary": "The Reserve Bank of India (RBI) compiles the House Price Index (HPI) on a quarterly basis using transaction-level data received from the registration authorities. Today, the RBI released Real Sector > Prices & Wages.\"> 1 the HPI for Q2:2026-27 with base year as 2022-23, covering eighteen major citie",
+   "first": "2026-11-30T13:16:55.097Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"India\""
+   ],
+   "status": "below",
+   "hash": "1e8678f6"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64078": {
+   "title": "Financial Action Task Force (FATF) High risk and other monitored jurisdictions – October 28-30, 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64078",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-11-30T17:25:00.000Z",
+   "updated": null,
+   "summary": "The Financial Action Task Force (FATF) vide public document ‘High-Risk Jurisdictions subject to a Call for Action – 30 October 2026’, has called on its members and other jurisdictions to refer to the statement on Democratic People’s Republic of Korea (DPRK) and Iran adopted in February 2020 which re",
+   "first": "2026-11-30T13:16:55.097Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"countries\""
+   ],
+   "status": "below",
+   "hash": "79e56645"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64077": {
+   "title": "Performance of Private Corporate Business Sector during Q2:2026-27",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64077",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-11-30T17:05:00.000Z",
+   "updated": null,
+   "summary": "Today, the Reserve Bank released the data on performance of the private corporate business sector during the second quarter of 2026-27, drawn from abridged quarterly financial results of 3,346 listed non-government non-financial companies 1 . This summary position also includes comparable data for Q",
+   "first": "2026-11-30T13:16:55.097Z",
+   "score": 1,
+   "reasons": [
+    "-1 source rbi-press",
+    "+2 user steps \"enable\""
+   ],
+   "status": "below",
+   "hash": "9f2b6d9d"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64076": {
+   "title": "RBI issues Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64076",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-11-30T17:05:00.000Z",
+   "updated": null,
+   "summary": "In pursuance of the announcement made in the Statement on Developmental and Regulatory Policies dated April 08, 2026 , the Reserve Bank of India had issued Draft Directions on June 25, 2026, seeking feedback from market participants, stakeholders and other interested parties. 2. The feedback receive",
+   "first": "2026-11-30T13:16:55.097Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"India\""
+   ],
+   "status": "below",
+   "hash": "1cec76d5"
+  },
+  "https://news.sap.com/2026/11/sap-store-private-offers-sct-software": {
+   "title": "How SAP Store Private Offers Changed the Way SCT Software Goes to Market",
+   "link": "https://news.sap.com/2026/11/sap-store-private-offers-sct-software/",
+   "source": "sap-news",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-11-30T12:15:00.000Z",
+   "updated": null,
+   "summary": "When procurement moves at the speed of the solution, the whole sales motion changes.",
+   "first": "2026-11-30T13:16:55.097Z",
+   "score": -1,
+   "reasons": [
+    "-1 source sap-news"
+   ],
+   "status": "below",
+   "hash": "477b885"
+  },
+  "https://blog.scalefusion.com/phishing-resistant-mfa": {
+   "title": "Phishing-Resistant MFA: Methods, Selection, and Rollout Guide",
+   "link": "https://blog.scalefusion.com/phishing-resistant-mfa/",
+   "source": "scalefusion-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-11-30T12:13:49.000Z",
+   "updated": null,
+   "summary": "Phishing-resistant multifactor authentication (MFA) uses cryptographic authentication bound to the legitimate service or protected communication channel. Unlike conventional MFA methods, it does not rely on users recognizing fraudulent sign-in pages. An attacker can capture and relay SMS or one-time",
+   "first": "2026-11-30T13:16:55.097Z",
+   "score": 0,
+   "reasons": [
+    "-2 source scalefusion-blog",
+    "+1 niche (password)",
+    "+1 plans/price/availability \"Rollout\""
+   ],
+   "status": "below",
+   "hash": "cdd819cc"
+  },
+  "https://ivanti.com/blog/third-party-patch-management-gap": {
+   "title": "Autonomous Patch Management: Closing the Gap Between Risk and Action",
+   "link": "https://www.ivanti.com/blog/third-party-patch-management-gap",
+   "source": "ivanti-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-11-30T13:00:11.000Z",
+   "updated": null,
+   "summary": "Back to Basics: The Autonomous Endpoint Management Fundamentals | Part 3 of 5 In Part 1 , we covered why Autonomous Endpoint Management (AEM) depends on a data foundation: a system of record with data authority and governance. In Part 2, we looked at how the UEM layer feeds that foundation with endp",
+   "first": "2026-11-30T13:16:55.097Z",
+   "score": -2,
+   "reasons": [
+    "-2 source ivanti-blog"
+   ],
+   "status": "below",
+   "hash": "8b47b604"
+  },
+  "https://tallysolutions.com/business-guides/how-to-choose-the-right-tax-solution-for-sme": {
+   "title": "How to Choose the Right Tax Solution for Your Small Business",
+   "link": "https://tallysolutions.com/business-guides/how-to-choose-the-right-tax-solution-for-sme/",
+   "source": "tally-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-11-30T12:05:07.000Z",
+   "updated": null,
+   "summary": "Managing taxes is an important responsibility for every small business. From maintaining invoices and calculating applicable taxes to preparing reports and meeting filing deadlines, tax-related activities can take up considerable time. As a business grows, these responsibilities may become more comp",
+   "first": "2026-11-30T13:16:55.097Z",
+   "score": 0,
+   "reasons": [
+    "-2 source tally-blog",
+    "+2 user steps \"How to\""
+   ],
+   "status": "below",
+   "hash": "ba6949fa"
+  },
+  "https://tallysolutions.com/business-guides/common-tax-compliance-challenges-for-companies": {
+   "title": "What Are the Common Challenges Companies Face Regarding Tax Compliance?",
+   "link": "https://tallysolutions.com/business-guides/common-tax-compliance-challenges-for-companies/",
+   "source": "tally-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-11-30T11:41:15.000Z",
+   "updated": null,
+   "summary": "Tax compliance is an essential part of running a business. Companies must calculate their tax liabilities, maintain accurate financial records, submit required returns, and meet applicable deadlines. These responsibilities can become difficult to manage as transaction volumes increase or a business ",
+   "first": "2026-11-30T13:16:55.097Z",
+   "score": -1,
+   "reasons": [
+    "-2 source tally-blog",
+    "+1 plans/price/availability \"India\""
+   ],
+   "status": "below",
+   "hash": "f4fc3f84"
+  },
+  "https://tallysolutions.com/business-guides/how-to-improve-cash-flow-in-new-year": {
+   "title": "How to Improve Cash Flow in the New Year",
+   "link": "https://tallysolutions.com/business-guides/how-to-improve-cash-flow-in-new-year/",
+   "source": "tally-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-11-30T11:30:41.000Z",
+   "updated": null,
+   "summary": "A business can sell well and still struggle to pay salaries, rent, suppliers or taxes. The problem is often timing. Customers pay late, cash sits in unsold stock, or bills arrive before the revenue does. Profit on paper doesn’t guarantee cash in hand. The new year is a good moment to close those gap",
+   "first": "2026-11-30T13:16:55.097Z",
+   "score": 2,
+   "reasons": [
+    "-2 source tally-blog",
+    "+2 launch \"arrive\"",
+    "+2 user steps \"How to\""
+   ],
+   "status": "below",
+   "hash": "af20efea"
+  },
+  "https://tallysolutions.com/business-guides/how-to-create-business-budget-for-new-year": {
+   "title": "How to Create a Business Budget for the New Year",
+   "link": "https://tallysolutions.com/business-guides/how-to-create-business-budget-for-new-year/",
+   "source": "tally-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-11-30T11:05:01.000Z",
+   "updated": null,
+   "summary": "A new year brings opportunities to grow, hire employees, introduce products or invest in better systems. However, these plans need a realistic financial foundation. Without a budget, businesses may commit to expenses or inventory purchases without knowing whether expected income will cover them. A p",
+   "first": "2026-11-30T13:16:55.097Z",
+   "score": 1,
+   "reasons": [
+    "-2 source tally-blog",
+    "+2 user steps \"How to\"",
+    "+1 plans/price/availability \"plans\""
+   ],
+   "status": "below",
+   "hash": "b906f7ca"
+  },
+  "https://tallysolutions.com/business-guides/new-year-business-planning-checklist-for-small-business": {
+   "title": "New Year Business Planning Checklist for Small Businesses",
+   "link": "https://tallysolutions.com/business-guides/new-year-business-planning-checklist-for-small-business/",
+   "source": "tally-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-11-30T10:59:19.000Z",
+   "updated": null,
+   "summary": "A new year business planning checklist helps you turn last year’s results into clear plans for the next one. You review sales, costs, cash and stock. Then you set goals, make a budget and plan how to reach them. Good small-business planning does not require big reports or long meetings. It needs fac",
+   "first": "2026-11-30T13:16:55.097Z",
+   "score": 1,
+   "reasons": [
+    "-2 source tally-blog",
+    "+2 user steps \"how to\"",
+    "+1 plans/price/availability \"plans\"",
+    "backlog business-email-compromise-small-business-signs-response-checklist",
+    "covered by /blog/ftc-cybersecurity-basics-small-business"
+   ],
+   "status": "duplicate",
+   "hash": "defe15ee",
+   "backlog": "business-email-compromise-small-business-signs-response-checklist",
+   "post": "ftc-cybersecurity-basics-small-business"
+  },
+  "https://tallysolutions.com/business-guides/year-end-receivables-payables-checklist-for-smes": {
+   "title": "Year-End Receivables and Payables Checklist for SMEs",
+   "link": "https://tallysolutions.com/business-guides/year-end-receivables-payables-checklist-for-smes/",
+   "source": "tally-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-11-30T10:53:10.000Z",
+   "updated": null,
+   "summary": "Before you close the year, know who owes you money and who you owe. Unpaid customer invoices can make your profit look bigger than your cash. Unpaid supplier bills can make your costs and debts look smaller than they are. Checking both before you close helps you see how the business really stands. G",
+   "first": "2026-11-30T13:16:55.097Z",
+   "score": -2,
+   "reasons": [
+    "-2 source tally-blog"
+   ],
+   "status": "below",
+   "hash": "a174be62"
+  },
+  "https://tallysolutions.com/business-guides/year-end-inventory-reconciliation": {
+   "title": "Year-End Inventory Reconciliation: A Guide for Small Businesses",
+   "link": "https://tallysolutions.com/business-guides/year-end-inventory-reconciliation/",
+   "source": "tally-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-11-30T10:46:23.000Z",
+   "updated": null,
+   "summary": "Year-end inventory reconciliation means matching the stock you hold with the stock your records show, and then closing any gaps. Accurate stock records help you buy the right quantity, plan sales, and report a fair profit. Reconciliation is more than counting items. You count, compare, find the reas",
+   "first": "2026-11-30T13:16:55.097Z",
+   "score": -1,
+   "reasons": [
+    "-2 source tally-blog",
+    "+1 plans/price/availability \"plan\""
+   ],
+   "status": "below",
+   "hash": "37ec464a"
   }
  },
  "devices": {},
@@ -6477,7 +6987,9 @@
   "2026-11-29": [
    "Google DeepMind SVP Koray Kavukcuoglu credits RSI advancements for the recent ca"
   ],
-  "2026-11-30": []
+  "2026-11-30": [
+   "AWS unveils AI-native document, spreadsheet, and presentation apps in AWS Quick,"
+  ]
  },
  "trends": {
   "security:google|c0037948": {
@@ -6551,11 +7063,35 @@
    "date": "2026-11-29T05:55:15.000Z",
    "score": 11,
    "ref": "https://ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?token=e0aff548-6e0d-425b-9fb2-e66b3e125716"
+  },
+  "milestone:amazon|1709d3f9": {
+   "first": "2026-11-30T10:45:01.000Z",
+   "decision": "queued",
+   "key": "milestone:amazon",
+   "title": "AWS unveils AI-native document, spreadsheet, and presentation apps in AWS Quick, launching in preview in December and January, taking on Microsoft and Google",
+   "titles": [
+    "AWS unveils AI-native document, spreadsheet, and presentation apps in AWS Quick, launching in preview in December and January, taking on Microsoft and Google"
+   ],
+   "links": [
+    "https://www.geekwire.com/2026/amazon-takes-on-microsoft-365-and-google-docs-with-its-own-ai-native-docs-spreadsheets-and-slides/"
+   ],
+   "link": "https://www.geekwire.com/2026/amazon-takes-on-microsoft-365-and-google-docs-with-its-own-ai-native-docs-spreadsheets-and-slides/",
+   "outlets": [
+    "GeekWire"
+   ],
+   "techmeme": true,
+   "category": "launch",
+   "topic": "ai-automation",
+   "parkOnly": false,
+   "last": "2026-11-30T10:45:01.000Z",
+   "date": "2026-11-30T10:45:01.000Z",
+   "score": 11,
+   "ref": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-legal-preview"
   }
  },
  "missedCheck": {
-  "day": "2026-11-29",
-  "at": "2026-11-29T13:16:55.563Z",
+  "day": "2026-11-30",
+  "at": "2026-11-30T13:16:55.097Z",
   "checked": 0,
   "covered": 0,
   "items": []
