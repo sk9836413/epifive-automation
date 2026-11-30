@@ -2,7 +2,7 @@
  "date": "2026-11-30",
  "title": "Tech news today, 30 November 2026",
  "published": "2026-11-29T19:07:12.815Z",
- "updated": "2026-11-30T03:43:48.714Z",
+ "updated": "2026-11-30T10:30:06.688Z",
  "items": [
   {
    "id": "9d2282c3",
@@ -261,7 +261,8 @@
    "sourceMax": 3,
    "reported": true,
    "also": [
-    "gnews-tech"
+    "gnews-tech",
+    "BleepingComputer"
    ],
    "post": null,
    "device": null,
@@ -302,7 +303,152 @@
    "ai": null,
    "score": 5,
    "story": "device:apple ipad"
+  },
+  {
+   "id": "fedb6aee",
+   "key": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64069",
+   "time": "2026-11-30T10:30:06.688Z",
+   "seen": "2026-11-30T10:30:06.688Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "RBI publishes Payment System Report, June 2026",
+   "summary": "The Reserve Bank has today published the half-yearly Payment System Report, June 2026 . This report, in addition to analysing the trends in payment transactions carried out using various payment systems in India during the last five calendar years up to H1:2026 i.e. first half of Calendar year (CY) 2026, covers important developments in the payment ecosystem and a detailed journey of paper-based instruments in India. (Brij Raj) Chief General Manager Press Release: 2026-2027/1591",
+   "lines": [
+    "The Reserve Bank of India published its half-yearly Payment System Report, June 2026.",
+    "The report analyzes payment transaction trends in India over the last five calendar years up to the first half of 2026 and covers paper-based instruments.",
+    "It gives IT and business teams an overview of payment system developments in India."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Reserve Bank of India press releases",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64069"
+   },
+   "sourceId": "rbi-press",
+   "sourceMax": 3,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "ee5f22aa",
+   "key": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-kiro-integration-shared-license",
+   "time": "2026-11-30T00:58:00.000Z",
+   "seen": "2026-11-30T10:30:06.688Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "New features for AWS Quick include Kiro integration and a shared license",
+   "summary": "Today, AWS launches a deeper integration between AWS Quick and Kiro, making it easier for every user to do their best work with the right tool for each task. Kiro is the agentic engineering system for developers who care about quality. People who know what software their team needs can plan in the Quick desktop app, then bring in Kiro to build the right software, without explaining the context again. For example, an operations lead can research a reporting gap in Quick. Quick turns that research into a task brief and starts a Kiro session on their computer. They can run several Kiro sessions at once and steer each one from Quick. When Kiro has a question, Quick drafts an answer, and Kiro ask",
+   "lines": [
+    "AWS launched a deeper integration between AWS Quick and Kiro, Kiro being its agentic engineering system for developers.",
+    "Users can plan work in the Quick desktop app, then start Kiro sessions from Quick, run several at once, and steer each one from Quick.",
+    "The headline also lists a shared license feature, which the provided text does not describe.",
+    "The integration may help teams move from research to software build without restating context."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "AWS What's New",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-kiro-integration-shared-license/"
+   },
+   "sourceId": "aws-whats-new",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "c69e0f18",
+   "key": "https://bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys",
+   "time": "2026-11-30T08:53:56.000Z",
+   "seen": "2026-11-30T10:30:06.688Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "easyDNS data breach exposes customer personal info, AWS keys",
+   "summary": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]",
+   "lines": [
+    "Reported by BleepingComputer: easyDNS, a Canadian domain name registrar, says attackers stole some customers' personal information and AWS keys.",
+    "The attackers breached easyDNS's AWS account last week.",
+    "IT teams that use easyDNS or similar registrars may need to check for exposed credentials and personal data."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 9,
+   "story": null
+  },
+  {
+   "id": "9047c791",
+   "key": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+   "time": "2026-11-30T08:51:11.000Z",
+   "seen": "2026-11-30T10:30:06.688Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+   "summary": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms. The findings, detailed by CloudSEK after discovering an exposed folder containing development files, detail a commercial malware offering for remote",
+   "lines": [
+    "Reported by The Hacker News: CloudSEK disclosed Godfather Tech, an Android banking and cryptocurrency malware, after finding an exposed folder of development files.",
+    "The malware is designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms.",
+    "It is described as a commercial malware offering for remote use.",
+    "Business users of banking, crypto, and payment apps on Android devices may face impersonation risks."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "a8e87f3a",
+   "key": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+   "time": "2026-11-30T05:46:07.000Z",
+   "seen": "2026-11-30T10:30:06.688Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+   "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9.1 out of 10.0. \"An Erlang/OTP TLS client configured with full server authentication completes a",
+   "lines": [
+    "Reported by The Hacker News: a critical security flaw was disclosed in the Erlang/OTP TLS client implementation.",
+    "An attacker could exploit the flaw to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication.",
+    "The flaw is tracked as CVE-2026-124286 with a CVSS score of 9.1 out of 10.0.",
+    "Teams running Erlang/OTP-based services may need to review their TLS client configurations and patch status."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "10 technology updates from official sources, updated hourly: New Balance Japan suffers breach exposing 3.7 million customer records; Webz.io launches self-service dark web APIs with free monthly credits; RuneScape breached, dev says change your password ASAP."
+ "description": "15 technology updates from official sources, updated hourly: easyDNS data breach exposes customer personal info, AWS keys; New Balance Japan suffers breach exposing 3.7 million customer records; Webz.io launches self-service dark web APIs with free monthly credits."
 }
