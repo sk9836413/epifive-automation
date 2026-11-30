@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-11-30T13:16:55.097Z",
+ "lastScan": "2026-11-30T14:16:38.890Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -280,25 +280,6 @@
    "attempts": 1,
    "slug": "aws-us-east-1-outage-november-2026-what-to-do",
    "resultAt": "2026-11-15T16:40:56.965Z"
-  },
-  "https://thehackernews.com/2026/11/retadup-worm-resurfaces-7-years-after.html": {
-   "title": "Retadup Worm Resurfaces 7 Years After Takedown to Spread CoffeeLoader Malware",
-   "link": "https://thehackernews.com/2026/11/retadup-worm-resurfaces-7-years-after.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-11-16T12:33:18.000Z",
-   "updated": null,
-   "summary": "Cybersecurity researchers have disclosed details of a new variant of CoffeeLoader, a malware designed to deliver additional payloads to infected machines. \"On launch, the NSIS-based installer executable dropped a file named '7z.dll' into a temporary directory and ran it through rundll32.exe,\" Kasper",
-   "first": "2026-11-16T13:17:11.645Z",
-   "score": 6,
-   "reasons": [
-    "+1 source thn",
-    "+3 incident \"Malware\"",
-    "+2 user action \"patched\""
-   ],
-   "status": "below",
-   "hash": "c3e0c16b"
   },
   "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare": {
    "title": "More ways to move care forward with ChatGPT for Healthcare",
@@ -4490,215 +4471,6 @@
    "status": "below",
    "hash": "6cb4e9b0"
   },
-  "https://zoho.com/blog/writer/new-conversion-engine.html": {
-   "title": "Zoho Writer's all new conversion engine for enhanced document handling",
-   "link": "https://www.zoho.com/blog/writer/new-conversion-engine.html",
-   "source": "zoho-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-11-26T14:34:58.000Z",
-   "updated": null,
-   "summary": "Hi everyone,Whenever organizations switch or consider switching to Zoho Writer, a key question comes up: Will our existing documents retain the formatting, structure, and functionality we depend on when we move them?Even small differences in how word processors interpret document formats can cause f",
-   "first": "2026-11-27T13:17:03.494Z",
-   "score": 0,
-   "reasons": [],
-   "status": "below",
-   "hash": "8e56038d"
-  },
-  "https://zoho.com/blog/recruit/staffing-agency-software-sandwich.html": {
-   "title": "The Staffing Agency Sandwich: A Recipe for Your Tech Stack",
-   "link": "https://www.zoho.com/blog/recruit/staffing-agency-software-sandwich.html",
-   "source": "zoho-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-11-26T11:52:30.000Z",
-   "updated": null,
-   "summary": "A software sandwich is a tech stack where every layer comes from one vendor and sits on one shared base. Each team works in the app built for its job, and the layers stay connected through native integrations or the Model Context Protocol (MCP). The result is one login, one permissions model, and on",
-   "first": "2026-11-27T13:17:03.494Z",
-   "score": 2,
-   "reasons": [
-    "+2 user steps \"You can\""
-   ],
-   "status": "below",
-   "hash": "6d5c92e5"
-  },
-  "https://news.sap.com/2026/11/mastering-cbam-compliance-what-latest-sap-release-means-for-declarants": {
-   "title": "Mastering CBAM Compliance: What SAP’s Latest Release Means for Declarants",
-   "link": "https://news.sap.com/2026/11/mastering-cbam-compliance-what-latest-sap-release-means-for-declarants/",
-   "source": "sap-news",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-27T11:15:00.000Z",
-   "updated": null,
-   "summary": "Businesses have less than a year to ensure their often manual and fragmented compliance processes are ready.",
-   "first": "2026-11-27T13:17:03.494Z",
-   "score": -1,
-   "reasons": [
-    "-1 source sap-news"
-   ],
-   "status": "below",
-   "hash": "868fe803"
-  },
-  "https://news.sap.com/2026/11/build-first-agentic-use-case-new-whitepaper-road-map-enterprise-ai": {
-   "title": "Building Your First Agentic Use Case: New Whitepaper Offers a Road Map for Enterprise AI",
-   "link": "https://news.sap.com/2026/11/build-first-agentic-use-case-new-whitepaper-road-map-enterprise-ai/",
-   "source": "sap-news",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-27T10:15:00.000Z",
-   "updated": null,
-   "summary": "Enterprise AI success depends on trusted data, business context, human accountability, and a disciplined approach to autonomy.",
-   "first": "2026-11-27T13:17:03.494Z",
-   "score": -1,
-   "reasons": [
-    "-1 source sap-news"
-   ],
-   "status": "below",
-   "hash": "ea88b5ca"
-  },
-  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64059": {
-   "title": "Thirty First Meeting of the Standing Advisory Committee (SAC) to Review the Flow of Credit to the MSME Sector in Kolkata on November 27, 2026",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64059",
-   "source": "rbi-press",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-11-27T18:25:00.000Z",
-   "updated": null,
-   "summary": "The 31st meeting of the Standing Advisory Committee (SAC) to review the flow of credit to micro, small and medium enterprises (MSMEs) was held in Kolkata on November 27, 2026. Shri Swaminathan J, Deputy Governor, Reserve Bank of India (RBI), chaired the meeting. Participants included the Additional ",
-   "first": "2026-11-27T13:17:03.494Z",
-   "score": 0,
-   "reasons": [
-    "-1 source rbi-press",
-    "+1 plans/price/availability \"India\""
-   ],
-   "status": "below",
-   "hash": "7e63fba3"
-  },
-  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64058": {
-   "title": "Auction of 91-Day, 182-Day and 364-Day Treasury Bills",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64058",
-   "source": "rbi-press",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-11-27T17:35:00.000Z",
-   "updated": null,
-   "summary": "Reserve Bank of India announces the auction of Government of India Treasury Bills as per the following details: Sr. No. Treasury Bill Notified Amount (₹ crore) Auction Date Settlement Date 1 91-Day 8,000 December 02, 2026 (Wednesday) December 03, 2026 (Thursday) 2 182-Day 8,000 3 364-Day 7,000 Total",
-   "first": "2026-11-27T13:17:03.494Z",
-   "score": 0,
-   "reasons": [
-    "-1 source rbi-press",
-    "+1 plans/price/availability \"India\""
-   ],
-   "status": "below",
-   "hash": "b82d953b"
-  },
-  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64057": {
-   "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64057",
-   "source": "rbi-press",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-11-27T17:00:00.000Z",
-   "updated": null,
-   "summary": "1. Reserve Bank of India - Liabilities and Assets* (₹ Crore) Item 2025 2026 Variation Nov. 21 Nov. 13 Nov. 20 Week Year 1 2 3 4 5 4 Loans and Advances 4.1 Central Government 0 0 0 0 0 4.2 State Governments 27060 21004 19965 -1039 -7095 * Data are provisional; difference, if any, is due to rounding o",
-   "first": "2026-11-27T13:17:03.494Z",
-   "score": 1,
-   "reasons": [
-    "-1 source rbi-press",
-    "+1 niche (exchange)",
-    "+1 plans/price/availability \"India\""
-   ],
-   "status": "below",
-   "hash": "6895a144"
-  },
-  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64056": {
-   "title": "Government Stock - Full Auction Results",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64056",
-   "source": "rbi-press",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-11-27T15:35:00.000Z",
-   "updated": null,
-   "summary": "(Amount in ₹ Crore) Auction Results 6.20% GS 2029 6.57% GS 2033 7.63% GS 2056 7.50% GOI SGrB 2056 I. Notified Amount 9,000 12,000 9,000 3,000 II. Competitive Bids Received (i) Number 85 160 192 65 (ii) Amount 13,785.200 22,948.200 23,095.000 8,723.000 III. Cut-off price (₹) / Yield 98.05 96.30 98.03",
-   "first": "2026-11-27T13:17:03.494Z",
-   "score": 0,
-   "reasons": [
-    "-1 source rbi-press",
-    "+1 plans/price/availability \"price\""
-   ],
-   "status": "below",
-   "hash": "cb33b90f"
-  },
-  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64055": {
-   "title": "Government Stock - Auction Results: Cut-off",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64055",
-   "source": "rbi-press",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-11-27T14:10:00.000Z",
-   "updated": null,
-   "summary": "6.20% GS 2029 6.57% GS 2033 7.63% GS 2056 7.50% GOI SGrB 2056 I. Notified Amount ₹9,000 crore ₹12,000 crore ₹9,000 crore ₹3,000 crore II. Cut off Price (₹) / Implicit Yield at cut-off 98.05/6.9960% 96.30/7.2736% 98.03/7.7996% 96.86/7.7721% III. Amount accepted in the auction ₹3,677.495 crore ₹12,000",
-   "first": "2026-11-27T13:17:03.494Z",
-   "score": 0,
-   "reasons": [
-    "-1 source rbi-press",
-    "+1 plans/price/availability \"₹9\""
-   ],
-   "status": "below",
-   "hash": "ddfd705b"
-  },
-  "https://tallysolutions.com/tally/tallyprime-go-to-feature-faster-navigation": {
-   "title": "TallyPrime’s Go To Search: The Feature That Changes Everything for Users Moving from Older Versions",
-   "link": "https://tallysolutions.com/tally/tallyprime-go-to-feature-faster-navigation/",
-   "source": "tally-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-11-27T07:12:35.000Z",
-   "updated": null,
-   "summary": "If you have spent years working on Tally.ERP 9 or older versions, you probably know the drill by heart. You are in the middle of checking a customer ledger, a client calls to ask about a specific stock item, and suddenly you have to press Escape multiple times, risk losing your current screen, and d",
-   "first": "2026-11-27T13:17:03.494Z",
-   "score": -2,
-   "reasons": [
-    "-2 source tally-blog"
-   ],
-   "status": "below",
-   "hash": "caccb4f8"
-  },
-  "https://salesforce.com/blog/small-business/token-management-for-business-owners": {
-   "title": "We’re Talking Token Management and it’s Not Arcade Flashbacks",
-   "link": "https://www.salesforce.com/blog/small-business/token-management-for-business-owners/",
-   "source": "salesforce-blog",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-11-27T14:00:00.000Z",
-   "updated": null,
-   "summary": "How many tokens do we need to do business with AI? Let’s talk about it.",
-   "first": "2026-11-27T14:16:37.788Z",
-   "score": -1,
-   "reasons": [
-    "-1 source salesforce-blog"
-   ],
-   "status": "below",
-   "hash": "f7630004"
-  },
-  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64060": {
-   "title": "Auction of State Government Securities",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64060",
-   "source": "rbi-press",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-11-27T19:00:00.000Z",
-   "updated": null,
-   "summary": "The following State Governments have offered to sell stock by way of auction, for an aggregate amount of ₹21,200 Crore (Face Value). Sr No State/UT Amount to be raised (₹ Crore) Additional Borrowing (Greenshoe) Option (₹ Crore) Tenor (Year) Type of Auction 1. Andhra Pradesh 1000 - Re-issue of 7.51% ",
-   "first": "2026-11-27T14:16:37.788Z",
-   "score": 0,
-   "reasons": [
-    "-1 source rbi-press",
-    "+1 plans/price/availability \"₹2\""
-   ],
-   "status": "below",
-   "hash": "7218fc6e"
-  },
   "https://reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27": {
    "title": "Sources: the US Air Force recently discovered a breach of Cloud One, which combines Microsoft, Amazon, Oracle, and Google clouds to power Air Force applications",
    "link": "https://www.reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27/",
@@ -6014,7 +5786,7 @@
     "-2 source aws-whats-new",
     "+1 trending: Techmeme top headline, GeekWire"
    ],
-   "status": "writing",
+   "status": "published",
    "hash": "73698b00",
    "trending": {
     "key": "milestone:amazon",
@@ -6033,7 +5805,9 @@
    "kind": "new",
    "extra": false,
    "taskAt": "2026-11-30T13:16:55.097Z",
-   "attempts": 1
+   "attempts": 1,
+   "slug": "aws-quick-legal-preview-availability-set-up",
+   "resultAt": "2026-11-30T13:28:11.052Z"
   },
   "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-docs-preview": {
    "title": "AWS Quick now includes Quick Docs (Preview)",
@@ -6609,14 +6383,16 @@
    "category": "launch",
    "date": "2026-11-30T18:40:00.000Z",
    "updated": null,
-   "summary": "",
+   "summary": "The Reserve Bank of India, vide its Order dated October 16, 2026 , had sanctioned the Scheme of Amalgamation of Indian branches of Emirates NBD Bank (P.J.S.C.) (Transferor Bank) with RBL Bank Limited (Transferee Bank), with December 01, 2026, as the Effective Date of amalgamation. Pursuant to the re",
    "first": "2026-11-30T13:16:55.097Z",
-   "score": -1,
+   "score": 0,
    "reasons": [
-    "-1 source rbi-press"
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"India\"",
+    "re-scored (was -1)"
    ],
    "status": "below",
-   "hash": "46b48934"
+   "hash": "c6265fc0"
   },
   "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64084": {
    "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2021-22 Series II due on December 01, 2026",
@@ -6963,6 +6739,204 @@
    ],
    "status": "below",
    "hash": "37ec464a"
+  },
+  "https://apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses": {
+   "title": "Apple partnerships expand access to news content in Siri AI responses",
+   "link": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+   "source": "apple-newsroom",
+   "topic": "mobiles",
+   "category": "launch",
+   "date": "2026-11-30T13:59:02.871Z",
+   "updated": "2026-11-30T13:59:02.871Z",
+   "summary": "Apple today announced commercial partnerships with a broad range of news publishers to help deliver news content within Siri AI responses.",
+   "first": "2026-11-30T14:16:38.890Z",
+   "score": 2,
+   "reasons": [
+    "+1 source apple-newsroom",
+    "+1 also on techmeme"
+   ],
+   "status": "below",
+   "hash": "60f37624"
+  },
+  "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud": {
+   "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
+   "link": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+   "source": "claude-articles",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-11-30T12:00:00.000Z",
+   "updated": null,
+   "summary": "Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).",
+   "first": "2026-11-30T14:16:38.890Z",
+   "score": 8,
+   "reasons": [
+    "+1 source claude-articles",
+    "+2 niche (claude)",
+    "+2 launch \"available in\"",
+    "+2 user steps \"admins can\"",
+    "+1 plans/price/availability \"region\""
+   ],
+   "status": "below",
+   "hash": "ddce3190"
+  },
+  "https://mistral.ai/news/mistral-multimodal-embed": {
+   "title": "Introducing Mistral Multimodal Embed",
+   "link": "https://mistral.ai/news/mistral-multimodal-embed/",
+   "source": "mistral-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-11-30T12:00:18.000Z",
+   "updated": null,
+   "summary": "Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment.",
+   "first": "2026-11-30T14:16:38.890Z",
+   "score": 3,
+   "reasons": [
+    "+2 launch \"Introducing\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "bbdd8cc6"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64086": {
+   "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 01, 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64086",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-11-30T19:30:00.000Z",
+   "updated": null,
+   "summary": "On a review of current and evolving liquidity conditions in the near term, it has been decided to conduct a Variable Rate Repo (VRR) auction on Tuesday, December 01, 2026, as under: Sl. No. Notified Amount (₹ crore) Tenor (day) Window Timing Date of Reversal 1 1,00,000 1 09:30 AM to 10:00 AM Decembe",
+   "first": "2026-11-30T14:16:38.890Z",
+   "score": -1,
+   "reasons": [
+    "-1 source rbi-press"
+   ],
+   "status": "below",
+   "hash": "59d65ba2"
+  },
+  "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/cisco-launches-security-operations-solution-with-aws-for-the-agentic-era.html": {
+   "title": "Cisco Launches Security Operations Solution with AWS for the Agentic Era",
+   "link": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/cisco-launches-security-operations-solution-with-aws-for-the-agentic-era.html?source=rss",
+   "source": "cisco-newsroom",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-11-30T14:00:00.000Z",
+   "updated": null,
+   "summary": "Cisco, in partnership with Amazon Web Services (AWS), is announcing Splunk SecOps on AWS to put enterprise-grade defenses within reach for more organizations. More RSS Feeds: https://newsroom.cisco.com/c/r/newsroom/en/us/rss-feeds.html",
+   "first": "2026-11-30T14:16:38.890Z",
+   "score": 2,
+   "reasons": [
+    "-1 source cisco-newsroom",
+    "+2 launch \"Launches\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "f840ddc0"
+  },
+  "https://crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent": {
+   "title": "At AWS re:Invent, CrowdStrike Connects Build to Runtime to Secure the Cloud AI Runs On",
+   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/",
+   "source": "crowdstrike-blog",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-11-30T08:00:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-11-30T14:16:38.890Z",
+   "score": -1,
+   "reasons": [
+    "-1 source crowdstrike-blog"
+   ],
+   "status": "below",
+   "hash": "a2cccb3c"
+  },
+  "https://salesforce.com/blog/piper-go-to-market-agent": {
+   "title": "Meet Piper, the Go-To-Market Agent That Works Around the Clock",
+   "link": "https://www.salesforce.com/blog/piper-go-to-market-agent/",
+   "source": "salesforce-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-11-30T14:00:00.000Z",
+   "updated": null,
+   "summary": "Piper engages, qualifies and nurtures inbound buyers the moment they show up, then hands off high-quality leads to your sales team with all the relevant context.",
+   "first": "2026-11-30T14:16:38.890Z",
+   "score": 0,
+   "reasons": [
+    "-1 source salesforce-blog",
+    "+1 niche (agent)"
+   ],
+   "status": "below",
+   "hash": "5cf257a"
+  },
+  "https://salesforce.com/blog/small-business/renewal-management-for-startups": {
+   "title": "How Startups Can Reduce Churn with Smarter Renewal Management",
+   "link": "https://www.salesforce.com/blog/small-business/renewal-management-for-startups/",
+   "source": "salesforce-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-11-30T14:00:00.000Z",
+   "updated": null,
+   "summary": "Are your customers ready to renew? Here's how smarter renewal management keeps them coming back.",
+   "first": "2026-11-30T14:16:38.890Z",
+   "score": -1,
+   "reasons": [
+    "-1 source salesforce-blog"
+   ],
+   "status": "below",
+   "hash": "716b0889"
+  },
+  "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs": {
+   "title": "NVIDIA Announces Expanded National Security and Export Controls Compliance Programs",
+   "link": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+   "source": "nvidia-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-11-30T14:00:00.000Z",
+   "updated": null,
+   "summary": "NVIDIA (NASDAQ: NVDA) today announced an expansion of its national security and export control compliance programs to strengthen oversight of how its technology is sold, deployed and accessed worldwide.",
+   "first": "2026-11-30T14:16:38.890Z",
+   "score": 0,
+   "reasons": [
+    "-1 source nvidia-news",
+    "+1 also on techmeme"
+   ],
+   "status": "below",
+   "hash": "c14bd4ca"
+  },
+  "https://dell.com/en-us/blog/ai-turns-childhood-cancer-analysis-from-days-to-hours": {
+   "title": "AI Turns Childhood Cancer Analysis From Days to Hours",
+   "link": "https://www.dell.com/en-us/blog/ai-turns-childhood-cancer-analysis-from-days-to-hours",
+   "source": "dell-blog",
+   "topic": "laptops-hardware",
+   "category": "launch",
+   "date": "2026-12-01T14:00:00.000Z",
+   "updated": null,
+   "summary": "The Hopp Children's Cancer Center Heidelberg (KiTZ) uses AI to process complex tumor data in hours instead of days and share insights with hospitals globally.",
+   "first": "2026-11-30T14:16:38.890Z",
+   "score": -1,
+   "reasons": [
+    "-1 source dell-blog"
+   ],
+   "status": "below",
+   "hash": "6706921d"
+  },
+  "https://dell.com/en-us/blog/dell-and-reflection-delivering-safe-mission-ready-inference-for-federal-workloads": {
+   "title": "Dell and Reflection: Delivering Safe, Mission-Ready Inference for Federal Workloads",
+   "link": "https://www.dell.com/en-us/blog/dell-and-reflection-delivering-safe-mission-ready-inference-for-federal-workloads",
+   "source": "dell-blog",
+   "topic": "laptops-hardware",
+   "category": "launch",
+   "date": "2026-11-30T14:00:00.000Z",
+   "updated": null,
+   "summary": "Learn how Dell and Reflection are advancing on-premises superintelligence safety tools and a Beam Inference Stack blueprint for federal agencies.",
+   "first": "2026-11-30T14:16:38.890Z",
+   "score": -4,
+   "reasons": [
+    "-1 source dell-blog",
+    "-3 corporate/announcement \"Mission\""
+   ],
+   "status": "below",
+   "hash": "e2c391ee"
   }
  },
  "devices": {},
