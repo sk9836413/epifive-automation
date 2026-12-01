@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-01T07:23:21.897Z",
+ "lastScan": "2026-12-01T12:09:08.681Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -359,68 +359,6 @@
    "attempts": 1,
    "slug": "teams-ios-17-end-of-support-what-to-do",
    "resultAt": "2026-11-18T01:50:32.211Z"
-  },
-  "https://thehackernews.com/2026/11/hijacked-optimizely-scripts-served-card.html": {
-   "title": "Hijacked Optimizely Scripts Served Card Skimmer and iOS Exploit Kits to CNN, BBC and Zoom Visitors",
-   "link": "https://thehackernews.com/2026/11/hijacked-optimizely-scripts-served-card.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-11-17T07:12:13.000Z",
-   "updated": null,
-   "summary": "An attacker exploited a flaw in Optimizely Web Experimentation to plant malicious code in some of the scripts that customers' websites load from the service, Optimizely said early today. Visitors to sites run by at least 178 organizations, including CNN, the BBC and Zoom, received the code yesterday",
-   "first": "2026-11-17T10:30:16.234Z",
-   "score": 11,
-   "reasons": [
-    "+1 source thn",
-    "+3 incident \"Hijacked\"",
-    "+4 major platform (ios, zoom)",
-    "+2 exploited \"exploited\"",
-    "+1 user data or credentials exposed"
-   ],
-   "status": "expired",
-   "hash": "1125095e"
-  },
-  "https://medianama.com/2026/11/223-google-project-zero-vulnerability-2027": {
-   "title": "Google’s Project Zero to reduce vulnerability disclosure to 60 days by 2027",
-   "link": "https://www.medianama.com/2026/11/223-google-project-zero-vulnerability-2027/",
-   "source": "medianama",
-   "topic": "online-safety",
-   "category": "incident",
-   "date": "2026-11-17T08:53:51.000Z",
-   "updated": null,
-   "summary": "The reduction in time to fix security flaws from 90 days to 60 in 2027 and then to 30 by January 2028 has been announced as the Project Zero team found \"a vulnerability reported today presents a much higher immediate risk than one reported last year\". The post Google’s Project Zero to reduce vulnera",
-   "first": "2026-11-17T10:30:16.234Z",
-   "score": 8,
-   "reasons": [
-    "+1 source medianama",
-    "+2 vulnerability \"vulnerability\"",
-    "+3 major platform (google)",
-    "+2 user action \"fix\"",
-    "same incident as \"Google Project Zero cuts bug disclosures to 30 days amid AI \""
-   ],
-   "status": "duplicate",
-   "hash": "df3ef33a"
-  },
-  "https://medianama.com/2026/11/223-cert-in-flags-new-emudhra-security-flaw": {
-   "title": "CERT-In flags new security flaw in eMudhra’s emBridge weeks after certificate controversy",
-   "link": "https://www.medianama.com/2026/11/223-cert-in-flags-new-emudhra-security-flaw/",
-   "source": "medianama",
-   "topic": "online-safety",
-   "category": "incident",
-   "date": "2026-11-17T06:54:18.000Z",
-   "updated": null,
-   "summary": "A vulnerability in eMudhra's emBridge software could allow attackers on the same local network to view file and folder names on affected computers. The company says it has fixed the issue. The post CERT-In flags new security flaw in eMudhra’s emBridge weeks after certificate controversy appeared fir",
-   "first": "2026-11-17T10:30:16.234Z",
-   "score": 10,
-   "reasons": [
-    "+1 source medianama",
-    "+2 vulnerability \"flaw\"",
-    "+5 India banking/payments/identity \"CERT-In\"",
-    "+2 user action \"fixed\""
-   ],
-   "status": "expired",
-   "hash": "51ee46da"
   },
   "https://thehackernews.com/2026/11/researchers-detail-iphone-flaw-that-let.html": {
    "title": "Researchers Detail iPhone Flaw That Let Apps Record Audio Despite Denied Microphone Permission",
@@ -8247,12 +8185,14 @@
     "+2 user action \"patched\"",
     "+2 corroborated by bleepingcomputer (CVE-2026-125812)"
    ],
-   "status": "writing",
+   "status": "published",
    "hash": "d19f0190",
    "kind": "new",
    "extra": true,
    "taskAt": "2026-12-01T07:23:21.897Z",
-   "attempts": 1
+   "attempts": 1,
+   "slug": "wp-rocket-cve-2026-125812-update-check-site",
+   "resultAt": "2026-12-01T07:35:48.647Z"
   },
   "https://ninjaone.com/blog/apm-for-custom-applications": {
    "title": "How to Use APM to Troubleshoot Custom Applications",
@@ -8317,6 +8257,778 @@
    "hash": "1d1e4fc7",
    "status": "parked",
    "parkedAt": "2026-12-01T07:23:21.897Z"
+  },
+  "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html": {
+   "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+   "link": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-01T07:38:25.000Z",
+   "updated": null,
+   "summary": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday. The flaw, dubbed \"USB2Shell,\" is in the Linux kernel, which scans a USB storage device the moment i",
+   "first": "2026-12-01T12:09:08.681Z",
+   "score": 5,
+   "reasons": [
+    "+1 source thn",
+    "+2 vulnerability \"Flaw\"",
+    "+2 user action \"fixed\""
+   ],
+   "status": "below",
+   "hash": "839c9229"
+  },
+  "https://medianama.com/2026/12/223-shivam-medisoft-extortion-data-breach": {
+   "title": "Exclusive: Shivam Medisoft confirms extortion demand amid alleged breach of 13.6M patient records; what we don’t know",
+   "link": "https://www.medianama.com/2026/12/223-shivam-medisoft-extortion-data-breach/",
+   "source": "medianama",
+   "topic": "online-safety",
+   "category": "incident",
+   "date": "2026-12-01T08:47:11.000Z",
+   "updated": null,
+   "summary": "Shivam Medisoft's response confirms an extortion demand but leaves unanswered questions about the potential loss of patient data. The post Exclusive: Shivam Medisoft confirms extortion demand amid alleged breach of 13.6M patient records; what we don’t know appeared first on MEDIANAMA .",
+   "first": "2026-12-01T12:09:08.681Z",
+   "score": 5,
+   "reasons": [
+    "+1 source medianama",
+    "+3 incident \"breach\"",
+    "+1 user data or credentials exposed"
+   ],
+   "status": "below",
+   "hash": "bb422716"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64095": {
+   "title": "Developments in India’s Balance of Payments during the Second Quarter (July-September) of 2026-27",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64095",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-01T17:30:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-01T12:09:08.681Z",
+   "score": -3,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"India\"",
+    "-3 corporate/announcement \"Quarter\""
+   ],
+   "status": "below",
+   "hash": "369ec943"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64094": {
+   "title": "Sources of Variation in India’s Foreign Exchange Reserves during April-September 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64094",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-01T17:30:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-01T12:09:08.681Z",
+   "score": 1,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 niche (exchange)",
+    "+1 plans/price/availability \"India\""
+   ],
+   "status": "below",
+   "hash": "1872c844"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64093": {
+   "title": "Processing of Applications Received Under the Citizen’s Charter Status as on November 30, 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64093",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-01T17:25:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-01T12:09:08.681Z",
+   "score": -1,
+   "reasons": [
+    "-1 source rbi-press"
+   ],
+   "status": "below",
+   "hash": "cb5c876f"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64092": {
+   "title": "State Government Securities - Full Auction Result",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64092",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-01T16:40:00.000Z",
+   "updated": null,
+   "summary": "The result of the auction of State Government Securities held on December 01, 2026 is as under: (Amount in ₹ Crore) ANDHRA PRADESH SGS 2036 ANDHRA PRADESH SGS 2056 DELHI SGS 2035 DELHI SGS 2041 Notified Amount 1000 1000 500 1000 Tenor Re-issue of 7.51% ANDHRA SGS 2036 issued on 15-JUL-2026 Re-issue ",
+   "first": "2026-12-01T12:09:08.681Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"Price\""
+   ],
+   "status": "below",
+   "hash": "9e2e9b3e"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64091": {
+   "title": "Result of Yield/Price Based Auction of State Government Securities",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64091",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-01T14:45:00.000Z",
+   "updated": null,
+   "summary": "Sr. No State/UT Amount to be raised (₹ Crore) Amount Accepted (₹ Crore) Cut off Price (₹)/ Yield (%) Tenor (Year) 1. Andhra Pradesh 1000 1000 96.42/8.0497 Re-issue of 7.51% Andhra Pradesh SGS 2036, issued on July 15, 2026 1000 1000 94.79/8.1047 Re-issue of 7.64% Andhra Pradesh SGS 2056, issued on Au",
+   "first": "2026-12-01T12:09:08.681Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"Price\""
+   ],
+   "status": "below",
+   "hash": "6a4719ad"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64090": {
+   "title": "RBI – Digital Payments Index for March 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64090",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-01T14:40:00.000Z",
+   "updated": null,
+   "summary": "The Reserve Bank of India (RBI) has been publishing a composite Reserve Bank of India – Digital Payments Index (RBI-DPI) since January 1, 2021 with March 2018 as base to capture the extent of digitisation of payments across the country. The index for March 2026 stands at 536.85 as against 516.76 for",
+   "first": "2026-12-01T12:09:08.681Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"India\""
+   ],
+   "status": "below",
+   "hash": "abe380e8"
+  },
+  "https://blogs.vmware.com/cloud-foundation/2026/12/01/vcf-api-sdk-and-powercli-updates-with-vcf-9-1-2-release": {
+   "title": "VCF API, SDK and PowerCLI Updates with VCF 9.1.2 Release",
+   "link": "https://blogs.vmware.com/cloud-foundation/2026/12/01/vcf-api-sdk-and-powercli-updates-with-vcf-9-1-2-release/",
+   "source": "vmware-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-01T09:33:17.000Z",
+   "updated": null,
+   "summary": "In VMware Cloud Foundation (VCF) 9.1.1, we focused on hardening the tools developers and operators use to automate VCF. With version 9.1.2, which just went GA, we’re continuing that work with security updates for the Java and Python SDKs, more reliable SDDC Manager API error handling, and Kerberos i",
+   "first": "2026-12-01T12:09:08.681Z",
+   "score": -2,
+   "reasons": [
+    "-1 source vmware-blog",
+    "-1 narrow audience \"API\""
+   ],
+   "status": "below",
+   "hash": "9cc4fdc3"
+  },
+  "https://blogs.nvidia.com/blog/wireless-networks-physical-ai": {
+   "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+   "link": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+   "source": "nvidia-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-01T10:00:52.000Z",
+   "updated": null,
+   "summary": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar h",
+   "first": "2026-12-01T12:09:08.681Z",
+   "score": -1,
+   "reasons": [
+    "-1 source nvidia-news"
+   ],
+   "status": "below",
+   "hash": "4f36cfb5"
+  },
+  "https://blogs.nvidia.com/blog/geonemo-open-toolkit": {
+   "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+   "link": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+   "source": "nvidia-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-01T10:00:47.000Z",
+   "updated": null,
+   "summary": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk. NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial fo",
+   "first": "2026-12-01T12:09:08.681Z",
+   "score": -1,
+   "reasons": [
+    "-1 source nvidia-news",
+    "+1 niche (agents)",
+    "-1 narrow audience \"Developers\""
+   ],
+   "status": "below",
+   "hash": "1b1cd0a7"
+  },
+  "https://blogs.nvidia.com/blog/genesis-mission-fusion-research": {
+   "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
+   "link": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
+   "source": "nvidia-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-01T10:00:31.000Z",
+   "updated": null,
+   "summary": "Fusion could become a new source of abundant energy, but harnessing it requires scientists to understand and control some of the most extreme conditions on Earth. To accelerate the calculations behind fusion research, NVIDIA is introducing cuPlasma, a new NVIDIA CUDA-X library for simulating how pla",
+   "first": "2026-12-01T12:09:08.681Z",
+   "score": -2,
+   "reasons": [
+    "-1 source nvidia-news",
+    "+2 launch \"introducing\"",
+    "-3 corporate/announcement \"Mission\""
+   ],
+   "status": "below",
+   "hash": "11c5c51a"
+  },
+  "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research": {
+   "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+   "link": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+   "source": "nvidia-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-01T10:00:26.000Z",
+   "updated": null,
+   "summary": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend ph",
+   "first": "2026-12-01T12:09:08.681Z",
+   "score": -4,
+   "reasons": [
+    "-1 source nvidia-news",
+    "-3 corporate/announcement \"Research\""
+   ],
+   "status": "below",
+   "hash": "5533d5f2"
+  },
+  "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce": {
+   "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+   "link": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
+   "source": "nvidia-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-01T10:00:08.000Z",
+   "updated": null,
+   "summary": "Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks. For developers building robots, NVIDIA Halos is the only full-stack safety plat",
+   "first": "2026-12-01T12:09:08.681Z",
+   "score": -1,
+   "reasons": [
+    "-1 source nvidia-news"
+   ],
+   "status": "below",
+   "hash": "b26a7450"
+  },
+  "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers": {
+   "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
+   "link": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
+   "source": "nvidia-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-01T10:00:05.000Z",
+   "updated": null,
+   "summary": "Across the U.S., NVIDIA and its partners are expanding manufacturing capacity to meet demand for accelerated computing. In addition, NVIDIA is working with industrial software partners to help reinvent American manufacturing — from how engineers design products and factories to how workers improve p",
+   "first": "2026-12-01T12:09:08.681Z",
+   "score": -1,
+   "reasons": [
+    "-1 source nvidia-news"
+   ],
+   "status": "below",
+   "hash": "da713e82"
+  },
+  "https://blogs.nvidia.com/blog/open-model-risk-management-framework": {
+   "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+   "link": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
+   "source": "nvidia-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-01T10:00:04.000Z",
+   "updated": null,
+   "summary": "NVIDIA is introducing Model Risk Bench, a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping developers and enterprises assess model risks and evaluate potential mitigations. Working with partners across the Open Secure",
+   "first": "2026-12-01T12:09:08.681Z",
+   "score": 1,
+   "reasons": [
+    "-1 source nvidia-news",
+    "+2 launch \"introducing\""
+   ],
+   "status": "below",
+   "hash": "2dd3f3e1"
+  },
+  "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction": {
+   "title": "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
+   "link": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/",
+   "source": "nvidia-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-01T10:00:02.000Z",
+   "updated": null,
+   "summary": "A first-of-its-kind approach to quantum error correction using NVIDIA Groq 3 LPX systems delivers up to 5x higher accuracy and nearly 14x faster performance running the critical quantum error-correction decoding algorithms needed to build useful quantum supercomputers. Originally designed for infere",
+   "first": "2026-12-01T12:09:08.681Z",
+   "score": -1,
+   "reasons": [
+    "-1 source nvidia-news"
+   ],
+   "status": "below",
+   "hash": "699d37"
+  },
+  "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc": {
+   "title": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
+   "link": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
+   "source": "nvidia-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-01T10:00:02.000Z",
+   "updated": null,
+   "summary": "As agents begin to act on a user’s behalf, open source technologies enable users to control what models they run, as well as where and how they run them — including on their local hardware — helping make technological advancements more accessible, affordable and secure. The latest local AI hardware ",
+   "first": "2026-12-01T12:09:08.681Z",
+   "score": 2,
+   "reasons": [
+    "-1 source nvidia-news",
+    "+1 niche (agents)",
+    "+2 user steps \"enable\""
+   ],
+   "status": "below",
+   "hash": "ef5982e9"
+  },
+  "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference": {
+   "title": "Cerebras and NVIDIA Collaborate to Accelerate Agentic Inference",
+   "link": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+   "source": "nvidia-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-01T10:00:00.000Z",
+   "updated": null,
+   "summary": "Cerebras and NVIDIA today announced a multiyear strategic collaboration to bring NVIDIA accelerated computing and Dynamo inference software together with Cerebras’ ultrafast Wafer Scale Engine to accelerate AI agents with disaggregated inference.",
+   "first": "2026-12-01T12:09:08.681Z",
+   "score": -4,
+   "reasons": [
+    "-1 source nvidia-news",
+    "+1 niche (agents)",
+    "-4 customer story"
+   ],
+   "status": "below",
+   "hash": "46c46050"
+  },
+  "https://nvidianews.nvidia.com/news/nvidia-accelerates-us-leadership-with-infrastructure-across-energy-robotics-healthcare-and-quantum-research": {
+   "title": "NVIDIA Accelerates US Leadership With Infrastructure Across Energy, Robotics, Healthcare and Quantum Research",
+   "link": "https://nvidianews.nvidia.com/news/nvidia-accelerates-us-leadership-with-infrastructure-across-energy-robotics-healthcare-and-quantum-research",
+   "source": "nvidia-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-01T10:00:00.000Z",
+   "updated": null,
+   "summary": "NVIDIA today announced its platforms and software are expanding U.S. productivity and research, driving advances in energy management, robotics, wireless sensing, fusion research, healthcare and quantum computing.",
+   "first": "2026-12-01T12:09:08.681Z",
+   "score": -4,
+   "reasons": [
+    "-1 source nvidia-news",
+    "-3 corporate/announcement \"Research\""
+   ],
+   "status": "below",
+   "hash": "8ad62a21"
+  },
+  "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries": {
+   "title": "NVIDIA Open Models Advance Frontier for Enterprises and Industries",
+   "link": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+   "source": "nvidia-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-01T10:00:00.000Z",
+   "updated": null,
+   "summary": "NVIDIA today announced new open models and tools to advance U.S. technology leadership across virtually every domain, including enterprise platforms, financial services, robotics, autonomous vehicles and healthcare.",
+   "first": "2026-12-01T12:09:08.681Z",
+   "score": 11,
+   "reasons": [
+    "-1 source nvidia-news",
+    "+1 trending: Techmeme top headline, CNBC"
+   ],
+   "status": "parked",
+   "hash": "c9e94b8b",
+   "trending": {
+    "key": "milestone:nvidia",
+    "titles": [
+     "Nvidia unveils Nemotron 4, its new open-weight frontier models, and a decision model; Nemotron 4 Super launches in early 2027, followed by Ultra and Lightning",
+     "Nvidia unveils Kyber Galaxy, a space-designed AI system that packs 72 Rubin GPUs and 36 Vera CPUs into a compact box, set to launch via SpaceX in 2027",
+     "NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX",
+     "Nvidia develops compact AI system for a planned SpaceX launch in 2027",
+     "Nvidia, in collaboration with SpaceX, has adapted its chips for space; the launch is scheduled for 2027",
+     "Nvidia, SpaceX Launch Computing Hardware for Data Centers in Space",
+     "NVIDIA Unveils Rubin AI System for Orbit With SpaceX",
+     "Nvidia unveils Kyber Galaxy, a 72-GPU AI system for SpaceX orbital data centers"
+    ],
+    "links": [
+     "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html",
+     "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html",
+     "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNnA4LXhyOGM0UEtramh4MDBwQXlVQjExT21lcHd0UmpVNjlDandMbjVwdG1QWEFNT0luVG9HNFdiXzNZSzRIWThtTzk0Y0lseUUxLVJYR0xwMVRtd0t1NVoyNUMtb3lNSHBqWEFHRGZfS1lhUUVabjNrYVNjSkRiaUw2WWlQTjJ1UFJpdm1zNFNTeElPd0FXY3hyZUtGUjdWdUtsSHhmOFlrWC05RzMyVXRNRVh4TlVJdFE?oc=5",
+     "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWHRBNDlGRkxHZlZzdDRNMVRDNWI0dHk5N2Q0Qm5mcUNpcGdfQ2lmUFpzd1VtUXdOZDdmVEFNS2E3VGxpX0VsNU8yTkUzWGx5cHlYNVdrX0dESzM2bkpQZHhvdlQycUJhUWJIc2tIWWJ5NF9xdlctaVFqRG9idHpqMHo5VjZvTjhPTTJ4NE5qeGhWNi0ydHJYMDczY3lIYkFTVWNmQmdn?oc=5",
+     "https://news.google.com/rss/articles/CBMioAFBVV95cUxNenRXYUxheG81M0VLVXNuVHNZNDdJZWxnMHZ4VHJPeGIwajJ4N3pWSVprcklvRHNwSXZDQ3V5UEpGX2dVeDRWVGM5QVpsdFVadkVuVks5NmpfTEVqNlVTVy1reFRWMTQzUG9EOW5RS0xteURnb2g3NmtMTWRkb3hyVU03VkRoZjFTeEV1Z2VhU2ZlVklPVWtPalJkbDg1T00z?oc=5",
+     "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcVZRUm5IMWtwLXhXOHdOMzJ3TXpsaWljNVlGdWtQQUZWMGFweEpJZ0FsbWRWNzhyY3pPcUkwelBvS21rOGVMMldRQ0J6T2U0ZExLVjk3M040R2Q0Z2FBWWNteXU4cEp3UzdVeDJUM2JjaTZ1WFQ2Ni1RZmFFNDc5ZVA0ZG4taDBGdkZMTHBLQkdNakFZMTg0S2VjRUpHemtpRHc?oc=5",
+     "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZ2Z4U1AwUWFJWDYyZ0NzTlZPZnpsT3BrNlZkYlRmZTZwMVZlNVFSWFlqWDhtYXZjYWxLS1lGOVBQcUdKb25qdktSTUthOTc5S2w0MHp6ZENWZF9Gd0UtUGVmeDRZc1JDd0Y5UlcyS1hHbVJMcm81NWdQTk1rY3dWMTYxNE1sNFh5ZHhwZzdZbWotN0JSMWtQNVpzYlVYUW9yUTRyV0g5S1V6Z1RmTkhzMmRfYXJOVlNwUy1vdFdCLTJMeHktNWFFeDAxOVg?oc=5",
+     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVFlnZ21WWjE5R2xDUE9HeW1lVnFGeDNhTTNsdVlSSkEtZFA4MnpqUXdCbktDZzJhSGl1OU1Ia2NLUWxTSXoxSlMzSURHZ3ZGTEhMLUdlWUFEMV8wUEV0YUxZZ1k1UVNLd2ZBaEhKSE5BcE9BdnBld29HbGpRaGdvMWRmODl2ajAxS3NXUm84SllHeXlHa2ZxazBQeEo3dXZGcUtlRW1tb2ZyRC14c1dfWFpxVHExaXRwSTc0?oc=5"
+    ],
+    "outlets": [
+     "CNBC"
+    ],
+    "techmeme": true
+   },
+   "trendDay": "2026-12-01",
+   "parkedAt": "2026-12-01T12:09:08.681Z"
+  },
+  "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex": {
+   "title": "NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX",
+   "link": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+   "source": "nvidia-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-01T10:00:00.000Z",
+   "updated": null,
+   "summary": "NVIDIA today announced NVIDIA Space Computing, a full-stack accelerated computing platform featuring NVIDIA Kyber Galaxy AI infrastructure for orbital data centers.",
+   "first": "2026-12-01T12:09:08.681Z",
+   "score": 0,
+   "reasons": [
+    "-1 source nvidia-news",
+    "+1 niche (galaxy)",
+    "+2 launch \"Launches\"",
+    "+1 launch in the headline",
+    "+1 also on gnews-milestones",
+    "-4 customer story"
+   ],
+   "status": "below",
+   "hash": "5aec0add"
+  },
+  "https://nvidianews.nvidia.com/news/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers": {
+   "title": "NVIDIA and Partners Expand US Manufacturing, Create Jobs and Invest in American Workers",
+   "link": "https://nvidianews.nvidia.com/news/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers",
+   "source": "nvidia-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-01T10:00:00.000Z",
+   "updated": null,
+   "summary": "NVIDIA today announced it is working with supply chain partners to expand U.S. production of computing systems and components, creating new manufacturing jobs.",
+   "first": "2026-12-01T12:09:08.681Z",
+   "score": -1,
+   "reasons": [
+    "-1 source nvidia-news"
+   ],
+   "status": "below",
+   "hash": "e33490d5"
+  },
+  "https://nvidianews.nvidia.com/news/nvidia-and-us-technology-leaders-make-agents-faster-and-safer": {
+   "title": "NVIDIA and US Technology Leaders Make Agents Faster and Safer",
+   "link": "https://nvidianews.nvidia.com/news/nvidia-and-us-technology-leaders-make-agents-faster-and-safer",
+   "source": "nvidia-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-01T10:00:00.000Z",
+   "updated": null,
+   "summary": "NVIDIA today announced NVIDIA infrastructure and software that accelerate the tools agents use to get work done and give organizations greater control and stronger governance over how AI agents operate.",
+   "first": "2026-12-01T12:09:08.681Z",
+   "score": 0,
+   "reasons": [
+    "-1 source nvidia-news",
+    "+1 niche (agents)"
+   ],
+   "status": "below",
+   "hash": "b18b535c"
+  },
+  "https://dell.com/en-us/blog/dell-ai-data-platform-accelerates-enterprise-ai": {
+   "title": "Dell AI Data Platform Accelerates Enterprise AI",
+   "link": "https://www.dell.com/en-us/blog/dell-ai-data-platform-accelerates-enterprise-ai",
+   "source": "dell-blog",
+   "topic": "laptops-hardware",
+   "category": "launch",
+   "date": "2026-12-01T10:00:00.000Z",
+   "updated": null,
+   "summary": "Learn what’s new in Dell AI Data Platform, including GPU-accelerated Spark and Trino, automated CPU/GPU routing, and storage-layer agent governance.",
+   "first": "2026-12-01T12:09:08.681Z",
+   "score": 0,
+   "reasons": [
+    "-1 source dell-blog",
+    "+1 niche (agent)"
+   ],
+   "status": "below",
+   "hash": "ae06c6a2"
+  },
+  "https://mc.merill.net/message/MC1574674": {
+   "title": "MC1574674: Notice - Availability of Microsoft (no Teams) Suites in the EEA",
+   "link": "https://mc.merill.net/message/MC1574674",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-01T02:39:27.000Z",
+   "updated": null,
+   "summary": "Customers in the EEA can purchase Microsoft suites without Teams at a lower price, with applicable discounts, through commercial licensing. Multi-year agreement customers may switch at their next annual order. These “no Teams” Suites can be used with competing collaboration solutions.",
+   "first": "2026-12-01T12:09:08.681Z",
+   "score": -1,
+   "reasons": [
+    "-2 source mc-merill",
+    "+1 plans/price/availability \"price\""
+   ],
+   "status": "below",
+   "hash": "80c35cb7"
+  },
+  "https://mc.merill.net/message/MC1574673": {
+   "title": "MC1574673: Microsoft Viva Engage: New conversation analytics engagement insights",
+   "link": "https://mc.merill.net/message/MC1574673",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-01T01:12:02.000Z",
+   "updated": null,
+   "summary": "Microsoft Viva Engage will introduce enhanced conversation analytics by December 2026, including click-through rate, open rate, dwell time, and video performance insights. These metrics help communicators understand employee engagement with posts and videos. The rollout is automatic, requiring no ad",
+   "first": "2026-12-01T12:09:08.681Z",
+   "score": -1,
+   "reasons": [
+    "-2 source mc-merill",
+    "+1 plans/price/availability \"rollout\""
+   ],
+   "status": "below",
+   "hash": "43e2a78f"
+  },
+  "https://mc.merill.net/message/MC1574670": {
+   "title": "MC1574670: Microsoft Viva Glint: Enhanced multi-attribute report exports",
+   "link": "https://mc.merill.net/message/MC1574670",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-01T01:10:37.000Z",
+   "updated": null,
+   "summary": "Microsoft Viva Glint is enhancing multi-attribute report exports by expanding access to non-admin roles, increasing export capacity to about one million rows, and allowing more control over survey questions and attributes. Rollout begins mid-January 2027. Admins must enable access for non-admin user",
+   "first": "2026-12-01T12:09:08.681Z",
+   "score": 1,
+   "reasons": [
+    "-2 source mc-merill",
+    "+2 user steps \"enable\"",
+    "+1 plans/price/availability \"Rollout\""
+   ],
+   "status": "below",
+   "hash": "5b06e4f4"
+  },
+  "https://mc.merill.net/message/MC1574669": {
+   "title": "MC1574669: New tab for Copilot desktop app's built-in browser",
+   "link": "https://mc.merill.net/message/MC1574669",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-01T01:10:10.000Z",
+   "updated": null,
+   "summary": "The Copilot desktop app's built-in browser now has a New Tab feature for direct website or search navigation, enhancing browsing speed and flexibility. It will roll out globally from mid-December 2026 to early January 2027. No action is required, but organizations should confirm browser settings and",
+   "first": "2026-12-01T12:09:08.681Z",
+   "score": 2,
+   "reasons": [
+    "-2 source mc-merill",
+    "+2 niche (copilot)",
+    "+2 launch \"roll out\""
+   ],
+   "status": "below",
+   "hash": "286b6d40"
+  },
+  "https://mc.merill.net/message/MC1574667": {
+   "title": "MC1574667: Microsoft Word for iPhone and iPad: App update required to access the latest supported Copilot capabilities",
+   "link": "https://mc.merill.net/message/MC1574667",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-01T01:09:48.000Z",
+   "updated": null,
+   "summary": "Microsoft Word for iPhone and iPad requires an update to access the latest Copilot features via the Dynamic Action Button (DAB), replacing legacy experiences by September 2026. Users must update to version 2.114.26100837+ (Public Cloud) or 2.115.1023.1+ (Sovereign Cloud) to maintain access, includin",
+   "first": "2026-12-01T12:09:08.681Z",
+   "score": 2,
+   "reasons": [
+    "-2 source mc-merill",
+    "+4 niche (copilot, iphone, microsoft word)"
+   ],
+   "status": "below",
+   "hash": "b924f009"
+  },
+  "https://mc.merill.net/message/MC1574664": {
+   "title": "MC1574664: eSignature for Microsoft 365 - Recipient groups",
+   "link": "https://mc.merill.net/message/MC1574664",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-01T01:07:33.000Z",
+   "updated": null,
+   "summary": "Microsoft 365 eSignature introduces recipient groups for signing requests initiated only from the Word desktop app, allowing up to 10 people per recipient slot with the first signer fulfilling the requirement. Public Preview starts November 16, 2026, and General Availability in December 2026. No adm",
+   "first": "2026-12-01T12:09:08.681Z",
+   "score": 2,
+   "reasons": [
+    "-2 source mc-merill",
+    "+2 niche (microsoft 365)",
+    "+2 launch \"introduces\""
+   ],
+   "status": "below",
+   "hash": "13f7e3bb"
+  },
+  "https://mc.merill.net/message/MC1574663": {
+   "title": "MC1574663: Facilitator followup mode",
+   "link": "https://mc.merill.net/message/MC1574663",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-01T01:07:07.000Z",
+   "updated": null,
+   "summary": "Facilitator followup mode lets users chat naturally in Teams meeting chats without repeatedly tagging it. It uses recent context to identify follow-ups and remains silent if uncertain. Rolling out worldwide from mid-December 2026 to late January 2027 for Copilot-licensed users. No action required.",
+   "first": "2026-12-01T12:09:08.681Z",
+   "score": 4,
+   "reasons": [
+    "-2 source mc-merill",
+    "+4 niche (copilot, teams meeting)",
+    "+2 launch \"Rolling out\""
+   ],
+   "status": "below",
+   "hash": "29efeead"
+  },
+  "https://mc.merill.net/message/MC1574661": {
+   "title": "MC1574661: Microsoft Viva Engage: Calendar invitations for events and community settings",
+   "link": "https://mc.merill.net/message/MC1574661",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-01T01:06:38.000Z",
+   "updated": null,
+   "summary": "Microsoft Viva Engage will add calendar invitations for events, allowing organizers to send and update Outlook invites. Community admins can manage invitation settings via My Account or Engage community settings. Rollout begins early December 2026. No immediate action is required, but admins should ",
+   "first": "2026-12-01T12:09:08.681Z",
+   "score": 0,
+   "reasons": [
+    "-2 source mc-merill",
+    "+2 niche (outlook)",
+    "+2 user steps \"admins can\"",
+    "+1 plans/price/availability \"Rollout\"",
+    "-3 corporate/announcement \"events\""
+   ],
+   "status": "below",
+   "hash": "79a8a159"
+  },
+  "https://mc.merill.net/message/MC1574658": {
+   "title": "MC1574658: Reactions support for 100,000 person Events",
+   "link": "https://mc.merill.net/message/MC1574658",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-01T01:05:17.000Z",
+   "updated": null,
+   "summary": "Users in Microsoft 365 events with up to 100,000 participants can now send and see reactions. This feature will roll out worldwide from mid to late January 2026. No action is required, but updating internal documentation is recommended. No compliance issues identified.",
+   "first": "2026-12-01T12:09:08.681Z",
+   "score": -1,
+   "reasons": [
+    "-2 source mc-merill",
+    "+2 niche (microsoft 365)",
+    "+2 launch \"roll out\"",
+    "-3 corporate/announcement \"Events\""
+   ],
+   "status": "below",
+   "hash": "c7da0510"
+  },
+  "https://mc.merill.net/message/MC1574657": {
+   "title": "MC1574657: Microsoft Entra: Strengthening Seamless SSO security with Kerberos channel binding",
+   "link": "https://mc.merill.net/message/MC1574657",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-01T01:04:43.000Z",
+   "updated": null,
+   "summary": "Microsoft Entra Seamless SSO will enhance security by enforcing Kerberos channel-binding validation starting late November 2026. Organizations must evaluate compatibility, especially if using TLS inspection, before enabling enforcement. Report-only mode helps identify issues, and Conditional Access ",
+   "first": "2026-12-01T12:09:08.681Z",
+   "score": -1,
+   "reasons": [
+    "-2 source mc-merill",
+    "+1 niche (entra)"
+   ],
+   "status": "below",
+   "hash": "4bdf9856"
+  },
+  "https://mc.merill.net/message/MC1574656": {
+   "title": "MC1574656: Sign in Improvements for Entra accounts using Authenticator App",
+   "link": "https://mc.merill.net/message/MC1574656",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-01T01:04:08.000Z",
+   "updated": null,
+   "summary": "Starting December 2026, iOS sign-in for Entra accounts using Microsoft Authenticator will show a new \"Do you have your old phone?\" prompt to guide users restoring account names. Users should keep their old phone during setup; help-desk updates are recommended. No compliance issues noted.",
+   "first": "2026-12-01T12:09:08.681Z",
+   "score": 1,
+   "reasons": [
+    "-2 source mc-merill",
+    "+1 niche (entra)",
+    "+2 user steps \"setup\""
+   ],
+   "status": "below",
+   "hash": "8af3e82a"
+  },
+  "https://mc.merill.net/message/MC1574655": {
+   "title": "MC1574655: Microsoft Purview | Data Lifecycle Management - Support version trimming for retained data in OneDrive and SharePoint",
+   "link": "https://mc.merill.net/message/MC1574655",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-01T01:02:47.000Z",
+   "updated": null,
+   "summary": "Microsoft Purview now supports trimming retained file versions in OneDrive and SharePoint to reduce storage bloat without breaking compliance. Admins with proper RBAC can enable this policy from December 2026 (preview) and January 2027 (general availability) to save costs while maintaining legal hol",
+   "first": "2026-12-01T12:09:08.681Z",
+   "score": 3,
+   "reasons": [
+    "-2 source mc-merill",
+    "+1 niche (onedrive)",
+    "+2 launch \"now supports\"",
+    "+2 user steps \"enable\""
+   ],
+   "status": "below",
+   "hash": "682cdd31"
+  },
+  "https://mc.merill.net/message/MC999442": {
+   "title": "MC999442: Microsoft Purview | Data Lifecycle Management: Retention based on “last accessed” for OneDrive and SharePoint files",
+   "link": "https://mc.merill.net/message/MC999442",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-01T00:40:12.000Z",
+   "updated": null,
+   "summary": "Microsoft Purview will enable retention policies in OneDrive and SharePoint based on the \"last accessed\" date for Office files, starting preview in late January 2027 and general availability in early March 2027. This helps delete obsolete data and improve Microsoft 365 Copilot responses, with no adm",
+   "first": "2026-12-01T12:09:08.681Z",
+   "score": 7,
+   "reasons": [
+    "-2 source mc-merill",
+    "+4 niche (copilot, microsoft 365, onedrive)",
+    "+2 launch \"general availability\"",
+    "+2 user steps \"enable\"",
+    "+1 plans/price/availability \"rollout\""
+   ],
+   "status": "below",
+   "hash": "aeaef155"
+  },
+  "https://mc.merill.net/message/MC1486289": {
+   "title": "MC1486289: Microsoft Purview |Unified Classification Management Experience",
+   "link": "https://mc.merill.net/message/MC1486289",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-11-30T23:21:32.000Z",
+   "updated": null,
+   "summary": "Microsoft Purview will launch a unified Classification Management experience, consolidating classifier management for admins. Public preview starts October 2026; general availability begins March 2027. Admins can manage sensitive info types, Exact Data Match, trainable classifiers, and document fing",
+   "first": "2026-12-01T12:09:08.681Z",
+   "score": 3,
+   "reasons": [
+    "-2 source mc-merill",
+    "+1 niche (entra)",
+    "+2 launch \"launch\"",
+    "+2 user steps \"Admins can\""
+   ],
+   "status": "below",
+   "hash": "9a04cd2d"
+  },
+  "https://mc.merill.net/message/MC1222978": {
+   "title": "MC1222978: Microsoft 365 Copilot: User-day export for Copilot dashboard metrics in public preview",
+   "link": "https://mc.merill.net/message/MC1222978",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-11-30T23:16:54.000Z",
+   "updated": null,
+   "summary": "Microsoft 365 Copilot dashboard now offers a public preview of a user-day export option for de-identified, daily aggregated usage metrics covering 28 days. Available mid-May 2026, it requires 50+ licenses and company-level access, supporting detailed short-term adoption analysis without new access c",
+   "first": "2026-12-01T12:09:08.681Z",
+   "score": 2,
+   "reasons": [
+    "-2 source mc-merill",
+    "+4 niche (copilot, microsoft 365)"
+   ],
+   "status": "below",
+   "hash": "27f28fc5"
   }
  },
  "devices": {},
@@ -8346,7 +9058,8 @@
   "2026-12-01": [
    "Amazon's Eero debuts Eero Enterprise, a cloud-managed Wi-Fi and networking syste",
    "Nvidia announces an AI infrastructure buildout in Israel, working with Crusoe, H",
-   "Sources: OpenAI has been struggling to close a $20B round at a $1.25T valuation,"
+   "Sources: OpenAI has been struggling to close a $20B round at a $1.25T valuation,",
+   "Nvidia unveils Nemotron 4, its new open-weight frontier models, and a decision m"
   ]
  },
  "trends": {
@@ -8531,6 +9244,44 @@
    "date": "2026-12-01T07:01:23.000Z",
    "score": 11,
    "ref": "https://ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26"
+  },
+  "milestone:nvidia|a6caa193": {
+   "first": "2026-12-01T00:36:08.000Z",
+   "decision": "parked",
+   "key": "milestone:nvidia",
+   "title": "Nvidia unveils Nemotron 4, its new open-weight frontier models, and a decision model; Nemotron 4 Super launches in early 2027, followed by Ultra and Lightning",
+   "titles": [
+    "Nvidia unveils Nemotron 4, its new open-weight frontier models, and a decision model; Nemotron 4 Super launches in early 2027, followed by Ultra and Lightning",
+    "Nvidia unveils Kyber Galaxy, a space-designed AI system that packs 72 Rubin GPUs and 36 Vera CPUs into a compact box, set to launch via SpaceX in 2027",
+    "NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX",
+    "Nvidia develops compact AI system for a planned SpaceX launch in 2027",
+    "Nvidia, in collaboration with SpaceX, has adapted its chips for space; the launch is scheduled for 2027",
+    "Nvidia, SpaceX Launch Computing Hardware for Data Centers in Space",
+    "NVIDIA Unveils Rubin AI System for Orbit With SpaceX",
+    "Nvidia unveils Kyber Galaxy, a 72-GPU AI system for SpaceX orbital data centers"
+   ],
+   "links": [
+    "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html",
+    "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNnA4LXhyOGM0UEtramh4MDBwQXlVQjExT21lcHd0UmpVNjlDandMbjVwdG1QWEFNT0luVG9HNFdiXzNZSzRIWThtTzk0Y0lseUUxLVJYR0xwMVRtd0t1NVoyNUMtb3lNSHBqWEFHRGZfS1lhUUVabjNrYVNjSkRiaUw2WWlQTjJ1UFJpdm1zNFNTeElPd0FXY3hyZUtGUjdWdUtsSHhmOFlrWC05RzMyVXRNRVh4TlVJdFE?oc=5",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWHRBNDlGRkxHZlZzdDRNMVRDNWI0dHk5N2Q0Qm5mcUNpcGdfQ2lmUFpzd1VtUXdOZDdmVEFNS2E3VGxpX0VsNU8yTkUzWGx5cHlYNVdrX0dESzM2bkpQZHhvdlQycUJhUWJIc2tIWWJ5NF9xdlctaVFqRG9idHpqMHo5VjZvTjhPTTJ4NE5qeGhWNi0ydHJYMDczY3lIYkFTVWNmQmdn?oc=5",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxNenRXYUxheG81M0VLVXNuVHNZNDdJZWxnMHZ4VHJPeGIwajJ4N3pWSVprcklvRHNwSXZDQ3V5UEpGX2dVeDRWVGM5QVpsdFVadkVuVks5NmpfTEVqNlVTVy1reFRWMTQzUG9EOW5RS0xteURnb2g3NmtMTWRkb3hyVU03VkRoZjFTeEV1Z2VhU2ZlVklPVWtPalJkbDg1T00z?oc=5",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcVZRUm5IMWtwLXhXOHdOMzJ3TXpsaWljNVlGdWtQQUZWMGFweEpJZ0FsbWRWNzhyY3pPcUkwelBvS21rOGVMMldRQ0J6T2U0ZExLVjk3M040R2Q0Z2FBWWNteXU4cEp3UzdVeDJUM2JjaTZ1WFQ2Ni1RZmFFNDc5ZVA0ZG4taDBGdkZMTHBLQkdNakFZMTg0S2VjRUpHemtpRHc?oc=5",
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZ2Z4U1AwUWFJWDYyZ0NzTlZPZnpsT3BrNlZkYlRmZTZwMVZlNVFSWFlqWDhtYXZjYWxLS1lGOVBQcUdKb25qdktSTUthOTc5S2w0MHp6ZENWZF9Gd0UtUGVmeDRZc1JDd0Y5UlcyS1hHbVJMcm81NWdQTk1rY3dWMTYxNE1sNFh5ZHhwZzdZbWotN0JSMWtQNVpzYlVYUW9yUTRyV0g5S1V6Z1RmTkhzMmRfYXJOVlNwUy1vdFdCLTJMeHktNWFFeDAxOVg?oc=5",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVFlnZ21WWjE5R2xDUE9HeW1lVnFGeDNhTTNsdVlSSkEtZFA4MnpqUXdCbktDZzJhSGl1OU1Ia2NLUWxTSXoxSlMzSURHZ3ZGTEhMLUdlWUFEMV8wUEV0YUxZZ1k1UVNLd2ZBaEhKSE5BcE9BdnBld29HbGpRaGdvMWRmODl2ajAxS3NXUm84SllHeXlHa2ZxazBQeEo3dXZGcUtlRW1tb2ZyRC14c1dfWFpxVHExaXRwSTc0?oc=5"
+   ],
+   "link": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html",
+   "outlets": [
+    "CNBC"
+   ],
+   "techmeme": true,
+   "category": "launch",
+   "topic": "ai-automation",
+   "parkOnly": false,
+   "last": "2026-12-01T11:01:20.000Z",
+   "date": "2026-12-01T11:01:20.000Z",
+   "score": 11,
+   "ref": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
   }
  },
  "missedCheck": {
