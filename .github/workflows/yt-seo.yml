@@ -62,11 +62,11 @@ jobs:
             const manual = process.env.EVENT === "workflow_dispatch";
             const force = manual && process.env.FORCE === "true";
             const dry = manual && process.env.DRY !== "false";
-            const ranToday = Boolean(s.lastRun?.at) && la(new Date(s.lastRun.at)) === la(new Date());
+            const ranToday = Boolean(s.lastRun?.auto) && la(new Date(s.lastRun.at)) === la(new Date());
             let why = "";
             if (!force && !dry && !q.enabled) why = "queue disabled (yt/seo/queue.json enabled: false)";
             else if (!force && !manual && (left < 15 || left > 300)) why = `outside the window before the quota reset (${left} min to midnight Pacific)`;
-            else if (!force && !dry && ranToday) why = "already ran this quota day";
+            else if (!force && !manual && ranToday) why = "already ran automatically this quota day";
             const budget = Number(process.env.BUDGET || q.budget || 1000);
             fs.appendFileSync(process.env.GITHUB_OUTPUT, `run=${why ? "false" : "true"}\ndry=${dry}\nbudget=${budget}\n`);
             console.log(why ? `Skip: ${why}` : `Run: dry=${dry} budget=${budget} (${left} min to the quota reset)`);

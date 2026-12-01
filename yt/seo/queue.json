@@ -1,6 +1,6 @@
 {
  "about": "Daily YouTube SEO fix (yt-seo.yml -> scripts/social/yt-seo.mjs run in sk9836413/EPIVIFE). Videos are handled in this order (most YouTube search views first, audit 2026-12-01); videos not listed (new uploads) come after, by 28-day views. Optional per video: title (hand-written, checked: <= 70 characters, search phrase first), answer/about (description lines 1-2), tags, chapters [{t, title}], captions (exact caption file, relative to this folder). Progress: state.json; every change with old and new text: changes.jsonl.",
- "enabled": false,
+ "enabled": true,
  "budget": 1000,
  "items": [
   {
@@ -134,7 +134,8 @@
   },
   {
    "id": "IMR0FPagEBA",
-   "note": "Short hi | search 22 / views 22 (28 d) | FREE Email Signature Generator, logo ke saath Outlook me paste | ₹0 (EpiFive)"
+   "note": "Short hi | search 22 / views 22 (28 d) | FREE Email Signature Generator, logo ke saath Outlook me paste | ₹0 (EpiFive)",
+   "title": "FREE Email Signature Generator: logo ke saath Outlook me paste"
   },
   {
    "id": "m4TCq25QnLw",
