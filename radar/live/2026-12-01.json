@@ -2,7 +2,7 @@
  "date": "2026-12-01",
  "title": "Tech news today, 1 December 2026",
  "published": "2026-11-30T23:37:50.937Z",
- "updated": "2026-12-01T14:16:38.004Z",
+ "updated": "2026-12-01T16:03:16.142Z",
  "items": [
   {
    "id": "e16fa188",
@@ -1394,7 +1394,274 @@
    "ai": null,
    "score": 4,
    "story": null
+  },
+  {
+   "id": "340375cf",
+   "key": "https://news.samsung.com/in/power-through-your-day-with-the-new-galaxy-book6-built-with-the-performance-everyday-life-demands",
+   "time": "2026-12-01T16:03:16.142Z",
+   "seen": "2026-12-01T16:03:16.142Z",
+   "kind": "device",
+   "tier": 2,
+   "headline": "Power Through Your Day with the New Galaxy Book6, Built with the Performance Everyday Life Demands",
+   "summary": "Samsung India announced its new 14-inch Galaxy Book6 that expands the Galaxy Book6 lineup with a more accessible model for everyday computing. It comes with up to 25 hours of battery life that keeps you moving, and the thin and light design makes it easy to take anywhere. You enjoy a glare-free display and smarter […]",
+   "lines": [
+    "Samsung India announced the 14-inch Galaxy Book6, a more accessible model that expands the Galaxy Book6 lineup for everyday computing.",
+    "The laptop offers up to 25 hours of battery life, a thin and light design, and a glare-free display.",
+    "Business users who need an everyday laptop can compare its battery life, size, and display against their current devices."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Samsung Newsroom India",
+    "url": "https://news.samsung.com/in/power-through-your-day-with-the-new-galaxy-book6-built-with-the-performance-everyday-life-demands"
+   },
+   "sourceId": "samsung-india",
+   "sourceMax": 5,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": {
+    "model": "Samsung Galaxy Book6",
+    "brand": "Samsung",
+    "category": "laptop",
+    "key": "samsung galaxy book6"
+   },
+   "ai": null,
+   "score": 9,
+   "story": "device:samsung galaxy book6"
+  },
+  {
+   "id": "84d0fe4d",
+   "key": "https://salesforce.com/news/stories/27-years-1-1-1-model",
+   "time": "2026-12-01T15:23:33.000Z",
+   "seen": "2026-12-01T16:03:16.142Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Salesforce Employees Give Back to Communities Around the World This GivingTuesday",
+   "summary": "Giving back has been part of Salesforce’s DNA since its founding, thanks to its visionary 1-1-1 model, which commits 1% of the company’s equity, 1% of its product, and 1% of employee time back to communities. Twenty-seven years in, that commitment has grown into nearly $1 billion in grants, 65,700 nonprofits empowered with Salesforce technology […]",
+   "lines": [
+    "Salesforce said its 1-1-1 model commits 1% of company equity, 1% of its product, and 1% of employee time to communities.",
+    "Twenty-seven years in, the commitment has grown into nearly $1 billion in grants and 65,700 nonprofits empowered with Salesforce technology.",
+    "The update shows how the program has grown, which may matter to teams tracking corporate giving and social responsibility programs."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Salesforce Newsroom",
+    "url": "https://www.salesforce.com/news/stories/27-years-1-1-1-model/"
+   },
+   "sourceId": "salesforce-news",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "caa18385",
+   "key": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-integrates-openai-daybreak",
+   "time": "2026-12-01T08:00:00.000Z",
+   "seen": "2026-12-01T16:03:16.142Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "AWS Continuum for code vulnerabilities now integrates with OpenAI Daybreak",
+   "summary": "Today, AWS announces that AWS Continuum for code vulnerabilities integrates with OpenAI Daybreak. Continuum validates and prioritizes Daybreak findings against your AWS environment, so developers can fix the vulnerabilities that matter without leaving Codex. A vulnerability can be unreachable in one deployment while it can expose customer data in another, depending on network exposure and access permissions. Without environment context, developers can't tell which findings need a fix now and which can wait. Continuum delivers security where code is written, inside Codex. Developers with AWS Continuum access can bring a finding and the evidence behind it into Codex through Daybreak. Continuum",
+   "lines": [
+    "AWS announced that AWS Continuum for code vulnerabilities now integrates with OpenAI Daybreak.",
+    "Continuum validates and prioritizes Daybreak findings against a customer's AWS environment so developers can work on them inside Codex.",
+    "Developers with AWS Continuum access can bring a finding and its supporting evidence into Codex through Daybreak.",
+    "The integration helps developers tell which vulnerabilities need a fix now, based on network exposure and access permissions."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "AWS What's New",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-integrates-openai-daybreak/"
+   },
+   "sourceId": "aws-whats-new",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "4d10442f",
+   "key": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c9gn-instances-preview",
+   "time": "2026-12-01T08:00:00.000Z",
+   "seen": "2026-12-01T16:03:16.142Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Amazon EC2 C9gn instances powered by AWS Graviton5 now in preview",
+   "summary": "​​Starting today, new network-optimized Amazon Elastic Compute Cloud (Amazon EC2) C9gn instances, powered by AWS Graviton5 processors, are available in preview. AWS Graviton5 processors are custom designed by AWS to provide the best price performance for workloads in Amazon EC2. C9gn instances are the first EC2 compute instances to feature AWS Nitro v7 Cards, the next generation of AWS networking technology. They offer up to 600 Gbps of network bandwidth, the highest among network-optimized EC2 instances, along with up to 50% higher packet performance, and up to 25% better compute performance than AWS Graviton4-based C8gn instances.​ ​​​C9gn instances are built on the AWS Nitro System, a col",
+   "lines": [
+    "AWS made new network-optimized Amazon EC2 C9gn instances, powered by AWS Graviton5 processors, available in preview.",
+    "C9gn instances are the first EC2 compute instances to feature AWS Nitro v7 Cards and offer up to 600 Gbps of network bandwidth.",
+    "AWS states the instances provide up to 50% higher packet performance and up to 25% better compute performance than C8gn instances.",
+    "The instances may suit network-heavy workloads that need high bandwidth and packet throughput."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "AWS What's New",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c9gn-instances-preview/"
+   },
+   "sourceId": "aws-whats-new",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "d19d68a3",
+   "key": "https://about.fb.com/news/2026/12/new-ways-to-find-start-and-join-communities-on-threads",
+   "time": "2026-12-01T15:00:37.000Z",
+   "seen": "2026-12-01T16:03:16.142Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "New Ways to Find, Start, and Join Communities on Threads",
+   "summary": "We’re launching new ways to find, start, and join communities on Threads, making it easier to find your people. The post New Ways to Find, Start, and Join Communities on Threads appeared first on Meta Newsroom .",
+   "lines": [
+    "Meta launched new ways to find, start, and join communities on Threads.",
+    "The changes are intended to make it easier for users to find people with shared interests."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Meta Newsroom",
+    "url": "https://about.fb.com/news/2026/12/new-ways-to-find-start-and-join-communities-on-threads/"
+   },
+   "sourceId": "meta-newsroom",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "1bbfadcd",
+   "key": "https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-service-affiliated-mode",
+   "time": "2026-12-01T15:00:00.000Z",
+   "seen": "2026-12-01T16:03:16.142Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Service-affiliated operating mode is now generally available for AWS Private CA",
+   "summary": "AWS Private Certificate Authority (AWS Private CA) announces the general availability of a service-affiliated operating mode for certificate authorities (CAs). A service-affiliated CA is a private CA in your account that only a single AWS service can request certificates from, and only for the resources that the CA is associated with. At launch, you can use a service-affiliated CA with AWS IAM for agents, now in preview, to issue short-lived X.509 credentials to your workloads from a CA that you own. Previously, to let an AWS service issue certificates from a CA you own, you granted the service broad permission to issue from that CA, often limited only by certificate template, and it was up",
+   "lines": [
+    "AWS Private Certificate Authority announced general availability of a service-affiliated operating mode for certificate authorities.",
+    "A service-affiliated CA can be requested for certificates by only one AWS service, and only for the resources the CA is associated with.",
+    "Previously, granting a service certificate issuance often meant broad permission limited only by certificate template.",
+    "Security teams can narrow certificate issuance to a single service, reducing the scope of permissions they grant."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "AWS What's New",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-service-affiliated-mode/"
+   },
+   "sourceId": "aws-whats-new",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "a346020d",
+   "key": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-agents-gated-preview",
+   "time": "2026-12-01T08:19:00.000Z",
+   "seen": "2026-12-01T16:03:16.142Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Introducing AWS Continuum for agents (Gated Preview)",
+   "summary": "Today, AWS announces the gated preview of Continuum for agents, a capability of AWS Continuum that finds the AI agents running across AWS, Microsoft Azure, and Google Cloud, including the shadow agents no one registered, and flags access that goes beyond each agent's intended job. As developers build and deploy AI agents quickly, some run inside containers or serverless functions, where they look like any other application. Security teams need visibility into which agents are running in their environment and what each one can access. Continuum for agents gives security teams an up-to-date inventory of the agents their company runs, with no tagging, registration, or code changes required from",
+   "lines": [
+    "AWS announced the gated preview of Continuum for agents, a capability that finds AI agents running across AWS, Microsoft Azure, and Google Cloud.",
+    "The tool includes unregistered shadow agents and flags access that goes beyond each agent's intended job.",
+    "It provides an up-to-date inventory of agents with no tagging, registration, or code changes required.",
+    "Security teams can use the inventory to see which agents run in their environment and what each one can access."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "AWS What's New",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-agents-gated-preview/"
+   },
+   "sourceId": "aws-whats-new",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "47ddeca4",
+   "key": "https://aws.amazon.com/about-aws/whats-new/2026/12/high-frequency-graviton5-ec2-x9gdz",
+   "time": "2026-12-01T08:08:00.000Z",
+   "seen": "2026-12-01T16:03:16.142Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Introducing High-Frequency Graviton5-based Amazon EC2 X9gdz instances",
+   "summary": "AWS is announcing the preview of Amazon EC2 X9gdz instances, the fastest instances in AWS for electronic design automation (EDA) workloads and the highest-frequency Graviton-based instances available. X9gdz instances are powered by a high-frequency variant of AWS Graviton5 processors and are purpose-built for workloads that demand high per-core performance, including EDA, relational databases, real-time analytics, and simulation modeling. X9gdz instances offer a 1:16 vCPU to memory ratio with up to 96 vCPUs, 1.5TiB of memory, and 11.4TB of local NVMe SSD storage. This lets customers keep large datasets in memory for faster query response and higher transaction throughput and benefits workloa",
+   "lines": [
+    "AWS announced the preview of Amazon EC2 X9gdz instances, which AWS describes as the fastest instances in AWS for electronic design automation (EDA) workloads.",
+    "X9gdz instances use a high-frequency variant of AWS Graviton5 processors and offer up to 96 vCPUs, 1.5TiB of memory, and 11.4TB of local NVMe SSD storage.",
+    "The instances use a 1:16 vCPU to memory ratio and target EDA, relational databases, real-time analytics, and simulation modeling.",
+    "Teams running large in-memory datasets or high per-core workloads may evaluate these instances for faster query response."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "AWS What's New",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/high-frequency-graviton5-ec2-x9gdz/"
+   },
+   "sourceId": "aws-whats-new",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "c9a78174",
+   "key": "https://bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected",
+   "time": "2026-12-01T14:18:36.000Z",
+   "seen": "2026-12-01T16:03:16.142Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Japan's largest power company JERA hacked, operations unaffected",
+   "summary": "JERA, Japan's largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data. [...]",
+   "lines": [
+    "Reported by BleepingComputer: JERA, Japan's largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data.",
+    "Reported by BleepingComputer: the headline states that JERA's operations were unaffected.",
+    "The incident highlights data theft risks for energy sector organizations, so IT teams may review their own breach response plans."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "48 technology updates from official sources, updated hourly: Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution; Claude Opus 4.8 (fast) deprecated on November 30, 2026; L3Harris blames router incompatibility in US ground stop."
+ "description": "57 technology updates from official sources, updated hourly: Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution; Claude Opus 4.8 (fast) deprecated on November 30, 2026; L3Harris blames router incompatibility in US ground stop."
 }
