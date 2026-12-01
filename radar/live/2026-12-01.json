@@ -2,7 +2,7 @@
  "date": "2026-12-01",
  "title": "Tech news today, 1 December 2026",
  "published": "2026-11-30T23:37:50.937Z",
- "updated": "2026-11-30T23:37:50.937Z",
+ "updated": "2026-12-01T03:43:47.184Z",
  "items": [
   {
    "id": "e16fa188",
@@ -27,7 +27,7 @@
    "sourceMax": 6,
    "reported": false,
    "also": [],
-   "post": null,
+   "post": "copilot-claude-opus-4-8-fast-deprecated-switch-model",
    "device": null,
    "ai": {
     "model": "Claude Opus 4.8",
@@ -673,7 +673,94 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "668b6375",
+   "key": "https://microsoft.com/microsoft-365/roadmap?id=580485",
+   "time": "2026-11-30T23:56:15.000Z",
+   "seen": "2026-12-01T03:43:47.184Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Dynamics 365 Customer Insights - Data: Monitor capacity and quota usage",
+   "summary": "A new Quota page in Dynamics 365 Customer Insights - Data provides administrators with a centralized view of their organization's unified persons entitlement and current usage. The quota page shows the total usage across all the Customer Insights - Data instances in your tentant, making it easier than ever to monitor and understand if your licensed entitlement is aligned with your organizations needs. GA date: November CY2026",
+   "lines": [
+    "Microsoft added a Quota page in Dynamics 365 Customer Insights - Data that gives administrators a centralized view of their organization's unified persons entitlement and current usage.",
+    "The page shows total usage across all Customer Insights - Data instances in the tenant. General availability is listed for November CY2026.",
+    "Administrators can check whether their licensed entitlement matches organizational needs."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Microsoft 365 Roadmap",
+    "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580485"
+   },
+   "sourceId": "m365-roadmap",
+   "sourceMax": 4,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "3eaa1beb",
+   "key": "https://microsoft.com/microsoft-365/roadmap?id=577395",
+   "time": "2026-11-30T23:56:15.000Z",
+   "seen": "2026-12-01T03:43:47.184Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Dynamics 365 Contact Center: Let representatives set next presence to handle routing of work items",
+   "summary": "When enabled by administrators, next presence lets service representatives schedule a future presence status, such as Away , Do Not Disturb , or Offline , while they are still handling active customer conversations. When a representative selects a new presence status, the system marks it as pending and stops assigning new conversations to them. After all active conversations and work items are completed, the system automatically updates the representative's presence to the selected status. This setting allows representatives to transition smoothly to breaks or other availability states without interrupting customer engagements or requiring manual status changes. GA date: October CY2026",
+   "lines": [
+    "Dynamics 365 Contact Center now lets administrators enable next presence, which allows service representatives to schedule a future presence such as Away, Do Not Disturb, or Offline while they handle active conversations.",
+    "After a representative selects a new status, it is marked pending and no new conversations are routed to them. The status updates automatically once active conversations and work items are completed. General availability is listed for October CY2026.",
+    "Representatives can move to breaks or other availability states without interrupting customer engagements or changing status manually."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Microsoft 365 Roadmap",
+    "url": "https://www.microsoft.com/microsoft-365/roadmap?id=577395"
+   },
+   "sourceId": "m365-roadmap",
+   "sourceMax": 4,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "08fe0cee",
+   "key": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64087",
+   "time": "2026-12-01T03:43:47.184Z",
+   "seen": "2026-12-01T03:43:47.184Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Change of Name of Andhra Pradesh Regional Office to Amaravati Regional Office",
+   "summary": "Reference is invited to Press Release dated June 16, 2025 , on relocation of Andhra Pradesh Regional Office to Vijayawada. The Reserve Bank of India hereby notifies that the “ Andhra Pradesh Regional Office ” has been renamed as “ Amaravati Regional Office ” with effect from December 01, 2026 . The Regional Office is headed by Shri Attah Omar Basheer, Regional Director whose contact details are given below: Postal Address: The Regional Director Reserve Bank of India 'Stalin Central', D. No: 27-37-158, MG Road, Governorpet, Vijayawada Andhra Pradesh Telephone No: 0866-2523410 Please click here to send email. (Brij Raj) Chief General Manager Press Release: 2026-2027/1610",
+   "lines": [
+    "The Reserve Bank of India has renamed its Andhra Pradesh Regional Office as the Amaravati Regional Office.",
+    "The name change takes effect December 01, 2026. It follows a relocation of the office to Vijayawada announced in a press release dated June 16, 2025.",
+    "Organizations that refer to the office by its former name may need to update their records."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Reserve Bank of India press releases",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64087"
+   },
+   "sourceId": "rbi-press",
+   "sourceMax": 3,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "23 technology updates from official sources, updated hourly: Claude Opus 4.8 (fast) deprecated on November 30, 2026; Vulnerability in Oracle OpenJDK (Java4Shell) Affecting Cisco Products: November 2026; German drugstore dm discloses Bazaarvoice customer data breach."
+ "description": "26 technology updates from official sources, updated hourly: Claude Opus 4.8 (fast) deprecated on November 30, 2026; Vulnerability in Oracle OpenJDK (Java4Shell) Affecting Cisco Products: November 2026; German drugstore dm discloses Bazaarvoice customer data breach."
 }

@@ -2,7 +2,7 @@
  "date": "2026-11-29",
  "title": "Tech news today, 29 November 2026",
  "published": "2026-11-28T21:25:26.637Z",
- "updated": "2026-11-29T13:16:55.563Z",
+ "updated": "2026-12-01T03:43:47.184Z",
  "items": [
   {
    "id": "5a4d0cfd",
@@ -67,27 +67,29 @@
   },
   {
    "id": "d9381cb8",
-   "key": "https://theverge.com/column/1042107/ao3-outage-fanfic",
+   "key": "https://status.cloud.microsoft/#2026-12-01-some-users-in-the-united-states-may-see-delays-of-up-to-an-h",
    "time": "2026-11-29T13:00:00.000Z",
    "seen": "2026-11-29T13:16:55.563Z",
    "kind": "outage",
    "tier": 2,
-   "headline": "The AO3 outage that threw the fanfic world into chaos",
-   "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on internet culture, follow Stevie Bonifield. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here. How it started Everything seems to be breaking lately - Microsoft Outlook, iCloud, the nation's […]",
+   "headline": "Some users in the United States may see delays of up to an hour in mail flow when using Microsoft Outlook",
+   "summary": "User impact: Users may have seen delays up to an hour in mail flow when using Microsoft Outlook. Final status: We've confirmed through service-side telemetry that after performing our optimization actions as well as halting the update, the service is back to a healthy state and this issue is remediated. Start time: Monday, November 30, 2026, at 9:00 PM UTC End time: Tuesday, December 1, 2026, at 2:00 AM UTC This is the final update for this event.",
    "lines": [
-    "Reported by The Verge: The AO3 website had an outage that disrupted its users and left the fanfic community in chaos.",
-    "The article also notes recent breakdowns of Microsoft Outlook and iCloud.",
-    "For IT teams, third-party service outages can disrupt users who depend on them, so monitoring external service availability may help plan for downtime."
+    "Some users in the United States may have experienced mail flow delays of up to an hour when using Microsoft Outlook.",
+    "The incident started Monday, November 30, 2026, at 9:00 PM UTC and ended Tuesday, December 1, 2026, at 2:00 AM UTC.",
+    "Microsoft said that after optimization actions and halting an update, the service returned to a healthy state and the issue was remediated, based on service-side telemetry. This is the final update for the event."
    ],
    "linesBy": "claude",
    "source": {
-    "name": "The Verge",
-    "url": "https://www.theverge.com/column/1042107/ao3-outage-fanfic"
+    "name": "Microsoft 365 consumer status (status.cloud.microsoft)",
+    "url": "https://status.cloud.microsoft/#2026-12-01-some-users-in-the-united-states-may-see-delays-of-up-to-an-h"
    },
-   "sourceId": "the-verge",
+   "sourceId": "status-m365-consumer",
    "sourceMax": 3,
-   "reported": true,
-   "also": [],
+   "reported": false,
+   "also": [
+    "The Verge"
+   ],
    "post": null,
    "device": null,
    "ai": null,
@@ -95,8 +97,9 @@
     "microsoft"
    ],
    "score": 5,
-   "story": "outage:microsoft"
+   "story": "outage:microsoft",
+   "upgradedAt": "2026-12-01T03:43:47.184Z"
   }
  ],
- "description": "3 technology updates from official sources, updated hourly: Google DeepMind SVP Koray Kavukcuoglu credits RSI advancements for the recent capability leap of the AI lab, which released four Gemini models in recent months; College Board confirms data breach after unauthorized password changes; The AO3"
+ "description": "3 technology updates from official sources, updated hourly: Google DeepMind SVP Koray Kavukcuoglu credits RSI advancements for the recent capability leap of the AI lab, which released four Gemini models in recent months; College Board confirms data breach after unauthorized password changes; Some us"
 }
