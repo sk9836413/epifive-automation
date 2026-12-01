@@ -2,7 +2,7 @@
  "date": "2026-12-01",
  "title": "Tech news today, 1 December 2026",
  "published": "2026-11-30T23:37:50.937Z",
- "updated": "2026-12-01T06:26:25.274Z",
+ "updated": "2026-12-01T07:23:21.897Z",
  "items": [
   {
    "id": "e16fa188",
@@ -857,7 +857,63 @@
    "ai": null,
    "score": 13,
    "story": "trend:infra-outage:aviation"
+  },
+  {
+   "id": "f491a0db",
+   "key": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+   "time": "2026-12-01T06:20:22.000Z",
+   "seen": "2026-12-01T07:23:21.897Z",
+   "kind": "security",
+   "tier": 1,
+   "headline": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+   "summary": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions of the plugin prior to version 3.24.2, which was released on November 19, 2026. According to WP Rocket's website, the premium caching plugin is used by more",
+   "lines": [
+    "Reported by The Hacker News: Threat actors are actively exploiting a newly patched critical flaw in the WP Rocket caching plugin for WordPress, which allows unauthenticated remote code execution.",
+    "The flaw, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scale and affects all versions prior to 3.24.2, released November 19, 2026.",
+    "IT teams running WP Rocket on WordPress sites should check their plugin versions, since versions before 3.24.2 are affected."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 11,
+   "story": null
+  },
+  {
+   "id": "31e2cdd8",
+   "key": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+   "time": "2026-12-01T06:26:48.000Z",
+   "seen": "2026-12-01T07:23:21.897Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+   "summary": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools. Global Affairs Canada, the country's foreign ministry, took the system, New Export Controls Online (NEXCOL), offline and restored it on Saturday, Foreign Affairs Minister",
+   "lines": [
+    "Reported by The Hacker News: A breach of Canada's online system for military and strategic export permits was uncovered after weeks of unauthorized activity on federal networks, which the government suspects involved AI-enabled tools.",
+    "Global Affairs Canada took the New Export Controls Online (NEXCOL) system offline and restored it on Saturday.",
+    "The incident shows how systems that handle sensitive permit data can be targeted, which is relevant to IT teams monitoring for unauthorized activity on government and regulated networks."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "29 technology updates from official sources, updated hourly: Claude Opus 4.8 (fast) deprecated on November 30, 2026; L3Harris blames router incompatibility in US ground stop; Sources: OpenAI has been struggling to close a $20B round at a $1.25T valuation, having cut its $30B target at $1.4T+ and ext"
+ "description": "31 technology updates from official sources, updated hourly: Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution; Claude Opus 4.8 (fast) deprecated on November 30, 2026; L3Harris blames router incompatibility in US ground stop."
 }

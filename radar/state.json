@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-01T06:55:09.859Z",
+ "lastScan": "2026-12-01T07:23:21.897Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -8228,6 +8228,95 @@
    "attempts": 1,
    "slug": "telegram-iphone-outdated-ios-warning-what-to-do",
    "resultAt": "2026-12-01T06:16:03.684Z"
+  },
+  "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html": {
+   "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+   "link": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-01T06:20:22.000Z",
+   "updated": null,
+   "summary": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions of the plugin prior to version 3.24.2, which was released on Nov",
+   "first": "2026-12-01T07:23:21.897Z",
+   "score": 13,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"Hackers\"",
+    "+5 critical flaw in widely used software \"WordPress\" / \"Critical\"",
+    "+2 user action \"patched\"",
+    "+2 corroborated by bleepingcomputer (CVE-2026-125812)"
+   ],
+   "status": "writing",
+   "hash": "d19f0190",
+   "kind": "new",
+   "extra": true,
+   "taskAt": "2026-12-01T07:23:21.897Z",
+   "attempts": 1
+  },
+  "https://ninjaone.com/blog/apm-for-custom-applications": {
+   "title": "How to Use APM to Troubleshoot Custom Applications",
+   "link": "https://www.ninjaone.com/blog/apm-for-custom-applications/",
+   "source": "ninjaone-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-11-30T23:13:37.000Z",
+   "updated": null,
+   "summary": "Application performance monitoring (APM) for custom applications can be a challenge for enterprise IT teams and managed service providers (MSPs) who build, maintain, and troubleshoot tools developed for internal use. Modern IT is not ‘one-size fits all’, and scaling organizations that seek efficienc",
+   "first": "2026-12-01T07:23:21.897Z",
+   "score": -3,
+   "reasons": [
+    "-1 source ninjaone-blog",
+    "+2 user steps \"How to\"",
+    "-4 customer story"
+   ],
+   "status": "below",
+   "hash": "7fd82305"
+  },
+  "https://ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26": {
+   "title": "Sources: OpenAI has been struggling to close a $20B round at a $1.25T valuation, having cut its $30B target at $1.4T+ and extended the deadline for investors",
+   "link": "https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26",
+   "source": "techmeme",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-01T07:01:23.000Z",
+   "summary": "ChatGPT maker has struggled to complete funding round even after scaling back price tag and fundraising target",
+   "first": "2026-12-01T07:23:21.897Z",
+   "score": 11,
+   "reasons": [
+    "+1 trending: Techmeme top headline, Financial Times"
+   ],
+   "trending": {
+    "key": "ipo:openai",
+    "titles": [
+     "Sources: OpenAI has been struggling to close a $20B round at a $1.25T valuation, having cut its $30B target at $1.4T+ and extended the deadline for investors",
+     "OpenAI struggles to close $20 bln round as investors fret over valuation - report By Investing.com",
+     "OpenAI Valuation Slashed to $1.25 Trillion as $20 Billion Fundraising Stalls, IPO Delayed to First Half of Next Year",
+     "OpenAI faces investor concerns over $1.3T valuation target: FT",
+     "OpenAI Investor Doubts Grow Over Valuation And Cash Needs - FT",
+     "Following Anthropic's IPO, OpenAI has faced dwindling investor interest in its fundraising efforts and has postponed its listing plans.",
+     "OpenAI faces funding challenges amid valuation and cash concerns: FT",
+     "OpenAI funding round faces pressure as valuation doubts grow"
+    ],
+    "links": [
+     "https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26",
+     "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfRnJaM0RQeFBTX25hTC1kOXRSVzRlcTNfNGdLc1dQSjc1ZlBTRHdhb0oybkZaRnZGcGZOV3BxSWNmbU9vY1BMamFiRjMyYW5BYWhMR0RLMzViWTZtYUFXREpJWnI3VDZCZVZQX2JrbW9hTUlHYURiaFhkZlh2SEk?oc=5",
+     "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KbC1lWTFHMDB2ZC1KRFhYVFJCX1pVUDRQQUlGbVZYVjR3SVlVQXMzZ2NoN3FXSUdDTjJlRVdsR1d3QzkxZDVmZGpUX2tPXzJSOVQ5ejFNQXYxaXplVTZHN3lvOEt4M2xqbGgtQmotN1JZM1dsMEE?oc=5",
+     "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeklnQmpDdGxlZUdMaW45bWlpOUNiY2lBNU9rLXR5bVltbnBoNk50NXJnUXdLZWtlUFJLRGpNZ0szbVQ4bFNHUS14R1huU3RYclJ6OE9tU2RJeUR1SjA1cTVZQzlwakQ2NzVWenplVUJpTllqVTBqRVVmZTczSUNZUTFkZ1NUM1BXekJ0bktRbXFfNHlLT3R2bEN4dzJYelBLclV2QXRNY3JSSmk5WGFlbXZFVzFOaFpDY0EwdzZTdHVRU2ZzUk9Ha2h2YU90UUZlZzBwLTVJamE?oc=5",
+     "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNS1EaWpCRjlnRktkMUowQTc1QklTU1Bha1FJaGhYV0ZtUTcwcGFLTjgycDU4YlFoSmVRRDdRbUlhcF8zb1lUMHQxeEFtcjFhY3ZjSUJZQTUyYVBkd05tS3lWT1BIc2N4SHM3aEdyQmp0bm12V05VbVlaeEdpWVphMU1Lb3FEUnRNLUVkTWVSa01rc1UzdUZVaXJuaGFFUHZlc05FNkNlcS1nRmQ4LTNjRU9Lcw?oc=5",
+     "https://news.google.com/rss/articles/CBMijgFBVV95cUxQM1BlZ2Zac0lGdXA3dE5HN1Y2U3Boa3JPMFhBZXZ2YnlJS2gzMGRoMVZWQkhNYnc3MjJfR0hmNzZzSVRvQTg2U0dFRXl0MHBFTDVUYVRjNEpPMVlsM0pCUGZ0Wl9BVERRc1ZYUHVqa08wcFVaR1Y1WlJsRngwQWI0RmNzQ1RFRUhFLWJIOGtn?oc=5",
+     "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQld6SjNER09kQ25mb05nc1VZSGs4ZHJ0eWNIcUxpSWJxYUFIa1ZFUXl1Ukp3VDl6SktuYS1SbWVjWW8zNGJFcV9pT1JqV01keXpJMXVTSnpQaFpaWmdXU1VoNVpCekdrRXhmQlhuTDhvcUR4M3IwbVNqWmI1MFlCeWRsaWVVOU1pSTVZUUJ2c2I?oc=5",
+     "https://news.google.com/rss/articles/CBMimwFBVV95cUxNLXZvVVJPZ3BOVDVkbF9MSmpRUVM2M0dBMFNTNU9ueWRReDVGbk5vcmhaekwydUhDUjZTY3U4Ylg2NDItMmx6SUFUSk9pcWdJYVZ3RHQzbmlEbng3UDJJSGdyTkJjYk5rcGxvSndielZWdkYydkNIdkl1LWJidlZSZ2VBOUNfQ0tsWFF1U3pHeHRLbXRGQURLTkM0SQ?oc=5"
+    ],
+    "outlets": [
+     "Financial Times"
+    ],
+    "techmeme": true
+   },
+   "trendDay": "2026-12-01",
+   "hash": "1d1e4fc7",
+   "status": "parked",
+   "parkedAt": "2026-12-01T07:23:21.897Z"
   }
  },
  "devices": {},
@@ -8256,7 +8345,8 @@
   ],
   "2026-12-01": [
    "Amazon's Eero debuts Eero Enterprise, a cloud-managed Wi-Fi and networking syste",
-   "Nvidia announces an AI infrastructure buildout in Israel, working with Crusoe, H"
+   "Nvidia announces an AI infrastructure buildout in Israel, working with Crusoe, H",
+   "Sources: OpenAI has been struggling to close a $20B round at a $1.25T valuation,"
   ]
  },
  "trends": {
@@ -8403,6 +8493,44 @@
    "date": "2026-11-30T18:15:00.000Z",
    "score": 11,
    "ref": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout"
+  },
+  "ipo:openai|1d1e4fc7": {
+   "first": "2026-12-01T05:02:00.000Z",
+   "decision": "parked",
+   "key": "ipo:openai",
+   "title": "Sources: OpenAI has been struggling to close a $20B round at a $1.25T valuation, having cut its $30B target at $1.4T+ and extended the deadline for investors",
+   "titles": [
+    "Sources: OpenAI has been struggling to close a $20B round at a $1.25T valuation, having cut its $30B target at $1.4T+ and extended the deadline for investors",
+    "OpenAI struggles to close $20 bln round as investors fret over valuation - report By Investing.com",
+    "OpenAI Valuation Slashed to $1.25 Trillion as $20 Billion Fundraising Stalls, IPO Delayed to First Half of Next Year",
+    "OpenAI faces investor concerns over $1.3T valuation target: FT",
+    "OpenAI Investor Doubts Grow Over Valuation And Cash Needs - FT",
+    "Following Anthropic's IPO, OpenAI has faced dwindling investor interest in its fundraising efforts and has postponed its listing plans.",
+    "OpenAI faces funding challenges amid valuation and cash concerns: FT",
+    "OpenAI funding round faces pressure as valuation doubts grow"
+   ],
+   "links": [
+    "https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfRnJaM0RQeFBTX25hTC1kOXRSVzRlcTNfNGdLc1dQSjc1ZlBTRHdhb0oybkZaRnZGcGZOV3BxSWNmbU9vY1BMamFiRjMyYW5BYWhMR0RLMzViWTZtYUFXREpJWnI3VDZCZVZQX2JrbW9hTUlHYURiaFhkZlh2SEk?oc=5",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KbC1lWTFHMDB2ZC1KRFhYVFJCX1pVUDRQQUlGbVZYVjR3SVlVQXMzZ2NoN3FXSUdDTjJlRVdsR1d3QzkxZDVmZGpUX2tPXzJSOVQ5ejFNQXYxaXplVTZHN3lvOEt4M2xqbGgtQmotN1JZM1dsMEE?oc=5",
+    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeklnQmpDdGxlZUdMaW45bWlpOUNiY2lBNU9rLXR5bVltbnBoNk50NXJnUXdLZWtlUFJLRGpNZ0szbVQ4bFNHUS14R1huU3RYclJ6OE9tU2RJeUR1SjA1cTVZQzlwakQ2NzVWenplVUJpTllqVTBqRVVmZTczSUNZUTFkZ1NUM1BXekJ0bktRbXFfNHlLT3R2bEN4dzJYelBLclV2QXRNY3JSSmk5WGFlbXZFVzFOaFpDY0EwdzZTdHVRU2ZzUk9Ha2h2YU90UUZlZzBwLTVJamE?oc=5",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNS1EaWpCRjlnRktkMUowQTc1QklTU1Bha1FJaGhYV0ZtUTcwcGFLTjgycDU4YlFoSmVRRDdRbUlhcF8zb1lUMHQxeEFtcjFhY3ZjSUJZQTUyYVBkd05tS3lWT1BIc2N4SHM3aEdyQmp0bm12V05VbVlaeEdpWVphMU1Lb3FEUnRNLUVkTWVSa01rc1UzdUZVaXJuaGFFUHZlc05FNkNlcS1nRmQ4LTNjRU9Lcw?oc=5",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxQM1BlZ2Zac0lGdXA3dE5HN1Y2U3Boa3JPMFhBZXZ2YnlJS2gzMGRoMVZWQkhNYnc3MjJfR0hmNzZzSVRvQTg2U0dFRXl0MHBFTDVUYVRjNEpPMVlsM0pCUGZ0Wl9BVERRc1ZYUHVqa08wcFVaR1Y1WlJsRngwQWI0RmNzQ1RFRUhFLWJIOGtn?oc=5",
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQld6SjNER09kQ25mb05nc1VZSGs4ZHJ0eWNIcUxpSWJxYUFIa1ZFUXl1Ukp3VDl6SktuYS1SbWVjWW8zNGJFcV9pT1JqV01keXpJMXVTSnpQaFpaWmdXU1VoNVpCekdrRXhmQlhuTDhvcUR4M3IwbVNqWmI1MFlCeWRsaWVVOU1pSTVZUUJ2c2I?oc=5",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxNLXZvVVJPZ3BOVDVkbF9MSmpRUVM2M0dBMFNTNU9ueWRReDVGbk5vcmhaekwydUhDUjZTY3U4Ylg2NDItMmx6SUFUSk9pcWdJYVZ3RHQzbmlEbng3UDJJSGdyTkJjYk5rcGxvSndielZWdkYydkNIdkl1LWJidlZSZ2VBOUNfQ0tsWFF1U3pHeHRLbXRGQURLTkM0SQ?oc=5"
+   ],
+   "link": "https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26",
+   "outlets": [
+    "Financial Times"
+   ],
+   "techmeme": true,
+   "category": "launch",
+   "topic": "ai-engineering",
+   "parkOnly": false,
+   "last": "2026-12-01T07:01:23.000Z",
+   "date": "2026-12-01T07:01:23.000Z",
+   "score": 11,
+   "ref": "https://ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26"
   }
  },
  "missedCheck": {
