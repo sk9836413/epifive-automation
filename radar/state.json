@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-01T03:43:47.184Z",
+ "lastScan": "2026-12-01T04:43:46.429Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -333,48 +333,6 @@
    "attempts": 1,
    "slug": "vs-code-local-harness-retirement-migrate-copilot",
    "resultAt": "2026-11-17T03:56:12.714Z"
-  },
-  "https://mc.merill.net/message/MC1556104": {
-   "title": "MC1556104: Microsoft PowerPoint: Introducing plugins for Microsoft 365 Copilot",
-   "link": "https://mc.merill.net/message/MC1556104",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-11-16T22:28:47.000Z",
-   "updated": null,
-   "summary": "Microsoft 365 Copilot in PowerPoint will gain plugins to enhance capabilities with specialized skills and connectors, improving presentation workflows. Rollout starts mid-November 2026 worldwide across Windows, Mac, and web. Admins should review and manage plugin access; no compliance issues identif",
-   "first": "2026-11-17T04:43:45.167Z",
-   "score": 6,
-   "reasons": [
-    "-2 source mc-merill",
-    "+4 niche (copilot, microsoft 365, powerpoint, windows)",
-    "+2 launch \"Introducing\"",
-    "+1 plans/price/availability \"Rollout\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "2aa98e5a"
-  },
-  "https://mc.merill.net/message/MC1556093": {
-   "title": "MC1556093: Microsoft 365 Copilot: Learning Agent introduces personalized upskilling notifications in Teams",
-   "link": "https://mc.merill.net/message/MC1556093",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-11-16T22:25:29.000Z",
-   "updated": null,
-   "summary": "Microsoft 365 Copilot Learning Agent will deliver personalized upskilling notifications in Teams based on users' roles and usage. Rolling out from mid-November 2026, it helps users access relevant training within Teams, enhancing AI fluency and confidence. Admins can manage notifications via Viva Le",
-   "first": "2026-11-17T04:43:45.167Z",
-   "score": 7,
-   "reasons": [
-    "-2 source mc-merill",
-    "+4 niche (copilot, microsoft 365, agent)",
-    "+2 launch \"introduces\"",
-    "+2 user steps \"Admins can\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "5f818502"
   },
   "https://mc.merill.net/message/MC1556088": {
    "title": "MC1556088: Microsoft Teams: End of support for iOS 17 and iPadOS 17",
@@ -6730,13 +6688,15 @@
     "backlog open-source-ai-agent-repos-github-2026",
     "+1 autocomplete (7)"
    ],
-   "status": "writing",
+   "status": "skipped",
    "hash": "d23383fb",
    "backlog": "open-source-ai-agent-repos-github-2026",
    "kind": "new",
    "extra": false,
    "taskAt": "2026-12-01T03:43:47.184Z",
-   "attempts": 1
+   "attempts": 1,
+   "resultAt": "2026-12-01T03:46:27.407Z",
+   "skipReason": "RADAR-SKIP: news only (GitHub Blog data report on private vulnerability reporting adoption; no incident, nothing urgent for readers to do; listed on /news/live)"
   },
   "https://blog.google/products-and-platforms/products/search/search-services-history-controls": {
    "title": "We're rolling out a new model training control for Search Services History.",
@@ -8073,6 +8033,142 @@
    ],
    "status": "below",
    "hash": "e6c94a37"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-adaptive-volumes": {
+   "title": "Amazon EBS announces Adaptive Volumes that charge for the storage you use, not the volume size you provision",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-adaptive-volumes",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-11-30T17:01:00.000Z",
+   "updated": null,
+   "summary": "Amazon EBS announces Adaptive Volumes, the only cloud block storage that charges for the data stored on each volume, not the size you provision. Now you can size an Adaptive Volume for future growth without paying for unused storage and spend less time resizing volumes and moving data to lower-cost ",
+   "first": "2026-12-01T04:43:46.429Z",
+   "score": 2,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"Now you can\"",
+    "+2 user steps \"you can\""
+   ],
+   "status": "below",
+   "hash": "ee6f3dbf"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-multi-az-volumes": {
+   "title": "Amazon EBS now supports multi-Availability Zone volumes",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-multi-az-volumes",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-11-30T16:45:00.000Z",
+   "updated": null,
+   "summary": "Amazon EBS now supports multi-Availability Zone volumes for increased resilience within a Region. EBS has always replicated your data within a single-Availability Zone (AZ) and now with multi-AZ volumes your data is synchronously written across two independent Availability Zones, increasing availabi",
+   "first": "2026-12-01T04:43:46.429Z",
+   "score": 4,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now supports\"",
+    "+2 user steps \"You can\"",
+    "+1 plans/price/availability \"Region\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "df294261"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-drs-supports-ebs-multi-az": {
+   "title": "AWS Elastic Disaster Recovery now supports Amazon EBS multi-AZ volumes",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-drs-supports-ebs-multi-az/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-11-30T14:00:00.000Z",
+   "updated": null,
+   "summary": "AWS Elastic Disaster Recovery (AWS DRS) now supports Amazon EBS multi-AZ volumes, which synchronously replicate every write across two Availability Zones in the same Region. EBS multi-AZ protects your workload across Availability Zones, and AWS DRS protects it across AWS Regions. After an EBS multi-",
+   "first": "2026-12-01T04:43:46.429Z",
+   "score": 2,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now supports\"",
+    "+1 plans/price/availability \"Region\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "35839cb7"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/11/reintroducing-aws-amplify-for-web-apps": {
+   "title": "Reintroducing AWS Amplify for web apps that go live in under a minute",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/reintroducing-aws-amplify-for-web-apps/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-11-30T08:00:00.000Z",
+   "updated": null,
+   "summary": "AWS Amplify now gives you hosting, a PostgreSQL database, authentication, and an autogenerated Data API in one service. You go from code to a live URL in under a minute with your framework of choice, including full server-side rendering for Next.js, SvelteKit, Astro, and more. One monthly plan cover",
+   "first": "2026-12-01T04:43:46.429Z",
+   "score": 5,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+4 niche (claude, codex, agents)",
+    "+2 launch \"launch\"",
+    "+1 plans/price/availability \"plan\""
+   ],
+   "status": "below",
+   "hash": "8a4a1e29"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-trim-command-all-volume-types": {
+   "title": "Amazon EBS adds TRIM support for all volume types to reduce snapshot storage costs",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-trim-command-all-volume-types/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-11-30T08:00:00.000Z",
+   "updated": null,
+   "summary": "Amazon EBS adds TRIM support for all volume types, so deleted data on your volume is no longer included in your new snapshots, which lowers your snapshot storage costs. Applications that regularly write and delete data, such as databases that compact pages or drop temporary tables, benefit the most.",
+   "first": "2026-12-01T04:43:46.429Z",
+   "score": 0,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 user steps \"turn on\""
+   ],
+   "status": "below",
+   "hash": "4a0e8a03"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-transform-ebs-adaptive-volumes": {
+   "title": "AWS Transform now supports EBS Adaptive Volumes",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-transform-ebs-adaptive-volumes/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-11-30T08:00:00.000Z",
+   "updated": null,
+   "summary": "AWS Transform now supports EBS Adaptive Volumes (gp3a and io2a), which charge you for the storage you use, not for what you provision, from your first day in AWS. When you migrate from thin-provisioned storage on premises, you see expected savings before you migrate, get a recommendation per volume ",
+   "first": "2026-12-01T04:43:46.429Z",
+   "score": -1,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now supports\"",
+    "+2 user steps \"migrate\"",
+    "+1 launch in the headline",
+    "-4 customer story"
+   ],
+   "status": "below",
+   "hash": "da0f6c"
+  },
+  "https://elevenlabs.io/blog/cyberagent-legit-elevenmusic": {
+   "title": "How CyberAgent Legit made music for the dance floor with ElevenMusic",
+   "link": "https://elevenlabs.io/blog/cyberagent-legit-elevenmusic",
+   "source": "elevenlabs-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-01T12:00:00.000Z",
+   "updated": null,
+   "summary": "Japanese dance team CyberAgent Legit used ElevenMusic to create three original tracks for its solo show at Toyosu PIT in Tokyo.",
+   "first": "2026-12-01T04:43:46.429Z",
+   "score": -2,
+   "reasons": [
+    "-2 source elevenlabs-blog"
+   ],
+   "status": "below",
+   "hash": "878254e9"
   }
  },
  "devices": {},
