@@ -1,0 +1,129 @@
+# YouTube SEO. Code, prompts and notes live in the private repo (ops/; annotated copy: ops/docs/workflow-notes/yt-seo.yml).
+name: YouTube SEO
+
+on:
+  workflow_run:
+    workflows: [YouTube growth]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Read and decide, change nothing (the before/after goes to the run summary)
+        type: boolean
+        default: true
+      budget:
+        description: Most YouTube Data API units this run may use (empty = yt/seo/queue.json budget)
+        type: string
+        default: ''
+      max_captions:
+        description: Most caption tracks uploaded in this run (400 units each)
+        type: string
+        default: '1'
+      force:
+        description: Run now even outside the pre-reset window, if already run today, or while the queue is disabled
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+env:
+  SITE_REMOTE: https://x-access-token:${{ secrets.SITE_REPO_TOKEN }}@github.com/sk9836413/EPIVIFE.git
+
+concurrency:
+  group: yt-grow
+  cancel-in-progress: false
+
+jobs:
+  seo:
+    if: github.event_name == 'workflow_dispatch' || vars.YT_SEO != 'off'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Gate
+        id: gate
+        env:
+          EVENT: ${{ github.event_name }}
+          FORCE: ${{ inputs.force }}
+          DRY: ${{ inputs.dry_run }}
+          BUDGET: ${{ inputs.budget }}
+        run: |
+          node -e '
+            const fs = require("fs");
+            const q = JSON.parse(fs.readFileSync("yt/seo/queue.json", "utf8"));
+            let s = {}; try { s = JSON.parse(fs.readFileSync("yt/seo/state.json", "utf8")); } catch {}
+            const la = (d) => new Intl.DateTimeFormat("en-CA", { timeZone: "America/Los_Angeles" }).format(d);
+            const parts = new Intl.DateTimeFormat("en-US", { timeZone: "America/Los_Angeles", hour: "numeric", minute: "numeric", hourCycle: "h23" }).formatToParts(new Date());
+            const left = 1440 - (Number(parts.find((p) => p.type === "hour").value) * 60 + Number(parts.find((p) => p.type === "minute").value));
+            const manual = process.env.EVENT === "workflow_dispatch";
+            const force = manual && process.env.FORCE === "true";
+            const dry = manual && process.env.DRY !== "false";
+            const ranToday = Boolean(s.lastRun?.at) && la(new Date(s.lastRun.at)) === la(new Date());
+            let why = "";
+            if (!force && !dry && !q.enabled) why = "queue disabled (yt/seo/queue.json enabled: false)";
+            else if (!force && !manual && (left < 15 || left > 300)) why = `outside the window before the quota reset (${left} min to midnight Pacific)`;
+            else if (!force && !dry && ranToday) why = "already ran this quota day";
+            const budget = Number(process.env.BUDGET || q.budget || 1000);
+            fs.appendFileSync(process.env.GITHUB_OUTPUT, `run=${why ? "false" : "true"}\ndry=${dry}\nbudget=${budget}\n`);
+            console.log(why ? `Skip: ${why}` : `Run: dry=${dry} budget=${budget} (${left} min to the quota reset)`);
+          '
+
+      - uses: actions/checkout@v4
+        if: steps.gate.outputs.run == 'true'
+        with:
+          repository: sk9836413/EPIVIFE
+          token: ${{ secrets.SITE_REPO_TOKEN }}
+          path: site
+          sparse-checkout: |
+            content/posts
+            scripts/social
+            automation
+            package.json
+            package-lock.json
+
+      - uses: actions/setup-node@v4
+        if: steps.gate.outputs.run == 'true'
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+
+      - name: Titles, descriptions, tags, captions
+        if: steps.gate.outputs.run == 'true'
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          DRY: ${{ steps.gate.outputs.dry }}
+          BUDGET: ${{ steps.gate.outputs.budget }}
+          CAPTIONS: ${{ inputs.max_captions || '1' }}
+        run: |
+          (cd site && npm ci --no-audit --no-fund --ignore-scripts > /dev/null)
+          set -- run --queue ../yt/seo/queue.json --state ../yt/seo/state.json --log-dir ../yt/seo --budget "$BUDGET" --max-captions "$CAPTIONS" \
+            --videos-out automation/youtube-videos.json --diff-out "$RUNNER_TEMP/diff.md"
+          [ "$DRY" = true ] && set -- "$@" --dry-run
+          (cd site && node scripts/social/yt-seo.mjs "$@") | tee "$RUNNER_TEMP/result.json" || true
+          { echo '```json'; cat "$RUNNER_TEMP/result.json"; echo '```'; [ -f "$RUNNER_TEMP/diff.md" ] && cat "$RUNNER_TEMP/diff.md"; } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Log
+        if: steps.gate.outputs.run == 'true' && steps.gate.outputs.dry != 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add yt/seo
+          if ! git diff --cached --quiet; then
+            git commit -qm "YouTube SEO $(date -u '+%F %H:%M') UTC"
+            for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
+          fi
+          cd site
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add automation/youtube-videos.json
+          if ! git diff --cached --quiet; then
+            git commit -qm "YouTube video data $(date -u +%F) [CF-Pages-Skip]"
+            for i in 1 2 3; do git pull -q --rebase "$SITE_REMOTE" main && git push -q "$SITE_REMOTE" HEAD:main && break; sleep 10; done
+          fi

@@ -1,0 +1,605 @@
+{
+ "about": "Daily YouTube SEO fix (yt-seo.yml -> scripts/social/yt-seo.mjs run in sk9836413/EPIVIFE). Videos are handled in this order (most YouTube search views first, audit 2026-12-01); videos not listed (new uploads) come after, by 28-day views. Optional per video: title (hand-written, checked: <= 70 characters, search phrase first), answer/about (description lines 1-2), tags, chapters [{t, title}], captions (exact caption file, relative to this folder). Progress: state.json; every change with old and new text: changes.jsonl.",
+ "enabled": false,
+ "budget": 1000,
+ "items": [
+  {
+   "id": "oqF6q5yKJmg",
+   "note": "Short | search 209 / views 228 (28 d) | GTA 6 TV Settings: PS5 HDR, 120 Hz and VRR in 3 Checks #Shorts"
+  },
+  {
+   "id": "4qr54snsBso",
+   "note": "Short | search 166 / views 179 (28 d) | FREE UPI & WiFi QR Code Maker with a Logo | 9 QR Types, ₹0, Open Source"
+  },
+  {
+   "id": "OtyOGbWdNKI",
+   "note": "Short | search 119 / views 120 (28 d) | Windows 11 Product Key: Find It and Check Activation #Shorts"
+  },
+  {
+   "id": "2XhRPk-fZ7M",
+   "note": "Short hi | search 117 / views 122 (28 d) | FREE UPI aur WiFi QR Code, logo ke saath | 9 QR types, ₹0, Open Source"
+  },
+  {
+   "id": "PaHZC4G1Fzo",
+   "note": "Short | search 97 / views 99 (28 d) | Outlook rule not working? Move or forward emails fast #Shorts"
+  },
+  {
+   "id": "9j2N0Na2HGI",
+   "note": "Short | search 92 / views 95 (28 d) | Outlook Notifications Not Showing? Fix It in 4 Checks #Shorts"
+  },
+  {
+   "id": "JXFx9fJ-F6U",
+   "note": "Short | search 90 / views 102 (28 d) | Windows 11 clean install from USB: 3 things to do first #Shorts"
+  },
+  {
+   "id": "-GLajsSLLF8",
+   "note": "Short | search 72 / views 79 (28 d) | Windows 11 Update Failed 0x800f0922? Fix It in 3 Steps #Shorts"
+  },
+  {
+   "id": "yQFMHAdLtXM",
+   "note": "Short | search 70 / views 84 (28 d) | GTA 6 Download Slow on PS5 and Xbox? 9 Fixes in Order #Shorts"
+  },
+  {
+   "id": "OT9QYLtqIFQ",
+   "note": "Short hi | search 59 / views 63 (28 d) | FREE GST Bill Maker, UPI QR ke saath | ₹0, Open Source (EpiFive GST Invoice)",
+   "title": "FREE GST Bill Generator, UPI QR ke saath (Open Source)"
+  },
+  {
+   "id": "wu2i7HcYBu0",
+   "note": "Short | search 56 / views 63 (28 d) | iPhone Wi-Fi Not Working? Fixes in Apple's Order #Shorts"
+  },
+  {
+   "id": "v6xqcTY3Jhw",
+   "note": "Short | search 55 / views 59 (28 d) | Gemini on Android Go Phones: Live Now, Set Up in 2 Steps #Shorts"
+  },
+  {
+   "id": "yM_dLsBy6uo",
+   "note": "Short | search 52 / views 52 (28 d) | Xfinity Outage: How to Check Status and Fix Your Internet #Shorts"
+  },
+  {
+   "id": "oxi9YdWkujM",
+   "note": "Short | search 52 / views 52 (28 d) | Shared Mailbox Triage in Power Automate: 3 Things to Set First #Shorts"
+  },
+  {
+   "id": "eYZUdMtNM50",
+   "note": "Short | search 50 / views 54 (28 d) | Outlook Signature Missing? Set a Default First #Shorts"
+  },
+  {
+   "id": "0_kOMthKxgQ",
+   "note": "Short | search 49 / views 57 (28 d) | Outlook email stuck in Outbox? Fix it in 3 steps #Shorts"
+  },
+  {
+   "id": "73Ek7yois9s",
+   "note": "Short | search 42 / views 46 (28 d) | Locked out of Entra ID? Break-glass accounts fix it #Shorts"
+  },
+  {
+   "id": "PfNeD8IXTi4",
+   "note": "Short | search 41 / views 45 (28 d) | iPhone Storage Full? What System Data Is and What to Delete #Shorts"
+  },
+  {
+   "id": "VvfkTWjoQtw",
+   "note": "Short | search 41 / views 41 (28 d) | Teams meeting policies: lobby, recording, consent #Shorts"
+  },
+  {
+   "id": "lr-CCS9rwpA",
+   "note": "Short | search 36 / views 39 (28 d) | Outlook Stuck on Loading Profile? Try Safe Mode First #Shorts"
+  },
+  {
+   "id": "4ZeuGuUhsoQ",
+   "note": "Short | search 35 / views 36 (28 d) | QuickBooks 1099-NEC Contractors? Set Up and E-File in 3 Steps #Shorts"
+  },
+  {
+   "id": "FXroVEqEl8k",
+   "note": "Short | search 32 / views 34 (28 d) | FREE WhatsApp CRM, your whole team in one inbox | Open Source (CRM for WhatsApp)",
+   "title": "FREE WhatsApp CRM: Your Whole Team in One Inbox (Open Source)"
+  },
+  {
+   "id": "Ltx1-RkxLyA",
+   "note": "Short hi | search 31 / views 32 (28 d) | Laptop Battery Health Check: powercfg Report Hinglish Mein #Shorts"
+  },
+  {
+   "id": "GuNK9cHV70Y",
+   "note": "Short | search 31 / views 32 (28 d) | Migrate G Suite to Office 365: 3 Things to Know First #Shorts"
+  },
+  {
+   "id": "j_rUw0E7mLQ",
+   "note": "Short | search 30 / views 45 (28 d) | GTA 6 Controller Drift? Test It Before the Fix #Shorts"
+  },
+  {
+   "id": "uglMIXqk7ak",
+   "note": "long | search 27 / views 41 (28 d) | Power Automate: Send Email From a Shared Mailbox With Attachments"
+  },
+  {
+   "id": "mHorCwObOaE",
+   "note": "Short | search 26 / views 26 (28 d) | Windows LAPS with Entra ID and Intune: rotate admin passwords #Shorts"
+  },
+  {
+   "id": "hztaXSUtlW8",
+   "note": "Short hi | search 25 / views 27 (28 d) | GTA 6 Download Slow? PS5 Xbox Fix Hinglish Mein #Shorts"
+  },
+  {
+   "id": "svf_foZve64",
+   "note": "Short hi | search 23 / views 30 (28 d) | FREE WhatsApp CRM, poori team ek inbox me | ₹0 licence, Open Source (CRM for WhatsApp)",
+   "title": "FREE WhatsApp CRM: Poori Team Ek Inbox Me (Open Source)"
+  },
+  {
+   "id": "vbxhbIjFRLY",
+   "note": "Short | search 23 / views 27 (28 d) | Defender for Identity Alerts Retiring? Migrate in 3 Steps #Shorts",
+   "captions": "captions/vbxhbIjFRLY.srt",
+   "captionsSource": "social-defender-for-identity-classic-alerts-retire-migrate artifact, dialogue.srt (the uploaded dialogue.mp4, 67.6 s)"
+  },
+  {
+   "id": "Prlxc8J4sWA",
+   "note": "long | search 22 / views 23 (28 d) | Asobi PS5 Cloud Streaming Not Working: What Still Works"
+  },
+  {
+   "id": "IMR0FPagEBA",
+   "note": "Short hi | search 22 / views 22 (28 d) | FREE Email Signature Generator, logo ke saath Outlook me paste | ₹0 (EpiFive)"
+  },
+  {
+   "id": "m4TCq25QnLw",
+   "note": "Short | search 21 / views 23 (28 d) | Entra Password Protection for On-Premises AD Setup #Shorts"
+  },
+  {
+   "id": "e_UC7NPBXNI",
+   "note": "Short | search 21 / views 21 (28 d) | Outlook Down? Microsoft 365 Outage: What to Do Now #Shorts"
+  },
+  {
+   "id": "m7c47FFRFCs",
+   "note": "Short hi | search 18 / views 18 (28 d) | GTA 6 PS5 TV Settings: HDR, 120 Hz, VRR Hinglish Mein #Shorts"
+  },
+  {
+   "id": "P0pNX3Y7Zl8",
+   "note": "long | search 17 / views 19 (28 d) | Automate a Weekly Excel Report With Office Scripts and Power Automate",
+   "title": "Office Scripts Tutorial: Automate a Weekly Excel Report"
+  },
+  {
+   "id": "2o4MZ_wuU88",
+   "note": "Short | search 17 / views 17 (28 d) | cPanel to Microsoft 365 Migration: 3 Checks Before MX #Shorts"
+  },
+  {
+   "id": "aP00IEJO9hM",
+   "note": "Short | search 16 / views 16 (28 d) | Claude for Manufacturing: Microsoft 365 Setup, What to Check First #Shorts"
+  },
+  {
+   "id": "T77VxeTiMxI",
+   "note": "Short | search 15 / views 15 (28 d) | New Microsoft 365 Tenant? 3 Things to Do First #Shorts",
+   "title": "Microsoft 365 Tenant Security Baseline: 3 Things to Do First #Shorts"
+  },
+  {
+   "id": "I8LeHFIgA7c",
+   "note": "Short hi | search 14 / views 22 (28 d) | Android Go Phone Mein Gemini Start Kaise Karein? Hinglish #Shorts"
+  },
+  {
+   "id": "sZEbw4kVlWc",
+   "note": "Short | search 14 / views 15 (28 d) | UPI QR code for your shop: free EpiFive QR Code Generator #Shorts",
+   "title": "UPI QR code for your shop: free EpiFive QR Code Generator #Shorts"
+  },
+  {
+   "id": "cZTQCQN63nY",
+   "note": "Short | search 14 / views 15 (28 d) | FREE GST Invoice Maker with a UPI QR | ₹0, Open Source (EpiFive GST Invoice)",
+   "title": "FREE GST Invoice Generator with UPI QR (Open Source)"
+  },
+  {
+   "id": "Nu-wb6jPlIA",
+   "note": "Short | search 11 / views 13 (28 d) | iPhone Unavailable or Security Lockout: the fix in order #Shorts"
+  },
+  {
+   "id": "1nY5YJyIBCc",
+   "note": "Short | search 11 / views 11 (28 d) | Power Automate Flow Failed? Read Run History and Fix It #Shorts"
+  },
+  {
+   "id": "sZBIBUHT5zU",
+   "note": "Short | search 11 / views 11 (28 d) | AWS Down? US-EAST-1 Outage: What to Do Right Now #Shorts"
+  },
+  {
+   "id": "xqyFAF3XsI8",
+   "note": "Short | search 10 / views 10 (28 d) | Teams private vs shared channels: permissions and storage #Shorts"
+  },
+  {
+   "id": "8Oxi8JWjxG8",
+   "note": "Short | search 10 / views 10 (28 d) | Copilot Business Price per User? What to Check First #Shorts",
+   "title": "Copilot Business Price per User: What to Check First #Shorts"
+  },
+  {
+   "id": "_Uy3y-d5EG4",
+   "note": "Short | search 9 / views 12 (28 d) | GTA 6 Needs 212 GB? Free Up PS5 Space: What to Check First #Shorts",
+   "title": "GTA 6 Storage on PS5: Free Up 212 GB, What to Check First #Shorts"
+  },
+  {
+   "id": "Ho7HNvF5FmY",
+   "note": "Short | search 9 / views 10 (28 d) | Copilot Studio SharePoint Knowledge Source: Fix No Answers #Shorts"
+  },
+  {
+   "id": "04CGS-LUPnI",
+   "note": "Short hi | search 9 / views 10 (28 d) | cPanel Se Microsoft 365 Migration: MX Se Pehle Ye 3 Check #Shorts"
+  },
+  {
+   "id": "9Ucnx2uri00",
+   "note": "Short | search 9 / views 9 (28 d) | Azure Front Door vs Application Gateway vs Traffic Manager: Which One? #Shorts"
+  },
+  {
+   "id": "e7Z6zv00pDY",
+   "note": "Short | search 9 / views 9 (28 d) | VLOOKUP wrong value? XLOOKUP vs VLOOKUP in Excel #Shorts"
+  },
+  {
+   "id": "cImHE0xczFg",
+   "note": "long | search 8 / views 10 (28 d) | Outlook Email Stuck in Outbox: How to Fix It and Send Again"
+  },
+  {
+   "id": "z7-kJZ2-biU",
+   "note": "Short | search 8 / views 10 (28 d) | Claude Ship Setup for GitHub: 3 Things to Set First #Shorts"
+  },
+  {
+   "id": "OWdKEpCn5ok",
+   "note": "Short | search 8 / views 8 (28 d) | Security Defaults vs Conditional Access: Which One to Use #Shorts"
+  },
+  {
+   "id": "EZMUjCKlokQ",
+   "note": "Short | search 7 / views 8 (28 d) | AADSTS53003 Blocked by Conditional Access? Fix in 3 Steps #Shorts"
+  },
+  {
+   "id": "QB0lQdMu47E",
+   "note": "Short | search 7 / views 7 (28 d) | Google Drive to OneDrive: 2 Migration Manager Settings to Set First #Shorts",
+   "title": "Google Drive to OneDrive Migration: 2 Settings to Set First #Shorts"
+  },
+  {
+   "id": "Xh9UWuiIyiY",
+   "note": "Short | search 6 / views 10 (28 d) | Connect-ExchangeOnline errors: fix WAM, MFA and versions #Shorts"
+  },
+  {
+   "id": "8hTe0FGOeIk",
+   "note": "Short | search 6 / views 9 (28 d) | Emails in spam? SPF, DKIM and DMARC setup for Microsoft 365 #Shorts"
+  },
+  {
+   "id": "gr1a9THTixo",
+   "note": "Short | search 6 / views 7 (28 d) | Google Workspace to Microsoft 365: the migration order that works #Shorts",
+   "title": "Google Workspace to Microsoft 365 Migration: Order That Works #Shorts"
+  },
+  {
+   "id": "OgFl_tgNkPg",
+   "note": "Short | search 6 / views 7 (28 d) | Remove Duplicates in Excel and Count Unique Values: 3 Steps #Shorts"
+  },
+  {
+   "id": "ZX0KagvS3ys",
+   "note": "Short | search 6 / views 6 (28 d) | Zero Trust Conditional Access Policies for Microsoft 365 #Shorts"
+  },
+  {
+   "id": "t6ThcFmvIBY",
+   "note": "long | search 6 / views 6 (28 d) | Oracle Cloud Always Free Tier (2026): What You Get and the Limits"
+  },
+  {
+   "id": "igBZgoRmfgU",
+   "note": "long | search 5 / views 12 (28 d) | Outlook Notifications Not Showing on Windows 11? Fix Alerts and Sound"
+  },
+  {
+   "id": "9vRPDmYyUnc",
+   "note": "long | search 5 / views 9 (28 d) | Outlook Rules: Automatically Move or Forward Emails (Step by Step)"
+  },
+  {
+   "id": "CbHjOZl6k2E",
+   "note": "Short | search 5 / views 6 (28 d) | Excel FILTER With Multiple Criteria: Do It in 3 Steps #Shorts"
+  },
+  {
+   "id": "mN0aY5NuNrM",
+   "note": "Short | search 5 / views 5 (28 d) | Restricted Management Administrative Units in Entra #Shorts"
+  },
+  {
+   "id": "qC9gh776PnA",
+   "note": "Short | search 5 / views 5 (28 d) | Azure Functions In-Process to Isolated Worker Migration #Shorts"
+  },
+  {
+   "id": "E2vwO2xT1MA",
+   "note": "Short | search 4 / views 5 (28 d) | powercfg /batteryreport: Check Laptop Battery Health #Shorts"
+  },
+  {
+   "id": "HqLD_GomQnU",
+   "note": "long | search 4 / views 5 (28 d) | AWS Sign-In Down? US-EAST-1 Outage Nov 15: What to Do Now"
+  },
+  {
+   "id": "4s-Jj3LaUdI",
+   "note": "Short | search 4 / views 4 (28 d) | Least-Privilege Entra Admin Roles: Replace Global Admin #Shorts"
+  },
+  {
+   "id": "MWyfOCTpQPQ",
+   "note": "Short | search 4 / views 4 (28 d) | AiTM phishing token theft: scope it in Entra sign-in logs #Shorts"
+  },
+  {
+   "id": "np3rAJR754E",
+   "note": "Short | search 4 / views 4 (28 d) | Defender XDR Advanced Hunting KQL Queries for Identity Attacks #Shorts"
+  },
+  {
+   "id": "-9PQ0NgUVf4",
+   "note": "Short | search 4 / views 4 (28 d) | Open source uptime monitor that catches silent cron failures #Shorts"
+  },
+  {
+   "id": "p6aJMoXV5Bo",
+   "note": "Short | search 4 / views 4 (28 d) | PostgreSQL EXPLAIN ANALYZE changes data? Read plans safely #Shorts"
+  },
+  {
+   "id": "fcGGt4qHwlk",
+   "note": "long | search 4 / views 4 (28 d) | Migrate Google Calendar and Contacts to Outlook in Microsoft 365"
+  },
+  {
+   "id": "_TTYN0U2GQA",
+   "note": "long | search 4 / views 4 (28 d) | Copilot Studio Teams App Retirement 2027: What to Do Before February"
+  },
+  {
+   "id": "vdzYV-3et7o",
+   "note": "Short hi | search 4 / views 4 (28 d) | FREE Phishing Quiz: 10 messages, scam ya asli? | ₹0 (EpiFive)"
+  },
+  {
+   "id": "PIHnAkwN5cU",
+   "note": "Short hi | search 4 / views 4 (28 d) | Claude Ship Kaise On Karein? GitHub Setup Hinglish Mein #Shorts"
+  },
+  {
+   "id": "pRuJitK0oc8",
+   "note": "long | search 3 / views 11 (28 d) | Asked to Turn On Claude for Manufacturing? Microsoft 365 Setup",
+   "title": "Claude for Manufacturing: Microsoft 365 Setup for IT Admins"
+  },
+  {
+   "id": "_qnaI-2N5cQ",
+   "note": "long | search 3 / views 7 (28 d) | Power Automate: Email Me When a SharePoint List Item Is Added"
+  },
+  {
+   "id": "w4AcsRuCwiA",
+   "note": "long | search 3 / views 7 (28 d) | Can't Create Teams Town Halls in Viva Engage? Dec 7 Steps",
+   "title": "Viva Engage Teams Town Hall Retirement (Dec 7, 2026): What to Do"
+  },
+  {
+   "id": "DFxko_mGygc",
+   "note": "long | search 3 / views 6 (28 d) | How to Add an Email Signature in Outlook: New, Classic, Web, Mobile"
+  },
+  {
+   "id": "HiG8-SU3DlQ",
+   "note": "Short | search 3 / views 5 (28 d) | FREE Phishing Quiz: 10 messages, scam or legit? | EpiFive"
+  },
+  {
+   "id": "xsXJCuEsQlQ",
+   "note": "Short | search 3 / views 4 (28 d) | Your client can pay this GST invoice in 5 seconds: Gstzen UPI QR #Shorts"
+  },
+  {
+   "id": "NpD_z8kVHiE",
+   "note": "Short hi | search 3 / views 4 (28 d) | GTA 6 Controller Drift? Pehle Ye Test Karo Hinglish Mein #Shorts"
+  },
+  {
+   "id": "jXXcPtDZAf8",
+   "note": "long | search 3 / views 4 (28 d) | Switching to GPT-6.2 in the API? Pricing, Limits, 9 Steps",
+   "title": "GPT-6.2 API: Pricing, Limits and How to Switch (9 Steps)"
+  },
+  {
+   "id": "I9BVTAdUAAY",
+   "note": "Short | search 3 / views 3 (28 d) | Microsoft 365 usage location error: the fix in 3 steps #Shorts"
+  },
+  {
+   "id": "blHxtsOabtE",
+   "note": "Short hi | search 3 / views 3 (28 d) | FREE DPDP Consent Banner + Hindi/English Notice | Open Source (EpiFive Website Privacy Kit)",
+   "title": "FREE DPDP Consent Banner + Hindi/English Notice (Open Source)"
+  },
+  {
+   "id": "gySyvSKipg8",
+   "note": "long | search 3 / views 3 (28 d) | Teams Meeting Recap Missing? Fix It With 3 Policy Settings"
+  },
+  {
+   "id": "4rpuFigxNQs",
+   "note": "Short | search 3 / views 3 (28 d) | iPhone Slow After iOS Update? Check Battery First #Shorts"
+  },
+  {
+   "id": "nS1bE7JQ114",
+   "note": "Short | search 3 / views 3 (28 d) | AI Acceptable Use Policy for Small Business: What to Set First #Shorts"
+  },
+  {
+   "id": "eDOWQhvnUkU",
+   "note": "Short | search 2 / views 3 (28 d) | Entra Logs Log Analytics Retention: Keep Logs Longer #Shorts"
+  },
+  {
+   "id": "ZSIkgUdEr4k",
+   "note": "Short hi | search 2 / views 3 (28 d) | AADSTS53003 Blocked by Conditional Access? Fix Hinglish Mein #Shorts"
+  },
+  {
+   "id": "TYDbZzvAXg4",
+   "note": "long | search 2 / views 3 (28 d) | Outlook Stuck on Loading Profile or Not Responding: Fix It Step by Step",
+   "title": "Outlook Stuck on Loading Profile or Not Responding: How to Fix"
+  },
+  {
+   "id": "XgdZ4-VTeVQ",
+   "note": "Short | search 2 / views 2 (28 d) | FREE Email Signature Generator with your logo, ready for Outlook | EpiFive"
+  },
+  {
+   "id": "0HS-b_RnqWo",
+   "note": "Short | search 2 / views 2 (28 d) | Google Workspace backup: what Google keeps and what it misses #Shorts"
+  },
+  {
+   "id": "jn4dLIca7rY",
+   "note": "Short | search 2 / views 2 (28 d) | Azure cost optimization checklist: 3 quick checks for unused resources #Shorts",
+   "title": "Azure Cost Optimization Checklist: Find Unused Resources #Shorts"
+  },
+  {
+   "id": "hzEwxtOHuhg",
+   "note": "long | search 2 / views 2 (28 d) | SharePoint OTP Retirement: Fix Guest Access Denied With Entra B2B"
+  },
+  {
+   "id": "fnNPDuaTrfM",
+   "note": "Short | search 2 / views 2 (28 d) | Microsoft 365 Outage Alert: 3 Things to Do First #Shorts"
+  },
+  {
+   "id": "_ti_IoXiMrI",
+   "note": "long | search 2 / views 2 (28 d) | Excel FILTER With Multiple Criteria and SORT: Step by Step"
+  },
+  {
+   "id": "UoLJAZy9WDI",
+   "note": "Short | search 1 / views 6 (28 d) | Teams app permission policies and app centric management #Shorts"
+  },
+  {
+   "id": "xrMEiORCXUE",
+   "note": "long | search 1 / views 3 (28 d) | Microsoft 365 Audit Log Search: Who Deleted, Shared or Forwarded"
+  },
+  {
+   "id": "Q6Sq6gR2Rbs",
+   "note": "long | search 1 / views 2 (28 d) | Microsoft 365 Outage: Outlook Down? What to Do Right Now"
+  },
+  {
+   "id": "tZoUtsK0w7A",
+   "note": "Short | search 1 / views 2 (28 d) | Copilot Scheduled Prompts Ending Dec 31? Recreate Them First #Shorts"
+  },
+  {
+   "id": "YTfEmuxHnN8",
+   "note": "long | search 1 / views 2 (28 d) | Remove Duplicates and Count Unique Values in Excel: 5 Methods"
+  },
+  {
+   "id": "HYNZBZ9Eyzs",
+   "note": "Short | search 1 / views 1 (28 d) | eSIM vs physical SIM: what to check before you switch #Shorts"
+  },
+  {
+   "id": "_mtCz9jA7_U",
+   "note": "Short | search 1 / views 1 (28 d) | Wi-Fi Not Working on Windows 11? Run These Fixes in Order #Shorts"
+  },
+  {
+   "id": "wWhSy0bZRdw",
+   "note": "Short | search 1 / views 1 (28 d) | Microsoft 365 user offboarding checklist: right order #Shorts"
+  },
+  {
+   "id": "BiKpB1FVH6s",
+   "note": "Short | search 1 / views 1 (28 d) | Entra ID Dynamic Groups Rule Syntax: 3 Things to Check #Shorts"
+  },
+  {
+   "id": "3RW8SudRhmI",
+   "note": "long | search 1 / views 1 (28 d) | iPhone Screen Zoomed In? How to Zoom Out and Turn Off Zoom"
+  },
+  {
+   "id": "2OBJ1_OALd0",
+   "note": "long | search 1 / views 1 (28 d) | Gmail Labels to Outlook Folders After Migration: What to Expect"
+  },
+  {
+   "id": "7Z6FgRpyRck",
+   "note": "long | search 1 / views 1 (28 d) | powercfg /batteryreport: Check Laptop Battery Health on Windows"
+  },
+  {
+   "id": "HjDtAX6FUe8",
+   "note": "long | search 1 / views 1 (28 d) | Best Claude Skills GitHub Repos in 2026 and How to Vet Them"
+  },
+  {
+   "id": "F3NRevMYR04",
+   "note": "long | search 1 / views 1 (28 d) | Schedule an Email and Recall a Sent Message in Outlook",
+   "title": "How to Schedule an Email and Recall a Message in Outlook"
+  },
+  {
+   "id": "LlgGEy43HNM",
+   "note": "Short hi | search 0 / views 5 (28 d) | GTA 6 Ke Liye 212 GB Chahiye? PS5 Me Jagah Banao #Shorts"
+  },
+  {
+   "id": "XwDUAYrCcFU",
+   "note": "Short | search 0 / views 1 (28 d) | Automate Blog and Social Media Posting with Claude #Shorts"
+  },
+  {
+   "id": "p7XnvMVj1J4",
+   "note": "Short | search 0 / views 1 (28 d) | 5.7.520 External Forwarding Blocked in Exchange Online: Fix #Shorts"
+  },
+  {
+   "id": "HIYcFbd12Zo",
+   "note": "Short | search 0 / views 1 (28 d) | Business Missing in ChatGPT? What to Check First #Shorts",
+   "title": "How to Claim Your Business in ChatGPT (Business Hub) #Shorts"
+  },
+  {
+   "id": "NE3IOB-GjeM",
+   "note": "Short | search 0 / views 0 (28 d) | Autodiscover Outlook Not Working? Microsoft 365 Fix in 3 Checks #Shorts"
+  },
+  {
+   "id": "e1AEun3Yqng",
+   "note": "Short | search 0 / views 0 (28 d) | Key Vault RBAC vs Access Policies: Switch Without an Outage #Shorts"
+  },
+  {
+   "id": "FK1wZU-PHMo",
+   "note": "Short | search 0 / views 0 (28 d) | AWS Cloud Practitioner vs AZ-900: Which to Take First? #Shorts"
+  },
+  {
+   "id": "ullQ2J_TWu8",
+   "note": "Short | search 0 / views 0 (28 d) | n8n vs Make vs Zapier: What Do You Actually Pay For? #Shorts"
+  },
+  {
+   "id": "cIrtNnjZMyU",
+   "note": "Short hi | search 0 / views 0 (28 d) | FREE Email Security Score: apne domain ko A se F grade karo | ₹0 (EpiFive)"
+  },
+  {
+   "id": "SakBGxEwrP0",
+   "note": "Short | search 0 / views 0 (28 d) | pgvector query ignoring the index? HNSW vs IVFFlat fix #Shorts"
+  },
+  {
+   "id": "XlyZ9l1D-BI",
+   "note": "Short hi | search 0 / views 0 (28 d) | Entra ID Dynamic Group Rule Fail? 3 Fix Hinglish Mein #Shorts"
+  },
+  {
+   "id": "2EyURDEylhI",
+   "note": "Short hi | search 0 / views 0 (28 d) | FREE Google Analytics Alternative, bina cookies | 1.5 KB script, Open Source (Pulsezen)",
+   "title": "FREE Google Analytics Alternative bina cookies: Pulsezen Open Source"
+  },
+  {
+   "id": "EJcyxAFMVcU",
+   "note": "long | search 0 / views 0 (28 d) | Autodiscover Outlook Not Working: Microsoft 365 Fixes"
+  },
+  {
+   "id": "mOydEPum5Ig",
+   "note": "Short | search 0 / views 0 (28 d) | Someone Sending Email From Your Domain? Stop It With DMARC #Shorts"
+  },
+  {
+   "id": "oeZLcEyrL2M",
+   "note": "long | search 0 / views 0 (28 d) | Look Up to the Left and Avoid #N/A: XLOOKUP vs VLOOKUP in Excel"
+  },
+  {
+   "id": "CTLjBgxbAeU",
+   "note": "Short | search 0 / views 0 (28 d) | FREE Google Analytics Alternative, no cookies | 1.5 KB script, Open Source (Pulsezen)",
+   "title": "FREE Google Analytics Alternative, No Cookies: Pulsezen (Open Source)"
+  },
+  {
+   "id": "qZV_DRNzqKo",
+   "note": "long | search 0 / views 0 (28 d) | Error Code 53003 (AADSTS53003): Blocked by Conditional Access Fix"
+  },
+  {
+   "id": "cKdPtq6VQUo",
+   "note": "Short | search 0 / views 0 (28 d) | FREE Email Security Score: grade your domain A to F | EpiFive"
+  },
+  {
+   "id": "51hZYvai1Bg",
+   "note": "Short | search 0 / views 0 (28 d) | Get-MessageTraceV2 Syntax and Limits: Message Trace V2 in 3 Checks #Shorts"
+  },
+  {
+   "id": "_C4xp0uhWPY",
+   "note": "Short hi | search 0 / views 0 (28 d) | Get-MessageTraceV2 Limits Hinglish Mein: 10 Din Per Query #Shorts"
+  },
+  {
+   "id": "ArWwLorXKK8",
+   "note": "Short | search 0 / views 0 (28 d) | FREE DPDP Consent Banner for Indian websites | Open Source (EpiFive Website Privacy Kit)",
+   "title": "FREE DPDP Consent Banner for Indian Websites (Open Source)"
+  },
+  {
+   "id": "4d0cbdraW1s",
+   "note": "long | search 0 / views 0 (28 d) | Get-MessageTraceV2: Message Trace Syntax and Limits in Exchange Online"
+  },
+  {
+   "id": "CU2Dj2BMUCA",
+   "note": "Short hi | search 0 / views 0 (28 d) | Outlook Autodiscover Error? Microsoft 365 Fix Hinglish Mein #Shorts"
+  },
+  {
+   "id": "KHe4ZKFmiU8",
+   "note": "long | search 0 / views 0 (28 d) | Entra ID Dynamic Group Rules: Syntax and Examples That Work"
+  },
+  {
+   "id": "RPHarrOn6ug",
+   "note": "long | search 0 / views 0 (28 d) | Claude Prompts for Work: Copy-Paste Templates for Email, Excel and Reports",
+   "title": "Claude Prompts for Work: Copy-Paste Templates (Email, Excel, Reports)"
+  },
+  {
+   "id": "IpHUXL4dCUI",
+   "note": "Short | search 0 / views 0 (28 d) | FAA Ground Stop Blamed on AI? What IT Should Check #Shorts"
+  },
+  {
+   "id": "KgDWdG_dJSs",
+   "note": "Short | search 0 / views 0 (28 d) | Nvidia CEO Transition? What IT Buyers Should Check #Shorts"
+  },
+  {
+   "id": "xy0VaGhiPOo",
+   "note": "long | search 0 / views 0 (28 d) | Split Text in Excel With TEXTSPLIT and Combine It With TEXTJOIN",
+   "title": "Excel TEXTSPLIT and TEXTJOIN: Split and Combine Text Step by Step"
+  }
+ ]
+}

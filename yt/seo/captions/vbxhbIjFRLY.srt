@@ -1,0 +1,68 @@
+1
+00:00:00,090 --> 00:00:03,413
+Riya: Max, my Defender for Identity alerts are retiring!
+
+2
+00:00:03,903 --> 00:00:08,673
+Max: Two classic alerts, Remote code execution attempt and pass-the-hash,
+
+3
+00:00:08,673 --> 00:00:11,900
+Max: go away after rollout. Migrate in three steps.
+
+4
+00:00:12,210 --> 00:00:16,361
+Max: Step one. Search Message Center for MC1552387,
+
+5
+00:00:16,361 --> 00:00:23,581
+Max: then list every automation that uses the two alert titles or their External IDs.
+
+6
+00:00:24,071 --> 00:00:27,237
+Riya: Why the automation list? I only read the alerts.
+
+7
+00:00:27,726 --> 00:00:35,264
+Max: Because playbooks, notification rules and dashboards keyed to those names will stop firing once the alerts are gone.
+
+8
+00:00:35,574 --> 00:00:40,773
+Max: Step two. Build a custom detection rule from Microsoft's published query in advanced hunting,
+
+9
+00:00:40,773 --> 00:00:42,730
+Max: and run it every twenty four hours.
+
+10
+00:00:43,220 --> 00:00:45,265
+Riya: Can I just switch the old alerts off meanwhile?
+
+11
+00:00:45,875 --> 00:00:49,524
+Max: No. Keep the old alerts running until Microsoft turns them off,
+
+12
+00:00:49,524 --> 00:00:51,725
+Max: and compare the new rule against them.
+
+13
+00:00:52,035 --> 00:00:53,839
+Max: Step three. For pass-the-hash,
+
+14
+00:00:53,839 --> 00:00:57,447
+Max: confirm your devices are onboarded to Defender for Endpoint,
+
+15
+00:00:57,447 --> 00:00:59,071
+Max: so that coverage continues.
+
+16
+00:00:59,561 --> 00:01:02,685
+Riya: Now my Defender for Identity alerts are covered.
+
+17
+00:01:02,685 --> 00:01:06,655
+Riya: Full guide on epifive.com. Like and subscribe for more fixes!
+
