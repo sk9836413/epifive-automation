@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-01T12:09:08.681Z",
+ "lastScan": "2026-12-01T13:16:56.306Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -8342,14 +8342,16 @@
    "category": "launch",
    "date": "2026-12-01T17:25:00.000Z",
    "updated": null,
-   "summary": "",
+   "summary": "A summary of performance under the Citizen’s Charter of Reserve Bank of India (RBI) during the month of November 2026 is given below – Description No. of Applications A Applications pending at the beginning of the month 2,498 B Applications received during the month 16,506 C Referred back to applica",
    "first": "2026-12-01T12:09:08.681Z",
-   "score": -1,
+   "score": 0,
    "reasons": [
-    "-1 source rbi-press"
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"India\"",
+    "re-scored (was -1)"
    ],
    "status": "below",
-   "hash": "cb5c876f"
+   "hash": "464797b8"
   },
   "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64092": {
    "title": "State Government Securities - Full Auction Result",
@@ -9029,6 +9031,125 @@
    ],
    "status": "below",
    "hash": "27f28fc5"
+  },
+  "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html": {
+   "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+   "link": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-01T12:36:27.000Z",
+   "updated": null,
+   "summary": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions. Software supply chain security company JFrog said today it",
+   "first": "2026-12-01T13:16:56.306Z",
+   "score": 9,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"Hackers\"",
+    "+4 major platform (github, windows)",
+    "+1 user data or credentials exposed"
+   ],
+   "status": "below",
+   "hash": "20fe541e"
+  },
+  "https://salesforce.com/news/press-releases/2026/12/01/missionforce-foundry-launch": {
+   "title": "Salesforce Launches Missionforce Foundry to Give Government and Regulated Industries the Power to Build and Control Their Own Models",
+   "link": "https://www.salesforce.com/news/press-releases/2026/12/01/missionforce-foundry-launch/",
+   "source": "salesforce-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-01T13:00:00.000Z",
+   "updated": null,
+   "summary": "The new sovereign platform enables agencies and regulated organizations to train and customize models, agents, and applications within the environments their missions demand, including classified and air-gapped deployments Expanded NVIDIA collaboration brings enhanced NVIDIA Nemotron open models int",
+   "first": "2026-12-01T13:16:56.306Z",
+   "score": 4,
+   "reasons": [
+    "+1 niche (agents)",
+    "+2 launch \"Launches\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "58c8730c"
+  },
+  "https://news.sap.com/2026/12/systems-mission-usda-takes-on-generational-challenge": {
+   "title": "The Systems Behind the Mission: USDA Takes on a Generational Challenge",
+   "link": "https://news.sap.com/2026/12/systems-mission-usda-takes-on-generational-challenge/",
+   "source": "sap-news",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-01T13:15:00.000Z",
+   "updated": null,
+   "summary": "The USDA has launched one of the most consequential federal payroll modernization efforts in recent history.",
+   "first": "2026-12-01T13:16:56.306Z",
+   "score": -2,
+   "reasons": [
+    "-1 source sap-news",
+    "+2 launch \"launched\"",
+    "-3 corporate/announcement \"Mission\""
+   ],
+   "status": "below",
+   "hash": "a3de299e"
+  },
+  "https://news.sap.com/2026/12/how-ai-reshapes-sap-s4hana-migration": {
+   "title": "How AI Is Reshaping the SAP S/4HANA Journey",
+   "link": "https://news.sap.com/2026/12/how-ai-reshapes-sap-s4hana-migration/",
+   "source": "sap-news",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-01T12:15:00.000Z",
+   "updated": null,
+   "summary": "The foundation for an AI-ready enterprise is built during the SAP S/4HANA transition, not after it.",
+   "first": "2026-12-01T13:16:56.306Z",
+   "score": -1,
+   "reasons": [
+    "-1 source sap-news"
+   ],
+   "status": "below",
+   "hash": "11415951"
+  },
+  "https://veeam.com/blog/veeam-data-platform-v13-2-upgrade.html": {
+   "title": "Veeam Data Platform v13.2 is here: Why the best time to upgrade is before you need to recover",
+   "link": "https://www.veeam.com/blog/veeam-data-platform-v13-2-upgrade.html",
+   "source": "veeam-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-01T12:59:56.000Z",
+   "updated": null,
+   "summary": "As you've probably heard, on Nov. 13, the FAA halted every departing flight in the U.S. for nearly five hours after its air traffic communications network became unstable, and more than 12,000 flights were canceled before the system caught up. The culprit wasn’t a cyberattack or a rogue AI agent. Th",
+   "first": "2026-12-01T13:16:56.306Z",
+   "score": 12,
+   "reasons": [
+    "-1 source veeam-blog",
+    "+1 niche (agent)",
+    "+2 launch \"is here\"",
+    "+2 user steps \"upgrade\"",
+    "+1 launch in the headline",
+    "+6 product release \"Veeam Data Platform v13.2\"",
+    "+1 autocomplete (9)"
+   ],
+   "status": "queued",
+   "hash": "1a3d6f1c"
+  },
+  "https://sophos.com/en-us/security-advisories/sophos-sa-20261201-apache-http2": {
+   "title": "Advisory: Apache HTTP Server HTTP/2 Vulnerability (CVE-2026-119618)",
+   "link": "https://www.sophos.com/en-us/security-advisories/sophos-sa-20261201-apache-http2",
+   "source": "sophos-advisories",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-01T00:00:00.000Z",
+   "updated": null,
+   "summary": "Severity: High CVE: CVE-2026-119618 First Published: Tue, 01 Dec 2026 11:00:00 GMT Updated: Tue, 01 Dec 2026 00:00:00 GMT Publication ID: sophos-sa-20261201-apache-http2 Article Version: 1",
+   "first": "2026-12-01T13:16:56.306Z",
+   "score": 3,
+   "reasons": [
+    "-1 source sophos-advisories",
+    "+2 vulnerability \"Vulnerability\"",
+    "+2 user action \"Advisory\"",
+    "covered by /blog/apache-http-server-http2-rce-cve-2026-119618-patch"
+   ],
+   "status": "duplicate",
+   "hash": "8f76a631",
+   "post": "apache-http-server-http2-rce-cve-2026-119618-patch"
   }
  },
  "devices": {},
@@ -9063,30 +9184,6 @@
   ]
  },
  "trends": {
-  "security:google|c0037948": {
-   "first": "2026-11-27T12:10:01.000Z",
-   "decision": "queued",
-   "key": "security:google",
-   "title": "Sources: the US Air Force recently discovered a breach of Cloud One, which combines Microsoft, Amazon, Oracle, and Google clouds to power Air Force applications",
-   "titles": [
-    "Sources: the US Air Force recently discovered a breach of Cloud One, which combines Microsoft, Amazon, Oracle, and Google clouds to power Air Force applications"
-   ],
-   "links": [
-    "https://www.reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27/"
-   ],
-   "link": "https://www.reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27/",
-   "outlets": [
-    "Reuters"
-   ],
-   "techmeme": true,
-   "category": "incident",
-   "topic": "security-identity",
-   "parkOnly": false,
-   "last": "2026-11-27T12:10:01.000Z",
-   "date": "2026-11-27T12:10:01.000Z",
-   "score": 11,
-   "ref": "https://reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27"
-  },
   "security:sap|9bfda55b": {
    "first": "2026-11-27T16:35:08.000Z",
    "decision": "queued",
@@ -9258,7 +9355,9 @@
     "Nvidia, in collaboration with SpaceX, has adapted its chips for space; the launch is scheduled for 2027",
     "Nvidia, SpaceX Launch Computing Hardware for Data Centers in Space",
     "NVIDIA Unveils Rubin AI System for Orbit With SpaceX",
-    "Nvidia unveils Kyber Galaxy, a 72-GPU AI system for SpaceX orbital data centers"
+    "Nvidia unveils Kyber Galaxy, a 72-GPU AI system for SpaceX orbital data centers",
+    "Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral",
+    "Nvidia debuts space-based AI server for orbital data centers designed with SpaceX"
    ],
    "links": [
     "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html",
@@ -9268,7 +9367,9 @@
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxNenRXYUxheG81M0VLVXNuVHNZNDdJZWxnMHZ4VHJPeGIwajJ4N3pWSVprcklvRHNwSXZDQ3V5UEpGX2dVeDRWVGM5QVpsdFVadkVuVks5NmpfTEVqNlVTVy1reFRWMTQzUG9EOW5RS0xteURnb2g3NmtMTWRkb3hyVU03VkRoZjFTeEV1Z2VhU2ZlVklPVWtPalJkbDg1T00z?oc=5",
     "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcVZRUm5IMWtwLXhXOHdOMzJ3TXpsaWljNVlGdWtQQUZWMGFweEpJZ0FsbWRWNzhyY3pPcUkwelBvS21rOGVMMldRQ0J6T2U0ZExLVjk3M040R2Q0Z2FBWWNteXU4cEp3UzdVeDJUM2JjaTZ1WFQ2Ni1RZmFFNDc5ZVA0ZG4taDBGdkZMTHBLQkdNakFZMTg0S2VjRUpHemtpRHc?oc=5",
     "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZ2Z4U1AwUWFJWDYyZ0NzTlZPZnpsT3BrNlZkYlRmZTZwMVZlNVFSWFlqWDhtYXZjYWxLS1lGOVBQcUdKb25qdktSTUthOTc5S2w0MHp6ZENWZF9Gd0UtUGVmeDRZc1JDd0Y5UlcyS1hHbVJMcm81NWdQTk1rY3dWMTYxNE1sNFh5ZHhwZzdZbWotN0JSMWtQNVpzYlVYUW9yUTRyV0g5S1V6Z1RmTkhzMmRfYXJOVlNwUy1vdFdCLTJMeHktNWFFeDAxOVg?oc=5",
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVFlnZ21WWjE5R2xDUE9HeW1lVnFGeDNhTTNsdVlSSkEtZFA4MnpqUXdCbktDZzJhSGl1OU1Ia2NLUWxTSXoxSlMzSURHZ3ZGTEhMLUdlWUFEMV8wUEV0YUxZZ1k1UVNLd2ZBaEhKSE5BcE9BdnBld29HbGpRaGdvMWRmODl2ajAxS3NXUm84SllHeXlHa2ZxazBQeEo3dXZGcUtlRW1tb2ZyRC14c1dfWFpxVHExaXRwSTc0?oc=5"
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVFlnZ21WWjE5R2xDUE9HeW1lVnFGeDNhTTNsdVlSSkEtZFA4MnpqUXdCbktDZzJhSGl1OU1Ia2NLUWxTSXoxSlMzSURHZ3ZGTEhMLUdlWUFEMV8wUEV0YUxZZ1k1UVNLd2ZBaEhKSE5BcE9BdnBld29HbGpRaGdvMWRmODl2ajAxS3NXUm84SllHeXlHa2ZxazBQeEo3dXZGcUtlRW1tb2ZyRC14c1dfWFpxVHExaXRwSTc0?oc=5",
+    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSEJhbWNaZEFyR1BZSkVQdTZacGtDQVktcEU5TnQ1NTBEa0ZwZl9iMDJqUGFVOENtUFZSNXdFR0dFM0hTSnVIWjZROHZMSGtpOGNGOFgzSDZhNGVkbUYyUUNaTTdsM1hfZUxoQ0RNYkk2SFE2akFBQ0VUZ0RaQVB1NWQwbHNsYnJ2Njk3ay1QbF9FZ2RVMVIzTE5VOG53U1FySnA3Mzk1Y2dRUUtNX09QTjVPRGZIMmo0NnFOSlhfSVk4eU5kVDJyWW9wUUZuT042NE1xRjI5Mms?oc=5",
+    "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNek5OQ2tlVm1EZy1Xenl0aXlaNXBNQnRaYTNpRXFjcmRFY3RjVFM4ZmVqV2F0ZTd1LUNYTDl5VGVGMkt0TndYb0JLZ1B2aEJWT0NqZnVUbVdwRzE3Nk10Qy1Xc1htZFg3NlRvQjN4ZV9rZEM3bE5XUWY0Vy12Y3VVWXpmQ2NGU3Rpb1ptUlVRdUFfZjhNTWpIWWU4enZtQ3MwYnNjbU94aDdiLXJKSEkxbW83c3JTTUNQc1owdnltcjNYUEhEdUNpTE10elQ1c0E0cHNSYlg3bDRGZlhmYWtEUzV4QQ?oc=5"
    ],
    "link": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html",
    "outlets": [
@@ -9278,17 +9379,24 @@
    "category": "launch",
    "topic": "ai-automation",
    "parkOnly": false,
-   "last": "2026-12-01T11:01:20.000Z",
-   "date": "2026-12-01T11:01:20.000Z",
+   "last": "2026-12-01T12:56:57.000Z",
+   "date": "2026-12-01T12:56:57.000Z",
    "score": 11,
    "ref": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
   }
  },
  "missedCheck": {
-  "day": "2026-11-30",
-  "at": "2026-11-30T13:16:55.097Z",
-  "checked": 0,
+  "day": "2026-12-01",
+  "at": "2026-12-01T13:16:56.306Z",
+  "checked": 1,
   "covered": 0,
-  "items": []
+  "items": [
+   {
+    "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
+    "link": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+    "why": "below, score 8, claude-articles",
+    "parked": false
+   }
+  ]
  }
 }

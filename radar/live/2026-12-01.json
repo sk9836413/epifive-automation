@@ -2,7 +2,7 @@
  "date": "2026-12-01",
  "title": "Tech news today, 1 December 2026",
  "published": "2026-11-30T23:37:50.937Z",
- "updated": "2026-12-01T12:09:08.681Z",
+ "updated": "2026-12-01T13:16:56.306Z",
  "items": [
   {
    "id": "e16fa188",
@@ -1223,7 +1223,149 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "72a07a3c",
+   "key": "https://salesforce.com/news/press-releases/2026/12/01/missionforce-foundry-launch",
+   "time": "2026-12-01T13:00:00.000Z",
+   "seen": "2026-12-01T13:16:56.306Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Salesforce Launches Missionforce Foundry to Give Government and Regulated Industries the Power to Build and Control Their Own Models",
+   "summary": "The new sovereign platform enables agencies and regulated organizations to train and customize models, agents, and applications within the environments their missions demand, including classified and air-gapped deployments Expanded NVIDIA collaboration brings enhanced NVIDIA Nemotron open models into Missionforce Foundry to turn text, audio, and imagery into actionable intelligence EMBERPOINT is deploying Missionforce Foundry as […]",
+   "lines": [
+    "Salesforce launched Missionforce Foundry, a sovereign platform that lets government agencies and regulated organizations train and customize models, agents, and applications, including in classified and air-gapped deployments.",
+    "An expanded NVIDIA collaboration brings NVIDIA Nemotron open models into the platform to turn text, audio, and imagery into actionable intelligence.",
+    "IT teams in government and regulated industries can keep model and application development within the environments their missions require."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Salesforce Newsroom",
+    "url": "https://www.salesforce.com/news/press-releases/2026/12/01/missionforce-foundry-launch/"
+   },
+   "sourceId": "salesforce-news",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 5,
+   "story": null
+  },
+  {
+   "id": "b220a1cc",
+   "key": "https://veeam.com/blog/veeam-data-platform-v13-2-upgrade.html",
+   "time": "2026-12-01T12:59:56.000Z",
+   "seen": "2026-12-01T13:16:56.306Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Veeam Data Platform v13.2 is here: Why the best time to upgrade is before you need to recover",
+   "summary": "As you've probably heard, on Nov. 13, the FAA halted every departing flight in the U.S. for nearly five hours after its air traffic communications network became unstable, and more than 12,000 flights were canceled before the system caught up. The culprit wasn’t a cyberattack or a rogue AI agent. The FAA ended up tracing it back to a new router being deployed by its network provider. However, it’s still a clear reminder of how fast one simple change can take critical operations offline, and how long the ripples of recovery can take once it does. This is further complicated when you add attackers who deliberately go after data repositories and identity systems to break the recovery path itsel",
+   "lines": [
+    "Veeam released Veeam Data Platform v13.2, according to its blog post.",
+    "The post says the best time to upgrade is before a recovery is needed.",
+    "The post cites an FAA outage in which a single network change halted departing U.S. flights for nearly five hours, showing how one change can take critical operations offline."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Veeam Blog",
+    "url": "https://www.veeam.com/blog/veeam-data-platform-v13-2-upgrade.html"
+   },
+   "sourceId": "veeam-blog",
+   "sourceMax": 1,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "19eedc6c",
+   "key": "https://sophos.com/en-us/security-advisories/sophos-sa-20261201-apache-http2",
+   "time": "2026-12-01T00:00:00.000Z",
+   "seen": "2026-12-01T13:16:56.306Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Advisory: Apache HTTP Server HTTP/2 Vulnerability (CVE-2026-119618)",
+   "summary": "Severity: High CVE: CVE-2026-119618 First Published: Tue, 01 Dec 2026 11:00:00 GMT Updated: Tue, 01 Dec 2026 00:00:00 GMT Publication ID: sophos-sa-20261201-apache-http2 Article Version: 1",
+   "lines": [
+    "Sophos published a high-severity advisory on an Apache HTTP Server HTTP/2 vulnerability, CVE-2026-119618.",
+    "The advisory was first published on Dec. 1, 2026.",
+    "IT teams running Apache HTTP Server should review the advisory to assess their exposure."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Sophos Security Advisories",
+    "url": "https://www.sophos.com/en-us/security-advisories/sophos-sa-20261201-apache-http2"
+   },
+   "sourceId": "sophos-advisories",
+   "reported": false,
+   "also": [],
+   "post": "apache-http-server-http2-rce-cve-2026-119618-patch",
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "145ce1ac",
+   "key": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+   "time": "2026-12-01T12:36:27.000Z",
+   "seen": "2026-12-01T13:16:56.306Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+   "summary": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions. Software supply chain security company JFrog said today it identified 3,501 Hugging Face Spaces, the AI platform's hosted app pages, linked to 1,559",
+   "lines": [
+    "Reported by The Hacker News: Attackers flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware.",
+    "The one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions.",
+    "JFrog, a software supply chain security company, said it identified 3,501 Hugging Face Spaces, the platform's hosted app pages, in connection with these lures.",
+    "Users of developer and gaming platforms may be exposed to credential-stealing malware disguised as cheat tools."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 9,
+   "story": null
+  },
+  {
+   "id": "f3b1af13",
+   "key": "https://theprint.in/judiciary/exclusive-behind-a-website-takedown-there-could-very-well-be-a-fake-court-order-govt-admits-verification-gap-to-sc/3113556",
+   "time": "2026-12-01T02:00:49.000Z",
+   "seen": "2026-12-01T13:16:56.306Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "EXCLUSIVE: Behind a website takedown could be a fake court order. Govt admits verification gap to SC",
+   "summary": "SC-appointed committee was examining the wider use of forged notices, summonses and judicial orders in cyber fraud, including digital arrest scams.",
+   "lines": [
+    "Reported by ThePrint: Tech: The government has admitted a verification gap to the SC over a website takedown that could have been based on a fake court order.",
+    "An SC-appointed committee was examining the wider use of forged notices, summonses, and judicial orders in cyber fraud, including digital arrest scams.",
+    "Organizations that act on legal takedown or enforcement requests should verify the authenticity of court documents, since forged orders are being used in fraud."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "ThePrint: Tech",
+    "url": "https://theprint.in/judiciary/exclusive-behind-a-website-takedown-there-could-very-well-be-a-fake-court-order-govt-admits-verification-gap-to-sc/3113556/"
+   },
+   "sourceId": "theprint-tech",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "42 technology updates from official sources, updated hourly: Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution; Claude Opus 4.8 (fast) deprecated on November 30, 2026; L3Harris blames router incompatibility in US ground stop."
+ "description": "47 technology updates from official sources, updated hourly: Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution; Claude Opus 4.8 (fast) deprecated on November 30, 2026; L3Harris blames router incompatibility in US ground stop."
 }
