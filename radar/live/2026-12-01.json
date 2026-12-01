@@ -2,7 +2,7 @@
  "date": "2026-12-01",
  "title": "Tech news today, 1 December 2026",
  "published": "2026-11-30T23:37:50.937Z",
- "updated": "2026-12-01T03:43:47.184Z",
+ "updated": "2026-12-01T05:13:18.543Z",
  "items": [
   {
    "id": "e16fa188",
@@ -760,7 +760,35 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "48d996b7",
+   "key": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+   "time": "2026-12-01T05:10:24.000Z",
+   "seen": "2026-12-01T05:13:18.543Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-61500 (CVSS v4 score: 9.3) - A use of cryptographically weak pseudo-random number generator",
+   "lines": [
+    "Reported by The Hacker News: On Monday, CISA added two security flaws affecting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.",
+    "One listed flaw, CVE-2026-61500, has a CVSS v4 score of 9.3 and involves a cryptographically weak pseudo-random number generator.",
+    "Hackers are exploiting Rejetto HFS to target Check Point servers. IT teams running HFS or TYPO3 should check their exposure to these flaws."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "26 technology updates from official sources, updated hourly: Claude Opus 4.8 (fast) deprecated on November 30, 2026; Vulnerability in Oracle OpenJDK (Java4Shell) Affecting Cisco Products: November 2026; German drugstore dm discloses Bazaarvoice customer data breach."
+ "description": "27 technology updates from official sources, updated hourly: Claude Opus 4.8 (fast) deprecated on November 30, 2026; Vulnerability in Oracle OpenJDK (Java4Shell) Affecting Cisco Products: November 2026; German drugstore dm discloses Bazaarvoice customer data breach."
 }
