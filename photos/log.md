@@ -19,3 +19,4 @@
 - 2026-11-28 | android-phone-adware-popup-ads-remove | slides 7 (recent) | fb: https://www.facebook.com/1428744796978054_122127995913497479 | ig: https://www.instagram.com/p/DgSWGncjZOq/
 - 2026-11-29 | package-delivery-text-scam-usps-ups-fedex | slides 8 (planned) | fb: https://www.facebook.com/1428744796978054_122128338951497479 | ig: https://www.instagram.com/p/DgUq5YkEZWi/
 - 2026-11-30 | holiday-laptop-buying-checklist-us | slides 7 (planned) | fb: https://www.facebook.com/1428744796978054_122128570563497479 | ig: https://www.instagram.com/p/DgXMzSOEfe_/
+- 2026-12-01 | marketplace-scams-facebook-offerup-craigslist-avoid | slides 7 (planned) | fb: https://www.facebook.com/1428744796978054_122128764363497479 | ig: error POST /17841419378128248/media_publish: An unexpected error has occurred. Please retry your request later. (code 2)
