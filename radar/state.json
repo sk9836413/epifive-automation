@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-02T10:58:04.699Z",
+ "lastScan": "2026-12-02T13:16:56.544Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -5439,8 +5439,9 @@
     "+2 user steps \"admins can\"",
     "+1 plans/price/availability \"region\""
    ],
-   "status": "below",
-   "hash": "ddce3190"
+   "status": "parked",
+   "hash": "ddce3190",
+   "parkedAt": "2026-12-02T13:16:56.544Z"
   },
   "https://mistral.ai/news/mistral-multimodal-embed": {
    "title": "Introducing Mistral Multimodal Embed",
@@ -11830,6 +11831,244 @@
    ],
    "status": "below",
    "hash": "9c8961b8"
+  },
+  "https://techcommunity.microsoft.com/t5/windows-it-pro-blog/windows-news-you-can-use-november-2026/ba-p/4552397": {
+   "title": "Windows news you can use: November 2026",
+   "link": "https://techcommunity.microsoft.com/t5/windows-it-pro-blog/windows-news-you-can-use-november-2026/ba-p/4552397",
+   "source": "tc-windows-itpro",
+   "topic": "how-to-tips",
+   "category": "launch",
+   "date": "2026-12-01T22:24:21.000Z",
+   "updated": null,
+   "summary": "November was a busy month for Windows, with Microsoft Ignite bringing a wave of announcements across security, management, and Windows Server. There's also plenty of practical news to catch up on, from new Windows 11 features and update management capabilities to guidance that can help you prepare f",
+   "first": "2026-12-02T13:16:56.544Z",
+   "score": 8,
+   "reasons": [
+    "+1 source tc-windows-itpro",
+    "+3 niche (windows 11, windows)",
+    "+2 launch \"available now\"",
+    "+2 user steps \"you can\""
+   ],
+   "status": "below",
+   "hash": "22edd596"
+  },
+  "https://techcommunity.microsoft.com/t5/windows-it-pro-blog/introducing-ctrl-manage-your-shortcut-to-practical-windows/ba-p/4560916": {
+   "title": "Introducing Ctrl + Manage: Your shortcut to practical Windows management",
+   "link": "https://techcommunity.microsoft.com/t5/windows-it-pro-blog/introducing-ctrl-manage-your-shortcut-to-practical-windows/ba-p/4560916",
+   "source": "tc-windows-itpro",
+   "topic": "how-to-tips",
+   "category": "launch",
+   "date": "2026-12-01T18:53:36.000Z",
+   "updated": null,
+   "summary": "Keeping up with Windows management shouldn't require piecing together announcements, documentation, and demos just to understand what matters for your environment. Release notes can tell you what changed, but they don't always tell you why it matters, where it fits, or what you should do next. That'",
+   "first": "2026-12-02T13:16:56.544Z",
+   "score": 7,
+   "reasons": [
+    "+1 source tc-windows-itpro",
+    "+1 niche (windows)",
+    "+2 launch \"Introducing\"",
+    "+2 user steps \"you can\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "c02807fb"
+  },
+  "https://bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions": {
+   "title": "WhatsApp blocks logins on iPhones running older iOS versions",
+   "link": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-02T13:05:42.000Z",
+   "updated": null,
+   "summary": "WhatsApp is logging out all users on outdated iPhones to protect them from malware attacks that could compromise their devices [...]",
+   "first": "2026-12-02T13:16:56.544Z",
+   "score": 10,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+3 incident \"malware\"",
+    "+4 major platform (whatsapp, ios)",
+    "+1 user data or credentials exposed",
+    "+1 category (Security)",
+    "covered by /blog/telegram-iphone-outdated-ios-warning-what-to-do"
+   ],
+   "status": "duplicate",
+   "hash": "2512d989",
+   "post": "telegram-iphone-outdated-ios-warning-what-to-do"
+  },
+  "https://bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials": {
+   "title": "HPE warns of hardcoded credentials in Networking COP platform",
+   "link": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-02T11:31:04.000Z",
+   "updated": null,
+   "summary": "Hewlett Packard Enterprise (HPE) released security updates to patch 21 vulnerabilities in its Networking Central On-Premises (COP) management platform, including two maximum-severity hardcoded credentials flaws. [...]",
+   "first": "2026-12-02T13:16:56.544Z",
+   "score": 6,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+2 vulnerability \"vulnerabilities\"",
+    "+2 user action \"security updates\"",
+    "+1 category (Security)"
+   ],
+   "status": "below",
+   "hash": "eb76c020"
+  },
+  "https://news.lenovo.com/hitachi-simplifies-pc-operations-with-lenovo-truscale-daas": {
+   "title": "Hitachi Simplifies Global PC Operations and Supports Future AI Adoption with Lenovo TruScale Device as a Service",
+   "link": "https://news.lenovo.com/hitachi-simplifies-pc-operations-with-lenovo-truscale-daas/",
+   "source": "lenovo-news",
+   "topic": "laptops-hardware",
+   "category": "launch",
+   "date": "2026-12-02T10:59:22.000Z",
+   "updated": null,
+   "summary": "By standardizing PC operations at scale, Hitachi aims to reduce operational complexity, improve cost efficiency, and strengthen governance and security across its global business",
+   "first": "2026-12-02T13:16:56.544Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "674bec32"
+  },
+  "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/an-ai-super-agent-for-90-000-employees-cisco-doing-it.html": {
+   "title": "An AI super-agent for 90,000 employees? Cisco’s doing it.",
+   "link": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/an-ai-super-agent-for-90-000-employees-cisco-doing-it.html?source=rss",
+   "source": "cisco-newsroom",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-02T13:00:00.000Z",
+   "updated": null,
+   "summary": "With MyAgent, Cisco takes a leap forward in AI adoption — empowering its global workforce with a proactive, secure agentic assistant for all. More RSS Feeds: https://newsroom.cisco.com/c/r/newsroom/en/us/rss-feeds.html",
+   "first": "2026-12-02T13:16:56.544Z",
+   "score": 0,
+   "reasons": [
+    "-1 source cisco-newsroom",
+    "+1 niche (agent)"
+   ],
+   "status": "below",
+   "hash": "d2b39ddd"
+  },
+  "https://news.sap.com/2026/12/assistance-dogs-sap-workplace-colleagues-on-four-paws": {
+   "title": "Colleagues on Four Paws: Assistance Dogs at SAP",
+   "link": "https://news.sap.com/2026/12/assistance-dogs-sap-workplace-colleagues-on-four-paws/",
+   "source": "sap-news",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-02T11:15:00.000Z",
+   "updated": null,
+   "summary": "Freya as an important part of how he manages everyday life, both at home and at work",
+   "first": "2026-12-02T13:16:56.544Z",
+   "score": -1,
+   "reasons": [
+    "-1 source sap-news"
+   ],
+   "status": "below",
+   "hash": "d25c370f"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64104": {
+   "title": "RBI releases Annual Report of Ombudsman Scheme, 2025-26",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64104",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-02T17:05:00.000Z",
+   "updated": null,
+   "summary": "The Reserve Bank of India released the Annual Report of the Ombudsman Scheme for the period April 1, 2025 to March 31, 2026 . The Annual Report covers the activities under the RB-IOS, 2021 as well as major developments during the year in consumer education and protection and the way forward. This ye",
+   "first": "2026-12-02T13:16:56.544Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"India\""
+   ],
+   "status": "below",
+   "hash": "e023f2e1"
+  },
+  "https://blog.scalefusion.com/access-governance": {
+   "title": "What Is Access Governance? How It Works and Why It Matters",
+   "link": "https://blog.scalefusion.com/access-governance/",
+   "source": "scalefusion-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-02T11:58:26.000Z",
+   "updated": null,
+   "summary": "Access governance is the process of defining, approving, reviewing, and verifying access to organizational applications, systems, and data so that permissions remain aligned with business needs. When an employee changes roles or leaves an organization, removing a directory group may not revoke all e",
+   "first": "2026-12-02T13:16:56.544Z",
+   "score": -2,
+   "reasons": [
+    "-2 source scalefusion-blog"
+   ],
+   "status": "below",
+   "hash": "b3c060c"
+  },
+  "https://miradore.com/blog/built-with-your-feedback-miradores-biggest-updates-in-h2-2026": {
+   "title": "Built With Your Feedback: Miradore’s Biggest Updates in H2 2026",
+   "link": "https://www.miradore.com/blog/built-with-your-feedback-miradores-biggest-updates-in-h2-2026/",
+   "source": "miradore-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-02T11:55:25.000Z",
+   "updated": null,
+   "summary": "Your feedback helps to shape Miradore, from the security controls you need to the everyday improvements that make managing devices simpler. In the second half...",
+   "first": "2026-12-02T13:16:56.544Z",
+   "score": -2,
+   "reasons": [
+    "-2 source miradore-blog"
+   ],
+   "status": "below",
+   "hash": "ca6c44cc"
+  },
+  "https://elevenlabs.io/blog/cretan-language": {
+   "title": "Making AI fluent in Cretan",
+   "link": "https://elevenlabs.io/blog/cretan-language",
+   "source": "elevenlabs-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-02T12:00:00.000Z",
+   "updated": null,
+   "summary": "ElevenLabs and Athena Research Center recorded 100 hours of Cretan speech so voice AI can work for the dialect as well as it does for standard Greek.",
+   "first": "2026-12-02T13:16:56.544Z",
+   "score": -2,
+   "reasons": [
+    "-2 source elevenlabs-blog"
+   ],
+   "status": "below",
+   "hash": "55fac7dc"
+  },
+  "https://tallysolutions.com/inventory/10-essential-functional-requirements-of-an-inventory-management-system": {
+   "title": "10 Essential Functional Requirements of an Inventory Management System",
+   "link": "https://tallysolutions.com/inventory/10-essential-functional-requirements-of-an-inventory-management-system/",
+   "source": "tally-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-02T11:36:09.000Z",
+   "updated": null,
+   "summary": "When selecting inventory software, it can often feel like buying a car based purely on a brochure: there is lots of information but little understanding. Your team needs to understand how well the software suits your business. According to a 2026 IHL Group study, retailers globally spend around $1.7",
+   "first": "2026-12-02T13:16:56.544Z",
+   "score": -1,
+   "reasons": [
+    "-2 source tally-blog",
+    "+1 plans/price/availability \"$1\""
+   ],
+   "status": "below",
+   "hash": "642b30bf"
+  },
+  "https://tallysolutions.com/accounting/po-vs-non-po-invoices": {
+   "title": "PO vs Non-PO Invoices: Key Differences and When to Use Them",
+   "link": "https://tallysolutions.com/accounting/po-vs-non-po-invoices/",
+   "source": "tally-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-02T11:23:07.000Z",
+   "updated": null,
+   "summary": "Once an invoice has been received, often people have no recollection of who approved the corresponding purchase. Then there is the question of which ledger to charge. And the vendor is waiting too! On average, an invoice takes 9.2 days to process and 14% of these are exceptional, according to Ardent",
+   "first": "2026-12-02T13:16:56.544Z",
+   "score": -2,
+   "reasons": [
+    "-2 source tally-blog"
+   ],
+   "status": "below",
+   "hash": "2512344c"
   }
  },
  "devices": {
@@ -11871,7 +12110,8 @@
   ],
   "2026-12-02": [
    "Google unveils Favorites, combining Preferred Sources in Search and Follows in D",
-   "Anthropic shakes off post-IPO slump to surpass debut opening price"
+   "Anthropic shakes off post-IPO slump to surpass debut opening price",
+   "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerab"
   ]
  },
  "trends": {
@@ -12122,16 +12362,16 @@
   }
  },
  "missedCheck": {
-  "day": "2026-12-01",
-  "at": "2026-12-01T13:16:56.306Z",
-  "checked": 1,
-  "covered": 0,
+  "day": "2026-12-02",
+  "at": "2026-12-02T13:16:56.544Z",
+  "checked": 2,
+  "covered": 1,
   "items": [
    {
     "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
     "link": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
     "why": "below, score 8, claude-articles",
-    "parked": false
+    "parked": true
    }
   ]
  }
