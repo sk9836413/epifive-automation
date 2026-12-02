@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-02T03:44:24.657Z",
+ "generated": "2026-12-02T10:58:54.992Z",
  "about": "Microsoft 365 / Azure / GitHub retirements for https://www.epifive.com/microsoft-365-retirements. Built by radar/retirements.mjs from official notices; see that file for sources and date rules.",
  "sources": {
-  "message-center": 111,
+  "message-center": 114,
   "azure": 82,
   "github": 4
  },
@@ -1706,6 +1706,22 @@
    "firstSeen": "2026-11-19T04:58:43.152Z"
   },
   {
+   "id": "MC1575960",
+   "source": "message-center",
+   "product": "microsoft-365",
+   "title": "We’re retiring the legacy Connector Analytics experience in the Search",
+   "date": "2026-12-01",
+   "precision": "month",
+   "dateText": "General Availability (Worldwide): We will begin rolling out on late December 2026 and expect to complete by late December 2026.",
+   "dateBasis": "stated",
+   "affected": "After the retirement date: Admins will no longer be able to access the legacy Connector Analytics page in the Search & Intelligence admin center. This change applies to the legacy analytics experience only.",
+   "url": "https://admin.microsoft.com/#/MessageCenter/:/messages/MC1575960",
+   "mirror": "https://mc.merill.net/message/MC1575960",
+   "published": "2026-12-02T00:48:05Z",
+   "guide": null,
+   "firstSeen": "2026-12-02T10:58:54.992Z"
+  },
+  {
    "id": "MC1539001",
    "source": "message-center",
    "product": "microsoft-365",
@@ -1913,6 +1929,23 @@
    "firstSeen": "2026-11-19T04:58:43.152Z"
   },
   {
+   "id": "MC1481315",
+   "source": "message-center",
+   "product": "security",
+   "title": "Microsoft Purview: Retirement of Data Security Posture Management (DSPM) classic and DSPM for AI classic experiences",
+   "date": "2027-01-01",
+   "precision": "month",
+   "dateText": "Retirement will be completed by end of January 2027.",
+   "dateBasis": "stated",
+   "affected": "Organizations currently using DSPM classic or DSPM for AI classic in the Microsoft Purview portal; Microsoft Purview administrators; Security administrators and compliance administrators responsible for monitoring and…",
+   "action": "Action is required only if your organization currently uses DSPM classic or DSPM for AI classic.",
+   "url": "https://admin.microsoft.com/#/MessageCenter/:/messages/MC1481315",
+   "mirror": "https://mc.merill.net/message/MC1481315",
+   "published": "2026-09-28T23:50:49Z",
+   "guide": null,
+   "firstSeen": "2026-11-19T04:58:43.152Z"
+  },
+  {
    "id": "MC1508229",
    "source": "message-center",
    "product": "microsoft-365",
@@ -1943,6 +1976,23 @@
    "published": "2026-10-16T20:03:53Z",
    "guide": "copilot-studio-teams-app-retirement-2027",
    "firstSeen": "2026-11-19T04:58:43.152Z"
+  },
+  {
+   "id": "MC1575964",
+   "source": "message-center",
+   "product": "copilot",
+   "title": "Microsoft 365 admin center: Welcome email option will be removed from Copilot license assignment",
+   "date": "2027-01-01",
+   "precision": "month",
+   "dateText": "General Availability (Worldwide): Rollout will begin in early January 2027 and is expected to complete by early January 2027.",
+   "dateBasis": "stated",
+   "affected": "Admins who assign Microsoft 365 Copilot licenses through the Microsoft 365 admin center. Users who receive Copilot licenses.",
+   "action": "We recommend that you inform your helpdesk and support teams about this change so they can respond to user inquiries.",
+   "url": "https://admin.microsoft.com/#/MessageCenter/:/messages/MC1575964",
+   "mirror": "https://mc.merill.net/message/MC1575964",
+   "published": "2026-12-02T00:53:13Z",
+   "guide": null,
+   "firstSeen": "2026-12-02T10:58:54.992Z"
   },
   {
    "id": "MC1556088",
@@ -2210,23 +2260,6 @@
    "action": "Customers leveraging AzureDnsZone endpoints (preview) should transition to Standard endpoints for all new and existing blob storage account deployments by April 1, 2027.",
    "url": "https://azure.microsoft.com/en-us/updates?id=558276",
    "published": "2026-04-02T16:30:09.210Z",
-   "guide": null,
-   "firstSeen": "2026-11-19T04:58:43.152Z"
-  },
-  {
-   "id": "MC1481315",
-   "source": "message-center",
-   "product": "security",
-   "title": "Microsoft Purview: Retirement of Data Security Posture Management (DSPM) classic and DSPM for AI classic experiences",
-   "date": "2027-03-01",
-   "precision": "month",
-   "dateText": "Beginning mid-March 2027, Microsoft will start retiring the Microsoft Purview Data Security Posture Management (DSPM) classic and DSPM for AI classic experiences.",
-   "dateBasis": "stated",
-   "affected": "Organizations currently using DSPM classic or DSPM for AI classic in the Microsoft Purview portal; Microsoft Purview administrators; Security administrators and compliance administrators responsible for monitoring and…",
-   "action": "Action is required only if your organization currently uses DSPM classic or DSPM for AI classic.",
-   "url": "https://admin.microsoft.com/#/MessageCenter/:/messages/MC1481315",
-   "mirror": "https://mc.merill.net/message/MC1481315",
-   "published": "2026-09-28T23:50:49Z",
    "guide": null,
    "firstSeen": "2026-11-19T04:58:43.152Z"
   },
@@ -2626,6 +2659,23 @@
    "published": "2026-04-15T17:30:33.282Z",
    "guide": null,
    "firstSeen": "2026-11-19T04:58:43.152Z"
+  },
+  {
+   "id": "MC1575863",
+   "source": "message-center",
+   "product": "power-platform",
+   "title": "Power Apps - Information regarding the end of availability for modern table control for canvas apps",
+   "date": "2027-06-01",
+   "precision": "day",
+   "dateText": "On June 1, 2027, the modern table control for canvas apps will be deprecated and no longer available.",
+   "dateBasis": "stated",
+   "affected": "You will not be able to utilize the modern table control tabular experience in canvas apps after June 1, 2027. Please note that the classic data table control will not be affected by modern table control retirement.",
+   "action": "Prior to June 1, 2027, please update any canvas apps using the modern table control by taking the following steps: Navigate to Power Apps Studio. Select the affected canvas app.",
+   "url": "https://admin.microsoft.com/#/MessageCenter/:/messages/MC1575863",
+   "mirror": "https://mc.merill.net/message/MC1575863",
+   "published": "2026-12-01T21:55:45Z",
+   "guide": null,
+   "firstSeen": "2026-12-02T10:58:54.992Z"
   },
   {
    "id": "AZ570498",
