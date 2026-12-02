@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-02T04:43:49.688Z",
+ "lastScan": "2026-12-02T05:13:18.194Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -390,68 +390,6 @@
    "attempts": 1,
    "slug": "gpt-6-2-astra-sol-api-pricing-limits",
    "resultAt": "2026-11-17T19:28:58.699Z"
-  },
-  "https://techcommunity.microsoft.com/t5/windows-it-pro-blog/windows-365-at-ignite-2026-introducing-new-cloud-pc-capabilities/ba-p/4570006": {
-   "title": "Windows 365 at Ignite 2026: Introducing new Cloud PC capabilities for people, agents and IT",
-   "link": "https://techcommunity.microsoft.com/t5/windows-it-pro-blog/windows-365-at-ignite-2026-introducing-new-cloud-pc-capabilities/ba-p/4570006",
-   "source": "tc-windows-itpro",
-   "topic": "how-to-tips",
-   "category": "launch",
-   "date": "2026-11-17T19:00:23.000Z",
-   "updated": null,
-   "summary": "The future of computing will require a familiar, flexible workspace that can meet people and their agents wherever work happens. At Microsoft Ignite 2026, we're highlighting how Windows 365 is helping shape that future, enabling you to deliver the right compute to your workforce with rapidly changin",
-   "first": "2026-11-18T04:43:52.127Z",
-   "score": 9,
-   "reasons": [
-    "+1 source tc-windows-itpro",
-    "+2 niche (windows, agents)",
-    "+2 launch \"Introducing\"",
-    "+2 user steps \"enable\"",
-    "+1 launch in the headline",
-    "+1 autocomplete (4)"
-   ],
-   "status": "below",
-   "hash": "70f7dfe9"
-  },
-  "https://techcommunity.microsoft.com/t5/windows-it-pro-blog/what-s-next-windows-endpoint-security-platform-and-driver/ba-p/4572663": {
-   "title": "What's next: Windows endpoint security platform and driver quality",
-   "link": "https://techcommunity.microsoft.com/t5/windows-it-pro-blog/what-s-next-windows-endpoint-security-platform-and-driver/ba-p/4572663",
-   "source": "tc-windows-itpro",
-   "topic": "how-to-tips",
-   "category": "launch",
-   "date": "2026-11-17T18:15:44.000Z",
-   "updated": null,
-   "summary": "Strong endpoint protection and a reliable Windows experience need to go hand in hand. We are working closely with partners in the Windows ecosystem to advance both. Today, Windows endpoint security platform is reaching general availability on Windows 11, giving security partners new ways to deliver ",
-   "first": "2026-11-18T04:43:52.127Z",
-   "score": 6,
-   "reasons": [
-    "+1 source tc-windows-itpro",
-    "+3 niche (windows 11, windows)",
-    "+2 launch \"general availability\""
-   ],
-   "status": "below",
-   "hash": "2378f86b"
-  },
-  "https://mc.merill.net/message/MC1558023": {
-   "title": "MC1558023: Microsoft Copilot in PowerPoint for Windows, Mac, and the web: Introducing new sales-focused skills",
-   "link": "https://mc.merill.net/message/MC1558023",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-11-17T22:58:02.000Z",
-   "updated": null,
-   "summary": "Microsoft Copilot in PowerPoint is introducing new sales-focused skills worldwide by late November 2026 to help sales teams prepare and refine presentations, work with sales data, and support sales conversations. No admin action is needed; users with licenses can enable these skills via the Sales pl",
-   "first": "2026-11-18T04:43:52.127Z",
-   "score": 7,
-   "reasons": [
-    "-2 source mc-merill",
-    "+4 niche (copilot, powerpoint, windows, mac)",
-    "+2 launch \"Introducing\"",
-    "+2 user steps \"enable\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "f6479f0b"
   },
   "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership": {
    "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
@@ -3493,23 +3431,6 @@
    ],
    "status": "below",
    "hash": "e71de1e8"
-  },
-  "https://intel.com/content/www/us/en/newsroom/news/client-computing/the-best-employee-experiences-start-with-technology-that-works-together.html": {
-   "title": "Best Experiences Start with Technology That Works",
-   "link": "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/the-best-employee-experiences-start-with-technology-that-works-together.html",
-   "source": "intel-newsroom",
-   "topic": "laptops-hardware",
-   "category": "launch",
-   "date": null,
-   "updated": null,
-   "summary": "Client Computing",
-   "first": "2026-11-29T05:13:17.109Z",
-   "score": -1,
-   "reasons": [
-    "-1 source intel-newsroom"
-   ],
-   "status": "below",
-   "hash": "81a9c14c"
   },
   "https://ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?token=e0aff548-6e0d-425b-9fb2-e66b3e125716": {
    "title": "Google DeepMind SVP Koray Kavukcuoglu credits RSI advancements for the recent capability leap of the AI lab, which released four Gemini models in recent months",
@@ -9229,12 +9150,14 @@
     "+2 user action \"update to\"",
     "+2 corroborated by bleepingcomputer (docker)"
    ],
-   "status": "writing",
+   "status": "published",
    "hash": "63e88943",
    "kind": "new",
    "extra": false,
    "taskAt": "2026-12-02T04:43:49.688Z",
-   "attempts": 1
+   "attempts": 1,
+   "slug": "docker-sandboxes-cve-2026-136998-api-key-check",
+   "resultAt": "2026-12-02T04:55:28.111Z"
   },
   "https://bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates": {
    "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
@@ -9280,9 +9203,13 @@
     "backlog open-source-ai-agent-repos-github-2026",
     "+1 autocomplete (7)"
    ],
-   "status": "queued",
+   "status": "writing",
    "hash": "d23383fb",
-   "backlog": "open-source-ai-agent-repos-github-2026"
+   "backlog": "open-source-ai-agent-repos-github-2026",
+   "kind": "new",
+   "extra": true,
+   "taskAt": "2026-12-02T05:13:18.194Z",
+   "attempts": 1
   },
   "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/ask-the-microsoft-entra-experts-anything-live-on-december-2/ba-p/4576043": {
    "title": "Ask the Microsoft Entra experts anything, live on December 2",
@@ -11229,6 +11156,57 @@
    ],
    "status": "below",
    "hash": "cc839032"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64099": {
+   "title": "RBI to conduct Second Overnight Variable Rate Repo (VRR) auction under LAF on December 02, 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64099",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-02T10:35:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-02T05:13:18.194Z",
+   "score": -1,
+   "reasons": [
+    "-1 source rbi-press"
+   ],
+   "status": "below",
+   "hash": "145172d6"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64098": {
+   "title": "Result of the Overnight Variable Rate Repo (VRR) auction held on December 02, 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64098",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-02T10:30:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-02T05:13:18.194Z",
+   "score": -1,
+   "reasons": [
+    "-1 source rbi-press"
+   ],
+   "status": "below",
+   "hash": "f5977bd7"
+  },
+  "https://paloaltonetworks.com/blog/2026/12/mythos-moment-coming-for-cryptography": {
+   "title": "The Mythos moment is coming for Cryptography. Get ready for what’s next.",
+   "link": "https://www.paloaltonetworks.com/blog/2026/12/mythos-moment-coming-for-cryptography/",
+   "source": "paloalto-blog",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-01T18:25:51.000Z",
+   "updated": null,
+   "summary": "AI is solving problems we assumed were out of reach. Give a frontier model enough compute and enough persistence, and problems long thought too hard for the human mind start to give … The post The Mythos moment is coming for Cryptography. Get ready for what’s next. appeared first on Palo Alto Networ",
+   "first": "2026-12-02T05:13:18.194Z",
+   "score": -1,
+   "reasons": [
+    "-1 source paloalto-blog"
+   ],
+   "status": "below",
+   "hash": "2915ee6a"
   }
  },
  "devices": {
@@ -11513,8 +11491,8 @@
    "category": "launch",
    "topic": "ai-engineering",
    "parkOnly": false,
-   "last": "2026-12-02T02:48:28.000Z",
-   "date": "2026-12-02T02:48:28.000Z",
+   "last": "2026-12-02T05:07:08.000Z",
+   "date": "2026-12-02T05:07:08.000Z",
    "score": 11,
    "ref": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTzhBOUdfbTNUTWdNWW9hanpQRXZrVjk5TEh4LTdaSXRmMTRjRWY0MFpDUkhWV0JhQnhlS2tPdHFOMzVPajNQSEU5QTJ3SWhmbkIzc3h3eF9IUFpLcnlSLXVCenh5YmlrWEQ4TmNiUGoyNndob3NMbEpsVFBqSVQyRTBWdkNGbFV1MXpZTU5UM3FjRlhzdkx6b1JobFZ4WV8xcm1EX1VseUpKNm90TUVZc0dzNklBRnRYYmJPQ0Y3dTlLamd1aFE?oc=5"
   }
