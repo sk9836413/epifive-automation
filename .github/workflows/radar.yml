@@ -31,6 +31,15 @@ on:
         description: Task JSON (write mode only; the scan fills it in)
         type: string
         default: ''
+      lane:
+        description: all (every source) or incident (official status pages only, for a major outage; no news page)
+        type: choice
+        options: [all, incident]
+        default: all
+      auto:
+        description: Started by the incident watcher Worker (ops/incident-watch); runs only while RADAR is on
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -45,7 +54,7 @@ jobs:
     if: >-
       (github.event_name == 'workflow_run' && vars.RADAR == 'on' && github.event.workflow_run.triggering_actor.login != 'github-actions[bot]') ||
       (github.event_name == 'schedule' && vars.RADAR == 'on') ||
-      (github.event_name == 'workflow_dispatch' && inputs.mode != 'write')
+      (github.event_name == 'workflow_dispatch' && inputs.mode != 'write' && (!inputs.auto || vars.RADAR == 'on'))
     runs-on: ubuntu-latest
     timeout-minutes: 15
     concurrency:
@@ -85,10 +94,13 @@ jobs:
           DRY: ${{ inputs.dry_run && 'true' || '' }}
           FORCE_URL: ${{ inputs.force_url }}
           FORCE_CATEGORY: ${{ inputs.force_category }}
-          TRIGGER: ${{ github.event_name == 'workflow_run' && github.event.workflow_run.name || github.event_name == 'schedule' && 'hourly schedule' || 'manual' }}
+          LANE: ${{ inputs.lane }}
+          TRIGGER: ${{ github.event_name == 'workflow_run' && github.event.workflow_run.name || github.event_name == 'schedule' && 'hourly schedule' || inputs.auto && inputs.lane == 'incident' && 'incident watcher' || inputs.auto && 'watcher hourly' || 'manual' }}
         run: |
           args=(scan --site site --out task.json --brief-out "$RUNNER_TEMP/brief.json" --trigger "$TRIGGER")
           [ -n "$DRY" ] && args+=(--dry-run)
+          # Incident lane: the official status pages only (major outages), no news page; the watcher Worker starts it.
+          [ "$LANE" = incident ] && args+=(--lane incident)
           [ -n "$FORCE_URL" ] && args+=(--force-url "$FORCE_URL" --force-category "${FORCE_CATEGORY:-launch}")
           node site/ops/radar/radar.mjs "${args[@]}" | tee -a "$GITHUB_STEP_SUMMARY"
 
@@ -129,9 +141,11 @@ jobs:
       - name: Status snapshot and retirement calendar
         if: ${{ !inputs.dry_run }}
         continue-on-error: true
+        env:
+          LANE: ${{ inputs.lane }}
         run: |
           node site/ops/radar/status.mjs | tee -a "$GITHUB_STEP_SUMMARY"
-          node site/ops/radar/retirements.mjs --site site | tee -a "$GITHUB_STEP_SUMMARY"
+          if [ "$LANE" != incident ]; then node site/ops/radar/retirements.mjs --site site | tee -a "$GITHUB_STEP_SUMMARY"; fi
 
       - name: Save radar state and log
         if: ${{ !inputs.dry_run }}
@@ -143,7 +157,7 @@ jobs:
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -q -m "Radar scan $(TZ=Asia/Kolkata date '+%F %H:%M') IST"
+          git commit -q -m "Radar ${{ inputs.lane == 'incident' && 'incident lane' || 'scan' }} $(TZ=Asia/Kolkata date '+%F %H:%M') IST"
           for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
 
       - name: Ping IndexNow for the news page
@@ -170,6 +184,15 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           DRY: ${{ inputs.dry_run && 'true' || 'false' }}
         run: gh workflow run radar.yml --repo "$GITHUB_REPOSITORY" --ref main -f mode=write -f dry_run="$DRY" -f task="$(cat task.json)"
+
+      - name: Incident watcher watchdog
+        # The watcher (Cloudflare Worker epifive-incident-watch, ops/incident-watch) runs on a Durable Object alarm; a full
+        # scan re-arms it if the alarm chain ever stopped. Harmless when the Worker is not deployed yet.
+        if: inputs.lane != 'incident' && !inputs.dry_run
+        continue-on-error: true
+        env:
+          URL: ${{ vars.INCIDENT_WATCH_URL || 'https://epifive-incident-watch.sk9836413.workers.dev' }}
+        run: curl -fsS -m 10 "$URL/start" || echo "::notice::Incident watcher not reachable (not deployed yet?)."
 
   write:
     if: github.event_name == 'workflow_dispatch' && inputs.mode == 'write'
