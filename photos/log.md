@@ -20,3 +20,4 @@
 - 2026-11-29 | package-delivery-text-scam-usps-ups-fedex | slides 8 (planned) | fb: https://www.facebook.com/1428744796978054_122128338951497479 | ig: https://www.instagram.com/p/DgUq5YkEZWi/
 - 2026-11-30 | holiday-laptop-buying-checklist-us | slides 7 (planned) | fb: https://www.facebook.com/1428744796978054_122128570563497479 | ig: https://www.instagram.com/p/DgXMzSOEfe_/
 - 2026-12-01 | marketplace-scams-facebook-offerup-craigslist-avoid | slides 7 (planned) | fb: https://www.facebook.com/1428744796978054_122128764363497479 | ig: error POST /17841419378128248/media_publish: An unexpected error has occurred. Please retry your request later. (code 2)
+- 2026-12-02 | zelle-venmo-cash-app-scam-what-to-do | slides 6 (planned) | fb: https://www.facebook.com/1428744796978054_122129068071497479 | ig: https://www.instagram.com/p/DgcZmYijVI4/
