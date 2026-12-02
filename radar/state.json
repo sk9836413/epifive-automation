@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-02T13:16:56.544Z",
+ "lastScan": "2026-12-02T14:16:40.630Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -391,24 +391,6 @@
    "slug": "gpt-6-2-astra-sol-api-pricing-limits",
    "resultAt": "2026-11-17T19:28:58.699Z"
   },
-  "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership": {
-   "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-   "link": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
-   "source": "openai-news",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-11-18T00:00:00.000Z",
-   "updated": null,
-   "summary": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
-   "first": "2026-11-18T13:16:59.819Z",
-   "score": 6,
-   "reasons": [
-    "+2 source openai-news",
-    "+4 niche (chatgpt, openai)"
-   ],
-   "status": "below",
-   "hash": "d8a1e2cf"
-  },
   "https://bleepingcomputer.com/news/security/apache-warns-of-roller-rce-vulnerability-exploited-in-attacks": {
    "title": "Apache warns of Roller RCE vulnerability exploited in attacks",
    "link": "https://www.bleepingcomputer.com/news/security/apache-warns-of-roller-rce-vulnerability-exploited-in-attacks/",
@@ -440,91 +422,6 @@
    "attempts": 1,
    "slug": "apache-roller-cve-2026-129448-exploited-what-to-do",
    "resultAt": "2026-11-19T17:04:33.713Z"
-  },
-  "https://thehackernews.com/2026/11/ai-pentesting-checklist-for-web-apps-15.html": {
-   "title": "AI Pentesting Checklist for Web Apps: 15 Questions to Ask Before Choosing a Vendor",
-   "link": "https://thehackernews.com/2026/11/ai-pentesting-checklist-for-web-apps-15.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-11-18T12:15:00.000Z",
-   "updated": null,
-   "summary": "TL;DR Attackers move first. On average, exploitation now starts before a patch exists (Mandiant M-Trends 2026). In 1H 2026, 23% of vulnerabilities VulnCheck added to its exploited list were hit on or before disclosure day. AI pentesting vendors aren't interchangeable. Most look convincing in a demo.",
-   "first": "2026-11-18T13:16:59.819Z",
-   "score": 9,
-   "reasons": [
-    "+1 source thn",
-    "+3 incident \"vulnerabilities\"",
-    "+2 exploited \"exploited\"",
-    "+2 user action \"patch\"",
-    "+1 autocomplete (4)"
-   ],
-   "status": "below",
-   "hash": "c27f1b08"
-  },
-  "https://thehackernews.com/2026/11/cisa-urges-immediate-patching-of.html": {
-   "title": "CISA Urges Immediate Patching of Java4Shell Flaw That Could Allow Remote Code Execution",
-   "link": "https://thehackernews.com/2026/11/cisa-urges-immediate-patching-of.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-11-18T08:24:23.000Z",
-   "updated": null,
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has urged organizations to immediately patch a newly disclosed critical security flaw impacting Oracle Java. The flaw, tracked as CVE-2026-114938 (CVSS score: 8.1), refers to a case of out-of-bounds write that can lead to denial-of-ser",
-   "first": "2026-11-18T13:16:59.819Z",
-   "score": 14,
-   "reasons": [
-    "+1 source thn",
-    "+2 vulnerability \"Flaw\"",
-    "+5 critical flaw in widely used software \"Java4Shell\" / \"Java4Shell\"",
-    "+2 government alert \"CISA Urges\"",
-    "+2 user action \"Patching\"",
-    "+2 corroborated by cloudflare-blog, salesforce-blog (CVE-2026-114938)",
-    "re-scored (was 5)",
-    "covered by /blog/java4shell-cve-2026-114938-openjdk-check-patch-workaround"
-   ],
-   "status": "duplicate",
-   "hash": "93aa1df7",
-   "post": "java4shell-cve-2026-114938-openjdk-check-patch-workaround"
-  },
-  "https://ai.google.dev/gemini-api/docs/changelog#2026-11-18-multimodal-file-processing-and-slicing": {
-   "title": "Multimodal file processing and slicing",
-   "link": "https://ai.google.dev/gemini-api/docs/changelog#2026-11-18-multimodal-file-processing-and-slicing",
-   "source": "gemini-api-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-11-18T12:00:00.000Z",
-   "updated": null,
-   "summary": "You can now pass Microsoft Office and OpenDocument files (Word, PowerPoint, and Excel) directly to the Gemini API, and slice documents, spreadsheets, videos, and audio in user prompts and function responses. Select specific page ranges, worksheet tabs, cell ranges, time intervals, or content layers ",
-   "first": "2026-11-18T13:16:59.819Z",
-   "score": 7,
-   "reasons": [
-    "+3 niche (gemini, powerpoint)",
-    "+2 launch \"You can now\"",
-    "+2 user steps \"You can\""
-   ],
-   "status": "below",
-   "hash": "594c658a"
-  },
-  "https://about.fb.com/news/2026/11/meta-welcomes-loblaw-as-first-canadian-retail-partner-to-muse": {
-   "title": "Meta Welcomes Loblaw as First Canadian Retail Partner to Muse",
-   "link": "https://about.fb.com/news/2026/11/meta-welcomes-loblaw-as-first-canadian-retail-partner-to-muse/",
-   "source": "meta-newsroom",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-11-18T14:07:00.000Z",
-   "updated": null,
-   "summary": "Starting today, Loblaw is bringing its catalogue to Muse as a partner connector, the first Canadian retailer to do so. Connectors are a big reason Muse can do so much. Canadians can connect their Muse to apps they already use, including Gmail, Google Calendar and Instagram, so it can help them manag",
-   "first": "2026-11-18T14:16:39.425Z",
-   "score": 6,
-   "reasons": [
-    "+3 niche (gmail, instagram)",
-    "+2 launch \"Starting today\"",
-    "+1 also on meta-ai-tag",
-    "re-scored (was 5)"
-   ],
-   "status": "below",
-   "hash": "aedc8863"
   },
   "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices": {
    "title": "The Gemini app is now available on lower-memory Android devices.",
@@ -12069,6 +11966,233 @@
    ],
    "status": "below",
    "hash": "2512344c"
+  },
+  "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws": {
+   "title": "New ways to build with Claude on AWS",
+   "link": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
+   "source": "claude-articles",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-02T12:00:00.000Z",
+   "updated": null,
+   "summary": "Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give customers more choice in how they build agents and where they deploy Claude.",
+   "first": "2026-12-02T14:16:40.630Z",
+   "score": 9,
+   "reasons": [
+    "+1 source claude-articles",
+    "+4 niche (claude, fraud, agents)",
+    "+2 user steps \"how to\"",
+    "+1 plans/price/availability \"eligible\"",
+    "+1 autocomplete (2)"
+   ],
+   "status": "below",
+   "hash": "614d0cea"
+  },
+  "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock": {
+   "title": "Claude Managed Agents for Amazon Bedrock is now available in public preview",
+   "link": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
+   "source": "claude-articles",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-02T12:00:00.000Z",
+   "updated": null,
+   "summary": "Build and deploy agents with Claude under the AWS governance controls you already use on Bedrock.",
+   "first": "2026-12-02T14:16:40.630Z",
+   "score": 7,
+   "reasons": [
+    "+1 source claude-articles",
+    "+3 niche (claude, agents)",
+    "+2 launch \"now available\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "ae5cad4b"
+  },
+  "https://proxmox.com/en/about/company-details/press-releases/proxmox-datacenter-manager-1-2": {
+   "title": "Proxmox Datacenter Manager 1.2 streamlines multi-cluster operations with remote folders, guest consoles, and bulk actions",
+   "link": "https://www.proxmox.com/en/about/company-details/press-releases/proxmox-datacenter-manager-1-2",
+   "source": "proxmox-press",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-02T12:58:46.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-02T14:16:40.630Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "bcb8ed09"
+  },
+  "https://mistral.ai/news/keyrings-textorca-watermark": {
+   "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
+   "link": "https://mistral.ai/news/keyrings-textorca-watermark/",
+   "source": "mistral-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-02T10:46:44.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-02T14:16:40.630Z",
+   "score": 1,
+   "reasons": [
+    "+1 plans/price/availability \"free\""
+   ],
+   "status": "below",
+   "hash": "fa810ef3"
+  },
+  "https://mistral.ai/news/content-authenticity": {
+   "title": "Content authenticity and detection tools for generative AI transparency",
+   "link": "https://mistral.ai/news/content-authenticity/",
+   "source": "mistral-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-02T10:43:32.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-02T14:16:40.630Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "aa9f8877"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64106": {
+   "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 03, 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64106",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-02T19:05:00.000Z",
+   "updated": null,
+   "summary": "On a review of current and evolving liquidity conditions in the near term, it has been decided to conduct a Variable Rate Repo (VRR) auction on Thursday, December 03, 2026, as under: Sl. No. Notified Amount (₹ crore) Tenor (day) Window Timing Date of Reversal 1 1,00,000 1 09:30 AM to 10:00 AM Decemb",
+   "first": "2026-12-02T14:16:40.630Z",
+   "score": -1,
+   "reasons": [
+    "-1 source rbi-press"
+   ],
+   "status": "below",
+   "hash": "403b3d02"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64105": {
+   "title": "RBI invites public comments on the draft Amendment Directions for review of deposit acceptance norms for NBFCs and HFCs",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64105",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-02T19:00:00.000Z",
+   "updated": null,
+   "summary": "The Reserve Bank of India has today released the following draft Amendment Directions for seeking public comments: Draft Reserve Bank of India (Non-Banking Financial Companies – Acceptance of Public Deposits) Amendment Directions, 2026 Draft Reserve Bank of India (Housing Finance Companies) Fourth A",
+   "first": "2026-12-02T14:16:40.630Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"India\""
+   ],
+   "status": "below",
+   "hash": "afce884c"
+  },
+  "https://duo.com/blog/augmenting-microsoft-with-flexible-security-for-the-modern-workforce": {
+   "title": "Augmenting Microsoft with flexible security for the modern workforce",
+   "link": "https://duo.com/blog/augmenting-microsoft-with-flexible-security-for-the-modern-workforce",
+   "source": "duo-blog",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-02T05:00:00.000Z",
+   "updated": null,
+   "summary": "Your organization is on a hiring spree. A new fractional CMO needs to be onboarded. The sales team requires access to the new CRM platform. The public relations team is on its third agency in the past 18 months. It's time to hire a new batch of temporary help desk agents in time for the holiday seas",
+   "first": "2026-12-02T14:16:40.630Z",
+   "score": 1,
+   "reasons": [
+    "-1 source duo-blog",
+    "+2 niche (macbook, agents)"
+   ],
+   "status": "below",
+   "hash": "d9f92c44"
+  },
+  "https://blog.cloudflare.com/varlock-joins-cloudflare": {
+   "title": "Varlock is joining Cloudflare",
+   "link": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
+   "source": "cloudflare-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-02T14:00:00.000Z",
+   "updated": null,
+   "summary": "Varlock is joining Cloudflare to bring structured schema validation and security guardrails to environment variables. Together, we are building open standards to protect secrets across local development, production, and AI workflows.",
+   "first": "2026-12-02T14:16:40.630Z",
+   "score": -1,
+   "reasons": [
+    "-1 source cloudflare-blog"
+   ],
+   "status": "below",
+   "hash": "f1618a7f"
+  },
+  "https://cloud.google.com/blog/topics/public-sector/google-achieves-approval-for-nato-restricted-workloads-across-cloud-and-ai-services": {
+   "title": "Google achieves approval for NATO restricted workloads across cloud and AI services",
+   "link": "https://cloud.google.com/blog/topics/public-sector/google-achieves-approval-for-nato-restricted-workloads-across-cloud-and-ai-services/",
+   "source": "gcloud-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-02T14:00:00.000Z",
+   "updated": null,
+   "summary": "At Google Cloud, we are committed to upholding the highest standards of security, compliance, and digital sovereignty to foster trust across regulated customers including defense ministries, public sector institutions, and allied commands. Google Cloud has achieved official security approval for NAT",
+   "first": "2026-12-02T14:16:40.630Z",
+   "score": -1,
+   "reasons": [
+    "-1 source gcloud-blog"
+   ],
+   "status": "below",
+   "hash": "4da4eb01"
+  },
+  "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo": {
+   "title": "pull_request_target enforcement begins December 2",
+   "link": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/",
+   "source": "github-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-02T13:44:10.000Z",
+   "updated": null,
+   "summary": "Starting Wednesday, December 2, 2026, GitHub Actions will block pull_request_target workflows by default in affected public repositories unless an applicable GitHub Actions event policy explicitly al… The post pull_request_target enforcement begins December 2 appeared first on The GitHub Blog .",
+   "first": "2026-12-02T14:16:40.630Z",
+   "score": -1,
+   "reasons": [
+    "-1 source github-changelog"
+   ],
+   "status": "below",
+   "hash": "503c3d26"
+  },
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxONnJYSmlxMUw4Y2tSakNDeGxGQXRhRDVqdl8wZEpxM2xhdkFlSkpuWlVlTGlFNHo3aVFzVnhPWjk5OUhmc0NpUjBvSWdLeXl5QVRtU1poNUVzRWh4NndITm1jRGo5bjBRUl9aOThjZ0VpSTF0Nk9WS3JNQkxTUXhCa3dad2NzaFdnOHA4QjZlOUhjM1BYcUJuQWVucWtvTk5DM0l2SEtDSVA4aER0ckdZcWtn?oc=5": {
+   "title": "Google fixes Authenticator bug that locked iPhone users out of their accounts",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONnJYSmlxMUw4Y2tSakNDeGxGQXRhRDVqdl8wZEpxM2xhdkFlSkpuWlVlTGlFNHo3aVFzVnhPWjk5OUhmc0NpUjBvSWdLeXl5QVRtU1poNUVzRWh4NndITm1jRGo5bjBRUl9aOThjZ0VpSTF0Nk9WS3JNQkxTUXhCa3dad2NzaFdnOHA4QjZlOUhjM1BYcUJuQWVucWtvTk5DM0l2SEtDSVA4aER0ckdZcWtn?oc=5",
+   "source": "gnews-tech",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-01T16:31:00.000Z",
+   "summary": "",
+   "first": "2026-12-02T14:16:40.630Z",
+   "score": 11,
+   "reasons": [
+    "+1 trending: TechCrunch, BleepingComputer, The Hacker News"
+   ],
+   "trending": {
+    "key": "security:google",
+    "titles": [
+     "Google fixes Authenticator bug that locked iPhone users out of their accounts",
+     "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot"
+    ],
+    "links": [
+     "https://news.google.com/rss/articles/CBMisgFBVV95cUxONnJYSmlxMUw4Y2tSakNDeGxGQXRhRDVqdl8wZEpxM2xhdkFlSkpuWlVlTGlFNHo3aVFzVnhPWjk5OUhmc0NpUjBvSWdLeXl5QVRtU1poNUVzRWh4NndITm1jRGo5bjBRUl9aOThjZ0VpSTF0Nk9WS3JNQkxTUXhCa3dad2NzaFdnOHA4QjZlOUhjM1BYcUJuQWVucWtvTk5DM0l2SEtDSVA4aER0ckdZcWtn?oc=5",
+     "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQTc2azZfQ1FRWjE0ajExSWUzb3dId3Q3d2plb1VnbnBWUmRJZTBwREk1S1FQT2ZGckpuWkIyaHI4SzZma1RhSElLdVhhLVpuME5GNFF2OGlIRWNYb2VuLXliSnVMOW9yR0hESXNKVWNXVjloUDhKNTFQdDhVNi1sX3NB?oc=5"
+    ],
+    "outlets": [
+     "TechCrunch",
+     "BleepingComputer",
+     "The Hacker News"
+    ],
+    "techmeme": false
+   },
+   "trendDay": "2026-12-02",
+   "hash": "7978499d",
+   "status": "parked",
+   "parkedAt": "2026-12-02T14:16:40.630Z"
   }
  },
  "devices": {
@@ -12111,7 +12235,8 @@
   "2026-12-02": [
    "Google unveils Favorites, combining Preferred Sources in Search and Follows in D",
    "Anthropic shakes off post-IPO slump to surpass debut opening price",
-   "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerab"
+   "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerab",
+   "Google fixes Authenticator bug that locked iPhone users out of their accounts"
   ]
  },
  "trends": {
@@ -12359,6 +12484,60 @@
    "date": "2026-12-02T10:33:48.000Z",
    "score": 12,
    "ref": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTzhBOUdfbTNUTWdNWW9hanpQRXZrVjk5TEh4LTdaSXRmMTRjRWY0MFpDUkhWV0JhQnhlS2tPdHFOMzVPajNQSEU5QTJ3SWhmbkIzc3h3eF9IUFpLcnlSLXVCenh5YmlrWEQ4TmNiUGoyNndob3NMbEpsVFBqSVQyRTBWdkNGbFV1MXpZTU5UM3FjRlhzdkx6b1JobFZ4WV8xcm1EX1VseUpKNm90TUVZc0dzNklBRnRYYmJPQ0Y3dTlLamd1aFE?oc=5"
+  },
+  "security:google|7978499d": {
+   "first": "2026-12-01T16:15:38.000Z",
+   "decision": "parked",
+   "key": "security:google",
+   "title": "Google fixes Authenticator bug that locked iPhone users out of their accounts",
+   "titles": [
+    "Google fixes Authenticator bug that locked iPhone users out of their accounts",
+    "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot"
+   ],
+   "links": [
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxONnJYSmlxMUw4Y2tSakNDeGxGQXRhRDVqdl8wZEpxM2xhdkFlSkpuWlVlTGlFNHo3aVFzVnhPWjk5OUhmc0NpUjBvSWdLeXl5QVRtU1poNUVzRWh4NndITm1jRGo5bjBRUl9aOThjZ0VpSTF0Nk9WS3JNQkxTUXhCa3dad2NzaFdnOHA4QjZlOUhjM1BYcUJuQWVucWtvTk5DM0l2SEtDSVA4aER0ckdZcWtn?oc=5",
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQTc2azZfQ1FRWjE0ajExSWUzb3dId3Q3d2plb1VnbnBWUmRJZTBwREk1S1FQT2ZGckpuWkIyaHI4SzZma1RhSElLdVhhLVpuME5GNFF2OGlIRWNYb2VuLXliSnVMOW9yR0hESXNKVWNXVjloUDhKNTFQdDhVNi1sX3NB?oc=5"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONnJYSmlxMUw4Y2tSakNDeGxGQXRhRDVqdl8wZEpxM2xhdkFlSkpuWlVlTGlFNHo3aVFzVnhPWjk5OUhmc0NpUjBvSWdLeXl5QVRtU1poNUVzRWh4NndITm1jRGo5bjBRUl9aOThjZ0VpSTF0Nk9WS3JNQkxTUXhCa3dad2NzaFdnOHA4QjZlOUhjM1BYcUJuQWVucWtvTk5DM0l2SEtDSVA4aER0ckdZcWtn?oc=5",
+   "outlets": [
+    "TechCrunch",
+    "BleepingComputer",
+    "The Hacker News"
+   ],
+   "techmeme": false,
+   "category": "incident",
+   "topic": "security-identity",
+   "parkOnly": false,
+   "last": "2026-12-01T16:31:00.000Z",
+   "date": "2026-12-01T16:31:00.000Z",
+   "score": 11,
+   "ref": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONnJYSmlxMUw4Y2tSakNDeGxGQXRhRDVqdl8wZEpxM2xhdkFlSkpuWlVlTGlFNHo3aVFzVnhPWjk5OUhmc0NpUjBvSWdLeXl5QVRtU1poNUVzRWh4NndITm1jRGo5bjBRUl9aOThjZ0VpSTF0Nk9WS3JNQkxTUXhCa3dad2NzaFdnOHA4QjZlOUhjM1BYcUJuQWVucWtvTk5DM0l2SEtDSVA4aER0ckdZcWtn?oc=5"
+  },
+  "security:whatsapp|31deedb3": {
+   "first": "2026-12-01T16:50:00.000Z",
+   "decision": "covered",
+   "key": "security:whatsapp",
+   "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+   "titles": [
+    "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread"
+   ],
+   "links": [
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTE5GbHdwMUctcnFBTlVHbGlKLWZnVmV2dGF1bGM0cHRmcVVDLXZzWW5qUlBpMVNaTVUweTJWZkp2MEFRSDh5eUdZa2t2MGlvb01TZXVjRC1xVW1SZ21OR2dVUnpkaTRZSnBvenhJNzIwTjdIdWNvaXN1WGh5clQ?oc=5"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5GbHdwMUctcnFBTlVHbGlKLWZnVmV2dGF1bGM0cHRmcVVDLXZzWW5qUlBpMVNaTVUweTJWZkp2MEFRSDh5eUdZa2t2MGlvb01TZXVjRC1xVW1SZ21OR2dVUnpkaTRZSnBvenhJNzIwTjdIdWNvaXN1WGh5clQ?oc=5",
+   "outlets": [
+    "BleepingComputer",
+    "The Hacker News",
+    "NDTV"
+   ],
+   "techmeme": false,
+   "category": "incident",
+   "topic": "security-identity",
+   "parkOnly": false,
+   "last": "2026-12-01T16:50:00.000Z",
+   "date": "2026-12-01T16:50:00.000Z",
+   "score": 11,
+   "post": "whatsapp-customer-data-privacy-dpdp-third-party-api"
   }
  },
  "missedCheck": {
