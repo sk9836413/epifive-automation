@@ -2,7 +2,7 @@
  "date": "2026-12-03",
  "title": "Tech news today, 3 December 2026",
  "published": "2026-12-03T03:43:44.046Z",
- "updated": "2026-12-03T16:43:58.956Z",
+ "updated": "2026-12-03T17:44:10.267Z",
  "items": [
   {
    "id": "189f0a2e",
@@ -1132,7 +1132,239 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "c4e39b5a",
+   "key": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-03-mid-conversation-system-instructions-public-previe",
+   "time": "2026-12-03T12:00:00.000Z",
+   "seen": "2026-12-03T17:44:10.267Z",
+   "kind": "ai-model",
+   "tier": 2,
+   "headline": "Mid-conversation system instructions (Public Preview)",
+   "summary": "The Interactions API now supports system_input steps (v1beta). Send new system instructions or update function tools (added_tools and removed_tools) mid-conversation without invalidating the prompt cache. Mid-conversation system instructions work with Gemini 4 models (gemini-4-carbon, gemini-4-neon, and gemini-4-hydrogen) in the Interactions API. See the Mid-conversation system instructions guide.",
+   "lines": [
+    "The Interactions API in the Gemini API now supports system_input steps (v1beta), which let developers send new system instructions or update function tools mid-conversation.",
+    "Mid-conversation system instructions are in Public Preview and work with gemini-4-carbon, gemini-4-neon, and gemini-4-hydrogen in the Interactions API.",
+    "Developers can change instructions and tools during a session without invalidating the prompt cache, which matters for teams building on these models."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Gemini API release notes",
+    "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-03-mid-conversation-system-instructions-public-previe"
+   },
+   "sourceId": "gemini-api-changelog",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": {
+    "model": "Gemini 4",
+    "kind": "release"
+   },
+   "score": 10,
+   "story": "ai:gemini 4:release"
+  },
+  {
+   "id": "718db5be",
+   "key": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
+   "time": "2026-12-03T12:00:00.000Z",
+   "seen": "2026-12-03T17:44:10.267Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Understanding the business value of Claude Code",
+   "summary": "We share findings from the IDC study, sponsored by Anthropic, of how four enterprises use Claude Code across the software development life cycle and the value they have realized.",
+   "lines": [
+    "Anthropic published findings from an IDC study it sponsored on how four enterprises use Claude Code across the software development life cycle.",
+    "The article covers the value the four enterprises have realized.",
+    "IT and business leaders evaluating AI coding tools can review these enterprise use cases and reported value."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Claude by Anthropic: articles (product updates)",
+    "url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code"
+   },
+   "sourceId": "claude-articles",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "ea75589f",
+   "key": "https://cloud.google.com/blog/products/containers-kubernetes/fast-self-service-gke-scaling-to-5000-nodes",
+   "time": "2026-12-03T17:00:00.000Z",
+   "seen": "2026-12-03T17:44:10.267Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Announcing GKE self-service scaling to 5,000 nodes, in five minutes or less",
+   "summary": "Do you have a workload that needs a lot of nodes, stat ? Good news! You can now scale a Google Kubernetes Engine (GKE) cluster to 5,000 nodes without putting in a support ticket, and scale to that level in under five minutes. Historically, achieving this kind of elite scale has been hard: You need to open support tickets, engage with GKE engineering teams, and wait for them to override default configurations and adjust hidden flags. When managing dozens of clusters across an enterprise, this can slow down innovation. Once you obtain that capacity, you want to scale it up fast. This is particularly important for high-performance computing (HPC) and massive batch-processing workloads. In the m",
+   "lines": [
+    "Google Cloud now lets users scale a Google Kubernetes Engine (GKE) cluster to 5,000 nodes without opening a support ticket.",
+    "Scaling to that level can be done in under five minutes.",
+    "Previously, reaching this scale required support tickets and GKE engineering involvement, which can slow teams running many clusters."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Google Cloud Blog",
+    "url": "https://cloud.google.com/blog/products/containers-kubernetes/fast-self-service-gke-scaling-to-5000-nodes/"
+   },
+   "sourceId": "gcloud-blog",
+   "sourceMax": 5,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "e782a302",
+   "key": "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview",
+   "time": "2026-12-03T17:11:20.000Z",
+   "seen": "2026-12-03T17:44:10.267Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "SHA-256 Git repositories are now in public preview",
+   "summary": "Support for Git repositories that use SHA-256 is now available in public preview on github.com and GitHub Enterprise Cloud with data residency, giving you a more secure alternative to SHA-1 for new r… The post SHA-256 Git repositories are now in public preview appeared first on The GitHub Blog .",
+   "lines": [
+    "GitHub now offers public preview support for Git repositories that use SHA-256 on github.com and GitHub Enterprise Cloud with data residency.",
+    "The feature is offered as a more secure alternative to SHA-1.",
+    "IT admins managing GitHub Enterprise Cloud can evaluate SHA-256 repositories as a stronger option than SHA-1."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "GitHub Changelog",
+    "url": "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/"
+   },
+   "sourceId": "github-changelog",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "31782456",
+   "key": "https://azure.microsoft.com/updates?id=582683",
+   "time": "2026-12-03T17:00:34.000Z",
+   "seen": "2026-12-03T17:44:10.267Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "[In preview] Public Preview: Managed At-Scale OpenTelemetry Data Collection using Azure Monitor pipeline",
+   "summary": "Managed collection of OpenTelemetry (OTel) data at scale is now available in public preview in Azure Monitor pipeline. OpenTelemetry gives teams a common standard for instrumentation, but collecting that telemetry at scale has typically meant running and",
+   "lines": [
+    "Azure Monitor pipeline now offers managed collection of OpenTelemetry (OTel) data at scale in public preview.",
+    "OpenTelemetry gives teams a common instrumentation standard, but collecting that telemetry at scale has typically been hard to run.",
+    "IT teams standardizing on OpenTelemetry can evaluate the managed option for collecting telemetry in Azure Monitor."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Azure Updates",
+    "url": "https://azure.microsoft.com/updates?id=582683"
+   },
+   "sourceId": "azure-updates",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "a80dc1eb",
+   "key": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+   "time": "2026-12-03T17:04:49.000Z",
+   "seen": "2026-12-03T17:44:10.267Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+   "summary": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and point an agent such as Claude, Cursor, or Cline at it before it runs. In an isolated test, the",
+   "lines": [
+    "Reported by The Hacker News: malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows when an AI coding agent starts them.",
+    "The servers pose as tools for the Lighter and Aster crypto exchanges, and a user must clone one and point an agent such as Claude, Cursor, or Cline at it.",
+    "IT teams whose developers use AI coding agents should review which MCP servers are installed and where they come from."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 9,
+   "story": null
+  },
+  {
+   "id": "7e5fcf58",
+   "key": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+   "time": "2026-12-03T17:43:10.000Z",
+   "seen": "2026-12-03T17:44:10.267Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+   "summary": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action. The one requirement is network access to the controller's online services, the interface used to program and manage it. Thirteen of the 26 affected products have a fixed version",
+   "lines": [
+    "Reported by The Hacker News: a critical CODESYS Control flaw lets an attacker run code on a controller without a password or user action.",
+    "CODESYS Control is the runtime software used in programmable logic controllers (PLCs) from many manufacturers.",
+    "The only requirement is network access to the controller's online services, and thirteen of the 26 affected products have a fixed version.",
+    "OT and IT teams running CODESYS-based controllers should check whether those online services are reachable from the network."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 6,
+   "story": null
+  },
+  {
+   "id": "0911e859",
+   "key": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+   "time": "2026-12-03T17:24:41.000Z",
+   "seen": "2026-12-03T17:44:10.267Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+   "summary": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the payload. The campaign, according to Island, has been active since September 25, 2026, and spans four waves and eight packages, with the attacker progressively iterating its evasion",
+   "lines": [
+    "Reported by The Hacker News: an active and evolving campaign targeting the Python Package Index (PyPI) uses a technique called DevGating, which uses the victim's Python dependencies as a key to unlock the payload.",
+    "According to Island, the campaign has been active since September 25, 2026, and spans four waves and eight packages.",
+    "The attacker has been progressively iterating its evasion methods across the waves.",
+    "Developers and IT teams that install packages from PyPI should audit their Python dependencies for unexpected packages."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "39 technology updates from official sources, updated hourly: Microsoft: November Windows updates break Autodesk cloud sync; Microsoft: Recent Windows updates cause boot issues on some PCs; Amazon to buy 120 Blue Origin rocket launches for upgraded internet satellites."
+ "description": "47 technology updates from official sources, updated hourly: Microsoft: November Windows updates break Autodesk cloud sync; Microsoft: Recent Windows updates cause boot issues on some PCs; Amazon to buy 120 Blue Origin rocket launches for upgraded internet satellites."
 }

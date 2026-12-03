@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-03T16:43:58.956Z",
+ "lastScan": "2026-12-03T17:44:10.267Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -510,111 +510,6 @@
    "attempts": 1,
    "slug": "drupal-sa-core-2026-017-rce-update-check",
    "resultAt": "2026-11-20T04:52:34.163Z"
-  },
-  "https://thehackernews.com/2026/11/php-fixes-7-critical-flaws-including.html": {
-   "title": "PHP Fixes 7 Critical Flaws, Including Bugs That Could Allow Remote Code Execution",
-   "link": "https://thehackernews.com/2026/11/php-fixes-7-critical-flaws-including.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-11-19T15:18:07.000Z",
-   "updated": null,
-   "summary": "The PHP Foundation has released security updates to address multiple critical security flaws that could be exploited to achieve remote code execution on affected deployments, including CVE-2026-115560. The release of the patch follows an advance notice in which the project maintainers alerted users ",
-   "first": "2026-11-19T16:50:20.454Z",
-   "score": 15,
-   "reasons": [
-    "+1 source thn",
-    "+3 incident \"Flaws\"",
-    "+2 exploited \"exploited\"",
-    "+5 critical flaw in widely used software \"PHP\" / \"Critical\"",
-    "+2 user action \"Fixes\"",
-    "+2 corroborated by bleepingcomputer (php)",
-    "covered by /blog/php-security-release-november-2026-update"
-   ],
-   "status": "duplicate",
-   "hash": "fd972061",
-   "post": "php-security-release-november-2026-update"
-  },
-  "https://thehackernews.com/2026/11/critical-vmware-vcenter-flaw-cvss-98.html": {
-   "title": "Critical VMware vCenter Flaw (CVSS 9.8) Lets Network Attackers Bypass Authentication",
-   "link": "https://thehackernews.com/2026/11/critical-vmware-vcenter-flaw-cvss-98.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-11-19T15:11:06.000Z",
-   "updated": null,
-   "summary": "A critical flaw in VMware vCenter lets an attacker with network access bypass authentication and gain unauthorized access to the system, Broadcom, which owns VMware, said in an advisory published today. Fixed versions are out for all supported branches, and the company lists no workaround. vCenter i",
-   "first": "2026-11-19T16:50:20.454Z",
-   "score": 11,
-   "reasons": [
-    "+1 source thn",
-    "+2 vulnerability \"Flaw\"",
-    "+5 critical flaw in widely used software \"VMware\" / \"Critical\"",
-    "+2 user action \"advisory\"",
-    "+1 autocomplete (3)"
-   ],
-   "status": "skipped",
-   "hash": "60892634",
-   "kind": "new",
-   "extra": false,
-   "taskAt": "2026-11-21T01:47:47.236Z",
-   "attempts": 1,
-   "resultAt": "2026-11-21T01:51:12.674Z",
-   "skipReason": "RADAR-SKIP: covered by /blog/vmware-vcenter-cve-2026-123890-patch-check"
-  },
-  "https://thehackernews.com/2026/11/drupal-patches-critical-installer-flaw.html": {
-   "title": "Drupal Patches Critical Installer Flaw That Could Give Unauthenticated Attackers Control of Sites",
-   "link": "https://thehackernews.com/2026/11/drupal-patches-critical-installer-flaw.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-11-19T14:33:06.000Z",
-   "updated": null,
-   "summary": "Under specific conditions, a critical vulnerability in Drupal core can allow an attacker without login credentials to use the built-in installer to attempt to reinstall a site. That can lead to a site takeover or remote code execution, and the project rates the vulnerable configurations as uncommon.",
-   "first": "2026-11-19T16:50:20.454Z",
-   "score": 12,
-   "reasons": [
-    "+1 source thn",
-    "+2 vulnerability \"Flaw\"",
-    "+5 critical flaw in widely used software \"Drupal\" / \"Critical\"",
-    "+2 user action \"Patches\"",
-    "+2 corroborated by bleepingcomputer (drupal)"
-   ],
-   "status": "skipped",
-   "hash": "291d7a03",
-   "kind": "new",
-   "extra": true,
-   "taskAt": "2026-11-20T05:13:24.965Z",
-   "attempts": 1,
-   "resultAt": "2026-11-20T05:14:32.774Z"
-  },
-  "https://bleepingcomputer.com/news/security/php-security-updates-fix-18-flaws-including-critical-rce-bugs": {
-   "title": "PHP security updates fix 18 flaws, including critical RCE bugs",
-   "link": "https://www.bleepingcomputer.com/news/security/php-security-updates-fix-18-flaws-including-critical-rce-bugs/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-11-19T16:28:23.000Z",
-   "updated": null,
-   "summary": "The PHP development team released security updates addressing 18 vulnerabilities, including critical flaws that could allow unauthenticated attackers to remotely execute code on vulnerable servers. [...]",
-   "first": "2026-11-19T16:50:20.454Z",
-   "score": 14,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+2 vulnerability \"flaws\"",
-    "+5 critical flaw in widely used software \"PHP\" / \"critical\"",
-    "+2 user action \"security updates\"",
-    "+1 category (Security)",
-    "+2 corroborated by thn (php)",
-    "+1 autocomplete (2)"
-   ],
-   "status": "skipped",
-   "hash": "65671d29",
-   "kind": "new",
-   "extra": false,
-   "taskAt": "2026-11-19T23:16:35.731Z",
-   "attempts": 1,
-   "resultAt": "2026-11-19T23:19:40.733Z"
   },
   "https://gemini.google/us/release-notes#2026-11-19-get-tasks-done-across-your-mac-apps-and-the-web-with-compute": {
    "title": "Get tasks done across your Mac apps and the web with Computer use",
@@ -12933,6 +12828,300 @@
    ],
    "status": "below",
    "hash": "4dd3e9dc"
+  },
+  "https://blogs.windows.com/windowsexperience/2026/12/03/2026-a-year-in-recap-windows-accessibility": {
+   "title": "2026 – A year in recap – Windows Accessibility",
+   "link": "https://blogs.windows.com/windowsexperience/2026/12/03/2026-a-year-in-recap-windows-accessibility/",
+   "source": "windows-blog",
+   "topic": "how-to-tips",
+   "category": "launch",
+   "date": "2026-12-03T17:00:00.000Z",
+   "updated": null,
+   "summary": "On this International Day of Persons with Disabilities, we are reflecting on how Windows 11 changed this year, shaped by feedback and insights from the disability community. Much of that change shows up in everyday moments. A student working through The post 2026 – A year in recap – Windows Accessib",
+   "first": "2026-12-03T17:44:10.267Z",
+   "score": 1,
+   "reasons": [
+    "+1 source windows-blog",
+    "+3 niche (windows 11, windows)",
+    "-3 corporate/announcement \"recap\""
+   ],
+   "status": "below",
+   "hash": "c2f3660a"
+  },
+  "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code": {
+   "title": "Understanding the business value of Claude Code",
+   "link": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
+   "source": "claude-articles",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-03T12:00:00.000Z",
+   "updated": null,
+   "summary": "We share findings from the IDC study, sponsored by Anthropic, of how four enterprises use Claude Code across the software development life cycle and the value they have realized.",
+   "first": "2026-12-03T17:44:10.267Z",
+   "score": 7,
+   "reasons": [
+    "+1 source claude-articles",
+    "+3 niche (claude, agents)",
+    "+2 user steps \"how to\"",
+    "+1 plans/price/availability \"$4\""
+   ],
+   "status": "below",
+   "hash": "3a879afc"
+  },
+  "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html": {
+   "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+   "link": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-03T17:43:10.000Z",
+   "updated": null,
+   "summary": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action. The one requirement is network access to the controller's online services, the in",
+   "first": "2026-12-03T17:44:10.267Z",
+   "score": 6,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"Hackers\"",
+    "+2 user action \"fixed\""
+   ],
+   "status": "below",
+   "hash": "cba954fb"
+  },
+  "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html": {
+   "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+   "link": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-03T17:04:49.000Z",
+   "updated": null,
+   "summary": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and poin",
+   "first": "2026-12-03T17:44:10.267Z",
+   "score": 9,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"Stealing\"",
+    "+4 major platform (github, claude, windows)",
+    "+1 user data or credentials exposed"
+   ],
+   "status": "below",
+   "hash": "4e9d06e9"
+  },
+  "https://about.fb.com/news/2026/12/new-updates-to-messenger-kids-more-control-for-parents": {
+   "title": "New Updates to Messenger Kids: A Simpler Experience for Parents, With More Controls",
+   "link": "https://about.fb.com/news/2026/12/new-updates-to-messenger-kids-more-control-for-parents/",
+   "source": "meta-newsroom",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-03T17:00:21.000Z",
+   "updated": null,
+   "summary": "Messenger Kids is moving from a standalone app to an experience within Messenger, giving parents more control and insight. The post New Updates to Messenger Kids: A Simpler Experience for Parents, With More Controls appeared first on Meta Newsroom .",
+   "first": "2026-12-03T17:44:10.267Z",
+   "score": 1,
+   "reasons": [
+    "+1 niche (messenger)"
+   ],
+   "status": "below",
+   "hash": "7b97b1b5"
+  },
+  "https://microsoft.ai/news/mai-transcribe-2-5": {
+   "title": "Mai transcribe 2 5",
+   "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
+   "source": "microsoft-ai",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-03T17:05:58.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-03T17:44:10.267Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "fd0a84f8"
+  },
+  "https://ai.google.dev/gemini-api/docs/changelog#2026-12-03-mid-conversation-system-instructions-public-previe": {
+   "title": "Mid-conversation system instructions (Public Preview)",
+   "link": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-03-mid-conversation-system-instructions-public-previe",
+   "source": "gemini-api-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-03T12:00:00.000Z",
+   "updated": null,
+   "summary": "The Interactions API now supports system_input steps (v1beta). Send new system instructions or update function tools (added_tools and removed_tools) mid-conversation without invalidating the prompt cache. Mid-conversation system instructions work with Gemini 4 models (gemini-4-carbon, gemini-4-neon,",
+   "first": "2026-12-03T17:44:10.267Z",
+   "score": 11,
+   "reasons": [
+    "+2 niche (gemini)",
+    "+2 launch \"now supports\"",
+    "+7 flagship AI model (Gemini 4)",
+    "covered by /blog/gemini-api-tool-retrieval-set-up"
+   ],
+   "status": "duplicate",
+   "hash": "2038d275",
+   "story": "ai:gemini 4:release",
+   "post": "gemini-api-tool-retrieval-set-up"
+  },
+  "https://blog.webex.com/collaboration/webex-innovations-that-make-collaboration-more-accessible-for-everyone": {
+   "title": "Webex Innovations that Make Collaboration more Accessible for ...",
+   "link": "https://blog.webex.com/collaboration/webex-innovations-that-make-collaboration-more-accessible-for-everyone/",
+   "source": "webex-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-03T17:00:00.000Z",
+   "updated": null,
+   "summary": "Webex blog that celebrates International Day for Persons with Disabilities by sharing latest updates for inclusive features released in the last 6 months. The post Webex Innovations that Make Collaboration more Accessible for ... appeared first on Webex Blog .",
+   "first": "2026-12-03T17:44:10.267Z",
+   "score": -5,
+   "reasons": [
+    "-1 source webex-blog",
+    "-4 customer story"
+   ],
+   "status": "below",
+   "hash": "b8bfae4b"
+  },
+  "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/the-journey-from-active-military-service-to-cisco.html": {
+   "title": "The Journey from Active Military Service to Cisco",
+   "link": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/the-journey-from-active-military-service-to-cisco.html?source=rss",
+   "source": "cisco-newsroom",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-03T13:00:00.000Z",
+   "updated": null,
+   "summary": "Meet three Cisconians who got their start through the Military in Sales and Leadership SkillBridge program. More RSS Feeds: https://newsroom.cisco.com/c/r/newsroom/en/us/rss-feeds.html",
+   "first": "2026-12-03T17:44:10.267Z",
+   "score": -1,
+   "reasons": [
+    "-1 source cisco-newsroom"
+   ],
+   "status": "below",
+   "hash": "8e682c81"
+  },
+  "https://salesforce.com/blog/a2x-guard": {
+   "title": "Guarding the Agentic Conversation: How A2X Guard Secures Agent-to-Agent Commerce",
+   "link": "https://www.salesforce.com/blog/a2x-guard/",
+   "source": "salesforce-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-03T17:07:22.000Z",
+   "updated": null,
+   "summary": "“BTW, two bank updates, your Capital One balance is $2,722.58, your Charles Schwab balance is $5,899.57.” During testing, Muse delivered strangers’ bank balances in the middle of a chat about fishing. The incident…",
+   "first": "2026-12-03T17:44:10.267Z",
+   "score": 1,
+   "reasons": [
+    "-1 source salesforce-blog",
+    "+1 niche (agent)",
+    "+1 plans/price/availability \"$2\""
+   ],
+   "status": "below",
+   "hash": "483985ff"
+  },
+  "https://cloud.google.com/blog/products/containers-kubernetes/fast-self-service-gke-scaling-to-5000-nodes": {
+   "title": "Announcing GKE self-service scaling to 5,000 nodes, in five minutes or less",
+   "link": "https://cloud.google.com/blog/products/containers-kubernetes/fast-self-service-gke-scaling-to-5000-nodes/",
+   "source": "gcloud-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-03T17:00:00.000Z",
+   "updated": null,
+   "summary": "Do you have a workload that needs a lot of nodes, stat ? Good news! You can now scale a Google Kubernetes Engine (GKE) cluster to 5,000 nodes without putting in a support ticket, and scale to that level in under five minutes. Historically, achieving this kind of elite scale has been hard: You need t",
+   "first": "2026-12-03T17:44:10.267Z",
+   "score": 3,
+   "reasons": [
+    "-1 source gcloud-blog",
+    "+2 launch \"You can now\"",
+    "+2 user steps \"You can\""
+   ],
+   "status": "below",
+   "hash": "82ee41f7"
+  },
+  "https://cloud.google.com/blog/products/databases/alloydb-scann-index-automatic-vector-compression": {
+   "title": "Flattening PostgreSQL vector index memory with AlloyDB ScaNN",
+   "link": "https://cloud.google.com/blog/products/databases/alloydb-scann-index-automatic-vector-compression/",
+   "source": "gcloud-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-03T17:00:00.000Z",
+   "updated": null,
+   "summary": "Scaling your retrieval-augmented generation (RAG) applications doesn’t have to mean compromising on search performance. The ScaNN index in AlloyDB brings Google Research’s state-of-the-art vector indexing directly into PostgreSQL, delivering rapid, high-recall approximate nearest neighbor (ANN) sear",
+   "first": "2026-12-03T17:44:10.267Z",
+   "score": -1,
+   "reasons": [
+    "-1 source gcloud-blog"
+   ],
+   "status": "below",
+   "hash": "18fa1719"
+  },
+  "https://cloud.google.com/blog/topics/startups/prescribing-innovation-lessons-from-myralis-ai-journey-with-cortex-framework": {
+   "title": "Prescribing innovation: Lessons from Myralis’ AI journey with Cortex Framework",
+   "link": "https://cloud.google.com/blog/topics/startups/prescribing-innovation-lessons-from-myralis-ai-journey-with-cortex-framework/",
+   "source": "gcloud-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-03T17:00:00.000Z",
+   "updated": null,
+   "summary": "Myralis is a 17-year-old family-owned pharmaceutical company and the largest producer of Vitamin D in Brazil. Innovation and technology are deeply rooted in our company’s identity, and drive our continuous effort to modernize operational models and transform industry standards. In 2021, persistent p",
+   "first": "2026-12-03T17:44:10.267Z",
+   "score": 0,
+   "reasons": [
+    "-1 source gcloud-blog",
+    "+1 also on google-cloud-startups"
+   ],
+   "status": "below",
+   "hash": "5093b824"
+  },
+  "https://cloud.google.com/blog/topics/public-sector/how-state-health-agencies-can-tackle-complex-workflows-with-gemini": {
+   "title": "How state health agencies can tackle complex workflows with Gemini",
+   "link": "https://cloud.google.com/blog/topics/public-sector/how-state-health-agencies-can-tackle-complex-workflows-with-gemini/",
+   "source": "gcloud-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-03T17:00:00.000Z",
+   "updated": null,
+   "summary": "Walk into any state capital today, and you will hear buzz about what’s possible in the agentic era. Leaders are hearing about new tools, many of which are narrow, single-purpose tools like point solutions for clinical utilization reviews, bespoke contract redlining tools, and specific software for a",
+   "first": "2026-12-03T17:44:10.267Z",
+   "score": 2,
+   "reasons": [
+    "-1 source gcloud-blog",
+    "+3 niche (gemini, agents)"
+   ],
+   "status": "below",
+   "hash": "fa05eaed"
+  },
+  "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview": {
+   "title": "SHA-256 Git repositories are now in public preview",
+   "link": "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/",
+   "source": "github-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-03T17:11:20.000Z",
+   "updated": null,
+   "summary": "Support for Git repositories that use SHA-256 is now available in public preview on github.com and GitHub Enterprise Cloud with data residency, giving you a more secure alternative to SHA-1 for new r… The post SHA-256 Git repositories are now in public preview appeared first on The GitHub Blog .",
+   "first": "2026-12-03T17:44:10.267Z",
+   "score": 1,
+   "reasons": [
+    "-1 source github-changelog",
+    "+2 launch \"now available\""
+   ],
+   "status": "below",
+   "hash": "19f6f4b4"
+  },
+  "https://azure.microsoft.com/updates?id=582683": {
+   "title": "[In preview] Public Preview: Managed At-Scale OpenTelemetry Data Collection using Azure Monitor pipeline",
+   "link": "https://azure.microsoft.com/updates?id=582683",
+   "source": "azure-updates",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-03T17:00:34.000Z",
+   "updated": "2026-12-03T17:00:34.000Z",
+   "summary": "Managed collection of OpenTelemetry (OTel) data at scale is now available in public preview in Azure Monitor pipeline. OpenTelemetry gives teams a common standard for instrumentation, but collecting that telemetry at scale has typically meant running and",
+   "first": "2026-12-03T17:44:10.267Z",
+   "score": 0,
+   "reasons": [
+    "-2 source azure-updates",
+    "+2 launch \"now available\""
+   ],
+   "status": "below",
+   "hash": "a7648281"
   }
  },
  "devices": {
@@ -13160,7 +13349,7 @@
    "first": "2026-12-01T04:11:06.000Z",
    "decision": "parked",
    "key": "ipo:anthropic",
-   "title": "Sources: Nscale pushed its IPO until 2027, likely in March, as investor confidence in the AI buildout wavers; Nscale needs $30B+ for a data center for Anthropic",
+   "title": "Anthropic hits record high as post-IPO slump fades",
    "titles": [
     "Anthropic shakes off post-IPO slump to surpass debut opening price",
     "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI",
@@ -13185,16 +13374,17 @@
     "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYzRzY0dydFU0dzIwVTZsQlNYYW5sNnZPbTAyeGZ6SlFQY0g4R3h3d1pqMUt6UmVQZHJuMmRNVWhMeUZTSlJoMnFFZVUzYktTQ2tuU055bVhBclpYVDY5UHJ5R2VTWTBLMldXS21Tc2hUYk15Q0JMWFhaRWthVHAtdE1PN1RkNjl4NV9POVpiUHN6cjFlRkhuTVlJajVCQUNPUmRkVG9rQUVqRDhDRDFkc2ktZkpEY0RKT2xpR1pLTlQtbDlwakE?oc=5",
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUEEwdTF5RzktUkRJVHk4YzgxbDBBSTlrSG1jc2p0RGlESnhEVm1VTmZKdEFRRG42MzFzcEJTT2FyWGRicS14OFRYODlKZnBDWmQ1WFE5Z0pKa2xiX2xhd014eHpRcHJGQXZZdnMyNnhkUHVmQThCT1pyLTBNWGdsWFM2eXgxSFg0aDJ6RzJFUkxkTU1Bc0tnTndOZVo0LUJWYXFGaExVTTRmN0wycmh4R29KeVJobDkwczVj?oc=5"
    ],
-   "link": "https://www.bloomberg.com/news/articles/2026-12-03/nscale-pushes-planned-ipo-to-2027-piling-pressure-on-finances",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ3BKSjRrQXVkWDNYd3N5YmRCVUYzOURTX3lob0V1TmxZY0NzZ3llV1lSNHhFbmF4eEpCakVoQklhZk9jUFN0a2gzMnlzUG1kTk1FOC01QThweXdYQ1M0aExsbUplNk5xbUR0MjlHRmp2WHdfZnd4cnprMHFYUGpBR3NiS3hUVnlXeVRQVTdFSVpKV0c0aGo1VVl3?oc=5",
    "outlets": [
+    "Reuters",
     "Bloomberg"
    ],
    "techmeme": true,
    "category": "launch",
    "topic": "ai-engineering",
    "parkOnly": false,
-   "last": "2026-12-03T15:45:08.000Z",
-   "date": "2026-12-03T15:45:08.000Z",
+   "last": "2026-12-03T17:22:00.000Z",
+   "date": "2026-12-03T17:22:00.000Z",
    "score": 11,
    "ref": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTzhBOUdfbTNUTWdNWW9hanpQRXZrVjk5TEh4LTdaSXRmMTRjRWY0MFpDUkhWV0JhQnhlS2tPdHFOMzVPajNQSEU5QTJ3SWhmbkIzc3h3eF9IUFpLcnlSLXVCenh5YmlrWEQ4TmNiUGoyNndob3NMbEpsVFBqSVQyRTBWdkNGbFV1MXpZTU5UM3FjRlhzdkx6b1JobFZ4WV8xcm1EX1VseUpKNm90TUVZc0dzNklBRnRYYmJPQ0Y3dTlLamd1aFE?oc=5"
   },
