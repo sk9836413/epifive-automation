@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-02T14:16:40.630Z",
+ "lastScan": "2026-12-03T03:43:44.046Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -452,66 +452,6 @@
    "slug": "gemini-app-lower-memory-android-go-set-up",
    "resultAt": "2026-11-19T00:37:33.106Z"
   },
-  "https://thehackernews.com/2026/11/eggstreme-hackers-rebuild-malware-with.html": {
-   "title": "New EggStreme Malware Variant Goes Silent to Evade Security Tools in Government Attacks",
-   "link": "https://thehackernews.com/2026/11/eggstreme-hackers-rebuild-malware-with.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-11-18T14:11:28.000Z",
-   "updated": null,
-   "summary": "The suspected Chinese advanced persistent threat (APT) group behind the sophisticated EggStreme malware has rebuilt its toolkit as it continues to target government organizations in the Philippines. \"When attackers are exposed, the cheap response is to rotate,\" Bitdefender said in a technical report",
-   "first": "2026-11-18T18:09:55.395Z",
-   "score": 6,
-   "reasons": [
-    "+1 source thn",
-    "+3 incident \"Malware\"",
-    "+2 user action \"rotate\""
-   ],
-   "status": "below",
-   "hash": "b035b15f"
-  },
-  "https://bleepingcomputer.com/news/security/microsofts-agent-framework-pypi-package-compromised-to-steal-credentials": {
-   "title": "Microsoft’s Agent Framework PyPI package compromised to steal credentials",
-   "link": "https://www.bleepingcomputer.com/news/security/microsofts-agent-framework-pypi-package-compromised-to-steal-credentials/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-11-18T16:58:42.000Z",
-   "updated": null,
-   "summary": "Hackers compromised Microsoft's official Agent Framework Python package on PyPI, publishing two malicious versions designed to steal cloud credentials and other sensitive information from developers' systems. [...]",
-   "first": "2026-11-18T18:09:55.395Z",
-   "score": 10,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+3 incident \"compromised\"",
-    "+3 major platform (pypi)",
-    "+1 user data or credentials exposed",
-    "+1 category (Security, Artificial Intelligence, Microsoft)",
-    "+1 autocomplete (9)"
-   ],
-   "status": "expired",
-   "hash": "b9e36db1"
-  },
-  "https://techcommunity.microsoft.com/t5/intune-customer-success/a-guide-to-governing-local-ai-agents-with-intune/ba-p/4573284": {
-   "title": "A guide to governing local AI agents with Intune",
-   "link": "https://techcommunity.microsoft.com/t5/intune-customer-success/a-guide-to-governing-local-ai-agents-with-intune/ba-p/4573284",
-   "source": "tc-intune",
-   "topic": "security-identity",
-   "category": "launch",
-   "date": "2026-11-17T18:15:31.000Z",
-   "updated": null,
-   "summary": "Local AI agents are becoming part of everyday work. Employees may use them on managed devices to access repositories, analyze files, automate tasks, or interact with external services. IT needs to understand which agents are present, decide how to handle them, and apply controls that match their app",
-   "first": "2026-11-18T18:09:55.395Z",
-   "score": 6,
-   "reasons": [
-    "+2 niche (intune, agents)",
-    "+2 launch \"introduced\"",
-    "+2 user steps \"how to\""
-   ],
-   "status": "below",
-   "hash": "53c94704"
-  },
   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon": {
    "title": "Introducing Gemini 4 Neon",
    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
@@ -541,158 +481,6 @@
    "attempts": 1,
    "slug": "gemini-4-neon-use-pricing-availability",
    "resultAt": "2026-11-19T03:54:35.825Z"
-  },
-  "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie": {
-   "title": "Genie 4 is now available",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/",
-   "source": "gemini-blog",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-11-18T18:00:00.000Z",
-   "updated": null,
-   "summary": "We are rolling out a new Project Genie experience to eligible Google AI Ultra subscribers, opening access to our new Genie 4 world model.",
-   "first": "2026-11-19T00:28:31.694Z",
-   "score": 6,
-   "reasons": [
-    "+1 source gemini-blog",
-    "+2 launch \"now available\"",
-    "+1 plans/price/availability \"eligible\"",
-    "+1 launch in the headline",
-    "+1 also on deepmind-blog, google-keyword"
-   ],
-   "status": "below",
-   "hash": "4c4bb3d7"
-  },
-  "https://thehackernews.com/2026/11/10-year-old-nginx-http2-flaw-lets.html": {
-   "title": "10-Year-Old NGINX HTTP/2 Flaw Lets Unauthenticated Attackers Execute Code on Servers",
-   "link": "https://thehackernews.com/2026/11/10-year-old-nginx-http2-flaw-lets.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-11-18T18:31:17.000Z",
-   "updated": null,
-   "summary": "A flaw in NGINX's HTTP/2 support can allow an attacker to run code on servers with HTTP/2 enabled, without needing to log in. The decade-old flaw, CVE-2026-123007, dubbed \"nginx2root,\" has been present in NGINX's open-source code since version 1.9.5, released on September 22, 2015. Fixed versions 1.",
-   "first": "2026-11-19T00:28:31.694Z",
-   "score": 11,
-   "reasons": [
-    "+1 source thn",
-    "+2 vulnerability \"Flaw\"",
-    "+5 critical flaw in widely used software \"NGINX\" / \"Unauthenticated\"",
-    "+2 user action \"Fixed\"",
-    "+2 corroborated by bleepingcomputer (nginx)",
-    "-1 in /news 2026-11-19-nginx-http2-puppet-roller-neon",
-    "re-scored (was 6)",
-    "covered by /blog/nginx-http2-cve-2026-123007-patch-guide"
-   ],
-   "status": "duplicate",
-   "hash": "dbb61f4",
-   "news": "2026-11-19-nginx-http2-puppet-roller-neon",
-   "post": "nginx-http2-cve-2026-123007-patch-guide"
-  },
-  "https://ai.google.dev/gemini-api/docs/changelog#2026-11-18-gemini-4-neon-gemini-4-neon-generally-available-ga": {
-   "title": "Gemini 4 Neon (gemini-4-neon) generally available (GA)",
-   "link": "https://ai.google.dev/gemini-api/docs/changelog#2026-11-18-gemini-4-neon-gemini-4-neon-generally-available-ga",
-   "source": "gemini-api-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-11-18T12:00:00.000Z",
-   "updated": null,
-   "summary": "Released Gemini 4 Neon (gemini-4-neon), bringing frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows. Available on the paid tier at pricing of $3.00 per 1M input tokens and $15.00 per 1M output tokens, gemini-4-n",
-   "first": "2026-11-19T00:28:31.694Z",
-   "score": 11,
-   "reasons": [
-    "+2 niche (gemini)",
-    "+2 launch \"generally available\"",
-    "+2 user steps \"get started\"",
-    "+1 plans/price/availability \"paid\"",
-    "+1 launch in the headline",
-    "+3 flagship AI model (Gemini 4 Neon)",
-    "same story as \"Introducing Gemini 4 Neon\""
-   ],
-   "status": "duplicate",
-   "hash": "a1ca433b",
-   "story": "ai:gemini 4 neon:release"
-  },
-  "https://github.blog/changelog/2026-11-18-gemini-4-neon-in-github-copilot": {
-   "title": "Gemini 4 Neon in GitHub Copilot",
-   "link": "https://github.blog/changelog/2026-11-18-gemini-4-neon-in-github-copilot",
-   "source": "github-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-11-18T21:49:21.000Z",
-   "updated": null,
-   "summary": "Gemini 4 Neon is now generally available in GitHub Copilot. It is designed for agentic coding, multistep tool use, and knowledge work. According to Google, Gemini 4 Neon delivers quality… The post Gemini 4 Neon in GitHub Copilot appeared first on The GitHub Blog .",
-   "first": "2026-11-19T00:28:31.694Z",
-   "score": 5,
-   "reasons": [
-    "-1 source github-changelog",
-    "+4 niche (copilot, gemini, github copilot)",
-    "+2 launch \"generally available\"",
-    "same story as \"Introducing Gemini 4 Neon\""
-   ],
-   "status": "duplicate",
-   "hash": "ce9308b4",
-   "story": "ai:gemini 4 neon:release"
-  },
-  "https://github.blog/changelog/2026-11-18-customize-github-copilot-for-your-team": {
-   "title": "Customize GitHub Copilot for your team",
-   "link": "https://github.blog/changelog/2026-11-18-customize-github-copilot-for-your-team",
-   "source": "github-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-11-18T16:00:13.000Z",
-   "updated": null,
-   "summary": "You can now share the GitHub Copilot plugins your team relies on without asking every member to repeat the same setup. Team customizations are generally available for organization teams. Team… The post Customize GitHub Copilot for your team appeared first on The GitHub Blog .",
-   "first": "2026-11-19T00:28:31.694Z",
-   "score": 6,
-   "reasons": [
-    "-1 source github-changelog",
-    "+3 niche (copilot, github copilot)",
-    "+2 launch \"You can now\"",
-    "+2 user steps \"You can\""
-   ],
-   "status": "below",
-   "hash": "f0c2945e"
-  },
-  "https://mc.merill.net/message/MC1532259": {
-   "title": "MC1532259: Microsoft Teams: Retirement of Translate slides in PowerPoint Live",
-   "link": "https://mc.merill.net/message/MC1532259",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-11-19T00:56:54.000Z",
-   "updated": null,
-   "summary": "Starting November 30, 2026, the Translate slides feature in PowerPoint Live during Microsoft Teams meetings will be retired worldwide. Attendees will no longer translate slides; slides will display in their original language. No admin action is needed, but organizations should notify users and updat",
-   "first": "2026-11-19T03:43:43.666Z",
-   "score": 11,
-   "reasons": [
-    "-2 source mc-merill",
-    "+3 niche (microsoft teams, powerpoint)",
-    "+1 retirement/migration",
-    "+9 M365 retirement due in 11 days"
-   ],
-   "status": "expired",
-   "hash": "994499c9"
-  },
-  "https://mc.merill.net/message/MC1559642": {
-   "title": "MC1559642: Continuous interpreter visibility with pop out video in Teams",
-   "link": "https://mc.merill.net/message/MC1559642",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-11-18T23:41:27.000Z",
-   "updated": null,
-   "summary": "Microsoft Teams will allow users to pop out sign language interpreters' videos into a resizable, movable window to keep interpreters visible while multitasking. Rolling out December 2026–January 2027 on Windows and Mac. Users enable this via Accessibility settings; no admin action needed.",
-   "first": "2026-11-19T03:43:43.666Z",
-   "score": 6,
-   "reasons": [
-    "-2 source mc-merill",
-    "+4 niche (microsoft teams, windows, mac)",
-    "+2 launch \"Rolling out\"",
-    "+2 user steps \"enable\""
-   ],
-   "status": "below",
-   "hash": "f282ef7d"
   },
   "https://thehackernews.com/2026/11/php-warns-of-critical-security-flaws.html": {
    "title": "PHP Warns of Critical Security Flaws Affecting All Supported Versions, Fixes Coming November 19",
@@ -3405,573 +3193,6 @@
    ],
    "status": "below",
    "hash": "87b9e1db"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-lineage": {
-   "title": "AWS Glue Data Catalog now supports built-in lineage for data and AI assets",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-lineage/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-29T22:49:00.000Z",
-   "updated": null,
-   "summary": "AWS Glue Data Catalog (GDC) now captures lineage for your data and AI assets automatically, helping you to see how data moves through your pipelines and understand how datasets and models depend on each other. With this capability, you can evaluate data dependencies to make changes without disruptin",
-   "first": "2026-11-30T01:25:03.459Z",
-   "score": 3,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"now supports\"",
-    "+2 user steps \"you can\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "78ea1d6f"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-certificate-manager-essentials-pro-plans": {
-   "title": "AWS Certificate Manager announces Essentials and Pro plans",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-certificate-manager-essentials-pro-plans/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-29T22:30:00.000Z",
-   "updated": null,
-   "summary": "Today, AWS Certificate Manager (ACM) announces the general availability of ACM plans, Essentials and Pro. ACM plans give central security and platform teams in multi-account AWS environments one view of the certificates across the accounts and Regions in their AWS organization, and let them act on t",
-   "first": "2026-11-30T01:25:03.459Z",
-   "score": 3,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"general availability\"",
-    "+2 user steps \"get started\"",
-    "+1 plans/price/availability \"plans\""
-   ],
-   "status": "below",
-   "hash": "a8c88f24"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-61-lower-costs-lineage-iceberg": {
-   "title": "AWS Glue 6.1 delivers up to 40% lower costs with built-in lineage, system tables, and improved Iceberg materialized views",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-61-lower-costs-lineage-iceberg/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-29T21:00:00.000Z",
-   "updated": null,
-   "summary": "AWS Glue 6.1 is now generally available. It runs your Spark pipelines faster and at lower cost, and adds built-in data lineage, usage tracking with system tables, and improves coverage of incremental refresh for Apache Iceberg materialized views. By default, jobs now run on Graviton-based workers wi",
-   "first": "2026-11-30T01:25:03.459Z",
-   "score": 0,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"generally available\""
-   ],
-   "status": "below",
-   "hash": "dfbf5f3"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-graviton-processors-lower-costs": {
-   "title": "AWS Glue now offers AWS Graviton-based workers, delivering up to 34% lower costs",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-graviton-processors-lower-costs/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-29T21:00:00.000Z",
-   "updated": null,
-   "summary": "AWS Glue now offers worker types powered by AWS Graviton processors. Compared to x86-based workers, Graviton workers deliver up to 30% faster performance for Apache Spark data integration jobs with a 10% lower price, so you save on every run. These savings come on top of the lower pricing introduced",
-   "first": "2026-11-30T01:25:03.459Z",
-   "score": 3,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"introduced\"",
-    "+2 user steps \"You can\"",
-    "+1 plans/price/availability \"price\""
-   ],
-   "status": "below",
-   "hash": "153cac83"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/opensearch-trillion-scale-vectors": {
-   "title": "Amazon OpenSearch Service now supports trillion-scale vector search with fast, accurate results",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/opensearch-trillion-scale-vectors/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-29T20:18:00.000Z",
-   "updated": null,
-   "summary": "Amazon OpenSearch Service now lets you store and search trillion-scale vectors in a single domain, with p90 latency for hot data under 25 ms and recall above 90% for OpenSearch 3.9 and above. With cost-optimized vector storage, Amazon OpenSearch Service lets you run trillion-scale vector workloads a",
-   "first": "2026-11-30T01:25:03.459Z",
-   "score": 4,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+1 niche (agents)",
-    "+2 launch \"now supports\"",
-    "+2 user steps \"you can\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "be880af8"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-files-mount-agents-outside-vpc": {
-   "title": "Amazon S3 Files now supports mounting from agents outside your VPC",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-files-mount-agents-outside-vpc/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-29T20:05:00.000Z",
-   "updated": null,
-   "summary": "You can now mount your Amazon S3 Files file systems from your agents that run outside your virtual private cloud (VPC), so your agents can work directly with your data in Amazon S3 as files. Many agents run in containers on Amazon Bedrock AgentCore Runtime or AWS Lambda MicroVMs, which have no conne",
-   "first": "2026-11-30T01:25:03.459Z",
-   "score": 4,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+1 niche (agents)",
-    "+2 launch \"now supports\"",
-    "+2 user steps \"You can\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "926ff67e"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-third-party-catalog-integrations": {
-   "title": "AWS Glue Data Catalog adds Snowflake and Databricks integrations for search and query",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-third-party-catalog-integrations/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-29T18:51:00.000Z",
-   "updated": null,
-   "summary": "AWS Glue Data Catalog (GDC) now integrates with Snowflake Horizon Catalog and Databricks Unity Catalog, making the datasets in these catalogs queryable using AWS analytics engines and bringing in any metadata that describes them. You can then annotate these datasets in GDC with additional business c",
-   "first": "2026-11-30T01:25:03.459Z",
-   "score": 1,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+1 niche (agents)",
-    "+2 user steps \"You can\""
-   ],
-   "status": "below",
-   "hash": "f3a0f40b"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-semantic-search": {
-   "title": "AWS Glue Data Catalog now supports automatic metadata ingestion, annotation, and semantic search for your datasets",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-semantic-search/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-29T18:29:00.000Z",
-   "updated": null,
-   "summary": "Today, AWS announces that AWS Glue Data Catalog (GDC) can now ingest metadata for the datasets in your AWS Account, and then annotate and search for those datasets based on business context that you define. This gives agents the context that they need to efficiently find the right data to answer que",
-   "first": "2026-11-30T01:25:03.459Z",
-   "score": 3,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+1 niche (agents)",
-    "+2 launch \"now supports\"",
-    "+1 plans/price/availability \"available to\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "76f81d9b"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-simplifies-tip-iam-analytics-and-storage": {
-   "title": "AWS simplifies trusted identity propagation (TIP) and extends it to IAM federation across analytics and storage",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-simplifies-tip-iam-analytics-and-storage/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-29T18:00:00.000Z",
-   "updated": null,
-   "summary": "Amazon SageMaker, AWS Lake Formation, AWS Glue, Amazon EMR, Amazon Redshift, Amazon Managed Workflows for Apache Airflow Serverless (MWAA Serverless), and Amazon S3 Access Grants now support trusted identity propagation for IAM federation , in addition to AWS IAM Identity Center. AWS is also simplif",
-   "first": "2026-11-30T01:25:03.459Z",
-   "score": 3,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+1 niche (entra)",
-    "+2 launch \"now support\"",
-    "+2 user steps \"set up\""
-   ],
-   "status": "below",
-   "hash": "fa813f0b"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-intelligent-tiering-default-storage-class": {
-   "title": "Amazon S3 now supports setting S3 Intelligent-Tiering as the default storage class",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-intelligent-tiering-default-storage-class/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-29T17:00:00.000Z",
-   "updated": null,
-   "summary": "Amazon S3 general purpose buckets can now be configured with S3 Intelligent-Tiering as the default storage class, so objects uploaded without a specified storage class are automatically stored in S3 Intelligent-Tiering instead of S3 Standard. S3 Intelligent-Tiering automatically moves objects betwee",
-   "first": "2026-11-30T01:25:03.459Z",
-   "score": 4,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"now supports\"",
-    "+2 user steps \"You can\"",
-    "+1 plans/price/availability \"$1\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "1688305c"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-metadata-removes-monthly-fee-live-inventory-tables": {
-   "title": "Amazon S3 Metadata removes the monthly fee for live inventory tables",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-metadata-removes-monthly-fee-live-inventory-tables/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-29T17:00:00.000Z",
-   "updated": null,
-   "summary": "Amazon S3 Metadata now offers the same live inventory table pricing for buckets of every size. Before this launch, buckets with more than 1 billion objects paid a monthly fee to keep their live inventory tables up to date, and that fee is now removed. A live inventory table is a continuously updated",
-   "first": "2026-11-30T01:25:03.459Z",
-   "score": 4,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+1 niche (agents)",
-    "+2 launch \"launch\"",
-    "+2 user steps \"you can\"",
-    "+1 plans/price/availability \"pricing\""
-   ],
-   "status": "below",
-   "hash": "a9726584"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-storage-lens-supports-s3-tables-metrics": {
-   "title": "Amazon S3 Storage Lens now supports metrics for S3 Tables",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-storage-lens-supports-s3-tables-metrics/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-29T17:00:00.000Z",
-   "updated": null,
-   "summary": "Amazon S3 Storage Lens now delivers metrics for S3 Tables, so you can optimize the performance and costs of your fully managed Apache Iceberg tables without building custom analytics tools. You can view metrics at any level, from individual tables up to your entire organization. Previously, to get t",
-   "first": "2026-11-30T01:25:03.459Z",
-   "score": 4,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"now supports\"",
-    "+2 user steps \"you can\"",
-    "+1 plans/price/availability \"free\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "ddd458ee"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads": {
-   "title": "Amazon S3 now supports reading parts of multipart uploads in progress",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-29T17:00:00.000Z",
-   "updated": null,
-   "summary": "Amazon S3 now makes each part of a multipart upload readable as soon as it arrives, before the object upload completes. Your applications can begin downstream processing as each part lands, and run uploads and processing in parallel. This helps you accelerate processing pipelines such as media inges",
-   "first": "2026-11-30T01:25:03.459Z",
-   "score": 3,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"now supports\"",
-    "+2 user steps \"you can\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "1ba6b0b1"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-tables-direct-streaming-ingestion": {
-   "title": "Amazon S3 Tables now support writing rows directly into Apache Iceberg tables at up to 80% lower cost",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-tables-direct-streaming-ingestion/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-29T17:00:00.000Z",
-   "updated": null,
-   "summary": "Amazon S3 Tables now support direct streaming ingestion, so you can write rows directly to Apache Iceberg tables with a single API call. With the new PutRows API, your applications, devices, and services can stream rows directly into Iceberg tables without running ingestion infrastructure. For workl",
-   "first": "2026-11-30T01:25:03.459Z",
-   "score": 3,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"now support\"",
-    "+2 user steps \"you can\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "90e47c2"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-emr-system-tables": {
-   "title": "Amazon EMR introduces system tables for observability, auditing, and usage analytics",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-emr-system-tables/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-29T16:00:00.000Z",
-   "updated": null,
-   "summary": "Amazon EMR now offers system tables, which automatically capture usage data for your Apache Spark jobs and interactive sessions and make it available for observability, usage analysis, and audit use cases. When you enable system tables, usage data from Amazon EMR on EC2, Amazon EMR on EKS, and Amazo",
-   "first": "2026-11-30T01:25:03.459Z",
-   "score": 3,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"introduces\"",
-    "+2 user steps \"enable\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "528383da"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/announces-amazon-ec2-at-the-edge-preview": {
-   "title": "AWS announces gated preview of Amazon EC2 at the edge",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/announces-amazon-ec2-at-the-edge-preview/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-29T16:00:00.000Z",
-   "updated": null,
-   "summary": "Today, AWS announces gated preview of Amazon Elastic Compute Cloud (Amazon EC2) at the edge, which lets you run your own virtual edge network and M8iden-edge instances at locations at the edge of the AWS network, delivering routing control and packet performance for network-intensive workloads. Prev",
-   "first": "2026-11-30T01:25:03.459Z",
-   "score": 0,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"launch\""
-   ],
-   "status": "below",
-   "hash": "c0e5416f"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-vpc-sse-connect-ga": {
-   "title": "Amazon Virtual Private Cloud (Amazon VPC) SSE connect helps secure network access",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-vpc-sse-connect-ga/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-29T16:00:00.000Z",
-   "updated": null,
-   "summary": "Today, AWS announces Amazon VPC SSE connect, a new capability that simplifies secure access to applications on your AWS network, starting with networks built on AWS Transit Gateway and AWS Cloud WAN. In a few clicks, SSE connect provides built-in network access and security with services from your p",
-   "first": "2026-11-30T01:25:03.459Z",
-   "score": -2,
-   "reasons": [
-    "-2 source aws-whats-new"
-   ],
-   "status": "below",
-   "hash": "69dabe40"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-workspaces-agentic-preview": {
-   "title": "Amazon WorkSpaces now lets people and AI agents collaborate side by side, securely, from first login (Preview)",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-workspaces-agentic-preview/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-29T10:00:00.000Z",
-   "updated": null,
-   "summary": "Today, AWS announces the preview of agentic capabilities in Amazon WorkSpaces, where people and AI agents can work together in the same secure and governed cloud work environment. Each user's WorkSpace now includes an AI agent that works alongside them, configured for their role and governed by orga",
-   "first": "2026-11-30T01:25:03.459Z",
-   "score": -3,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+1 niche (agents)",
-    "+2 user steps \"install\"",
-    "-4 customer story"
-   ],
-   "status": "below",
-   "hash": "9072e4e3"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam-credential-broker-preview": {
-   "title": "AWS announces the public preview of AWS IAM Credential Broker",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam-credential-broker-preview/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-29T08:00:00.000Z",
-   "updated": null,
-   "summary": "Today, AWS announces the public preview of AWS IAM Credential Broker. Your applications and agents can now reach systems such as Snowflake, Databricks, Salesforce, and services in Azure and GCP without your teams rebuilding OAuth and credential handling in every app. Credential Broker gets credentia",
-   "first": "2026-11-30T01:25:03.459Z",
-   "score": 0,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 niche (entra, agents)"
-   ],
-   "status": "below",
-   "hash": "f4075ca5"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-backup-on-premises-self-managed-workloads": {
-   "title": "AWS Backup now protects on-premises and self-managed workloads",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-backup-on-premises-self-managed-workloads/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-29T08:00:00.000Z",
-   "updated": null,
-   "summary": "AWS Backup now extends centralized data protection to on-premises resources and self-managed workloads on AWS, using Cohesity data protection technology. You can unify protection of your AWS and on-premises workloads under one backup strategy, with the same backup policies, vaults, and security cont",
-   "first": "2026-11-30T01:25:03.459Z",
-   "score": 0,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 user steps \"You can\""
-   ],
-   "status": "below",
-   "hash": "2f2528d8"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-profiles-preview": {
-   "title": "Amazon CloudWatch now supports profiles (preview)",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-profiles-preview/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-29T08:00:00.000Z",
-   "updated": null,
-   "summary": "Today, AWS announces the public preview of profiles in Amazon CloudWatch, OpenTelemetry-native profiling that shows which functions consume the most processor time and memory. Identifying performance bottlenecks and troubleshooting slowdowns in a running application is challenging. Developers and AI",
-   "first": "2026-11-30T01:25:03.459Z",
-   "score": 4,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+1 niche (agents)",
-    "+2 launch \"now supports\"",
-    "+2 user steps \"you can\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "b04fab50"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/multicloud-placement-advisor": {
-   "title": "AWS announces the Multicloud Placement Advisor",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/multicloud-placement-advisor/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-29T08:00:00.000Z",
-   "updated": null,
-   "summary": "AWS today announced the Multicloud Placement Advisor (MPA), an open-source tool that gives enterprises a repeatable, explainable, and quantifiable approach to deciding where each workload belongs across their cloud service providers. Without an objective way to decide where a workload belongs, place",
-   "first": "2026-11-30T01:25:03.459Z",
-   "score": -2,
-   "reasons": [
-    "-2 source aws-whats-new"
-   ],
-   "status": "below",
-   "hash": "21b292bb"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/systems-manager-cloud-extensions-ga": {
-   "title": "AWS Systems Manager Cloud Extensions is now generally available",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/systems-manager-cloud-extensions-ga/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-29T08:00:00.000Z",
-   "updated": null,
-   "summary": "AWS Systems Manager Cloud Extensions is now generally available, a capability of AWS Systems Manager that runs AWS-authored logic directly in your compute environments. Cloud Extensions are lightweight components that run alongside your applications on AWS Lambda functions and any OCI-compliant cont",
-   "first": "2026-11-30T01:25:03.459Z",
-   "score": 1,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"generally available\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "4536a9cb"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-transform-mainframe-build-agent": {
-   "title": "AWS Transform for mainframe introduces a modernization build agent (preview)",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-transform-mainframe-build-agent/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-29T08:00:00.000Z",
-   "updated": null,
-   "summary": "AWS Transform for mainframe now includes, in preview, a modernization build agent that builds the modernized application from approved requirements. Previously, teams built service by service with their coding agents and coordinated each hand-off by hand, where a business rule could be dropped. With",
-   "first": "2026-11-30T01:25:03.459Z",
-   "score": 0,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+3 niche (claude, agent)",
-    "+2 launch \"introduces\"",
-    "+1 launch in the headline",
-    "-4 customer story"
-   ],
-   "status": "below",
-   "hash": "c99d64b5"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-observations-preview": {
-   "title": "Observations in Amazon CloudWatch for proactive incident detection (Preview)",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-observations-preview/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-29T08:00:00.000Z",
-   "updated": null,
-   "summary": "Amazon CloudWatch announces observations, a proactive intelligence capability that continuously analyzes your telemetry to detect issues in your services and AI agents. Alarms catch only the conditions you anticipate, so they can miss creeping latency, errors in unmonitored areas, and environment ch",
-   "first": "2026-11-30T01:25:03.459Z",
-   "score": -1,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+1 niche (agents)"
-   ],
-   "status": "below",
-   "hash": "fe9a03fe"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-high-memory-u8inh-instances": {
-   "title": "Announcing Amazon EC2 High Memory U8inh instances",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-high-memory-u8inh-instances/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-29T08:00:00.000Z",
-   "updated": null,
-   "summary": "​​Amazon EC2 High Memory U8inh instances are now available, delivering up to 2,064 vCPUs and 48TB of memory — the most memory of any Amazon EC2 instance. Built on the HPE Compute Scale-Up Server 3250 platform and powered by Intel Xeon 6 processors (Granite Rapids) with the 6th generation AWS Nitro S",
-   "first": "2026-11-30T01:25:03.459Z",
-   "score": 0,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"now available\""
-   ],
-   "status": "below",
-   "hash": "6120fe5"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-payments-manager": {
-   "title": "AWS announces Payments Manager",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-payments-manager/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-29T08:00:00.000Z",
-   "updated": null,
-   "summary": "​AWS Payments Manager is a Microsoft Teams app that helps finance leaders pay AWS more efficiently, with less manual work, stronger financial governance, and a lower risk of account restrictions that can slow engineering work and customer commitments. Previously, enterprise customers had to manually",
-   "first": "2026-11-30T01:25:03.459Z",
-   "score": 0,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 niche (microsoft teams)"
-   ],
-   "status": "below",
-   "hash": "70588d3d"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-ai-asset-cataloging": {
-   "title": "Amazon SageMaker AI now supports automatic cataloging of AI assets in AWS Glue Data Catalog",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-ai-asset-cataloging/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-29T08:00:00.000Z",
-   "updated": null,
-   "summary": "You can now discover, reuse, and trace your Amazon SageMaker AI models, feature groups, evaluators, and datasets alongside your data assets in AWS Glue Data Catalog. SageMaker AI automatically catalogs AI assets with lineage from source data through model training and deployment, so you and your AI ",
-   "first": "2026-11-30T01:25:03.459Z",
-   "score": 4,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+1 niche (agents)",
-    "+2 launch \"now supports\"",
-    "+2 user steps \"You can\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "ad3556b"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/fde-competency-services-partners": {
-   "title": "AWS introduces Forward Deployed Engineering Competency for Services Partners",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/fde-competency-services-partners/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-29T07:00:00.000Z",
-   "updated": null,
-   "summary": "AWS announces the new AWS Forward Deployed Engineering (FDE) Competency, which recognizes Services Partners that deliver production agentic AI systems through AWS-credentialed Forward Deployed Engineers. The competency builds on the Partner-led FDE motion introduced earlier this year, alongside a $1",
-   "first": "2026-11-30T01:25:03.459Z",
-   "score": 2,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"introduces\"",
-    "+1 plans/price/availability \"$1\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "3efe05bd"
   },
   "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64063": {
    "title": "Money Market Operations as on November 27, 2026",
@@ -12193,6 +11414,1835 @@
    "hash": "7978499d",
    "status": "parked",
    "parkedAt": "2026-12-02T14:16:40.630Z"
+  },
+  "https://openai.com/index/the-demand-for-frontier-intelligence": {
+   "title": "The demand for frontier intelligence",
+   "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+   "source": "openai-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-02T20:00:00.000Z",
+   "updated": null,
+   "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 1,
+   "reasons": [
+    "+2 source openai-news",
+    "+1 niche (openai)",
+    "-2 category (Research)"
+   ],
+   "status": "below",
+   "hash": "ed2c5f53"
+  },
+  "https://openai.com/index/expanding-our-salesforce-partnership": {
+   "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+   "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+   "source": "openai-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-02T01:05:00.000Z",
+   "updated": null,
+   "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 2,
+   "reasons": [
+    "+2 source openai-news",
+    "+4 niche (chatgpt, openai)",
+    "-4 customer story"
+   ],
+   "status": "below",
+   "hash": "e2a2d231"
+  },
+  "https://openai.com/business/customer-stories/godaddy": {
+   "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+   "link": "https://openai.com/business/customer-stories/godaddy",
+   "source": "openai-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-02T00:00:00.000Z",
+   "updated": null,
+   "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 1,
+   "reasons": [
+    "+2 source openai-news",
+    "+1 niche (openai)",
+    "-2 category (none)"
+   ],
+   "status": "below",
+   "hash": "512e446c"
+  },
+  "https://openai.com/business/customer-stories/momentic": {
+   "title": "Momentic builds software tests that adapt as products change",
+   "link": "https://openai.com/business/customer-stories/momentic",
+   "source": "openai-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-02T00:00:00.000Z",
+   "updated": null,
+   "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 3,
+   "reasons": [
+    "+2 source openai-news",
+    "+1 niche (agents)"
+   ],
+   "status": "below",
+   "hash": "9d45ad2b"
+  },
+  "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt": {
+   "title": "Bringing dots to more people in ChatGPT",
+   "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+   "source": "openai-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-02T00:00:00.000Z",
+   "updated": null,
+   "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 9,
+   "reasons": [
+    "+2 source openai-news",
+    "+3 niche (chatgpt)",
+    "+2 launch \"now available\"",
+    "+2 category (Product)"
+   ],
+   "status": "below",
+   "hash": "847691d4"
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate": {
+   "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+   "source": "gemini-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-02T17:00:00.000Z",
+   "updated": null,
+   "summary": "Gemini 4 Live and Gemini 4 Live Translate bring faster audio and live translation, 2,000+ voices, proactive video, and intelligent eyewear.",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 12,
+   "reasons": [
+    "+1 source gemini-blog",
+    "+2 niche (gemini)",
+    "+2 launch \"Introducing\"",
+    "+1 launch in the headline",
+    "+1 also on google-keyword",
+    "+4 flagship AI model (Gemini 4 Live)",
+    "+1 autocomplete (9)"
+   ],
+   "status": "writing",
+   "hash": "ece1dc6",
+   "story": "ai:gemini 4 live:release",
+   "kind": "new",
+   "extra": false,
+   "taskAt": "2026-12-03T03:43:44.046Z",
+   "attempts": 1
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects": {
+   "title": "See what 14 builders are making with Gemini 4 models",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/",
+   "source": "gemini-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-02T17:00:00.000Z",
+   "updated": null,
+   "summary": "See 14 projects builders made with Gemini 4 Carbon, Hydrogen, and Neon, including a glowing 3D Earth, a Parisian optics lab, and more.",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 4,
+   "reasons": [
+    "+1 source gemini-blog",
+    "+2 niche (gemini)",
+    "+1 also on google-keyword"
+   ],
+   "status": "below",
+   "hash": "f696356e"
+  },
+  "https://anthropic.com/news/joint-statement-post-quantum-cryptography": {
+   "title": "Joint statement on transition to post-quantum cryptography",
+   "link": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+   "source": "anthropic-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-02T00:00:00.000Z",
+   "updated": null,
+   "summary": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares o",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 5,
+   "reasons": [
+    "+1 source anthropic-news",
+    "+1 niche (openai)",
+    "+2 user steps \"migration\"",
+    "+1 plans/price/availability \"price\""
+   ],
+   "status": "below",
+   "hash": "7e050646"
+  },
+  "https://bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people": {
+   "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+   "link": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-02T22:32:39.000Z",
+   "updated": null,
+   "summary": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 8,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+3 incident \"breach\"",
+    "+2 large scale \"3.3 million\"",
+    "+1 user data or credentials exposed",
+    "+1 category (Security)"
+   ],
+   "status": "below",
+   "hash": "8334e932"
+  },
+  "https://bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data": {
+   "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
+   "link": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-02T19:30:57.000Z",
+   "updated": null,
+   "summary": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 6,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+3 incident \"breach\"",
+    "+1 user data or credentials exposed",
+    "+1 category (Security, Artificial Intelligence)"
+   ],
+   "status": "below",
+   "hash": "b9d89a4a"
+  },
+  "https://bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults": {
+   "title": "pCloud confirms hackers accessed encrypted password vaults",
+   "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-02T16:06:23.000Z",
+   "updated": null,
+   "summary": "pCloud Pass has notified users that encrypted copies of their vault data were exposed during the recently disclosed cyberattack. [...]",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 6,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+3 incident \"hackers\"",
+    "+1 user data or credentials exposed",
+    "+1 category (Security)"
+   ],
+   "status": "below",
+   "hash": "d1610086"
+  },
+  "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html": {
+   "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+   "link": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-02T15:30:43.000Z",
+   "updated": null,
+   "summary": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85 flaws the company disclosed yesterday in the quarterly release's security notes, and a device is prote",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 10,
+   "reasons": [
+    "+1 source thn",
+    "+2 vulnerability \"Flaws\"",
+    "+4 major platform (google, android)",
+    "+2 user action \"Fixes\"",
+    "+1 autocomplete (3)"
+   ],
+   "status": "queued",
+   "hash": "a0c5df2d"
+  },
+  "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html": {
+   "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+   "link": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-02T14:57:04.000Z",
+   "updated": null,
+   "summary": "Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker to seize control of affected devices and access sensitive information. The vulnerabilities are listed",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 8,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"Flaws\"",
+    "+2 exploited \"exploited\"",
+    "+2 user action \"Patches\""
+   ],
+   "status": "below",
+   "hash": "ba04883f"
+  },
+  "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html": {
+   "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+   "link": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-02T13:30:23.000Z",
+   "updated": null,
+   "summary": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution. The vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0), has been codenamed Django4she",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 10,
+   "reasons": [
+    "+1 source thn",
+    "+2 vulnerability \"Vulnerability\"",
+    "+5 critical flaw in widely used software \"Django4Shell\" / \"Django4Shell\"",
+    "+2 user action \"fix\""
+   ],
+   "status": "queued",
+   "hash": "f3fcb2d4"
+  },
+  "https://workspaceupdates.googleblog.com/2026/12/create-and-import-scatter-charts-with-straight-and-smooth-lines-in-Google-Sheets.html": {
+   "title": "Create and import scatter charts with straight and smooth lines in Google Sheets",
+   "link": "http://workspaceupdates.googleblog.com/2026/12/create-and-import-scatter-charts-with-straight-and-smooth-lines-in-Google-Sheets.html",
+   "source": "workspace-updates",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-02T21:48:09.686Z",
+   "updated": "2026-12-02T21:48:09.687Z",
+   "summary": "Google Sheets now supports the creation of a wider variety of scatter charts, giving you more granular control over how you present your data. In addition to marker-only scatter charts, the chart editor adds per-series line and point styling (dash type, color, opacity, thickness, and point size) and",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 5,
+   "reasons": [
+    "+1 source workspace-updates",
+    "+2 niche (excel, google sheets)",
+    "+2 launch \"now supports\""
+   ],
+   "status": "below",
+   "hash": "96f106d0"
+  },
+  "https://workspaceupdates.googleblog.com/2026/12/clearer-consolidated-in-meeting-badges-for-recording-transcripts-and-Take-notes-for-me-in-Google-Meet.html": {
+   "title": "Clearer, consolidated in-meeting badges for recording, transcripts, and Take notes for me in Google Meet",
+   "link": "http://workspaceupdates.googleblog.com/2026/12/clearer-consolidated-in-meeting-badges-for-recording-transcripts-and-Take-notes-for-me-in-Google-Meet.html",
+   "source": "workspace-updates",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-02T19:17:51.527Z",
+   "updated": "2026-12-02T19:17:51.527Z",
+   "summary": "To make it clearer when a meeting is being captured, Google Meet on the web is introducing a consolidated Capturing badge in the top-right corner of the call window. Previously, separate badges appeared when features like recording, transcription, or Take notes for me were active at the same time. W",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 4,
+   "reasons": [
+    "+1 source workspace-updates",
+    "+1 niche (google meet)",
+    "+2 launch \"introducing\""
+   ],
+   "status": "below",
+   "hash": "56c79fde"
+  },
+  "https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram": {
+   "title": "Build Your Facebook Dating Profile With Instagram",
+   "link": "https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/",
+   "source": "meta-newsroom",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-02T18:00:51.000Z",
+   "updated": null,
+   "summary": "You can now connect Instagram to your Facebook Dating Profile and get a more personalized experience from our AI dating assistant, so you get better matches from the start. The post Build Your Facebook Dating Profile With Instagram appeared first on Meta Newsroom .",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 2,
+   "reasons": [
+    "+1 niche (facebook)",
+    "+2 launch \"You can now\"",
+    "+2 user steps \"You can\"",
+    "+1 also on meta-ai-tag",
+    "-4 customer story"
+   ],
+   "status": "below",
+   "hash": "6d66dd96"
+  },
+  "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia": {
+   "title": "We’re announcing new energy, infrastructure, and community investments in Columbia County, Georgia.",
+   "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/",
+   "source": "google-keyword",
+   "topic": "how-to-tips",
+   "category": "launch",
+   "date": "2026-12-02T16:00:00.000Z",
+   "updated": null,
+   "summary": "Google is investing $17 billion in a new Georgia data center campus. See how this project creates thousands of jobs and funds local energy programs.",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 1,
+   "reasons": [
+    "+1 plans/price/availability \"$1\""
+   ],
+   "status": "below",
+   "hash": "22b2c71a"
+  },
+  "https://blog.google/products/ads-commerce/how-to-spot-scam-ads": {
+   "title": "6 tips to stay safe online and spot modern advertising scams",
+   "link": "https://blog.google/products/ads-commerce/how-to-spot-scam-ads/",
+   "source": "google-keyword",
+   "topic": "how-to-tips",
+   "category": "launch",
+   "date": "2026-12-02T16:00:00.000Z",
+   "updated": null,
+   "summary": "Learn how to spot scam ads, verify advertisers’ identities, and outsmart bad actors with these online safety tips from Google.",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 3,
+   "reasons": [
+    "+1 niche (scam)",
+    "+2 user steps \"how to\""
+   ],
+   "status": "below",
+   "hash": "4b206283"
+  },
+  "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data": {
+   "title": "AWS helps agents do more with your data",
+   "link": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/",
+   "source": "aws-news-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-02T16:31:02.000Z",
+   "updated": null,
+   "summary": "New AWS innovations, including Amazon Athena powered by DuckDB, Aurora PostgreSQL integration with S3 Tables, new Aurora capabilities and AWS Context, help AI agents explore business data economically, accurately and at scale.",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 1,
+   "reasons": [
+    "+1 niche (agents)"
+   ],
+   "status": "below",
+   "hash": "badcc6ac"
+  },
+  "https://news.samsung.com/global/invitation-samsung-electronics-to-unveil-wide-range-of-new-products-for-2027-at-the-first-look": {
+   "title": "[Invitation] Samsung Electronics To Unveil Wide Range of New Products for 2027 at ‘The First Look’",
+   "link": "https://news.samsung.com/global/invitation-samsung-electronics-to-unveil-wide-range-of-new-products-for-2027-at-the-first-look",
+   "source": "samsung-global",
+   "topic": "mobiles",
+   "category": "launch",
+   "date": "2026-12-03T08:00:00.000Z",
+   "updated": null,
+   "summary": "Samsung Electronics will host “The First Look” ahead of CES® 2027, the world’s largest consumer electronics and IT trade show, to unveil a new vision for its Device eXperience (DX) Division and showcase a wide range of innovative new products. Now in its second year, “The First Look” is Samsung’s st",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "e0f3a159"
+  },
+  "https://news.samsung.com/global/infographic-european-masterpieces-from-kunsthistorisches-museum-vienna-come-to-life-on-samsung-art-tvs": {
+   "title": "[Infographic] European Masterpieces From Kunsthistorisches Museum Vienna Come to Life on Samsung Art TVs",
+   "link": "https://news.samsung.com/global/infographic-european-masterpieces-from-kunsthistorisches-museum-vienna-come-to-life-on-samsung-art-tvs",
+   "source": "samsung-global",
+   "topic": "mobiles",
+   "category": "launch",
+   "date": "2026-12-03T08:00:00.000Z",
+   "updated": null,
+   "summary": "Home to the artistic legacy of the Habsburgs, Kunsthistorisches Museum Vienna houses masterpieces that have endured for centuries. Featuring works by Bruegel, Vermeer, Raphael, Rembrandt, and Caravaggio, the museum’s collection captures the essence of European art history. Samsung Art Store has part",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "42edf7"
+  },
+  "https://news.lenovo.com/how-ai-works-across-your-phone-pc-and-tablet": {
+   "title": "How AI works across your phone, PC, and tablet",
+   "link": "https://news.lenovo.com/how-ai-works-across-your-phone-pc-and-tablet/",
+   "source": "lenovo-news",
+   "topic": "laptops-hardware",
+   "category": "launch",
+   "date": "2026-12-02T20:19:04.000Z",
+   "updated": null,
+   "summary": "Understanding your workflow and preferences, connected AI can allow you to switch back and forth between devices, without missing a beat.",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "7d0c12af"
+  },
+  "https://news.lenovo.com/responsible-ai-customer-priority-360-circle": {
+   "title": "Responsible AI is becoming a customer priority. Are you ready?",
+   "link": "https://news.lenovo.com/responsible-ai-customer-priority-360-circle/",
+   "source": "lenovo-news",
+   "topic": "laptops-hardware",
+   "category": "launch",
+   "date": "2026-12-02T17:06:50.000Z",
+   "updated": null,
+   "summary": "New research from CRN, sponsored by Lenovo, shows responsible AI shapes how customers choose their technology partners. Here’s where the opportunity lies and how Lenovo 360 Circle can help you get there.",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "116ccf42"
+  },
+  "https://githubstatus.com/incidents/121bhnw0ptrb": {
+   "title": "Incident with Webhooks and Actions",
+   "link": "https://www.githubstatus.com/incidents/121bhnw0ptrb",
+   "source": "status-github",
+   "topic": "ai-engineering",
+   "category": "outage",
+   "date": "2026-12-02T16:26:01.671Z",
+   "updated": "2026-12-02T20:51:24.555Z",
+   "summary": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 11,
+   "reasons": [
+    "+6 status-page incident \"resolved\"",
+    "+3 major platform (github)",
+    "+2 large incident (impact critical, 4 service(s))",
+    "resolved or retrospective: may update an existing outage guide, never a new one"
+   ],
+   "status": "resolved",
+   "hash": "b6fe0c1",
+   "families": [
+    "github"
+   ]
+  },
+  "https://mistral.ai/news/glm-5-4": {
+   "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
+   "link": "https://mistral.ai/news/glm-5-4/",
+   "source": "mistral-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-02T05:19:19.000Z",
+   "updated": null,
+   "summary": "Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window.",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 3,
+   "reasons": [
+    "+2 launch \"now available\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "7d03ecab"
+  },
+  "https://salesforce.com/news/linked-content/chatgptforce-the-ai-you-love-the-crm-you-trust": {
+   "title": "ChatGPTforce: The AI you love. The CRM you trust.",
+   "link": "https://www.salesforce.com/news/linked-content/chatgptforce-the-ai-you-love-the-crm-you-trust/",
+   "source": "salesforce-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-02T21:27:40.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "321372cf"
+  },
+  "https://salesforce.com/news/stories/agents-pricing-packaging-update": {
+   "title": "How Agents Will Work with Salesforce, and What It Will Cost",
+   "link": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/",
+   "source": "salesforce-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-02T21:05:00.000Z",
+   "updated": null,
+   "summary": "In March at TDX, we announced our plan for MCP access to Salesforce and in July we launched our Headless 360 MCP server in beta, available to everyone. This delivered a new way for any AI agent to work directly with Salesforce. Since then we’ve listened. We’ve talked with customers, worked with deve",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 5,
+   "reasons": [
+    "+1 niche (agents)",
+    "+2 launch \"launched\"",
+    "+1 plans/price/availability \"plan\"",
+    "+1 also on salesforce-blog"
+   ],
+   "status": "below",
+   "hash": "4d59eb65"
+  },
+  "https://salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement": {
+   "title": "Salesforce and OpenAI Introduce ChatGPTforce, Bringing the Power of the #1 AI CRM into ChatGPT",
+   "link": "https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/",
+   "source": "salesforce-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-02T21:05:00.000Z",
+   "updated": null,
+   "summary": "The expanded partnership pairs ChatGPT’s hands-free voice and proactive AI agents with Salesforce’s trusted customer context and business workflows. Sales, marketing, and revenue operations teams can update records by voice and delegate work across ChatGPT and Slack, with existing Salesforce permiss",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 5,
+   "reasons": [
+    "+4 niche (chatgpt, openai, agents)",
+    "+1 plans/price/availability \"free\""
+   ],
+   "status": "below",
+   "hash": "79b86dd0"
+  },
+  "https://salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings": {
+   "title": "Salesforce Delivers Record Third Quarter Fiscal 2027 Results",
+   "link": "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/",
+   "source": "salesforce-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-02T21:03:25.000Z",
+   "updated": null,
+   "summary": "Subscription & support revenue growth accelerates Y/Y, excluding Informatica; Raises midpoint of FY27 revenue guidance by $75M, $175M in CC",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": -2,
+   "reasons": [
+    "+1 plans/price/availability \"Subscription\"",
+    "-3 corporate/announcement \"Quarter\""
+   ],
+   "status": "below",
+   "hash": "cac24f5d"
+  },
+  "https://salesforce.com/news/stories/fy27-q3-highlights": {
+   "title": "Salesforce Quarterly Highlights: FY27 Q3 Product Releases and Corporate Announcements",
+   "link": "https://www.salesforce.com/news/stories/fy27-q3-highlights/",
+   "source": "salesforce-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-02T18:00:00.000Z",
+   "updated": null,
+   "summary": "AI is being adopted widely by individuals, but businesses still struggle with full agentic transformation. Models can’t run an enterprise on their own, and businesses require deterministic systems like data, rules, workflows, permissions, and governance. Salesforce brings the two together, pairing A",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 1,
+   "reasons": [
+    "+1 niche (agents)"
+   ],
+   "status": "below",
+   "hash": "76b4cb1a"
+  },
+  "https://ai.google.dev/gemini-api/docs/changelog#2026-12-02-gemini-4-live-gemini-4-live": {
+   "title": "Gemini 4 Live (gemini-4-live)",
+   "link": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-02-gemini-4-live-gemini-4-live",
+   "source": "gemini-api-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-02T12:00:00.000Z",
+   "updated": null,
+   "summary": "Released Gemini 4 Live (gemini-4-live) on the Gemini Live API. It unifies fast default dialogue and deeper background reasoning on one endpoint. Omit thinking_level (or set MINIMAL) for over 3x faster Time to First Audio than Gemini 3.8 Live. Set thinking_level to LOW, MEDIUM, or HIGH for multi-step",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 3,
+   "reasons": [
+    "+2 niche (gemini)",
+    "+1 plans/price/availability \"Tier\"",
+    "same story as \"Introducing Gemini 4 Live and Gemini 4 Live Translate\""
+   ],
+   "status": "duplicate",
+   "hash": "981fc3d4",
+   "story": "ai:gemini 4 live:release",
+   "post": "gemini-api-tool-retrieval-set-up"
+  },
+  "https://ai.google.dev/gemini-api/docs/changelog#2026-12-02-gemini-4-live-translate-gemini-4-live-translate": {
+   "title": "Gemini 4 Live Translate (gemini-4-live-translate)",
+   "link": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-02-gemini-4-live-translate-gemini-4-live-translate",
+   "source": "gemini-api-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-02T12:00:00.000Z",
+   "updated": null,
+   "summary": "Released Gemini 4 Live Translate (gemini-4-live-translate) on the Gemini Live API for real-time speech-to-speech translation across more than 70 languages (4,900+ language pairs). Initial wait time drops roughly in half compared to Gemini 3.5 Live Translate, starting in under two seconds. This relea",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 3,
+   "reasons": [
+    "+2 niche (gemini)",
+    "+1 plans/price/availability \"pricing\"",
+    "same story as \"Introducing Gemini 4 Live and Gemini 4 Live Translate\""
+   ],
+   "status": "duplicate",
+   "hash": "32ce7f96",
+   "story": "ai:gemini 4 live:release",
+   "post": "gemini-api-tool-retrieval-set-up"
+  },
+  "https://news.microsoft.com/source/2026/12/02/microsoft-announces-quarterly-dividend-30": {
+   "title": "Microsoft announces quarterly dividend",
+   "link": "https://news.microsoft.com/source/2026/12/02/microsoft-announces-quarterly-dividend-30/",
+   "source": "ms-source",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-02T22:42:36.000Z",
+   "updated": null,
+   "summary": "The post Microsoft announces quarterly dividend appeared first on Source .",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": -1,
+   "reasons": [
+    "-1 source ms-source"
+   ],
+   "status": "below",
+   "hash": "8aadfc72"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=582587": {
+   "title": "Microsoft Edge: Energy saver toolbar icon",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582587",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-02T23:58:27.000Z",
+   "updated": "2026-12-02T23:58:27.000Z",
+   "summary": "Energy saver will have an icon in the toolbar when the feature is active. Users will be able to see when energy saver is active and have an option to temporarily off the feature. GA date: April CY2027",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": -5,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
+   ],
+   "status": "below",
+   "hash": "7f2fb2a3"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=582574": {
+   "title": "Dynamics 365 Customer Insights - Journeys: Understand account engagement in one view",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582574",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-02T23:58:27.000Z",
+   "updated": "2026-12-02T23:58:27.000Z",
+   "summary": "See how accounts respond to marketing, which people are interacting and where new leads are emerging, all in one account-level view. Spot rising or declining account interest over time, so you know when to engage or adjust your approach. See the latest touchpoints and who interacted, so Sales can fo",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": -4,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+2 user steps \"you can\"",
+    "-5 category (In development, General Availability, Preview)"
+   ],
+   "status": "below",
+   "hash": "ef0c17a9"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=582573": {
+   "title": "Dynamics 365 Customer Insights - Journeys: Turn your account strategy into a ready-to-engage audience",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582573",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-02T23:58:27.000Z",
+   "updated": "2026-12-02T23:58:27.000Z",
+   "summary": "Turn an account strategy into a people audience. Select accounts or account criteria and reach the associated contacts or leads in their account context. Start with selected accounts or account attributes, such as industry, size or region. Build a segment of associated contacts or leads. Use account",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": -5,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+1 plans/price/availability \"region\"",
+    "-5 category (In development, General Availability, Preview)"
+   ],
+   "status": "below",
+   "hash": "d0153cfa"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=582572": {
+   "title": "Dynamics 365 Customer Insights - Journeys: Engage the right people and nurture target accounts with personalized journeys",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582572",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-02T23:58:27.000Z",
+   "updated": "2026-12-02T23:58:27.000Z",
+   "summary": "Create account-aware journeys that preserve the person-account relationship from targeting to follow-up, enabling personalized engagement and accurate attribution. Create account-aware journeys using segment or triggers that support channels, wait conditions, and attribute-based branching. Carry acc",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": -6,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "-5 category (In development, General Availability, Preview)"
+   ],
+   "status": "below",
+   "hash": "d5241ce1"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=582571": {
+   "title": "Microsoft Copilot (Microsoft 365): Automatically generate a segment of your target groups contacts",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582571",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-02T23:58:27.000Z",
+   "updated": "2026-12-02T23:58:27.000Z",
+   "summary": "Directly create a static segment of decision-makers for each account. The segmentation skill in Coworks enable you to easily create a segment of key contacts from your target accounts to start engaging them in your next journeys. Add confirmed contacts as members of a static Customer Insights - Jour",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 0,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+4 niche (copilot, microsoft 365)",
+    "+2 user steps \"enable\"",
+    "-5 category (In development, General Availability, Preview)"
+   ],
+   "status": "below",
+   "hash": "4c880963"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=582570": {
+   "title": "Microsoft Copilot (Microsoft 365): Identify the group of decision makers to engage in each account",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582570",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-02T23:58:27.000Z",
+   "updated": "2026-12-02T23:58:27.000Z",
+   "summary": "Reach the right decision-makers across every account. The Target Group skill in Cowork uses your outreach goal and account list to suggest target groups, identifying key stakeholders and their roles in the buying decision. Share your outreach goal and receive suggested target group of contact for ea",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": -2,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+4 niche (copilot, microsoft 365)",
+    "-5 category (In development, General Availability, Preview)"
+   ],
+   "status": "below",
+   "hash": "d23b265b"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=582569": {
+   "title": "Microsoft Copilot (Microsoft 365): Find the right accounts based on your outreach goal in Microsoft Copilot",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582569",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-02T23:58:27.000Z",
+   "updated": "2026-12-02T23:58:27.000Z",
+   "summary": "Turn an outreach prompt into a reviewed account list. The Account Context skill in Cowork checks your Dynamics 365 Customer Insights, Sales and Customer Service data, to suggest the best accounts to engage for your outreach. Describe your outreach goal and the accounts you want to reach in plain lan",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": -2,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+4 niche (copilot, microsoft 365)",
+    "-5 category (In development, General Availability, Preview)"
+   ],
+   "status": "below",
+   "hash": "8549f509"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=582049": {
+   "title": "Microsoft Teams: Pause and update your content privately before resuming screen share",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582049",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-02T23:58:27.000Z",
+   "updated": "2026-12-02T23:58:27.000Z",
+   "summary": "Make changes to your shared content without attendees seeing every step. Presenters can now pause their screen share during a Teams meeting, update their content privately, and resume when they're ready--all without stopping and restarting the share. Attendees see the last frame, allowing them to co",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": -3,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+2 niche (microsoft teams)",
+    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
+   ],
+   "status": "below",
+   "hash": "bb95f0d3"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=581901": {
+   "title": "Dynamics 365 Human Resources: Accelerate talent sourcing with centralized talent pools",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581901",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-02T23:58:27.000Z",
+   "updated": "2026-12-02T23:58:27.000Z",
+   "summary": "The Talent Pool Management capability in Dynamics 365 Human Resources Recruiting enables recruiters to create and manage centralized collections of potential candidates based on their skills, qualifications, experience, and future hiring requirements. Recruiters can organize candidates into relevant",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": -6,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "-5 category (In development, General Availability, Preview)"
+   ],
+   "status": "below",
+   "hash": "a57d99d4"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=581900": {
+   "title": "Dynamics 365 Human Resources: Simplify candidate evaluation with AI-generated interview feedback summaries",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581900",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-02T23:58:27.000Z",
+   "updated": "2026-12-02T23:58:27.000Z",
+   "summary": "The AI-powered interview feedback summarization capability in Dynamics 365 Human Resources Recruiting helps recruiters and hiring managers efficiently review candidate evaluations by automatically consolidating feedback submitted by multiple interviewers into a comprehensive, structured summary. Usi",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": -9,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "-3 corporate/announcement \"evaluation\"",
+    "-5 category (In development, General Availability, Preview)"
+   ],
+   "status": "below",
+   "hash": "ba3f5fca"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=581899": {
+   "title": "Dynamics 365 Human Resources: Accelerate candidate screening with AI-powered profile matching",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581899",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-02T23:58:27.000Z",
+   "updated": "2026-12-02T23:58:27.000Z",
+   "summary": "The AI-powered applicant profile matching capability in Dynamics 365 Human Resources Recruiting helps recruiters efficiently evaluate applicants by automatically analyzing candidate profiles against job requirements. Using AI, the system evaluates relevant candidate information, including skills, wo",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": -4,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+2 user steps \"configure\"",
+    "-5 category (In development, General Availability, Preview)"
+   ],
+   "status": "below",
+   "hash": "bb461b7b"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=581765": {
+   "title": "Dynamics 365 Project Operations: Optimize Project Operations - Get recommendations for resources to be staffed",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581765",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-02T23:58:27.000Z",
+   "updated": "2026-12-02T23:58:27.000Z",
+   "summary": "Overview The Resource Recommendations feature provides intelligent, data-driven recommendations by evaluating available resources against project requirements using factors such as relevant past experience, skills, availability, and cost impact. Each resource receives an overall recommendation score",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": -3,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+2 user steps \"Users can\"",
+    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
+   ],
+   "status": "below",
+   "hash": "51730a74"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=581764": {
+   "title": "Dynamics 365 Project Operations: Optimize Project Operations - View and add weekly time entry notes",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581764",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-02T23:58:27.000Z",
+   "updated": "2026-12-02T23:58:27.000Z",
+   "summary": "Overview The Weekly Time Entry Notes feature in Dynamics 365 Project Operations enables team members to view and edit descriptions and external comments for multiple time entries within a week from a single interface. Instead of opening individual time entries to update their notes, users can manage",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": -3,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+2 user steps \"users can\"",
+    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
+   ],
+   "status": "below",
+   "hash": "4329f22"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=581763": {
+   "title": "Dynamics 365 Project Operations: Optimize Project Operations - Enhance experience for project team members",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581763",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-02T23:58:27.000Z",
+   "updated": "2026-12-02T23:58:27.000Z",
+   "summary": "Overview The Enhanced Team Member experience in Dynamics 365 Project Operations provides team members with a centralized experience to track their project bookings, manage assigned tasks, organize their work, and streamline time entry. Team members can view their project bookings and task assignment",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": -3,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+2 user steps \"enable\"",
+    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
+   ],
+   "status": "below",
+   "hash": "1d11dbb5"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=581762": {
+   "title": "Dynamics 365 Project Operations: Optimize Project Operations - Delegate time entries during a specified date range",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581762",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-02T23:58:27.000Z",
+   "updated": "2026-12-02T23:58:27.000Z",
+   "summary": "Supported deployments: Project Operations Core and Project Operations Integrated with ERP. Overview Time Entry Delegation in Dynamics 365 Project Operations allows team members to temporarily delegate time entry responsibilities to another user. Delegates can view, create, edit, submit, recall, and ",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": -3,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+2 user steps \"Enable\"",
+    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
+   ],
+   "status": "below",
+   "hash": "4b39f130"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=581761": {
+   "title": "Dynamics 365 Project Operations: Manage task grid column permissions",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581761",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-02T23:58:27.000Z",
+   "updated": "2026-12-02T23:58:27.000Z",
+   "summary": "Enable granular control over which task grid columns users can edit in Dynamics 365 Project Operations through reusable privilege templates. Administrators can define editable and read-only standard and custom columns, set an organization-wide default, and assign user-specific templates across proje",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": -4,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+2 user steps \"Enable\"",
+    "-5 category (In development, General Availability, Preview)"
+   ],
+   "status": "below",
+   "hash": "d72a83c9"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=581760": {
+   "title": "Dynamics 365 Project Operations: Default task grid view",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581760",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-02T23:58:27.000Z",
+   "updated": "2026-12-02T23:58:27.000Z",
+   "summary": "Configure consistent, project-ready task grid layouts using reusable Grid View Templates in Dynamics 365 Project Operations. Administrators can define which standard and custom columns appear and their display order, then set an organization-wide default for new projects. Project managers can select",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": -4,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+2 user steps \"Configure\"",
+    "-5 category (In development, General Availability, Preview)"
+   ],
+   "status": "below",
+   "hash": "70c9d28e"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=580481": {
+   "title": "Dynamics 365 Project Operations: Optimize Project Operations - Invoice Editing Updates",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=580481",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-02T23:58:27.000Z",
+   "updated": "2026-12-02T23:58:27.000Z",
+   "summary": "Enhances the project invoicing experience by allowing billing teams to edit invoice line details and billable transactions directly within the modern invoice form. Users can make individual or bulk updates, review pending charges, and validate adjustments before confirming invoices. This streamlined",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": -3,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+2 user steps \"Users can\"",
+    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
+   ],
+   "status": "below",
+   "hash": "ca017e4c"
+  },
+  "https://blog.webex.com/workspaces/we-redesigned-cisco-offices-for-an-intelligent-workplace-experience-here-is-our-blueprint": {
+   "title": "We Redesigned Cisco Offices for an Intelligent Workplace ...",
+   "link": "https://blog.webex.com/workspaces/we-redesigned-cisco-offices-for-an-intelligent-workplace-experience-here-is-our-blueprint/",
+   "source": "webex-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-02T21:36:49.000Z",
+   "updated": null,
+   "summary": "The workplace is evolving and those organizations that get the redesign right will win the next decade of work. Hybrid […] The post We Redesigned Cisco Offices for an Intelligent Workplace ... appeared first on Webex Blog .",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": -1,
+   "reasons": [
+    "-1 source webex-blog"
+   ],
+   "status": "below",
+   "hash": "d0aad080"
+  },
+  "https://crowdstrike.com/en-us/blog/crowdstrike-safemind-decision-models-catch-malicious-prompts": {
+   "title": "How CrowdStrike SafeMind Decision Models Catch Malicious Prompts at Scale",
+   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-safemind-decision-models-catch-malicious-prompts/",
+   "source": "crowdstrike-blog",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-02T06:00:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": -1,
+   "reasons": [
+    "-1 source crowdstrike-blog"
+   ],
+   "status": "below",
+   "hash": "57557544"
+  },
+  "https://blogs.vmware.com/vmware-japan/2026/12/announcing-general-availability-of-vsan-native-s3-compatible-object-storage.html": {
+   "title": "vSAN ネイティブ S3 互換オブジェクトストレージの一般提供（GA）を開始",
+   "link": "https://blogs.vmware.com/vmware-japan/2026/12/announcing-general-availability-of-vsan-native-s3-compatible-object-storage.html",
+   "source": "vmware-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-03T01:46:21.000Z",
+   "updated": null,
+   "summary": "VMware Cloud Foundation（VCF）9.1.2 により、vSAN にネイティブの S3 互換オブジェクトストレージが導入されます。ブロック、ファイル、オブジェクトのすべてが VMware Cloud Foundation の vSAN コンポーネントの一部となったことで、インフラストラクチャチームは既存の vSAN への投資を活かし、S3 互換オブジェクトストレージを用いてクラウドネイティブアプリケーションや AI ワークロードをサポートできるようになります。この機能は VCF ライセンスに含まれており、お客様がすでに所有している vSAN ハードウェア上で動作し、VCF ",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": -1,
+   "reasons": [
+    "-1 source vmware-blog"
+   ],
+   "status": "below",
+   "hash": "d9a57ca6"
+  },
+  "https://blogs.vmware.com/cloud-foundation/2026/12/02/vcf-and-intel": {
+   "title": "Maximizing ROI: Modernize Infrastructure with VMware Cloud Foundation 9.1 and Intel Xeon 6",
+   "link": "https://blogs.vmware.com/cloud-foundation/2026/12/02/vcf-and-intel/",
+   "source": "vmware-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-02T16:23:00.000Z",
+   "updated": null,
+   "summary": "VMware Cloud Foundation (VCF) 9.1 on Intel® Xeon® 6 processors is shown to lower total cost of ownership (TCO) per workload by 32% against vSphere-based deployments on 2nd Generation Intel® Xeon® Scalable processors. Advances in Intel’s compute architecture and VCF 9.1 features drive those savings b",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": -1,
+   "reasons": [
+    "-1 source vmware-blog"
+   ],
+   "status": "below",
+   "hash": "4f12ba35"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64108": {
+   "title": "Money Market Operations as on December 02, 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64108",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-03T09:00:00.000Z",
+   "updated": null,
+   "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 7,78,876.62 5.51 0.65-7.50 I. Call Money 13,939.53 5.59 4.30-5.70 II. Triparty Repo 5,57,643.25 5.48 5.15-5.64 III. Market Repo 1,99,311.04 5.58 0",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": -1,
+   "reasons": [
+    "-1 source rbi-press"
+   ],
+   "status": "below",
+   "hash": "55963361"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64107": {
+   "title": "RBI invites public comments on the Draft “Reserve Bank of India (Treatment of Wilful Defaulters and Large Defaulters) Directions, 2026”",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64107",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-02T19:55:00.000Z",
+   "updated": null,
+   "summary": "Reserve Bank of India had framed a scheme effective April 1, 1999, requiring banks and notified All India Financial Institutions to report details of wilful defaulters. Representations have been received from banks highlighting the operational challenges in reviewing a large number of loan accounts ",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"India\""
+   ],
+   "status": "below",
+   "hash": "942141d"
+  },
+  "https://salesforce.com/blog/headless-toolkit-and-agentexchange-deliver-trusted-actions": {
+   "title": "How the Headless Toolkit and AgentExchange Continue to Deliver Trusted Actions Everywhere",
+   "link": "https://www.salesforce.com/blog/headless-toolkit-and-agentexchange-deliver-trusted-actions/",
+   "source": "salesforce-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-03T03:03:02.000Z",
+   "updated": null,
+   "summary": "Imagine what your AI agents could accomplish if they didn’t hit a wall every time work crossed into another application. Today, too much complex work still stalls in the friction of context switching;…",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 0,
+   "reasons": [
+    "-1 source salesforce-blog",
+    "+1 niche (agents)"
+   ],
+   "status": "below",
+   "hash": "e424b47"
+  },
+  "https://salesforce.com/blog/code-is-cheap-context-is-priceless": {
+   "title": "Code Is Cheap. Context Is Priceless.",
+   "link": "https://www.salesforce.com/blog/code-is-cheap-context-is-priceless/",
+   "source": "salesforce-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-02T22:55:25.000Z",
+   "updated": null,
+   "summary": "I’ve spent more than two decades building technology at the intersection of major industry shifts. I started at Intel working on the foundation of cloud scale compute infrastructure, At Microsoft, I was part…",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": -1,
+   "reasons": [
+    "-1 source salesforce-blog"
+   ],
+   "status": "below",
+   "hash": "8818b77f"
+  },
+  "https://salesforce.com/blog/contentful-from-salesforce-is-recognized-as-a-leader-2026-gartner-magic-quadrant-for-digital-experience-platforms": {
+   "title": "Contentful from Salesforce is Recognized as a Leader: 2026 Gartner Magic Quadrant for Digital Experience Platforms",
+   "link": "https://www.salesforce.com/blog/contentful-from-salesforce-is-recognized-as-a-leader-2026-gartner-magic-quadrant-for-digital-experience-platforms/",
+   "source": "salesforce-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-02T19:10:13.000Z",
+   "updated": null,
+   "summary": "Contentful from Salesforce has been named a Leader in the 2026 Gartner® Magic Quadrant™ for Digital Experience Platforms, our first time in the Leaders quadrant.",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": -1,
+   "reasons": [
+    "-1 source salesforce-blog"
+   ],
+   "status": "below",
+   "hash": "aa811931"
+  },
+  "https://salesforce.com/blog/unstructured-data-masking": {
+   "title": "Hiding in Plain Text: How Data 360 Protects Sensitive Information",
+   "link": "https://www.salesforce.com/blog/unstructured-data-masking/",
+   "source": "salesforce-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-02T17:22:56.000Z",
+   "updated": null,
+   "summary": "Data 360 now masks sensitive values inside documents and text fields at query time, based on who is asking. The rest of the text stays readable for people and AI agents.",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 0,
+   "reasons": [
+    "-1 source salesforce-blog",
+    "+1 niche (agents)"
+   ],
+   "status": "below",
+   "hash": "df8c928c"
+  },
+  "https://salesforce.com/blog/small-business/ecommerce-holiday-shopping-strategies": {
+   "title": "10 Ecommerce Holiday Shopping Strategies For Mom and Pop Shops",
+   "link": "https://www.salesforce.com/blog/small-business/ecommerce-holiday-shopping-strategies/",
+   "source": "salesforce-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-02T14:00:00.000Z",
+   "updated": null,
+   "summary": "For the independent shop owners, and the online growing stores — these ecommerce tips are for you.",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": -1,
+   "reasons": [
+    "-1 source salesforce-blog"
+   ],
+   "status": "below",
+   "hash": "25f709d7"
+  },
+  "https://ninjaone.com/blog/beat-the-patch-wave": {
+   "title": "The Teams Beating the Patch Wave Aren’t Just Patching Faster",
+   "link": "https://www.ninjaone.com/blog/beat-the-patch-wave/",
+   "source": "ninjaone-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-02T18:26:20.000Z",
+   "updated": null,
+   "summary": "AI is shrinking the time attackers need to find and exploit vulnerabilities. It’s also helping vendors like Microsoft and Google Chrome find and fix flaws faster than ever. As a result, patches are arriving more often, and they’re landing on IT teams that are already stretched thin. The industry’s a",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 0,
+   "reasons": [
+    "-1 source ninjaone-blog",
+    "+1 niche (google chrome)"
+   ],
+   "status": "below",
+   "hash": "496159d3"
+  },
+  "https://ninjaone.com/blog/the-browser-extension-you-cant-see-matters-the-most": {
+   "title": "The Browser You Can’t See is the One That Matters Most",
+   "link": "https://www.ninjaone.com/blog/the-browser-extension-you-cant-see-matters-the-most/",
+   "source": "ninjaone-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-02T12:18:43.000Z",
+   "updated": null,
+   "summary": "The browser has become one of the most critical and least governed layers of modern IT. Forrester recently found that 98% of all workers use the browser to do work, and 72% of information workers do the majority of their work inside one. Yet while IT teams continue to invest heavily in securing and ",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 1,
+   "reasons": [
+    "-1 source ninjaone-blog",
+    "+2 user steps \"You Can\""
+   ],
+   "status": "below",
+   "hash": "b47706bf"
+  },
+  "https://ninjaone.com/blog/how-to-plan-remote-access-coverage-for-distributed-teams": {
+   "title": "How to Plan Remote Access Coverage for Geographically Distributed Teams",
+   "link": "https://www.ninjaone.com/blog/how-to-plan-remote-access-coverage-for-distributed-teams/",
+   "source": "ninjaone-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-02T10:20:15.000Z",
+   "updated": null,
+   "summary": "Your remote access coverage plan connects users and endpoints across globally distributed environments, ensuring productivity, support availability, and more. Without them, regional offices can experience long downtimes, compromising SLA compliance. For IT specialists handling several offices, field",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 2,
+   "reasons": [
+    "-1 source ninjaone-blog",
+    "+2 user steps \"How to\"",
+    "+1 plans/price/availability \"Plan\""
+   ],
+   "status": "below",
+   "hash": "6188884e"
+  },
+  "https://ninjaone.com/blog/how-to-build-a-remote-work-business-continuity-plan": {
+   "title": "How to Build a Remote Work Business Continuity Plan for Remote Access",
+   "link": "https://www.ninjaone.com/blog/how-to-build-a-remote-work-business-continuity-plan/",
+   "source": "ninjaone-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-02T10:11:36.000Z",
+   "updated": null,
+   "summary": "Distributed teams work across different locations and time zones. When something breaks, there’s no walking over to a user’s desk and no on-site technician to send. Remote access is often the only way for IT teams to reach devices and troubleshoot issues. When a remote access tool goes down, IT can ",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 2,
+   "reasons": [
+    "-1 source ninjaone-blog",
+    "+2 user steps \"How to\"",
+    "+1 plans/price/availability \"Plan\""
+   ],
+   "status": "below",
+   "hash": "7adabf04"
+  },
+  "https://ninjaone.com/blog/how-to-validate-laptop-backup-enrollment-before-rollout": {
+   "title": "How to Validate Laptop Backup Enrollment Before Enterprise Rollout",
+   "link": "https://www.ninjaone.com/blog/how-to-validate-laptop-backup-enrollment-before-rollout/",
+   "source": "ninjaone-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-02T10:04:23.000Z",
+   "updated": null,
+   "summary": "For most businesses, a laptop backup solution is incredibly important, especially in enterprise-level environments. Employee data often exists across local folders, cloud-synced locations, application paths, and endpoint-specific storage. Automated backups help reduce manual effort, but automation d",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 2,
+   "reasons": [
+    "-1 source ninjaone-blog",
+    "+2 user steps \"How to\"",
+    "+1 plans/price/availability \"Rollout\""
+   ],
+   "status": "below",
+   "hash": "de24a2c4"
+  },
+  "https://digitalocean.com/blog/amd-ideogram-flagship-model-deep-dive": {
+   "title": "Technical Deep Dive: Inside Ideogram's Rebuild—Serving a Flagship Model with DigitalOcean and AMD",
+   "link": "https://www.digitalocean.com/blog/amd-ideogram-flagship-model-deep-dive",
+   "source": "digitalocean-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-02T21:08:25.791Z",
+   "updated": "2026-12-02T21:08:25.791Z",
+   "summary": "Ideogram trains its own text-to-image diffusion models from scratch. In 2026, the company made a bet most teams avoid if they can help it-because it involves a lot of work. Rather than iterate on its existing model, Ideogram rebuilt its flagship model completely, from the ground up. It moved from 3.",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": -1,
+   "reasons": [
+    "-1 source digitalocean-blog"
+   ],
+   "status": "below",
+   "hash": "50bf3c3e"
+  },
+  "https://sentinelone.com/blog/agents-in-the-soc-data-you-own-verdicts-you-can-inspect-limits-you-set": {
+   "title": "Agents in the SOC: Data You Own, Verdicts You Can Inspect, Limits You Set",
+   "link": "https://www.sentinelone.com/blog/agents-in-the-soc-data-you-own-verdicts-you-can-inspect-limits-you-set/",
+   "source": "sentinelone-blog",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-02T18:42:14.000Z",
+   "updated": null,
+   "summary": "Discover three questions SecOps teams must ask before trusting an autonomous SOC platform: data visibility, verdict justification, and response limits.",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 2,
+   "reasons": [
+    "-1 source sentinelone-blog",
+    "+1 niche (agents)",
+    "+2 user steps \"You Can\""
+   ],
+   "status": "below",
+   "hash": "b0d35e67"
+  },
+  "https://veeam.com/blog/azure-clean-room-recovery.html": {
+   "title": "Clean room recovery in Azure, straight from Veeam Data Cloud Vault",
+   "link": "https://www.veeam.com/blog/azure-clean-room-recovery.html",
+   "source": "veeam-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-02T15:35:51.000Z",
+   "updated": null,
+   "summary": "Recovering from a hardware failure is usually straightforward, because you restore back to where things were. A cyber incident is different, because where things were is the problem. You don’t know which systems are clean or which backups you can trust, and the infrastructure you would normally reco",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 1,
+   "reasons": [
+    "-1 source veeam-blog",
+    "+2 user steps \"you can\""
+   ],
+   "status": "below",
+   "hash": "5f3460b4"
+  },
+  "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26": {
+   "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+   "link": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+   "source": "nvidia-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-02T21:58:18.000Z",
+   "updated": null,
+   "summary": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical minerals. Darío Gil, under secretary for science at the U.S. DOE, and Ian Buck, vice president of hyperscale and high-performance compu",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": -4,
+   "reasons": [
+    "-1 source nvidia-news",
+    "-3 corporate/announcement \"Mission\""
+   ],
+   "status": "below",
+   "hash": "4473fb4"
+  },
+  "https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc": {
+   "title": "Jensen Huang Joins Agent Safety Panel at GTC Washington, DC",
+   "link": "https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc/",
+   "source": "nvidia-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-02T19:50:00.000Z",
+   "updated": null,
+   "summary": "Safety and capability aren’t a trade-off. NVIDIA founder and CEO Jensen Huang made that case Wednesday at GTC Washington, D.C., joining “Advancing Safety and Security in the Age of Agents,” a panel discussion featuring leaders from NVIDIA, Hugging Face, CrowdStrike, Palantir and the U.S. Department ",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 0,
+   "reasons": [
+    "-1 source nvidia-news",
+    "+1 niche (agent)"
+   ],
+   "status": "below",
+   "hash": "94580ef2"
+  },
+  "https://cloud.google.com/blog/products/networking/inside-googles-self-healing-global-network-for-the-ai-era": {
+   "title": "Built for enterprise reliability: Inside Google's self-healing global network for the AI era",
+   "link": "https://cloud.google.com/blog/products/networking/inside-googles-self-healing-global-network-for-the-ai-era/",
+   "source": "gcloud-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-02T17:00:00.000Z",
+   "updated": null,
+   "summary": "At Google, we like to describe our network backbone as self-healing: In the event of an outage or performance degradation, there are several layers of the network stack that all contribute to righting the ship. But for enterprise architects migrating mission-critical workloads, the cloud provider's ",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": -1,
+   "reasons": [
+    "-1 source gcloud-blog"
+   ],
+   "status": "below",
+   "hash": "ece19cdf"
+  },
+  "https://cloud.google.com/blog/topics/ai-infrastructure/how-google-cloud-uses-ai-to-diagnose-and-repair-hardware-faster": {
+   "title": "How Google Cloud uses AI to diagnose and repair data center hardware faster",
+   "link": "https://cloud.google.com/blog/topics/ai-infrastructure/how-google-cloud-uses-ai-to-diagnose-and-repair-hardware-faster/",
+   "source": "gcloud-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-02T17:00:00.000Z",
+   "updated": null,
+   "summary": "Google is expanding its machine learning (ML) compute fleet at a historic pace across Cloud TPUs and NVIDIA GPUs. Before each new cluster goes live, teams assemble thousands of machines and run every server tray through Quality Assurance (QA) stress tests.Every machine must pass QA before the cluste",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": -5,
+   "reasons": [
+    "-1 source gcloud-blog",
+    "-4 customer story"
+   ],
+   "status": "below",
+   "hash": "84bc2de9"
+  },
+  "https://cloud.google.com/blog/products/databases/conversational-analytics-for-bigtable--firestore-on-google-cloud": {
+   "title": "Announcing Conversational Analytics for Bigtable and Firestore",
+   "link": "https://cloud.google.com/blog/products/databases/conversational-analytics-for-bigtable--firestore-on-google-cloud/",
+   "source": "gcloud-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-02T17:00:00.000Z",
+   "updated": null,
+   "summary": "Modern AI workflows demand instant access to operational data. Earlier this year, Google Cloud announced Conversational Analytics in Google Data Cloud , bringing autonomous data agents and natural language exploration to AlloyDB for PostgreSQL , BigQuery , Cloud SQL (MySQL and PostgreSQL), Looker, a",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 2,
+   "reasons": [
+    "-1 source gcloud-blog",
+    "+1 niche (agents)",
+    "+2 launch \"Available in\""
+   ],
+   "status": "below",
+   "hash": "7c9f31e6"
+  },
+  "https://cloud.google.com/blog/products/identity-security/how-confidential-agents-can-help-you-achieve-continuous-compliance": {
+   "title": "How Confidential Agents can help you achieve continuous compliance",
+   "link": "https://cloud.google.com/blog/products/identity-security/how-confidential-agents-can-help-you-achieve-continuous-compliance/",
+   "source": "gcloud-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-02T17:00:00.000Z",
+   "updated": null,
+   "summary": "Agents can help turn compliance regulation reviews and background checks into operational reality. They can help slash auditing costs and accelerate time-to-market, but they also introduce a security paradox: How do you trust an agent with sensitive data without exposing it to the host infrastructur",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 0,
+   "reasons": [
+    "-1 source gcloud-blog",
+    "+1 niche (agents)"
+   ],
+   "status": "below",
+   "hash": "9951bef0"
+  },
+  "https://cloud.google.com/blog/topics/partners/how-google-cloud-partners-cut-demo-prep-to-minutes": {
+   "title": "How Google Cloud partners build live Gemini demos in under 15 minutes",
+   "link": "https://cloud.google.com/blog/topics/partners/how-google-cloud-partners-cut-demo-prep-to-minutes/",
+   "source": "gcloud-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-02T17:00:00.000Z",
+   "updated": null,
+   "summary": "Technology evaluations are changing. With the speed at which AI can deliver working prototypes, sellers that demonstrate real results to customers earlier in the sales cycle have an advantage. The open-source demo generator for Gemini helps our partners deliver this, automating custom Google Cloud d",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 1,
+   "reasons": [
+    "-1 source gcloud-blog",
+    "+2 niche (gemini)"
+   ],
+   "status": "below",
+   "hash": "319f25fa"
+  },
+  "https://mediatek.com/press-room/ayar-labs-and-mediatek-collaborate-to-tape-out-portfolio-of-optical-engines-on-tsmcs-coupe-platform": {
+   "title": "Ayar Labs and MediaTek Collaborate to Tape Out Portfolio of Optical Engines on TSMC’s COUPE Platform",
+   "link": "https://www.mediatek.com/press-room/ayar-labs-and-mediatek-collaborate-to-tape-out-portfolio-of-optical-engines-on-tsmcs-coupe-platform",
+   "source": "mediatek-press",
+   "topic": "mobiles",
+   "category": "launch",
+   "date": "2026-12-02T20:59:59.000Z",
+   "updated": null,
+   "summary": "SAN JOSE, Calif. and HSINCHU, Taiwan — Dec. 2, 2026 — Ayar Labs and MediaTek announced the successful tape-out of a jointly developed portfolio of optical engines on TSMC’s COUPE™ (Compact Universal Photonic Engine) platform, marking a significant milestone toward delivering first silicon for custom",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": -5,
+   "reasons": [
+    "-1 source mediatek-press",
+    "-4 customer story"
+   ],
+   "status": "below",
+   "hash": "36bc4707"
+  },
+  "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api": {
+   "title": "Per-model token breakdown in the AI usage REST API",
+   "link": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/",
+   "source": "github-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-02T18:22:05.000Z",
+   "updated": null,
+   "summary": "You can now get a per-model breakdown of the tokens behind your AI credits from the GitHub REST API. The following AI credit usage endpoints return token counts: The post Per-model token breakdown in the AI usage REST API appeared first on The GitHub Blog .",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 2,
+   "reasons": [
+    "-1 source github-changelog",
+    "+2 launch \"You can now\"",
+    "+2 user steps \"You can\"",
+    "-1 narrow audience \"API\""
+   ],
+   "status": "below",
+   "hash": "d0f01233"
+  },
+  "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months": {
+   "title": "Billing usage report API limited to the past 24 months",
+   "link": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/",
+   "source": "github-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-02T16:31:54.000Z",
+   "updated": null,
+   "summary": "Starting January 1, 2027, the Get billing usage report REST API endpoints return only data from the past 24 months. This matches the retention of the other billing usage report endpoints, such as the… The post Billing usage report API limited to the past 24 months appeared first on The GitHub Blog .",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": -2,
+   "reasons": [
+    "-1 source github-changelog",
+    "-1 narrow audience \"API\""
+   ],
+   "status": "below",
+   "hash": "483defa6"
+  },
+  "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column": {
+   "title": "Usage reports now include a user ID column",
+   "link": "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column/",
+   "source": "github-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-02T16:07:21.000Z",
+   "updated": null,
+   "summary": "Usage reports that include a username column now include a user_id column next to it. The column contains the ID of the account that generated the usage, including bot accounts, and it's empty for us… The post Usage reports now include a user ID column appeared first on The GitHub Blog .",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": -1,
+   "reasons": [
+    "-1 source github-changelog"
+   ],
+   "status": "below",
+   "hash": "fac9c217"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis": {
+   "title": "AWS Ops Agent code change risk analysis is now generally available",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-02T16:00:00.000Z",
+   "updated": null,
+   "summary": "AWS Ops Agent (formerly DevOps Agent) code change risk analysis is now generally available. It reviews code changes for production risks before they are deployed, using the code dependencies and application topology that AWS Ops Agent learns from your connected repositories and environments. You can",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 4,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+1 niche (agent)",
+    "+2 launch \"generally available\"",
+    "+2 user steps \"You can\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "e0051535"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview": {
+   "title": "Announcing database branching for Amazon Aurora PostgreSQL (Preview)",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-02T16:00:00.000Z",
+   "updated": null,
+   "summary": "Today, AWS announces the preview of database branching for Amazon Aurora PostgreSQL, letting developers and AI coding agents safely test database changes against production data before shipping them. With branching, every developer, agent, and pull request can get its own isolated branch of the prod",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": -1,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+1 niche (agents)"
+   ],
+   "status": "below",
+   "hash": "20c34a7b"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-AWS-ops-agent-for-networking-preview": {
+   "title": "Simplify your network operations with AWS Ops Agent for networking, now available in preview",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-AWS-ops-agent-for-networking-preview/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-02T12:00:00.000Z",
+   "updated": null,
+   "summary": "Today, AWS announces the preview of AWS Ops Agent for networking, an AWS networking specialist in AWS Ops Agent that helps you troubleshoot connectivity, strengthen network security, and improve network resiliency across all your accounts and Regions. It quickly gives you accurate, verified answers ",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 3,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+1 niche (agent)",
+    "+2 launch \"now available\"",
+    "+1 plans/price/availability \"Regions\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "bedcfb56"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-finops": {
+   "title": "AWS Ops Agent for FinOps (Preview. Formerly known as AWS FinOps Agent) now works across your AWS Organization",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-finops/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-02T08:24:00.000Z",
+   "updated": null,
+   "summary": "AWS Ops Agent for FinOps (preview) investigates cost anomalies, answers cost questions and runs recurring cost reports for FinOps and finance teams. You can now set up one agent for your whole AWS Organization from your management account or a delegated administrator account. It gets read-only acces",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 4,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+1 niche (agent)",
+    "+2 launch \"You can now\"",
+    "+2 user steps \"You can\"",
+    "+1 plans/price/availability \"Plan\""
+   ],
+   "status": "below",
+   "hash": "e4807119"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview": {
+   "title": "Announcing database cluster groups for Amazon Aurora MySQL (Preview)",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-02T08:00:00.000Z",
+   "updated": null,
+   "summary": "Today, AWS announces the preview of database cluster groups for Amazon Aurora MySQL, a new capability to manage multiple database clusters as a group, simplifying operations and scaling while preserving the flexibility and control of independent database clusters. With database cluster group, you ca",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 0,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 user steps \"you can\""
+   ],
+   "status": "below",
+   "hash": "c4c8f5e2"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-adds-domain-expertise": {
+   "title": "AWS Ops Agent adds expertise for networking, AI, FinOps, and architecture",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-adds-domain-expertise/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-02T08:00:00.000Z",
+   "updated": null,
+   "summary": "AWS Ops Agent (formerly AWS DevOps Agent) now goes deeper into networking, AI workload operations, FinOps, and Well-Architected optimization. It applies this expertise across chat, investigations, and improvements, without separate tools or setup. For networking (preview), AWS Ops Agent uses automat",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 4,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+1 niche (agent)",
+    "+2 launch \"Available in\"",
+    "+2 user steps \"setup\"",
+    "+1 plans/price/availability \"Regions\""
+   ],
+   "status": "below",
+   "hash": "a6f22d43"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-constellations": {
+   "title": "AWS Ops Agent adds constellations for cross-team incident response",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-constellations/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-02T08:00:00.000Z",
+   "updated": null,
+   "summary": "AWS Ops Agent (formerly known as AWS DevOps Agent) now supports constellations for cross-team incident management. With constellations, AWS Ops Agent coordinates investigations across your teams and applications. It learns relationships between team-specific Agent Spaces and brings the right team's ",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 1,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+1 niche (agent)",
+    "+2 launch \"now supports\""
+   ],
+   "status": "below",
+   "hash": "cbd2aa66"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/well-architected-optimization": {
+   "title": "AWS Ops Agent integrates with Well-Architected optimization",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/well-architected-optimization/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-02T08:00:00.000Z",
+   "updated": null,
+   "summary": "AWS Ops Agent (formerly DevOps Agent) integrates with Well-Architected optimization, a service provided by AWS Support, to provide recommendations across cost, security, resilience, and performance. It prioritizes recommendations based on your business goals, impact, and effort, and provides ready-t",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 1,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+1 niche (agent)",
+    "+2 user steps \"You can\""
+   ],
+   "status": "below",
+   "hash": "870581d3"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-directed-mitigation-plans": {
+   "title": "AWS Ops Agent adds directed mitigation plans to speed up incident response",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-directed-mitigation-plans/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-02T08:00:00.000Z",
+   "updated": null,
+   "summary": "AWS Ops Agent (formerly AWS DevOps Agent) now guides you through executing the mitigation plan so you can move from root cause to resolution faster while staying in control. Finding the root cause is only part of incident response. You still need to act on it safely. With directed mitigation plans, ",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 2,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+1 niche (agent)",
+    "+2 user steps \"you can\"",
+    "+1 plans/price/availability \"plans\""
+   ],
+   "status": "below",
+   "hash": "4ca710a1"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-data-groups": {
+   "title": "Announcing data groups to simplify multi-tenancy in Amazon Aurora (Preview)",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-data-groups/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-02T08:00:00.000Z",
+   "updated": null,
+   "summary": "Today, AWS announces the preview of data groups for Amazon Aurora PostgreSQL, giving multi-tenant application developers control over individual tenants' data within a shared Aurora cluster. Data groups make multi-tenant architectures easier to manage and more cost-efficient to run on shared cluster",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": -2,
+   "reasons": [
+    "-2 source aws-whats-new"
+   ],
+   "status": "below",
+   "hash": "6a598c40"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-s3-tables-preview": {
+   "title": "Aurora PostgreSQL now supports integration with Amazon S3 Tables (Preview)",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-s3-tables-preview/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-02T08:00:00.000Z",
+   "updated": null,
+   "summary": "Amazon Aurora PostgreSQL integration with Amazon S3 Tables is now available in preview. The integration is fully managed and continuously replicates operational data from Aurora PostgreSQL into S3 Tables as Apache Iceberg tables within minutes. You simply select an Aurora PostgreSQL cluster, a targe",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 4,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+1 niche (agents)",
+    "+2 launch \"now supports\"",
+    "+2 user steps \"you can\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "fec5f20f"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises": {
+   "title": "AWS AI Factories now bring Anthropic and OpenAI models to customers’ own data centers",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-02T08:00:00.000Z",
+   "updated": null,
+   "summary": "AWS AI Factories now offer Claude models from Anthropic and models from OpenAI through Amazon Bedrock, with inference running in customers’ own data centers. AWS AI Factories provide dedicated, fully managed AI infrastructure and AWS services in customers’ data centers. With this launch, customers c",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 3,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+3 niche (claude, openai)",
+    "+2 launch \"launch\""
+   ],
+   "status": "below",
+   "hash": "4e3ea7aa"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery": {
+   "title": "Amazon SES introduces Global Shared Delivery for improved deliverability across AWS Regions",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-02T08:00:00.000Z",
+   "updated": null,
+   "summary": "Amazon Simple Email Service (SES) today announces Global Shared Delivery, a new capability that lets your email benefit from warmed shared IP addresses that SES operates across AWS Regions. This gives your email better inbox placement and deliverability that scales with your sending, automatically a",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 6,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+4 niche (outlook, gmail)",
+    "+2 launch \"introduces\"",
+    "+1 plans/price/availability \"Regions\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "e7262c55"
+  },
+  "https://manageengine.com/products/desktop-central/blog/why-attackers-target-your-least-watched-apps-and-how-to-secure-them.html": {
+   "title": "Why attackers target your least-watched apps and how to secure them",
+   "link": "https://www.manageengine.com/products/desktop-central/blog/why-attackers-target-your-least-watched-apps-and-how-to-secure-them.html",
+   "source": "manageengine-blog",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-02T17:30:00.000Z",
+   "updated": null,
+   "summary": "Organizations put their strongest defenses around their most important applications. Attackers know this, so they look elsewhere: at the smaller, older, or internal apps that serve only a handful of users. Some of these apps sit directly on the internet. Others are reached through a VPN, which prote",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 0,
+   "reasons": [
+    "-2 source manageengine-blog",
+    "+2 user steps \"how to\""
+   ],
+   "status": "below",
+   "hash": "f0b6eb0e"
+  },
+  "https://azure.microsoft.com/updates?id=582395": {
+   "title": "[In preview] Public Preview: Shared capacity in Azure Virtual Network routing appliance",
+   "link": "https://azure.microsoft.com/updates?id=582395",
+   "source": "azure-updates",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-02T17:19:07.000Z",
+   "updated": "2026-12-02T17:19:07.000Z",
+   "summary": "Shared capacity for Azure Virtual Network routing appliance is now available in public preview, enabling customers to share provisioned network bandwidth across multiple routing appliances within the same Azure region. Instead of reserving dedicated bandw",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": 1,
+   "reasons": [
+    "-2 source azure-updates",
+    "+2 launch \"now available\"",
+    "+1 plans/price/availability \"region\""
+   ],
+   "status": "below",
+   "hash": "f0a27559"
+  },
+  "https://elevenlabs.io/blog/what-is-a-grapheme": {
+   "title": "What is a grapheme? Definition, examples, and how they work",
+   "link": "https://elevenlabs.io/blog/what-is-a-grapheme",
+   "source": "elevenlabs-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-02T12:00:00.000Z",
+   "updated": null,
+   "summary": "Learn what is a grapheme, with examples of digraphs and trigraphs, the grapheme vs phoneme difference, and how text to speech uses them.",
+   "first": "2026-12-03T03:43:44.046Z",
+   "score": -2,
+   "reasons": [
+    "-2 source elevenlabs-blog"
+   ],
+   "status": "below",
+   "hash": "70287b9a"
   }
  },
  "devices": {
@@ -12209,10 +13259,6 @@
   }
  },
  "trendBudget": {
-  "2026-11-25": [
-   "Three xAI founding members launch Epochal to build AI agents that achieve \"super",
-   "Anthropic rolls out \"Install as app\" in beta, which turns Claude artifacts into "
-  ],
   "2026-11-26": [],
   "2026-11-27": [
    "Sources: the US Air Force recently discovered a breach of Cloud One, which combi"
@@ -12237,7 +13283,8 @@
    "Anthropic shakes off post-IPO slump to surpass debut opening price",
    "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerab",
    "Google fixes Authenticator bug that locked iPhone users out of their accounts"
-  ]
+  ],
+  "2026-12-03": []
  },
  "trends": {
   "milestone:google|3024dcd3": {
