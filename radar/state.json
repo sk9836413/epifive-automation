@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-03T12:43:57.766Z",
+ "lastScan": "2026-12-03T13:15:01.503Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -10707,8 +10707,9 @@
     "+2 launch \"now available\"",
     "+2 category (Product)"
    ],
-   "status": "below",
-   "hash": "847691d4"
+   "status": "parked",
+   "hash": "847691d4",
+   "parkedAt": "2026-12-03T13:15:01.503Z"
   },
   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate": {
    "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
@@ -13145,6 +13146,73 @@
    "hash": "92bdd51",
    "status": "parked",
    "parkedAt": "2026-12-03T12:43:57.766Z"
+  },
+  "https://salesforce.com/news/stories/agent-identity-business-context": {
+   "title": "Salesforce Gives AI Agents Their Own Identity and a Shared Understanding of the Business",
+   "link": "https://www.salesforce.com/news/stories/agent-identity-business-context/",
+   "source": "salesforce-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-03T13:00:00.000Z",
+   "updated": null,
+   "summary": "As companies deploy hundreds and eventually thousands of AI agents across different models and platforms, technology leaders need shared infrastructure that enables agents to understand their business and their customers, learn from every interaction, and securely get work done.",
+   "first": "2026-12-03T13:15:01.503Z",
+   "score": 1,
+   "reasons": [
+    "+1 niche (agents)"
+   ],
+   "status": "below",
+   "hash": "97ed4094"
+  },
+  "https://salesforce.com/news/stories/aiforce-ecosystem-announcement": {
+   "title": "Salesforce Expands AIforce to Power a New Generation of AI Applications",
+   "link": "https://www.salesforce.com/news/stories/aiforce-ecosystem-announcement/",
+   "source": "salesforce-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-03T13:00:00.000Z",
+   "updated": null,
+   "summary": "Salesforce enables AI-native innovators to build their own AIforce experiences using the Salesforce MCP Server and Headless Toolkit, opening new opportunities for customers, developers, and the partner ecosystem.",
+   "first": "2026-12-03T13:15:01.503Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "986f3295"
+  },
+  "https://salesforce.com/news/press-releases/2026/12/03/cyber-week-results-2026": {
+   "title": "The First Agentic Holiday Season: How Shoppers and Brands Teamed Up with AI Agents to Drive Record Cyber Week",
+   "link": "https://www.salesforce.com/news/press-releases/2026/12/03/cyber-week-results-2026/",
+   "source": "salesforce-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-03T13:00:00.000Z",
+   "updated": null,
+   "summary": "Key Takeaways This year’s Cyber Week kicked off the first-ever agentic holiday shopping season. Instead of browsing gift ideas, scrolling through site after site, and hunting around for promo codes, consumers this year turned to AI agents to help them find gifts and score deals. One in five shoppers",
+   "first": "2026-12-03T13:15:01.503Z",
+   "score": 1,
+   "reasons": [
+    "+1 niche (agents)"
+   ],
+   "status": "below",
+   "hash": "f04e4a2b"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64112": {
+   "title": "RBI issues Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026 on Voluntary transition of Small Finance Banks to Universal Banks",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64112",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-03T18:35:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-03T13:15:01.503Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"India\""
+   ],
+   "status": "below",
+   "hash": "b7ef3298"
   }
  },
  "devices": {
@@ -13187,7 +13255,8 @@
    "Google fixes Authenticator bug that locked iPhone users out of their accounts"
   ],
   "2026-12-03": [
-   "Anthropic details methods for using LLMs to identify logic bugs, saying agentic "
+   "Anthropic details methods for using LLMs to identify logic bugs, saying agentic ",
+   "Bringing dots to more people in ChatGPT"
   ]
  },
  "trends": {
@@ -13490,15 +13559,15 @@
   }
  },
  "missedCheck": {
-  "day": "2026-12-02",
-  "at": "2026-12-02T13:16:56.544Z",
-  "checked": 2,
-  "covered": 1,
+  "day": "2026-12-03",
+  "at": "2026-12-03T13:15:01.503Z",
+  "checked": 3,
+  "covered": 2,
   "items": [
    {
-    "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
-    "link": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
-    "why": "below, score 8, claude-articles",
+    "title": "Bringing dots to more people in ChatGPT",
+    "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "why": "below, score 9, openai-news",
     "parked": true
    }
   ]
