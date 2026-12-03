@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-03T17:44:10.267Z",
+ "lastScan": "2026-12-03T18:43:57.878Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -9220,7 +9220,7 @@
     "+1 retirement/migration",
     "+12 M365 retirement due in 60 days"
    ],
-   "status": "queued",
+   "status": "expired",
    "hash": "7be6f00c"
   },
   "https://mc.merill.net/message/MC1575634": {
@@ -11772,8 +11772,12 @@
     "+1 update named (KB5132061, KB5132043)",
     "+1 user action \"security update\""
    ],
-   "status": "queued",
-   "hash": "76c4c005"
+   "status": "writing",
+   "hash": "76c4c005",
+   "kind": "new",
+   "extra": false,
+   "taskAt": "2026-12-03T18:43:57.878Z",
+   "attempts": 1
   },
   "https://bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs": {
    "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
@@ -13122,6 +13126,159 @@
    ],
    "status": "below",
    "hash": "a7648281"
+  },
+  "https://openai.com/index/how-we-measure-alignment": {
+   "title": "How we measure alignment",
+   "link": "https://openai.com/index/how-we-measure-alignment",
+   "source": "openai-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-03T12:00:00.000Z",
+   "updated": null,
+   "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+   "first": "2026-12-03T18:43:57.878Z",
+   "score": 2,
+   "reasons": [
+    "+2 source openai-news"
+   ],
+   "status": "below",
+   "hash": "4bf70b9a"
+  },
+  "https://blog.google/products-and-platforms/devices/googlebook/december-2026-update": {
+   "title": "Googlebook’s December update makes organizing, multitasking, and gaming easier.",
+   "link": "https://blog.google/products-and-platforms/devices/googlebook/december-2026-update/",
+   "source": "google-keyword",
+   "topic": "how-to-tips",
+   "category": "launch",
+   "date": "2026-12-03T18:30:00.000Z",
+   "updated": null,
+   "summary": "Googlebook's December update boosts multitasking with smoother virtual desks, pinned sidebar folders, and Game Controls. See what's new.",
+   "first": "2026-12-03T18:43:57.878Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "ee492dd6"
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort": {
+   "title": "Try Pillowfort, an experimental game creation tool built with game creators",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+   "source": "google-keyword",
+   "topic": "how-to-tips",
+   "category": "launch",
+   "date": "2026-12-03T18:00:00.000Z",
+   "updated": null,
+   "summary": "Pillowfort is an experimental canvas from Google Labs for building, iterating on and exporting playable 2D and 3D games.",
+   "first": "2026-12-03T18:43:57.878Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "b4014c14"
+  },
+  "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates": {
+   "title": "Introducing mid-conversation instructions in the Gemini API",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+   "source": "google-keyword",
+   "topic": "how-to-tips",
+   "category": "launch",
+   "date": "2026-12-03T18:00:00.000Z",
+   "updated": null,
+   "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+   "first": "2026-12-03T18:43:57.878Z",
+   "score": 4,
+   "reasons": [
+    "+2 niche (gemini)",
+    "+2 launch \"Introducing\"",
+    "+1 launch in the headline",
+    "-1 narrow audience \"API\""
+   ],
+   "status": "below",
+   "hash": "d09ec245"
+  },
+  "https://blog.google/innovation-and-ai/technology/health/medgemma-2": {
+   "title": "Introducing MedGemma 2: our most advanced open model for healthcare",
+   "link": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+   "source": "google-keyword",
+   "topic": "how-to-tips",
+   "category": "launch",
+   "date": "2026-12-03T17:00:00.000Z",
+   "updated": null,
+   "summary": "Developers can use MedGemma 2, our most advanced open model for health AI, to build clinical tools for servers or offline devices.",
+   "first": "2026-12-03T18:43:57.878Z",
+   "score": 3,
+   "reasons": [
+    "+2 launch \"Introducing\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "12a53459"
+  },
+  "https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands": {
+   "title": "A philosopher’s take on AI: Responsibility must rest in human hands",
+   "link": "https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands/",
+   "source": "ms-source",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-03T18:08:41.000Z",
+   "updated": null,
+   "summary": "The post A philosopher’s take on AI: Responsibility must rest in human hands appeared first on Source .",
+   "first": "2026-12-03T18:43:57.878Z",
+   "score": -1,
+   "reasons": [
+    "-1 source ms-source"
+   ],
+   "status": "below",
+   "hash": "7be26182"
+  },
+  "https://crowdstrike.com/en-us/blog/preparing-for-post-quantum-cryptography": {
+   "title": "Preparing for Post-Quantum Cryptography: What Enterprises Can Do Today",
+   "link": "https://www.crowdstrike.com/en-us/blog/preparing-for-post-quantum-cryptography/",
+   "source": "crowdstrike-blog",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-03T06:00:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-03T18:43:57.878Z",
+   "score": -1,
+   "reasons": [
+    "-1 source crowdstrike-blog"
+   ],
+   "status": "below",
+   "hash": "c7532f4a"
+  },
+  "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum": {
+   "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+   "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+   "source": "nvidia-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-03T17:43:50.000Z",
+   "updated": null,
+   "summary": "Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems. At NVIDIA GTC Washington, D.C. on Wednesday, Sam Stanwyck, director of quantum product at NVIDIA, outlined progress on two fronts: building better quantum",
+   "first": "2026-12-03T18:43:57.878Z",
+   "score": -1,
+   "reasons": [
+    "-1 source nvidia-news"
+   ],
+   "status": "below",
+   "hash": "7c6db1ea"
+  },
+  "https://dell.com/en-us/blog/tokens-are-getting-cheaper-your-bill-isn-t-4-ways-to-take-control": {
+   "title": "Tokens Are Getting Cheaper. Your Bill Isn't 4 Ways to Take Control",
+   "link": "https://www.dell.com/en-us/blog/tokens-are-getting-cheaper-your-bill-isn-t-4-ways-to-take-control",
+   "source": "dell-blog",
+   "topic": "laptops-hardware",
+   "category": "launch",
+   "date": "2026-12-03T18:00:00.000Z",
+   "updated": null,
+   "summary": "Cheaper tokens don’t guarantee lower AI costs. Learn four practical ways to control spending as agentic AI pilots scale.",
+   "first": "2026-12-03T18:43:57.878Z",
+   "score": -1,
+   "reasons": [
+    "-1 source dell-blog"
+   ],
+   "status": "below",
+   "hash": "7ad974af"
   }
  },
  "devices": {
@@ -13138,7 +13295,6 @@
   }
  },
  "trendBudget": {
-  "2026-11-26": [],
   "2026-11-27": [
    "Sources: the US Air Force recently discovered a breach of Cloud One, which combi"
   ],
@@ -13166,7 +13322,8 @@
   "2026-12-03": [
    "Anthropic details methods for using LLMs to identify logic bugs, saying agentic ",
    "Bringing dots to more people in ChatGPT"
-  ]
+  ],
+  "2026-12-04": []
  },
  "trends": {
   "milestone:amazon|1709d3f9": {
@@ -13377,15 +13534,16 @@
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ3BKSjRrQXVkWDNYd3N5YmRCVUYzOURTX3lob0V1TmxZY0NzZ3llV1lSNHhFbmF4eEpCakVoQklhZk9jUFN0a2gzMnlzUG1kTk1FOC01QThweXdYQ1M0aExsbUplNk5xbUR0MjlHRmp2WHdfZnd4cnprMHFYUGpBR3NiS3hUVnlXeVRQVTdFSVpKV0c0aGo1VVl3?oc=5",
    "outlets": [
     "Reuters",
-    "Bloomberg"
+    "Bloomberg",
+    "Mint"
    ],
    "techmeme": true,
    "category": "launch",
    "topic": "ai-engineering",
    "parkOnly": false,
-   "last": "2026-12-03T17:22:00.000Z",
-   "date": "2026-12-03T17:22:00.000Z",
-   "score": 11,
+   "last": "2026-12-03T18:23:45.000Z",
+   "date": "2026-12-03T18:23:45.000Z",
+   "score": 12,
    "ref": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTzhBOUdfbTNUTWdNWW9hanpQRXZrVjk5TEh4LTdaSXRmMTRjRWY0MFpDUkhWV0JhQnhlS2tPdHFOMzVPajNQSEU5QTJ3SWhmbkIzc3h3eF9IUFpLcnlSLXVCenh5YmlrWEQ4TmNiUGoyNndob3NMbEpsVFBqSVQyRTBWdkNGbFV1MXpZTU5UM3FjRlhzdkx6b1JobFZ4WV8xcm1EX1VseUpKNm90TUVZc0dzNklBRnRYYmJPQ0Y3dTlLamd1aFE?oc=5"
   },
   "security:google|7978499d": {
