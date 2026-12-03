@@ -2,7 +2,7 @@
  "date": "2026-12-03",
  "title": "Tech news today, 3 December 2026",
  "published": "2026-12-03T03:43:44.046Z",
- "updated": "2026-12-03T03:43:44.046Z",
+ "updated": "2026-12-03T12:43:57.766Z",
  "items": [
   {
    "id": "189f0a2e",
@@ -140,7 +140,9 @@
    "sourceId": "samsung-global",
    "sourceMax": 6,
    "reported": false,
-   "also": [],
+   "also": [
+    "Samsung Newsroom India"
+   ],
    "post": null,
    "device": null,
    "ai": null,
@@ -380,7 +382,495 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "1e66dc37",
+   "key": "https://mc.merill.net/message/MC1577060",
+   "time": "2026-12-02T19:01:31.000Z",
+   "seen": "2026-12-03T12:43:57.766Z",
+   "kind": "retirement",
+   "tier": 2,
+   "headline": "MC1577060: Windows Autopatch: Client Broker retirement and optional removal",
+   "summary": "What and why:Windows Autopatch no longer requires Client Broker, which is now retiring. No action is required to keep Windows Autopatch working. An optional removal experience is now temporarily available to remove Client Broker from Microsoft Intune. A future app auto-update mechanism will remove Client Broker from devices completely. Rollout schedule:December 1, 2026: Microsoft now offers a simplified removal option in the Microsoft Intune admin center. Availability is rolling out gradually to...",
+   "lines": [
+    "Microsoft is retiring Client Broker, which Windows Autopatch no longer requires.",
+    "No action is required to keep Windows Autopatch working. An optional removal option for Client Broker is available in the Microsoft Intune admin center, and a future app auto-update mechanism will remove it from devices completely.",
+    "Microsoft began offering a simplified removal option on December 1, 2026, with gradual rollout."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Microsoft 365 Message Center (community mirror mc.merill.net)",
+    "url": "https://mc.merill.net/message/MC1577060"
+   },
+   "sourceId": "mc-merill",
+   "sourceMax": 5,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 6,
+   "story": null
+  },
+  {
+   "id": "47ee022a",
+   "key": "https://news.samsung.com/in/samsung-indias-noida-and-chennai-plants-earn-top-global-certification-for-water-conservation",
+   "time": "2026-12-03T12:43:57.766Z",
+   "seen": "2026-12-03T12:43:57.766Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Samsung India’s Noida and Chennai Plants Earn Top Global Certification for Water Conservation",
+   "summary": "Samsung India today announced that its Noida and Chennai manufacturing plants have received the highest level of international certification for responsible and sustainable water management, recognising their efforts to conserve water, reduce freshwater consumption and contribute to better water management in the communities around them. Both plants have been awarded Platinum certification under the Alliance […]",
+   "lines": [
+    "Samsung India says its Noida and Chennai manufacturing plants received the highest level of international certification for responsible and sustainable water management.",
+    "Both plants were awarded Platinum certification, recognizing efforts to conserve water and reduce freshwater consumption.",
+    "The certification also recognizes better water management in the surrounding communities."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Samsung Newsroom India",
+    "url": "https://news.samsung.com/in/samsung-indias-noida-and-chennai-plants-earn-top-global-certification-for-water-conservation"
+   },
+   "sourceId": "samsung-india",
+   "sourceMax": 5,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "1cb46456",
+   "key": "https://mc.merill.net/message/MC1577171",
+   "time": "2026-12-02T21:16:14.000Z",
+   "seen": "2026-12-03T12:43:57.766Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "MC1577171: SharePoint: Agent Access Heatmap for SharePoint and OneDrive sites",
+   "summary": "The Agent Access Heatmap for SharePoint and OneDrive provides a visual tool for admins to detect agent activity patterns and unusual behavior. Rolling out from mid-November to late December 2026, it requires Microsoft 365 E7 or A365 licenses and allows governance actions via the SharePoint Admin Center.",
+   "lines": [
+    "Microsoft introduced the Agent Access Heatmap for SharePoint and OneDrive, a visual tool that helps admins detect agent activity patterns and unusual behavior.",
+    "Rollout runs from mid-November to late December 2026 and requires Microsoft 365 E7 or A365 licenses.",
+    "Admins can take governance actions through the SharePoint Admin Center, giving IT teams a view of agent activity across sites."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Microsoft 365 Message Center (community mirror mc.merill.net)",
+    "url": "https://mc.merill.net/message/MC1577171"
+   },
+   "sourceId": "mc-merill",
+   "sourceMax": 5,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "19b22106",
+   "key": "https://mc.merill.net/message/MC1577162",
+   "time": "2026-12-02T21:08:13.000Z",
+   "seen": "2026-12-03T12:43:57.766Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "MC1577162: Microsoft SharePoint: Organization-wide page templates",
+   "summary": "SharePoint introduces organization-wide page templates managed centrally in the brand center site, enabling consistent, reusable page creation across tenant sites. Available worldwide from January to February 2027, templates appear in the Template Gallery for authors to customize. Setup requires brand center activation and permission review.",
+   "lines": [
+    "SharePoint is adding organization-wide page templates, managed centrally in the brand center site.",
+    "Templates are available worldwide from January to February 2027 and appear in the Template Gallery, where authors can customize them.",
+    "Setup requires brand center activation and a permission review, which helps IT teams keep page creation consistent across tenant sites."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Microsoft 365 Message Center (community mirror mc.merill.net)",
+    "url": "https://mc.merill.net/message/MC1577162"
+   },
+   "sourceId": "mc-merill",
+   "sourceMax": 5,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "a1b9b2e3",
+   "key": "https://mc.merill.net/message/MC1577158",
+   "time": "2026-12-02T21:07:08.000Z",
+   "seen": "2026-12-03T12:43:57.766Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "MC1577158: Microsoft Teams mobile: Take notes with Facilitator for in-person conversations, now with speaker attribution",
+   "summary": "Microsoft Teams mobile now includes Facilitator for in-person note-taking with speaker attribution, capturing discussions into notes, summaries, and follow-ups. Rolling out worldwide in mid-December 2026, it requires no admin action and is available to Microsoft 365 Copilot users, enhancing meeting documentation and review.",
+   "lines": [
+    "Microsoft Teams mobile now includes Facilitator for in-person note-taking, with speaker attribution.",
+    "It captures discussions into notes, summaries, and follow-ups.",
+    "Rolling out worldwide in mid-December 2026. No admin action is required, and it is available to Microsoft 365 Copilot users."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Microsoft 365 Message Center (community mirror mc.merill.net)",
+    "url": "https://mc.merill.net/message/MC1577158"
+   },
+   "sourceId": "mc-merill",
+   "sourceMax": 5,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "20b6a939",
+   "key": "https://mc.merill.net/message/MC1577145",
+   "time": "2026-12-02T20:45:50.000Z",
+   "seen": "2026-12-03T12:43:57.766Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "MC1577145: Access denied reporting for SharePoint security policies",
+   "summary": "SharePoint Advanced Management expands access denied reporting beyond Restricted Access Control, enabling admins to identify denied actions, affected sites, users, and policies via the SharePoint admin center or PowerShell. Reports cover multiple policies, update daily, span 28 days, and roll out from December 2026 to February 2027.",
+   "lines": [
+    "SharePoint Advanced Management expands access denied reporting beyond Restricted Access Control.",
+    "Admins can identify denied actions, affected sites, users, and policies in the SharePoint admin center or through PowerShell.",
+    "Reports cover multiple policies, update daily, span 28 days, and roll out from December 2026 to February 2027."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Microsoft 365 Message Center (community mirror mc.merill.net)",
+    "url": "https://mc.merill.net/message/MC1577145"
+   },
+   "sourceId": "mc-merill",
+   "sourceMax": 5,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "c6256d7a",
+   "key": "https://bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync",
+   "time": "2026-12-03T10:20:08.000Z",
+   "seen": "2026-12-03T12:43:57.766Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Microsoft: November Windows updates break Autodesk cloud sync",
+   "summary": "Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch (KB5132043). [...]",
+   "lines": [
+    "Reported by BleepingComputer: Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update or hotpatch.",
+    "The affected updates are KB5132061 and hotpatch KB5132043.",
+    "IT teams running Autodesk on updated Windows 11 devices may need to check cloud sync behavior after patching."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 13,
+   "story": null
+  },
+  {
+   "id": "3f358ef7",
+   "key": "https://bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs",
+   "time": "2026-12-03T07:25:58.000Z",
+   "seen": "2026-12-03T12:43:57.766Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Microsoft: Recent Windows updates cause boot issues on some PCs",
+   "summary": "Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers. [...]",
+   "lines": [
+    "Reported by BleepingComputer: Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on some PCs.",
+    "The issue affects systems with outdated PxHlpa64.sys drivers.",
+    "IT teams should check driver versions on Windows 11 devices before deploying recent updates."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 11,
+   "story": null
+  },
+  {
+   "id": "7bb4bb11",
+   "key": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
+   "time": "2026-12-03T12:03:32.000Z",
+   "seen": "2026-12-03T12:43:57.766Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Patches Take Weeks, Here's What to Do Until Then",
+   "summary": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then. Today, that waiting time matters more and more, because attackers are increasingly breaking in through vulnerabilities. Verizon's 2026 Data Breach Investigations Report found that exploiting a vulnerability is now the most common entry point",
+   "lines": [
+    "Reported by The Hacker News: Vendor patches for new vulnerabilities often take weeks, and exposure begins before a patch is available.",
+    "Verizon's 2026 Data Breach Investigations Report found that exploiting a vulnerability is now the most common entry point for attackers."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 6,
+   "story": null
+  },
+  {
+   "id": "9ee0dbbf",
+   "key": "https://gsmarena.com/vivo_x500_x500_pro_x500_pro_max_watch_gt_2_india_price_sale_date-news-75748.php",
+   "time": "2026-12-03T08:39:02.000Z",
+   "seen": "2026-12-03T12:43:57.766Z",
+   "kind": "device",
+   "tier": 2,
+   "headline": "vivo X500 series and Watch GT 2 go on sale in India",
+   "summary": "The vivo X500 series smartphones and Watch GT 2, which debuted in India last week, are now on sale in the country through vivo's Indian website, Amazon.in, Flipkart (X500 series only), and partner retail stores. The vivo X500 series includes three smartphones: the vivo X500, vivo X500 Pro, and vivo X500 Pro Max. Check the table below for pricing details. Product Colors Configuration Price vivo X500 Ember Red, Titanium Black 12GB/256GB INR119,999 vivo X500 Pro Apex Orange, Eternal Black 12GB/256GB ...",
+   "lines": [
+    "Reported by GSMArena news: The vivo X500 series and Watch GT 2, which debuted in India last week, are now on sale in the country.",
+    "Buyers can purchase through vivo's Indian website, Amazon.in, partner retail stores, and Flipkart for the X500 series only.",
+    "The vivo X500 is listed at INR119,999 for the 12GB/256GB configuration."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "GSMArena news",
+    "url": "https://www.gsmarena.com/vivo_x500_x500_pro_x500_pro_max_watch_gt_2_india_price_sale_date-news-75748.php"
+   },
+   "sourceId": "gsmarena-news",
+   "sourceMax": 3,
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": {
+    "model": "vivo X500",
+    "brand": "vivo",
+    "category": "phone",
+    "key": "vivo x500"
+   },
+   "ai": null,
+   "score": 6,
+   "story": "device:vivo x500"
+  },
+  {
+   "id": "961a9c85",
+   "key": "https://gsmarena.com/google_rolls_out_gemini_4_live_with_faster_replies_and_live_translation-news-75747.php",
+   "time": "2026-12-03T06:40:02.000Z",
+   "seen": "2026-12-03T12:43:57.766Z",
+   "kind": "ai-model",
+   "tier": 2,
+   "headline": "Google rolls out Gemini 4 Live with faster replies and live translation",
+   "summary": "Google has announced Gemini 4 Live and Gemini 4 Live Translate, building on Gemini 3.8 Live and Gemini 3.5 Live Translate. The company says the new models make real-time conversations and live speech translation feel more immediate, and both are starting to roll out today. Gemini 4 Live cuts the time to first audio by over 3x compared to Gemini 3.8 Live, down to 0.39 seconds from over a second. Developers can also adjust its thinking level, keeping simple turns quick and turning up the reasoning for harder, multi-step tasks. When that background work is needed, the model acknowledges...",
+   "lines": [
+    "Reported by GSMArena news: Google announced Gemini 4 Live and Gemini 4 Live Translate, building on Gemini 3.8 Live and Gemini 3.5 Live Translate, and both are starting to roll out.",
+    "Gemini 4 Live cuts time to first audio by over 3x compared with Gemini 3.8 Live, to 0.39 seconds from over a second.",
+    "Developers can adjust the model's thinking level, keeping simple turns quick and increasing reasoning for harder, multi-step tasks."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "GSMArena news",
+    "url": "https://www.gsmarena.com/google_rolls_out_gemini_4_live_with_faster_replies_and_live_translation-news-75747.php"
+   },
+   "sourceId": "gsmarena-news",
+   "sourceMax": 3,
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": {
+    "model": "Gemini 4 Live",
+    "kind": "release"
+   },
+   "score": 6,
+   "story": "ai:gemini 4 live:release"
+  },
+  {
+   "id": "fa8a9aa4",
+   "key": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+   "time": "2026-12-03T09:33:45.000Z",
+   "seen": "2026-12-03T12:43:57.766Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+   "summary": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 update, and security researcher Duarte Santos published his full analysis on Tuesday. No confirmed attacks using the flaw have",
+   "lines": [
+    "Reported by The Hacker News: A proof-of-concept exploit is now public for a critical vBulletin flaw that lets users without an account run operating system commands on self-hosted forum servers.",
+    "The flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 update.",
+    "Security researcher Duarte Santos published his full analysis on Tuesday. Teams running self-hosted vBulletin should confirm the November 19 update is applied."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 5,
+   "story": null
+  },
+  {
+   "id": "365481e7",
+   "key": "https://bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs",
+   "time": "2026-12-03T11:33:14.000Z",
+   "seen": "2026-12-03T12:43:57.766Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "UK announces ransomware payment ban for public sector orgs",
+   "summary": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. [...]",
+   "lines": [
+    "Reported by BleepingComputer: The United Kingdom announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms after ransomware attacks.",
+    "IT and business leaders at affected organizations should review their ransomware response plans."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "3f592324",
+   "key": "https://bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info",
+   "time": "2026-12-03T09:08:34.000Z",
+   "seen": "2026-12-03T12:43:57.766Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Port of Rotterdam Authority discloses data breach after cyberattack",
+   "summary": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]",
+   "lines": [
+    "Reported by BleepingComputer: The Port of Rotterdam Authority says threat actors gained access to employees' personal information in a recent cyberattack.",
+    "The authority has disclosed the data breach."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "486618b9",
+   "key": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+   "time": "2026-12-03T06:44:42.000Z",
+   "seen": "2026-12-03T12:43:57.766Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+   "summary": "JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents. The vulnerability, tracked as CVE-2026-136858, carries a CVSS score of 9.1 out of a maximum of 10.0. \"If exploited, this vulnerability may allow an unauthenticated attacker who can reach a TeamCity server",
+   "lines": [
+    "Reported by The Hacker News: JetBrains disclosed a critical flaw in on-premises versions of TeamCity that could let attackers bypass authentication and take over authorized build agents.",
+    "The vulnerability, tracked as CVE-2026-136858, carries a CVSS score of 9.1 out of a maximum of 10.0.",
+    "JetBrains says an unauthenticated attacker who can reach a TeamCity server may be able to exploit the flaw."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "829ed3a6",
+   "key": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+   "time": "2026-12-03T05:44:47.000Z",
+   "seen": "2026-12-03T12:43:57.766Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
+   "summary": "A pro-Iranian group has been linked to a \"sustained campaign\" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy organizations in the U.S. and the U.K. The activity has been attributed to a temporary state-backed threat cluster Palo Alto Networks Unit 42 tracks as TGR-STA-1128, which is also known as Bauxite, Cyber Av3ngers, GreenJuliett, Hydro",
+   "lines": [
+    "Reported by The Hacker News: A pro-Iranian group has been linked to a sustained campaign targeting internet-exposed industrial control systems in water, wastewater, and energy organizations in the U.S. and U.K.",
+    "Palo Alto Networks Unit 42 tracks the activity cluster as TGR-STA-1128, also known as Bauxite and Cyber Av3ngers."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "fc88f6e4",
+   "key": "https://medianama.com/2026/12/223-sebi-warns-investors-overseas-trading-losses",
+   "time": "2026-12-03T10:41:42.000Z",
+   "seen": "2026-12-03T12:43:57.766Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "SEBI says no grievance redressal for overseas trading losses after suspected data breach",
+   "summary": "SEBI says investors facing losses from foreign securities transactions cannot use its SCORES mechanism or the exchanges' ODR portal. The post SEBI says no grievance redressal for overseas trading losses after suspected data breach appeared first on MEDIANAMA .",
+   "lines": [
+    "Reported by MediaNama: SEBI says investors facing losses from foreign securities transactions cannot use its SCORES mechanism or the exchanges' ODR portal.",
+    "The statement follows a suspected data breach.",
+    "Investors with losses from overseas securities trades should know these channels are not available for such losses."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "MediaNama",
+    "url": "https://www.medianama.com/2026/12/223-sebi-warns-investors-overseas-trading-losses/"
+   },
+   "sourceId": "medianama",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "13 technology updates from official sources, updated hourly: Osaic Wealth data breach impacts personal info of 3.3 million people; AI pentest tool used to breach ISP’s Linux servers, steal customer data; How Agents Will Work with Salesforce, and What It Will Cost."
+ "description": "30 technology updates from official sources, updated hourly: Microsoft: November Windows updates break Autodesk cloud sync; Microsoft: Recent Windows updates cause boot issues on some PCs; Osaic Wealth data breach impacts personal info of 3.3 million people."
 }

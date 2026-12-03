@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T03:44:28.644Z",
+ "generated": "2026-12-03T12:44:46.949Z",
  "about": "Microsoft 365 / Azure / GitHub retirements for https://www.epifive.com/microsoft-365-retirements. Built by radar/retirements.mjs from official notices; see that file for sources and date rules.",
  "sources": {
   "message-center": 114,
@@ -1152,7 +1152,7 @@
    "url": "https://admin.microsoft.com/#/MessageCenter/:/messages/MC1528009",
    "mirror": "https://mc.merill.net/message/MC1528009",
    "published": "2026-10-27T23:23:53Z",
-   "guide": null,
+   "guide": "connector-analytics-retirement-m365-admin-center",
    "firstSeen": "2026-11-19T04:58:43.152Z"
   },
   {
@@ -1718,7 +1718,7 @@
    "url": "https://admin.microsoft.com/#/MessageCenter/:/messages/MC1575960",
    "mirror": "https://mc.merill.net/message/MC1575960",
    "published": "2026-12-02T00:48:05Z",
-   "guide": null,
+   "guide": "connector-analytics-retirement-m365-admin-center",
    "firstSeen": "2026-12-02T10:58:54.992Z"
   },
   {
@@ -2163,7 +2163,7 @@
    "url": "https://admin.microsoft.com/#/MessageCenter/:/messages/MC1474104",
    "mirror": "https://mc.merill.net/message/MC1474104",
    "published": "2026-09-18T15:10:50Z",
-   "guide": null,
+   "guide": "entra-sms-voice-mfa-retirement-migration",
    "firstSeen": "2026-11-19T04:58:43.152Z"
   },
   {
@@ -2179,7 +2179,7 @@
    "url": "https://admin.microsoft.com/#/MessageCenter/:/messages/MC1528000",
    "mirror": "https://mc.merill.net/message/MC1528000",
    "published": "2026-10-27T23:16:44Z",
-   "guide": null,
+   "guide": "entra-sms-voice-mfa-retirement-migration",
    "firstSeen": "2026-11-19T04:58:43.152Z"
   },
   {
@@ -2214,6 +2214,22 @@
    "published": "2026-11-24T04:09:42Z",
    "guide": null,
    "firstSeen": "2026-11-24T10:06:39.392Z"
+  },
+  {
+   "id": "MC1577060",
+   "source": "message-center",
+   "product": "microsoft-365",
+   "title": "Windows Autopatch: Client Broker retirement and optional removal",
+   "date": "2027-02-01",
+   "precision": "day",
+   "dateText": "February 1, 2027: The temporary removal experience is no longer available in Microsoft Intune.",
+   "dateBasis": "stated",
+   "affected": "When available for your tenant, the temporary removal experience appears under Tenant administration > Tenant management > Actions . Select Remove to delete the Client Broker Win32 app from Intune, not from devices.",
+   "url": "https://admin.microsoft.com/#/MessageCenter/:/messages/MC1577060",
+   "mirror": "https://mc.merill.net/message/MC1577060",
+   "published": "2026-12-02T19:01:30.25Z",
+   "guide": null,
+   "firstSeen": "2026-12-03T12:44:46.949Z"
   },
   {
    "id": "AZ567934",

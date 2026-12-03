@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-03T05:13:24.276Z",
+ "lastScan": "2026-12-03T12:43:57.766Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -481,66 +481,6 @@
    "attempts": 1,
    "slug": "gemini-4-neon-use-pricing-availability",
    "resultAt": "2026-11-19T03:54:35.825Z"
-  },
-  "https://medianama.com/2026/11/223-payu-cloud-server-breach": {
-   "title": "PayU loses Rs 25.67 crore in alleged cloud server breach; two arrested",
-   "link": "https://www.medianama.com/2026/11/223-payu-cloud-server-breach/",
-   "source": "medianama",
-   "topic": "online-safety",
-   "category": "incident",
-   "date": "2026-11-19T05:24:48.000Z",
-   "updated": null,
-   "summary": "Gurugram Cyber Police arrested two men after attackers breached PayU's cloud servers and siphoned off Rs 25.67 crore through 265 unauthorised transactions involving 156 bank accounts. The post PayU loses Rs 25.67 crore in alleged cloud server breach; two arrested appeared first on MEDIANAMA .",
-   "first": "2026-11-19T07:49:36.702Z",
-   "score": 7,
-   "reasons": [
-    "+1 source medianama",
-    "+3 incident \"breach\"",
-    "+2 large scale \"25.67 crore\"",
-    "+1 user data or credentials exposed"
-   ],
-   "status": "below",
-   "hash": "edc5bc6d"
-  },
-  "https://thehackernews.com/2026/11/n-able-confirms-hackers-accessed-cloud.html": {
-   "title": "Hackers Breach N-able Cloud Server, Disrupting Email Security Management Across 3 Regions",
-   "link": "https://thehackernews.com/2026/11/n-able-confirms-hackers-accessed-cloud.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-11-19T09:31:26.000Z",
-   "updated": null,
-   "summary": "N-able on Wednesday disclosed that unknown threat actors gained unauthorized access to one of the servers in the Mail Assure and Spam Experts Hosted Cloud, causing it to disable management interfaces and APIs. \"We have taken steps to mitigate the threat and are continuing to harden our services to r",
-   "first": "2026-11-19T10:28:24.940Z",
-   "score": 6,
-   "reasons": [
-    "+1 source thn",
-    "+3 incident \"Hackers\"",
-    "+2 user action \"mitigate\""
-   ],
-   "status": "below",
-   "hash": "c1bb6038"
-  },
-  "https://thehackernews.com/2026/11/ruby-releases-fixes-for-7-regex-and.html": {
-   "title": "Ruby Releases Fixes for 7 Regex and String Flaws, Warns 5 Have Proof-of-Concept RCE",
-   "link": "https://thehackernews.com/2026/11/ruby-releases-fixes-for-7-regex-and.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-11-19T08:42:11.000Z",
-   "updated": null,
-   "summary": "Ruby contains seven memory-safety flaws in its regular expression engine and its string case-conversion code. For five of them, its maintainers say, proof-of-concept exploits, or PoCs, have shown that crafted input can run code on the machine. \"We are aware of PoCs that prove some of them can be use",
-   "first": "2026-11-19T10:28:24.940Z",
-   "score": 6,
-   "reasons": [
-    "+1 source thn",
-    "+2 vulnerability \"Flaws\"",
-    "+2 user action \"Fixes\"",
-    "+1 also on gnews-tech",
-    "re-scored (was 5)"
-   ],
-   "status": "below",
-   "hash": "1c07ebd1"
   },
   "https://bleepingcomputer.com/news/security/drupal-patches-critical-rce-flaw-warns-exploits-may-surface-quickly": {
    "title": "Drupal patches critical RCE flaw, warns exploits may surface quickly",
@@ -3170,40 +3110,6 @@
    "status": "below",
    "hash": "87b9e1db"
   },
-  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64065": {
-   "title": "RBI to conduct Second Overnight Variable Rate Repo (VRR) auction under LAF on November 30, 2026",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64065",
-   "source": "rbi-press",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-11-30T10:25:00.000Z",
-   "updated": null,
-   "summary": "On a review of current and evolving liquidity conditions in the near term, it has been decided to conduct a second Variable Rate Repo (VRR) auction on Monday, November 30, 2026, as under: Sl. No. Notified Amount (₹ crore) Tenor (day) Window Timing Date of Reversal 1 75,000 1 10:45 AM to 11:15 AM Dec",
-   "first": "2026-11-30T05:13:25.347Z",
-   "score": -1,
-   "reasons": [
-    "-1 source rbi-press"
-   ],
-   "status": "below",
-   "hash": "c09e3bdd"
-  },
-  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64064": {
-   "title": "Result of the Overnight Variable Rate Repo (VRR) auction held on November 30, 2026",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64064",
-   "source": "rbi-press",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-11-30T10:20:00.000Z",
-   "updated": null,
-   "summary": "Tenor 1-day Notified Amount (in ₹ crore) 50,000 Total amount of bids received (in ₹ crore) 1,27,359 Amount allotted (in ₹ crore) 50,009 Cut off Rate (%) 5.68 Weighted Average Rate (%) 5.69 Partial Allotment Percentage of bids received at cut off rate (%) 64.72 Ajit Prasad Deputy General Manager (Com",
-   "first": "2026-11-30T05:13:25.347Z",
-   "score": -1,
-   "reasons": [
-    "-1 source rbi-press"
-   ],
-   "status": "below",
-   "hash": "b01d1966"
-  },
   "https://bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach": {
    "title": "RuneScape dev discloses breach, warns players to change passwords",
    "link": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
@@ -3244,266 +3150,6 @@
    ],
    "status": "below",
    "hash": "e86d21c3"
-  },
-  "https://about.fb.com/news/2026/11/king-shah-rukh-khan-at-house-of-instagram-storytelling-lessons-creative-risk-taking-and-a-new-song-release": {
-   "title": "‘KING’ Shah Rukh Khan at House of Instagram: Storytelling Lessons, Creative Risk-taking, and a New Song Release",
-   "link": "https://about.fb.com/news/2026/11/king-shah-rukh-khan-at-house-of-instagram-storytelling-lessons-creative-risk-taking-and-a-new-song-release/",
-   "source": "meta-newsroom",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-11-30T06:28:34.000Z",
-   "updated": null,
-   "summary": "Shah Rukh Khan headlined House of Instagram 2026 in Mumbai on Friday. Ahead of the release of his much-awaited film KING, he joined filmmaker Karan Johar on stage to talk about storytelling, reinvention, his enduring connection with audiences and three decades at the centre of pop culture. The post ",
-   "first": "2026-11-30T10:30:06.688Z",
-   "score": 1,
-   "reasons": [
-    "+1 niche (instagram)"
-   ],
-   "status": "below",
-   "hash": "4ddcca41"
-  },
-  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64070": {
-   "title": "Scheduled Banks’ Statement of Position in India as on November 15, 2026",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64070",
-   "source": "rbi-press",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-11-30T14:55:00.000Z",
-   "updated": null,
-   "summary": "(Amount in ₹ crore) SCHEDULED COMMERCIAL BANKS (Including RRBs, SFBs, PBs and LABs) ALL SCHEDULED BANKS 14-Nov-2025# 31-Oct-2026 15-Nov-2026 14-Nov-2025# 31-Oct-2026 15-Nov-2026 I LIABILITIES TO THE BKG.SYSTEM (A) a) Demand & Time deposits from banks 350935.17 425426.98 430427.65 357859.66 434019.14",
-   "first": "2026-11-30T10:30:06.688Z",
-   "score": 0,
-   "reasons": [
-    "-1 source rbi-press",
-    "+1 plans/price/availability \"India\""
-   ],
-   "status": "below",
-   "hash": "10a36ac9"
-  },
-  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64069": {
-   "title": "RBI publishes Payment System Report, June 2026",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64069",
-   "source": "rbi-press",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-11-30T11:55:00.000Z",
-   "updated": null,
-   "summary": "The Reserve Bank has today published the half-yearly Payment System Report, June 2026 . This report, in addition to analysing the trends in payment transactions carried out using various payment systems in India during the last five calendar years up to H1:2026 i.e. first half of Calendar year (CY) ",
-   "first": "2026-11-30T10:30:06.688Z",
-   "score": 0,
-   "reasons": [
-    "-1 source rbi-press",
-    "+1 plans/price/availability \"India\""
-   ],
-   "status": "below",
-   "hash": "be8edaf2"
-  },
-  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64068": {
-   "title": "Result of the Second Overnight Variable Rate Repo (VRR) auction held on November 30, 2026",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64068",
-   "source": "rbi-press",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-11-30T11:40:00.000Z",
-   "updated": null,
-   "summary": "Tenor 1-day Notified Amount (in ₹ crore) 75,000 Total amount of bids received (in ₹ crore) 87,284 Amount allotted (in ₹ crore) 75,001 Cut off Rate (%) 5.52 Weighted Average Rate (%) 5.65 Partial Allotment Percentage of bids received at cut off rate (%) 72.96 Ajit Prasad Deputy General Manager (Commu",
-   "first": "2026-11-30T10:30:06.688Z",
-   "score": -1,
-   "reasons": [
-    "-1 source rbi-press"
-   ],
-   "status": "below",
-   "hash": "fb414283"
-  },
-  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64067": {
-   "title": "Money Market Operations as on November 29, 2026",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64067",
-   "source": "rbi-press",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-11-30T10:55:00.000Z",
-   "updated": null,
-   "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 0.00 - - I. Call Money 0.00 - - II. Triparty Repo 0.00 - - III. Market Repo 0.00 - - IV. Repo in Corporate Bond 0.00 - - B. Term Segment I. Notice",
-   "first": "2026-11-30T10:30:06.688Z",
-   "score": -1,
-   "reasons": [
-    "-1 source rbi-press"
-   ],
-   "status": "below",
-   "hash": "6354777b"
-  },
-  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64066": {
-   "title": "Money Market Operations as on November 28, 2026",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64066",
-   "source": "rbi-press",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-11-30T10:50:00.000Z",
-   "updated": null,
-   "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 0.00 - - I. Call Money 0.00 - - II. Triparty Repo 0.00 - - III. Market Repo 0.00 - - IV. Repo in Corporate Bond 0.00 - - B. Term Segment I. Notice",
-   "first": "2026-11-30T10:30:06.688Z",
-   "score": -1,
-   "reasons": [
-    "-1 source rbi-press"
-   ],
-   "status": "below",
-   "hash": "84752e02"
-  },
-  "https://news.sap.com/2026/11/how-sap-helps-accelerate-india-growth": {
-   "title": "How SAP Is Helping Accelerate India’s Growth",
-   "link": "https://news.sap.com/2026/11/how-sap-helps-accelerate-india-growth/",
-   "source": "sap-news",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-30T05:15:00.000Z",
-   "updated": null,
-   "summary": "SAP is deeply embedded in India’s economic modernization, powering critical industries, enabling cloud transformation, and helping organizations adopt AI at scale.",
-   "first": "2026-11-30T10:30:06.688Z",
-   "score": 0,
-   "reasons": [
-    "-1 source sap-news",
-    "+1 plans/price/availability \"India\""
-   ],
-   "status": "below",
-   "hash": "9c0e3e23"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls": {
-   "title": "AWS CloudFormation and CDK expand AWS-managed proactive controls for data protection and business continuity",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-30T06:00:00.000Z",
-   "updated": null,
-   "summary": "AWS CloudFormation and AWS CDK now support 88 new AWS-managed proactive controls for data protection and business continuity. The controls help your developers and AI agents that deploy with CloudFormation and AWS CDK prevent common deployment mistakes, such as deleting data or disrupting a running ",
-   "first": "2026-11-30T10:30:06.688Z",
-   "score": 3,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+1 niche (agents)",
-    "+2 launch \"now support\"",
-    "+2 user steps \"you can\""
-   ],
-   "status": "below",
-   "hash": "d01f218c"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-proactive-capabilities": {
-   "title": "AWS Quick now catches what changes in your work and follows up the way you would (Preview)",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-proactive-capabilities/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-30T02:51:00.000Z",
-   "updated": null,
-   "summary": "Today, AWS announces that AWS Quick now proactively assists with the changes that affect your work, catching what matters and doing the follow-up the way you would without needing a prompt. Quick already answers your questions and collects your updates in Feed, and now it also keeps up with the chan",
-   "first": "2026-11-30T10:30:06.688Z",
-   "score": -2,
-   "reasons": [
-    "-2 source aws-whats-new"
-   ],
-   "status": "below",
-   "hash": "345411f2"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-kiro-integration-shared-license": {
-   "title": "New features for AWS Quick include Kiro integration and a shared license",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-kiro-integration-shared-license/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-30T00:58:00.000Z",
-   "updated": null,
-   "summary": "Today, AWS launches a deeper integration between AWS Quick and Kiro, making it easier for every user to do their best work with the right tool for each task. Kiro is the agentic engineering system for developers who care about quality. People who know what software their team needs can plan in the Q",
-   "first": "2026-11-30T10:30:06.688Z",
-   "score": 2,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"New features\"",
-    "+1 plans/price/availability \"plan\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "245c51dc"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ecr-public-premium-content": {
-   "title": "Find, buy, and pull premium container content on Amazon ECR Public",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ecr-public-premium-content",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-29T23:19:00.000Z",
-   "updated": null,
-   "summary": "Amazon Elastic Container Registry (Amazon ECR) Public now supports premium content, so customers can find, buy, and pull paid container images in the same registry they already use. Software publishers sell these images through AWS Marketplace and distribute them from the same registry they use for ",
-   "first": "2026-11-30T10:30:06.688Z",
-   "score": 1,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"now supports\"",
-    "+1 plans/price/availability \"paid\""
-   ],
-   "status": "below",
-   "hash": "c9956880"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-ai-optimizer-agent-guided": {
-   "title": "Amazon SageMaker AI announces SageMaker AI optimizer, an agent-guided experience to evaluate, improve, and monitor models",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-ai-optimizer-agent-guided/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-29T18:56:00.000Z",
-   "updated": null,
-   "summary": "Amazon SageMaker AI now offers SageMaker AI optimizer, an agent-guided experience that helps ML engineers and data scientists find or build a model that meets your quality, latency, and cost criteria. It also keeps that model meeting those criteria in production. Teams moving generative AI applicati",
-   "first": "2026-11-30T10:30:06.688Z",
-   "score": 0,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+1 niche (agent)",
-    "+2 launch \"launch\"",
-    "+2 user steps \"You can\"",
-    "-3 corporate/announcement \"evaluate\""
-   ],
-   "status": "below",
-   "hash": "a90c4aec"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-attributes-evaluation-scores-self-service-ai-agents": {
-   "title": "Amazon Connect Customer now attributes evaluation scores to specific self-service AI agents",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-attributes-evaluation-scores-self-service-ai-agents/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-29T18:00:00.000Z",
-   "updated": null,
-   "summary": "Amazon Connect Customer can now separately evaluate each AI agent that worked on a contact, providing managers with insight on which agents perform well and which need improvement. Managers can set up automated evaluations using out-of-the-box criteria — such as handoff rates and response completene",
-   "first": "2026-11-30T10:30:06.688Z",
-   "score": 1,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+1 niche (agents)",
-    "+2 launch \"available in\"",
-    "+2 user steps \"set up\"",
-    "+1 plans/price/availability \"Regions\"",
-    "-3 corporate/announcement \"evaluation\""
-   ],
-   "status": "below",
-   "hash": "3c85efea"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-acxd-terraform-provider": {
-   "title": "AWS publishes an open-source Terraform provider for agentic CX designer",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-acxd-terraform-provider/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-29T18:00:00.000Z",
-   "updated": null,
-   "summary": "AWS has published an open-source Terraform provider for agentic CX designer in Amazon Connect Customer. A Terraform provider connects Terraform to a service, allowing you to define and manage agentic CX designer resources as code. You can now version, review, and deploy these applications with the s",
-   "first": "2026-11-30T10:30:06.688Z",
-   "score": 2,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"You can now\"",
-    "+2 user steps \"You can\""
-   ],
-   "status": "below",
-   "hash": "3898ef8f"
   },
   "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-legal-preview": {
    "title": "AWS Quick for legal teams (Preview)",
@@ -3569,423 +3215,6 @@
    "attempts": 1,
    "slug": "aws-quick-docs-preview-regions-request-access",
    "resultAt": "2026-12-01T05:57:48.497Z"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-guardrails-stateful-guardrails-preview": {
-   "title": "Amazon Bedrock Guardrails announces stateful guardrails in gated preview",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-guardrails-stateful-guardrails-preview/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-29T17:00:00.000Z",
-   "updated": null,
-   "summary": "Amazon Bedrock Guardrails now offers stateful guardrails in gated preview for multi-turn chat assistants and AI agents. Stateful guardrails evaluate each request with the application’s system prompt and the relevant session history, not only the current message. Your application sends its system pro",
-   "first": "2026-11-30T10:30:06.688Z",
-   "score": -1,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+1 niche (agents)"
-   ],
-   "status": "below",
-   "hash": "8d121ba1"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-connections-preview": {
-   "title": "Simplified external tool integration for AgentCore harness is now available in preview",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-connections-preview/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-29T17:00:00.000Z",
-   "updated": null,
-   "summary": "Amazon Bedrock AgentCore now provides a simplified console experience for connecting AgentCore harness agents to external tools in preview. Previously, developers needed to manage complex gateway constructions directly in their workflows. With this new console experience, an administrator sets up a ",
-   "first": "2026-11-30T10:30:06.688Z",
-   "score": 2,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+1 niche (agents)",
-    "+2 launch \"now available\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "629a7497"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-payments-agentic-e-commerce": {
-   "title": "AgentCore payments introduces agentic commerce capabilities, with Stripe, Paypal and Amazon Pay",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-payments-agentic-e-commerce/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-29T17:00:00.000Z",
-   "updated": null,
-   "summary": "Today, AWS introduces AgentCore payments for agentic e-commerce purchases as part of Amazon Bedrock AgentCore. Shopping agents on merchants' websites and apps already help buyers find products, but when it's time to pay, they send buyers to a separate checkout page. Developers can now use AgentCore ",
-   "first": "2026-11-30T10:30:06.688Z",
-   "score": 2,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+1 niche (agents)",
-    "+2 launch \"introduces\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "e4327a00"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-ai-case-assistance": {
-   "title": "Amazon Connect Customer helps agents resolve cases faster with AI-powered case assistance",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-ai-case-assistance/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-29T17:00:00.000Z",
-   "updated": null,
-   "summary": "Amazon Connect Customer launches AI-powered case assistance that helps agents resolve cases faster, with less time spent piecing together case history or re-entering details. The agent workspace recommends the next best action based on what has happened on the case and what it needs to reach resolut",
-   "first": "2026-11-30T10:30:06.688Z",
-   "score": 1,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+1 niche (agents)",
-    "+2 launch \"launches\""
-   ],
-   "status": "below",
-   "hash": "c0859252"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/ec2-m9i-instances-preview": {
-   "title": "Announcing Amazon EC2 M9i instances (Preview)",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/ec2-m9i-instances-preview/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-29T16:00:00.000Z",
-   "updated": null,
-   "summary": "Starting today, new general purpose Amazon Elastic Compute Cloud (Amazon EC2) M9i instances, powered by Intel Next-Gen Xeon processors (codenamed Diamond Rapids), are available in preview. These instances deliver up to 47% higher compute performance, and higher networking and Amazon Elastic Block St",
-   "first": "2026-11-30T10:30:06.688Z",
-   "score": 0,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"Starting today\""
-   ],
-   "status": "below",
-   "hash": "12ebd28"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-runtime-x86-support": {
-   "title": "Amazon Bedrock AgentCore Runtime adds x86 support",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-runtime-x86-support/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-29T16:00:00.000Z",
-   "updated": null,
-   "summary": "Today, Amazon Bedrock AgentCore Runtime v2 supports agents built for x86 (x86_64). Until now, agents on Runtime had to run on ARM64, so teams whose agents depend on x86-native code (such as compiled libraries, vendor binaries, or tools with no ARM64 build) had to cross-compile and re-validate their ",
-   "first": "2026-11-30T10:30:06.688Z",
-   "score": -1,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+1 niche (agents)"
-   ],
-   "status": "below",
-   "hash": "67c6d1c9"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/ec2-c9a-instances-preview": {
-   "title": "Announcing new Amazon EC2 compute optimized C9a instances (Preview)",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/ec2-c9a-instances-preview/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-29T16:00:00.000Z",
-   "updated": null,
-   "summary": "Starting today, new compute optimized Amazon Elastic Compute Cloud (Amazon EC2) C9a instances, powered by sixth generation AMD EPYC processors, are available in preview. These instances deliver up to 20% higher compute performance, and higher networking and Amazon Elastic Block Store (Amazon EBS) ba",
-   "first": "2026-11-30T10:30:06.688Z",
-   "score": 0,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"Starting today\""
-   ],
-   "status": "below",
-   "hash": "7e33528a"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-simulate-synthetic-customers": {
-   "title": "Amazon Connect Customer now enables you to validate experiences with simulated end-customers",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-simulate-synthetic-customers/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-29T08:00:00.000Z",
-   "updated": null,
-   "summary": "Amazon Connect Customer now enables you to test and validate agentic voice and chat experiences with an AI agent that simulates an end customer. You can now define a persona that describes the end customer's communication style, language, and knowledge of your services and policies, as well as a sce",
-   "first": "2026-11-30T10:30:06.688Z",
-   "score": 3,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+1 niche (agent)",
-    "+2 launch \"You can now\"",
-    "+2 user steps \"You can\""
-   ],
-   "status": "below",
-   "hash": "105baeee"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-predictive-intent-signals": {
-   "title": "Amazon Connect Customer Profiles announces predictive insights with new intent signals",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-predictive-intent-signals/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-29T08:00:00.000Z",
-   "updated": null,
-   "summary": "Today, Amazon Connect Customer Profiles is announcing the general availability of AI-powered predictive insights capabilities that anticipate what customers need before they ask, designed to help human and AI agents to resolve issues faster, retain customers and grow revenue. Previously, agents ofte",
-   "first": "2026-11-30T10:30:06.688Z",
-   "score": 4,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+1 niche (agents)",
-    "+2 launch \"general availability\"",
-    "+2 user steps \"upgrade\"",
-    "+1 plans/price/availability \"price\""
-   ],
-   "status": "below",
-   "hash": "a027341f"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-expands-system-tables-20-services": {
-   "title": "AWS expands system tables to 20 AWS services and adds analytics visualizations",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-expands-system-tables-20-services/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-29T08:00:00.000Z",
-   "updated": null,
-   "summary": "AWS now publishes metadata from 20 AWS services as more than 100 system tables that you can query as open Apache Iceberg tables. The tables include data from storage, database, streaming, analytics, and machine learning services and stay up to date in Amazon S3 Tables in your account. Query them wit",
-   "first": "2026-11-30T10:30:06.688Z",
-   "score": 1,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+1 niche (agent)",
-    "+2 user steps \"you can\""
-   ],
-   "status": "below",
-   "hash": "7a149e30"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-unified-studio-system-tables": {
-   "title": "Amazon SageMaker Unified Studio introduces system tables for domain resources and user profiles",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-unified-studio-system-tables/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-29T08:00:00.000Z",
-   "updated": null,
-   "summary": "Amazon SageMaker Unified Studio now offers system tables with daily snapshots of the projects, user profiles, and resources in each of your SageMaker Unified Studio domains, stored as Apache Iceberg tables in Amazon S3 Tables in your AWS account. Administrators use this history to see which domain u",
-   "first": "2026-11-30T10:30:06.688Z",
-   "score": 4,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"introduces\"",
-    "+2 user steps \"you can\"",
-    "+1 plans/price/availability \"subscriptions\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "38ba5b80"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-customer-embed-guides-website": {
-   "title": "Amazon Connect Customer now supports embedding step-by-step guides on your website",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-customer-embed-guides-website/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-29T08:00:00.000Z",
-   "updated": null,
-   "summary": "Amazon Connect Customer now lets you embed step-by-step guides in pages on your website, giving your customers a full-page experience for workflows such as claims submissions and loan applications. Step-by-step guides walk contact center agents, back-office workers, and customers through workflows, ",
-   "first": "2026-11-30T10:30:06.688Z",
-   "score": 4,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+1 niche (agents)",
-    "+2 launch \"now supports\"",
-    "+2 user steps \"step-by-step\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "73953a9d"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-customer-ai-agent-workspace": {
-   "title": "Amazon Connect Customer now offers an AI-driven experience in the agent workspace",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-customer-ai-agent-workspace/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-29T08:00:00.000Z",
-   "updated": null,
-   "summary": "Amazon Connect Customer now provides an AI-driven experience in the agent workspace, where AI agents organize what your contact center agents see around each customer problem as the conversation unfolds. Contact center agents spend hours each day in the agent workspace, which includes the contact co",
-   "first": "2026-11-30T10:30:06.688Z",
-   "score": -1,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+1 niche (agent)"
-   ],
-   "status": "below",
-   "hash": "d3484834"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-realtime-data-integration": {
-   "title": "Amazon Connect Customer agent workspace now supports real-time data integration",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-realtime-data-integration/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-29T08:00:00.000Z",
-   "updated": null,
-   "summary": "Amazon Connect Customer agent workspace now offers real-time data integration, enabling agents to access and update customer information directly within the workspace without switching between applications. This new capability streamlines workflows and improves agent efficiency by providing immediat",
-   "first": "2026-11-30T10:30:06.688Z",
-   "score": 2,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+1 niche (agent)",
-    "+2 launch \"now supports\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "730819a4"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-chat-with-data-ga": {
-   "title": "Chatting with your data in Amazon Connect Customer is now generally available",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-chat-with-data-ga/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-29T08:00:00.000Z",
-   "updated": null,
-   "summary": "Amazon Connect Customer's ability to let managers chat with their data in plain language is now generally available. Managers can go beyond more than 150 metrics across self-service, agent, and queue performance. They can ask questions directly of the detailed data behind every interaction. Amazon C",
-   "first": "2026-11-30T10:30:06.688Z",
-   "score": 2,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+1 niche (agent)",
-    "+2 launch \"generally available\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "f7114464"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-for-industry-verticals-preview": {
-   "title": "AWS Quick now includes specialized plugins, agents, skills, and connectors for industry verticals (Preview)",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-for-industry-verticals-preview/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-29T08:00:00.000Z",
-   "updated": null,
-   "summary": "AWS Quick now offers a growing catalog of industry-specific plugins, agents, skills, and connectors in preview across life sciences, telecommunications, oil & gas, power & utilities, financial services, automotive, and legal. Connected industry plugins can bring specialized tools, data, and capabili",
-   "first": "2026-11-30T10:30:06.688Z",
-   "score": -1,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+1 niche (agents)"
-   ],
-   "status": "below",
-   "hash": "97c9e7d8"
-  },
-  "https://tallysolutions.com/business-guides/managing-christmas-discounts-offers-sales": {
-   "title": "How to Manage Christmas Discounts, Offers and Sales",
-   "link": "https://tallysolutions.com/business-guides/managing-christmas-discounts-offers-sales/",
-   "source": "tally-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-11-30T10:27:41.000Z",
-   "updated": null,
-   "summary": "Christmas can change the pace of retail business within a few days. Customers start looking for gifts, decorations, festive clothing, food hampers and Christmas sales offers. A retailer may see more enquiries than usual, while online orders and walk-in purchases increase around the same time. For a ",
-   "first": "2026-11-30T10:30:06.688Z",
-   "score": 0,
-   "reasons": [
-    "-2 source tally-blog",
-    "+2 user steps \"How to\""
-   ],
-   "status": "below",
-   "hash": "e3d7e2ac"
-  },
-  "https://tallysolutions.com/business-guides/how-to-manage-inventory-for-christmas-and-year-end-sales": {
-   "title": "How to Manage Inventory for Christmas and Year-End Sales",
-   "link": "https://tallysolutions.com/business-guides/how-to-manage-inventory-for-christmas-and-year-end-sales/",
-   "source": "tally-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-11-30T10:16:05.000Z",
-   "updated": null,
-   "summary": "Christmas and year-end sales can bring a busy few weeks for retailers, wholesalers and distributors. Customers shop for gifts, decorations, clothing, food items and special offers, while businesses prepare for a rise in orders. But Christmas stock planning requires more than placing larger purchase ",
-   "first": "2026-11-30T10:30:06.688Z",
-   "score": 0,
-   "reasons": [
-    "-2 source tally-blog",
-    "+2 user steps \"How to\""
-   ],
-   "status": "below",
-   "hash": "e48f6b5f"
-  },
-  "https://tallysolutions.com/business-guides/managing-credit-sales-during-festive-season-2": {
-   "title": "How to Manage Credit Sales During the Festive Season",
-   "link": "https://tallysolutions.com/business-guides/managing-credit-sales-during-festive-season-2/",
-   "source": "tally-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-11-30T09:02:34.000Z",
-   "updated": null,
-   "summary": "Festive seasons typically bring large orders and new customers for businesses. To make the most of such opportunities, wholesalers, retailers, and distributors can allow goods to be purchased on credit. The customer can pay later while buying on credit today. While this means more orders and stronge",
-   "first": "2026-11-30T10:30:06.688Z",
-   "score": 0,
-   "reasons": [
-    "-2 source tally-blog",
-    "+2 user steps \"How to\""
-   ],
-   "status": "below",
-   "hash": "c5d5e81a"
-  },
-  "https://tallysolutions.com/business-guides/how-to-prepare-books-of-accounts-for-new-year": {
-   "title": "How to Prepare Your Books of Accounts for the New Year",
-   "link": "https://tallysolutions.com/business-guides/how-to-prepare-books-of-accounts-for-new-year/",
-   "source": "tally-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-11-30T08:41:56.000Z",
-   "updated": null,
-   "summary": "Preparing your books of accounts for the new financial year helps your business begin the year with accurate financial records and organised accounts. Before moving into the new year, settle outstanding invoices, reconcile bank accounts, verify customer and supplier balances, and check physical inve",
-   "first": "2026-11-30T10:30:06.688Z",
-   "score": 0,
-   "reasons": [
-    "-2 source tally-blog",
-    "+2 user steps \"How to\""
-   ],
-   "status": "below",
-   "hash": "612a851e"
-  },
-  "https://tallysolutions.com/business-guides/how-to-review-business-financial-performance-at-year-end": {
-   "title": "How to Review Your Business Financial Performance at Year-End",
-   "link": "https://tallysolutions.com/business-guides/how-to-review-business-financial-performance-at-year-end/",
-   "source": "tally-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-11-30T06:26:41.000Z",
-   "updated": null,
-   "summary": "Reviewing your business is a key end-of-year process; here are some tips for doing so. Do you have good annual sales, but your bank account balance is not what you expected? For business owners who monitor top-line sales but lack a consolidated view of their overall profitability, financial position",
-   "first": "2026-11-30T10:30:06.688Z",
-   "score": 0,
-   "reasons": [
-    "-2 source tally-blog",
-    "+2 user steps \"How to\""
-   ],
-   "status": "below",
-   "hash": "a6f972b6"
-  },
-  "https://tallysolutions.com/accounting/year-end-accounting-checklist-for-small-businesses-india": {
-   "title": "Year-End Accounting Checklist for Small Businesses in India",
-   "link": "https://tallysolutions.com/accounting/year-end-accounting-checklist-for-small-businesses-india/",
-   "source": "tally-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-11-30T06:06:37.000Z",
-   "updated": null,
-   "summary": "A year-end accounting checklist for India businesses covers entries, bank balances, money owed, stock, tax records, and reports. These steps help you find and fix errors before you prepare your final accounts. They also help you keep clear records for tax filing, loans and future plans. This guide s",
-   "first": "2026-11-30T10:30:06.688Z",
-   "score": -1,
-   "reasons": [
-    "-2 source tally-blog",
-    "+1 plans/price/availability \"India\""
-   ],
-   "status": "below",
-   "hash": "50b5806d"
   },
   "https://apple.com/newsroom/2026/11/apple-unveils-all-new-red-collection-of-products": {
    "title": "Apple unveils all-new (RED) collection of products",
@@ -8207,12 +7436,14 @@
     "+1 user data or credentials exposed",
     "+1 autocomplete (8)"
    ],
-   "status": "writing",
+   "status": "published",
    "hash": "8e67d127",
    "kind": "new",
    "extra": true,
    "taskAt": "2026-12-03T05:13:24.276Z",
-   "attempts": 1
+   "attempts": 1,
+   "slug": "whatsapp-ios-update-required-iphone-malware-what-to-do",
+   "resultAt": "2026-12-03T05:24:51.691Z"
   },
   "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html": {
    "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
@@ -13269,6 +12500,651 @@
    ],
    "status": "below",
    "hash": "543a195f"
+  },
+  "https://bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync": {
+   "title": "Microsoft: November Windows updates break Autodesk cloud sync",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
+   "source": "bleepingcomputer",
+   "topic": "cloud",
+   "category": "incident",
+   "date": "2026-12-03T10:20:08.000Z",
+   "updated": null,
+   "summary": "Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch (KB5132043). [...]",
+   "first": "2026-12-03T12:43:57.766Z",
+   "score": 13,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+5 broken Microsoft update \"break\"",
+    "+3 major platform (windows)",
+    "+2 Microsoft-confirmed \"Microsoft says\"",
+    "+1 update named (KB5132061, KB5132043)",
+    "+1 user action \"security update\""
+   ],
+   "status": "queued",
+   "hash": "76c4c005"
+  },
+  "https://bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs": {
+   "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
+   "source": "bleepingcomputer",
+   "topic": "cloud",
+   "category": "incident",
+   "date": "2026-12-03T07:25:58.000Z",
+   "updated": null,
+   "summary": "Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers. [...]",
+   "first": "2026-12-03T12:43:57.766Z",
+   "score": 12,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+5 broken Microsoft update \"issues\"",
+    "+3 major platform (windows)",
+    "+2 Microsoft-confirmed \"Microsoft:\"",
+    "+1 autocomplete (10)"
+   ],
+   "status": "queued",
+   "hash": "6f1749e5"
+  },
+  "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html": {
+   "title": "Patches Take Weeks, Here's What to Do Until Then",
+   "link": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-03T12:03:32.000Z",
+   "updated": null,
+   "summary": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then. Today, that waiting time matters more and more, because attackers are increasingly breaking in through vulnerabilities. Verizon's 2026 Data Breach ",
+   "first": "2026-12-03T12:43:57.766Z",
+   "score": 6,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"Breach\"",
+    "+2 user action \"Patches\"",
+    "covered by /blog/yubikey-security-key-setup-microsoft-google-accounts"
+   ],
+   "status": "duplicate",
+   "hash": "e6aed533",
+   "post": "yubikey-security-key-setup-microsoft-google-accounts"
+  },
+  "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html": {
+   "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+   "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-03T09:33:45.000Z",
+   "updated": null,
+   "summary": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 update, and security researcher D",
+   "first": "2026-12-03T12:43:57.766Z",
+   "score": 5,
+   "reasons": [
+    "+1 source thn",
+    "+2 vulnerability \"Flaw\"",
+    "+2 user action \"fixed\""
+   ],
+   "status": "below",
+   "hash": "56ef8"
+  },
+  "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html": {
+   "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+   "link": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-03T08:56:46.000Z",
+   "updated": null,
+   "summary": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early November 2026 with an aim to harvest cloud and AI-service credentials. \"In attem",
+   "first": "2026-12-03T12:43:57.766Z",
+   "score": 5,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"Hacker\"",
+    "+1 user data or credentials exposed",
+    "contains claims: label them as claims"
+   ],
+   "status": "below",
+   "hash": "5af548a3"
+  },
+  "https://googlecloudpresscorner.com/2026-12-03-Tech-Mahindra-and-Google-Cloud-Expand-Strategic-Partnership-to-Scale-Agentic-AI-Across-Global-Enterprises": {
+   "title": "Tech Mahindra and Google Cloud Expand Strategic Partnership to Scale Agentic AI Across Global Enterprises",
+   "link": "https://www.googlecloudpresscorner.com/2026-12-03-Tech-Mahindra-and-Google-Cloud-Expand-Strategic-Partnership-to-Scale-Agentic-AI-Across-Global-Enterprises",
+   "source": "gcloud-press",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-03T06:30:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-03T12:43:57.766Z",
+   "score": -4,
+   "reasons": [
+    "-4 customer story"
+   ],
+   "status": "below",
+   "hash": "aafaf378"
+  },
+  "https://news.samsung.com/in/samsung-indias-noida-and-chennai-plants-earn-top-global-certification-for-water-conservation": {
+   "title": "Samsung India’s Noida and Chennai Plants Earn Top Global Certification for Water Conservation",
+   "link": "https://news.samsung.com/in/samsung-indias-noida-and-chennai-plants-earn-top-global-certification-for-water-conservation",
+   "source": "samsung-india",
+   "topic": "mobiles",
+   "category": "launch",
+   "date": "2026-12-03T13:48:13.000Z",
+   "updated": null,
+   "summary": "Samsung India today announced that its Noida and Chennai manufacturing plants have received the highest level of international certification for responsible and sustainable water management, recognising their efforts to conserve water, reduce freshwater consumption and contribute to better water man",
+   "first": "2026-12-03T12:43:57.766Z",
+   "score": 1,
+   "reasons": [
+    "+1 plans/price/availability \"India\""
+   ],
+   "status": "below",
+   "hash": "87472d09"
+  },
+  "https://news.samsung.com/in/international-day-of-persons-with-disabilities-from-al-tutor-to-swimming-sensors-young-indians-design-for-better-accessibility": {
+   "title": "International Day of Persons with Disabilities: From Al Tutor to Swimming Sensors, Young Indians Design for Better Accessibility",
+   "link": "https://news.samsung.com/in/international-day-of-persons-with-disabilities-from-al-tutor-to-swimming-sensors-young-indians-design-for-better-accessibility",
+   "source": "samsung-india",
+   "topic": "mobiles",
+   "category": "launch",
+   "date": "2026-12-03T12:00:19.000Z",
+   "updated": null,
+   "summary": "A student who cannot use a textbook on screen. A swimmer who cannot see the end of a pool lane. A child who becomes overwhelmed in a classroom. Participants in Samsung Solve for Tomorrow have taken challenges like these and asked how technology might help. Samsung Solve for Tomorrow is a global CSR ",
+   "first": "2026-12-03T12:43:57.766Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "791c1f8a"
+  },
+  "https://news.samsung.com/in/invitation-samsung-electronics-to-unveil-wide-range-of-new-products-for-2027-at-the-first-look": {
+   "title": "[Invitation] Samsung Electronics To Unveil Wide Range of New Products for 2027 at ‘The First Look’",
+   "link": "https://news.samsung.com/in/invitation-samsung-electronics-to-unveil-wide-range-of-new-products-for-2027-at-the-first-look",
+   "source": "samsung-india",
+   "topic": "mobiles",
+   "category": "launch",
+   "date": "2026-12-03T09:49:14.000Z",
+   "updated": null,
+   "summary": "Samsung Electronics will host “The First Look” ahead of CES® 2027, the world’s largest consumer electronics and IT trade show, to unveil a new vision for its Device eXperience (DX) Division and showcase a wide range of innovative new products. Now in its second year, “The First Look” is Samsung’s st",
+   "first": "2026-12-03T12:43:57.766Z",
+   "score": 1,
+   "reasons": [
+    "+1 also on samsung-global"
+   ],
+   "status": "below",
+   "hash": "e0f3a159"
+  },
+  "https://news.lenovo.com/pressroom/press-releases/reinforces-sustainability-leadership-cdp-double-a-rating-second-consecutive-year": {
+   "title": "Lenovo Reinforces Sustainability Leadership with CDP Double A Rating for Second Consecutive Year",
+   "link": "https://news.lenovo.com/pressroom/press-releases/reinforces-sustainability-leadership-cdp-double-a-rating-second-consecutive-year/",
+   "source": "lenovo-news",
+   "topic": "laptops-hardware",
+   "category": "launch",
+   "date": "2026-12-03T10:59:41.000Z",
+   "updated": null,
+   "summary": "Lenovo retains its place on CDP’s Double A List for climate change and water security and ranking among just 1.3% of companies to achieve a double A rating in 2026.",
+   "first": "2026-12-03T12:43:57.766Z",
+   "score": -3,
+   "reasons": [
+    "-3 corporate/announcement \"Sustainability\""
+   ],
+   "status": "below",
+   "hash": "13c0e671"
+  },
+  "https://salesforce.com/blog/the-trailblazer-community-reimagined-together-now-live-in-slack": {
+   "title": "The Trailblazer Community, reimagined together, now live in Slack",
+   "link": "https://www.salesforce.com/blog/the-trailblazer-community-reimagined-together-now-live-in-slack/",
+   "source": "salesforce-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-03T11:55:00.000Z",
+   "updated": null,
+   "summary": "Faster answers, meaningful connections, and smarter discovery; the Trailblazer Community in Slack is now open to every Trailblazer.",
+   "first": "2026-12-03T12:43:57.766Z",
+   "score": -5,
+   "reasons": [
+    "-1 source salesforce-blog",
+    "-4 customer story"
+   ],
+   "status": "below",
+   "hash": "c8650639"
+  },
+  "https://microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/02/ynamics-365-human-resources-innovations": {
+   "title": "What’s new in Dynamics 365 Human Resources",
+   "link": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/02/ynamics-365-human-resources-innovations/",
+   "source": "dynamics-365-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-02T20:27:02.000Z",
+   "updated": null,
+   "summary": "Explore the latest Dynamics 365 Human Resources innovations across Copilot, recruiting, onboarding, talent development, benefits, absence management, and workforce insights. The post What’s new in Dynamics 365 Human Resources appeared first on Microsoft Dynamics 365 Blog .",
+   "first": "2026-12-03T12:43:57.766Z",
+   "score": 1,
+   "reasons": [
+    "-1 source dynamics-365-blog",
+    "+2 niche (copilot)"
+   ],
+   "status": "below",
+   "hash": "6de6c555"
+  },
+  "https://news.sap.com/2026/12/cop31-after-antalya-economy-leads": {
+   "title": "COP31: After Antalya, the Economy Leads",
+   "link": "https://news.sap.com/2026/12/cop31-after-antalya-economy-leads/",
+   "source": "sap-news",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-03T12:15:00.000Z",
+   "updated": null,
+   "summary": "Clean energy is advancing for resilience, competitiveness, and security—with or without a political deal.",
+   "first": "2026-12-03T12:43:57.766Z",
+   "score": -4,
+   "reasons": [
+    "-1 source sap-news",
+    "-3 corporate/announcement \"Economy\""
+   ],
+   "status": "below",
+   "hash": "5b898927"
+  },
+  "https://news.sap.com/2026/12/sap-holiday-shopping-season-2026": {
+   "title": "AI May Find the Perfect Gift, But Trusted Brands Still Win the Holidays",
+   "link": "https://news.sap.com/2026/12/sap-holiday-shopping-season-2026/",
+   "source": "sap-news",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-03T11:15:00.000Z",
+   "updated": null,
+   "summary": "One in three consumers delegate purchase decisions to AI, but 51% of shoppers continue to buy from the same brands year after year.",
+   "first": "2026-12-03T12:43:57.766Z",
+   "score": -1,
+   "reasons": [
+    "-1 source sap-news"
+   ],
+   "status": "below",
+   "hash": "94c87fb9"
+  },
+  "https://odoo.com/blog/odoo-news-5/cgi-and-odoo-join-forces-to-support-the-digital-transformation-of-small-and-medium-sized-businesses-in-germany-2577": {
+   "title": "CGI and Odoo Join Forces to Support the Digital Transformation of Small and Medium-Sized Businesses in Germany",
+   "link": "https://www.odoo.com/blog/odoo-news-5/cgi-and-odoo-join-forces-to-support-the-digital-transformation-of-small-and-medium-sized-businesses-in-germany-2577",
+   "source": "odoo-news",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-03T11:09:51.000Z",
+   "updated": "2026-12-03T11:09:51.000Z",
+   "summary": "Start writing here......",
+   "first": "2026-12-03T12:43:57.766Z",
+   "score": -1,
+   "reasons": [
+    "-1 source odoo-news"
+   ],
+   "status": "below",
+   "hash": "bdb0c1a8"
+  },
+  "https://blog.cloudflare.com/project-quantum-leap": {
+   "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
+   "link": "https://blog.cloudflare.com/project-quantum-leap/",
+   "source": "cloudflare-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-03T12:13:29.000Z",
+   "updated": null,
+   "summary": "Cloudflare spent almost a decade helping push the industry to post-quantum cryptography. Now that AI-accelerated research has made the move to post-quantum even more urgent we’ve moved our deadline to be fully post-quantum from 2029 to 2027.",
+   "first": "2026-12-03T12:43:57.766Z",
+   "score": 0,
+   "reasons": [
+    "-1 source cloudflare-blog",
+    "+1 also on techmeme"
+   ],
+   "status": "below",
+   "hash": "5180e4b2"
+  },
+  "https://veeam.com/blog/kubernetes-restore-testing-ato.html": {
+   "title": "Your ATO assumes Kubernetes recovery works. Can your mission owners prove it?",
+   "link": "https://www.veeam.com/blog/kubernetes-restore-testing-ato.html",
+   "source": "veeam-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-03T07:43:08.000Z",
+   "updated": null,
+   "summary": "Every Authority to Operate (ATO) decision runs through the same chain of accountability. The Authorizing Official (AO) accepts the risk and signs the ATO. The Mission Application Owner is responsible for the application’s operation and answers to the AO when something breaks. The Assessor independen",
+   "first": "2026-12-03T12:43:57.766Z",
+   "score": -4,
+   "reasons": [
+    "-1 source veeam-blog",
+    "-3 corporate/announcement \"mission\""
+   ],
+   "status": "below",
+   "hash": "ccd13828"
+  },
+  "https://veeam.com/blog/openshift-vm-protection-v13-2.html": {
+   "title": "Veeam Data Platform v13.2 Advances Protection for Red Hat OpenShift Virtualization",
+   "link": "https://www.veeam.com/blog/openshift-vm-protection-v13-2.html",
+   "source": "veeam-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-03T07:38:57.000Z",
+   "updated": null,
+   "summary": "Operationalize OpenShift VM protection with application-aware processing, role-based access, label-driven policies, centralized monitoring, a web UI, and simpler deployments. The post Veeam Data Platform v13.2 Advances Protection for Red Hat OpenShift Virtualization appeared first on Veeam Software ",
+   "first": "2026-12-03T12:43:57.766Z",
+   "score": -1,
+   "reasons": [
+    "-1 source veeam-blog"
+   ],
+   "status": "below",
+   "hash": "ac7dfccd"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64111": {
+   "title": "Transparency in Cross-border and FX Transactions: Disclosure by ADs",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64111",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-03T12:15:00.000Z",
+   "updated": null,
+   "summary": "The Reserve Bank of India authorises Authorised Dealer Category-I banks (AD I banks) under the Foreign Exchange Management Act, 1999 (FEMA), to facilitate cross-border and foreign exchange transactions including those related to exports, imports, foreign direct investments (FDI), overseas investment",
+   "first": "2026-12-03T12:43:57.766Z",
+   "score": 1,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 niche (exchange)",
+    "+1 plans/price/availability \"India\""
+   ],
+   "status": "below",
+   "hash": "1fc9e2e1"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64110": {
+   "title": "Underwriting Auction for sale of Government Securities for ₹36,000 crore on December 04, 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64110",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-03T11:35:00.000Z",
+   "updated": null,
+   "summary": "Government of India has announced the sale (re-issue) of Government Securities, as detailed below, through auction to be held on December 04, 2026 (Friday). As per the extant scheme of underwriting commitment notified on November 14, 2007, the amounts of Minimum Underwriting Commitment (MUC) and the",
+   "first": "2026-12-03T12:43:57.766Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"₹3\""
+   ],
+   "status": "below",
+   "hash": "919467e1"
+  },
+  "https://mc.merill.net/message/MC1577303": {
+   "title": "MC1577303: Microsoft Dataverse - Plug-in trace log column access update",
+   "link": "https://mc.merill.net/message/MC1577303",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-03T00:41:08.000Z",
+   "updated": null,
+   "summary": "Starting January 5, 2027, we're restricting access to three columns in the Plug-in Trace Log table: Message Block, Configuration and Secure Configuration. Only users with one of the following will be able to read them:The System Administrator or System Customizer security roleA security role that in",
+   "first": "2026-12-03T12:43:57.766Z",
+   "score": 1,
+   "reasons": [
+    "-2 source mc-merill",
+    "+2 launch \"rolls out\"",
+    "+1 plans/price/availability \"region\""
+   ],
+   "status": "below",
+   "hash": "8b3a26b6"
+  },
+  "https://mc.merill.net/message/MC1577287": {
+   "title": "MC1577287: Users in 100,000 person events can raise their hand",
+   "link": "https://mc.merill.net/message/MC1577287",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-03T00:09:27.000Z",
+   "updated": null,
+   "summary": "Users in events with up to 100,000 attendees can now raise their hand to ask questions live, with organizers enabling mic and camera access. Rollout begins early December 2026, completing by late December. Update internal documentation; no compliance issues identified.",
+   "first": "2026-12-03T12:43:57.766Z",
+   "score": -4,
+   "reasons": [
+    "-2 source mc-merill",
+    "+1 plans/price/availability \"Rollout\"",
+    "-3 corporate/announcement \"events\""
+   ],
+   "status": "below",
+   "hash": "aeddf357"
+  },
+  "https://mc.merill.net/message/MC1577171": {
+   "title": "MC1577171: SharePoint: Agent Access Heatmap for SharePoint and OneDrive sites",
+   "link": "https://mc.merill.net/message/MC1577171",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-02T21:16:14.000Z",
+   "updated": null,
+   "summary": "The Agent Access Heatmap for SharePoint and OneDrive provides a visual tool for admins to detect agent activity patterns and unusual behavior. Rolling out from mid-November to late December 2026, it requires Microsoft 365 E7 or A365 licenses and allows governance actions via the SharePoint Admin Cen",
+   "first": "2026-12-03T12:43:57.766Z",
+   "score": 4,
+   "reasons": [
+    "-2 source mc-merill",
+    "+4 niche (microsoft 365, sharepoint, agent)",
+    "+2 launch \"Rolling out\""
+   ],
+   "status": "below",
+   "hash": "e4a9711e"
+  },
+  "https://mc.merill.net/message/MC1577162": {
+   "title": "MC1577162: Microsoft SharePoint: Organization-wide page templates",
+   "link": "https://mc.merill.net/message/MC1577162",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-02T21:08:13.000Z",
+   "updated": null,
+   "summary": "SharePoint introduces organization-wide page templates managed centrally in the brand center site, enabling consistent, reusable page creation across tenant sites. Available worldwide from January to February 2027, templates appear in the Template Gallery for authors to customize. Setup requires bra",
+   "first": "2026-12-03T12:43:57.766Z",
+   "score": 3,
+   "reasons": [
+    "-2 source mc-merill",
+    "+1 niche (sharepoint)",
+    "+2 launch \"introduces\"",
+    "+2 user steps \"Setup\""
+   ],
+   "status": "below",
+   "hash": "8ba63f70"
+  },
+  "https://mc.merill.net/message/MC1577158": {
+   "title": "MC1577158: Microsoft Teams mobile: Take notes with Facilitator for in-person conversations, now with speaker attribution",
+   "link": "https://mc.merill.net/message/MC1577158",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-02T21:07:08.000Z",
+   "updated": null,
+   "summary": "Microsoft Teams mobile now includes Facilitator for in-person note-taking with speaker attribution, capturing discussions into notes, summaries, and follow-ups. Rolling out worldwide in mid-December 2026, it requires no admin action and is available to Microsoft 365 Copilot users, enhancing meeting ",
+   "first": "2026-12-03T12:43:57.766Z",
+   "score": 5,
+   "reasons": [
+    "-2 source mc-merill",
+    "+4 niche (copilot, microsoft 365, microsoft teams)",
+    "+2 launch \"Rolling out\"",
+    "+1 plans/price/availability \"available to\""
+   ],
+   "status": "below",
+   "hash": "6e0a9019"
+  },
+  "https://mc.merill.net/message/MC1577145": {
+   "title": "MC1577145: Access denied reporting for SharePoint security policies",
+   "link": "https://mc.merill.net/message/MC1577145",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-02T20:45:50.000Z",
+   "updated": null,
+   "summary": "SharePoint Advanced Management expands access denied reporting beyond Restricted Access Control, enabling admins to identify denied actions, affected sites, users, and policies via the SharePoint admin center or PowerShell. Reports cover multiple policies, update daily, span 28 days, and roll out fr",
+   "first": "2026-12-03T12:43:57.766Z",
+   "score": 1,
+   "reasons": [
+    "-2 source mc-merill",
+    "+1 niche (sharepoint)",
+    "+2 launch \"roll out\""
+   ],
+   "status": "below",
+   "hash": "6cae7769"
+  },
+  "https://mc.merill.net/message/MC1385583": {
+   "title": "MC1385583: Microsoft Purview | Data Lifecycle Management - Power Automate integration with records management",
+   "link": "https://mc.merill.net/message/MC1385583",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-02T19:17:45.000Z",
+   "updated": null,
+   "summary": "Microsoft Purview Records Management will integrate with Power Automate to enable custom workflows when retention-labeled items expire. Rolling out from late February to mid-May 2027, admins can trigger actions like relabeling or deletion via Power Automate flows, which must be explicitly configured",
+   "first": "2026-12-03T12:43:57.766Z",
+   "score": 2,
+   "reasons": [
+    "-2 source mc-merill",
+    "+2 launch \"Rolling out\"",
+    "+2 user steps \"enable\""
+   ],
+   "status": "below",
+   "hash": "b23ca36b"
+  },
+  "https://mc.merill.net/message/MC1577060": {
+   "title": "MC1577060: Windows Autopatch: Client Broker retirement and optional removal",
+   "link": "https://mc.merill.net/message/MC1577060",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-02T19:01:31.000Z",
+   "updated": null,
+   "summary": "What and why:Windows Autopatch no longer requires Client Broker, which is now retiring. No action is required to keep Windows Autopatch working. An optional removal experience is now temporarily available to remove Client Broker from Microsoft Intune. A future app auto-update mechanism will remove C",
+   "first": "2026-12-03T12:43:57.766Z",
+   "score": 4,
+   "reasons": [
+    "-2 source mc-merill",
+    "+2 niche (intune, windows)",
+    "+2 launch \"rolling out\"",
+    "+1 plans/price/availability \"available to\"",
+    "+1 retirement/migration"
+   ],
+   "status": "below",
+   "hash": "5487ed26"
+  },
+  "https://mc.merill.net/message/MC1462460": {
+   "title": "MC1462460: Microsoft Entra: Domain update for My Account and identity self-service experiences",
+   "link": "https://mc.merill.net/message/MC1462460",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-02T17:08:21.000Z",
+   "updated": null,
+   "summary": "Microsoft Entra is updating its self-service identity domains from myaccount.microsoft.com to myaccount.cloud.microsoft, consolidating related sites for a unified experience. Rollout is paused; admins should ensure *.cloud.microsoft domains are allowed in network policies. Users will be auto-redirec",
+   "first": "2026-12-03T12:43:57.766Z",
+   "score": 0,
+   "reasons": [
+    "-2 source mc-merill",
+    "+1 niche (entra)",
+    "+1 plans/price/availability \"Rollout\""
+   ],
+   "status": "below",
+   "hash": "b40d19e6"
+  },
+  "https://mc.merill.net/message/MC1484009": {
+   "title": "MC1484009: Microsoft Defender for Office 365: New email submissions data in Advanced Hunting",
+   "link": "https://mc.merill.net/message/MC1484009",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-02T17:02:57.000Z",
+   "updated": null,
+   "summary": "Microsoft Defender for Office 365 is adding two new Advanced Hunting tables—SubmissionEvents and SubmissionResults—to enhance visibility into email submissions. Rollout begins December 2026, completing by February 2027. No immediate action is needed; these tables help security teams build tailored d",
+   "first": "2026-12-03T12:43:57.766Z",
+   "score": 1,
+   "reasons": [
+    "-2 source mc-merill",
+    "+3 niche (office 365, defender)",
+    "+1 plans/price/availability \"Rollout\"",
+    "-1 in /news 2026-10-29-entra-memberof-retirement-emudhra-ca-block"
+   ],
+   "status": "below",
+   "hash": "972e0ea1",
+   "news": "2026-10-29-entra-memberof-retirement-emudhra-ca-block"
+  },
+  "https://tallysolutions.com/ai-for-business/ai-powered-duplicate-invoice-detection-in-tallyprime": {
+   "title": "How TallyPrime’s AI Catches a Duplicate Invoice Before It Costs You Twice",
+   "link": "https://tallysolutions.com/ai-for-business/ai-powered-duplicate-invoice-detection-in-tallyprime/",
+   "source": "tally-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-03T06:08:51.000Z",
+   "updated": null,
+   "summary": "For small and medium businesses, duplicate invoices are a common and costly mistake. A supplier e-mails a bill, a salesperson forwards it on WhatsApp, and a printed copy arrives with the goods. Each copy looks legitimate. If two of them are entered, the business may pay the same supplier twice, over",
+   "first": "2026-12-03T12:43:57.766Z",
+   "score": 3,
+   "reasons": [
+    "-2 source tally-blog",
+    "+3 niche (whatsapp)",
+    "+2 launch \"arrives\""
+   ],
+   "status": "below",
+   "hash": "4a88b326"
+  },
+  "https://tallysolutions.com/business-guides/how-to-prepare-a-daily-sales-report-and-track-business-performance": {
+   "title": "How to Prepare a Daily Sales Report and Track Business Performance",
+   "link": "https://tallysolutions.com/business-guides/how-to-prepare-a-daily-sales-report-and-track-business-performance/",
+   "source": "tally-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-03T05:59:53.000Z",
+   "updated": null,
+   "summary": "A daily sales report is a short record of what your business sold in a day, and it is one of the quickest ways to spot a slow patch before it grows. Tracking seems to pay off. According to PYMNTS Intelligence, 51% of small and medium businesses that used formal tracking tools such as analytics … Con",
+   "first": "2026-12-03T12:43:57.766Z",
+   "score": 0,
+   "reasons": [
+    "-2 source tally-blog",
+    "+2 user steps \"How to\""
+   ],
+   "status": "below",
+   "hash": "d5ac4232"
+  },
+  "https://tallysolutions.com/inventory/how-to-manage-expired-stock-and-reduce-inventory-losses": {
+   "title": "How to Manage Expired Stock and Reduce Inventory Losses",
+   "link": "https://tallysolutions.com/inventory/how-to-manage-expired-stock-and-reduce-inventory-losses/",
+   "source": "tally-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-03T05:52:19.000Z",
+   "updated": null,
+   "summary": "Expired stock is inventory that has passed its use-by date and can no longer be sold, so its full cost turns into a loss. The scale is large. According to the UN Environment Programme, the world wasted about 1.05 billion tonnes of food in 2022, nearly one-fifth of what was available to consumers, wi",
+   "first": "2026-12-03T12:43:57.766Z",
+   "score": 1,
+   "reasons": [
+    "-2 source tally-blog",
+    "+2 user steps \"How to\"",
+    "+1 plans/price/availability \"available to\""
+   ],
+   "status": "below",
+   "hash": "6b723b8e"
+  },
+  "https://anthropic.com/research/finding-logic-bugs": {
+   "title": "Anthropic details methods for using LLMs to identify logic bugs, saying agentic code reviews work best and LLMs can find bugs without human guidance or tools",
+   "link": "https://www.anthropic.com/research/finding-logic-bugs",
+   "source": "techmeme",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-03T09:35:58.000Z",
+   "summary": "Logic bugs occur when software behaves in conflict with the implicit rules that govern how it should work (i.e., its invariants).",
+   "first": "2026-12-03T12:43:57.766Z",
+   "score": 11,
+   "reasons": [
+    "+1 trending: Techmeme top headline, no reputable outlet named"
+   ],
+   "trending": {
+    "key": "security:anthropic",
+    "titles": [
+     "Anthropic details methods for using LLMs to identify logic bugs, saying agentic code reviews work best and LLMs can find bugs without human guidance or tools"
+    ],
+    "links": [
+     "https://www.anthropic.com/research/finding-logic-bugs"
+    ],
+    "outlets": [],
+    "techmeme": true
+   },
+   "trendDay": "2026-12-03",
+   "hash": "92bdd51",
+   "status": "parked",
+   "parkedAt": "2026-12-03T12:43:57.766Z"
   }
  },
  "devices": {
@@ -13310,33 +13186,11 @@
    "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerab",
    "Google fixes Authenticator bug that locked iPhone users out of their accounts"
   ],
-  "2026-12-03": []
+  "2026-12-03": [
+   "Anthropic details methods for using LLMs to identify logic bugs, saying agentic "
+  ]
  },
  "trends": {
-  "milestone:google|3024dcd3": {
-   "first": "2026-11-29T05:55:15.000Z",
-   "decision": "queued",
-   "key": "milestone:google",
-   "title": "Google DeepMind SVP Koray Kavukcuoglu credits RSI advancements for the recent capability leap of the AI lab, which released four Gemini models in recent months",
-   "titles": [
-    "Google DeepMind SVP Koray Kavukcuoglu credits RSI advancements for the recent capability leap of the AI lab, which released four Gemini models in recent months"
-   ],
-   "links": [
-    "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?token=e0aff548-6e0d-425b-9fb2-e66b3e125716"
-   ],
-   "link": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?token=e0aff548-6e0d-425b-9fb2-e66b3e125716",
-   "outlets": [
-    "Financial Times"
-   ],
-   "techmeme": true,
-   "category": "launch",
-   "topic": "ai-automation",
-   "parkOnly": false,
-   "last": "2026-11-29T05:55:15.000Z",
-   "date": "2026-11-29T05:55:15.000Z",
-   "score": 11,
-   "ref": "https://ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?token=e0aff548-6e0d-425b-9fb2-e66b3e125716"
-  },
   "milestone:amazon|1709d3f9": {
    "first": "2026-11-30T10:45:01.000Z",
    "decision": "queued",
@@ -13611,6 +13465,28 @@
    "date": "2026-12-01T16:50:00.000Z",
    "score": 11,
    "post": "whatsapp-customer-data-privacy-dpdp-third-party-api"
+  },
+  "security:anthropic|92bdd51": {
+   "first": "2026-12-03T09:35:58.000Z",
+   "decision": "parked",
+   "key": "security:anthropic",
+   "title": "Anthropic details methods for using LLMs to identify logic bugs, saying agentic code reviews work best and LLMs can find bugs without human guidance or tools",
+   "titles": [
+    "Anthropic details methods for using LLMs to identify logic bugs, saying agentic code reviews work best and LLMs can find bugs without human guidance or tools"
+   ],
+   "links": [
+    "https://www.anthropic.com/research/finding-logic-bugs"
+   ],
+   "link": "https://www.anthropic.com/research/finding-logic-bugs",
+   "outlets": [],
+   "techmeme": true,
+   "category": "incident",
+   "topic": "security-identity",
+   "parkOnly": false,
+   "last": "2026-12-03T09:35:58.000Z",
+   "date": "2026-12-03T09:35:58.000Z",
+   "score": 11,
+   "ref": "https://anthropic.com/research/finding-logic-bugs"
   }
  },
  "missedCheck": {
