@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-03T22:44:08.212Z",
+ "lastScan": "2026-12-03T23:43:58.226Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -511,152 +511,6 @@
    "slug": "drupal-sa-core-2026-017-rce-update-check",
    "resultAt": "2026-11-20T04:52:34.163Z"
   },
-  "https://gemini.google/us/release-notes#2026-11-19-get-tasks-done-across-your-mac-apps-and-the-web-with-compute": {
-   "title": "Get tasks done across your Mac apps and the web with Computer use",
-   "link": "https://gemini.google/us/release-notes/#2026-11-19-get-tasks-done-across-your-mac-apps-and-the-web-with-compute",
-   "source": "gemini-release-notes",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-11-19T12:00:00.000Z",
-   "updated": null,
-   "summary": "What: With Computer use in the Gemini app for Mac, Gemini can handle multi-step clicking, typing, and form-filling across the desktop apps and websites. It works in its own separate window—so you can watch the live preview, stop anytime in one click, or keep using your screen and cursor uninterrupte",
-   "first": "2026-11-19T23:16:35.731Z",
-   "score": 6,
-   "reasons": [
-    "+1 source gemini-release-notes",
-    "+3 niche (gemini, mac)",
-    "+2 user steps \"you can\""
-   ],
-   "status": "below",
-   "hash": "19146ed7"
-  },
-  "https://bleepingcomputer.com/news/security/hackers-steal-data-of-16-million-sbc-medical-group-customers": {
-   "title": "Hackers steal data of 1.6 million SBC Medical Group customers",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-steal-data-of-16-million-sbc-medical-group-customers/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-11-19T22:25:42.000Z",
-   "updated": null,
-   "summary": "SBC Medical Group has warned in a filing with the U.S. Securities and Exchange Commission (SEC) that two cybersecurity incidents exposed sensitive customer and employee information, including personal data belonging to 1.6 million people. [...]",
-   "first": "2026-11-19T23:16:35.731Z",
-   "score": 9,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+3 incident \"Hackers\"",
-    "+2 large scale \"1.6 million\"",
-    "+1 user data or credentials exposed",
-    "+1 category (Security, Healthcare)",
-    "+1 autocomplete (4)"
-   ],
-   "status": "below",
-   "hash": "3816d381"
-  },
-  "https://bleepingcomputer.com/news/security/asus-warns-of-critical-hard-coded-key-flaw-in-control-center-express": {
-   "title": "ASUS warns of critical hard-coded key flaw in Control Center Express",
-   "link": "https://www.bleepingcomputer.com/news/security/asus-warns-of-critical-hard-coded-key-flaw-in-control-center-express/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-11-19T21:15:59.000Z",
-   "updated": null,
-   "summary": "ASUS released Control Center Express v1.7.29 to fix three critical vulnerabilities that could let remote attackers gain administrative control of the management console and the devices it manages. [...]",
-   "first": "2026-11-19T23:16:35.731Z",
-   "score": 6,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+2 vulnerability \"flaw\"",
-    "+2 user action \"fix\"",
-    "+1 category (Security)"
-   ],
-   "status": "below",
-   "hash": "eabe8d61"
-  },
-  "https://bleepingcomputer.com/news/security/transport-for-london-breach-exposes-265-000-oyster-card-users-data": {
-   "title": "Transport for London breach exposes 265,000 Oyster card users' data",
-   "link": "https://www.bleepingcomputer.com/news/security/transport-for-london-breach-exposes-265-000-oyster-card-users-data/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-11-19T18:20:01.000Z",
-   "updated": null,
-   "summary": "Transport for London (TfL) has announced that around 265,000 Oyster photocard customers may have had their account details exposed in a data breach. [...]",
-   "first": "2026-11-19T23:16:35.731Z",
-   "score": 6,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+3 incident \"breach\"",
-    "+1 user data or credentials exposed",
-    "+1 category (Security)"
-   ],
-   "status": "below",
-   "hash": "65409fdb"
-  },
-  "https://thehackernews.com/2026/11/phpaftershell-explained-how-hackers.html": {
-   "title": "phpAfterShell Explained: How Hackers Could Turn a PHP Session Flaw Into Code Execution",
-   "link": "https://thehackernews.com/2026/11/phpaftershell-explained-how-hackers.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-11-19T16:59:56.000Z",
-   "updated": null,
-   "summary": "PHP's default file-based session storage can be made to return objects an attacker chose, by cutting off a session write at the right moment. When combined with a second weakness, such as a suitable gadget chain in the app, those objects can allow the attacker to run code on the server. Today's PHP ",
-   "first": "2026-11-19T23:16:35.731Z",
-   "score": 3,
-   "reasons": [
-    "+1 source thn",
-    "+3 incident \"Hackers\"",
-    "+2 user action \"fix\"",
-    "-5 not an incident report \"Explained\"",
-    "+2 corroborated by bleepingcomputer (php)",
-    "covered by /blog/php-security-release-november-2026-update"
-   ],
-   "status": "duplicate",
-   "hash": "c2bb8816",
-   "post": "php-security-release-november-2026-update"
-  },
-  "https://workspaceupdates.googleblog.com/2026/11/email-meeting-guests-from-google-Calendar-with-the-full-capabilities-of-Gmail.html": {
-   "title": "Email meeting guests from Google Calendar with the full capabilities of Gmail",
-   "link": "http://workspaceupdates.googleblog.com/2026/11/email-meeting-guests-from-google-Calendar-with-the-full-capabilities-of-Gmail.html",
-   "source": "workspace-updates",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-11-19T18:00:50.651Z",
-   "updated": "2026-11-19T18:00:50.652Z",
-   "summary": "To make it easier to send well-formatted meeting updates, share agendas, and verify Google Drive file access before sending, we’re updating the Email guests flow in Google Calendar on the web to open a native Gmail compose window directly from Calendar. This provides the feature set of Gmail, includ",
-   "first": "2026-11-19T23:16:35.731Z",
-   "score": 8,
-   "reasons": [
-    "+1 source workspace-updates",
-    "+3 niche (gmail, google drive)",
-    "+2 launch \"launch\"",
-    "+2 user steps \"you can\""
-   ],
-   "status": "parked",
-   "hash": "3404c9b3",
-   "parkedAt": "2026-11-20T13:16:59.271Z"
-  },
-  "https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api": {
-   "title": "Genie 4 is now available on the Gemini API.",
-   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/",
-   "source": "google-keyword",
-   "topic": "how-to-tips",
-   "category": "launch",
-   "date": "2026-11-19T17:00:00.000Z",
-   "updated": null,
-   "summary": "Build interactive 720p worlds with Genie 4 on the Google Gemini API. Generate coherent environments with native audio and real-time controls. Get started.",
-   "first": "2026-11-19T23:16:35.731Z",
-   "score": 6,
-   "reasons": [
-    "+2 niche (gemini)",
-    "+2 launch \"now available\"",
-    "+2 user steps \"Get started\"",
-    "+1 launch in the headline",
-    "-1 narrow audience \"API\""
-   ],
-   "status": "below",
-   "hash": "55f57dff"
-  },
   "https://ai.google.dev/gemini-api/docs/changelog#2026-11-19-tool-retrieval-preview": {
    "title": "Tool retrieval (Preview)",
    "link": "https://ai.google.dev/gemini-api/docs/changelog#2026-11-19-tool-retrieval-preview",
@@ -681,28 +535,6 @@
    "attempts": 1,
    "slug": "gemini-api-tool-retrieval-set-up",
    "resultAt": "2026-11-21T03:53:33.923Z"
-  },
-  "https://mc.merill.net/message/MC1448373": {
-   "title": "MC1448373: Teams device management transition from Teams admin center to Teams Rooms Pro management portal",
-   "link": "https://mc.merill.net/message/MC1448373",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-11-19T17:23:03.000Z",
-   "updated": null,
-   "summary": "Teams device management in the Teams Admin Center (TAC) will be deprecated by November 2026, transitioning to the Teams Rooms Pro Management Portal (PMP). Admins must complete migration steps, update device software, and ensure devices meet prerequisites to avoid management disruptions. The rollout ",
-   "first": "2026-11-19T23:16:35.731Z",
-   "score": 11,
-   "reasons": [
-    "-2 source mc-merill",
-    "+2 niche (teams admin)",
-    "+2 user steps \"migration\"",
-    "+1 plans/price/availability \"rollout\"",
-    "+1 retirement/migration",
-    "+7 M365 retirement due in 11 days"
-   ],
-   "status": "expired",
-   "hash": "f03e13b0"
   },
   "https://bleepingcomputer.com/news/security/vmware-patches-vcenter-zero-day-exploited-in-attacks-since-september": {
    "title": "VMware patches vCenter zero-day exploited in attacks since September",
@@ -3156,136 +2988,6 @@
    "hash": "ddce3190",
    "parkedAt": "2026-12-02T13:16:56.544Z"
   },
-  "https://openai.com/business/customer-stories/netomi-2026": {
-   "title": "Netomi unlocks the agentic web for the enterprise",
-   "link": "https://openai.com/business/customer-stories/netomi-2026",
-   "source": "openai-news",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-11-30T08:00:00.000Z",
-   "updated": null,
-   "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": 3,
-   "reasons": [
-    "+2 source openai-news",
-    "+1 niche (openai)"
-   ],
-   "status": "below",
-   "hash": "c00c6a16"
-  },
-  "https://openai.com/index/people-must-remain-in-control-of-the-future": {
-   "title": "People must remain in control of the future",
-   "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-   "source": "openai-news",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-11-30T00:00:00.000Z",
-   "updated": null,
-   "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": 4,
-   "reasons": [
-    "+2 source openai-news",
-    "+1 niche (openai)",
-    "+1 also on techmeme"
-   ],
-   "status": "below",
-   "hash": "56fd391c"
-  },
-  "https://openai.com/business/customer-stories/smart-biz-it-dots": {
-   "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-   "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-   "source": "openai-news",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-11-30T00:00:00.000Z",
-   "updated": null,
-   "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": 0,
-   "reasons": [
-    "+2 source openai-news",
-    "-2 category (none)"
-   ],
-   "status": "below",
-   "hash": "1d329caa"
-  },
-  "https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026": {
-   "title": "What this year’s Black Friday trends say about how people shop",
-   "link": "https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/",
-   "source": "gemini-blog",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-11-30T19:00:00.000Z",
-   "updated": null,
-   "summary": "This year’s Black Friday trends reveal how shoppers used AI to research, compare, and find gifts.",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": 2,
-   "reasons": [
-    "+1 source gemini-blog",
-    "+1 also on google-keyword"
-   ],
-   "status": "below",
-   "hash": "bb471fe"
-  },
-  "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan": {
-   "title": "How agents are reshaping software engineering",
-   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-   "source": "gemini-blog",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-11-30T17:00:00.000Z",
-   "updated": null,
-   "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": 5,
-   "reasons": [
-    "+1 source gemini-blog",
-    "+3 niche (gemini, agents)",
-    "+1 also on google-keyword"
-   ],
-   "status": "below",
-   "hash": "cb5059ee"
-  },
-  "https://apple.com/newsroom/2026/11/apple-podcasts-reveals-the-top-shows-of-2026-and-introduces-replay": {
-   "title": "Apple Podcasts reveals the top shows of 2026 and introduces Replay",
-   "link": "https://www.apple.com/newsroom/2026/11/apple-podcasts-reveals-the-top-shows-of-2026-and-introduces-replay/",
-   "source": "apple-newsroom",
-   "topic": "mobiles",
-   "category": "launch",
-   "date": "2026-11-30T15:59:04.228Z",
-   "updated": "2026-11-30T15:59:04.228Z",
-   "summary": "Today, Apple shared the most popular podcasts of 2026 with year-end charts.",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": 4,
-   "reasons": [
-    "+1 source apple-newsroom",
-    "+2 launch \"introduces\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "5a6e6360"
-  },
-  "https://apple.com/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view": {
-   "title": "Apple Music Replay launches redesigned highlight reel and all-time view",
-   "link": "https://www.apple.com/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view/",
-   "source": "apple-newsroom",
-   "topic": "mobiles",
-   "category": "launch",
-   "date": "2026-11-30T15:29:05.869Z",
-   "updated": "2026-11-30T15:29:05.869Z",
-   "summary": "Today, Apple Music debuted Replay ’26, introduced Replay All Time, and released its 2026 year-end charts.",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": 4,
-   "reasons": [
-    "+1 source apple-newsroom",
-    "+2 launch \"launches\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "e38815ba"
-  },
   "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise": {
    "title": "Claude projects are now in beta on Team and Enterprise plans",
    "link": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
@@ -3307,24 +3009,6 @@
    "status": "duplicate",
    "hash": "f60cca5f",
    "post": "claude-computer-use-team-enterprise-beta-admin-guide"
-  },
-  "https://techcommunity.microsoft.com/t5/microsoft-365-blog/what-s-new-in-work-iq-at-ignite-2026-agents-that-get-work-done/ba-p/4572219": {
-   "title": "What's new in Work IQ at Ignite 2026: agents that get work done",
-   "link": "https://techcommunity.microsoft.com/t5/microsoft-365-blog/what-s-new-in-work-iq-at-ignite-2026-agents-that-get-work-done/ba-p/4572219",
-   "source": "tc-m365",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-11-30T21:21:30.000Z",
-   "updated": null,
-   "summary": "Every team has someone who remembers the backstory. They know why a decision was made, and they know who you should talk to. That knowledge is invaluable. It can also bury them in everyone else’s work. Agents have the opposite problem-- not enough context. Frontier models are widely available, but a",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": 4,
-   "reasons": [
-    "+1 source tc-m365",
-    "+3 niche (copilot, agents)"
-   ],
-   "status": "below",
-   "hash": "2252a9e"
   },
   "https://bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach": {
    "title": "German drugstore dm discloses Bazaarvoice customer data breach",
@@ -3366,27 +3050,6 @@
    "status": "below",
    "hash": "5e2dcc00"
   },
-  "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html": {
-   "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
-   "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-11-30T15:16:38.000Z",
-   "updated": null,
-   "summary": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into production systems. Some of this week's security holes have been ar",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": 4,
-   "reasons": [
-    "+1 source thn",
-    "+3 incident \"Breach\"",
-    "+3 major platform (iphone)",
-    "+2 user action \"fixes\"",
-    "-5 not an incident report \"Weekly\""
-   ],
-   "status": "below",
-   "hash": "aa2f3e3e"
-  },
   "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github": {
    "title": "Private vulnerability reporting is reshaping open source security on GitHub",
    "link": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
@@ -3417,76 +3080,6 @@
    "resultAt": "2026-12-01T03:46:27.407Z",
    "skipReason": "RADAR-SKIP: news only (GitHub Blog data report on private vulnerability reporting adoption; no incident, nothing urgent for readers to do; listed on /news/live)"
   },
-  "https://blog.google/products-and-platforms/products/search/search-services-history-controls": {
-   "title": "We're rolling out a new model training control for Search Services History.",
-   "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-   "source": "google-keyword",
-   "topic": "how-to-tips",
-   "category": "launch",
-   "date": "2026-11-30T15:00:00.000Z",
-   "updated": null,
-   "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": 5,
-   "reasons": [
-    "+2 launch \"rolling out\"",
-    "+2 user steps \"opt out\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "55a2c172"
-  },
-  "https://news.lenovo.com/beyond-assumptions-people-perspectives-shaping-lenovo": {
-   "title": "Beyond Assumptions: The People and Perspectives Shaping Lenovo",
-   "link": "https://news.lenovo.com/beyond-assumptions-people-perspectives-shaping-lenovo/",
-   "source": "lenovo-news",
-   "topic": "laptops-hardware",
-   "category": "launch",
-   "date": "2026-11-30T16:54:13.000Z",
-   "updated": null,
-   "summary": "On International Day of People with Disabilities (IDoPwD), three Lenovo employees share their experiences, the contributions they're proud of, and why looking beyond assumptions matters.",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": 0,
-   "reasons": [],
-   "status": "below",
-   "hash": "5e3d18ec"
-  },
-  "https://zoom.com/en/blog/content-marketing-automation-guide": {
-   "title": "Content marketing automation: a practical guide",
-   "link": "https://www.zoom.com/en/blog/content-marketing-automation-guide/",
-   "source": "zoom-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-11-30T22:33:14.000Z",
-   "updated": null,
-   "summary": "Learn how to automate content workflows, repurpose webinars, and keep people in control with a practical six-step plan.",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": 3,
-   "reasons": [
-    "+2 user steps \"how to\"",
-    "+1 plans/price/availability \"plan\""
-   ],
-   "status": "below",
-   "hash": "2c3ce5e8"
-  },
-  "https://zoom.com/en/blog/how-to-repurpose-webinars": {
-   "title": "How to repurpose webinar recordings: a step-by-step workflow",
-   "link": "https://www.zoom.com/en/blog/how-to-repurpose-webinars/",
-   "source": "zoom-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-11-30T22:00:41.000Z",
-   "updated": null,
-   "summary": "Learn how to repurpose webinar recordings into clips, blog posts, audio, and an on-demand library with a simple six-step workflow.",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": -1,
-   "reasons": [
-    "+2 user steps \"How to\"",
-    "-3 corporate/announcement \"webinar\""
-   ],
-   "status": "below",
-   "hash": "a8ac4739"
-  },
   "https://zoom.com/en/blog/what-is-a-podcast": {
    "title": "What is a podcast? A plain-English guide for beginners and businesses",
    "link": "https://www.zoom.com/en/blog/what-is-a-podcast/",
@@ -3506,151 +3099,6 @@
    "status": "duplicate",
    "hash": "1b6af72e",
    "post": "what-is-erp-small-business-guide"
-  },
-  "https://zoom.com/en/blog/types-of-webinars": {
-   "title": "Types of webinars: 8 formats and when to use each",
-   "link": "https://www.zoom.com/en/blog/types-of-webinars/",
-   "source": "zoom-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-11-30T20:01:33.000Z",
-   "updated": null,
-   "summary": "Explore the main types of webinars, from live to on-demand to hybrid, and learn which format fits your goal and audience.",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": 0,
-   "reasons": [],
-   "status": "below",
-   "hash": "5c0d250b"
-  },
-  "https://zoom.com/en/blog/what-is-digital-engagement": {
-   "title": "Digital engagement: what it is and how to build a strategy",
-   "link": "https://www.zoom.com/en/blog/what-is-digital-engagement/",
-   "source": "zoom-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-11-30T19:22:51.000Z",
-   "updated": null,
-   "summary": "Explore digital engagement, compare online channels, and use a five-step framework to plan audience interactions and track engagement metrics.",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": 3,
-   "reasons": [
-    "+2 user steps \"how to\"",
-    "+1 plans/price/availability \"plan\""
-   ],
-   "status": "below",
-   "hash": "184b4c3e"
-  },
-  "https://zoom.com/en/blog/what-is-demand-generation": {
-   "title": "What is demand generation? A complete guide for B2B marketers",
-   "link": "https://www.zoom.com/en/blog/what-is-demand-generation/",
-   "source": "zoom-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-11-30T18:53:04.000Z",
-   "updated": null,
-   "summary": "Blog description",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": 0,
-   "reasons": [],
-   "status": "below",
-   "hash": "f016ede8"
-  },
-  "https://zoom.com/en/blog/what-is-b2b-lead-generation": {
-   "title": "What is B2B lead generation? Strategies, examples, and practical tips",
-   "link": "https://www.zoom.com/en/blog/what-is-b2b-lead-generation/",
-   "source": "zoom-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-11-30T16:39:23.000Z",
-   "updated": null,
-   "summary": "Learn what B2B lead generation is, how the process works, and 10 proven strategies with examples. See how webinars can help you attract and qualify leads.",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": 0,
-   "reasons": [],
-   "status": "below",
-   "hash": "18d31d74"
-  },
-  "https://zoom.com/en/blog/inbound-lead-generation": {
-   "title": "Inbound lead generation: how to attract and engage potential buyers",
-   "link": "https://www.zoom.com/en/blog/inbound-lead-generation/",
-   "source": "zoom-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-11-30T16:20:00.000Z",
-   "updated": null,
-   "summary": "Learn what inbound lead generation is, how it differs from outbound, and strategies for attracting, qualifying, and engaging potential buyers.",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": 2,
-   "reasons": [
-    "+2 user steps \"how to\""
-   ],
-   "status": "below",
-   "hash": "5fb580b9"
-  },
-  "https://zoom.com/en/blog/your-voicemail-inbox-is-not-a-customer-service-strategy": {
-   "title": "Your voicemail inbox is not a customer service strategy",
-   "link": "https://www.zoom.com/en/blog/your-voicemail-inbox-is-not-a-customer-service-strategy/",
-   "source": "zoom-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-11-30T16:02:15.000Z",
-   "updated": null,
-   "summary": "Many callers hang up without leaving a voicemail. Here's what that may be costing your business, and how an AI receptionist can help you answer more calls.",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": 0,
-   "reasons": [],
-   "status": "below",
-   "hash": "5bdd9fcb"
-  },
-  "https://zoom.com/en/blog/what-is-conversational-ai": {
-   "title": "What is conversational AI? A 2026 CX guide",
-   "link": "https://www.zoom.com/en/blog/what-is-conversational-ai/",
-   "source": "zoom-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-11-30T14:28:39.000Z",
-   "updated": null,
-   "summary": "A practical guide for contact center managers on how conversational AI works, what features matter, and how to evaluate platforms with confidence.",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": 2,
-   "reasons": [
-    "+2 user steps \"how to\""
-   ],
-   "status": "below",
-   "hash": "87588d70"
-  },
-  "https://zoom.com/en/blog/what-is-a-net-promoter-score": {
-   "title": "What is a net promoter score?",
-   "link": "https://www.zoom.com/en/blog/what-is-a-net-promoter-score/",
-   "source": "zoom-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-11-30T14:17:49.000Z",
-   "updated": null,
-   "summary": "Discover what a Net Promoter Score is, how NPS is calculated, and what your score reveals about customer loyalty.",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": 0,
-   "reasons": [],
-   "status": "below",
-   "hash": "dea441dd"
-  },
-  "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps": {
-   "title": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
-   "link": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
-   "source": "github-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-11-30T23:04:03.000Z",
-   "updated": null,
-   "summary": "Starting February 1, 2027, GitHub will reject OAuth authorization requests that use a redirect URI containing a URL fragment. If your app’s callback URL includes a fragment, remove it now… The post Deprecating redirect URI fragments for OAuth and GitHub Apps appeared first on The GitHub Blog .",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": 0,
-   "reasons": [
-    "-1 source github-changelog",
-    "+1 retirement/migration"
-   ],
-   "status": "below",
-   "hash": "259d4c18"
   },
   "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026": {
    "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
@@ -3679,151 +3127,6 @@
    "attempts": 1,
    "slug": "copilot-claude-opus-4-8-fast-deprecated-switch-model",
    "resultAt": "2026-11-30T23:47:17.896Z"
-  },
-  "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains": {
-   "title": "Automation and more in GitHub Copilot for JetBrains",
-   "link": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
-   "source": "github-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-11-30T19:59:59.000Z",
-   "updated": null,
-   "summary": "This update brings automation, more model options, and expanded change review to GitHub Copilot for JetBrains. It also makes settings easier to navigate and chat sessions more reliable. What’s new… The post Automation and more in GitHub Copilot for JetBrains appeared first on The GitHub Blog .",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": 2,
-   "reasons": [
-    "-1 source github-changelog",
-    "+3 niche (copilot, github copilot)"
-   ],
-   "status": "below",
-   "hash": "131dcb1d"
-  },
-  "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes": {
-   "title": "GitHub Code Quality enablement and disablement fixes",
-   "link": "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
-   "source": "github-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-11-30T19:41:45.000Z",
-   "updated": null,
-   "summary": "We’ve fixed bugs that prevented your organization-level GitHub Code Quality settings from consistently taking effect across repositories. These bugs could leave Code Quality running and incurring charges after you turned… The post GitHub Code Quality enablement and disablement fixes appeared first o",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": -1,
-   "reasons": [
-    "-1 source github-changelog"
-   ],
-   "status": "below",
-   "hash": "16163051"
-  },
-  "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages": {
-   "title": "npm batch approval releases for staged packages",
-   "link": "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages",
-   "source": "github-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-11-30T17:36:51.000Z",
-   "updated": null,
-   "summary": "npm’s Staged Publishing Plans let package maintainers bundle multiple staged versions—up to one version per package—into a single grouped batch and release them together under one two-factor authentication (2FA) approval.… The post npm batch approval releases for staged packages appeared first on Th",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": 0,
-   "reasons": [
-    "-1 source github-changelog",
-    "+1 plans/price/availability \"Plans\""
-   ],
-   "status": "below",
-   "hash": "4874e47"
-  },
-  "https://blogs.vmware.com/cloud-foundation/2026/11/30/securing-the-agentic-ai-enterprise-with-agentminder-and-vmware-vsphere-kubernetes-service-vks": {
-   "title": "Securing the Agentic AI Enterprise with AgentMinder and VMware vSphere Kubernetes Service (VKS)",
-   "link": "https://blogs.vmware.com/cloud-foundation/2026/11/30/securing-the-agentic-ai-enterprise-with-agentminder-and-vmware-vsphere-kubernetes-service-vks/",
-   "source": "vmware-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-30T18:06:26.000Z",
-   "updated": null,
-   "summary": "The Challenge: Scaling AI Governance at the Speed of Agents In today’s rapidly evolving AI landscape, enterprises are moving beyond chatbots and copilots. AI agents are now taking action interpreting goals, using tools, and executing workflows on behalf of the business. While this accelerates produc",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": 2,
-   "reasons": [
-    "-1 source vmware-blog",
-    "+1 niche (agents)",
-    "+2 launch \"introduces\""
-   ],
-   "status": "below",
-   "hash": "35fe06ea"
-  },
-  "https://salesforce.com/blog/field-service-headless-setup": {
-   "title": "Field Service Setup In a Single Conversation: Shorten Your Time to Innovation with Headless360",
-   "link": "https://www.salesforce.com/blog/field-service-headless-setup/",
-   "source": "salesforce-blog",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-11-30T21:08:06.000Z",
-   "updated": null,
-   "summary": "How agent-driven natural language setup and Model Context Protocol eliminate manual configuration friction and accelerate field execution.",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": 2,
-   "reasons": [
-    "-1 source salesforce-blog",
-    "+1 niche (agent)",
-    "+2 user steps \"Setup\""
-   ],
-   "status": "below",
-   "hash": "56536198"
-  },
-  "https://salesforce.com/blog/building-trust-at-scale-an-account-executives-journey-in-public-sector-banking": {
-   "title": "Building Trust at Scale: An Account Executive’s Journey in Public Sector Banking",
-   "link": "https://www.salesforce.com/blog/building-trust-at-scale-an-account-executives-journey-in-public-sector-banking/",
-   "source": "salesforce-blog",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-11-30T20:58:38.000Z",
-   "updated": null,
-   "summary": "After more than two decades in technology, Swapneel has learned that the most valuable customer conversations rarely begin with a product. They begin with understanding. Based in India and now nearly two years…",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": 0,
-   "reasons": [
-    "-1 source salesforce-blog",
-    "+1 plans/price/availability \"India\""
-   ],
-   "status": "below",
-   "hash": "5fd10079"
-  },
-  "https://salesforce.com/blog/translating-military-service-into-success-at-salesforce": {
-   "title": "Translating Military Service Into Success at Salesforce",
-   "link": "https://www.salesforce.com/blog/translating-military-service-into-success-at-salesforce/",
-   "source": "salesforce-blog",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-11-30T14:43:56.000Z",
-   "updated": null,
-   "summary": "Taking off the uniform doesn’t mean stepping away from high-stakes work. For veterans and military spouses looking at the tech industry, the biggest question isn’t whether you can handle the pace — it’s…",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": 1,
-   "reasons": [
-    "-1 source salesforce-blog",
-    "+2 user steps \"you can\""
-   ],
-   "status": "below",
-   "hash": "4b2fe95d"
-  },
-  "https://blog.xero.com/small-business-resources/holiday-suvery-shop-small-2026-trends": {
-   "title": "Canadians want to shop small this holiday season. Here’s how to earn it.",
-   "link": "https://blog.xero.com/small-business-resources/holiday-suvery-shop-small-2026-trends/",
-   "source": "xero-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-11-30T15:59:32.000Z",
-   "updated": null,
-   "summary": "One thing that’s always made me proud to be Canadian is how passionate we are about supporting local businesses, and this holiday season is no exception. Our latest survey with Angus Reid found that... The post Canadians want to shop small this holiday season. Here’s how to earn it. appeared first o",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": 1,
-   "reasons": [
-    "-1 source xero-blog",
-    "+2 user steps \"how to\""
-   ],
-   "status": "below",
-   "hash": "13c946d"
   },
   "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout": {
    "title": "NVIDIA and Partners Power Israel’s AI Infrastructure Buildout",
@@ -3857,151 +3160,6 @@
    },
    "trendDay": "2026-12-01",
    "parkedAt": "2026-12-01T03:43:47.184Z"
-  },
-  "https://intel.com/content/www/us/en/newsroom/news/corporate/ces-2027-media-alert.html": {
-   "title": "Intel at CES 2027",
-   "link": "https://www.intel.com/content/www/us/en/newsroom/news/corporate/ces-2027-media-alert.html",
-   "source": "intel-newsroom",
-   "topic": "laptops-hardware",
-   "category": "launch",
-   "date": "2026-11-30T12:00:00.000Z",
-   "updated": null,
-   "summary": "Corporate Information",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": -1,
-   "reasons": [
-    "-1 source intel-newsroom"
-   ],
-   "status": "below",
-   "hash": "cd94310f"
-  },
-  "https://dell.com/en-us/blog/neural-networks-to-ai-factories-roland-kunz-on-ai-that-delivers": {
-   "title": "Neural Networks to AI Factories: Roland Kunz on AI That Delivers",
-   "link": "https://www.dell.com/en-us/blog/neural-networks-to-ai-factories-roland-kunz-on-ai-that-delivers",
-   "source": "dell-blog",
-   "topic": "laptops-hardware",
-   "category": "launch",
-   "date": "2026-11-30T15:00:00.000Z",
-   "updated": null,
-   "summary": "Roland Kunz, an AI expert at Dell Technologies, shares his insights on how organizations can turn AI concepts into impactful, measurable business outcomes.",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": -1,
-   "reasons": [
-    "-1 source dell-blog"
-   ],
-   "status": "below",
-   "hash": "c2f37e08"
-  },
-  "https://cloud.google.com/blog/topics/developers-practitioners/designing-custom-evaluation-metrics-in-adk-for-nl2sql-data-agents": {
-   "title": "Designing Custom Evaluation Metrics in ADK for NL2SQL Data Agents",
-   "link": "https://cloud.google.com/blog/topics/developers-practitioners/designing-custom-evaluation-metrics-in-adk-for-nl2sql-data-agents/",
-   "source": "gcloud-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-01T03:44:00.000Z",
-   "updated": null,
-   "summary": "Enterprise Natural Language to SQL (NL2SQL) systems have evolved from single-shot query translators into autonomous data agents. Built with frameworks like Google's Agent Development Kit (ADK) and connected to cloud data warehouses like BigQuery, these agents inspect schemas, validate queries, and s",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": -3,
-   "reasons": [
-    "-1 source gcloud-blog",
-    "+1 niche (agents)",
-    "-3 corporate/announcement \"Evaluation\""
-   ],
-   "status": "below",
-   "hash": "b261a1b5"
-  },
-  "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month": {
-   "title": "What’s new in AI infrastructure and orchestration in November",
-   "link": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/",
-   "source": "gcloud-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-30T17:00:00.000Z",
-   "updated": null,
-   "summary": "What’s the difference between AI infrastructure and traditional compute infrastructure? Accelerators, for one. In a month dominated by news of GPUs and their makers, we worked to dramatically expand the TPU ecosystem with new hardware, features, and tools that make them increasingly powerful and rel",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": -1,
-   "reasons": [
-    "-1 source gcloud-blog"
-   ],
-   "status": "below",
-   "hash": "8b29ee28"
-  },
-  "https://cloud.google.com/blog/products/networking/govern-ai-agents-for-gke-with-agent-gateway": {
-   "title": "Govern AI agents on GKE: a deep dive into Gemini platform agent governance",
-   "link": "https://cloud.google.com/blog/products/networking/govern-ai-agents-for-gke-with-agent-gateway/",
-   "source": "gcloud-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-30T17:00:00.000Z",
-   "updated": null,
-   "summary": "As organizations move from AI prototypes to running fleets of agents in production, many are choosing Google Kubernetes Engine (GKE) to build and run their own AI agents and Model Context Protocol (MCP) servers. GKE gives AI engineering teams the flexibility to scale open-source frameworks, custom r",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": 2,
-   "reasons": [
-    "-1 source gcloud-blog",
-    "+3 niche (gemini, agents)"
-   ],
-   "status": "below",
-   "hash": "dc7e7eae"
-  },
-  "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-security-summit-ciso-guide-machine-speed-defense": {
-   "title": "Cloud CISO Perspectives: Security Summit 2026: A CISO's guide to machine-speed defense",
-   "link": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-security-summit-ciso-guide-machine-speed-defense/",
-   "source": "gcloud-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-30T16:00:00.000Z",
-   "updated": null,
-   "summary": "Welcome to the second Cloud CISO Perspectives for November 2026. Today, Sandra Joyce highlights CISO guidance from our Security Summit earlier this month. As with all Cloud CISO Perspectives, the contents of this newsletter are posted to the Google Cloud blog . If you’re reading this on the website ",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": -2,
-   "reasons": [
-    "-1 source gcloud-blog",
-    "+2 user steps \"you can\"",
-    "-3 corporate/announcement \"Summit\""
-   ],
-   "status": "below",
-   "hash": "4a7356f2"
-  },
-  "https://cloud.google.com/blog/products/containers-kubernetes/ray-on-gke-observability-logs-events-and-tpu-traces": {
-   "title": "Ray-Kubernetes observability: Comprehensive logs, events, and TPU traces for Ray on GKE",
-   "link": "https://cloud.google.com/blog/products/containers-kubernetes/ray-on-gke-observability-logs-events-and-tpu-traces/",
-   "source": "gcloud-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-30T08:00:00.000Z",
-   "updated": null,
-   "summary": "When a distributed Ray job fails, the first question is rarely \"what happened?\" It's \"which layer did it happen in?\" A RayActorError in your training script might be a bug in your code, a worker Pod that Kubernetes evicted, or a failing GPU on the node underneath. Answering that question has traditi",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": -2,
-   "reasons": [
-    "-1 source gcloud-blog",
-    "+2 user steps \"set up\"",
-    "-3 corporate/announcement \"events\""
-   ],
-   "status": "below",
-   "hash": "5eedbb79"
-  },
-  "https://mc.merill.net/message/MC1562278": {
-   "title": "MC1562278: Microsoft Teams: Expanded Markdown support in the compose box",
-   "link": "https://mc.merill.net/message/MC1562278",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-11-30T19:01:16.000Z",
-   "updated": null,
-   "summary": "Microsoft Teams will expand Markdown support in the compose box, allowing users to write with visible syntax, use a Markdown toolbar, preview messages, and switch between Markdown and rich text. Public preview starts early January 2027; general availability begins mid-January 2027. No admin action r",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": 2,
-   "reasons": [
-    "-2 source mc-merill",
-    "+2 niche (microsoft teams)",
-    "+2 launch \"general availability\""
-   ],
-   "status": "below",
-   "hash": "4ed19594"
   },
   "https://mc.merill.net/message/MC1574383": {
    "title": "MC1574383: Maintenance windows for cloud-managed systems",
@@ -4040,26 +3198,6 @@
    "trendDay": "2026-12-01",
    "parkedAt": "2026-12-01T03:43:47.184Z"
   },
-  "https://mc.merill.net/message/MC1446805": {
-   "title": "MC1446805: Microsoft Viva: Targeted audience surveys in the Copilot dashboard",
-   "link": "https://mc.merill.net/message/MC1446805",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-11-30T17:44:42.000Z",
-   "updated": null,
-   "summary": "Microsoft Viva introduces targeted audience surveys in the Copilot dashboard, allowing authorized users to send Viva Pulse surveys to predefined Copilot user groups without managing recipient lists. Enabled by default for eligible organizations, rollout begins mid-August 2026 (preview) and mid-Janua",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": 3,
-   "reasons": [
-    "-2 source mc-merill",
-    "+2 niche (copilot)",
-    "+2 launch \"introduces\"",
-    "+1 plans/price/availability \"eligible\""
-   ],
-   "status": "below",
-   "hash": "e8eb8f16"
-  },
   "https://mc.merill.net/message/MC1520901": {
    "title": "MC1520901: Insights Agent V2 Frontier",
    "link": "https://mc.merill.net/message/MC1520901",
@@ -4079,295 +3217,6 @@
    ],
    "status": "below",
    "hash": "cdfd5ee0"
-  },
-  "https://mc.merill.net/message/MC1479514": {
-   "title": "MC1479514: Microsoft Teams: Improved file sharing experience in external chats",
-   "link": "https://mc.merill.net/message/MC1479514",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-11-30T17:25:29.000Z",
-   "updated": null,
-   "summary": "Microsoft Teams is enabling Attach file and drag-and-drop for external chats by default, improving file sharing. Files upload to the sender’s OneDrive with automatic permission assignment, respecting existing OneDrive/SharePoint policies. Admins can disable this via Teams PowerShell. Rollout dates w",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": 4,
-   "reasons": [
-    "-2 source mc-merill",
-    "+3 niche (microsoft teams, onedrive)",
-    "+2 user steps \"Admins can\"",
-    "+1 plans/price/availability \"Rollout\""
-   ],
-   "status": "below",
-   "hash": "835dca27"
-  },
-  "https://mc.merill.net/message/MC1557760": {
-   "title": "MC1557760: Microsoft Teams: Registration capacity for town halls and webinars increases to 20,000",
-   "link": "https://mc.merill.net/message/MC1557760",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-11-30T17:17:40.000Z",
-   "updated": null,
-   "summary": "Starting December, Microsoft Teams town halls and webinars registration capacity increases up to 20,000, scaling with attendee capacity. Teams Enterprise allows 3,000 registrations; Attendee Capacity Packs allow up to 20,000. Rollout begins early January 2027. No action required, but organizers shou",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": 1,
-   "reasons": [
-    "-2 source mc-merill",
-    "+2 niche (microsoft teams)",
-    "+1 plans/price/availability \"Rollout\""
-   ],
-   "status": "below",
-   "hash": "150e55da"
-  },
-  "https://mc.merill.net/message/MC1462473": {
-   "title": "MC1462473: Microsoft Teams: PowerPoint Live introduces light mode for presenters",
-   "link": "https://mc.merill.net/message/MC1462473",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-11-30T17:15:07.000Z",
-   "updated": null,
-   "summary": "PowerPoint Live in Microsoft Teams will add a light mode option for presenters, alongside dark, classic, and high contrast modes. This update enhances flexibility and accessibility without affecting presentation content or attendee views. Rollout begins September 2026, completing by January 2027. No",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": 5,
-   "reasons": [
-    "-2 source mc-merill",
-    "+3 niche (microsoft teams, powerpoint)",
-    "+2 launch \"introduces\"",
-    "+1 plans/price/availability \"Rollout\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "d3f85991"
-  },
-  "https://mc.merill.net/message/MC1455014": {
-   "title": "MC1455014: Microsoft Teams: Teams Events Attendance and Engagement Report Policy",
-   "link": "https://mc.merill.net/message/MC1455014",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-11-30T17:11:31.000Z",
-   "updated": null,
-   "summary": "Microsoft is introducing a new policy separating Teams Events attendance and engagement report controls from Teams Meetings, managed via CsTeamsEventsPolicy. This allows independent configuration starting mid-December 2026 (preview) and mid-January 2027 (general availability). Administrators should ",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": -1,
-   "reasons": [
-    "-2 source mc-merill",
-    "+2 niche (microsoft teams)",
-    "+2 launch \"introducing\"",
-    "-3 corporate/announcement \"Events\""
-   ],
-   "status": "below",
-   "hash": "88e834c2"
-  },
-  "https://mc.merill.net/message/MC1567221": {
-   "title": "MC1567221: Power Platform admin center - Inventory data export (preview) stops December 1, 2026",
-   "link": "https://mc.merill.net/message/MC1567221",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-11-30T14:18:42.000Z",
-   "updated": null,
-   "summary": "As previously announced in the Power Platform admin center on October 30th, 2026, data export (preview) is deprecated and will be retired in phases. Inventory data export stops on December 1, 2026. Usage and environment data exports aren't affected by this change and continue to function as they do ",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": -1,
-   "reasons": [
-    "-2 source mc-merill",
-    "+1 retirement/migration"
-   ],
-   "status": "below",
-   "hash": "d0e4927"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/interconnect-last-mile-ga-att": {
-   "title": "AWS Interconnect - last mile is now generally available with AT&T",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/interconnect-last-mile-ga-att/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-30T19:30:00.000Z",
-   "updated": null,
-   "summary": "Today, AWS announced the general availability of AWS Interconnect - last mile with AT&T. You can now connect your data center, branch office, or colocation facility to AWS through AT&T's network. AWS Interconnect - last mile gives you managed, private, resilient connections to AWS, so you don't have",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": 3,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"generally available\"",
-    "+2 user steps \"You can\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "60a0e890"
-  },
-  "https://blog.scalefusion.com/introducing-scalefusion-oneidp-cloud-radius": {
-   "title": "Introducing Scalefusion OneIdP Cloud RADIUS for corporate Wi-Fi and VPN authentication.",
-   "link": "https://blog.scalefusion.com/introducing-scalefusion-oneidp-cloud-radius/",
-   "source": "scalefusion-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-30T14:42:32.000Z",
-   "updated": null,
-   "summary": "Network authentication has a fundamental identity problem. Knowing the right password or presenting a valid certificate is not the same as knowing who or what should be allowed to connect. Shared Wi-Fi credentials make this obvious. Everyone with the password gets the same access, regardless of whet",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": 2,
-   "reasons": [
-    "-2 source scalefusion-blog",
-    "+1 niche (password)",
-    "+2 launch \"Introducing\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "719d1945"
-  },
-  "https://iru.com/blog/device-trust-device-health": {
-   "title": "3 device trust gaps in Google Context-Aware Access",
-   "link": "https://www.iru.com/blog/device-trust-device-health",
-   "source": "iru-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-30T20:25:56.000Z",
-   "updated": null,
-   "summary": "Device trust means checking the device, not just the person, every time someone signs in. Identity tools that decide on device data from hours ago, or that can't see every app, can't prove a device is safe. Iru checks device health live at every sign-in to prove device trust.",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": -2,
-   "reasons": [
-    "-2 source iru-blog"
-   ],
-   "status": "below",
-   "hash": "f466165f"
-  },
-  "https://azure.microsoft.com/updates?id=582185": {
-   "title": "[In preview] Public Preview: PITR Immutability",
-   "link": "https://azure.microsoft.com/updates?id=582185",
-   "source": "azure-updates",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-30T22:16:45.000Z",
-   "updated": "2026-11-30T22:16:45.000Z",
-   "summary": "PITR Immutability enhances data protection in Azure Database for PostgreSQL by preventing point-in-time recovery backups from being deleted or modified during the configured retention period, helping ensure your backups remain available when you need them",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": -2,
-   "reasons": [
-    "-2 source azure-updates"
-   ],
-   "status": "below",
-   "hash": "7547c62a"
-  },
-  "https://azure.microsoft.com/updates?id=582195": {
-   "title": "[Launched] Generally Available: Support for Up to Four Geo-Replicas with Hyperscale",
-   "link": "https://azure.microsoft.com/updates?id=582195",
-   "source": "azure-updates",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-30T21:03:47.000Z",
-   "updated": "2026-11-30T21:03:47.000Z",
-   "summary": "Azure SQL Database Hyperscale now supports up to four geo-replicas to provide more flexibility for disaster recovery, regional scale-out, and migration scenarios.Learn more.",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": 3,
-   "reasons": [
-    "-2 source azure-updates",
-    "+2 launch \"Launched\"",
-    "+2 user steps \"migration\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "761ad1b5"
-  },
-  "https://azure.microsoft.com/updates?id=582067": {
-   "title": "[Launched] Generally Available: Major Version Upgrade Validation for 8.0 to 8.4 – Azure Database for MySQL",
-   "link": "https://azure.microsoft.com/updates?id=582067",
-   "source": "azure-updates",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-30T19:59:11.000Z",
-   "updated": "2026-11-30T19:59:11.000Z",
-   "summary": "Adds validation to major version upgrades from MySQL 8.0 to 8.4 so problems are caught before the upgrade starts, not during it. The checks look for things 8.4 no longer supports, such as removed or changed server parameters, the mysql_native_password aut",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": 3,
-   "reasons": [
-    "-2 source azure-updates",
-    "+2 launch \"Launched\"",
-    "+2 user steps \"Upgrade\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "8c4c14f7"
-  },
-  "https://azure.microsoft.com/updates?id=582247": {
-   "title": "[In preview] Public Preview: IPv6 support for Azure Storage",
-   "link": "https://azure.microsoft.com/updates?id=582247",
-   "source": "azure-updates",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-30T19:57:41.000Z",
-   "updated": "2026-11-30T19:57:41.000Z",
-   "summary": "Azure Storage now supports IPv6 in public preview in all public Azure regions. You can publish dedicated IPv6 endpoints for your storage accounts, so IPv6-capable applications and devices can connect natively without translation gateways or proxies. Your",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": 3,
-   "reasons": [
-    "-2 source azure-updates",
-    "+2 launch \"now supports\"",
-    "+2 user steps \"You can\"",
-    "+1 plans/price/availability \"regions\""
-   ],
-   "status": "below",
-   "hash": "4d614c4c"
-  },
-  "https://azure.microsoft.com/updates?id=582307": {
-   "title": "Announcing: Azure File Sync in Australia Central, Australia Central 2, Austria East, Chile Central, Denmark East and Mexico Central",
-   "link": "https://azure.microsoft.com/updates?id=582307",
-   "source": "azure-updates",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-30T17:41:29.000Z",
-   "updated": "2026-11-30T17:41:29.000Z",
-   "summary": "Azure File Sync enables seamless tiering of data from on-premises Windows Servers to Azure Files for hybrid use cases and simplified migration. It also enables you to leverage the performance, flexibility and compatibility of your on-premises Windows file",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": 1,
-   "reasons": [
-    "-2 source azure-updates",
-    "+1 niche (windows)",
-    "+2 user steps \"migration\""
-   ],
-   "status": "below",
-   "hash": "113b9d13"
-  },
-  "https://changelog.shopify.com/posts/add-shopify-payments-alongside-your-third-party-payment-provider": {
-   "title": "Add Shopify Payments alongside your third-party payment provider",
-   "link": "https://changelog.shopify.com/posts/add-shopify-payments-alongside-your-third-party-payment-provider",
-   "source": "shopify-changelog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-11-30T16:00:00.000Z",
-   "updated": null,
-   "summary": "You can now add Shopify Payments alongside your direct third-party payment provider. Boost conversion with more ways to pay and recover lost sales, all with zero disruption to checkout. With this setup, your third-party provider stays your primary processor for credit and debit cards, while Shopify ",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": 3,
-   "reasons": [
-    "-2 source shopify-changelog",
-    "+2 launch \"You can now\"",
-    "+2 user steps \"You can\"",
-    "+1 plans/price/availability \"eligible\""
-   ],
-   "status": "below",
-   "hash": "bf57ac1b"
-  },
-  "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai": {
-   "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
-   "link": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/",
-   "source": "aws-ml-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-11-30T18:55:54.000Z",
-   "updated": null,
-   "summary": "In this post, we show you how to set up FLOPs tracking during LLM fine-tuning using the open source Fine-Tuning FLOPs Meter toolkit on Amazon SageMaker AI. You learn how to determine your compliance status with a single configuration flag and generate audit-ready documentation.",
-   "first": "2026-11-30T23:37:50.937Z",
-   "score": -1,
-   "reasons": [
-    "-3 source aws-ml-blog",
-    "+2 user steps \"how to\""
-   ],
-   "status": "below",
-   "hash": "cdc38227"
   },
   "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers": {
    "title": "AWS builds new paths from idea to app for developers",
@@ -13930,6 +12779,125 @@
    ],
    "status": "below",
    "hash": "6d91ad5f"
+  },
+  "https://workspaceupdates.googleblog.com/2026/12/redesigned-homepage-agenda-for-google-meet-hardware-devices.html": {
+   "title": "Redesigned homepage agenda for Google Meet hardware devices",
+   "link": "http://workspaceupdates.googleblog.com/2026/12/redesigned-homepage-agenda-for-google-meet-hardware-devices.html",
+   "source": "workspace-updates",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-03T22:16:16.420Z",
+   "updated": "2026-12-03T22:16:16.421Z",
+   "summary": "Following the redesigned Google Meet homepage that launched on the web earlier this year, we’re bringing the same refreshed agenda experience to Google Meet hardware devices in conference rooms. The room home screen now displays today’s scheduled meetings as redesigned agenda cards. The updated agen",
+   "first": "2026-12-03T23:43:58.226Z",
+   "score": 7,
+   "reasons": [
+    "+1 source workspace-updates",
+    "+3 niche (microsoft teams, google meet)",
+    "+2 launch \"launched\"",
+    "+1 plans/price/availability \"free\""
+   ],
+   "status": "below",
+   "hash": "e46f99e8"
+  },
+  "https://microsoft.ai/news/mai-transcribe-2-is-the-fastest-most-accurate-and-cheapest-speech-recognition-model-in-the-world": {
+   "title": "Mai transcribe 2 is the fastest most accurate and cheapest speech recognition model in the world",
+   "link": "https://microsoft.ai/news/mai-transcribe-2-is-the-fastest-most-accurate-and-cheapest-speech-recognition-model-in-the-world/",
+   "source": "microsoft-ai",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-03T22:37:35.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-03T23:43:58.226Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "dd77b61d"
+  },
+  "https://microsoft.ai/news/introducing-mai-cyber-1-flash-inside-mdash": {
+   "title": "Introducing mai cyber 1 flash inside mdash",
+   "link": "https://microsoft.ai/news/introducing-mai-cyber-1-flash-inside-mdash/",
+   "source": "microsoft-ai",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-03T22:37:52.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-03T23:43:58.226Z",
+   "score": 3,
+   "reasons": [
+    "+2 launch \"Introducing\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "406a7d",
+   "story": "ai:mai cyber 1 flash:release"
+  },
+  "https://microsoft.ai/news/pushing-the-quality-cost-frontier-with-mai-image-2-6": {
+   "title": "Pushing the quality cost frontier with mai image 2 6",
+   "link": "https://microsoft.ai/news/pushing-the-quality-cost-frontier-with-mai-image-2-6/",
+   "source": "microsoft-ai",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-03T22:38:40.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-03T23:43:58.226Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "81b2d22b"
+  },
+  "https://microsoft.ai/news/optimizing-the-frontier-performance-curve": {
+   "title": "Optimizing the frontier performance curve",
+   "link": "https://microsoft.ai/news/optimizing-the-frontier-performance-curve/",
+   "source": "microsoft-ai",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-03T22:39:11.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-03T23:43:58.226Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "5d55839e"
+  },
+  "https://microsoft.ai/news/mai-code-of-conduct": {
+   "title": "Mai code of conduct",
+   "link": "https://microsoft.ai/news/mai-code-of-conduct/",
+   "source": "microsoft-ai",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-03T22:42:06.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-03T23:43:58.226Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "1a426b40"
+  },
+  "https://machinelearning.apple.com/research/informative-point-selection": {
+   "title": "Points That Matter: Informative Point Selection for Training-Free Referring Segmentation",
+   "link": "https://machinelearning.apple.com/research/informative-point-selection",
+   "source": "apple-ml",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-03T00:00:00.000Z",
+   "updated": null,
+   "summary": "A small set of point prompts can connect language-based localization to pixel-level segmentation, but its usefulness depends on which points are selected. A coarse bounding box may include distractors and background, and poorly chosen points can further misdirect the segmenter. We study how to const",
+   "first": "2026-12-03T23:43:58.226Z",
+   "score": 2,
+   "reasons": [
+    "-2 source apple-ml",
+    "+1 niche (pixel)",
+    "+2 user steps \"how to\"",
+    "+1 plans/price/availability \"Free\""
+   ],
+   "status": "below",
+   "hash": "28302f00"
   }
  },
  "devices": {
@@ -14190,13 +13158,13 @@
     "Bloomberg",
     "Mint"
    ],
-   "techmeme": true,
+   "techmeme": false,
    "category": "launch",
    "topic": "ai-engineering",
    "parkOnly": false,
-   "last": "2026-12-03T18:23:45.000Z",
-   "date": "2026-12-03T18:23:45.000Z",
-   "score": 12,
+   "last": "2026-12-03T23:22:19.000Z",
+   "date": "2026-12-03T23:22:19.000Z",
+   "score": 11,
    "ref": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTzhBOUdfbTNUTWdNWW9hanpQRXZrVjk5TEh4LTdaSXRmMTRjRWY0MFpDUkhWV0JhQnhlS2tPdHFOMzVPajNQSEU5QTJ3SWhmbkIzc3h3eF9IUFpLcnlSLXVCenh5YmlrWEQ4TmNiUGoyNndob3NMbEpsVFBqSVQyRTBWdkNGbFV1MXpZTU5UM3FjRlhzdkx6b1JobFZ4WV8xcm1EX1VseUpKNm90TUVZc0dzNklBRnRYYmJPQ0Y3dTlLamd1aFE?oc=5"
   },
   "security:google|7978499d": {
