@@ -2,7 +2,7 @@
  "date": "2026-12-04",
  "title": "Tech news today, 4 December 2026",
  "published": "2026-12-03T18:43:57.878Z",
- "updated": "2026-12-03T18:43:57.878Z",
+ "updated": "2026-12-03T19:43:58.741Z",
  "items": [
   {
    "id": "9d2e5537",
@@ -100,7 +100,154 @@
    "score": 10,
    "story": "trend:milestone:nvidia",
    "linesNote": "name not in the headline: MiniMax Group Inc."
+  },
+  {
+   "id": "4d321ba9",
+   "key": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+   "time": "2026-12-03T18:55:35.000Z",
+   "seen": "2026-12-03T19:43:58.741Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
+   "summary": "On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9.5 through 1.31.8 and is fixed in releases 1.31.9 (mainline) and 1.30.7 (stable). These vulnerabilities were identified by the following CVEs: CVE-2026-113425: NGINX ngx_mail_proxy_module vulnerability CVE-2026-121810: NGINX ngx_http_v3_module vulnerability CVE-2026-123007: NGINX ngx_http_v2_module vulnerability CVE-2026-123633: NGINX ngx_http_v2_module vulnerability CVE-2026-123634: NGINX resolver vulnerability For more information, see the nginx Security Advisories . This advisory will be upda",
+   "lines": [
+    "On November 18, 2026, nginx announced a fix for multiple critical vulnerabilities that could lead to remote code execution.",
+    "Affected releases are nginx 1.9.5 through 1.31.8. Fixed releases are 1.31.9 (mainline) and 1.30.7 (stable). Listed CVEs are CVE-2026-113425, CVE-2026-121810, CVE-2026-123007, CVE-2026-123633 and CVE-2026-123634.",
+    "IT teams should compare their nginx versions with the affected and fixed releases and watch the nginx Security Advisories for updates."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Cisco Security Advisories (PSIRT)",
+    "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1"
+   },
+   "sourceId": "cisco-psirt",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 8,
+   "story": null
+  },
+  {
+   "id": "24225da4",
+   "key": "https://newsroom.ibm.com/2026-12-03-ibm-ceo-urges-immediate-action-on-post-quantum-security,-points-to-technology-and-expertise-available-today",
+   "time": "2026-12-03T18:44:00.000Z",
+   "seen": "2026-12-03T19:43:58.741Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "IBM CEO Urges Immediate Action on Post-Quantum Security, Points to Technology and Expertise Available Today",
+   "summary": "IBM strongly supports the NSA’s directive to accelerate the transition to post-quantum cryptography. We already know that AI is helping find newer and faster attacks than previously understood, in addition to the “harvest now, decrypt later” attacks that are already underway. The work to replace cryptography must start now, and it requires a partner with the necessary technology and expertise. ARMONK, N.Y. - IBM (NYSE: IBM ) strongly supports the NSA’s directive to accelerate the transition to post-quantum cryptography. We already know that AI is helping find newer and faster attacks than previously understood, in addition to the “harvest now, decrypt later” attacks that are already underway",
+   "lines": [
+    "IBM publicly backed the NSA's directive to speed the transition to post-quantum cryptography.",
+    "The company says AI is helping find newer and faster attacks, and \"harvest now, decrypt later\" attacks are already underway.",
+    "IT and security teams are urged to start replacing cryptography now, which requires a partner with the necessary technology and expertise."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "IBM Newsroom: announcements",
+    "url": "https://newsroom.ibm.com/2026-12-03-ibm-ceo-urges-immediate-action-on-post-quantum-security,-points-to-technology-and-expertise-available-today"
+   },
+   "sourceId": "ibm-newsroom",
+   "sourceMax": 3,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "8f66d52c",
+   "key": "https://blogs.vmware.com/cloud-foundation/2026/12/03/vcf-operations-content-builder",
+   "time": "2026-12-03T19:17:25.000Z",
+   "seen": "2026-12-03T19:43:58.741Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Build Custom Management Packs Without Writing Code in VCF Operations",
+   "summary": "Every time you introduce new third-party hardware or software into your environment, you hit an operational bottleneck when onboarding it into your monitoring platform. Building custom management packs traditionally requires days or weeks of reading vendor API documentation and writing complex ingestion scripts. Because most IT teams lack the bandwidth to pause high-priority projects for … Continued The post Build Custom Management Packs Without Writing Code in VCF Operations appeared first on VMware Blogs .",
+   "lines": [
+    "VMware by Broadcom published a blog post on building custom management packs without writing code in VCF Operations.",
+    "Building custom management packs has traditionally required days or weeks of reading vendor API documentation and writing ingestion scripts.",
+    "The approach targets the onboarding bottleneck IT teams face when adding new third-party hardware or software to monitoring."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "VMware by Broadcom Blogs",
+    "url": "https://blogs.vmware.com/cloud-foundation/2026/12/03/vcf-operations-content-builder/"
+   },
+   "sourceId": "vmware-blog",
+   "sourceMax": 4,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "9a04dfd4",
+   "key": "https://gsmarena.com/xiaomi_18_design_camera_specs_and_launch_timeline_revealed-news-75759.php",
+   "time": "2026-12-03T19:31:02.000Z",
+   "seen": "2026-12-03T19:43:58.741Z",
+   "kind": "device",
+   "tier": 2,
+   "headline": "Xiaomi 18 design, camera specs, and launch timeline revealed",
+   "summary": "After opening blind reservations for the Xiaomi 18 last month, the Chinese smartphone maker has now revealed the phone's design, camera features, and launch timeline. Xiaomi has also shared a few camera samples ahead of the unveiling. The company confirmed in a post on Weibo that the vanilla Xiaomi 18 will debut in China later this month. The Xiaomi 18 features a square-shaped rear camera module, similar to last year's Xiaomi 17. However, unlike its predecessor, all three camera sensors and the LED flash are now covered by glass. Xiaomi has showcased the upcoming phone in a white...",
+   "lines": [
+    "Reported by GSMArena news: Xiaomi revealed the design, camera features and launch timeline for the Xiaomi 18 after opening blind reservations last month.",
+    "Xiaomi confirmed in a Weibo post that the vanilla Xiaomi 18 will debut in China later this month.",
+    "The phone has a square rear camera module like the Xiaomi 17, but all three camera sensors and the LED flash are now covered by glass. The item is mainly of interest to device buyers."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "GSMArena news",
+    "url": "https://www.gsmarena.com/xiaomi_18_design_camera_specs_and_launch_timeline_revealed-news-75759.php"
+   },
+   "sourceId": "gsmarena-news",
+   "sourceMax": 3,
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": {
+    "model": "Xiaomi 18",
+    "brand": "Xiaomi",
+    "category": "phone",
+    "key": "xiaomi 18"
+   },
+   "ai": null,
+   "score": 6,
+   "story": "device:xiaomi 18"
+  },
+  {
+   "id": "7ff3e958",
+   "key": "https://bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules",
+   "time": "2026-12-03T19:21:39.000Z",
+   "seen": "2026-12-03T19:43:58.741Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
+   "summary": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]",
+   "lines": [
+    "Reported by BleepingComputer: A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets.",
+    "IT teams running Linux systems that rely on kernel firewall rules should review their kernel versions and vendor guidance."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "3 technology updates from official sources, updated hourly: L3Harris refuses to turn over logs from November ground stop issue, US says; MiniMax launches M4, a 2.74T-parameter model it says runs more efficiently on Huawei Ascend 950DT chips than many smaller open-weight models do on Nvidia GB300s; I"
+ "description": "8 technology updates from official sources, updated hourly: L3Harris refuses to turn over logs from November ground stop issue, US says; MiniMax launches M4, a 2.74T-parameter model it says runs more efficiently on Huawei Ascend 950DT chips than many smaller open-weight models do on Nvidia GB300s; V"
 }
