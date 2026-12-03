@@ -2,7 +2,7 @@
  "date": "2026-12-03",
  "title": "Tech news today, 3 December 2026",
  "published": "2026-12-03T03:43:44.046Z",
- "updated": "2026-12-03T12:43:57.766Z",
+ "updated": "2026-12-03T13:43:57.244Z",
  "items": [
   {
    "id": "189f0a2e",
@@ -870,7 +870,64 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "c4dc67d0",
+   "key": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-finesse-ssrf-mmSuyugS?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Finesse%20Server-Side%20Request%20Forgery%20Vulnerability%26vs_k=1",
+   "time": "2026-12-03T13:30:20.000Z",
+   "seen": "2026-12-03T13:43:57.244Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Cisco Finesse Server-Side Request Forgery Vulnerability",
+   "summary": "A vulnerability in the web-based management interface of Cisco Finesse could allow an unauthenticated, remote attacker to conduct server-side request forgery (SSRF) attacks through an affected device. This vulnerability is due to improper input validation for specific HTTP requests. An attacker could exploit this vulnerability by sending a crafted HTTP request to an affected device. A successful exploit could allow the attacker to obtain limited sensitive information for services that are associated with the affected device. Cisco has released software updates that address this vulnerability. There are no workarounds that address this vulnerability. This advisory is available at the followin",
+   "lines": [
+    "Cisco released software updates to fix a server-side request forgery (SSRF) vulnerability in the web-based management interface of Cisco Finesse.",
+    "An unauthenticated remote attacker could send a crafted HTTP request to an affected device, which could allow limited sensitive information to be obtained for associated services. No workarounds are available.",
+    "IT teams running Cisco Finesse should apply the software updates, since the flaw can be exploited remotely without authentication."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Cisco Security Advisories (PSIRT)",
+    "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-finesse-ssrf-mmSuyugS?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Finesse%20Server-Side%20Request%20Forgery%20Vulnerability%26vs_k=1"
+   },
+   "sourceId": "cisco-psirt",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 8,
+   "story": null
+  },
+  {
+   "id": "a0184d57",
+   "key": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64112",
+   "time": "2026-12-03T13:43:57.244Z",
+   "seen": "2026-12-03T13:43:57.244Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "RBI issues Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026 on Voluntary transition of Small Finance Banks to Universal Banks",
+   "summary": "The Reserve Bank of India had issued Reserve Bank of India (Universal Banks – Licensing) Guidelines, 2025 on November 28, 2025 . Chapter II of these Guidelines contained the norms for Small Finance Banks (SFBs) aspiring to become a Universal Bank, which was issued on April 26, 2024. 2. To provide further clarity to SFBs, the Reserve Bank has reviewed the said guidelines and today issued the Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026 which shall come into effect immediately. (Brij Raj) Chief General Manager Press Release: 2026-2027/1634",
+   "lines": [
+    "The Reserve Bank of India issued the Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026, which revise its earlier guidelines on voluntary transition of Small Finance Banks to Universal Banks.",
+    "The amendment takes effect immediately. It follows the Universal Banks – Licensing Guidelines, 2025, issued November 28, 2025.",
+    "The review was intended to give Small Finance Banks further clarity on the norms they must meet to become Universal Banks."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Reserve Bank of India press releases",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64112"
+   },
+   "sourceId": "rbi-press",
+   "sourceMax": 3,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "30 technology updates from official sources, updated hourly: Microsoft: November Windows updates break Autodesk cloud sync; Microsoft: Recent Windows updates cause boot issues on some PCs; Osaic Wealth data breach impacts personal info of 3.3 million people."
+ "description": "32 technology updates from official sources, updated hourly: Microsoft: November Windows updates break Autodesk cloud sync; Microsoft: Recent Windows updates cause boot issues on some PCs; Osaic Wealth data breach impacts personal info of 3.3 million people."
 }
