@@ -2,7 +2,7 @@
  "date": "2026-12-04",
  "title": "Tech news today, 4 December 2026",
  "published": "2026-12-03T18:43:57.878Z",
- "updated": "2026-12-03T21:44:00.867Z",
+ "updated": "2026-12-03T22:44:08.212Z",
  "items": [
   {
    "id": "9d2e5537",
@@ -241,7 +241,9 @@
    },
    "sourceId": "bleepingcomputer",
    "reported": true,
-   "also": [],
+   "also": [
+    "The Hacker News"
+   ],
    "post": null,
    "device": null,
    "ai": null,
@@ -427,7 +429,217 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "a2da2b62",
+   "key": "https://microsoft.ai/news/introducing-mai-image-2-7",
+   "time": "2026-12-03T22:33:22.000Z",
+   "seen": "2026-12-03T22:44:08.212Z",
+   "kind": "ai-model",
+   "tier": 2,
+   "headline": "Introducing mai image 2 7",
+   "summary": "Share this article LinkedIn (opens in a new tab) X (opens in a new tab) Facebook (opens in a new tab) Today we’re introducing MAI Image 2.7 and MAI Image 2.7 Flash , delivering frontier image generation and editing at a fraction of the cost of the leading competitors. We’re also launching Canvas , a new interactive workspace powered by our Flash model to create, edit, and refine images. MAI Image 2.7 takes the #1 spot on Artificial Analysis image editing, outperforming GPT Image 2.6 Sunburst (max) at just one-fifth of the cost. On Arena, MAI is a top-two lab in both image generation and editing, outperforming GPT Image 2.6 Flare 1 . Flash delivers the speed and efficiency needed for producti",
+   "lines": [
+    "Microsoft AI introduced MAI Image 2.7 and MAI Image 2.7 Flash, models for image generation and editing, and launched Canvas, an interactive workspace powered by the Flash model to create, edit, and refine images.",
+    "MAI Image 2.7 ranks #1 on Artificial Analysis image editing, outperforming GPT Image 2.6 Sunburst (max) at one-fifth of the cost.",
+    "IT and business teams using AI image tools may find these models relevant for lower-cost image creation and editing workflows."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Microsoft AI (MAI) news (sitemap)",
+    "url": "https://microsoft.ai/news/introducing-mai-image-2-7/"
+   },
+   "sourceId": "microsoft-ai",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": {
+    "model": "mai image 2",
+    "kind": "release"
+   },
+   "score": 7,
+   "story": "ai:mai image 2:release"
+  },
+  {
+   "id": "4c814d63",
+   "key": "https://microsoft.ai/news/introducing-mai-realtime-1",
+   "time": "2026-12-03T22:33:41.000Z",
+   "seen": "2026-12-03T22:44:08.212Z",
+   "kind": "ai-model",
+   "tier": 2,
+   "headline": "Introducing mai realtime 1",
+   "summary": "Share this article LinkedIn (opens in a new tab) X (opens in a new tab) Facebook (opens in a new tab) MAI Realtime 1, our first speech-to-speech model, is built for naturally flowing conversations in real-world enterprise applications starting at $0.01 per audio minute . 1 Our model outperforms GPT Realtime 2.1 on quality, speed, and price across public benchmarks and Microsoft product evaluations. It sits on the performance-price Pareto frontier for both Big Bench Audio speech reasoning and Tau -Voice agentic task completion benchmarks. 2 Natural conversations that get things done Building a voice agent people actually want to talk to takes more than just a good voice. It takes the right mi",
+   "lines": [
+    "Microsoft AI introduced MAI Realtime 1, its first speech-to-speech model, built for natural conversations in real-world enterprise applications.",
+    "Pricing starts at $0.01 per audio minute.",
+    "The company says the model outperforms GPT Realtime 2.1 on quality, speed, and price across public benchmarks and Microsoft product evaluations.",
+    "Enterprise teams evaluating voice agents may weigh its cost and performance against other speech models."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Microsoft AI (MAI) news (sitemap)",
+    "url": "https://microsoft.ai/news/introducing-mai-realtime-1/"
+   },
+   "sourceId": "microsoft-ai",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": {
+    "model": "mai realtime 1",
+    "kind": "release"
+   },
+   "score": 7,
+   "story": "ai:mai realtime 1:release"
+  },
+  {
+   "id": "cca32391",
+   "key": "https://microsoft.ai/news/introducing-mai-cyber-2-flash",
+   "time": "2026-12-03T22:34:01.000Z",
+   "seen": "2026-12-03T22:44:08.212Z",
+   "kind": "ai-model",
+   "tier": 2,
+   "headline": "Introducing mai cyber 2 flash",
+   "summary": "Share this article LinkedIn (opens in a new tab) X (opens in a new tab) Facebook (opens in a new tab) Security teams need AI to find vulnerabilities, recommend fixes, and investigate threats around the clock. Doing that at scale takes serious computing power, and the cost can quickly add up. Built on Microsoft’s decades of proprietary security data and expertise, MAI Cyber 2 Flash is our latest specialist security model. It delivers leading performance on real-world security tasks at a fraction of the cost of larger models. And we’re bringing that capability directly into Microsoft’s security products. On CyberGym ‑ E2E 1 , a benchmark measuring real-world vulnerability discovery, MAI Cyber ",
+   "lines": [
+    "Microsoft AI introduced MAI Cyber 2 Flash, a specialist security model built on Microsoft's security data and expertise.",
+    "The company says it delivers leading performance on real-world security tasks at a fraction of the cost of larger models, and is being brought directly into Microsoft's security products.",
+    "Security teams may see lower AI compute costs for vulnerability discovery, fix recommendations, and threat investigation."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Microsoft AI (MAI) news (sitemap)",
+    "url": "https://microsoft.ai/news/introducing-mai-cyber-2-flash/"
+   },
+   "sourceId": "microsoft-ai",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": {
+    "model": "mai cyber 2 flash",
+    "kind": "release"
+   },
+   "score": 7,
+   "story": "ai:mai cyber 2 flash:release"
+  },
+  {
+   "id": "f1f79144",
+   "key": "https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash",
+   "time": "2026-12-03T22:34:18.000Z",
+   "seen": "2026-12-03T22:44:08.212Z",
+   "kind": "ai-model",
+   "tier": 2,
+   "headline": "Introducing mai code 2 and mai code 2 flash",
+   "summary": "Share this article LinkedIn (opens in a new tab) X (opens in a new tab) Facebook (opens in a new tab) MAI Code 2 and MAI Code 2 Flash : t wo new coding models built for everyday enterprise coding tasks , delivering leading performance at a fraction of the cost of competing models. Performance and speed for everyday coding MAI Code 2 is at the frontier of price-performance for common enterprise coding tasks and excels in taking code to production, deep debugging, multi-file implementation, repo-wide reasoning, and UI. It does all of this while also delivering changes code maintainers would merge, at a fraction of frontier cost. Meanwhile, MAI Code 2 Flash is designed for high-volume work such",
+   "lines": [
+    "Microsoft AI introduced MAI Code 2 and MAI Code 2 Flash, two coding models for everyday enterprise coding tasks.",
+    "MAI Code 2 is designed for taking code to production, deep debugging, multi-file implementation, repo-wide reasoning, and UI work, and MAI Code 2 Flash is designed for high-volume work.",
+    "The company says both deliver leading performance at a fraction of the cost of competing models, which may matter for development teams weighing AI coding tool costs."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Microsoft AI (MAI) news (sitemap)",
+    "url": "https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/"
+   },
+   "sourceId": "microsoft-ai",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": {
+    "model": "mai code 2",
+    "kind": "release"
+   },
+   "score": 7,
+   "story": "ai:mai code 2:release"
+  },
+  {
+   "id": "336cb0b0",
+   "key": "https://workspaceupdates.googleblog.com/2026/12/pre-launch-admin-controls-to-manage-room-controls-on-Google-Meet-hardware-devices-from-Companion-mode.html",
+   "time": "2026-12-03T19:50:49.254Z",
+   "seen": "2026-12-03T22:44:08.212Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Pre-launch admin controls to manage room controls on Google Meet hardware devices from Companion mode (turning on by default starting in January 2027)",
+   "summary": "Soon, meeting participants who join a Google Meet call in Companion mode on their personal laptop will be able to control the conference room's Google Meet hardware directly from their laptop. Once a participant is checked-in to the conference room via Automatic room check-in or Connect room, they can mute or unmute the room microphone, turn the room camera on or off, adjust camera framing, raise the room's hand, and manage room audio and video settings without needing to reach the tabletop touch controller or remote. To give administrators advance time to review and configure their fleet before this feature rolls out to end users in January 2027, we are launching the Remote room control adm",
+   "lines": [
+    "Google Workspace plans pre-launch admin controls for managing room controls on Google Meet hardware devices from Companion mode.",
+    "Participants joining from personal laptops will be able to mute or unmute the room microphone, turn the room camera on or off, adjust camera framing, raise the room's hand, and manage room audio and video settings.",
+    "The feature turns on by default starting in January 2027, giving administrators time to review and configure their device fleet beforehand.",
+    "IT admins can use the advance window to plan configuration for conference room hardware."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Google Workspace Updates",
+    "url": "http://workspaceupdates.googleblog.com/2026/12/pre-launch-admin-controls-to-manage-room-controls-on-Google-Meet-hardware-devices-from-Companion-mode.html"
+   },
+   "sourceId": "workspace-updates",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 5,
+   "story": null
+  },
+  {
+   "id": "2bd60a21",
+   "key": "https://bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts",
+   "time": "2026-12-03T22:14:03.000Z",
+   "seen": "2026-12-03T22:44:08.212Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
+   "summary": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]",
+   "lines": [
+    "Reported by BleepingComputer: Apple removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager.",
+    "The apps were used to steal access to Facebook accounts.",
+    "IT teams and business users managing Facebook ad accounts should verify that apps they install come from official sources."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 10,
+   "story": null
+  },
+  {
+   "id": "af72f523",
+   "key": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+   "time": "2026-12-03T17:45:35.000Z",
+   "seen": "2026-12-03T22:44:08.212Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+   "summary": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it. Some are using AI to collect and sort stolen credentials. Others are hiding malicious code in places few people think to check. Even security checks are being used as bait,",
+   "lines": [
+    "Reported by The Hacker News: this ThreatsDay roundup covers AI attacks hitting 100+ firms and a GPU root exploit, among 17 more stories.",
+    "Reported attack activity includes criminals using AI to collect and sort stolen credentials, hiding malicious code in less-checked places, and using security checks as bait.",
+    "Security teams may use these reports to review credential protection and code review practices."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "14 technology updates from official sources, updated hourly: L3Harris refuses to turn over logs from November ground stop issue, US says; Twitch names Stephen Gillett as CEO; he most recently worked at Verily and Google, where he oversaw health-tech and cyber-security initiatives; Walmart-owned Flip"
+ "description": "21 technology updates from official sources, updated hourly: L3Harris refuses to turn over logs from November ground stop issue, US says; Twitch names Stephen Gillett as CEO; he most recently worked at Verily and Google, where he oversaw health-tech and cyber-security initiatives; Walmart-owned Flip"
 }

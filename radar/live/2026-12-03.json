@@ -2,7 +2,7 @@
  "date": "2026-12-03",
  "title": "Tech news today, 3 December 2026",
  "published": "2026-12-03T03:43:44.046Z",
- "updated": "2026-12-03T20:43:58.542Z",
+ "updated": "2026-12-03T22:44:08.212Z",
  "items": [
   {
    "id": "189f0a2e",
@@ -676,27 +676,30 @@
   },
   {
    "id": "961a9c85",
-   "key": "https://gsmarena.com/google_rolls_out_gemini_4_live_with_faster_replies_and_live_translation-news-75747.php",
+   "key": "https://workspaceupdates.googleblog.com/2026/12/faster-more-accurate-real-time-speech-translation-in-Google-Meet-with-Gemini-4-Live-Translate.html",
    "time": "2026-12-03T06:40:02.000Z",
    "seen": "2026-12-03T12:43:57.766Z",
    "kind": "ai-model",
    "tier": 2,
-   "headline": "Google rolls out Gemini 4 Live with faster replies and live translation",
-   "summary": "Google has announced Gemini 4 Live and Gemini 4 Live Translate, building on Gemini 3.8 Live and Gemini 3.5 Live Translate. The company says the new models make real-time conversations and live speech translation feel more immediate, and both are starting to roll out today. Gemini 4 Live cuts the time to first audio by over 3x compared to Gemini 3.8 Live, down to 0.39 seconds from over a second. Developers can also adjust its thinking level, keeping simple turns quick and turning up the reasoning for harder, multi-step tasks. When that background work is needed, the model acknowledges...",
+   "headline": "Faster, more accurate real-time speech translation in Google Meet with Gemini 4 Live Translate",
+   "summary": "Starting today, real-time speech translation in Google Meet is upgrading to Gemini 4 Live Translate , our latest real-time speech-to-speech translation model. Building on our recent expansion to 63 languages across web, Android, and iOS (with listening support on Google Meet hardware devices), this update cuts initial translation wait times nearly in half so multilingual meetings move closer to the pace of live conversation. With Gemini 4 Live Translate in Google Meet, participants will experience: Faster translation start times: Cuts the typical wait before translated speech begins from over three seconds to under two seconds, helping listeners stay in step with the speaker and reducing awk",
    "lines": [
-    "Reported by GSMArena news: Google announced Gemini 4 Live and Gemini 4 Live Translate, building on Gemini 3.8 Live and Gemini 3.5 Live Translate, and both are starting to roll out.",
-    "Gemini 4 Live cuts time to first audio by over 3x compared with Gemini 3.8 Live, to 0.39 seconds from over a second.",
-    "Developers can adjust the model's thinking level, keeping simple turns quick and increasing reasoning for harder, multi-step tasks."
+    "Google Meet real-time speech translation is upgrading to Gemini 4 Live Translate, described as the latest real-time speech-to-speech translation model.",
+    "The update builds on Meet's recent expansion to 63 languages across web, Android, and iOS, with listening support on Google Meet hardware devices.",
+    "Translation start times drop from over three seconds to under two seconds, cutting initial wait times nearly in half.",
+    "Multilingual meetings may keep closer pace with live conversation, reducing awkward pauses."
    ],
    "linesBy": "claude",
    "source": {
-    "name": "GSMArena news",
-    "url": "https://www.gsmarena.com/google_rolls_out_gemini_4_live_with_faster_replies_and_live_translation-news-75747.php"
+    "name": "Google Workspace Updates",
+    "url": "http://workspaceupdates.googleblog.com/2026/12/faster-more-accurate-real-time-speech-translation-in-Google-Meet-with-Gemini-4-Live-Translate.html"
    },
-   "sourceId": "gsmarena-news",
+   "sourceId": "workspace-updates",
    "sourceMax": 3,
-   "reported": true,
-   "also": [],
+   "reported": false,
+   "also": [
+    "GSMArena news"
+   ],
    "post": null,
    "device": null,
    "ai": {
@@ -704,7 +707,8 @@
     "kind": "release"
    },
    "score": 6,
-   "story": "ai:gemini 4 live:release"
+   "story": "ai:gemini 4 live:release",
+   "upgradedAt": "2026-12-03T22:44:08.212Z"
   },
   {
    "id": "fa8a9aa4",
