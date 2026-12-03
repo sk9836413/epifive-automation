@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-03T20:43:58.542Z",
+ "lastScan": "2026-12-03T21:44:00.867Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -8789,12 +8789,14 @@
     "+2 exploited \"infected devices\"",
     "+1 user data or credentials exposed"
    ],
-   "status": "writing",
+   "status": "published",
    "hash": "a6b5c50",
    "kind": "new",
    "extra": true,
    "taskAt": "2026-12-03T20:43:58.542Z",
-   "attempts": 1
+   "attempts": 1,
+   "slug": "tzrat-android-malware-check-phone-remove",
+   "resultAt": "2026-12-03T20:53:59.501Z"
   },
   "https://zoho.com/blog/general/maintenancecanada26.html": {
    "title": "Planned Canada Data Center Maintenance on 13th December 2026 and 20th December 2026, between 00.00AM to 02.30AM EST",
@@ -13545,6 +13547,93 @@
    ],
    "status": "below",
    "hash": "adb7f63d"
+  },
+  "https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement": {
+   "title": "Supporting the U.S. government's guidance on post-quantum cryptography",
+   "link": "https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement/",
+   "source": "google-keyword",
+   "topic": "how-to-tips",
+   "category": "launch",
+   "date": "2026-12-03T12:54:00.000Z",
+   "updated": null,
+   "summary": "We've long said that the sooner organizations switch to post-quantum cryptography, the safer they’ll be. We’ve been championing this transition since 2015 — and we accel…",
+   "first": "2026-12-03T21:44:00.867Z",
+   "score": 2,
+   "reasons": [
+    "+2 user steps \"switch to\""
+   ],
+   "status": "below",
+   "hash": "f2698778"
+  },
+  "https://crowdstrike.com/en-us/blog/securing-kubernetes-falcon-runtime-protection": {
+   "title": "Beyond the Container: Securing Kubernetes from Audit Logs to Runtime",
+   "link": "https://www.crowdstrike.com/en-us/blog/securing-kubernetes-falcon-runtime-protection/",
+   "source": "crowdstrike-blog",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-03T06:00:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-03T21:44:00.867Z",
+   "score": -1,
+   "reasons": [
+    "-1 source crowdstrike-blog"
+   ],
+   "status": "below",
+   "hash": "8c27c87f"
+  },
+  "https://zscaler.com/blogs/company-news/accelerating-transition-post-quantum-security-zscaler-s-commitment": {
+   "title": "Accelerating the Transition to Post-Quantum Security: Zscaler’s Commitment",
+   "link": "https://www.zscaler.com/blogs/company-news/accelerating-transition-post-quantum-security-zscaler-s-commitment",
+   "source": "zscaler-news",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-03T21:26:00.000Z",
+   "updated": null,
+   "summary": "For several years, Zscaler has been preparing for the post-quantum era, investing in technology, contributing to industry standards, and helping customers advance their quantum readiness. Rapid advances in artificial intelligence and quantum computing reinforce the importance of this strategy and th",
+   "first": "2026-12-03T21:44:00.867Z",
+   "score": -4,
+   "reasons": [
+    "-1 source zscaler-news",
+    "-3 corporate/announcement \"Commitment\""
+   ],
+   "status": "below",
+   "hash": "d7a062bc"
+  },
+  "https://iru.com/blog/ai-agent-policy-2026": {
+   "title": "Nobody planned for 2026 to end with a policy for AI agents",
+   "link": "https://www.iru.com/blog/ai-agent-policy-2026",
+   "source": "iru-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-03T20:56:35.000Z",
+   "updated": null,
+   "summary": "AI agents moved onto every desktop in 2026, and shadow AI showed up in the breach reports. A ban feels safe, but it pushes work out of sight. Iru AI Governance lets IT decide tool by tool and enforce it on every Mac and Windows computer.",
+   "first": "2026-12-03T21:44:00.867Z",
+   "score": 1,
+   "reasons": [
+    "-2 source iru-blog",
+    "+3 niche (windows, mac, agents)"
+   ],
+   "status": "below",
+   "hash": "2243154f"
+  },
+  "https://machinelearning.apple.com/research/optimal-hypothesis-selection": {
+   "title": "Statistically Optimal and Near Linear Time Hypothesis Selection",
+   "link": "https://machinelearning.apple.com/research/optimal-hypothesis-selection",
+   "source": "apple-ml",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-03T00:00:00.000Z",
+   "updated": null,
+   "summary": "In hypothesis selection we are given n distributions q_1, …, q_n on a countable domain X and samples from an unknown distribution p. The goal is a distribution q with TV(p, q) ≤ α min_i TV(p, q_i) + ε. The factor α = 2 is optimal for algorithms using a number of samples from p that is independent of",
+   "first": "2026-12-03T21:44:00.867Z",
+   "score": -2,
+   "reasons": [
+    "-2 source apple-ml"
+   ],
+   "status": "below",
+   "hash": "ee2cbe62"
   }
  },
  "devices": {
