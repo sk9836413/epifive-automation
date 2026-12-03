@@ -11,3 +11,4 @@
 - 2026-11-29 | entra-id-dynamic-groups-rules | ig-en: https://www.instagram.com/reel/DgTxXBFhB7d/
 - 2026-11-30 | outlook-autodiscover-microsoft-365-troubleshooting | ig-en: https://www.instagram.com/reel/DgWOQdYRCjN/
 - 2026-12-01 | message-trace-exchange-online-get-messagetracev2 | ig-en: https://www.instagram.com/reel/DgZC9TRO0w8/
+- 2026-12-03 | veeam-data-platform-v13-2-upgrade-steps | ig-en: https://www.instagram.com/reel/DgeMj5xtW6w/
