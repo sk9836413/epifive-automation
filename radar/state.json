@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-03T03:43:44.046Z",
+ "lastScan": "2026-12-03T04:43:53.710Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -3193,23 +3193,6 @@
    ],
    "status": "below",
    "hash": "87b9e1db"
-  },
-  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64063": {
-   "title": "Money Market Operations as on November 27, 2026",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64063",
-   "source": "rbi-press",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-11-30T09:00:00.000Z",
-   "updated": null,
-   "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 7,47,993.99 5.73 4.30-6.50 I. Call Money 11,189.62 5.74 4.30-6.00 II. Triparty Repo 5,36,241.70 5.73 5.60-6.00 III. Market Repo 1,92,470.42 5.72 4",
-   "first": "2026-11-30T03:43:48.714Z",
-   "score": -1,
-   "reasons": [
-    "-1 source rbi-press"
-   ],
-   "status": "below",
-   "hash": "a667a8f6"
   },
   "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64065": {
    "title": "RBI to conduct Second Overnight Variable Rate Repo (VRR) auction under LAF on November 30, 2026",
@@ -10620,8 +10603,12 @@
     "+1 retirement/migration",
     "+8 M365 retirement due in 23 days"
    ],
-   "status": "queued",
-   "hash": "b587c1a1"
+   "status": "writing",
+   "hash": "b587c1a1",
+   "kind": "new",
+   "extra": false,
+   "taskAt": "2026-12-03T04:43:53.710Z",
+   "attempts": 1
   },
   "https://mc.merill.net/message/MC1575953": {
    "title": "MC1575953: Review max OS version limits as Windows 11 build revision numbers move to five digits",
@@ -11530,13 +11517,15 @@
     "+4 flagship AI model (Gemini 4 Live)",
     "+1 autocomplete (9)"
    ],
-   "status": "writing",
+   "status": "published",
    "hash": "ece1dc6",
    "story": "ai:gemini 4 live:release",
    "kind": "new",
    "extra": false,
    "taskAt": "2026-12-03T03:43:44.046Z",
-   "attempts": 1
+   "attempts": 1,
+   "slug": "gemini-4-live-translate-set-up-pricing",
+   "resultAt": "2026-12-03T03:53:53.239Z"
   },
   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects": {
    "title": "See what 14 builders are making with Gemini 4 models",
@@ -13243,6 +13232,44 @@
    ],
    "status": "below",
    "hash": "70287b9a"
+  },
+  "https://openai.com/index/joint-statement-post-quantum-cryptography": {
+   "title": "Joint statement on transition to post-quantum cryptography",
+   "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+   "source": "openai-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-02T08:00:00.000Z",
+   "updated": null,
+   "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+   "first": "2026-12-03T04:43:53.710Z",
+   "score": 3,
+   "reasons": [
+    "+2 source openai-news",
+    "+1 niche (openai)",
+    "+1 also on anthropic-news",
+    "-1 category (Security)"
+   ],
+   "status": "below",
+   "hash": "c6333c55"
+  },
+  "https://techcommunity.microsoft.com/t5/microsoft-365-blog/create-and-edit-diagrams-with-microsoft-visio-desktop-mcp/ba-p/4571756": {
+   "title": "Create and edit diagrams with Microsoft Visio Desktop MCP (Preview)",
+   "link": "https://techcommunity.microsoft.com/t5/microsoft-365-blog/create-and-edit-diagrams-with-microsoft-visio-desktop-mcp/ba-p/4571756",
+   "source": "tc-m365",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-02T17:21:54.000Z",
+   "updated": null,
+   "summary": "Today we're announcing the preview of Microsoft Visio Desktop MCP . It lets compatible AI clients, such as GitHub Copilot in Visual Studio Code, help create, read, and update diagrams directly in the Visio desktop app on your Windows PC. Visio Desktop MCP is a local Model Context Protocol (MCP) serv",
+   "first": "2026-12-03T04:43:53.710Z",
+   "score": 5,
+   "reasons": [
+    "+1 source tc-m365",
+    "+4 niche (copilot, windows, github copilot, agents)"
+   ],
+   "status": "below",
+   "hash": "41b3bbf"
   }
  },
  "devices": {
