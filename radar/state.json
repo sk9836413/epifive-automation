@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-03T04:43:53.710Z",
+ "lastScan": "2026-12-03T05:13:24.276Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -481,30 +481,6 @@
    "attempts": 1,
    "slug": "gemini-4-neon-use-pricing-availability",
    "resultAt": "2026-11-19T03:54:35.825Z"
-  },
-  "https://thehackernews.com/2026/11/php-warns-of-critical-security-flaws.html": {
-   "title": "PHP Warns of Critical Security Flaws Affecting All Supported Versions, Fixes Coming November 19",
-   "link": "https://thehackernews.com/2026/11/php-warns-of-critical-security-flaws.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-11-19T04:33:46.000Z",
-   "updated": null,
-   "summary": "The maintainers of the PHP programming language on Wednesday issued an advisory announcing an upcoming security release that addresses critical flaws. The release is scheduled for November 19, 2026, between 2 and 2:30 p.m. UTC. \"These releases are part of PHP's regular four-week release cycle and wi",
-   "first": "2026-11-19T05:13:16.704Z",
-   "score": 12,
-   "reasons": [
-    "+1 source thn",
-    "+2 vulnerability \"Flaws\"",
-    "+5 critical flaw in widely used software \"PHP\" / \"Critical\"",
-    "+2 user action \"Fixes\"",
-    "+2 corroborated by bleepingcomputer (php)",
-    "re-scored (was 5)",
-    "covered by /blog/php-security-release-november-2026-update"
-   ],
-   "status": "duplicate",
-   "hash": "65e27645",
-   "post": "php-security-release-november-2026-update"
   },
   "https://medianama.com/2026/11/223-payu-cloud-server-breach": {
    "title": "PayU loses Rs 25.67 crore in alleged cloud server breach; two arrested",
@@ -8231,8 +8207,12 @@
     "+1 user data or credentials exposed",
     "+1 autocomplete (8)"
    ],
-   "status": "queued",
-   "hash": "8e67d127"
+   "status": "writing",
+   "hash": "8e67d127",
+   "kind": "new",
+   "extra": true,
+   "taskAt": "2026-12-03T05:13:24.276Z",
+   "attempts": 1
   },
   "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html": {
    "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
@@ -10603,12 +10583,14 @@
     "+1 retirement/migration",
     "+8 M365 retirement due in 23 days"
    ],
-   "status": "writing",
+   "status": "published",
    "hash": "b587c1a1",
    "kind": "new",
    "extra": false,
    "taskAt": "2026-12-03T04:43:53.710Z",
-   "attempts": 1
+   "attempts": 1,
+   "slug": "connector-analytics-retirement-m365-admin-center",
+   "resultAt": "2026-12-03T04:54:03.767Z"
   },
   "https://mc.merill.net/message/MC1575953": {
    "title": "MC1575953: Review max OS version limits as Windows 11 build revision numbers move to five digits",
@@ -13270,6 +13252,23 @@
    ],
    "status": "below",
    "hash": "41b3bbf"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64109": {
+   "title": "Result of the Overnight Variable Rate Repo (VRR) auction held on December 03, 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64109",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-03T10:20:00.000Z",
+   "updated": null,
+   "summary": "Tenor 1-day Notified Amount (in ₹ crore) 1,00,000 Total amount of bids received (in ₹ crore) 88,150 Amount allotted (in ₹ crore) 88,150 Cut off Rate (%) 5.51 Weighted Average Rate (%) 5.52 Partial Allotment Percentage of bids received at cut off rate (%) NA Ajit Prasad Deputy General Manager (Commun",
+   "first": "2026-12-03T05:13:24.276Z",
+   "score": -1,
+   "reasons": [
+    "-1 source rbi-press"
+   ],
+   "status": "below",
+   "hash": "543a195f"
   }
  },
  "devices": {
