@@ -2,7 +2,7 @@
  "date": "2026-12-03",
  "title": "Tech news today, 3 December 2026",
  "published": "2026-12-03T03:43:44.046Z",
- "updated": "2026-12-03T14:16:41.726Z",
+ "updated": "2026-12-03T14:43:59.034Z",
  "items": [
   {
    "id": "189f0a2e",
@@ -1040,7 +1040,35 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "2cbfe6de",
+   "key": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+   "time": "2026-12-03T14:13:09.000Z",
+   "seen": "2026-12-03T14:43:59.034Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+   "summary": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality sector in Europe. \"Instead of a bogus MSI installer, the infostealer now arrives as a heavily obfuscated JScript file that unpacks a PowerShell stager, a small loader, a",
+   "lines": [
+    "Reported by The Hacker News: Cybersecurity researchers disclosed a new delivery chain used to deliver the Lunex information stealer and malware-as-a-service platform in attacks on European hospitality firms.",
+    "Instead of a bogus MSI installer, the infostealer now arrives as a JScript file that unpacks a PowerShell stager and a small loader. The lure is a fake Google Translate extension.",
+    "IT teams may want to review browser extension policies and script execution controls, since this delivery method differs from the earlier MSI-based approach."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "36 technology updates from official sources, updated hourly: Microsoft: November Windows updates break Autodesk cloud sync; Microsoft: Recent Windows updates cause boot issues on some PCs; Osaic Wealth data breach impacts personal info of 3.3 million people."
+ "description": "37 technology updates from official sources, updated hourly: Microsoft: November Windows updates break Autodesk cloud sync; Microsoft: Recent Windows updates cause boot issues on some PCs; Osaic Wealth data breach impacts personal info of 3.3 million people."
 }

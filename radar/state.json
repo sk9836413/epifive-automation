@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-03T14:16:41.726Z",
+ "lastScan": "2026-12-03T14:43:59.034Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -12792,6 +12792,59 @@
    ],
    "status": "below",
    "hash": "4264642"
+  },
+  "https://openai.com/business/customer-stories/intuit": {
+   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "link": "https://openai.com/business/customer-stories/intuit",
+   "source": "openai-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-03T14:00:00.000Z",
+   "updated": null,
+   "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+   "first": "2026-12-03T14:43:59.034Z",
+   "score": 1,
+   "reasons": [
+    "+2 source openai-news",
+    "+1 niche (openai)",
+    "-2 category (none)"
+   ],
+   "status": "below",
+   "hash": "126c8374"
+  },
+  "https://intuit.com/blog/innovative-thinking/tech-innovation/nightfalcon-context-aware-security-review": {
+   "title": "Open-sourcing NightFalcon: Intuit’s context-aware security harness",
+   "link": "https://www.intuit.com/blog/innovative-thinking/tech-innovation/nightfalcon-context-aware-security-review/",
+   "source": "intuit-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-03T14:00:00.000Z",
+   "updated": null,
+   "summary": "As AI-assisted coding accelerates development, security teams face a growing volume of code to review. Security issues that span multiple services are particularly difficult to detect because each service can appear to work correctly in isolation. Finding these issues requires understanding how the ",
+   "first": "2026-12-03T14:43:59.034Z",
+   "score": -2,
+   "reasons": [
+    "-2 source intuit-blog"
+   ],
+   "status": "below",
+   "hash": "f9ff47f2"
+  },
+  "https://blog.scalefusion.com/privilege-creep": {
+   "title": "What Is Privilege Creep? Causes, Detection, Removal, and Prevention",
+   "link": "https://blog.scalefusion.com/privilege-creep/",
+   "source": "scalefusion-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-03T14:38:04.000Z",
+   "updated": null,
+   "summary": "Privilege creep is the gradual accumulation of access rights that users or non-human identities no longer need. It often occurs when employees change roles, temporary assignments end, or application requirements change without a corresponding review of existing permissions. For IT and identity admin",
+   "first": "2026-12-03T14:43:59.034Z",
+   "score": -2,
+   "reasons": [
+    "-2 source scalefusion-blog"
+   ],
+   "status": "below",
+   "hash": "8d6ae382"
   }
  },
  "devices": {
