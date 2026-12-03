@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-03T15:44:10.376Z",
+ "lastScan": "2026-12-03T16:43:58.956Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -12879,6 +12879,60 @@
    ],
    "status": "below",
    "hash": "9f7ba9e9"
+  },
+  "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare": {
+   "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+   "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+   "source": "nvidia-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-03T16:00:33.000Z",
+   "updated": null,
+   "summary": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, s",
+   "first": "2026-12-03T16:43:58.956Z",
+   "score": 0,
+   "reasons": [
+    "-1 source nvidia-news",
+    "+1 niche (agents)"
+   ],
+   "status": "below",
+   "hash": "a5d2a7d8"
+  },
+  "https://intel.com/content/www/us/en/newsroom/news/client-computing/arc-pro-b65-super-workstation-graphics.html": {
+   "title": "Intel Launches New Intel® Arc™ Pro B65",
+   "link": "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/arc-pro-b65-super-workstation-graphics.html",
+   "source": "intel-newsroom",
+   "topic": "laptops-hardware",
+   "category": "launch",
+   "date": "2026-12-03T12:00:00.000Z",
+   "updated": null,
+   "summary": "Client Computing",
+   "first": "2026-12-03T16:43:58.956Z",
+   "score": 2,
+   "reasons": [
+    "-1 source intel-newsroom",
+    "+2 launch \"Launches\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "b0be5a61"
+  },
+  "https://dell.com/en-us/blog/smarter-power-how-ai-can-find-and-manage-energy": {
+   "title": "Smarter Power: How AI Can Find and Manage Energy",
+   "link": "https://www.dell.com/en-us/blog/smarter-power-how-ai-can-find-and-manage-energy",
+   "source": "dell-blog",
+   "topic": "laptops-hardware",
+   "category": "launch",
+   "date": "2026-12-03T16:00:00.000Z",
+   "updated": null,
+   "summary": "Explore how AI is driving new electricity demand and how it can help identify capacity, improve forecasting, and support grid-aware data centers.",
+   "first": "2026-12-03T16:43:58.956Z",
+   "score": -1,
+   "reasons": [
+    "-1 source dell-blog"
+   ],
+   "status": "below",
+   "hash": "4dd3e9dc"
   }
  },
  "devices": {
@@ -13040,7 +13094,7 @@
    "first": "2026-12-01T00:36:08.000Z",
    "decision": "parked",
    "key": "milestone:nvidia",
-   "title": "Nvidia unveils open-weight frontier models Nemotron 4 and its first decision model; Nemotron 4 Super will debut in early 2027, followed by Ultra and Lightning",
+   "title": "MiniMax launches M4, a 2.74T-parameter model it says runs more efficiently on Huawei Ascend 950DT chips than many smaller open-weight models do on Nvidia GB300s",
    "titles": [
     "Nvidia unveils Nemotron 4, its new open-weight frontier models, and a decision model; Nemotron 4 Super launches in early 2027, followed by Ultra and Lightning",
     "Nvidia unveils Kyber Galaxy, a space-designed AI system that packs 72 Rubin GPUs and 36 Vera CPUs into a compact box, set to launch via SpaceX in 2027",
@@ -13065,16 +13119,16 @@
     "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSEJhbWNaZEFyR1BZSkVQdTZacGtDQVktcEU5TnQ1NTBEa0ZwZl9iMDJqUGFVOENtUFZSNXdFR0dFM0hTSnVIWjZROHZMSGtpOGNGOFgzSDZhNGVkbUYyUUNaTTdsM1hfZUxoQ0RNYkk2SFE2akFBQ0VUZ0RaQVB1NWQwbHNsYnJ2Njk3ay1QbF9FZ2RVMVIzTE5VOG53U1FySnA3Mzk1Y2dRUUtNX09QTjVPRGZIMmo0NnFOSlhfSVk4eU5kVDJyWW9wUUZuT042NE1xRjI5Mms?oc=5",
     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNek5OQ2tlVm1EZy1Xenl0aXlaNXBNQnRaYTNpRXFjcmRFY3RjVFM4ZmVqV2F0ZTd1LUNYTDl5VGVGMkt0TndYb0JLZ1B2aEJWT0NqZnVUbVdwRzE3Nk10Qy1Xc1htZFg3NlRvQjN4ZV9rZEM3bE5XUWY0Vy12Y3VVWXpmQ2NGU3Rpb1ptUlVRdUFfZjhNTWpIWWU4enZtQ3MwYnNjbU94aDdiLXJKSEkxbW83c3JTTUNQc1owdnltcjNYUEhEdUNpTE10elQ1c0E0cHNSYlg3bDRGZlhmYWtEUzV4QQ?oc=5"
    ],
-   "link": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-03/minimax-unveils-new-ai-model-built-to-run-on-chinese-chips",
    "outlets": [
-    "CNBC"
+    "Bloomberg"
    ],
    "techmeme": true,
    "category": "launch",
    "topic": "ai-automation",
    "parkOnly": false,
-   "last": "2026-12-01T11:01:20.000Z",
-   "date": "2026-12-01T11:01:20.000Z",
+   "last": "2026-12-03T16:40:02.000Z",
+   "date": "2026-12-03T16:40:02.000Z",
    "score": 11,
    "ref": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
   },
@@ -13106,7 +13160,7 @@
    "first": "2026-12-01T04:11:06.000Z",
    "decision": "parked",
    "key": "ipo:anthropic",
-   "title": "Anthropic shakes off post-IPO slump to surpass debut opening price",
+   "title": "Sources: Nscale pushed its IPO until 2027, likely in March, as investor confidence in the AI buildout wavers; Nscale needs $30B+ for a data center for Anthropic",
    "titles": [
     "Anthropic shakes off post-IPO slump to surpass debut opening price",
     "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI",
@@ -13131,20 +13185,17 @@
     "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYzRzY0dydFU0dzIwVTZsQlNYYW5sNnZPbTAyeGZ6SlFQY0g4R3h3d1pqMUt6UmVQZHJuMmRNVWhMeUZTSlJoMnFFZVUzYktTQ2tuU055bVhBclpYVDY5UHJ5R2VTWTBLMldXS21Tc2hUYk15Q0JMWFhaRWthVHAtdE1PN1RkNjl4NV9POVpiUHN6cjFlRkhuTVlJajVCQUNPUmRkVG9rQUVqRDhDRDFkc2ktZkpEY0RKT2xpR1pLTlQtbDlwakE?oc=5",
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUEEwdTF5RzktUkRJVHk4YzgxbDBBSTlrSG1jc2p0RGlESnhEVm1VTmZKdEFRRG42MzFzcEJTT2FyWGRicS14OFRYODlKZnBDWmQ1WFE5Z0pKa2xiX2xhd014eHpRcHJGQXZZdnMyNnhkUHVmQThCT1pyLTBNWGdsWFM2eXgxSFg0aDJ6RzJFUkxkTU1Bc0tnTndOZVo0LUJWYXFGaExVTTRmN0wycmh4R29KeVJobDkwczVj?oc=5"
    ],
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTzhBOUdfbTNUTWdNWW9hanpQRXZrVjk5TEh4LTdaSXRmMTRjRWY0MFpDUkhWV0JhQnhlS2tPdHFOMzVPajNQSEU5QTJ3SWhmbkIzc3h3eF9IUFpLcnlSLXVCenh5YmlrWEQ4TmNiUGoyNndob3NMbEpsVFBqSVQyRTBWdkNGbFV1MXpZTU5UM3FjRlhzdkx6b1JobFZ4WV8xcm1EX1VseUpKNm90TUVZc0dzNklBRnRYYmJPQ0Y3dTlLamd1aFE?oc=5",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-03/nscale-pushes-planned-ipo-to-2027-piling-pressure-on-finances",
    "outlets": [
-    "Reuters",
-    "CNBC",
-    "Moneycontrol",
-    "Inc42"
+    "Bloomberg"
    ],
-   "techmeme": false,
+   "techmeme": true,
    "category": "launch",
    "topic": "ai-engineering",
    "parkOnly": false,
-   "last": "2026-12-02T10:33:48.000Z",
-   "date": "2026-12-02T10:33:48.000Z",
-   "score": 12,
+   "last": "2026-12-03T15:45:08.000Z",
+   "date": "2026-12-03T15:45:08.000Z",
+   "score": 11,
    "ref": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTzhBOUdfbTNUTWdNWW9hanpQRXZrVjk5TEh4LTdaSXRmMTRjRWY0MFpDUkhWV0JhQnhlS2tPdHFOMzVPajNQSEU5QTJ3SWhmbkIzc3h3eF9IUFpLcnlSLXVCenh5YmlrWEQ4TmNiUGoyNndob3NMbEpsVFBqSVQyRTBWdkNGbFV1MXpZTU5UM3FjRlhzdkx6b1JobFZ4WV8xcm1EX1VseUpKNm90TUVZc0dzNklBRnRYYmJPQ0Y3dTlLamd1aFE?oc=5"
   },
   "security:google|7978499d": {
