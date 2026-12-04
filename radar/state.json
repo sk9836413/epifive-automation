@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-04T19:43:59.278Z",
+ "lastScan": "2026-12-04T20:10:23.250Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -12000,12 +12000,14 @@
     "+2 user action \"mitigate\"",
     "+1 autocomplete (2)"
    ],
-   "status": "writing",
+   "status": "published",
    "hash": "ae634bb1",
    "kind": "new",
    "extra": true,
    "taskAt": "2026-12-04T19:43:59.278Z",
-   "attempts": 1
+   "attempts": 1,
+   "slug": "meta-eu-scam-ads-dsa-finding-what-to-do",
+   "resultAt": "2026-12-04T19:54:14.772Z"
   },
   "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64128": {
    "title": "Rate of interest on Government of India Floating Rate Bond 2031",
@@ -12936,6 +12938,81 @@
    ],
    "status": "below",
    "hash": "ea83b322"
+  },
+  "https://workspaceupdates.googleblog.com/2026/12/weekly-recap-12-04-2026.html": {
+   "title": "Google Workspace Weekly Recap - December 4, 2026",
+   "link": "http://workspaceupdates.googleblog.com/2026/12/weekly-recap-12-04-2026.html",
+   "source": "workspace-updates",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-04T19:57:17.609Z",
+   "updated": "2026-12-04T19:57:17.609Z",
+   "summary": "Clearer, consolidated in-meeting badges for recording, transcripts, and Take notes for me in Google Meet To make it clearer when a meeting is being captured, Google Meet on the web is introducing a consolidated Capturing badge in the top-right corner of the call window. | Learn more . Create and imp",
+   "first": "2026-12-04T20:10:23.250Z",
+   "score": 3,
+   "reasons": [
+    "+1 source workspace-updates",
+    "+3 niche (google workspace, google meet)",
+    "+2 launch \"introducing\"",
+    "-3 corporate/announcement \"Recap\""
+   ],
+   "status": "below",
+   "hash": "38a01ca9"
+  },
+  "https://blogs.vmware.com/cloud-foundation/2026/12/04/post-quantum-cryptography-vcf-update": {
+   "title": "Cryptography in VMware Cloud Foundation: An Update",
+   "link": "https://blogs.vmware.com/cloud-foundation/2026/12/04/post-quantum-cryptography-vcf-update/",
+   "source": "vmware-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-04T17:53:27.000Z",
+   "updated": null,
+   "summary": "In April 2026 we shared our roadmap for including post-quantum cryptography (PQC) in the VMware Cloud Foundation (VCF) platform. Since then, the US government has set new migration deadlines, validated cryptographic components have started to arrive, and industry standards have moved forward. PQC an",
+   "first": "2026-12-04T20:10:23.250Z",
+   "score": 3,
+   "reasons": [
+    "-1 source vmware-blog",
+    "+2 launch \"arrive\"",
+    "+2 user steps \"migration\""
+   ],
+   "status": "below",
+   "hash": "ba002809"
+  },
+  "https://backblaze.com/blog/ai-data-pipelines-from-ingestion-to-training-ready-data": {
+   "title": "AI Data Pipelines: From Ingestion to Training-Ready Data",
+   "link": "https://www.backblaze.com/blog/ai-data-pipelines-from-ingestion-to-training-ready-data/",
+   "source": "backblaze-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-04T20:05:45.000Z",
+   "updated": null,
+   "summary": "Build an AI data pipeline that keeps GPUs fed. The five stages, where storage fits in the AI pipeline, ETL vs. ELT, automation, and costs. The post AI Data Pipelines: From Ingestion to Training-Ready Data appeared first on Backblaze Blog | Cloud Storage & Cloud Backup",
+   "first": "2026-12-04T20:10:23.250Z",
+   "score": -1,
+   "reasons": [
+    "-1 source backblaze-blog"
+   ],
+   "status": "below",
+   "hash": "39925c38"
+  },
+  "https://changelog.shopify.com/posts/collect-additional-information-when-customers-first-sign-in": {
+   "title": "Collect additional information when customers first sign in",
+   "link": "https://changelog.shopify.com/posts/collect-additional-information-when-customers-first-sign-in",
+   "source": "shopify-changelog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-04T20:00:00.000Z",
+   "updated": null,
+   "summary": "When customers sign in to your store for the first time, you can now redirect them to a form that collects additional information like their name, birthday, or preferences. The form is optional for customers to complete and never blocks sign-in. This gives you a way to build complete customer profil",
+   "first": "2026-12-04T20:10:23.250Z",
+   "score": 2,
+   "reasons": [
+    "-2 source shopify-changelog",
+    "+2 launch \"you can now\"",
+    "+2 user steps \"you can\""
+   ],
+   "status": "below",
+   "hash": "7be95ecc"
   }
  },
  "devices": {
