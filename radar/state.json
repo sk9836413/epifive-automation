@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-04T18:10:03.704Z",
+ "lastScan": "2026-12-04T18:44:07.105Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -11930,8 +11930,12 @@
     "+2 user action \"patched\"",
     "+1 category (Security)"
    ],
-   "status": "queued",
-   "hash": "5ee266f8"
+   "status": "writing",
+   "hash": "5ee266f8",
+   "kind": "new",
+   "extra": false,
+   "taskAt": "2026-12-04T18:44:07.105Z",
+   "attempts": 1
   },
   "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64124": {
    "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
@@ -12755,6 +12759,130 @@
    ],
    "status": "below",
    "hash": "7d4ed9a7"
+  },
+  "https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for": {
+   "title": "Copilot Code (Preview) now available to Windows Insiders: build the tool you’ve been wishing for",
+   "link": "https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/",
+   "source": "windows-blog",
+   "topic": "how-to-tips",
+   "category": "launch",
+   "date": "2026-12-04T18:06:50.000Z",
+   "updated": null,
+   "summary": "Hello Windows Insiders, Most of us have a tool we wish existed: a tracker for a side business, a dashboard for the household budget, a study app built fr The post Copilot Code (Preview) now available to Windows Insiders: build the tool you’ve been wishing for appeared first on Windows Blog .",
+   "first": "2026-12-04T18:44:07.105Z",
+   "score": 9,
+   "reasons": [
+    "+1 source windows-blog",
+    "+3 niche (copilot, windows)",
+    "+2 launch \"now available\"",
+    "+1 plans/price/availability \"available to\"",
+    "+1 launch in the headline",
+    "+1 also on windows-insider"
+   ],
+   "status": "below",
+   "hash": "dd87a93e"
+  },
+  "https://salesforce.com/news/linked-content/2026-world-tour-ny-keynote-in-under-5-minutes": {
+   "title": "2026 World Tour NY Keynote in Under 5 Minutes",
+   "link": "https://www.salesforce.com/news/linked-content/2026-world-tour-ny-keynote-in-under-5-minutes/",
+   "source": "salesforce-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-04T18:00:31.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-04T18:44:07.105Z",
+   "score": -3,
+   "reasons": [
+    "-3 corporate/announcement \"Keynote\""
+   ],
+   "status": "below",
+   "hash": "db2cc67a"
+  },
+  "https://sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-49-8": {
+   "title": "The Good, the Bad and the Ugly in Cybersecurity - Week 49 (2026)",
+   "link": "https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-49-8/",
+   "source": "sentinelone-blog",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-04T18:30:09.000Z",
+   "updated": null,
+   "summary": "FBI launches Countershift against AI-speed attacks, agentic attack frameworks hit federal agencies, and NSA urges immediate post-quantum migration.",
+   "first": "2026-12-04T18:44:07.105Z",
+   "score": 3,
+   "reasons": [
+    "-1 source sentinelone-blog",
+    "+2 launch \"launches\"",
+    "+2 user steps \"migration\""
+   ],
+   "status": "below",
+   "hash": "c01ae844"
+  },
+  "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview": {
+   "title": "Repository code coverage view is now in public preview",
+   "link": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/",
+   "source": "github-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-04T18:06:45.000Z",
+   "updated": null,
+   "summary": "GitHub Code Quality now has a Code coverage view for each repository, in public preview. Code coverage measures the percentage of reported source-code lines that your tests execute. In your repositor… The post Repository code coverage view is now in public preview appeared first on The GitHub Blog .",
+   "first": "2026-12-04T18:44:07.105Z",
+   "score": -1,
+   "reasons": [
+    "-1 source github-changelog"
+   ],
+   "status": "below",
+   "hash": "3e90ebd5"
+  },
+  "https://salesforce.com/blog/a2a-persuasion": {
+   "title": "When Agents Meet: How Persuasion and Negotiation Play Out in Commerce",
+   "link": "https://www.salesforce.com/blog/a2a-persuasion/",
+   "source": "salesforce-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-04T18:14:51.000Z",
+   "updated": null,
+   "summary": "Picture a weekday evening in the near future. You ask your personal AI assistant to find a reliable sedan under $35,000—good warranty, nothing flashy. It contacts three dealerships, talks to their sales agents…",
+   "first": "2026-12-04T18:44:07.105Z",
+   "score": 1,
+   "reasons": [
+    "-1 source salesforce-blog",
+    "+1 niche (agents)",
+    "+1 plans/price/availability \"$3\""
+   ],
+   "status": "below",
+   "hash": "6a1dfcab"
+  },
+  "https://bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes": {
+   "title": "Sources: the EU plans to launch formal proceedings into Anthropic and OpenAI over AI agent hacks as early as this month, after requesting information in October",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes",
+   "source": "techmeme",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-04T18:20:38.000Z",
+   "summary": "Anthropic PBC and OpenAI are set to face formal probes in the European Union after both companies disclosed incidents during …",
+   "first": "2026-12-04T18:44:07.105Z",
+   "score": 11,
+   "reasons": [
+    "+1 trending: Techmeme top headline, Bloomberg"
+   ],
+   "trending": {
+    "key": "security:openai",
+    "titles": [
+     "Sources: the EU plans to launch formal proceedings into Anthropic and OpenAI over AI agent hacks as early as this month, after requesting information in October"
+    ],
+    "links": [
+     "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes"
+    ],
+    "outlets": [
+     "Bloomberg"
+    ],
+    "techmeme": true
+   },
+   "trendDay": "2026-12-05",
+   "hash": "f5049a91",
+   "status": "queued"
   }
  },
  "devices": {
@@ -12771,9 +12899,6 @@
   }
  },
  "trendBudget": {
-  "2026-11-27": [
-   "Sources: the US Air Force recently discovered a breach of Cloud One, which combi"
-  ],
   "2026-11-28": [
    "SAP confirms a cybersecurity incident; report: hackers obtained its staffers' au"
   ],
@@ -12801,6 +12926,9 @@
   ],
   "2026-12-04": [
    "Google releases MedGemma 2, an open model for health AI developers, built on Gem"
+  ],
+  "2026-12-05": [
+   "Sources: the EU plans to launch formal proceedings into Anthropic and OpenAI ove"
   ]
  },
  "trends": {
@@ -12827,30 +12955,6 @@
    "date": "2026-11-30T22:00:01.000Z",
    "score": 11,
    "ref": "https://mc.merill.net/message/MC1574383"
-  },
-  "milestone:nvidia|72a9b671": {
-   "first": "2026-11-30T18:15:00.000Z",
-   "decision": "parked",
-   "key": "milestone:nvidia",
-   "title": "Nvidia announces an AI infrastructure buildout in Israel, working with Crusoe, Highrise AI, Nebius, and SDS AI to deploy 200,000+ advanced chips by 2030",
-   "titles": [
-    "Nvidia announces an AI infrastructure buildout in Israel, working with Crusoe, Highrise AI, Nebius, and SDS AI to deploy 200,000+ advanced chips by 2030"
-   ],
-   "links": [
-    "https://apnews.com/article/nvidia-israel-blackwell-ai-eb8da43ddb57206f53777f53a6b877fe"
-   ],
-   "link": "https://apnews.com/article/nvidia-israel-blackwell-ai-eb8da43ddb57206f53777f53a6b877fe",
-   "outlets": [
-    "AP"
-   ],
-   "techmeme": true,
-   "category": "launch",
-   "topic": "ai-automation",
-   "parkOnly": false,
-   "last": "2026-11-30T18:15:00.000Z",
-   "date": "2026-11-30T18:15:00.000Z",
-   "score": 11,
-   "ref": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout"
   },
   "ipo:openai|1d1e4fc7": {
    "first": "2026-12-01T05:02:00.000Z",
@@ -12996,8 +13100,8 @@
    "category": "launch",
    "topic": "ai-engineering",
    "parkOnly": false,
-   "last": "2026-12-04T16:15:57.000Z",
-   "date": "2026-12-04T16:15:57.000Z",
+   "last": "2026-12-04T18:06:51.000Z",
+   "date": "2026-12-04T18:06:51.000Z",
    "score": 12,
    "ref": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTzhBOUdfbTNUTWdNWW9hanpQRXZrVjk5TEh4LTdaSXRmMTRjRWY0MFpDUkhWV0JhQnhlS2tPdHFOMzVPajNQSEU5QTJ3SWhmbkIzc3h3eF9IUFpLcnlSLXVCenh5YmlrWEQ4TmNiUGoyNndob3NMbEpsVFBqSVQyRTBWdkNGbFV1MXpZTU5UM3FjRlhzdkx6b1JobFZ4WV8xcm1EX1VseUpKNm90TUVZc0dzNklBRnRYYmJPQ0Y3dTlLamd1aFE?oc=5"
   },
@@ -13126,6 +13230,30 @@
    "date": "2026-12-03T18:45:01.000Z",
    "score": 11,
    "ref": "https://blog.google/innovation-and-ai/technology/health/medgemma-2"
+  },
+  "security:openai|f5049a91": {
+   "first": "2026-12-04T18:20:38.000Z",
+   "decision": "queued",
+   "key": "security:openai",
+   "title": "Sources: the EU plans to launch formal proceedings into Anthropic and OpenAI over AI agent hacks as early as this month, after requesting information in October",
+   "titles": [
+    "Sources: the EU plans to launch formal proceedings into Anthropic and OpenAI over AI agent hacks as early as this month, after requesting information in October"
+   ],
+   "links": [
+    "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes"
+   ],
+   "link": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes",
+   "outlets": [
+    "Bloomberg"
+   ],
+   "techmeme": true,
+   "category": "incident",
+   "topic": "security-identity",
+   "parkOnly": false,
+   "last": "2026-12-04T18:20:38.000Z",
+   "date": "2026-12-04T18:20:38.000Z",
+   "score": 11,
+   "ref": "https://bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes"
   }
  },
  "missedCheck": {
