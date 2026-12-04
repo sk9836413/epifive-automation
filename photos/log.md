@@ -22,3 +22,4 @@
 - 2026-12-01 | marketplace-scams-facebook-offerup-craigslist-avoid | slides 7 (planned) | fb: https://www.facebook.com/1428744796978054_122128764363497479 | ig: error POST /17841419378128248/media_publish: An unexpected error has occurred. Please retry your request later. (code 2)
 - 2026-12-02 | zelle-venmo-cash-app-scam-what-to-do | slides 6 (planned) | fb: https://www.facebook.com/1428744796978054_122129068071497479 | ig: https://www.instagram.com/p/DgcZmYijVI4/
 - 2026-12-03 | credit-freeze-vs-fraud-alert-us-bureaus | slides 8 (planned) | fb: https://www.facebook.com/1428744796978054_122129316765497479 | ig: https://www.instagram.com/p/DgeizwJDfKX/
+- 2026-12-04 | iphone-stolen-device-protection-explained | slides 8 (planned) | fb: https://www.facebook.com/1428744796978054_122129587185497479 | ig: https://www.instagram.com/p/DghBxzkDQrq/
