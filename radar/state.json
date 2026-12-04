@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-03T23:43:58.226Z",
+ "lastScan": "2026-12-04T07:08:00.707Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -565,69 +565,6 @@
    "attempts": 1,
    "slug": "vmware-vcenter-cve-2026-123890-patch-check",
    "resultAt": "2026-11-20T03:53:45.672Z"
-  },
-  "https://mc.merill.net/message/MC1560929": {
-   "title": "MC1560929: Updates to Workforce Insights Agent (Frontier) for Admins in Microsoft 365 Copilot",
-   "link": "https://mc.merill.net/message/MC1560929",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-11-20T00:13:14.000Z",
-   "updated": null,
-   "summary": "Microsoft 365 Copilot's Workforce Insights Agent (Frontier) adds a workspace for admins to configure organizational data and context, improving AI-driven responses. Rolling out mid-November 2026 for Frontier tenants, it requires specific admin roles and licensing, with controls for data access, conf",
-   "first": "2026-11-20T03:43:42.909Z",
-   "score": 6,
-   "reasons": [
-    "-2 source mc-merill",
-    "+4 niche (copilot, microsoft 365, agent)",
-    "+2 launch \"Rolling out\"",
-    "+2 user steps \"configure\""
-   ],
-   "status": "below",
-   "hash": "52bcb070"
-  },
-  "https://mc.merill.net/message/MC1560916": {
-   "title": "MC1560916: Microsoft Copilot: GPT-6.2 Sol and Astra rolling out",
-   "link": "https://mc.merill.net/message/MC1560916",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-11-19T23:58:17.000Z",
-   "updated": null,
-   "summary": "Microsoft Copilot is expanding AI model options with GPT-6.2 Sol and Astra, rolling out across Cowork, Copilot Studio, Word, Excel, PowerPoint, and Chat. Astra requires enabling the OpenAI subprocessor. Users with appropriate licenses and configurations get default access; no action is needed but re",
-   "first": "2026-11-20T03:43:42.909Z",
-   "score": 5,
-   "reasons": [
-    "-2 source mc-merill",
-    "+4 niche (copilot, openai, excel)",
-    "+2 launch \"rolling out\"",
-    "+1 launch in the headline",
-    "same story as \"Introducing GPT-6.2 Astra and Sol\""
-   ],
-   "status": "duplicate",
-   "hash": "51648f5a",
-   "story": "ai:gpt-6.2:release"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-nested-virtualization": {
-   "title": "AgentCore runtime instances now support Nested Virtualization",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-nested-virtualization/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-19T10:00:00.000Z",
-   "updated": null,
-   "summary": "Amazon Bedrock AgentCore runtime instances now support nested virtualization, so your agents can run their own virtual machines and emulators inside a session with Kernel-based Virtual Machine (KVM). Runtime instances run your agents on Amazon EC2 instances while AgentCore handles provisioning, patc",
-   "first": "2026-11-20T03:43:42.909Z",
-   "score": 6,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+3 niche (android, agents)",
-    "+2 launch \"now support\"",
-    "+2 user steps \"turn on\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "a19e75d"
   },
   "https://bleepingcomputer.com/news/security/f5-releases-emergency-patches-for-critical-big-ip-rce-flaws": {
    "title": "F5 releases emergency patches for critical BIG-IP RCE flaws",
@@ -3218,41 +3155,6 @@
    "status": "below",
    "hash": "cdfd5ee0"
   },
-  "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers": {
-   "title": "AWS builds new paths from idea to app for developers",
-   "link": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/",
-   "source": "aws-news-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-01T03:30:48.000Z",
-   "updated": null,
-   "summary": "AWS makes it easier for developers and their coding agents to go from idea to app, with the new AWS Amplify for modern web app deployment, shared Kiro Crew for teams, AWS Emulator, Lambda Web Functions, and more.",
-   "first": "2026-12-01T03:43:47.184Z",
-   "score": 0,
-   "reasons": [
-    "+1 niche (agents)",
-    "-1 narrow audience \"developers\""
-   ],
-   "status": "below",
-   "hash": "f22c4263"
-  },
-  "https://news.samsung.com/global/flaktgroup-wins-trailblazer-award-at-2026-microsoft-supplier-prestige-awards": {
-   "title": "FläktGroup Wins Trailblazer Award at 2026 Microsoft Supplier Prestige Awards",
-   "link": "https://news.samsung.com/global/flaktgroup-wins-trailblazer-award-at-2026-microsoft-supplier-prestige-awards",
-   "source": "samsung-global",
-   "topic": "mobiles",
-   "category": "launch",
-   "date": "2026-12-01T08:00:00.000Z",
-   "updated": null,
-   "summary": "Samsung Electronics today announced that FläktGroup, a Samsung company, received the Trailblazer Award at the 2026 Microsoft Supplier Prestige Awards. It is an awards program led and managed by Microsoft’s Global Supply Chain organization, recognizing supplier innovation that delivers measurable imp",
-   "first": "2026-12-01T03:43:47.184Z",
-   "score": -3,
-   "reasons": [
-    "-3 corporate/announcement \"Award\""
-   ],
-   "status": "below",
-   "hash": "24f261cc"
-  },
   "https://status.cloud.microsoft/#2026-12-01-some-users-in-the-united-states-may-see-delays-of-up-to-an-h": {
    "title": "Some users in the United States may see delays of up to an hour in mail flow when using Microsoft Outlook",
    "link": "https://status.cloud.microsoft/#2026-12-01-some-users-in-the-united-states-may-see-delays-of-up-to-an-h",
@@ -3278,163 +3180,6 @@
    ],
    "backlog": "teams-not-working-today-fix-windows-mac-us"
   },
-  "https://microsoft.com/microsoft-365/roadmap?id=582254": {
-   "title": "Microsoft Teams: Sensitivity label inheritance for meeting recordings and notes",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582254",
-   "source": "m365-roadmap",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-11-30T23:56:15.000Z",
-   "updated": "2026-11-30T23:56:15.000Z",
-   "summary": "Meeting recordings and notes now automatically inherit your meeting’s sensitivity label. When admins enable label inheritance in the sensitivity label policy, any labeled meeting applies the same label to its MP4 recording and Loop note, ensuring access controls and data handling rules carry forward",
-   "first": "2026-12-01T03:43:47.184Z",
-   "score": 1,
-   "reasons": [
-    "-1 source m365-roadmap",
-    "+4 niche (copilot, microsoft teams, agent)",
-    "+2 user steps \"enable\"",
-    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
-   ],
-   "status": "below",
-   "hash": "235d0983"
-  },
-  "https://microsoft.com/microsoft-365/roadmap?id=582072": {
-   "title": "Dynamics 365 Sales: Configure the fields AI-powered Data Enrichment updates and test the agent before rollout",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582072",
-   "source": "m365-roadmap",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-11-30T23:56:15.000Z",
-   "updated": "2026-11-30T23:56:15.000Z",
-   "summary": "AI-powered Data Enrichment now shows admins which fields the agent updates and lets them test it on a sample email or meeting before sellers see any suggestions. Both are available automatically in the Data Enrichment settings, so admins can tune the agent on their own data and roll it out with conf",
-   "first": "2026-12-01T03:43:47.184Z",
-   "score": -1,
-   "reasons": [
-    "-1 source m365-roadmap",
-    "+1 niche (agent)",
-    "+2 user steps \"Configure\"",
-    "+1 plans/price/availability \"rollout\"",
-    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
-   ],
-   "status": "below",
-   "hash": "83508607"
-  },
-  "https://microsoft.com/microsoft-365/roadmap?id=581902": {
-   "title": "Dynamics 365 Project Operations: Project Level Policy Documents",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581902",
-   "source": "m365-roadmap",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-11-30T23:56:15.000Z",
-   "updated": "2026-11-30T23:56:15.000Z",
-   "summary": "Lets projects use their own time, expense, and material policy documents when the Approvals Agent reviews submitted entries. Project-specific rules can reflect individual customer agreements or delivery requirements, while organization-wide policies remain the fallback for entry types without a proj",
-   "first": "2026-12-01T03:43:47.184Z",
-   "score": -5,
-   "reasons": [
-    "-1 source m365-roadmap",
-    "+1 niche (agent)",
-    "-5 category (In development, General Availability, Preview)"
-   ],
-   "status": "below",
-   "hash": "26aba7d7"
-  },
-  "https://microsoft.com/microsoft-365/roadmap?id=581892": {
-   "title": "Microsoft Teams: Make hybrid meetings feel like everyone's in the room",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581892",
-   "source": "m365-roadmap",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-11-30T23:56:15.000Z",
-   "updated": "2026-11-30T23:56:15.000Z",
-   "summary": "Help remote attendees see who's in the room and feel like part of the conversation. In meetings in Teams Rooms on Android with Cloud IntelliFrame, Teams recognizes you, adds you to the meeting roster and adjusts camera views to frame the people in the room. To get started, enroll your face profile i",
-   "first": "2026-12-01T03:43:47.184Z",
-   "score": 1,
-   "reasons": [
-    "-1 source m365-roadmap",
-    "+4 niche (microsoft teams, android)",
-    "+2 user steps \"get started\"",
-    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
-   ],
-   "status": "below",
-   "hash": "55fc6cde"
-  },
-  "https://microsoft.com/microsoft-365/roadmap?id=581795": {
-   "title": "Microsoft Copilot (Microsoft 365): Customize copy behavior on Copilot",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581795",
-   "source": "m365-roadmap",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-11-30T23:56:15.000Z",
-   "updated": "2026-11-30T23:56:15.000Z",
-   "summary": "Customize how citations are copied Choose whether citations are included when you copy a Copilot response. Keep Copy with sources turned on to include citations with your copied content, making it easier to preserve and reference the original sources. Turn it off when you want clean text that’s read",
-   "first": "2026-12-01T03:43:47.184Z",
-   "score": 1,
-   "reasons": [
-    "-1 source m365-roadmap",
-    "+4 niche (copilot, microsoft 365)",
-    "+2 user steps \"Turn it off\"",
-    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
-   ],
-   "status": "below",
-   "hash": "2062d3ac"
-  },
-  "https://microsoft.com/microsoft-365/roadmap?id=581789": {
-   "title": "Power Automate: Find UI elements visually with computer vision in desktop flows",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581789",
-   "source": "m365-roadmap",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-11-30T23:56:15.000Z",
-   "updated": "2026-11-30T23:56:15.000Z",
-   "summary": "Power Automate for desktop brings computer vision to UI automation. Desktop flows can now see the screen the way a person does. They find buttons, fields and other elements by how they look, not only by an app's internal structure. Makers can automate screens that were hard or impossible to reach be",
-   "first": "2026-12-01T03:43:47.184Z",
-   "score": -6,
-   "reasons": [
-    "-1 source m365-roadmap",
-    "-5 category (In development, General Availability, Preview)"
-   ],
-   "status": "below",
-   "hash": "52d748b1"
-  },
-  "https://microsoft.com/microsoft-365/roadmap?id=581788": {
-   "title": "Power Automate: Automatically create and maintain tests for desktop flows with AI assisted testing",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581788",
-   "source": "m365-roadmap",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-11-30T23:56:15.000Z",
-   "updated": "2026-11-30T23:56:15.000Z",
-   "summary": "The AI assisted testing feature automatically creates test cases for desktop flows in Power Automate for desktop. As makers create new flows or change their flows, AI monitors the flow and either creates new tests or updates existing tests to keep them in line with the latest logic without manual up",
-   "first": "2026-12-01T03:43:47.184Z",
-   "score": -5,
-   "reasons": [
-    "-1 source m365-roadmap",
-    "+1 plans/price/availability \"region\"",
-    "-5 category (In development, General Availability, Preview)"
-   ],
-   "status": "below",
-   "hash": "5e1e2751"
-  },
-  "https://microsoft.com/microsoft-365/roadmap?id=581787": {
-   "title": "Power Automate: Get help while you build desktop flows with AI assisted authoring",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581787",
-   "source": "m365-roadmap",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-11-30T23:56:15.000Z",
-   "updated": "2026-11-30T23:56:15.000Z",
-   "summary": "AI-assisted authoring works alongside makers as they build desktop flows. It points out issues early and explains errors, design problems, and rule violations in plain language, then guides makers step-by-step to fix them. Makers can also ask questions about their flow, get summaries, and add or cha",
-   "first": "2026-12-01T03:43:47.184Z",
-   "score": -8,
-   "reasons": [
-    "-1 source m365-roadmap",
-    "+2 user steps \"step-by-step\"",
-    "-4 customer story",
-    "-5 category (In development, General Availability, Preview)"
-   ],
-   "status": "below",
-   "hash": "9e0c8b9a"
-  },
   "https://microsoft.com/microsoft-365/roadmap?id=581736": {
    "title": "Microsoft Copilot (Microsoft 365): Enhanced prompt categories for Microsoft 365 Copilot",
    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581736",
@@ -3457,321 +3202,6 @@
    "hash": "2d1dee6a",
    "backlog": "purview-dlp-copilot-prompts-sensitive-info",
    "post": "copilot-interactions-audit-retention-ediscovery"
-  },
-  "https://microsoft.com/microsoft-365/roadmap?id=580485": {
-   "title": "Dynamics 365 Customer Insights - Data: Monitor capacity and quota usage",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=580485",
-   "source": "m365-roadmap",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-11-30T23:56:15.000Z",
-   "updated": "2026-11-30T23:56:15.000Z",
-   "summary": "A new Quota page in Dynamics 365 Customer Insights - Data provides administrators with a centralized view of their organization's unified persons entitlement and current usage. The quota page shows the total usage across all the Customer Insights - Data instances in your tentant, making it easier th",
-   "first": "2026-12-01T03:43:47.184Z",
-   "score": 0,
-   "reasons": [
-    "-1 source m365-roadmap",
-    "+1 category (Launched, General Availability, Worldwide (Standard Multi-Tenant))"
-   ],
-   "status": "below",
-   "hash": "2487df64"
-  },
-  "https://microsoft.com/microsoft-365/roadmap?id=579891": {
-   "title": "PowerPoint: Customize your Presenter view layout",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=579891",
-   "source": "m365-roadmap",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-11-30T23:56:15.000Z",
-   "updated": "2026-11-30T23:56:15.000Z",
-   "summary": "New controls in Presenter view will let you reposition and resize the speaker notes, set speaker notes to a specific text size, and customize the position of slides and notes into a view that works for you. The existing layout will remain the default unless you change it. GA date: January CY2027",
-   "first": "2026-12-01T03:43:47.184Z",
-   "score": -4,
-   "reasons": [
-    "-1 source m365-roadmap",
-    "+1 niche (powerpoint)",
-    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
-   ],
-   "status": "below",
-   "hash": "bbf84c62"
-  },
-  "https://microsoft.com/microsoft-365/roadmap?id=577395": {
-   "title": "Dynamics 365 Contact Center: Let representatives set next presence to handle routing of work items",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=577395",
-   "source": "m365-roadmap",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-11-30T23:56:15.000Z",
-   "updated": "2026-11-30T23:56:15.000Z",
-   "summary": "When enabled by administrators, next presence lets service representatives schedule a future presence status, such as Away , Do Not Disturb , or Offline , while they are still handling active customer conversations. When a representative selects a new presence status, the system marks it as pending ",
-   "first": "2026-12-01T03:43:47.184Z",
-   "score": 0,
-   "reasons": [
-    "-1 source m365-roadmap",
-    "+1 category (Launched, General Availability, Worldwide (Standard Multi-Tenant))"
-   ],
-   "status": "below",
-   "hash": "4377f7f6"
-  },
-  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64088": {
-   "title": "Money Market Operations as on November 30, 2026",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64088",
-   "source": "rbi-press",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-12-01T09:00:00.000Z",
-   "updated": null,
-   "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 7,61,237.84 5.66 4.30-5.99 I. Call Money 13,458.40 5.72 4.30-5.85 II. Triparty Repo 5,43,690.00 5.64 5.20-5.76 III. Market Repo 1,95,454.19 5.70 4",
-   "first": "2026-12-01T03:43:47.184Z",
-   "score": -1,
-   "reasons": [
-    "-1 source rbi-press"
-   ],
-   "status": "below",
-   "hash": "d1c61994"
-  },
-  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64087": {
-   "title": "Change of Name of Andhra Pradesh Regional Office to Amaravati Regional Office",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64087",
-   "source": "rbi-press",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-12-01T09:00:00.000Z",
-   "updated": null,
-   "summary": "Reference is invited to Press Release dated June 16, 2025 , on relocation of Andhra Pradesh Regional Office to Vijayawada. The Reserve Bank of India hereby notifies that the “ Andhra Pradesh Regional Office ” has been renamed as “ Amaravati Regional Office ” with effect from December 01, 2026 . The ",
-   "first": "2026-12-01T03:43:47.184Z",
-   "score": 0,
-   "reasons": [
-    "-1 source rbi-press",
-    "+1 plans/price/availability \"India\""
-   ],
-   "status": "below",
-   "hash": "9051e77c"
-  },
-  "https://blogs.vmware.com/vmware-japan/2026/12/vmware-cloud-foundation-9-1-2-newfleetandinfrafunc.html": {
-   "title": "VMware Cloud Foundation 9.1.2 のフリートおよびインフラストラクチャ運用新機能",
-   "link": "https://blogs.vmware.com/vmware-japan/2026/12/vmware-cloud-foundation-9-1-2-newfleetandinfrafunc.html",
-   "source": "vmware-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-01T02:32:30.000Z",
-   "updated": null,
-   "summary": "VMware Cloud Foundation（VCF）9.1.2 では、フリート管理、セキュリティ、日常業務を改善するために VCF Operations に複数の機能強化が導入され、お客様のプライベートクラウドの導入がより容易になりました。これらの機能は、多くの手動ステップを排除することで、プライベートクラウドのデプロイ、パッチ適用プロセス、トラブルシューティングを改善するように設計されています。 例えば、IT チームは仮想マシン（VM）と同等の深いオブザーバビリティ（可観測性）で Kubernetes コンテナを監視できるようになりました。また、VCF 9.1.2 では「VCF AI ア",
-   "first": "2026-12-01T03:43:47.184Z",
-   "score": -1,
-   "reasons": [
-    "-1 source vmware-blog"
-   ],
-   "status": "below",
-   "hash": "506c34f4"
-  },
-  "https://blog.cloudflare.com/pq-is-still-safe": {
-   "title": "Post-quantum cryptography is still safe",
-   "link": "https://blog.cloudflare.com/pq-is-still-safe/",
-   "source": "cloudflare-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-01T01:04:14.000Z",
-   "updated": null,
-   "summary": "Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer than the life of the galaxy. Your encrypted data and Internet connections are still safe. Here's what the research shows.",
-   "first": "2026-12-01T03:43:47.184Z",
-   "score": 0,
-   "reasons": [
-    "-1 source cloudflare-blog",
-    "+1 niche (galaxy)"
-   ],
-   "status": "below",
-   "hash": "4ad408ab"
-  },
-  "https://elevenlabs.io/blog/connect-an-ai-phone-agent": {
-   "title": "How to connect an AI phone agent to a phone number: Twilio, SIP trunk, or register call",
-   "link": "https://elevenlabs.io/blog/connect-an-ai-phone-agent",
-   "source": "elevenlabs-blog",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-11-30T12:00:00.000Z",
-   "updated": null,
-   "summary": "Connect an AI phone agent to a phone number with Twilio import, a register call endpoint, or SIP trunking. Compare options, transfers, and testing.",
-   "first": "2026-12-01T03:43:47.184Z",
-   "score": 1,
-   "reasons": [
-    "-2 source elevenlabs-blog",
-    "+1 niche (agent)",
-    "+2 user steps \"How to\""
-   ],
-   "status": "below",
-   "hash": "e6c94a37"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-adaptive-volumes": {
-   "title": "Amazon EBS announces Adaptive Volumes that charge for the storage you use, not the volume size you provision",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-adaptive-volumes",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-30T17:01:00.000Z",
-   "updated": null,
-   "summary": "Amazon EBS announces Adaptive Volumes, the only cloud block storage that charges for the data stored on each volume, not the size you provision. Now you can size an Adaptive Volume for future growth without paying for unused storage and spend less time resizing volumes and moving data to lower-cost ",
-   "first": "2026-12-01T04:43:46.429Z",
-   "score": 2,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"Now you can\"",
-    "+2 user steps \"you can\""
-   ],
-   "status": "below",
-   "hash": "ee6f3dbf"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-multi-az-volumes": {
-   "title": "Amazon EBS now supports multi-Availability Zone volumes",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-multi-az-volumes",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-30T16:45:00.000Z",
-   "updated": null,
-   "summary": "Amazon EBS now supports multi-Availability Zone volumes for increased resilience within a Region. EBS has always replicated your data within a single-Availability Zone (AZ) and now with multi-AZ volumes your data is synchronously written across two independent Availability Zones, increasing availabi",
-   "first": "2026-12-01T04:43:46.429Z",
-   "score": 4,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"now supports\"",
-    "+2 user steps \"You can\"",
-    "+1 plans/price/availability \"Region\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "df294261"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-drs-supports-ebs-multi-az": {
-   "title": "AWS Elastic Disaster Recovery now supports Amazon EBS multi-AZ volumes",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-drs-supports-ebs-multi-az/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-30T14:00:00.000Z",
-   "updated": null,
-   "summary": "AWS Elastic Disaster Recovery (AWS DRS) now supports Amazon EBS multi-AZ volumes, which synchronously replicate every write across two Availability Zones in the same Region. EBS multi-AZ protects your workload across Availability Zones, and AWS DRS protects it across AWS Regions. After an EBS multi-",
-   "first": "2026-12-01T04:43:46.429Z",
-   "score": 2,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"now supports\"",
-    "+1 plans/price/availability \"Region\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "35839cb7"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/reintroducing-aws-amplify-for-web-apps": {
-   "title": "Reintroducing AWS Amplify for web apps that go live in under a minute",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/reintroducing-aws-amplify-for-web-apps/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-30T08:00:00.000Z",
-   "updated": null,
-   "summary": "AWS Amplify now gives you hosting, a PostgreSQL database, authentication, and an autogenerated Data API in one service. You go from code to a live URL in under a minute with your framework of choice, including full server-side rendering for Next.js, SvelteKit, Astro, and more. One monthly plan cover",
-   "first": "2026-12-01T04:43:46.429Z",
-   "score": 5,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+4 niche (claude, codex, agents)",
-    "+2 launch \"launch\"",
-    "+1 plans/price/availability \"plan\""
-   ],
-   "status": "below",
-   "hash": "8a4a1e29"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-trim-command-all-volume-types": {
-   "title": "Amazon EBS adds TRIM support for all volume types to reduce snapshot storage costs",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-trim-command-all-volume-types/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-30T08:00:00.000Z",
-   "updated": null,
-   "summary": "Amazon EBS adds TRIM support for all volume types, so deleted data on your volume is no longer included in your new snapshots, which lowers your snapshot storage costs. Applications that regularly write and delete data, such as databases that compact pages or drop temporary tables, benefit the most.",
-   "first": "2026-12-01T04:43:46.429Z",
-   "score": 0,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 user steps \"turn on\""
-   ],
-   "status": "below",
-   "hash": "4a0e8a03"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-transform-ebs-adaptive-volumes": {
-   "title": "AWS Transform now supports EBS Adaptive Volumes",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-transform-ebs-adaptive-volumes/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-30T08:00:00.000Z",
-   "updated": null,
-   "summary": "AWS Transform now supports EBS Adaptive Volumes (gp3a and io2a), which charge you for the storage you use, not for what you provision, from your first day in AWS. When you migrate from thin-provisioned storage on premises, you see expected savings before you migrate, get a recommendation per volume ",
-   "first": "2026-12-01T04:43:46.429Z",
-   "score": -1,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"now supports\"",
-    "+2 user steps \"migrate\"",
-    "+1 launch in the headline",
-    "-4 customer story"
-   ],
-   "status": "below",
-   "hash": "da0f6c"
-  },
-  "https://elevenlabs.io/blog/cyberagent-legit-elevenmusic": {
-   "title": "How CyberAgent Legit made music for the dance floor with ElevenMusic",
-   "link": "https://elevenlabs.io/blog/cyberagent-legit-elevenmusic",
-   "source": "elevenlabs-blog",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-01T12:00:00.000Z",
-   "updated": null,
-   "summary": "Japanese dance team CyberAgent Legit used ElevenMusic to create three original tracks for its solo show at Toyosu PIT in Tokyo.",
-   "first": "2026-12-01T04:43:46.429Z",
-   "score": -2,
-   "reasons": [
-    "-2 source elevenlabs-blog"
-   ],
-   "status": "below",
-   "hash": "878254e9"
-  },
-  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64089": {
-   "title": "Result of the Overnight Variable Rate Repo (VRR) auction held on December 01, 2026",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64089",
-   "source": "rbi-press",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-12-01T10:25:00.000Z",
-   "updated": null,
-   "summary": "Tenor 1-day Notified Amount (in ₹ crore) 1,00,000 Total amount of bids received (in ₹ crore) 34,492 Amount allotted (in ₹ crore) 34,492 Cut off Rate (%) 5.51 Weighted Average Rate (%) 5.51 Partial Allotment Percentage of bids received at cut off rate (%) NA Ajit Prasad Deputy General Manager (Commun",
-   "first": "2026-12-01T05:13:18.543Z",
-   "score": -1,
-   "reasons": [
-    "-1 source rbi-press"
-   ],
-   "status": "below",
-   "hash": "adfc0820"
-  },
-  "https://manageengine.com/it-operations-management/blog/meet-manageengine-at-the-gartner-it-infrastructure-operations-cloud-strategies-conference-2026-at-booth-429.html": {
-   "title": "Meet ManageEngine at the Gartner IT Infrastructure, Operations & Cloud Strategies Conference 2026 at booth 429!",
-   "link": "https://www.manageengine.com/it-operations-management/blog/meet-manageengine-at-the-gartner-it-infrastructure-operations-cloud-strategies-conference-2026-at-booth-429.html",
-   "source": "manageengine-blog",
-   "topic": "security-identity",
-   "category": "launch",
-   "date": "2026-11-30T17:30:00.000Z",
-   "updated": null,
-   "summary": "As enterprise IT environments become increasingly complex, I&O teams are expected to manage more infrastructure, applications, and services without a proportional increase in resources. The challenge is no longer just about monitoring these environments but about simplifying operations, reducing man",
-   "first": "2026-12-01T05:57:04.644Z",
-   "score": -5,
-   "reasons": [
-    "-2 source manageengine-blog",
-    "-3 corporate/announcement \"Conference\""
-   ],
-   "status": "below",
-   "hash": "fc8757d2"
   },
   "https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-cfvg-5q96-8mhm": {
    "title": "https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-cfvg-5q96-8mhm",
@@ -12898,6 +12328,636 @@
    ],
    "status": "below",
    "hash": "28302f00"
+  },
+  "https://bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack": {
+   "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+   "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-04T01:08:48.000Z",
+   "updated": null,
+   "summary": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
+   "first": "2026-12-04T07:08:00.707Z",
+   "score": 6,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+3 incident \"breach\"",
+    "+1 user data or credentials exposed",
+    "+1 category (Security)"
+   ],
+   "status": "below",
+   "hash": "41a9be4f"
+  },
+  "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/what-s-new-in-microsoft-entra-december-2026/ba-p/4556459": {
+   "title": "What's new in Microsoft Entra: December 2026",
+   "link": "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/what-s-new-in-microsoft-entra-december-2026/ba-p/4556459",
+   "source": "tc-entra",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-03T21:06:16.000Z",
+   "updated": null,
+   "summary": "Microsoft Ignite gave us an opportunity to share the work we’re doing for you across Microsoft Entra, including capabilities that strengthen the identity foundations you depend on today and extend those protections to AI agents. Now it’s all about putting those capabilities to work. Whether you’re s",
+   "first": "2026-12-04T07:08:00.707Z",
+   "score": 4,
+   "reasons": [
+    "+2 niche (entra, agents)",
+    "+2 user steps \"You can\""
+   ],
+   "status": "below",
+   "hash": "1010bc64"
+  },
+  "https://techcommunity.microsoft.com/t5/excel-blog/congrats-to-the-winners-of-the-2026-mecc-mewc/ba-p/4573874": {
+   "title": "Congrats to the Winners of the 2026 MECC & MEWC!",
+   "link": "https://techcommunity.microsoft.com/t5/excel-blog/congrats-to-the-winners-of-the-2026-mecc-mewc/ba-p/4573874",
+   "source": "tc-excel",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-03T21:39:21.000Z",
+   "updated": null,
+   "summary": "The 2026 Microsoft Excel World Championship and Microsoft Excel Collegiate Challenge brought another thrilling season of Excel esports to a close at the HyperX Esports Arena in Las Vegas. Competitors from around the world came together to showcase their extraordinary skills, solve complex challenges",
+   "first": "2026-12-04T07:08:00.707Z",
+   "score": 1,
+   "reasons": [
+    "+1 niche (excel)"
+   ],
+   "status": "below",
+   "hash": "9b845bb4"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64119": {
+   "title": "Result of Underwriting Auction conducted on December 04, 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64119",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-04T11:40:00.000Z",
+   "updated": null,
+   "summary": "In the underwriting auction conducted on December 04, 2026, for Additional Competitive Underwriting (ACU) of the undernoted Government securities, the Reserve Bank of India has set the cut-off rate for underwriting commission payable to Primary Dealers as given below: Nomenclature of the Security No",
+   "first": "2026-12-04T07:08:00.707Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"India\""
+   ],
+   "status": "below",
+   "hash": "e32f476e"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64118": {
+   "title": "Statement on Developmental and Regulatory Policies December 4, 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64118",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-04T10:30:00.000Z",
+   "updated": null,
+   "summary": "Regulation 1. Framework for issuance of bonds by banks Banks are currently permitted to issue debt instruments for regulatory capital purposes, as well as long-term bonds for financing infrastructure and affordable housing. In order to accord more flexibility in raising resources and liquidity manag",
+   "first": "2026-12-04T07:08:00.707Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"India\""
+   ],
+   "status": "below",
+   "hash": "55111fb0"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64117": {
+   "title": "Governor’s Statement, December 4, 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64117",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-04T10:25:00.000Z",
+   "updated": null,
+   "summary": "Good morning and Namaskar. My best wishes to all for the year-end festivities and the forthcoming new year. This is the last policy statement of an eventful and challenging year. Looking back, we can take satisfaction that the Indian economy has remained resilient amidst a turbulent global environme",
+   "first": "2026-12-04T07:08:00.707Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"regions\""
+   ],
+   "status": "below",
+   "hash": "15a5933c"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116": {
+   "title": "Monetary Policy Statement, 2026-27 Resolution of the Monetary Policy Committee December 2 to 4, 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-04T10:20:00.000Z",
+   "updated": null,
+   "summary": "Monetary Policy Decisions The Monetary Policy Committee (MPC) held its 64th meeting from December 2 to 4, 2026, under the chairmanship of Shri Sanjay Malhotra, Governor, Reserve Bank of India. The MPC members Dr. Nagesh Kumar, Shri Saugata Bhattacharya, Prof. Ram Singh, Dr. Poonam Gupta and Shri Ind",
+   "first": "2026-12-04T07:08:00.707Z",
+   "score": 2,
+   "reasons": [
+    "-1 source rbi-press",
+    "+2 niche (outlook)",
+    "+1 plans/price/availability \"India\""
+   ],
+   "status": "below",
+   "hash": "b616a6d3"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64115": {
+   "title": "Money Market Operations as on December 03, 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64115",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-04T09:00:00.000Z",
+   "updated": null,
+   "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 7,82,822.75 5.54 4.30-7.50 I. Call Money 15,577.00 5.60 4.30-5.70 II. Triparty Repo 5,78,375.65 5.53 5.12-5.75 III. Market Repo 1,80,924.15 5.57 4",
+   "first": "2026-12-04T07:08:00.707Z",
+   "score": -1,
+   "reasons": [
+    "-1 source rbi-press"
+   ],
+   "status": "below",
+   "hash": "ab75fa8"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=582705": {
+   "title": "Outlook: Calendar Lock Screen Widget for iOS",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582705",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-04T00:17:04.000Z",
+   "updated": "2026-12-04T00:17:04.000Z",
+   "summary": "Stay on top of your day with the new Outlook calendar widget for the iPhone and iPad lock screen. See what your next meeting is, when it starts, and where it is at a glance, without opening Outlook. Tap the widget to go straight to the meeting or your calendar. GA date: January CY2027",
+   "first": "2026-12-04T07:08:00.707Z",
+   "score": -1,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+4 niche (outlook, iphone)",
+    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
+   ],
+   "status": "below",
+   "hash": "776382b0"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=582703": {
+   "title": "Outlook: Prepare with Copilot from a Meeting Invitation",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582703",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-04T00:17:04.000Z",
+   "updated": "2026-12-04T00:17:04.000Z",
+   "summary": "Get ready for your meetings without leaving your inbox. When you open an email with a meeting invitation, you'll see a Copilot card at the top of the message. Tap it to get a short meeting brief of 3–4 key points based on related emails, documents and chats you can access. If you want more detail, y",
+   "first": "2026-12-04T07:08:00.707Z",
+   "score": 1,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+4 niche (copilot, outlook)",
+    "+2 user steps \"you can\"",
+    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
+   ],
+   "status": "below",
+   "hash": "ce989e87"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=582702": {
+   "title": "Microsoft Purview: Information Protection - Auth Consent Page for Recurring Classification in Purview",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582702",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-04T00:17:04.000Z",
+   "updated": "2026-12-04T00:17:04.000Z",
+   "summary": "Recurring classification refresh helps keep existing content classification current as data and context change. In order to carry out recurring classification, customer would need to grant consent. GA date: January CY2027 Preview date: December CY2026",
+   "first": "2026-12-04T07:08:00.707Z",
+   "score": -6,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "-5 category (In development, General Availability, Preview)"
+   ],
+   "status": "below",
+   "hash": "5b868e8f"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=582586": {
+   "title": "Microsoft Edge: “Fix an issue” experience in Edge Settings",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582586",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-04T00:17:04.000Z",
+   "updated": "2026-12-04T00:17:04.000Z",
+   "summary": "Microsoft Edge is introducing a new troubleshooting experience in Settings. Enterprise users signed into Edge with a personal Microsoft Account (MSA) can describe an issue and, with their consent, Edge can use relevant browser diagnostic and settings information to identify potential causes and sugg",
+   "first": "2026-12-04T07:08:00.707Z",
+   "score": -1,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+2 launch \"introducing\"",
+    "+2 user steps \"Admins can\"",
+    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
+   ],
+   "status": "below",
+   "hash": "15ece98f"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=582585": {
+   "title": "Outlook: Custom MailTips",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582585",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-04T00:17:04.000Z",
+   "updated": "2026-12-04T00:17:04.000Z",
+   "summary": "Outlook for iOS and Android will support custom MailTips configured by your organization in Exchange Online. These messages provide users with additional information about recipients while composing an email, helping them make informed decisions before sending. GA date: January CY2027",
+   "first": "2026-12-04T07:08:00.707Z",
+   "score": -1,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+4 niche (outlook, android, exchange)",
+    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
+   ],
+   "status": "below",
+   "hash": "16db8077"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=582584": {
+   "title": "Dynamics 365 Project Operations: Subcontract PO enhancement - Reversals",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582584",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-04T00:17:04.000Z",
+   "updated": "2026-12-04T00:17:04.000Z",
+   "summary": "This enhancement improves subcontract reversal processing in Project Operations integrated with Finance. When a subcontract-related project actual is reversed, the system handles the associated subcontract receipt and product receipt based on their current processing status. This includes removing o",
+   "first": "2026-12-04T07:08:00.707Z",
+   "score": -3,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+2 launch \"introduces\"",
+    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
+   ],
+   "status": "below",
+   "hash": "36211602"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=582576": {
+   "title": "Dynamics 365 Project Operations: Shorten or extend bookings for project team members",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582576",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-04T00:17:04.000Z",
+   "updated": "2026-12-04T00:17:04.000Z",
+   "summary": "Overview This feature enables project managers and resource managers to easily extend or shorten existing resource bookings when project timelines change. The system automatically adjusts booked hours for the updated date range, considering the resource's working calendar, availability, and booking ",
+   "first": "2026-12-04T07:08:00.707Z",
+   "score": -4,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+2 user steps \"How to\"",
+    "-5 category (In development, General Availability, Preview)"
+   ],
+   "status": "below",
+   "hash": "2a5871b9"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=582575": {
+   "title": "Dynamics 365 Project Operations: Update booking duration for project team members",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582575",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-04T00:17:04.000Z",
+   "updated": "2026-12-04T00:17:04.000Z",
+   "summary": "Overview This feature enables project managers and resource managers to increase or decrease the booked hours of project team members (keeping booking dates unchanged) directly from the Team tab of a project. Users can specify a new total duration, choose how hours should be redistributed, and previ",
+   "first": "2026-12-04T07:08:00.707Z",
+   "score": -4,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+2 user steps \"Users can\"",
+    "-5 category (In development, General Availability, Preview)"
+   ],
+   "status": "below",
+   "hash": "933d6651"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=582566": {
+   "title": "Dynamics 365 Contact Center: Contact Center actions on AI agent non-responsiveness",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582566",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-04T00:17:04.000Z",
+   "updated": "2026-12-04T00:17:04.000Z",
+   "summary": "Conversation continuity for Digital Messaging – AI agent non-response timeout rules This feature keeps messaging conversations from stalling when an AI agent has a glitch or fails to respond. Admins set a timer for Contact Center to monitor responsiveness from an AI agent. If an AI agent fails to re",
+   "first": "2026-12-04T07:08:00.707Z",
+   "score": -3,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+3 niche (copilot, agent)",
+    "-5 category (In development, General Availability, Preview)"
+   ],
+   "status": "below",
+   "hash": "7de4e5d5"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=582559": {
+   "title": "Microsoft Purview: Data Loss Prevention - Restrict Cowork grounding on content with pre-classified sensitive info types",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582559",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-04T00:17:04.000Z",
+   "updated": "2026-12-04T00:17:04.000Z",
+   "summary": "Microsoft Purview Data Loss Prevention (DLP) policies for Microsoft Cowork can now use sensitive information types (SITs) to restrict Cowork from grounding responses on files and emails that contain sensitive data. Admins can add the \"Content contains sensitive information types\" condition to a Copi",
+   "first": "2026-12-04T07:08:00.707Z",
+   "score": -2,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+2 niche (copilot)",
+    "+2 user steps \"Admins can\"",
+    "-5 category (In development, General Availability, Preview)"
+   ],
+   "status": "below",
+   "hash": "4a3af2c8"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=582260": {
+   "title": "Microsoft Edge: Private on-device translation for webpages",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582260",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-04T00:17:04.000Z",
+   "updated": "2026-12-04T00:17:04.000Z",
+   "summary": "Microsoft Edge can now translate webpages on your device. Users choose supported language pairs in Settings > Languages and download the language models. For the selected pairs, webpage text and translated output stay on the device. Admins can manage this with the TranslateEnabled policy and the new",
+   "first": "2026-12-04T07:08:00.707Z",
+   "score": -3,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+2 user steps \"download\"",
+    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
+   ],
+   "status": "below",
+   "hash": "d604c3e6"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=582257": {
+   "title": "Microsoft Edge: Qualified website identity information",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582257",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-04T00:17:04.000Z",
+   "updated": "2026-12-04T00:17:04.000Z",
+   "summary": "Microsoft Edge will support Qualified Website Authentication Certificates (QWACs), allowing users to view verified organization identity information in Page Info for websites that successfully complete qualified certificate verification. This provides additional website identity information alongsid",
+   "first": "2026-12-04T07:08:00.707Z",
+   "score": -5,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
+   ],
+   "status": "below",
+   "hash": "8084b15f"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=580873": {
+   "title": "Dynamics 365 Contact Center: View performance metrics from QAA and impact on business KPIs",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=580873",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-04T00:17:04.000Z",
+   "updated": "2026-12-04T00:17:04.000Z",
+   "summary": "See how the Quality Assurance Agent is performing across your contact center. Supervisors and admins get metrics such as the number of conversations evaluated, the average quality score, and the conversations that fall below the quality threshold and need attention. These insights help teams track q",
+   "first": "2026-12-04T07:08:00.707Z",
+   "score": -4,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+1 niche (agent)",
+    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
+   ],
+   "status": "below",
+   "hash": "7f6ca5aa"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=579976": {
+   "title": "Microsoft Copilot (Microsoft 365): Business Skill learning from your system",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=579976",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-04T00:17:04.000Z",
+   "updated": "2026-12-04T00:17:04.000Z",
+   "summary": "Turn the way your business works into the skills your agents use. Business Skill learning from your system transforms the expertise embedded in your existing workflows and business logic into ready-to-use business skill suggestions, tailored specifically to your organization—not generic templates. I",
+   "first": "2026-12-04T07:08:00.707Z",
+   "score": 0,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+4 niche (copilot, microsoft 365, agents)",
+    "+2 user steps \"you can\"",
+    "-5 category (In development, General Availability, Preview)"
+   ],
+   "status": "below",
+   "hash": "2e19b9c5"
+  },
+  "https://paloaltonetworks.com/blog/2026/12/securing-critical-national-infrastructure-in-the-age-of-hybrid-warfare": {
+   "title": "Securing Critical National Infrastructure in the Age of Hybrid Warfare",
+   "link": "https://www.paloaltonetworks.com/blog/2026/12/securing-critical-national-infrastructure-in-the-age-of-hybrid-warfare/",
+   "source": "paloalto-blog",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-03T15:57:10.000Z",
+   "updated": null,
+   "summary": "In modern hybrid warfare, cyber adversaries are launching attacks and disrupting critical national infrastructure, vital public services, and placing heightened pressure on democratic institutions. Following the recent NATO Cyber Defence Conference in … The post Securing Critical National Infrastruc",
+   "first": "2026-12-04T07:08:00.707Z",
+   "score": 1,
+   "reasons": [
+    "-1 source paloalto-blog",
+    "+2 launch \"launching\""
+   ],
+   "status": "below",
+   "hash": "39dfbb5a"
+  },
+  "https://blogs.vmware.com/cloud-foundation/2026/12/03/vcf-9-1-vpc-networking-part-4-vlan-extension-under-the-hood": {
+   "title": "VCF 9.1 VPC Networking, Part 4: VLAN Extension Under the Hood",
+   "link": "https://blogs.vmware.com/cloud-foundation/2026/12/03/vcf-9-1-vpc-networking-part-4-vlan-extension-under-the-hood/",
+   "source": "vmware-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-04T05:13:10.000Z",
+   "updated": null,
+   "summary": "Series · Part 4 of 6 The VCF 9.1 VPC Networking Mental Model 1VCF 9.1 VPC Networking, Part 1: From External Connection to VPC 2VCF 9.1 VPC Networking, Part 2: IP Blocks, External Connections, Transit Gateways, Subnets, and NAT 3VCF 9.1 VPC Networking, Part 3: The Distributed Transit Gateway 4VCF 9.1",
+   "first": "2026-12-04T07:08:00.707Z",
+   "score": -1,
+   "reasons": [
+    "-1 source vmware-blog"
+   ],
+   "status": "below",
+   "hash": "27a2afcb"
+  },
+  "https://blog.synology.com/iso-27001-backup-and-recovery-best-practices-for-compliance": {
+   "title": "ISO 27001 backup and recovery: Best practices for compliance",
+   "link": "https://blog.synology.com/iso-27001-backup-and-recovery-best-practices-for-compliance/",
+   "source": "synology-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-03T08:57:49.000Z",
+   "updated": null,
+   "summary": "As the international standard for building and maintaining an information security management system (ISMS), ISO 27001 outlines requirements for managing and protecting data in terms of confidentiality, integrity, and availability in order to reduce risk and improve security posture. ISO 27001 also ",
+   "first": "2026-12-04T07:08:00.707Z",
+   "score": -1,
+   "reasons": [
+    "-1 source synology-blog"
+   ],
+   "status": "below",
+   "hash": "cf2f299a"
+  },
+  "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer": {
+   "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+   "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+   "source": "nvidia-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-03T23:53:06.000Z",
+   "updated": null,
+   "summary": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing. “I see a single unit of computing,” he said Thursday in a spotlight session at GTC W",
+   "first": "2026-12-04T07:08:00.707Z",
+   "score": -1,
+   "reasons": [
+    "-1 source nvidia-news"
+   ],
+   "status": "below",
+   "hash": "37259f0"
+  },
+  "https://blogs.nvidia.com/blog/grid-data-centers": {
+   "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+   "link": "https://blogs.nvidia.com/blog/grid-data-centers/",
+   "source": "nvidia-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-03T23:41:53.000Z",
+   "updated": null,
+   "summary": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is under strain and increasing computing act",
+   "first": "2026-12-04T07:08:00.707Z",
+   "score": 1,
+   "reasons": [
+    "-1 source nvidia-news",
+    "+2 user steps \"Switch to\""
+   ],
+   "status": "below",
+   "hash": "7af34f1c"
+  },
+  "https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now": {
+   "title": "Moving to post-quantum cryptography: How enterprises can prepare now",
+   "link": "https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/",
+   "source": "gcloud-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-03T23:55:00.000Z",
+   "updated": null,
+   "summary": "On December 2, the National Security Agency (NSA) issued new cybersecurity guidance urging organizations to speed up their transition to post-quantum cryptography (PQC). While there is no immediate crisis, recent progress in human and agentic cryptanalysis underscores that organizations need practic",
+   "first": "2026-12-04T07:08:00.707Z",
+   "score": -1,
+   "reasons": [
+    "-1 source gcloud-blog"
+   ],
+   "status": "below",
+   "hash": "eff5703d"
+  },
+  "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available": {
+   "title": "GitHub Copilot server-to-server authentication is now generally available",
+   "link": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
+   "source": "github-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-04T01:29:34.000Z",
+   "updated": null,
+   "summary": "Server-to-server authentication for GitHub Copilot is now generally available. Introduced in public preview in October, this capability lets services and agents built with the Copilot SDK use short-l… The post GitHub Copilot server-to-server authentication is now generally available appeared first o",
+   "first": "2026-12-04T07:08:00.707Z",
+   "score": 6,
+   "reasons": [
+    "-1 source github-changelog",
+    "+4 niche (copilot, github copilot, agents)",
+    "+2 launch \"generally available\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "da9bd28c"
+  },
+  "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview": {
+   "title": "Pull request Overview updates for comments and reviews",
+   "link": "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview/",
+   "source": "github-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-04T00:30:02.000Z",
+   "updated": null,
+   "summary": "You can now update branches, manage the merge queue, and scan comments and reviews more easily on the pull request Overview page. The post Pull request Overview updates for comments and reviews appeared first on The GitHub Blog .",
+   "first": "2026-12-04T07:08:00.707Z",
+   "score": 3,
+   "reasons": [
+    "-1 source github-changelog",
+    "+2 launch \"You can now\"",
+    "+2 user steps \"You can\""
+   ],
+   "status": "below",
+   "hash": "15567b10"
+  },
+  "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans": {
+   "title": "Copilot code review: Dependency vulnerability and license compliance scans",
+   "link": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+   "source": "github-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-03T23:47:58.000Z",
+   "updated": null,
+   "summary": "Copilot code review can now flag a risky dependency in the pull request that adds it, so you can fix it before you merge. Both scans are in public preview and subject to change. The post Copilot code review: Dependency vulnerability and license compliance scans appeared first on The GitHub Blog .",
+   "first": "2026-12-04T07:08:00.707Z",
+   "score": 3,
+   "reasons": [
+    "-1 source github-changelog",
+    "+2 niche (copilot)",
+    "+2 user steps \"you can\""
+   ],
+   "status": "below",
+   "hash": "d5e7de02"
+  },
+  "https://blog.scalefusion.com/how-to-cast-from-macbook-to-tv": {
+   "title": "How to cast from MacBook to TV: Step-by-step guide",
+   "link": "https://blog.scalefusion.com/how-to-cast-from-macbook-to-tv/",
+   "source": "scalefusion-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-04T06:45:18.000Z",
+   "updated": null,
+   "summary": "You can cast from a MacBook to a TV wirelessly using AirPlay or Google Cast. To use AirPlay, open the Control Center on your MacBook, select Screen Mirroring, and choose a compatible TV. If wireless casting is unavailable, you can connect your MacBook to a TV with an HDMI input using an HDMI cable a",
+   "first": "2026-12-04T07:08:00.707Z",
+   "score": 1,
+   "reasons": [
+    "-2 source scalefusion-blog",
+    "+1 niche (macbook)",
+    "+2 user steps \"How to\""
+   ],
+   "status": "below",
+   "hash": "da847c29"
+  },
+  "https://elevenlabs.io/blog/matrixcloud-ai-contact-center": {
+   "title": "MatrixCloud builds natural, real-time AI agents for contact centers with ElevenAgents",
+   "link": "https://elevenlabs.io/blog/matrixcloud-ai-contact-center",
+   "source": "elevenlabs-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-04T12:00:00.000Z",
+   "updated": null,
+   "summary": "MatrixCloud, a South Korean CCaaS provider, uses ElevenAgents to deliver fast, natural, multilingual customer conversations on one platform.",
+   "first": "2026-12-04T07:08:00.707Z",
+   "score": -1,
+   "reasons": [
+    "-2 source elevenlabs-blog",
+    "+1 niche (agents)"
+   ],
+   "status": "below",
+   "hash": "9d043c40"
+  },
+  "https://elevenlabs.io/blog/ai-sentiment-analysis": {
+   "title": "What is AI sentiment analysis? How it works, types, and use cases",
+   "link": "https://elevenlabs.io/blog/ai-sentiment-analysis",
+   "source": "elevenlabs-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-03T12:00:00.000Z",
+   "updated": null,
+   "summary": "Learn what AI sentiment analysis is, how it works, the main types of broad sentiment analysis, and how it scores customer calls and chats, with examples.",
+   "first": "2026-12-04T07:08:00.707Z",
+   "score": -6,
+   "reasons": [
+    "-2 source elevenlabs-blog",
+    "-4 customer story"
+   ],
+   "status": "below",
+   "hash": "12b2167a"
   }
  },
  "devices": {
@@ -13127,7 +13187,7 @@
    "first": "2026-12-01T04:11:06.000Z",
    "decision": "parked",
    "key": "ipo:anthropic",
-   "title": "Anthropic hits record high as post-IPO slump fades",
+   "title": "Anthropic secures Nasdaq 100 spot after volatile post-IPO ride",
    "titles": [
     "Anthropic shakes off post-IPO slump to surpass debut opening price",
     "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI",
@@ -13152,7 +13212,7 @@
     "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYzRzY0dydFU0dzIwVTZsQlNYYW5sNnZPbTAyeGZ6SlFQY0g4R3h3d1pqMUt6UmVQZHJuMmRNVWhMeUZTSlJoMnFFZVUzYktTQ2tuU055bVhBclpYVDY5UHJ5R2VTWTBLMldXS21Tc2hUYk15Q0JMWFhaRWthVHAtdE1PN1RkNjl4NV9POVpiUHN6cjFlRkhuTVlJajVCQUNPUmRkVG9rQUVqRDhDRDFkc2ktZkpEY0RKT2xpR1pLTlQtbDlwakE?oc=5",
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUEEwdTF5RzktUkRJVHk4YzgxbDBBSTlrSG1jc2p0RGlESnhEVm1VTmZKdEFRRG42MzFzcEJTT2FyWGRicS14OFRYODlKZnBDWmQ1WFE5Z0pKa2xiX2xhd014eHpRcHJGQXZZdnMyNnhkUHVmQThCT1pyLTBNWGdsWFM2eXgxSFg0aDJ6RzJFUkxkTU1Bc0tnTndOZVo0LUJWYXFGaExVTTRmN0wycmh4R29KeVJobDkwczVj?oc=5"
    ],
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ3BKSjRrQXVkWDNYd3N5YmRCVUYzOURTX3lob0V1TmxZY0NzZ3llV1lSNHhFbmF4eEpCakVoQklhZk9jUFN0a2gzMnlzUG1kTk1FOC01QThweXdYQ1M0aExsbUplNk5xbUR0MjlHRmp2WHdfZnd4cnprMHFYUGpBR3NiS3hUVnlXeVRQVTdFSVpKV0c0aGo1VVl3?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMmI3T3k2QmFTdU0zRXl0dXRZUjhuYjNPdWRvYUw3RWRZZ2VEbEFsSDJCaDNWODNnYTlMeF9ia1FBdXlxUmd0eUUwS1ZwMFpBdGVpTEVTUXhfZjRvTzNoSGh6X3dzLW9wYnAzNDNyU0I4OWlpQmxVVktHMUJNbld3cS1mWWdGNmNfdkZTc0ZiSzFSbFBQUnJoc2FxMFNKQjhVRVBXNWJFRzNrRWc?oc=5",
    "outlets": [
     "Reuters",
     "Bloomberg",
@@ -13162,8 +13222,8 @@
    "category": "launch",
    "topic": "ai-engineering",
    "parkOnly": false,
-   "last": "2026-12-03T23:22:19.000Z",
-   "date": "2026-12-03T23:22:19.000Z",
+   "last": "2026-12-04T06:16:54.000Z",
+   "date": "2026-12-04T06:16:54.000Z",
    "score": 11,
    "ref": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTzhBOUdfbTNUTWdNWW9hanpQRXZrVjk5TEh4LTdaSXRmMTRjRWY0MFpDUkhWV0JhQnhlS2tPdHFOMzVPajNQSEU5QTJ3SWhmbkIzc3h3eF9IUFpLcnlSLXVCenh5YmlrWEQ4TmNiUGoyNndob3NMbEpsVFBqSVQyRTBWdkNGbFV1MXpZTU5UM3FjRlhzdkx6b1JobFZ4WV8xcm1EX1VseUpKNm90TUVZc0dzNklBRnRYYmJPQ0Y3dTlLamd1aFE?oc=5"
   },

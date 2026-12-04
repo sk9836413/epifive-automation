@@ -2,7 +2,7 @@
  "date": "2026-12-04",
  "title": "Tech news today, 4 December 2026",
  "published": "2026-12-03T18:43:57.878Z",
- "updated": "2026-12-03T23:43:58.226Z",
+ "updated": "2026-12-04T07:08:00.707Z",
  "items": [
   {
    "id": "9d2e5537",
@@ -698,7 +698,177 @@
    "ai": null,
    "score": 5,
    "story": null
+  },
+  {
+   "id": "31062357",
+   "key": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans",
+   "time": "2026-12-03T23:47:58.000Z",
+   "seen": "2026-12-04T07:08:00.707Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Copilot code review: Dependency vulnerability and license compliance scans",
+   "summary": "Copilot code review can now flag a risky dependency in the pull request that adds it, so you can fix it before you merge. Both scans are in public preview and subject to change. The post Copilot code review: Dependency vulnerability and license compliance scans appeared first on The GitHub Blog .",
+   "lines": [
+    "GitHub added dependency vulnerability and license compliance scans to Copilot code review. Copilot can flag a risky dependency in the pull request that adds it.",
+    "Both scans are in public preview and subject to change.",
+    "Teams can address a risky dependency before merging the pull request."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "GitHub Changelog",
+    "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/"
+   },
+   "sourceId": "github-changelog",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 5,
+   "story": null
+  },
+  {
+   "id": "b49289a8",
+   "key": "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/what-s-new-in-microsoft-entra-december-2026/ba-p/4556459",
+   "time": "2026-12-03T21:06:16.000Z",
+   "seen": "2026-12-04T07:08:00.707Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "What's new in Microsoft Entra: December 2026",
+   "summary": "Microsoft Ignite gave us an opportunity to share the work we’re doing for you across Microsoft Entra, including capabilities that strengthen the identity foundations you depend on today and extend those protections to AI agents. Now it’s all about putting those capabilities to work. Whether you’re strengthening your authentication posture, reducing standing privileges or establishing controls for agents, our focus is on giving you more effective ways to manage access across your environment. This month’s updates bring together many of the capabilities we announced at Ignite, along with other releases from November and a few from late October that weren’t covered last month. You can see sever",
+   "lines": [
+    "Microsoft published its monthly update on Microsoft Entra, bringing together capabilities announced at Microsoft Ignite and other releases from November and late October.",
+    "The update covers strengthening authentication posture, reducing standing privileges, and establishing controls for AI agents.",
+    "IT teams can review identity and access management changes from several weeks in one place."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Tech Community: Microsoft Entra Blog",
+    "url": "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/what-s-new-in-microsoft-entra-december-2026/ba-p/4556459"
+   },
+   "sourceId": "tc-entra",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "be8c87a4",
+   "key": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available",
+   "time": "2026-12-04T01:29:34.000Z",
+   "seen": "2026-12-04T07:08:00.707Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "GitHub Copilot server-to-server authentication is now generally available",
+   "summary": "Server-to-server authentication for GitHub Copilot is now generally available. Introduced in public preview in October, this capability lets services and agents built with the Copilot SDK use short-l… The post GitHub Copilot server-to-server authentication is now generally available appeared first on The GitHub Blog .",
+   "lines": [
+    "GitHub made server-to-server authentication for GitHub Copilot generally available.",
+    "The capability was introduced in public preview in October.",
+    "It applies to services and agents built with the Copilot SDK, giving those teams a generally available authentication option."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "GitHub Changelog",
+    "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/"
+   },
+   "sourceId": "github-changelog",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "6146fa41",
+   "key": "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview",
+   "time": "2026-12-04T00:30:02.000Z",
+   "seen": "2026-12-04T07:08:00.707Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Pull request Overview updates for comments and reviews",
+   "summary": "You can now update branches, manage the merge queue, and scan comments and reviews more easily on the pull request Overview page. The post Pull request Overview updates for comments and reviews appeared first on The GitHub Blog .",
+   "lines": [
+    "GitHub updated the pull request Overview page to make it easier to update branches, manage the merge queue, and scan comments and reviews.",
+    "Several routine pull request tasks are now grouped on one page."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "GitHub Changelog",
+    "url": "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview/"
+   },
+   "sourceId": "github-changelog",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "6d43ed9f",
+   "key": "https://bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack",
+   "time": "2026-12-04T01:08:48.000Z",
+   "seen": "2026-12-04T07:08:00.707Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "DoorDash discloses data breach caused by AI-powered cyberattack",
+   "summary": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
+   "lines": [
+    "Reported by BleepingComputer: DoorDash is notifying users of a data breach.",
+    "Threat actors used automated AI tools to breach the company's systems and steal customer information.",
+    "Security teams may want to review how AI-driven attacks factor into their threat models."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 6,
+   "story": null
+  },
+  {
+   "id": "2203d41e",
+   "key": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+   "time": "2026-12-04T04:19:14.000Z",
+   "seen": "2026-12-04T07:08:00.707Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, CVE-2026-87887 (CVSS score: 7.5), has been",
+   "lines": [
+    "Reported by The Hacker News: CISA added a high-severity security flaw in the Acronis Backup plugin for cPanel and WebHost Manager to its Known Exploited Vulnerabilities catalog, citing evidence of active exploitation.",
+    "The flaw, CVE-2026-87887 (CVSS score: 7.5), affects the Acronis Backup plugin for cPanel and WHM and the Acronis Backup extension for Plesk for Linux.",
+    "Teams running these Acronis components should check whether they are patched and review their exposure."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "23 technology updates from official sources, updated hourly: L3Harris refuses to turn over logs from November ground stop issue, US says; Twitch names Stephen Gillett as CEO; he most recently worked at Verily and Google, where he oversaw health-tech and cyber-security initiatives; Walmart-owned Flip"
+ "description": "29 technology updates from official sources, updated hourly: L3Harris refuses to turn over logs from November ground stop issue, US says; Twitch names Stephen Gillett as CEO; he most recently worked at Verily and Google, where he oversaw health-tech and cyber-security initiatives; Walmart-owned Flip"
 }
