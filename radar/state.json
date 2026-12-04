@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-04T14:16:51.081Z",
+ "lastScan": "2026-12-04T14:43:57.302Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -12610,6 +12610,45 @@
    ],
    "status": "below",
    "hash": "36228225"
+  },
+  "https://news.samsung.com/in/flaktgroup-wins-trailblazer-award-at-2026-microsoft-supplier-prestige-awards": {
+   "title": "FläktGroup Wins Trailblazer Award at 2026 Microsoft Supplier Prestige Awards",
+   "link": "https://news.samsung.com/in/flaktgroup-wins-trailblazer-award-at-2026-microsoft-supplier-prestige-awards",
+   "source": "samsung-india",
+   "topic": "mobiles",
+   "category": "launch",
+   "date": "2026-12-04T16:59:43.000Z",
+   "updated": null,
+   "summary": "Samsung Electronics today announced that FläktGroup, a Samsung company, received the Trailblazer Award at the 2026 Microsoft Supplier Prestige Awards. It is an awards program led and managed by Microsoft’s Global Supply Chain organization, recognizing supplier innovation that delivers measurable imp",
+   "first": "2026-12-04T14:43:57.302Z",
+   "score": -2,
+   "reasons": [
+    "+1 also on samsung-global",
+    "-3 corporate/announcement \"Award\""
+   ],
+   "status": "below",
+   "hash": "24f261cc"
+  },
+  "https://ai.google.dev/gemini-api/docs/changelog#2026-12-04-durable-implicit-caching-ssd-for-gemini-4-models": {
+   "title": "Durable implicit caching (SSD) for Gemini 4 models",
+   "link": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-04-durable-implicit-caching-ssd-for-gemini-4-models",
+   "source": "gemini-api-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-04T12:00:00.000Z",
+   "updated": null,
+   "summary": "Gemini 4 models can now store evicted implicit cache prefixes in encrypted durable storage (SSD) for up to 12 hours to increase cache hit rates, at no extra storage fee. Projects with an approved zero data retention (ZDR) exception remain on in-memory caching. See Implicit caching and Zero data rete",
+   "first": "2026-12-04T14:43:57.302Z",
+   "score": 1,
+   "reasons": [
+    "+2 niche (gemini)",
+    "-1 in /news 2026-12-04-nginx-windows-boot-autopatch-finesse",
+    "covered by /blog/gemini-api-tool-retrieval-set-up"
+   ],
+   "status": "duplicate",
+   "hash": "6fd5cf49",
+   "news": "2026-12-04-nginx-windows-boot-autopatch-finesse",
+   "post": "gemini-api-tool-retrieval-set-up"
   }
  },
  "devices": {
