@@ -2,7 +2,7 @@
  "date": "2026-12-04",
  "title": "Tech news today, 4 December 2026",
  "published": "2026-12-03T18:43:57.878Z",
- "updated": "2026-12-04T16:44:00.760Z",
+ "updated": "2026-12-04T17:09:41.178Z",
  "items": [
   {
    "id": "9d2e5537",
@@ -1406,7 +1406,92 @@
    "score": 3,
    "story": null,
    "linesNote": "speculation: Agents in DigitalOcean Managed Agents can use a connected to"
+  },
+  {
+   "id": "abf88652",
+   "key": "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent",
+   "time": "2026-12-04T17:00:00.000Z",
+   "seen": "2026-12-04T17:09:41.178Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Add a knowledge and context layer to Gemini with the Neo4j Agent",
+   "summary": "With Gemini , you can bring third-party agents from leading enterprise applications into one place and use them together to answer complex questions. But those agents don't know how the entities in one system relate to the entities in another. In this post, we show how adding the Neo4j Agent gives Gemini a knowledge and context layer: a graph of your accounts, people and systems that helps multi-agent workflows resolve cross-system questions accurately. The Google Cloud Marketplace lists many AI Agents as a Service . A number of these agents interface with packaged applications, including: Salesforce Sales Cloud Sana from Workday Adobe Marketing Agent ServiceNow Now Assist for IT Operations",
+   "lines": [
+    "Google Cloud describes adding the Neo4j Agent to Gemini to give it a knowledge and context layer, which is a graph of accounts, people and systems.",
+    "The graph helps multi-agent workflows resolve cross-system questions, because third-party agents do not know how entities in one system relate to entities in another.",
+    "The Google Cloud Marketplace lists AI Agents as a Service, including agents for Salesforce Sales Cloud, Sana from Workday, Adobe Marketing Agent and ServiceNow Now Assist for IT Operations."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Google Cloud Blog",
+    "url": "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/"
+   },
+   "sourceId": "gcloud-blog",
+   "sourceMax": 5,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "4c958b55",
+   "key": "https://crowdstrike.com/en-us/blog/falcon-exposure-management-compensating-control-awareness",
+   "time": "2026-12-04T06:00:00.000Z",
+   "seen": "2026-12-04T17:09:41.178Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Falcon Exposure Management Introduces Compensating Control Awareness",
+   "summary": "Falcon Exposure Management brings compensating control awareness into the vulnerability prioritization workflow so teams can address their most critical issues. Featured Falcon Exposure Management Introduces Compensating Control Awareness Dec 04, 2026 Preparing for Post-Quantum Cryptography: What Enterprises Can Do Today Dec 03, 2026 CrowdStrike Named a Leader in the 2026 Frost Radar™ for Endpoint Security Dec 03, 2026 Beyond the Container: Securing Kubernetes from Audit Logs to Runtime Dec 03, 2026 Recent Falcon Exposure Management Introduces Compensating Control Awareness Dec 04, 2026 Preparing for Post-Quantum Cryptography: What Enterprises Can Do Today Dec 03, 2026 CrowdStrike Named a Le",
+   "lines": [
+    "CrowdStrike's Falcon Exposure Management now brings compensating control awareness into its vulnerability prioritization workflow.",
+    "This helps teams focus on their most critical issues."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "CrowdStrike Blog",
+    "url": "https://www.crowdstrike.com/en-us/blog/falcon-exposure-management-compensating-control-awareness/"
+   },
+   "sourceId": "crowdstrike-blog",
+   "sourceMax": 4,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "569beb03",
+   "key": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+   "time": "2026-12-04T16:16:11.000Z",
+   "seen": "2026-12-04T17:09:41.178Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+   "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published by Kaspersky. The exact initial infection vector remains unknown. EAGERBEE (",
+   "lines": [
+    "Reported by The Hacker News: Researchers found a previously undocumented plugin tied to the EAGERBEE backdoor, used since 2024 in attacks on Russian and Belarusian entities.",
+    "The plugin, called HiveMind, supports more than 50 commands, according to a technical report published by Kaspersky. The exact initial infection vector remains unknown.",
+    "The findings give security teams more detail on a backdoor used against entities in Russia and Belarus."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "48 technology updates from official sources, updated hourly: Hackers now exploiting critical Veeam flaws patched in August; L3Harris refuses to turn over logs from November ground stop issue, US says; Twitch names Stephen Gillett as CEO; he most recently worked at Verily and Google, where he oversaw"
+ "description": "51 technology updates from official sources, updated hourly: Hackers now exploiting critical Veeam flaws patched in August; L3Harris refuses to turn over logs from November ground stop issue, US says; Twitch names Stephen Gillett as CEO; he most recently worked at Verily and Google, where he oversaw"
 }

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-04T16:44:00.760Z",
+ "lastScan": "2026-12-04T17:09:41.178Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -12477,6 +12477,138 @@
    ],
    "status": "below",
    "hash": "a4618b01"
+  },
+  "https://crowdstrike.com/en-us/blog/falcon-exposure-management-compensating-control-awareness": {
+   "title": "Falcon Exposure Management Introduces Compensating Control Awareness",
+   "link": "https://www.crowdstrike.com/en-us/blog/falcon-exposure-management-compensating-control-awareness/",
+   "source": "crowdstrike-blog",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-04T06:00:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-04T17:09:41.178Z",
+   "score": 2,
+   "reasons": [
+    "-1 source crowdstrike-blog",
+    "+2 launch \"Introduces\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "d10366ca"
+  },
+  "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent": {
+   "title": "Add a knowledge and context layer to Gemini with the Neo4j Agent",
+   "link": "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/",
+   "source": "gcloud-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-04T17:00:00.000Z",
+   "updated": null,
+   "summary": "With Gemini , you can bring third-party agents from leading enterprise applications into one place and use them together to answer complex questions. But those agents don't know how the entities in one system relate to the entities in another. In this post, we show how adding the Neo4j Agent gives G",
+   "first": "2026-12-04T17:09:41.178Z",
+   "score": 4,
+   "reasons": [
+    "-1 source gcloud-blog",
+    "+3 niche (gemini, agent)",
+    "+2 user steps \"you can\""
+   ],
+   "status": "below",
+   "hash": "e3f472d0"
+  },
+  "https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks": {
+   "title": "A guide to improve your brand safety",
+   "link": "https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/",
+   "source": "gcloud-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-04T17:00:00.000Z",
+   "updated": null,
+   "summary": "As part of Google Cloud's forward deployed engineering (FDE) team, we build and launch consumer-facing AI agents with our enterprise customers. Across these deployments, we consistently see customers face hurdles across industries. That’s why we’ve compiled this guide to help you identify ways to ge",
+   "first": "2026-12-04T17:09:41.178Z",
+   "score": 3,
+   "reasons": [
+    "-1 source gcloud-blog",
+    "+1 niche (agents)",
+    "+2 launch \"launch\"",
+    "+1 plans/price/availability \"plan\""
+   ],
+   "status": "below",
+   "hash": "452f1f6"
+  },
+  "https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre": {
+   "title": "How GKE customers use Managed Lustre to keep accelerators busy during AI training and inference",
+   "link": "https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre/",
+   "source": "gcloud-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-04T17:00:00.000Z",
+   "updated": null,
+   "summary": "As enterprise AI usage evolves from isolated model experiments to massive multi-node training runs and long-context agentic inference, the primary bottleneck shifts from raw compute to intensive data movement. GPUs and TPUs process data at extraordinary speeds but frequently sit idle when loading da",
+   "first": "2026-12-04T17:09:41.178Z",
+   "score": -5,
+   "reasons": [
+    "-1 source gcloud-blog",
+    "-4 customer story"
+   ],
+   "status": "below",
+   "hash": "81ce491f"
+  },
+  "https://cloud.google.com/blog/topics/financial-services/modernizing-cross-border-payment-settlement-with-google-cloud-universal-ledger": {
+   "title": "Modernizing cross-border payment settlement with Google Cloud Universal Ledger",
+   "link": "https://cloud.google.com/blog/topics/financial-services/modernizing-cross-border-payment-settlement-with-google-cloud-universal-ledger/",
+   "source": "gcloud-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-04T17:00:00.000Z",
+   "updated": null,
+   "summary": "As one of the Middle East’s leaders in crafting cryptocurrency policy and the first country in the region to mandate open banking, it’s natural that the Kingdom of Bahrain now has a vision of becoming an architect of next-generation payments infrastructure. That ambition is driven by strong governme",
+   "first": "2026-12-04T17:09:41.178Z",
+   "score": 0,
+   "reasons": [
+    "-1 source gcloud-blog",
+    "+1 plans/price/availability \"region\""
+   ],
+   "status": "below",
+   "hash": "45e8d0a0"
+  },
+  "https://changelog.shopify.com/posts/translate-adapt-auto-sync-translations-for-up-to-8-languages-1": {
+   "title": "GA Release - Translate & Adapt: Auto-sync translations for up to 8 languages",
+   "link": "https://changelog.shopify.com/posts/translate-adapt-auto-sync-translations-for-up-to-8-languages-1",
+   "source": "shopify-changelog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-04T17:00:00.000Z",
+   "updated": null,
+   "summary": "We've added automatic translation updates to Translate & Adapt, now available to all merchants globally. Until now, editing a product description or any other store content meant going back into the app to re-translate it yourself. As a result, translated storefronts fell behind and buyers landed on",
+   "first": "2026-12-04T17:09:41.178Z",
+   "score": 3,
+   "reasons": [
+    "-2 source shopify-changelog",
+    "+2 launch \"now available\"",
+    "+2 user steps \"you can\"",
+    "+1 plans/price/availability \"available to\""
+   ],
+   "status": "below",
+   "hash": "e62b67f6"
+  },
+  "https://elevenlabs.io/blog/agentic-contact-center-report": {
+   "title": "The agentic contact center: a new report from ElevenLabs",
+   "link": "https://elevenlabs.io/blog/agentic-contact-center-report",
+   "source": "elevenlabs-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-04T12:00:00.000Z",
+   "updated": null,
+   "summary": "ElevenLabs’ new report, The Agentic Contact Center, shows what changes when AI agents work alongside contact center staff.",
+   "first": "2026-12-04T17:09:41.178Z",
+   "score": -1,
+   "reasons": [
+    "-2 source elevenlabs-blog",
+    "+1 niche (agents)"
+   ],
+   "status": "below",
+   "hash": "e9ab2032"
   }
  },
  "devices": {
