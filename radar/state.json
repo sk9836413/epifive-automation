@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-04T18:44:07.105Z",
+ "lastScan": "2026-12-04T19:10:07.781Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -10549,8 +10549,12 @@
     "+1 category (Security)",
     "+1 autocomplete (8)"
    ],
-   "status": "queued",
-   "hash": "a813a862"
+   "status": "writing",
+   "hash": "a813a862",
+   "kind": "new",
+   "extra": false,
+   "taskAt": "2026-12-04T19:10:07.781Z",
+   "attempts": 1
   },
   "https://workspaceupdates.googleblog.com/2026/12/faster-more-accurate-real-time-speech-translation-in-Google-Meet-with-Gemini-4-Live-Translate.html": {
    "title": "Faster, more accurate real-time speech translation in Google Meet with Gemini 4 Live Translate",
@@ -11930,12 +11934,14 @@
     "+2 user action \"patched\"",
     "+1 category (Security)"
    ],
-   "status": "writing",
+   "status": "published",
    "hash": "5ee266f8",
    "kind": "new",
    "extra": false,
    "taskAt": "2026-12-04T18:44:07.105Z",
-   "attempts": 1
+   "attempts": 1,
+   "slug": "veeam-service-provider-console-exploited-flaws-patch",
+   "resultAt": "2026-12-04T18:54:54.264Z"
   },
   "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64124": {
    "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
@@ -12882,7 +12888,48 @@
    },
    "trendDay": "2026-12-05",
    "hash": "f5049a91",
-   "status": "queued"
+   "status": "parked",
+   "parkedAt": "2026-12-04T19:10:07.781Z"
+  },
+  "https://techcommunity.microsoft.com/t5/microsoft-teams-blog/what-s-new-in-microsoft-teams-october-december-2026/ba-p/4572650": {
+   "title": "What's New in Microsoft Teams | October - December 2026",
+   "link": "https://techcommunity.microsoft.com/t5/microsoft-teams-blog/what-s-new-in-microsoft-teams-october-december-2026/ba-p/4572650",
+   "source": "tc-teams",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-04T11:00:00.000Z",
+   "updated": null,
+   "summary": "Teams is evolving from a place where people and agents talk about work to one where they get work done together. AI shows up across the whole experience. You can turn any search into a conversation with Copilot on mobile, get AI-generated meeting recaps without saving a transcript, bring bilingual m",
+   "first": "2026-12-04T19:10:07.781Z",
+   "score": 7,
+   "reasons": [
+    "+1 source tc-teams",
+    "+4 niche (copilot, microsoft teams, agents)",
+    "+2 user steps \"You can\"",
+    "backlog mc1532259-microsoft-team-retirement-translate-slide-powerpoint",
+    "covered by /blog/best-webcam-microsoft-teams-zoom-2026"
+   ],
+   "status": "duplicate",
+   "hash": "508b4dd3",
+   "backlog": "mc1532259-microsoft-team-retirement-translate-slide-powerpoint",
+   "post": "best-webcam-microsoft-teams-zoom-2026"
+  },
+  "https://iru.com/blog/nsa-post-quantum-advisory-harvest-now-decrypt-later": {
+   "title": "The harvest already happened: what the NSA’s post-quantum warning means for your data",
+   "link": "https://www.iru.com/blog/nsa-post-quantum-advisory-harvest-now-decrypt-later",
+   "source": "iru-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-04T18:44:37.000Z",
+   "updated": null,
+   "summary": "Nothing is broken today, but the encrypted data that left your network years ago may not stay locked forever.",
+   "first": "2026-12-04T19:10:07.781Z",
+   "score": -2,
+   "reasons": [
+    "-2 source iru-blog"
+   ],
+   "status": "below",
+   "hash": "ea83b322"
   }
  },
  "devices": {
@@ -13233,7 +13280,7 @@
   },
   "security:openai|f5049a91": {
    "first": "2026-12-04T18:20:38.000Z",
-   "decision": "queued",
+   "decision": "parked",
    "key": "security:openai",
    "title": "Sources: the EU plans to launch formal proceedings into Anthropic and OpenAI over AI agent hacks as early as this month, after requesting information in October",
    "titles": [
