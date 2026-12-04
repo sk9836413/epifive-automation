@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-04T10:44:06.459Z",
+ "lastScan": "2026-12-04T11:43:57.207Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -13293,6 +13293,65 @@
    ],
    "status": "below",
    "hash": "2e816d42"
+  },
+  "https://bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august": {
+   "title": "Hackers now exploiting critical Veeam flaws patched in August",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-04T10:50:25.000Z",
+   "updated": null,
+   "summary": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
+   "first": "2026-12-04T11:43:57.207Z",
+   "score": 14,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+3 incident \"Hackers\"",
+    "+2 exploited \"exploited\"",
+    "+5 critical flaw in widely used software \"Veeam\" / \"critical\"",
+    "+2 user action \"patched\"",
+    "+1 category (Security)"
+   ],
+   "status": "queued",
+   "hash": "5ee266f8"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64124": {
+   "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64124",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-04T17:00:00.000Z",
+   "updated": null,
+   "summary": "1. Reserve Bank of India - Liabilities and Assets* (₹ Crore) Item 2025 2026 Variation Nov. 28 Nov. 20 Nov. 27 Week Year 1 2 3 4 5 4 Loans and Advances 4.1 Central Government 0 0 0 0 0 4.2 State Governments 18966 19965 15934 -4031 -3032 * Data are provisional; difference, if any, is due to rounding o",
+   "first": "2026-12-04T11:43:57.207Z",
+   "score": 1,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 niche (exchange)",
+    "+1 plans/price/availability \"India\""
+   ],
+   "status": "below",
+   "hash": "9eca35f"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64123": {
+   "title": "RBI releases the results of Forward Looking Surveys",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64123",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-04T17:00:00.000Z",
+   "updated": null,
+   "summary": "The Reserve Bank of India today released on its website the results of the following Surveys: Urban Consumer Confidence Survey (UCCS) – November 2026 Inflation Expectations Survey of Households (IESH) – November 2026 Rural Consumer Confidence Survey (RCCS) – November 2026 Survey of Professional Fore",
+   "first": "2026-12-04T11:43:57.207Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"India\""
+   ],
+   "status": "below",
+   "hash": "a3ff3911"
   }
  },
  "devices": {
@@ -13342,30 +13401,6 @@
   ]
  },
  "trends": {
-  "milestone:amazon|1709d3f9": {
-   "first": "2026-11-30T10:45:01.000Z",
-   "decision": "queued",
-   "key": "milestone:amazon",
-   "title": "AWS unveils AI-native document, spreadsheet, and presentation apps in AWS Quick, launching in preview in December and January, taking on Microsoft and Google",
-   "titles": [
-    "AWS unveils AI-native document, spreadsheet, and presentation apps in AWS Quick, launching in preview in December and January, taking on Microsoft and Google"
-   ],
-   "links": [
-    "https://www.geekwire.com/2026/amazon-takes-on-microsoft-365-and-google-docs-with-its-own-ai-native-docs-spreadsheets-and-slides/"
-   ],
-   "link": "https://www.geekwire.com/2026/amazon-takes-on-microsoft-365-and-google-docs-with-its-own-ai-native-docs-spreadsheets-and-slides/",
-   "outlets": [
-    "GeekWire"
-   ],
-   "techmeme": true,
-   "category": "launch",
-   "topic": "ai-automation",
-   "parkOnly": false,
-   "last": "2026-11-30T10:45:01.000Z",
-   "date": "2026-11-30T10:45:01.000Z",
-   "score": 11,
-   "ref": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-legal-preview"
-  },
   "milestone:amazon|b5caea9": {
    "first": "2026-11-30T22:00:01.000Z",
    "decision": "parked",
@@ -13557,8 +13592,8 @@
    "category": "launch",
    "topic": "ai-engineering",
    "parkOnly": false,
-   "last": "2026-12-04T10:36:58.000Z",
-   "date": "2026-12-04T10:36:58.000Z",
+   "last": "2026-12-04T11:03:21.000Z",
+   "date": "2026-12-04T11:03:21.000Z",
    "score": 11,
    "ref": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTzhBOUdfbTNUTWdNWW9hanpQRXZrVjk5TEh4LTdaSXRmMTRjRWY0MFpDUkhWV0JhQnhlS2tPdHFOMzVPajNQSEU5QTJ3SWhmbkIzc3h3eF9IUFpLcnlSLXVCenh5YmlrWEQ4TmNiUGoyNndob3NMbEpsVFBqSVQyRTBWdkNGbFV1MXpZTU5UM3FjRlhzdkx6b1JobFZ4WV8xcm1EX1VseUpKNm90TUVZc0dzNklBRnRYYmJPQ0Y3dTlLamd1aFE?oc=5"
   },
