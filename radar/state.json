@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-04T22:43:56.291Z",
+ "lastScan": "2026-12-04T23:10:49.868Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -12972,6 +12972,60 @@
    ],
    "status": "below",
    "hash": "ebc75a6a"
+  },
+  "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga": {
+   "title": "New GitHub Apps and OAuth apps require expiring user tokens",
+   "link": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/",
+   "source": "github-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-04T22:59:55.000Z",
+   "updated": null,
+   "summary": "Starting January 5, 2027, newly registered GitHub Apps and OAuth apps support only expiring user access tokens. Tokens issued before then aren't affected. The post New GitHub Apps and OAuth apps require expiring user tokens appeared first on The GitHub Blog .",
+   "first": "2026-12-04T23:10:49.868Z",
+   "score": -1,
+   "reasons": [
+    "-1 source github-changelog"
+   ],
+   "status": "below",
+   "hash": "ec87d88f"
+  },
+  "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports": {
+   "title": "Copilot usage metrics API adds user pull request activity",
+   "link": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/",
+   "source": "github-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-04T22:38:42.000Z",
+   "updated": null,
+   "summary": "The user-level 1-day and 28-day reports in the Copilot usage metrics API now include pull request activity for enterprises and organizations. Each user row includes a pull_requests object showing how… The post Copilot usage metrics API adds user pull request activity appeared first on The GitHub Blo",
+   "first": "2026-12-04T23:10:49.868Z",
+   "score": 0,
+   "reasons": [
+    "-1 source github-changelog",
+    "+2 niche (copilot)",
+    "-1 narrow audience \"API\""
+   ],
+   "status": "below",
+   "hash": "99d2cabe"
+  },
+  "https://elevenlabs.io/blog/ai-in-fintech": {
+   "title": "AI in fintech: How voice agents handle calls across the customer lifecycle",
+   "link": "https://elevenlabs.io/blog/ai-in-fintech",
+   "source": "elevenlabs-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-04T12:00:00.000Z",
+   "updated": null,
+   "summary": "Learn how AI in fintech works across onboarding, servicing, growth, and repayment, and how voice agents handle compliance on every call.",
+   "first": "2026-12-04T23:10:49.868Z",
+   "score": -1,
+   "reasons": [
+    "-2 source elevenlabs-blog",
+    "+1 niche (agents)"
+   ],
+   "status": "below",
+   "hash": "840f39f"
   }
  },
  "devices": {
@@ -13164,8 +13218,8 @@
    "category": "launch",
    "topic": "ai-engineering",
    "parkOnly": false,
-   "last": "2026-12-04T22:02:57.000Z",
-   "date": "2026-12-04T22:02:57.000Z",
+   "last": "2026-12-04T20:06:24.000Z",
+   "date": "2026-12-04T20:06:24.000Z",
    "score": 11,
    "ref": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTzhBOUdfbTNUTWdNWW9hanpQRXZrVjk5TEh4LTdaSXRmMTRjRWY0MFpDUkhWV0JhQnhlS2tPdHFOMzVPajNQSEU5QTJ3SWhmbkIzc3h3eF9IUFpLcnlSLXVCenh5YmlrWEQ4TmNiUGoyNndob3NMbEpsVFBqSVQyRTBWdkNGbFV1MXpZTU5UM3FjRlhzdkx6b1JobFZ4WV8xcm1EX1VseUpKNm90TUVZc0dzNklBRnRYYmJPQ0Y3dTlLamd1aFE?oc=5"
   },
