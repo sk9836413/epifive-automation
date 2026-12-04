@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-04T07:43:58.416Z",
+ "lastScan": "2026-12-04T08:19:23.527Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -12974,6 +12974,181 @@
    ],
    "status": "below",
    "hash": "b2d37f88"
+  },
+  "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html": {
+   "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+   "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-04T07:26:58.000Z",
+   "updated": null,
+   "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. The technique is one of nine vulnerabilities detailed in the report, five o",
+   "first": "2026-12-04T08:19:23.527Z",
+   "score": 6,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"Hackers\"",
+    "+2 user action \"fix\""
+   ],
+   "status": "below",
+   "hash": "33f48f88"
+  },
+  "https://mc.merill.net/message/MC1537656": {
+   "title": "MC1537656: Copilot access configuration for your education tenant",
+   "link": "https://mc.merill.net/message/MC1537656",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-04T00:49:44.000Z",
+   "updated": null,
+   "summary": "A Data Privacy message regarding your organization is available within Message Center. The contents of this message can be accessed within Message Center by a Global Administrator or someone designated as a Message Center Privacy Reader. Please sign in to Admin Center to view the details of this mes",
+   "first": "2026-12-04T08:19:23.527Z",
+   "score": 2,
+   "reasons": [
+    "-2 source mc-merill",
+    "+4 niche (copilot, m365)"
+   ],
+   "status": "below",
+   "hash": "2a277c55"
+  },
+  "https://mc.merill.net/message/MC1578590": {
+   "title": "MC1578590: Microsoft Plugin Registry in Office",
+   "link": "https://mc.merill.net/message/MC1578590",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-04T00:42:37.000Z",
+   "updated": null,
+   "summary": "The Microsoft Plugin Registry is rolling out to Copilot in Word and Excel from November to December 2026, allowing users to access plugins directly within these apps. Organizations should review plugin access, update guidance, and prepare users, with no identified compliance concerns.",
+   "first": "2026-12-04T08:19:23.527Z",
+   "score": 3,
+   "reasons": [
+    "-2 source mc-merill",
+    "+3 niche (copilot, excel)",
+    "+2 launch \"rolling out\""
+   ],
+   "status": "below",
+   "hash": "67cee62a"
+  },
+  "https://mc.merill.net/message/MC1578588": {
+   "title": "MC1578588: Microsoft Defender for Cloud Apps: SaaS Security Posture recommendations enabled by default for supported app connectors",
+   "link": "https://mc.merill.net/message/MC1578588",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-04T00:41:00.000Z",
+   "updated": null,
+   "summary": "Microsoft Defender for Cloud Apps will enable SaaS Security Posture Management (SSPM) by default for supported app connectors starting mid-December 2026, with automatic rollout for existing connectors. Security recommendations will appear in Microsoft Secure Score and Security Exposure Management. N",
+   "first": "2026-12-04T08:19:23.527Z",
+   "score": 2,
+   "reasons": [
+    "-2 source mc-merill",
+    "+1 niche (defender)",
+    "+2 user steps \"enable\"",
+    "+1 plans/price/availability \"rollout\""
+   ],
+   "status": "below",
+   "hash": "29e7c1ee"
+  },
+  "https://mc.merill.net/message/MC1578587": {
+   "title": "MC1578587: Microsoft Teams: Text-based task responses from Facilitator in meetings",
+   "link": "https://mc.merill.net/message/MC1578587",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-04T00:40:17.000Z",
+   "updated": null,
+   "summary": "Starting December 2026, Microsoft Teams Facilitator will provide text-based task responses in meeting chat but require manual task creation or updates in meeting notes. Proactive task capture in notes remains unchanged. Users should be informed and training materials updated accordingly. No complian",
+   "first": "2026-12-04T08:19:23.527Z",
+   "score": 0,
+   "reasons": [
+    "-2 source mc-merill",
+    "+2 niche (microsoft teams)"
+   ],
+   "status": "below",
+   "hash": "87147bdd"
+  },
+  "https://mc.merill.net/message/MC1480873": {
+   "title": "MC1480873: Connected Platforms - Agent 365 extends observability to third-party agents",
+   "link": "https://mc.merill.net/message/MC1480873",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-03T22:20:41.000Z",
+   "updated": null,
+   "summary": "Microsoft Agent 365 will support observability for third-party agents from Amazon Bedrock, Google Vertex AI, and Anthropic Claude, enabling unified monitoring of runs, sessions, tool calls, and exceptions. Rollout begins December 2026 (preview) and March 2027 (general availability), with admin contr",
+   "first": "2026-12-04T08:19:23.527Z",
+   "score": 6,
+   "reasons": [
+    "-2 source mc-merill",
+    "+3 niche (claude, agent)",
+    "+2 launch \"general availability\"",
+    "+2 user steps \"setup\"",
+    "+1 plans/price/availability \"Rollout\""
+   ],
+   "status": "below",
+   "hash": "79ff89ee"
+  },
+  "https://mc.merill.net/message/MC1480869": {
+   "title": "MC1480869: Microsoft 365 settings enabled by default for newly created Engage communities",
+   "link": "https://mc.merill.net/message/MC1480869",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-03T17:08:45.000Z",
+   "updated": null,
+   "summary": "Newly created Microsoft Viva Engage communities will have Microsoft 365 group settings enabled by default, subscribing members to community emails and calendar invites. Rollout completes by mid-December 2026. Community owners can adjust settings in the My Account portal. No admin action is required.",
+   "first": "2026-12-04T08:19:23.527Z",
+   "score": 0,
+   "reasons": [
+    "-2 source mc-merill",
+    "+2 niche (microsoft 365)",
+    "+1 plans/price/availability \"Rollout\"",
+    "-1 in /news 2026-11-08-power-automate-copilot-appinsights-front-door"
+   ],
+   "status": "below",
+   "hash": "88b1f3ce",
+   "news": "2026-11-08-power-automate-copilot-appinsights-front-door"
+  },
+  "https://mc.merill.net/message/MC1538999": {
+   "title": "MC1538999: Microsoft 365 Copilot: Copilot connectors in Work IQ APIs",
+   "link": "https://mc.merill.net/message/MC1538999",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-03T17:04:27.000Z",
+   "updated": null,
+   "summary": "Microsoft 365 Copilot connectors will extend Work IQ APIs to access data and tools from connected enterprise systems without extra setup. Rollout starts early January 2027, completing by month-end. Existing permissions, controls, and governance remain unchanged. No additional admin action is needed.",
+   "first": "2026-12-04T08:19:23.527Z",
+   "score": 5,
+   "reasons": [
+    "-2 source mc-merill",
+    "+4 niche (copilot, microsoft 365)",
+    "+2 user steps \"setup\"",
+    "+1 plans/price/availability \"Rollout\""
+   ],
+   "status": "below",
+   "hash": "d51234c2"
+  },
+  "https://mc.merill.net/message/MC1470901": {
+   "title": "MC1470901: Microsoft Teams: Enhanced real-time alerting rule management in the Teams admin center",
+   "link": "https://mc.merill.net/message/MC1470901",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-03T16:58:47.000Z",
+   "updated": null,
+   "summary": "Microsoft Teams is enhancing Real-Time Alerting rule management in the Teams admin center, enabling rule duplication, bulk user uploads, and direct rule deletion. These features support monitoring up to 500 users for In-Progress Meetings and Calls, rolling out worldwide from late February to early M",
+   "first": "2026-12-04T08:19:23.527Z",
+   "score": 2,
+   "reasons": [
+    "-2 source mc-merill",
+    "+2 niche (microsoft teams)",
+    "+2 launch \"rolling out\""
+   ],
+   "status": "below",
+   "hash": "eb44071d"
   }
  },
  "devices": {
@@ -13232,17 +13407,15 @@
    "outlets": [
     "Reuters",
     "Bloomberg",
-    "The Economic Times",
-    "Mint",
-    "Moneycontrol"
+    "Mint"
    ],
    "techmeme": false,
    "category": "launch",
    "topic": "ai-engineering",
    "parkOnly": false,
-   "last": "2026-12-04T07:19:44.000Z",
-   "date": "2026-12-04T07:19:44.000Z",
-   "score": 13,
+   "last": "2026-12-04T07:58:08.000Z",
+   "date": "2026-12-04T07:58:08.000Z",
+   "score": 11,
    "ref": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTzhBOUdfbTNUTWdNWW9hanpQRXZrVjk5TEh4LTdaSXRmMTRjRWY0MFpDUkhWV0JhQnhlS2tPdHFOMzVPajNQSEU5QTJ3SWhmbkIzc3h3eF9IUFpLcnlSLXVCenh5YmlrWEQ4TmNiUGoyNndob3NMbEpsVFBqSVQyRTBWdkNGbFV1MXpZTU5UM3FjRlhzdkx6b1JobFZ4WV8xcm1EX1VseUpKNm90TUVZc0dzNklBRnRYYmJPQ0Y3dTlLamd1aFE?oc=5"
   },
   "security:google|7978499d": {

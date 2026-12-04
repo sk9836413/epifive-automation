@@ -2,7 +2,7 @@
  "date": "2026-12-04",
  "title": "Tech news today, 4 December 2026",
  "published": "2026-12-03T18:43:57.878Z",
- "updated": "2026-12-04T07:43:58.416Z",
+ "updated": "2026-12-04T08:19:23.527Z",
  "items": [
   {
    "id": "9d2e5537",
@@ -923,7 +923,93 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "4d8980a4",
+   "key": "https://mc.merill.net/message/MC1578590",
+   "time": "2026-12-04T00:42:37.000Z",
+   "seen": "2026-12-04T08:19:23.527Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "MC1578590: Microsoft Plugin Registry in Office",
+   "summary": "The Microsoft Plugin Registry is rolling out to Copilot in Word and Excel from November to December 2026, allowing users to access plugins directly within these apps. Organizations should review plugin access, update guidance, and prepare users, with no identified compliance concerns.",
+   "lines": [
+    "Microsoft is rolling out the Microsoft Plugin Registry to Copilot in Word and Excel, letting users access plugins directly within these apps.",
+    "The rollout runs from November to December 2026.",
+    "Organizations should review plugin access, update guidance, and prepare users. The item identifies no compliance concerns."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Microsoft 365 Message Center (community mirror mc.merill.net)",
+    "url": "https://mc.merill.net/message/MC1578590"
+   },
+   "sourceId": "mc-merill",
+   "sourceMax": 5,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "3d4a9e20",
+   "key": "https://mc.merill.net/message/MC1480873",
+   "time": "2026-12-03T22:20:41.000Z",
+   "seen": "2026-12-04T08:19:23.527Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "MC1480873: Connected Platforms - Agent 365 extends observability to third-party agents",
+   "summary": "Microsoft Agent 365 will support observability for third-party agents from Amazon Bedrock, Google Vertex AI, and Anthropic Claude, enabling unified monitoring of runs, sessions, tool calls, and exceptions. Rollout begins December 2026 (preview) and March 2027 (general availability), with admin controls and platform-specific setup required.",
+   "lines": [
+    "Microsoft Agent 365 will support observability for third-party agents from Amazon Bedrock, Google Vertex AI, and Anthropic Claude, with unified monitoring of runs, sessions, tool calls, and exceptions.",
+    "The preview rollout begins December 2026, and general availability is March 2027.",
+    "Admins will need to use admin controls and complete platform-specific setup to enable monitoring of these agents."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Microsoft 365 Message Center (community mirror mc.merill.net)",
+    "url": "https://mc.merill.net/message/MC1480873"
+   },
+   "sourceId": "mc-merill",
+   "sourceMax": 5,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "30a603e9",
+   "key": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+   "time": "2026-12-04T07:26:58.000Z",
+   "seen": "2026-12-04T08:19:23.527Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+   "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. The technique is one of nine vulnerabilities detailed in the report, five of which it lists as having no public fix. Zimbra released version 10.1.22 the same day, but the",
+   "lines": [
+    "Reported by The Hacker News: An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can keep access after the owner changes the password, according to Rapid7.",
+    "The Rapid7 report details nine vulnerabilities, five of which have no public fix.",
+    "Zimbra released version 10.1.22 the same day. Self-hosted Zimbra admins should review mailbox access after account takeovers and check fix status for the listed flaws."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 6,
+   "story": null
   }
  ],
- "description": "31 technology updates from official sources, updated hourly: L3Harris refuses to turn over logs from November ground stop issue, US says; Twitch names Stephen Gillett as CEO; he most recently worked at Verily and Google, where he oversaw health-tech and cyber-security initiatives; Walmart-owned Flip"
+ "description": "34 technology updates from official sources, updated hourly: L3Harris refuses to turn over logs from November ground stop issue, US says; Twitch names Stephen Gillett as CEO; he most recently worked at Verily and Google, where he oversaw health-tech and cyber-security initiatives; Walmart-owned Flip"
 }
