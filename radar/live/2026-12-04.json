@@ -2,7 +2,7 @@
  "date": "2026-12-04",
  "title": "Tech news today, 4 December 2026",
  "published": "2026-12-03T18:43:57.878Z",
- "updated": "2026-12-04T14:16:51.081Z",
+ "updated": "2026-12-04T16:44:00.760Z",
  "items": [
   {
    "id": "9d2e5537",
@@ -1349,7 +1349,64 @@
    "ai": null,
    "score": 4,
    "story": null
+  },
+  {
+   "id": "e448f80a",
+   "key": "https://workspaceupdates.googleblog.com/2026/12/now-in-beta-directly-edit-client-side-encrypted-CSE-Microsoft-PowerPoint-files-in-Google-Slides.html",
+   "time": "2026-12-04T16:17:34.558Z",
+   "seen": "2026-12-04T16:44:00.760Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Now in beta: Directly edit client-side encrypted (CSE) Microsoft PowerPoint files in Google Slides",
+   "summary": "Using Office Editing, eligible customers can now directly open, view, edit, and save client-side encrypted (CSE) Microsoft PowerPoint (.pptx) files in Google Slides. This release expands Microsoft Office interoperability for CSE, enabling teams to work on sensitive Microsoft PowerPoint files directly in Workspace while preserving their native format. With CSE, customers maintain control of their encryption keys, and their data remains indecipherable to third parties, including Google. With Office Editing for Slides with CSE, users can work seamlessly across Google Drive and Slides: Open and edit directly in .pptx format: Open client-side encrypted PowerPoint files from Drive (by double-click",
+   "lines": [
+    "Google launched a beta that lets eligible customers open, view, edit, and save client-side encrypted (CSE) Microsoft PowerPoint (.pptx) files directly in Google Slides.",
+    "The beta is available now to eligible customers.",
+    "IT teams can let staff work on sensitive PowerPoint files in Google Workspace while keeping the native format and customer-held encryption keys."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Google Workspace Updates",
+    "url": "http://workspaceupdates.googleblog.com/2026/12/now-in-beta-directly-edit-client-side-encrypted-CSE-Microsoft-PowerPoint-files-in-Google-Slides.html"
+   },
+   "sourceId": "workspace-updates",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 6,
+   "story": null
+  },
+  {
+   "id": "2c2ce00d",
+   "key": "https://digitalocean.com/blog/secrets-manager-now-generally-available",
+   "time": "2026-12-04T16:11:04.242Z",
+   "seen": "2026-12-04T16:44:00.760Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "DigitalOcean Secrets Manager is now generally available: Manage credentials for your agents and applications in one place",
+   "summary": "An agent may need to call a tool thousands of times. Does it ever need to see the secret? If that secret lives in the agent’s environment, a compromised dependency, a prompt injection hidden in an email or web page, or an unexpected tool call can expose it. When that happens, you may not know who used it. A leaked secret can remain usable long after the agent’s work is done. DigitalOcean Secrets Manager is now generally available to eligible customers in supported regions, giving you one place to manage the credentials your agents and applications use. In DigitalOcean Managed Agents, your agent can use a connected tool without receiving its secret. When you connect the tool, the credential f",
+   "lines": [
+    "An agent may need to call a tool thousands of times.",
+    "DigitalOcean Secrets Manager is now generally available to eligible customers in supported regions, giving you one place to manage the credentials your agents and applications use."
+   ],
+   "linesBy": "template",
+   "source": {
+    "name": "DigitalOcean Blog",
+    "url": "https://www.digitalocean.com/blog/secrets-manager-now-generally-available"
+   },
+   "sourceId": "digitalocean-blog",
+   "sourceMax": 1,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null,
+   "linesNote": "speculation: Agents in DigitalOcean Managed Agents can use a connected to"
   }
  ],
- "description": "46 technology updates from official sources, updated hourly: Hackers now exploiting critical Veeam flaws patched in August; L3Harris refuses to turn over logs from November ground stop issue, US says; Twitch names Stephen Gillett as CEO; he most recently worked at Verily and Google, where he oversaw"
+ "description": "48 technology updates from official sources, updated hourly: Hackers now exploiting critical Veeam flaws patched in August; L3Harris refuses to turn over logs from November ground stop issue, US says; Twitch names Stephen Gillett as CEO; he most recently worked at Verily and Google, where he oversaw"
 }
