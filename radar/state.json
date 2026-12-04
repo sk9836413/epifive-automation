@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-04T20:43:56.564Z",
+ "lastScan": "2026-12-04T21:10:32.070Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -592,46 +592,6 @@
    "slug": "sonicwall-gen-6-end-of-support-what-to-do",
    "resultAt": "2026-11-21T04:52:48.723Z"
   },
-  "https://bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data": {
-   "title": "Bell Canada says 'agentic' hacker stole enterprise customer data",
-   "link": "https://www.bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-11-20T18:51:43.000Z",
-   "updated": null,
-   "summary": "Bell Canada has confirmed that an \"agentic\" threat actor breached its systems on November 17, 2026, and stole enterprise customer data, including information from a system used to order and provision telecommunications circuits. [...]",
-   "first": "2026-11-20T20:46:38.014Z",
-   "score": 6,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+3 incident \"hacker\"",
-    "+1 user data or credentials exposed",
-    "+1 category (Security)"
-   ],
-   "status": "below",
-   "hash": "5ef83a47"
-  },
-  "https://bleepingcomputer.com/news/security/vendor-data-breach-exposes-chase-visa-mastercard-customer-info": {
-   "title": "Vendor data breach exposes Chase, Visa, Mastercard customer info",
-   "link": "https://www.bleepingcomputer.com/news/security/vendor-data-breach-exposes-chase-visa-mastercard-customer-info/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-11-20T15:58:06.000Z",
-   "updated": null,
-   "summary": "J.P. Morgan Chase warned it suffered a data breach after a cyberattack at a third-party service provider exposed customers' personal information and marketing data. [...]",
-   "first": "2026-11-20T20:46:38.014Z",
-   "score": 6,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+3 incident \"breach\"",
-    "+1 user data or credentials exposed",
-    "+1 category (Security)"
-   ],
-   "status": "below",
-   "hash": "58eb1adb"
-  },
   "https://thehackernews.com/2026/11/whatsapp-patches-3-security-flaws.html": {
    "title": "WhatsApp Patches 3 Security Flaws, Including Android Bug Suspected of Use in Scams",
    "link": "https://thehackernews.com/2026/11/whatsapp-patches-3-security-flaws.html",
@@ -660,52 +620,6 @@
    "slug": "whatsapp-cve-2026-23871-android-update-check",
    "resultAt": "2026-11-20T20:55:43.503Z"
   },
-  "https://workspaceupdates.googleblog.com/2026/11/google-vids-now-lets-you-reuse-your-media-in-video-generation.html": {
-   "title": "Google Vids now lets you reuse your media in video generation",
-   "link": "http://workspaceupdates.googleblog.com/2026/11/google-vids-now-lets-you-reuse-your-media-in-video-generation.html",
-   "source": "workspace-updates",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-11-20T17:59:59.965Z",
-   "updated": "2026-11-20T17:59:59.966Z",
-   "summary": "When generating videos with Gemini Omni in Google Vids , your media is now stored in a new “Assets” section, letting you easily reuse media for future video generations within the same project. The Assets section supports a variety of multimedia formats across images, videos, and audio, and is integ",
-   "first": "2026-11-20T20:46:38.014Z",
-   "score": 9,
-   "reasons": [
-    "+1 source workspace-updates",
-    "+2 niche (gemini)",
-    "+2 launch \"now lets you\"",
-    "+2 user steps \"how to\"",
-    "+1 launch in the headline",
-    "+1 autocomplete (3)"
-   ],
-   "status": "parked",
-   "hash": "84214ed2",
-   "parkedAt": "2026-11-21T13:16:55.541Z"
-  },
-  "https://workspaceupdates.googleblog.com/2026/11/now-available-in-beta-collaborate-in-real-time-on-client-side-encrypted-Google-Docs.html": {
-   "title": "Now available in beta: Collaborate in real-time on client-side encrypted (CSE) Google Docs",
-   "link": "http://workspaceupdates.googleblog.com/2026/11/now-available-in-beta-collaborate-in-real-time-on-client-side-encrypted-Google-Docs.html",
-   "source": "workspace-updates",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-11-20T17:11:09.802Z",
-   "updated": "2026-11-20T17:11:09.803Z",
-   "summary": "Client-side encryption (CSE) provides organizations control over access to their confidential data, with encryption that makes data indecipherable to unauthorized third-parties, including Google, and encryption keys that remain under the sole control of the customer. Organizations no longer have to ",
-   "first": "2026-11-20T20:46:38.014Z",
-   "score": 6,
-   "reasons": [
-    "+1 source workspace-updates",
-    "+3 niche (google workspace, google docs)",
-    "+2 launch \"Now available\"",
-    "+2 user steps \"admins can\"",
-    "+1 plans/price/availability \"Eligible\"",
-    "+1 launch in the headline",
-    "-4 customer story"
-   ],
-   "status": "below",
-   "hash": "cf2b3c88"
-  },
   "https://workspaceupdates.googleblog.com/2026/11/google-workspace-studio-support-for-Data-Regions-is-now-generally-available.html": {
    "title": "Google Workspace Studio support for Data Regions is now generally available",
    "link": "http://workspaceupdates.googleblog.com/2026/11/google-workspace-studio-support-for-Data-Regions-is-now-generally-available.html",
@@ -733,35 +647,6 @@
    "attempts": 1,
    "slug": "google-workspace-studio-data-regions-set-up",
    "resultAt": "2026-11-21T21:57:52.424Z"
-  },
-  "https://mc.merill.net/message/MC1540327": {
-   "title": "MC1540327: Action required: Prepare users who can’t use passkeys for SMS and voice retirement",
-   "link": "https://mc.merill.net/message/MC1540327",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-11-20T17:56:15.000Z",
-   "updated": null,
-   "summary": "Users relying solely on Microsoft-provided SMS/voice for MFA in sessions that don’t support passkeys must register alternative methods or configure customer-managed telephony before SMS/voice retirement begins February 1, 2027 (July 1 for admins/external users). Prepare early to avoid sign-in blocks",
-   "first": "2026-11-20T20:46:38.014Z",
-   "score": 10,
-   "reasons": [
-    "-2 source mc-merill",
-    "+1 niche (passkeys)",
-    "+2 user steps \"configure\"",
-    "+1 retirement/migration",
-    "+9 M365 retirement due in 73 days",
-    "-1 in /news 2026-11-07-sonicwall-kev-exchange-admin-api-permissions"
-   ],
-   "status": "skipped",
-   "hash": "1d205867",
-   "news": "2026-11-07-sonicwall-kev-exchange-admin-api-permissions",
-   "kind": "new",
-   "extra": false,
-   "taskAt": "2026-11-22T01:42:05.747Z",
-   "attempts": 1,
-   "resultAt": "2026-11-22T01:44:33.985Z",
-   "skipReason": "RADAR-SKIP: covered by /blog/entra-sms-voice-mfa-retirement-migration"
   },
   "https://mc.merill.net/message/MC1562279": {
    "title": "MC1562279: Microsoft Teams: View files and conversations side by side",
@@ -13013,6 +12898,24 @@
    ],
    "status": "below",
    "hash": "7be95ecc"
+  },
+  "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases": {
+   "title": "GitHub Copilot in VS Code, November 2026 releases",
+   "link": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
+   "source": "github-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-04T20:53:47.000Z",
+   "updated": null,
+   "summary": "This changelog highlights key updates from VS Code v1.145, v1.146, v1.147, and v1.148, shipped throughout November 2026. The post GitHub Copilot in VS Code, November 2026 releases appeared first on The GitHub Blog .",
+   "first": "2026-12-04T21:10:32.070Z",
+   "score": 2,
+   "reasons": [
+    "-1 source github-changelog",
+    "+3 niche (copilot, github copilot)"
+   ],
+   "status": "below",
+   "hash": "99c80972"
   }
  },
  "devices": {
