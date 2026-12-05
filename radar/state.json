@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-05T19:43:55.075Z",
+ "lastScan": "2026-12-05T20:14:09.265Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -11129,6 +11129,116 @@
    ],
    "status": "below",
    "hash": "9c161002"
+  },
+  "https://ninjaone.com/blog/monitoring-tools-root-cause-analysis": {
+   "title": "How to Use Monitoring Tools for Root Cause Analysis",
+   "link": "https://www.ninjaone.com/blog/monitoring-tools-root-cause-analysis/",
+   "source": "ninjaone-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-05T02:33:04.000Z",
+   "updated": null,
+   "summary": "In complex IT environments, incident resolution is rarely straightforward. Critical data is often fragmented across multiple systems, tools, and teams, making it difficult to see the full picture. You might have infrastructure metrics in one dashboard, application logs in another, and user experienc",
+   "first": "2026-12-05T20:14:09.265Z",
+   "score": -3,
+   "reasons": [
+    "-1 source ninjaone-blog",
+    "+2 user steps \"How to\"",
+    "-4 customer story"
+   ],
+   "status": "below",
+   "hash": "e155f7a4"
+  },
+  "https://ninjaone.com/blog/data-stewardship-in-data-governance": {
+   "title": "How Data Stewards Improve Data Governance and Quality",
+   "link": "https://www.ninjaone.com/blog/data-stewardship-in-data-governance/",
+   "source": "ninjaone-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-05T02:36:33.000Z",
+   "updated": null,
+   "summary": "If you’ve ever pulled a report and realized the numbers don’t match what another team is seeing, you’ve already felt the problem. As your systems grow, keeping data accurate, consistent, and secure can get harder. For example, customer data might live in your CRM, product usage in another tool, and ",
+   "first": "2026-12-05T20:14:09.265Z",
+   "score": -1,
+   "reasons": [
+    "-1 source ninjaone-blog"
+   ],
+   "status": "below",
+   "hash": "eb9f1ee0"
+  },
+  "https://ninjaone.com/blog/ai-in-federal-networking": {
+   "title": "How AI Will Transform Networking in Federal IT Environments",
+   "link": "https://www.ninjaone.com/blog/ai-in-federal-networking/",
+   "source": "ninjaone-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-05T02:29:02.000Z",
+   "updated": null,
+   "summary": "Federal networks now span complex mixes of on-prem infrastructure, cloud platforms, mobile endpoints, and edge systems, all while operating under increasingly strict compliance and zero-trust requirements. Agencies must maintain end-to-end visibility, respond rapidly to incidents, and remain continu",
+   "first": "2026-12-05T20:14:09.265Z",
+   "score": -5,
+   "reasons": [
+    "-1 source ninjaone-blog",
+    "-4 customer story"
+   ],
+   "status": "below",
+   "hash": "7dbc8be4"
+  },
+  "https://ninjaone.com/blog/itil-guiding-principles": {
+   "title": "How to Apply ITIL Guiding Principles to Service Desk Operations",
+   "link": "https://www.ninjaone.com/blog/itil-guiding-principles/",
+   "source": "ninjaone-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-05T02:27:40.000Z",
+   "updated": null,
+   "summary": "Your service desk is where users interact directly with IT. When workflows are rigid, or success is measured only by ticket volume, it becomes difficult to tell whether the service is actually improving or just processing more requests. You may be closing tickets faster, but the same incidents may k",
+   "first": "2026-12-05T20:14:09.265Z",
+   "score": -2,
+   "reasons": [
+    "-1 source ninjaone-blog",
+    "+2 user steps \"How to\"",
+    "-3 corporate/announcement \"Principles\""
+   ],
+   "status": "below",
+   "hash": "3ec8a713"
+  },
+  "https://ninjaone.com/blog/application-portfolio-management": {
+   "title": "How to Build a Roadmap for Application Portfolio Management Success",
+   "link": "https://www.ninjaone.com/blog/application-portfolio-management/",
+   "source": "ninjaone-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-05T02:26:18.000Z",
+   "updated": null,
+   "summary": "Organizations today are grappling with unprecedented application sprawl. According to Zylo’s 2026 SaaS Management Index report, the average organization manages between 162 and 696 SaaS applications, depending on its size. That includes a mix of on-prem and SaaS applications, each with different lic",
+   "first": "2026-12-05T20:14:09.265Z",
+   "score": 1,
+   "reasons": [
+    "-1 source ninjaone-blog",
+    "+2 user steps \"How to\""
+   ],
+   "status": "below",
+   "hash": "28d77e9"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4": {
+   "title": "GLM 5.4 by Z.ai is now generally available on Amazon Bedrock",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-04T21:43:00.000Z",
+   "updated": null,
+   "summary": "Amazon Bedrock now supports GLM 5.4 from Z.ai, a model that extends coding beyond traditional software development to tasks such as building games, creating videos, and designing 3D and mechanical models. Customers using GLM 5.4 on Amazon Bedrock get Z.ai's latest flagship model with the security an",
+   "first": "2026-12-05T20:14:09.265Z",
+   "score": 1,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"generally available\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "c62592ba"
   }
  },
  "devices": {
