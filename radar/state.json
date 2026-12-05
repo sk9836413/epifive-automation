@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-04T23:44:07.965Z",
+ "lastScan": "2026-12-05T00:11:11.539Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -11009,16 +11009,17 @@
    "topic": "microsoft-365",
    "category": "launch",
    "date": "2026-12-04T00:17:04.000Z",
-   "updated": "2026-12-04T00:17:04.000Z",
-   "summary": "Recurring classification refresh helps keep existing content classification current as data and context change. In order to carry out recurring classification, customer would need to grant consent. GA date: January CY2027 Preview date: December CY2026",
+   "updated": "2026-12-04T23:09:23.000Z",
+   "summary": "Recurring classification refresh helps keep existing content classification current as data and context change. In order to carry out recurring classification, customer would need to grant consent. GA date: January CY2027",
    "first": "2026-12-04T07:08:00.707Z",
-   "score": -6,
+   "score": -5,
    "reasons": [
     "-1 source m365-roadmap",
-    "-5 category (In development, General Availability, Preview)"
+    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))",
+    "re-scored (was -6)"
    ],
    "status": "below",
-   "hash": "5b868e8f"
+   "hash": "64ade266"
   },
   "https://microsoft.com/microsoft-365/roadmap?id=582586": {
    "title": "Microsoft Edge: “Fix an issue” experience in Edge Settings",
@@ -13081,6 +13082,482 @@
    ],
    "status": "below",
    "hash": "627a8cfb"
+  },
+  "https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge": {
+   "title": "Post-quantum certificate changes coming to Microsoft Edge",
+   "link": "https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/",
+   "source": "windows-blog",
+   "topic": "how-to-tips",
+   "category": "launch",
+   "date": "2026-12-05T00:00:16.000Z",
+   "updated": null,
+   "summary": "Recent developments, including the U.S. National Security Agency’ The post Post-quantum certificate changes coming to Microsoft Edge appeared first on Windows Blog .",
+   "first": "2026-12-05T00:11:11.539Z",
+   "score": 2,
+   "reasons": [
+    "+1 source windows-blog",
+    "+1 niche (windows)"
+   ],
+   "status": "below",
+   "hash": "3f05d1a3"
+  },
+  "https://zoom.com/en/blog/how-to-set-up-ai-receptionist": {
+   "title": "How to set up an AI receptionist in minutes",
+   "link": "https://www.zoom.com/en/blog/how-to-set-up-ai-receptionist/",
+   "source": "zoom-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-04T22:38:54.000Z",
+   "updated": null,
+   "summary": "Learn how to set up an AI receptionist in minutes — answer calls 24/7, book appointments, and stop missing customer calls.",
+   "first": "2026-12-05T00:11:11.539Z",
+   "score": 2,
+   "reasons": [
+    "+2 user steps \"How to\""
+   ],
+   "status": "below",
+   "hash": "52c235bf"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=581898": {
+   "title": "Dynamics 365 Human Resources: Copilot in Dynamics 365 - agentic case management",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581898",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-04T23:19:49.000Z",
+   "updated": "2026-12-04T23:19:49.000Z",
+   "summary": "Enable employees to create, manage, and track HR-related cases using Copilot and agentic capabilities. Employees can submit HR inquiries, report issues, and request assistance for scenarios related to leave and absence, benefits, and personnel management. The capabilities provide a more centralized ",
+   "first": "2026-12-05T00:11:11.539Z",
+   "score": -2,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+2 niche (copilot)",
+    "+2 user steps \"Enable\"",
+    "-5 category (In development, General Availability, Preview)"
+   ],
+   "status": "below",
+   "hash": "1cd1a9a6"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=581864": {
+   "title": "Microsoft Copilot (Microsoft 365): Richer, more visual responses with generative UI",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581864",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-04T23:19:37.000Z",
+   "updated": "2026-12-04T23:19:37.000Z",
+   "summary": "Experience richer, more visual and interactive responses with generative UI designed to help you explore information, make informed decisions, and take action with ease. GA date: December CY2026",
+   "first": "2026-12-05T00:11:11.539Z",
+   "score": -1,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+4 niche (copilot, microsoft 365)",
+    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
+   ],
+   "status": "below",
+   "hash": "2fbb2696"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=581802": {
+   "title": "Dynamics 365 Contact Center: Quality Evaluation Agent- Historical Analytics dashboard",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581802",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-04T23:19:22.000Z",
+   "updated": "2026-12-04T23:19:22.000Z",
+   "summary": "The out-of-the-box Quality Evaluation historical dashboard now has a question responses page. It shows how evaluations answered each question in an evaluation criterion over time. Quality managers can see the responses recorded for each question across evaluations and how those responses change week",
+   "first": "2026-12-05T00:11:11.539Z",
+   "score": -8,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+1 niche (agent)",
+    "-3 corporate/announcement \"Evaluation\"",
+    "-5 category (In development, General Availability, Preview)"
+   ],
+   "status": "below",
+   "hash": "1a021b8d"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=578906": {
+   "title": "Dynamics 365 Project Operations: Bill items and defer revenue on project subscriptions",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=578906",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-04T23:19:08.000Z",
+   "updated": "2026-12-04T23:19:08.000Z",
+   "summary": "When recurring billing runs in a separate workflow, it's hard to tie what you deliver on a project to what you bill. Subscription billing in Project Operations, now in public preview for fee-based subscriptions, brings recurring invoicing into the project contract using the subscription billing engi",
+   "first": "2026-12-05T00:11:11.539Z",
+   "score": -3,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+2 user steps \"You can\"",
+    "+1 plans/price/availability \"subscriptions\"",
+    "-5 category (In development, General Availability, Preview)"
+   ],
+   "status": "below",
+   "hash": "ddfeb8dc"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=571190": {
+   "title": "Microsoft 365: Introducing Ink Canvas for capturing and developing ideas with pen and touch",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=571190",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-04T23:15:54.000Z",
+   "updated": "2026-12-04T23:15:54.000Z",
+   "summary": "Introducing Ink Canvas for capturing and developing ideas with pen, touch, and Copilot. GA date: April CY2027",
+   "first": "2026-12-05T00:11:11.539Z",
+   "score": 2,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+4 niche (copilot, microsoft 365)",
+    "+2 launch \"Introducing\"",
+    "+1 launch in the headline",
+    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
+   ],
+   "status": "below",
+   "hash": "4435ad74"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=582104": {
+   "title": "Microsoft Copilot (Microsoft 365): Add Microsoft 365 Copilot to Teams workflows",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582104",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-04T23:10:39.000Z",
+   "updated": "2026-12-04T23:10:39.000Z",
+   "summary": "Make Teams workflows more powerful with Microsoft 365 Copilot. Use prebuilt templates or create custom workflows that leverage Copilot to summarize information, generate content, and transform data. Include human review steps when needed to keep people in control. GA date: January CY2027",
+   "first": "2026-12-05T00:11:11.539Z",
+   "score": -1,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+4 niche (copilot, microsoft 365)",
+    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))",
+    "backlog microsoft-365-copilot-business-price-small-team-worth-it"
+   ],
+   "status": "below",
+   "hash": "bd8aed7e",
+   "backlog": "microsoft-365-copilot-business-price-small-team-worth-it"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=582564": {
+   "title": "Microsoft Teams: Generate workflow field values with AI",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582564",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-04T23:10:32.000Z",
+   "updated": "2026-12-04T23:10:32.000Z",
+   "summary": "When building workflows in Microsoft Teams, you can use AI to generate values for supported fields. Simply describe what you want in natural language, and AI uses information available from earlier steps in your workflow to generate the value when the workflow runs. This makes it easier to create dy",
+   "first": "2026-12-05T00:11:11.539Z",
+   "score": -1,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+2 niche (microsoft teams)",
+    "+2 user steps \"you can\"",
+    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
+   ],
+   "status": "below",
+   "hash": "60f49bbc"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=582695": {
+   "title": "Dynamics 365 Sustainability: Work IQ business skills",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582695",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-04T23:10:25.000Z",
+   "updated": "2026-12-04T23:10:25.000Z",
+   "summary": "Work IQ business skills bring AI-assisted workflows into Dynamics 365 Sustainability, helping users complete common sustainability tasks faster and with less manual effort. Business skills span the core product workflows, including data collection, calculations, reporting, and insights. Users can us",
+   "first": "2026-12-05T00:11:11.539Z",
+   "score": -6,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+2 user steps \"Users can\"",
+    "-3 corporate/announcement \"Sustainability\"",
+    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
+   ],
+   "status": "below",
+   "hash": "99be8b83"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=582696": {
+   "title": "Dynamics 365 Sustainability: AI-powered calculated metrics to reporting facts",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582696",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-04T23:10:19.000Z",
+   "updated": "2026-12-04T23:10:19.000Z",
+   "summary": "This feature uses AI to identify relevant calculated sustainability metrics and automatically populate them as facts in reporting assessments, starting with CSRD. Instead of manually locating and entering calculated values for each disclosure, users can review AI-suggested mappings between calculate",
+   "first": "2026-12-05T00:11:11.539Z",
+   "score": -6,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+2 user steps \"users can\"",
+    "-3 corporate/announcement \"Sustainability\"",
+    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
+   ],
+   "status": "below",
+   "hash": "daed7ab"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=582697": {
+   "title": "Microsoft Purview: DLP for Copilot Studio agents",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582697",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-04T23:10:09.000Z",
+   "updated": "2026-12-04T23:10:09.000Z",
+   "summary": "Admins can now use Microsoft Purview Data Loss Prevention (DLP) to protect sensitive data in interactions with agents built in Microsoft Copilot Studio. Create a DLP policy for the Agents location, scope it to specific agents, and block sensitive information in user prompts, agent responses, and sup",
+   "first": "2026-12-05T00:11:11.539Z",
+   "score": -1,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+3 niche (copilot, agents)",
+    "+2 user steps \"Admins can\"",
+    "-5 category (In development, General Availability, Preview)",
+    "backlog purview-dlp-copilot-prompts-sensitive-info",
+    "covered by /blog/copilot-studio-dlp-policies-environments"
+   ],
+   "status": "duplicate",
+   "hash": "7afd7ad0",
+   "backlog": "purview-dlp-copilot-prompts-sensitive-info",
+   "post": "copilot-studio-dlp-policies-environments"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=582700": {
+   "title": "Microsoft Teams: Explicit Consent now covers Copilot for phone participants (PSTN)",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582700",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-04T23:09:31.000Z",
+   "updated": "2026-12-04T23:09:31.000Z",
+   "summary": "People who join Teams meetings and one-on-one calls by phone (PSTN) can now choose how their audio is used, including when Copilot is on. Explicit Consent can now cover Copilot as well as recording and transcription. When the policy is applied, ne decision applies to all three, so participants aren'",
+   "first": "2026-12-05T00:11:11.539Z",
+   "score": -1,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+4 niche (copilot, microsoft teams)",
+    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
+   ],
+   "status": "below",
+   "hash": "12b137a"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=582706": {
+   "title": "Microsoft Copilot (Microsoft 365): Government Cloud Support for Copilot on Edge Sidebar and Edge NTP",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582706",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-04T23:09:16.000Z",
+   "updated": "2026-12-04T23:09:16.000Z",
+   "summary": "Copilot on the right hand sidepane in Edge as well as the Edge New Tab Page will support government clouds (GCC-M, GCC-H, and DoD). GA date: January CY2027",
+   "first": "2026-12-05T00:11:11.539Z",
+   "score": -1,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+4 niche (copilot, microsoft 365)",
+    "-4 category (In development, General Availability, GCC)"
+   ],
+   "status": "below",
+   "hash": "2b6f9b73"
+  },
+  "https://mc.merill.net/message/MC1540293": {
+   "title": "MC1540293: Sales agent in Microsoft 365 Copilot - Semantic model in Sales Agent",
+   "link": "https://mc.merill.net/message/MC1540293",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-04T21:54:57.000Z",
+   "updated": null,
+   "summary": "Updated Message: The feature release date has been updated. This feature will reach general availability on December 14, 2026. We are announcing the ability to enable semantic model support for Sales Agent. This feature will reach general availability on December 14, 2026. How does this affect me? T",
+   "first": "2026-12-05T00:11:11.539Z",
+   "score": 6,
+   "reasons": [
+    "-2 source mc-merill",
+    "+4 niche (copilot, microsoft 365, agent)",
+    "+2 launch \"general availability\"",
+    "+2 user steps \"enable\""
+   ],
+   "status": "below",
+   "hash": "c948f54a"
+  },
+  "https://mc.merill.net/message/MC1579701": {
+   "title": "MC1579701: Copilot Cowork: Create on-brand documents and decks with your Brand Kits",
+   "link": "https://mc.merill.net/message/MC1579701",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-04T18:52:39.000Z",
+   "updated": null,
+   "summary": "Microsoft Copilot Cowork will enable users to create documents and decks using brand kits that apply colors, fonts, and brand voice automatically. Rolling out worldwide by December 2026, this feature requires no admin action and uses existing brand kit access and governance settings.",
+   "first": "2026-12-05T00:11:11.539Z",
+   "score": 4,
+   "reasons": [
+    "-2 source mc-merill",
+    "+2 niche (copilot)",
+    "+2 launch \"Rolling out\"",
+    "+2 user steps \"enable\""
+   ],
+   "status": "below",
+   "hash": "9ed6cf50"
+  },
+  "https://mc.merill.net/message/MC1579699": {
+   "title": "MC1579699: Power BI MCP server endpoint tenant setting will be enabled by default",
+   "link": "https://mc.merill.net/message/MC1579699",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-04T18:52:24.000Z",
+   "updated": null,
+   "summary": "The Power BI MCP server endpoint tenant setting will be enabled by default starting January 2027, allowing AI agents to create and edit semantic models in Fabric workspaces. Existing configurations remain unchanged. To disable or restrict, adjust the setting in the Fabric admin portal. No compliance",
+   "first": "2026-12-05T00:11:11.539Z",
+   "score": 1,
+   "reasons": [
+    "-2 source mc-merill",
+    "+1 niche (agents)",
+    "+2 user steps \"disable\""
+   ],
+   "status": "below",
+   "hash": "2bc5eadb"
+  },
+  "https://mc.merill.net/message/MC1579698": {
+   "title": "MC1579698: Power BI MCP server endpoint tenant setting will be enabled by default",
+   "link": "https://mc.merill.net/message/MC1579698",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-04T18:51:39.000Z",
+   "updated": null,
+   "summary": "The Power BI MCP server endpoint tenant setting will be enabled by default starting January 2027, allowing AI agents to create and edit semantic models in Fabric workspaces. Existing configurations remain unchanged. To disable or restrict, adjust the setting in the Fabric admin portal. No compliance",
+   "first": "2026-12-05T00:11:11.539Z",
+   "score": 1,
+   "reasons": [
+    "-2 source mc-merill",
+    "+1 niche (agents)",
+    "+2 user steps \"disable\""
+   ],
+   "status": "below",
+   "hash": "58de556e"
+  },
+  "https://mc.merill.net/message/MC1579695": {
+   "title": "MC1579695: Microsoft 365 Copilot Chat: Study and Learn agent preselected for students in higher education",
+   "link": "https://mc.merill.net/message/MC1579695",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-04T18:48:04.000Z",
+   "updated": null,
+   "summary": "Microsoft 365 Copilot Chat now preselects the Study and Learn AI tutor for higher education students to encourage responsible AI use. Rollout began late November 2026, completing by mid-December. Students can dismiss the agent, and admins can disable it if desired. No action required to enable.",
+   "first": "2026-12-05T00:11:11.539Z",
+   "score": 5,
+   "reasons": [
+    "-2 source mc-merill",
+    "+4 niche (copilot, microsoft 365, agent)",
+    "+2 user steps \"admins can\"",
+    "+1 plans/price/availability \"Rollout\""
+   ],
+   "status": "below",
+   "hash": "36f18981"
+  },
+  "https://mc.merill.net/message/MC1442614": {
+   "title": "MC1442614: Microsoft Teams: Enhanced IntelliFrame with AI data channel for intelligent cameras",
+   "link": "https://mc.merill.net/message/MC1442614",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-04T18:05:23.000Z",
+   "updated": null,
+   "summary": "Microsoft Teams Rooms on Windows will gain enhanced IntelliFrame features using AI data channels on certified cameras, enabling faster speaker framing, participant recognition, and smoother views, especially in low bandwidth. The update rolls out worldwide from early to late February 2027, requires ",
+   "first": "2026-12-05T00:11:11.539Z",
+   "score": 3,
+   "reasons": [
+    "-2 source mc-merill",
+    "+3 niche (microsoft teams, windows)",
+    "+2 launch \"rolls out\""
+   ],
+   "status": "below",
+   "hash": "5b22f6b3"
+  },
+  "https://mc.merill.net/message/MC1579665": {
+   "title": "MC1579665: Action recommended: Prepare for five-digit Windows 11 build revisions",
+   "link": "https://mc.merill.net/message/MC1579665",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-04T18:00:15.000Z",
+   "updated": null,
+   "summary": "What and why:Windows 11 build revision numbers have naturally incremented past 9999 and now have five digits for some Windows versions. The build revision number is the last part of the OS version number, for example, 10075 in 26300.10075. Rollout schedule:November 2026 non-security preview update (",
+   "first": "2026-12-05T00:11:11.539Z",
+   "score": 2,
+   "reasons": [
+    "-2 source mc-merill",
+    "+3 niche (windows 11, windows)",
+    "+1 plans/price/availability \"Rollout\""
+   ],
+   "status": "below",
+   "hash": "164ca7d1"
+  },
+  "https://mc.merill.net/message/MC1523084": {
+   "title": "MC1523084: Microsoft Defender for Office 365: Move email messages to quarantine with a new remediation action",
+   "link": "https://mc.merill.net/message/MC1523084",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-04T17:11:13.000Z",
+   "updated": null,
+   "summary": "Microsoft Defender for Office 365 Plan 2 introduces a \"Move to Quarantine\" remediation action, allowing admins to move suspicious emails from user mailboxes to Defender quarantine for safer investigation and management. This feature rolls out worldwide from January to March 2027, requiring no action",
+   "first": "2026-12-05T00:11:11.539Z",
+   "score": 5,
+   "reasons": [
+    "-2 source mc-merill",
+    "+3 niche (office 365, defender)",
+    "+2 launch \"introduces\"",
+    "+2 user steps \"enable\"",
+    "+1 plans/price/availability \"Plan\"",
+    "-1 in /news 2026-10-25-php-rce-fixes-copilot-defaults"
+   ],
+   "status": "below",
+   "hash": "1d418600",
+   "news": "2026-10-25-php-rce-fixes-copilot-defaults"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport": {
+   "title": "AWS Interconnect - last mile is now generally available with Megaport",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-04T22:55:00.000Z",
+   "updated": null,
+   "summary": "Today, AWS announced the general availability of AWS Interconnect - last mile with Megaport. You can now connect your data center, branch office, or colocation facility to AWS through Megaport's network of more than 1,200 enabled data centers across 31 countries. AWS Interconnect - last mile gives y",
+   "first": "2026-12-05T00:11:11.539Z",
+   "score": 4,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"generally available\"",
+    "+2 user steps \"You can\"",
+    "+1 plans/price/availability \"countries\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "a44da5c7"
+  },
+  "https://intuit.com/blog/innovative-thinking/accounting-communication-skills": {
+   "title": "Accounting Communication Skills: Why They Matter and How to Build Them",
+   "link": "https://www.intuit.com/blog/innovative-thinking/accounting-communication-skills/",
+   "source": "intuit-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-05T00:09:47.000Z",
+   "updated": null,
+   "summary": "In accounting, explaining the numbers is often as important as crunching them. Strong communication skills in the accounting profession turn a solid preparer into a trusted advisor, and they can be the deciding factor in who gets the client or the promotion. Unfortunately, accounting degree programs",
+   "first": "2026-12-05T00:11:11.539Z",
+   "score": 0,
+   "reasons": [
+    "-2 source intuit-blog",
+    "+2 user steps \"How to\""
+   ],
+   "status": "below",
+   "hash": "67f6ee90"
   }
  },
  "devices": {
@@ -13408,24 +13885,26 @@
    "first": "2026-12-04T18:20:38.000Z",
    "decision": "parked",
    "key": "security:openai",
-   "title": "Sources: the EU plans to launch formal proceedings into Anthropic and OpenAI over AI agent hacks as early as December, after requesting information in October",
+   "title": "Security reviews find Anthropic and OpenAI models remain vulnerable to nation-state hackers, lacking sufficient protection against attacks to steal weights",
    "titles": [
     "Sources: the EU plans to launch formal proceedings into Anthropic and OpenAI over AI agent hacks as early as this month, after requesting information in October",
-    "Sources: the EU plans to launch formal proceedings into Anthropic and OpenAI over AI agent hacks as early as December, after requesting information in October"
+    "Sources: the EU plans to launch formal proceedings into Anthropic and OpenAI over AI agent hacks as early as December, after requesting information in October",
+    "Security reviews find Anthropic and OpenAI models remain vulnerable to nation-state hackers, lacking sufficient protection against attacks to steal weights"
    ],
    "links": [
-    "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes"
+    "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes",
+    "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3"
    ],
-   "link": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes",
+   "link": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3",
    "outlets": [
-    "Bloomberg"
+    "Financial Times"
    ],
    "techmeme": true,
    "category": "incident",
    "topic": "security-identity",
    "parkOnly": false,
-   "last": "2026-12-04T18:20:38.000Z",
-   "date": "2026-12-04T18:20:38.000Z",
+   "last": "2026-12-04T23:55:00.000Z",
+   "date": "2026-12-04T23:55:00.000Z",
    "score": 11,
    "ref": "https://bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes"
   }
