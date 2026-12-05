@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-05T01:43:57.048Z",
+ "lastScan": "2026-12-05T02:11:19.947Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -647,47 +647,6 @@
    "attempts": 1,
    "slug": "google-workspace-studio-data-regions-set-up",
    "resultAt": "2026-11-21T21:57:52.424Z"
-  },
-  "https://mc.merill.net/message/MC1562279": {
-   "title": "MC1562279: Microsoft Teams: View files and conversations side by side",
-   "link": "https://mc.merill.net/message/MC1562279",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-11-20T23:37:24.000Z",
-   "updated": null,
-   "summary": "Microsoft Teams will enable side-by-side viewing of files (PDF, Markdown, HTML) and their related conversations, enhancing context during review. This feature will roll out worldwide from late December 2026 to early January 2027 on Windows, Mac, and web, requiring no admin action.",
-   "first": "2026-11-21T01:47:47.236Z",
-   "score": 6,
-   "reasons": [
-    "-2 source mc-merill",
-    "+4 niche (microsoft teams, windows, mac)",
-    "+2 launch \"roll out\"",
-    "+2 user steps \"enable\""
-   ],
-   "status": "below",
-   "hash": "de5738a2"
-  },
-  "https://mc.merill.net/message/MC1515294": {
-   "title": "MC1515294: Power Apps – Feature retirement of Microsoft Dataverse for Teams: migrate before September 15, 2027",
-   "link": "https://mc.merill.net/message/MC1515294",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-11-20T21:02:04.000Z",
-   "updated": null,
-   "summary": "We are announcing the retirement of Microsoft Dataverse for Teams, the built-in subset of Dataverse capabilities in Microsoft Teams. Beginning with a regional rollout on November 15, 2026, customers will no longer be able to create new Dataverse for Teams environments. Existing Dataverse for Teams e",
-   "first": "2026-11-21T01:47:47.236Z",
-   "score": 6,
-   "reasons": [
-    "-2 source mc-merill",
-    "+4 niche (microsoft 365, microsoft teams)",
-    "+2 user steps \"migrate\"",
-    "+1 plans/price/availability \"rollout\"",
-    "+1 retirement/migration"
-   ],
-   "status": "below",
-   "hash": "ebd3f5c1"
   },
   "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVDhwMzkzejNZQ1AtREVxR3l5d0lFS0phdjhnR002T1JjYmVQT2NULUdvd3Y2YnBTR2Nhb3BMZEt3VUdPSDk0Zzd5YmxtVTUxRGZoZ2Izeno4X3podnQ5c05SOEo0N3ZKQlB3ZWJqLU9USEFmMzhvWFYyTUhKZ1dvdS1UMlFXMHVhVWdyTXotbTRZWGtzMVU4SGRFbjVpb1Y5S0l1RkQwY0s0Q3ZHWTJZTg?oc=5": {
    "title": "Google rolls out new search homepage with AI chat history and no search button",
@@ -13614,6 +13573,35 @@
    ],
    "status": "below",
    "hash": "6c532a25"
+  },
+  "https://9to5google.com/2026/12/04/android-18-beta-1-pixel": {
+   "title": "Google releases the first beta of Android 18, moving to a biweekly update cadence instead of monthly releases; Android 17 Beta 1 was launched in February 2026",
+   "link": "https://9to5google.com/2026/12/04/android-18-beta-1-pixel/",
+   "source": "techmeme",
+   "topic": "mobiles",
+   "category": "launch",
+   "date": "2026-12-05T02:06:04.000Z",
+   "summary": "With Android 17 QPR2 launching on Pixel last month and 17 QPR3 currently being tested, Google today is rolling out Android 18 Beta 1.",
+   "first": "2026-12-05T02:11:19.947Z",
+   "score": 11,
+   "reasons": [
+    "+1 trending: Techmeme top headline, no reputable outlet named"
+   ],
+   "trending": {
+    "key": "milestone:google",
+    "titles": [
+     "Google releases the first beta of Android 18, moving to a biweekly update cadence instead of monthly releases; Android 17 Beta 1 was launched in February 2026"
+    ],
+    "links": [
+     "https://9to5google.com/2026/12/04/android-18-beta-1-pixel/"
+    ],
+    "outlets": [],
+    "techmeme": true
+   },
+   "trendDay": "2026-12-05",
+   "hash": "55860621",
+   "status": "parked",
+   "parkedAt": "2026-12-05T02:11:19.947Z"
   }
  },
  "devices": {
@@ -13659,7 +13647,8 @@
    "Google releases MedGemma 2, an open model for health AI developers, built on Gem"
   ],
   "2026-12-05": [
-   "Sources: the EU plans to launch formal proceedings into Anthropic and OpenAI ove"
+   "Sources: the EU plans to launch formal proceedings into Anthropic and OpenAI ove",
+   "Google releases the first beta of Android 18, moving to a biweekly update cadenc"
   ]
  },
  "trends": {
@@ -13800,8 +13789,7 @@
    "outlets": [
     "Reuters",
     "Bloomberg",
-    "The Economic Times",
-    "Moneycontrol"
+    "The Economic Times"
    ],
    "techmeme": false,
    "category": "launch",
@@ -13809,7 +13797,7 @@
    "parkOnly": false,
    "last": "2026-12-04T19:17:30.000Z",
    "date": "2026-12-04T19:17:30.000Z",
-   "score": 12,
+   "score": 11,
    "ref": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTzhBOUdfbTNUTWdNWW9hanpQRXZrVjk5TEh4LTdaSXRmMTRjRWY0MFpDUkhWV0JhQnhlS2tPdHFOMzVPajNQSEU5QTJ3SWhmbkIzc3h3eF9IUFpLcnlSLXVCenh5YmlrWEQ4TmNiUGoyNndob3NMbEpsVFBqSVQyRTBWdkNGbFV1MXpZTU5UM3FjRlhzdkx6b1JobFZ4WV8xcm1EX1VseUpKNm90TUVZc0dzNklBRnRYYmJPQ0Y3dTlLamd1aFE?oc=5"
   },
   "security:google|7978499d": {
@@ -13966,6 +13954,28 @@
    "date": "2026-12-04T23:55:00.000Z",
    "score": 11,
    "ref": "https://bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes"
+  },
+  "milestone:google|55860621": {
+   "first": "2026-12-05T02:06:04.000Z",
+   "decision": "parked",
+   "key": "milestone:google",
+   "title": "Google releases the first beta of Android 18, moving to a biweekly update cadence instead of monthly releases; Android 17 Beta 1 was launched in February 2026",
+   "titles": [
+    "Google releases the first beta of Android 18, moving to a biweekly update cadence instead of monthly releases; Android 17 Beta 1 was launched in February 2026"
+   ],
+   "links": [
+    "https://9to5google.com/2026/12/04/android-18-beta-1-pixel/"
+   ],
+   "link": "https://9to5google.com/2026/12/04/android-18-beta-1-pixel/",
+   "outlets": [],
+   "techmeme": true,
+   "category": "launch",
+   "topic": "mobiles",
+   "parkOnly": false,
+   "last": "2026-12-05T02:06:04.000Z",
+   "date": "2026-12-05T02:06:04.000Z",
+   "score": 11,
+   "ref": "https://9to5google.com/2026/12/04/android-18-beta-1-pixel"
   }
  },
  "missedCheck": {
