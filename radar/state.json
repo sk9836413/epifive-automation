@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-05T05:43:58.682Z",
+ "lastScan": "2026-12-05T06:11:55.432Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -11688,6 +11688,78 @@
    "hash": "55860621",
    "status": "parked",
    "parkedAt": "2026-12-05T02:11:19.947Z"
+  },
+  "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html": {
+   "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+   "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-05T05:51:09.000Z",
+   "updated": null,
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7,",
+   "first": "2026-12-05T06:11:55.432Z",
+   "score": 13,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"Flaws\"",
+    "+3 major platform (azure)",
+    "+2 exploited \"Exploited\"",
+    "+2 government alert \"CISA Warns\"",
+    "+2 user action \"patch\""
+   ],
+   "status": "queued",
+   "hash": "6f7a9200"
+  },
+  "https://zoho.com/blog/writer/reusable-content-blocks-quick-parts.html%E2%80%89": {
+   "title": "Meet Quick Parts: Zoho Writer's richer, reusable content repository",
+   "link": "https://www.zoho.com/blog/writer/reusable-content-blocks-quick-parts.html%E2%80%89",
+   "source": "zoho-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-04T16:13:22.000Z",
+   "updated": null,
+   "summary": "Create once and reuse it anywhere in documents across your organization.Proposals need logos. Brochures need product descriptions. Contracts need disclaimers. Every document has content you’ve written before, and recreating it or hunting through old files to copy it wastes time.Quick text let you sa",
+   "first": "2026-12-05T06:11:55.432Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "b9090b37"
+  },
+  "https://zoho.com/blog/cpaas/introducing-idempotency-key.html": {
+   "title": "Introducing idempotency key support in Zoho CPaaS",
+   "link": "https://www.zoho.com/blog/cpaas/introducing-idempotency-key.html",
+   "source": "zoho-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-04T12:43:42.000Z",
+   "updated": null,
+   "summary": "Network timeouts and transient connection drops are an unavoidable reality in distributed systems. When a transactional message request times out, your application faces a familiar dilemma: Retry the request and risk sending duplicate OTPs, order confirmations, and automated voice calls, or just hol",
+   "first": "2026-12-05T06:11:55.432Z",
+   "score": 3,
+   "reasons": [
+    "+2 launch \"Introducing\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "56a3e2c6"
+  },
+  "https://zoho.com/blog/lens/session-events.html": {
+   "title": "Capture now, correct now, share later: Session events for cleaner service records",
+   "link": "https://www.zoho.com/blog/lens/session-events.html",
+   "source": "zoho-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-04T11:02:10.000Z",
+   "updated": null,
+   "summary": "A lot can happen in a visual support session. Besides guiding a customer, the technician is busy getting his records straight. He scans barcodes, captures snapshots of the component’s nameplate, and verifies the customer’s location for his work order. Just 20 minutes later, the call ends and the tec",
+   "first": "2026-12-05T06:11:55.432Z",
+   "score": -3,
+   "reasons": [
+    "-3 corporate/announcement \"events\""
+   ],
+   "status": "below",
+   "hash": "48729192"
   }
  },
  "devices": {

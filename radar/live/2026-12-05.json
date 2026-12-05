@@ -2,7 +2,7 @@
  "date": "2026-12-05",
  "title": "Tech news today, 5 December 2026",
  "published": "2026-12-04T18:44:07.105Z",
- "updated": "2026-12-05T00:11:11.539Z",
+ "updated": "2026-12-05T06:11:55.432Z",
  "items": [
   {
    "id": "def7a4e3",
@@ -486,7 +486,35 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "0ed4fc63",
+   "key": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+   "time": "2026-12-05T05:51:09.000Z",
+   "seen": "2026-12-05T06:11:55.432Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them. The vulnerabilities are listed below - CVE-2026-80325 (CVSS score: 9.3)",
+   "lines": [
+    "Reported by The Hacker News: CISA added three flaws affecting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities catalog.",
+    "Federal agencies have until December 7, 2026, to patch the flaws, and one listed flaw, CVE-2026-80325, has a CVSS score of 9.3.",
+    "IT teams running PingIDM or Azure API Management should check their exposure and prioritize patching, since the flaws are under active exploitation."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 13,
+   "story": null
   }
  ],
- "description": "16 technology updates from official sources, updated hourly: Anthropic secures Nasdaq 100 spot after volatile post-IPO ride; Internal memo: OpenAI plans to shift from user numbers to \"time-discounted revenue\" as its north star ahead of its IPO, asks staff to focus on growing revenue; Sources: the EU"
+ "description": "17 technology updates from official sources, updated hourly: CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation; Anthropic secures Nasdaq 100 spot after volatile post-IPO ride; Internal memo: OpenAI plans to shift from user numbers to \"time-discounted revenue\" "
 }
