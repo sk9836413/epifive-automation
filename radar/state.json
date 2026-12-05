@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-05T11:12:39.934Z",
+ "lastScan": "2026-12-05T11:44:00.643Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -11291,6 +11291,46 @@
    "status": "duplicate",
    "hash": "d1298d77",
    "post": "microsoft-365-outage-november-2026-root-cause-it-admin-lessons"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html": {
+   "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-05T11:04:59.000Z",
+   "updated": null,
+   "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072 (CVS",
+   "first": "2026-12-05T11:44:00.643Z",
+   "score": 10,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"Hackers\"",
+    "+2 exploited \"Hackers Exploit\"",
+    "+2 user action \"patched\"",
+    "+2 corroborated by bleepingcomputer (veeam)",
+    "covered by /blog/veeam-service-provider-console-exploited-flaws-patch"
+   ],
+   "status": "duplicate",
+   "hash": "eee38507",
+   "post": "veeam-service-provider-console-exploited-flaws-patch"
+  },
+  "https://intel.com/content/www/us/en/newsroom/news/client-computing/the-best-employee-experiences-start-with-technology-that-works-together.html": {
+   "title": "Best Experiences Start with Technology That Works",
+   "link": "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/the-best-employee-experiences-start-with-technology-that-works-together.html",
+   "source": "intel-newsroom",
+   "topic": "laptops-hardware",
+   "category": "launch",
+   "date": null,
+   "updated": null,
+   "summary": "Client Computing",
+   "first": "2026-12-05T11:44:00.643Z",
+   "score": -1,
+   "reasons": [
+    "-1 source intel-newsroom"
+   ],
+   "status": "below",
+   "hash": "81a9c14c"
   }
  },
  "devices": {

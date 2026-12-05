@@ -2,7 +2,7 @@
  "date": "2026-12-05",
  "title": "Tech news today, 5 December 2026",
  "published": "2026-12-04T18:44:07.105Z",
- "updated": "2026-12-05T09:12:23.614Z",
+ "updated": "2026-12-05T11:44:00.643Z",
  "items": [
   {
    "id": "def7a4e3",
@@ -576,7 +576,35 @@
    "ai": null,
    "score": 5,
    "story": "device:oppo find x10"
+  },
+  {
+   "id": "74872519",
+   "key": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+   "time": "2026-12-05T11:04:59.000Z",
+   "seen": "2026-12-05T11:44:00.643Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+   "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072 (CVSS score: 9.0) - A vulnerability allowing arbitrary file write on the management server, which",
+   "lines": [
+    "Reported by The Hacker News: The Canadian Centre for Cyber Security warned that two now-patched security flaws affecting the Veeam Service Provider Console are being actively exploited in the wild.",
+    "Veeam patched the flaws in August 2026 in version 9.3.0.35057. One is CVE-2026-58072, with a CVSS score of 9.0, which allows arbitrary file write on the management server.",
+    "IT admins who run the Veeam Service Provider Console should confirm they are on the patched version, since the flaws are under active exploitation."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 8,
+   "story": null
   }
  ],
- "description": "19 technology updates from official sources, updated hourly: CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation; Anthropic secures Nasdaq 100 spot after volatile post-IPO ride; Internal memo: OpenAI plans to shift from user numbers to \"time-discounted revenue\" "
+ "description": "20 technology updates from official sources, updated hourly: CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation; Anthropic secures Nasdaq 100 spot after volatile post-IPO ride; Internal memo: OpenAI plans to shift from user numbers to \"time-discounted revenue\" "
 }
