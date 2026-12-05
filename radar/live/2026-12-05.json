@@ -2,7 +2,7 @@
  "date": "2026-12-05",
  "title": "Tech news today, 5 December 2026",
  "published": "2026-12-04T18:44:07.105Z",
- "updated": "2026-12-05T17:43:56.314Z",
+ "updated": "2026-12-05T18:13:49.931Z",
  "items": [
   {
    "id": "def7a4e3",
@@ -655,14 +655,77 @@
    "sourceId": "anthropic-news",
    "reported": false,
    "also": [
-    "techmeme"
+    "techmeme",
+    "OpenAI News"
    ],
    "post": null,
    "device": null,
    "ai": null,
    "score": 5,
    "story": null
+  },
+  {
+   "id": "521ead71",
+   "key": "https://engadget.com/2331674/useful-mac-mini-apps",
+   "time": "2026-12-05T17:45:00.000Z",
+   "seen": "2026-12-05T18:13:49.931Z",
+   "kind": "device",
+   "tier": 2,
+   "headline": "5 useful apps you can use on your new Mac mini",
+   "summary": "Your new Mac mini comes with great apps out of the box, but some of macOS's most handy tools are third-party downloads.",
+   "lines": [
+    "Reported by Engadget: Some of macOS's most useful tools are third-party downloads rather than built-in features on the new Mac mini.",
+    "IT admins and business users setting up a new Mac mini may need to find and install third-party apps for some tasks."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Engadget",
+    "url": "https://www.engadget.com/2331674/useful-mac-mini-apps/"
+   },
+   "sourceId": "engadget",
+   "sourceMax": 3,
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": {
+    "model": "Apple Mac mini",
+    "brand": "Apple",
+    "category": "desktop",
+    "key": "apple mac mini"
+   },
+   "ai": null,
+   "score": 5,
+   "story": "device:apple mac mini"
+  },
+  {
+   "id": "f4c35f96",
+   "key": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+   "time": "2026-12-05T17:28:53.000Z",
+   "seen": "2026-12-05T18:13:49.931Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+   "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.",
+   "lines": [
+    "Reported by The Hacker News: The FBI warned that hackers are using autonomous AI frameworks to attack government, law enforcement, and critical infrastructure organizations around the world.",
+    "The campaigns have been running since at least October.",
+    "The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.",
+    "Security teams may want to review defenses against automated intrusion steps across the attack chain."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "22 technology updates from official sources, updated hourly: CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation; Anthropic secures Nasdaq 100 spot after volatile post-IPO ride; Internal memo: OpenAI plans to shift from user numbers to \"time-discounted revenue\" "
+ "description": "24 technology updates from official sources, updated hourly: CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation; Anthropic secures Nasdaq 100 spot after volatile post-IPO ride; Internal memo: OpenAI plans to shift from user numbers to \"time-discounted revenue\" "
 }

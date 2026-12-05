@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-05T17:43:56.314Z",
+ "lastScan": "2026-12-05T18:13:49.931Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -11069,6 +11069,25 @@
    ],
    "status": "below",
    "hash": "b7877bbf"
+  },
+  "https://openai.com/index/joint-statement-recent-advances-cryptography": {
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "source": "openai-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-05T09:00:00.000Z",
+   "updated": null,
+   "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+   "first": "2026-12-05T18:13:49.931Z",
+   "score": 2,
+   "reasons": [
+    "+2 source openai-news",
+    "+1 niche (openai)",
+    "-1 category (Security)"
+   ],
+   "status": "below",
+   "hash": "fba5fbe0"
   }
  },
  "devices": {
