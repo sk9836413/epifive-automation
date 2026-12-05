@@ -2,7 +2,7 @@
  "date": "2026-12-05",
  "title": "Tech news today, 5 December 2026",
  "published": "2026-12-04T18:44:07.105Z",
- "updated": "2026-12-05T11:44:00.643Z",
+ "updated": "2026-12-05T15:13:18.770Z",
  "items": [
   {
    "id": "def7a4e3",
@@ -604,7 +604,35 @@
    "ai": null,
    "score": 8,
    "story": null
+  },
+  {
+   "id": "eee9fc89",
+   "key": "https://bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response",
+   "time": "2026-12-05T15:05:15.000Z",
+   "seen": "2026-12-05T15:13:18.770Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "GL.iNet admits using reverse shells on routers during breach response",
+   "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
+   "lines": [
+    "Reported by BleepingComputer: GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach.",
+    "The connections used an IP address that security researchers had previously flagged as suspicious.",
+    "IT teams that manage GL.iNet routers may want to review device activity and logs for connections from this period."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 9,
+   "story": null
   }
  ],
- "description": "20 technology updates from official sources, updated hourly: CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation; Anthropic secures Nasdaq 100 spot after volatile post-IPO ride; Internal memo: OpenAI plans to shift from user numbers to \"time-discounted revenue\" "
+ "description": "21 technology updates from official sources, updated hourly: CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation; Anthropic secures Nasdaq 100 spot after volatile post-IPO ride; Internal memo: OpenAI plans to shift from user numbers to \"time-discounted revenue\" "
 }
