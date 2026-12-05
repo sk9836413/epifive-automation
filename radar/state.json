@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-05T20:14:09.265Z",
+ "lastScan": "2026-12-05T20:43:55.288Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -11239,6 +11239,27 @@
    ],
    "status": "below",
    "hash": "c62592ba"
+  },
+  "https://bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers": {
+   "title": "Mixpanel discloses new security breach impacting customers",
+   "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-05T20:33:30.000Z",
+   "updated": null,
+   "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+   "first": "2026-12-05T20:43:55.288Z",
+   "score": 8,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+3 incident \"breach\"",
+    "+2 exploited \"exploited\"",
+    "+1 user data or credentials exposed",
+    "+1 category (Security)"
+   ],
+   "status": "below",
+   "hash": "fe393458"
   }
  },
  "devices": {
