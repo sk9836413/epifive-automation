@@ -24,3 +24,4 @@
 - 2026-12-03 | credit-freeze-vs-fraud-alert-us-bureaus | slides 8 (planned) | fb: https://www.facebook.com/1428744796978054_122129316765497479 | ig: https://www.instagram.com/p/DgeizwJDfKX/
 - 2026-12-04 | iphone-stolen-device-protection-explained | slides 8 (planned) | fb: https://www.facebook.com/1428744796978054_122129587185497479 | ig: https://www.instagram.com/p/DghBxzkDQrq/
 - 2026-12-05 | windows-11-update-stuck-failed-fix-0x800f0922 | slides 8 (planned) | fb: https://www.facebook.com/1428744796978054_122129918157497479 | ig: https://www.instagram.com/p/DgjnQHsD7ey/
+- 2026-12-06 | outlook-stuck-in-outbox-fix-not-sending | slides 7 (planned) | fb: https://www.facebook.com/1428744796978054_122130295683497479 | ig: https://www.instagram.com/p/DgmMPLUDEby/
