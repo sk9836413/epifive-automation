@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-06T18:43:58.473Z",
+ "lastScan": "2026-12-06T19:17:47.785Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -8347,11 +8347,13 @@
    },
    "trendDay": "2026-12-07",
    "hash": "12d38e44",
-   "status": "writing",
+   "status": "skipped",
    "kind": "new",
    "extra": false,
    "taskAt": "2026-12-06T18:43:58.473Z",
-   "attempts": 1
+   "attempts": 1,
+   "resultAt": "2026-12-06T18:46:24.799Z",
+   "skipReason": "RADAR-SKIP: news only (anonymous-source policy report on AI labs and NSA; no vendor announcement, no steps for readers)"
   }
  },
  "devices": {
