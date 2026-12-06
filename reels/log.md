@@ -14,3 +14,4 @@
 - 2026-12-03 | veeam-data-platform-v13-2-upgrade-steps | ig-en: https://www.instagram.com/reel/DgeMj5xtW6w/
 - 2026-12-04 | startup-credits-programs-2026 | ig-en: https://www.instagram.com/reel/DggdUdMMoJN/
 - 2026-12-05 | aws-activate-credits-apply-founders-portfolio | ig-en: https://www.instagram.com/reel/DgjBY2jtMBb/
+- 2026-12-06 | what-is-erp-small-business-guide | ig-en: https://www.instagram.com/reel/DglmLDEtQYr/
