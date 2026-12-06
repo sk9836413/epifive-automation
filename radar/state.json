@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-06T20:43:55.084Z",
+ "lastScan": "2026-12-06T21:18:11.416Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -4206,38 +4206,6 @@
    "trendDay": "2026-12-04",
    "parkedAt": "2026-12-03T19:43:58.741Z"
   },
-  "https://blog.google/products/ads-commerce/youtube-insights-launch": {
-   "title": "Stay ahead of culture with YouTube Insights.",
-   "link": "https://blog.google/products/ads-commerce/youtube-insights-launch/",
-   "source": "google-keyword",
-   "topic": "how-to-tips",
-   "category": "launch",
-   "date": "2026-12-03T09:26:00.000Z",
-   "updated": null,
-   "summary": "Uncover real-time trending content, creators, products, and metrics with YouTube Insights—the evolution of Insights Finder.",
-   "first": "2026-12-03T20:43:58.542Z",
-   "score": 0,
-   "reasons": [],
-   "status": "below",
-   "hash": "21977a6b"
-  },
-  "https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview": {
-   "title": "Focused issue timeline in public preview",
-   "link": "https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview/",
-   "source": "github-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-03T20:26:56.000Z",
-   "updated": null,
-   "summary": "Catching up on an issue shouldn’t mean scrolling through events or repeatedly selecting Load more to follow the conversation. The post Focused issue timeline in public preview appeared first on The GitHub Blog .",
-   "first": "2026-12-03T20:43:58.542Z",
-   "score": -1,
-   "reasons": [
-    "-1 source github-changelog"
-   ],
-   "status": "below",
-   "hash": "584a1311"
-  },
   "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot": {
    "title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
    "link": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
@@ -4257,62 +4225,6 @@
    ],
    "status": "below",
    "hash": "51585fd0"
-  },
-  "https://salesforce.com/blog/salesforce-account-executive-interview-tips": {
-   "title": "Inside the Interview: Top 4 Tips for Navigating Your Account Executive Interview at Salesforce",
-   "link": "https://www.salesforce.com/blog/salesforce-account-executive-interview-tips/",
-   "source": "salesforce-blog",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-03T20:02:47.000Z",
-   "updated": null,
-   "summary": "Think about the difference between a standard discovery call and a strategic enterprise pitch. When the stakes are high and the room is competitive, relying on instinct alone isn’t enough — you win…",
-   "first": "2026-12-03T20:43:58.542Z",
-   "score": -4,
-   "reasons": [
-    "-1 source salesforce-blog",
-    "-3 corporate/announcement \"Interview\""
-   ],
-   "status": "below",
-   "hash": "2d2b4068"
-  },
-  "https://azure.microsoft.com/updates?id=582734": {
-   "title": "[Launched] Generally Available: Configure server information exposure in Azure Application Gateway",
-   "link": "https://azure.microsoft.com/updates?id=582734",
-   "source": "azure-updates",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-03T19:21:32.000Z",
-   "updated": "2026-12-03T19:21:32.000Z",
-   "summary": "Azure Application Gateway now lets you disable gateway-identifying information in the Server HTTP response header and default error pages. This capability gives customers greater control over the infrastructure details exposed to clients, helping align Ap",
-   "first": "2026-12-03T20:43:58.542Z",
-   "score": 3,
-   "reasons": [
-    "-2 source azure-updates",
-    "+2 launch \"Launched\"",
-    "+2 user steps \"Configure\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "fe4a4c05"
-  },
-  "https://machinelearning.apple.com/research/fastframes-video-generation": {
-   "title": "FastFrames: Video Generation at Interactive Latency",
-   "link": "https://machinelearning.apple.com/research/fastframes-video-generation",
-   "source": "apple-ml",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-03T00:00:00.000Z",
-   "updated": null,
-   "summary": "Autoregressive video diffusion models generate frames based on new observations and inputs, making them a promising medium for interactive visual experiences. However, existing models can be orders of magnitude too slow for fluid interaction. This paper introduces FastFrames, a family of fast autore",
-   "first": "2026-12-03T20:43:58.542Z",
-   "score": 0,
-   "reasons": [
-    "-2 source apple-ml",
-    "+2 launch \"introduces\""
-   ],
-   "status": "below",
-   "hash": "adb7f63d"
   },
   "https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement": {
    "title": "Supporting the U.S. government's guidance on post-quantum cryptography",
@@ -8224,6 +8136,27 @@
    "attempts": 1,
    "resultAt": "2026-12-06T18:46:24.799Z",
    "skipReason": "RADAR-SKIP: news only (anonymous-source policy report on AI labs and NSA; no vendor announcement, no steps for readers)"
+  },
+  "https://bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers": {
+   "title": "Liberty Mutual investigates data breach after hackers email customers",
+   "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-06T21:01:30.000Z",
+   "updated": null,
+   "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
+   "first": "2026-12-06T21:18:11.416Z",
+   "score": 6,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+3 incident \"breach\"",
+    "+1 user data or credentials exposed",
+    "contains claims: label them as claims",
+    "+1 category (Security)"
+   ],
+   "status": "below",
+   "hash": "5004d57b"
   }
  },
  "devices": {
@@ -8381,34 +8314,6 @@
    "date": "2026-12-03T09:35:58.000Z",
    "score": 11,
    "ref": "https://anthropic.com/research/finding-logic-bugs"
-  },
-  "security:android|1ae0ae9e": {
-   "first": "2026-12-02T15:30:00.000Z",
-   "decision": "radar queued",
-   "key": "security:android",
-   "title": "New TZRat Android malware silently livestreams victims’ screens",
-   "titles": [
-    "New TZRat Android malware silently livestreams victims’ screens",
-    "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction"
-   ],
-   "links": [
-    "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbVluSGhWNGkyRE9IRXlycTFVLVY3Qlg5dkMtOUNqYy12Rmh1Uk42SVdvT1UyUGJia2JtY0tORG52VF8zWUhsVkF6UHo1dHEwd2ZDWkZJcGt5MVJ5dm0xOGNNSE9ScVJWZlZKYUJMWEJJeWJpMkU2akZvX3NZQlFNU0c0WQ?oc=5"
-   ],
-   "link": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
-   "outlets": [
-    "ZDNet",
-    "BleepingComputer",
-    "The Hacker News"
-   ],
-   "techmeme": false,
-   "category": "incident",
-   "topic": "security-identity",
-   "parkOnly": false,
-   "last": "2026-12-02T20:57:23.000Z",
-   "date": "2026-12-02T20:57:23.000Z",
-   "score": 11,
-   "ref": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html"
   },
   "milestone:google|b3af03a7": {
    "first": "2026-12-03T18:45:01.000Z",
