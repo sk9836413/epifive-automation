@@ -4503,23 +4503,6 @@
    "backlog": "mc1532259-microsoft-team-retirement-translate-slide-powerpoint",
    "post": "best-webcam-microsoft-teams-zoom-2026"
   },
-  "https://zoom.com/en/blog/post-quantum-encryption-zoom-meetings": {
-   "title": "The post-quantum clock is ticking. Here's how to turn on protection in Zoom Meetings.",
-   "link": "https://www.zoom.com/en/blog/post-quantum-encryption-zoom-meetings/",
-   "source": "zoom-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-04T17:05:40.000Z",
-   "updated": null,
-   "summary": "Zoom has offered post-quantum end-to-end encryption in Meetings since 2024.",
-   "first": "2026-12-04T22:43:56.291Z",
-   "score": 2,
-   "reasons": [
-    "+2 user steps \"how to\""
-   ],
-   "status": "below",
-   "hash": "ebc75a6a"
-  },
   "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga": {
    "title": "New GitHub Apps and OAuth apps require expiring user tokens",
    "link": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/",
@@ -8319,6 +8302,34 @@
    ],
    "status": "below",
    "hash": "66528de1"
+  },
+  "https://status.cloud.microsoft/#2026-12-07-users-may-not-be-receiving-responses-from-microsoft-copilot-": {
+   "title": "Users may not be receiving responses from Microsoft Copilot to their prompts relating to uploaded local files",
+   "link": "https://status.cloud.microsoft/#2026-12-07-users-may-not-be-receiving-responses-from-microsoft-copilot-",
+   "source": "status-m365-consumer",
+   "topic": "microsoft-365",
+   "category": "outage",
+   "date": "2026-12-07T23:00:07.623Z",
+   "updated": "2026-12-07T23:00:07.623Z",
+   "summary": "User impact: Users may not be receiving responses from Microsoft Copilot to their prompts relating to uploaded local files. Current status: We've reversed the impacting change and are monitoring our service health telemetry to confirm that the impact is remediated. Next update by: Tuesday, December ",
+   "first": "2026-12-07T23:07:39.113Z",
+   "score": 11,
+   "reasons": [
+    "+6 status-page incident \"service degradation\"",
+    "+3 major platform (microsoft)",
+    "+2 large incident (impact major, 0 service(s))",
+    "backlog teams-not-working-today-fix-windows-mac-us"
+   ],
+   "status": "writing",
+   "hash": "9e2f114f",
+   "families": [
+    "microsoft"
+   ],
+   "backlog": "teams-not-working-today-fix-windows-mac-us",
+   "kind": "new",
+   "extra": false,
+   "taskAt": "2026-12-07T23:07:39.113Z",
+   "attempts": 1
   }
  },
  "devices": {
@@ -8618,5 +8629,5 @@
   "covered": 0,
   "items": []
  },
- "lastLaneScan": "2026-12-07T21:52:22.504Z"
+ "lastLaneScan": "2026-12-07T23:07:39.113Z"
 }
