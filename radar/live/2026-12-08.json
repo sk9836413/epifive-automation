@@ -2,7 +2,7 @@
  "date": "2026-12-08",
  "title": "Tech news today, 8 December 2026",
  "published": "2026-12-07T19:43:59.657Z",
- "updated": "2026-12-07T19:43:59.657Z",
+ "updated": "2026-12-07T20:22:07.211Z",
  "items": [
   {
    "id": "d0e09762",
@@ -210,7 +210,36 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "ae03d385",
+   "key": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-introduces-usage-datasets-organization-wide-observability",
+   "time": "2026-12-07T19:00:00.000Z",
+   "seen": "2026-12-07T20:22:07.211Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "AWS Quick introduces usage datasets for organization-wide observability",
+   "summary": "AWS Quick now provides usage datasets that help administrators monitor adoption and resource consumption across their organization. With usage datasets, administrators can understand who uses Quick, how usage compares across desktop and web, how agent hours are consumed by service, and how users rate responses. This gives organizations the visibility they need for usage reporting, resource planning, and internal cost allocation. A guided, open source setup script delivers Quick usage logs to an Amazon S3 bucket in the customer's AWS account. The script creates four Quick datasets for chat activity, agent hours, feedback, and index usage, and an optional starter dashboard with daily refresh.",
+   "lines": [
+    "AWS Quick now provides usage datasets that help administrators monitor adoption and resource consumption across their organization.",
+    "A guided, open source setup script delivers Quick usage logs to an Amazon S3 bucket in the customer's AWS account, creating four Quick datasets for chat activity, agent hours, feedback, and index usage, plus an optional starter dashboard with daily refresh.",
+    "The datasets show who uses Quick, desktop versus web usage, agent hours by service, and user ratings of responses, which supports usage reporting, resource planning, and internal cost allocation."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "AWS What's New",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-introduces-usage-datasets-organization-wide-observability/"
+   },
+   "sourceId": "aws-whats-new",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "7 technology updates from official sources, updated hourly: SpaceX and Tesla terminate merger talks after valuation clash; HashiCorp GitHub breach exposes keys used to publish software; Join Google and Kaggle’s new AI Evaluation Intensive."
+ "description": "8 technology updates from official sources, updated hourly: SpaceX and Tesla terminate merger talks after valuation clash; HashiCorp GitHub breach exposes keys used to publish software; Join Google and Kaggle’s new AI Evaluation Intensive."
 }
