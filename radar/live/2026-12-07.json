@@ -2,7 +2,7 @@
  "date": "2026-12-07",
  "title": "Tech news today, 7 December 2026",
  "published": "2026-12-06T18:43:58.473Z",
- "updated": "2026-12-07T09:19:57.911Z",
+ "updated": "2026-12-07T10:20:05.572Z",
  "items": [
   {
    "id": "868fdc26",
@@ -258,7 +258,7 @@
    "sourceId": "bleepingcomputer",
    "reported": true,
    "also": [],
-   "post": null,
+   "post": "exchange-server-cve-2026-145693-owa-xss-mitigation",
    "device": null,
    "ai": null,
    "score": 17,
@@ -291,7 +291,63 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "151d82b4",
+   "key": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64139",
+   "time": "2026-12-07T10:20:05.572Z",
+   "seen": "2026-12-07T10:20:05.572Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "RBI releases data on ECB / FCCB / RDB for October 2026",
+   "summary": "The Reserve Bank of India has today released the data on External Commercial Borrowings (ECB), Foreign Currency Convertible Bonds (FCCB) and Rupee Denominated Bonds (RDB) through General Permission and Special Permission for the month of October 2026. Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1661",
+   "lines": [
+    "The Reserve Bank of India released data on External Commercial Borrowings (ECB), Foreign Currency Convertible Bonds (FCCB) and Rupee Denominated Bonds (RDB) issued through General Permission and Special Permission.",
+    "The data covers the month of October 2026.",
+    "The release may be relevant to business users who track foreign currency borrowing in India."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Reserve Bank of India press releases",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64139"
+   },
+   "sourceId": "rbi-press",
+   "sourceMax": 3,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "2c964be5",
+   "key": "https://bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability",
+   "time": "2026-12-07T09:34:17.000Z",
+   "seen": "2026-12-07T10:20:05.572Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "CISA warns of actively exploited Microsoft Azure vulnerability",
+   "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
+   "lines": [
+    "Reported by BleepingComputer: The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw, tracked as CVE-2026-139934, that has been exploited to steal API credentials.",
+    "IT teams that use Azure API Management may need to review their API credentials, since the flaw has been used to steal them."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 14,
+   "story": null
   }
  ],
- "description": "10 technology updates from official sources, updated hourly: Microsoft warns of Exchange Server zero-day exploited in attacks; Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned; New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available"
+ "description": "12 technology updates from official sources, updated hourly: Microsoft warns of Exchange Server zero-day exploited in attacks; Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned; CISA warns of actively exploited Microsoft Azure vulnerability."
 }

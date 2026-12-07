@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-07T09:19:57.911Z",
+ "lastScan": "2026-12-07T10:20:05.572Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -4417,24 +4417,6 @@
    "status": "below",
    "hash": "5c6369df"
   },
-  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64121": {
-   "title": "Government Stock - Auction Results: Cut-off",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64121",
-   "source": "rbi-press",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-12-04T14:55:00.000Z",
-   "updated": null,
-   "summary": "7.06% GS 2041 7.43% GS 2076 I. Notified Amount ₹23,000 crore ₹13,000 crore II. Cut off Price (₹) / Implicit Yield at cut-off 95.78/7.5394% 94.16/7.9009% III. Amount accepted in the auction ₹23,000 crore ₹13,000 crore IV. Devolvement on Primary Dealers NIL NIL Ajit Prasad Deputy General Manager (Comm",
-   "first": "2026-12-04T09:43:56.331Z",
-   "score": 0,
-   "reasons": [
-    "-1 source rbi-press",
-    "+1 plans/price/availability \"₹2\""
-   ],
-   "status": "below",
-   "hash": "64ecdb2"
-  },
   "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe": {
    "title": "Messaging Interoperability: WhatsApp brings group messaging to third-party chats in Europe",
    "link": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/",
@@ -7433,12 +7415,14 @@
     "+1 category (Security, Microsoft)",
     "+1 autocomplete (5)"
    ],
-   "status": "writing",
+   "status": "published",
    "hash": "58a7ce90",
    "kind": "new",
    "extra": false,
    "taskAt": "2026-12-07T09:19:57.911Z",
-   "attempts": 1
+   "attempts": 1,
+   "slug": "exchange-server-cve-2026-145693-owa-xss-mitigation",
+   "resultAt": "2026-12-07T09:29:00.218Z"
   },
   "https://manageengine.com/blog/general/how-to-measure-the-business-value-and-roi-of-enterprise-ai.html": {
    "title": "How to measure the business value and ROI of enterprise AI",
@@ -7475,6 +7459,67 @@
    ],
    "status": "below",
    "hash": "b07c1afc"
+  },
+  "https://bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability": {
+   "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-07T09:34:17.000Z",
+   "updated": null,
+   "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
+   "first": "2026-12-07T10:20:05.572Z",
+   "score": 14,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+3 incident \"actively exploited\"",
+    "+3 major platform (azure)",
+    "+2 exploited \"exploited\"",
+    "+2 government alert \"CISA warns\"",
+    "+2 user action \"mitigate\"",
+    "+1 category (Security, Microsoft)",
+    "covered by /blog/azure-apim-classic-pingidm-kev-what-to-do"
+   ],
+   "status": "duplicate",
+   "hash": "6834401d",
+   "post": "azure-apim-classic-pingidm-kev-what-to-do"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64139": {
+   "title": "RBI releases data on ECB / FCCB / RDB for October 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64139",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-07T15:00:00.000Z",
+   "updated": null,
+   "summary": "The Reserve Bank of India has today released the data on External Commercial Borrowings (ECB), Foreign Currency Convertible Bonds (FCCB) and Rupee Denominated Bonds (RDB) through General Permission and Special Permission for the month of October 2026. Ajit Prasad Deputy General Manager (Communicatio",
+   "first": "2026-12-07T10:20:05.572Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"India\""
+   ],
+   "status": "below",
+   "hash": "c1491fab"
+  },
+  "https://tallysolutions.com/tally/tallyprime-cloud-access-features-pricing-benefits": {
+   "title": "TallyPrime Cloud Access Explained: What It Gives You, What It Costs, and Who Actually Needs It",
+   "link": "https://tallysolutions.com/tally/tallyprime-cloud-access-features-pricing-benefits/",
+   "source": "tally-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-07T09:59:18.000Z",
+   "updated": null,
+   "summary": "TallyPrime Cloud Access shifts your accounting operations from a single office desktop to secure remote servers. It gives you 24/7 flexibility to access your live financial data, manage multi-branch operations, and collaborate in real time from any device. Pricing is subscription-based, typically st",
+   "first": "2026-12-07T10:20:05.572Z",
+   "score": -1,
+   "reasons": [
+    "-2 source tally-blog",
+    "+1 plans/price/availability \"Pricing\""
+   ],
+   "status": "below",
+   "hash": "3dc7001b"
   }
  },
  "devices": {
@@ -7610,28 +7655,6 @@
    "date": "2026-12-05T01:51:57.000Z",
    "score": 11,
    "ref": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTzhBOUdfbTNUTWdNWW9hanpQRXZrVjk5TEh4LTdaSXRmMTRjRWY0MFpDUkhWV0JhQnhlS2tPdHFOMzVPajNQSEU5QTJ3SWhmbkIzc3h3eF9IUFpLcnlSLXVCenh5YmlrWEQ4TmNiUGoyNndob3NMbEpsVFBqSVQyRTBWdkNGbFV1MXpZTU5UM3FjRlhzdkx6b1JobFZ4WV8xcm1EX1VseUpKNm90TUVZc0dzNklBRnRYYmJPQ0Y3dTlLamd1aFE?oc=5"
-  },
-  "security:anthropic|92bdd51": {
-   "first": "2026-12-03T09:35:58.000Z",
-   "decision": "parked",
-   "key": "security:anthropic",
-   "title": "Anthropic details methods for using LLMs to identify logic bugs, saying agentic code reviews work best and LLMs can find bugs without human guidance or tools",
-   "titles": [
-    "Anthropic details methods for using LLMs to identify logic bugs, saying agentic code reviews work best and LLMs can find bugs without human guidance or tools"
-   ],
-   "links": [
-    "https://www.anthropic.com/research/finding-logic-bugs"
-   ],
-   "link": "https://www.anthropic.com/research/finding-logic-bugs",
-   "outlets": [],
-   "techmeme": true,
-   "category": "incident",
-   "topic": "security-identity",
-   "parkOnly": false,
-   "last": "2026-12-03T09:35:58.000Z",
-   "date": "2026-12-03T09:35:58.000Z",
-   "score": 11,
-   "ref": "https://anthropic.com/research/finding-logic-bugs"
   },
   "milestone:google|b3af03a7": {
    "first": "2026-12-03T18:45:01.000Z",
