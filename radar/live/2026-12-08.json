@@ -2,7 +2,7 @@
  "date": "2026-12-08",
  "title": "Tech news today, 8 December 2026",
  "published": "2026-12-07T19:43:59.657Z",
- "updated": "2026-12-07T22:22:30.690Z",
+ "updated": "2026-12-07T23:22:52.748Z",
  "items": [
   {
    "id": "d0e09762",
@@ -447,7 +447,67 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "ec3a6c85",
+   "key": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud",
+   "time": "2026-12-07T23:00:00.000Z",
+   "seen": "2026-12-07T23:22:52.748Z",
+   "kind": "ai-model",
+   "tier": 2,
+   "headline": "How enterprises are scaling agentic work with Gemini 4 Hydrogen and Neon on Google Cloud",
+   "summary": "Since launching Gemini 4 Hydrogen and Gemini 4 Neon on Google Cloud, forward-looking enterprises are moving fast to bring agents to production, with launch volume more than doubling what we saw for Gemini 3 Pro. 1 Today, we’ll share how you can make the most out of Hydrogen and Neon by showing real-world examples of how customers are already putting these models to work. Four ways customers are using Hydrogen and Neon 1. Running multi-step agents Enterprise agents have to plan across multiple steps, stay on track, and respond quickly enough for real users. Businesses are building for exactly that: more than 75% of Hydrogen and Neon requests run with tools enabled, meaning teams are configuri",
+   "lines": [
+    "Google Cloud published a post on how enterprises are scaling agentic work with Gemini 4 Hydrogen and Gemini 4 Neon on Google Cloud.",
+    "Launch volume for the two models more than doubled the launch volume seen for Gemini 3 Pro, and more than 75% of Hydrogen and Neon requests run with tools enabled.",
+    "For IT and business teams, the post highlights multi-step agents that must plan across steps and respond quickly enough for real users."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Google Cloud Blog",
+    "url": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud/"
+   },
+   "sourceId": "gcloud-blog",
+   "sourceMax": 5,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": {
+    "model": "Gemini 4 Hydrogen",
+    "kind": "release"
+   },
+   "score": 6,
+   "story": "ai:gemini 4 hydrogen:release"
+  },
+  {
+   "id": "f591d42e",
+   "key": "https://bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks",
+   "time": "2026-12-07T22:32:02.000Z",
+   "seen": "2026-12-07T23:22:52.748Z",
+   "kind": "security",
+   "tier": 1,
+   "headline": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+   "summary": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
+   "lines": [
+    "Reported by BleepingComputer: Threat actors are flooding GitHub with hundreds of fake repositories that impersonate popular Windows applications.",
+    "The repositories distribute information-stealing malware through ClickFix attacks.",
+    "IT teams should treat Windows application downloads from GitHub that they have not verified as a malware risk."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 10,
+   "story": null
   }
  ],
- "description": "15 technology updates from official sources, updated hourly: SpaceX and Tesla terminate merger talks after valuation clash; Transcript: Nvidia's board asked Tim Teter whether he would resign if it reinstated Jensen Huang as CEO; Teter responded he wanted to stay and help the company; HashiCorp GitHu"
+ "description": "17 technology updates from official sources, updated hourly: Hackers flood GitHub with fake Windows apps to spread infostealers; SpaceX and Tesla terminate merger talks after valuation clash; Transcript: Nvidia's board asked Tim Teter whether he would resign if it reinstated Jensen Huang as CEO; Tet"
 }

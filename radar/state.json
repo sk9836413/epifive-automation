@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-07T22:22:30.690Z",
+ "lastScan": "2026-12-07T23:22:52.748Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -4503,60 +4503,6 @@
    "backlog": "mc1532259-microsoft-team-retirement-translate-slide-powerpoint",
    "post": "best-webcam-microsoft-teams-zoom-2026"
   },
-  "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga": {
-   "title": "New GitHub Apps and OAuth apps require expiring user tokens",
-   "link": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/",
-   "source": "github-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-04T22:59:55.000Z",
-   "updated": null,
-   "summary": "Starting January 5, 2027, newly registered GitHub Apps and OAuth apps support only expiring user access tokens. Tokens issued before then aren't affected. The post New GitHub Apps and OAuth apps require expiring user tokens appeared first on The GitHub Blog .",
-   "first": "2026-12-04T23:10:49.868Z",
-   "score": -1,
-   "reasons": [
-    "-1 source github-changelog"
-   ],
-   "status": "below",
-   "hash": "ec87d88f"
-  },
-  "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports": {
-   "title": "Copilot usage metrics API adds user pull request activity",
-   "link": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/",
-   "source": "github-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-04T22:38:42.000Z",
-   "updated": null,
-   "summary": "The user-level 1-day and 28-day reports in the Copilot usage metrics API now include pull request activity for enterprises and organizations. Each user row includes a pull_requests object showing how… The post Copilot usage metrics API adds user pull request activity appeared first on The GitHub Blo",
-   "first": "2026-12-04T23:10:49.868Z",
-   "score": 0,
-   "reasons": [
-    "-1 source github-changelog",
-    "+2 niche (copilot)",
-    "-1 narrow audience \"API\""
-   ],
-   "status": "below",
-   "hash": "99d2cabe"
-  },
-  "https://elevenlabs.io/blog/ai-in-fintech": {
-   "title": "AI in fintech: How voice agents handle calls across the customer lifecycle",
-   "link": "https://elevenlabs.io/blog/ai-in-fintech",
-   "source": "elevenlabs-blog",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-04T12:00:00.000Z",
-   "updated": null,
-   "summary": "Learn how AI in fintech works across onboarding, servicing, growth, and repayment, and how voice agents handle compliance on every call.",
-   "first": "2026-12-04T23:10:49.868Z",
-   "score": -1,
-   "reasons": [
-    "-2 source elevenlabs-blog",
-    "+1 niche (agents)"
-   ],
-   "status": "below",
-   "hash": "840f39f"
-  },
   "https://openai.com/business/customer-stories/sierra-internal-ai-codex": {
    "title": "Sierra completes 3 months of work in 2 days with Codex",
    "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
@@ -8320,7 +8266,7 @@
     "+2 large incident (impact major, 0 service(s))",
     "backlog teams-not-working-today-fix-windows-mac-us"
    ],
-   "status": "writing",
+   "status": "skipped",
    "hash": "9e2f114f",
    "families": [
     "microsoft"
@@ -8329,7 +8275,144 @@
    "kind": "new",
    "extra": false,
    "taskAt": "2026-12-07T23:07:39.113Z",
+   "attempts": 1,
+   "resultAt": "2026-12-07T23:09:00.098Z",
+   "skipReason": "RADAR-SKIP: niche feature only (consumer Copilot replies about uploaded local files), no incident ID, Microsoft already reversed the change and is monitoring; nothing for readers to do"
+  },
+  "https://bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks": {
+   "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-07T22:32:02.000Z",
+   "updated": null,
+   "summary": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
+   "first": "2026-12-07T23:22:52.748Z",
+   "score": 10,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+3 incident \"Hackers\"",
+    "+4 major platform (github, windows)",
+    "+1 user data or credentials exposed",
+    "+1 category (Security)"
+   ],
+   "status": "writing",
+   "hash": "e46607c5",
+   "kind": "new",
+   "extra": true,
+   "taskAt": "2026-12-07T23:22:52.748Z",
    "attempts": 1
+  },
+  "https://zoom.com/en/blog/how-to-run-a-town-hall-meeting": {
+   "title": "How to run a town hall meeting that people actually attend",
+   "link": "https://www.zoom.com/en/blog/how-to-run-a-town-hall-meeting/",
+   "source": "zoom-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-07T23:00:00.000Z",
+   "updated": null,
+   "summary": "A town hall meeting brings leaders and employees together for updates and live Q&A. Learn the format, a step-by-step plan, and how to host one on Zoom",
+   "first": "2026-12-07T23:22:52.748Z",
+   "score": 3,
+   "reasons": [
+    "+2 user steps \"How to\"",
+    "+1 plans/price/availability \"plan\""
+   ],
+   "status": "below",
+   "hash": "6b8f56b4"
+  },
+  "https://zoom.com/en/blog/what-is-event-management": {
+   "title": "What is event management? A complete guide to planning virtual and hybrid events",
+   "link": "https://www.zoom.com/en/blog/what-is-event-management/",
+   "source": "zoom-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-07T22:00:00.000Z",
+   "updated": null,
+   "summary": "Learn what event management is, explore five key phases, compare event formats, and see how Zoom Events supports virtual and hybrid programs.",
+   "first": "2026-12-07T23:22:52.748Z",
+   "score": -3,
+   "reasons": [
+    "-3 corporate/announcement \"event\""
+   ],
+   "status": "below",
+   "hash": "607d046f"
+  },
+  "https://microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/07/whats-new-dynamics-365-field-service": {
+   "title": "What’s new in Dynamics 365 Field Service: Improve service performance and unlock new revenue opportunities",
+   "link": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/07/whats-new-dynamics-365-field-service/",
+   "source": "dynamics-365-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-07T19:00:00.000Z",
+   "updated": null,
+   "summary": "Discover what’s new in Dynamics 365 Field Service, including AI-powered scheduling, asset maintenance, mobile capabilities, and new service models. The post What’s new in Dynamics 365 Field Service: Improve service performance and unlock new revenue opportunities appeared first on Microsoft Dynamics",
+   "first": "2026-12-07T23:22:52.748Z",
+   "score": -1,
+   "reasons": [
+    "-1 source dynamics-365-blog"
+   ],
+   "status": "below",
+   "hash": "74c8e135"
+  },
+  "https://microsoft.com/en-us/dynamics-365/blog/business-leader/2026/12/07/b2b-commerce-with-dynamics-365-simplify-complex-buying": {
+   "title": "B2B commerce with Dynamics 365: Simplify complex buying",
+   "link": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/12/07/b2b-commerce-with-dynamics-365-simplify-complex-buying/",
+   "source": "dynamics-365-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-07T17:00:00.000Z",
+   "updated": null,
+   "summary": "Discover how B2B commerce is evolving across digital self-service, trade counter sales, ERP, and agent-assisted experiences to support the way businesses actually buy. The post B2B commerce with Dynamics 365: Simplify complex buying appeared first on Microsoft Dynamics 365 Blog .",
+   "first": "2026-12-07T23:22:52.748Z",
+   "score": 0,
+   "reasons": [
+    "-1 source dynamics-365-blog",
+    "+1 niche (agent)"
+   ],
+   "status": "below",
+   "hash": "e29320ae"
+  },
+  "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains": {
+   "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+   "link": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+   "source": "nvidia-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-07T23:05:46.000Z",
+   "updated": null,
+   "summary": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to ",
+   "first": "2026-12-07T23:22:52.748Z",
+   "score": 1,
+   "reasons": [
+    "-1 source nvidia-news",
+    "+2 user steps \"how to\""
+   ],
+   "status": "below",
+   "hash": "5eaca289"
+  },
+  "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud": {
+   "title": "How enterprises are scaling agentic work with Gemini 4 Hydrogen and Neon on Google Cloud",
+   "link": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud/",
+   "source": "gcloud-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-07T23:00:00.000Z",
+   "updated": null,
+   "summary": "Since launching Gemini 4 Hydrogen and Gemini 4 Neon on Google Cloud, forward-looking enterprises are moving fast to bring agents to production, with launch volume more than doubling what we saw for Gemini 3 Pro. 1 Today, we’ll share how you can make the most out of Hydrogen and Neon by showing real-",
+   "first": "2026-12-07T23:22:52.748Z",
+   "score": 7,
+   "reasons": [
+    "-1 source gcloud-blog",
+    "+3 niche (gemini, agents)",
+    "+2 launch \"launching\"",
+    "+2 user steps \"you can\"",
+    "+1 plans/price/availability \"plan\""
+   ],
+   "status": "below",
+   "hash": "89771307",
+   "story": "ai:gemini 4 hydrogen:release"
   }
  },
  "devices": {
