@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-07T13:16:57.199Z",
+ "lastScan": "2026-12-07T13:43:57.944Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -676,27 +676,6 @@
    "attempts": 1,
    "slug": "cisco-expressway-cve-2026-76466-exploited-patch",
    "resultAt": "2026-11-23T12:20:12.125Z"
-  },
-  "https://thehackernews.com/2026/11/hackers-exploit-critical-screenconnect.html": {
-   "title": "Hackers Exploit Critical ScreenConnect Flaw to Hijack MSP Technician PCs Without Warning",
-   "link": "https://thehackernews.com/2026/11/hackers-exploit-critical-screenconnect.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-11-23T12:41:04.000Z",
-   "updated": null,
-   "summary": "Threat actors are exploiting a now-patched security flaw in ConnectWise ScreenConnect to target managed service provider (MSP) servers. The activity revolves around CVE-2026-84869 (CVSS score: 9.9), a critical ScreenConnect client flaw that allows a guest to transfer and execute a malicious payload ",
-   "first": "2026-11-23T13:16:57.470Z",
-   "score": 8,
-   "reasons": [
-    "+1 source thn",
-    "+3 incident \"Hackers\"",
-    "+2 exploited \"Hackers Exploit\"",
-    "+2 user action \"patched\"",
-    "re-scored (was 6)"
-   ],
-   "status": "below",
-   "hash": "6e1b5d1a"
   },
   "https://thehackernews.com/2026/11/webworm-suspected-of-modifying.html": {
    "title": "Webworm Suspected of Modifying SoftEther VPN to Evade Detection and Hide Remote Access",
@@ -7584,6 +7563,23 @@
    ],
    "status": "below",
    "hash": "3db0afc7"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64145": {
+   "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 08, 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64145",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-07T19:05:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-07T13:43:57.944Z",
+   "score": -1,
+   "reasons": [
+    "-1 source rbi-press"
+   ],
+   "status": "below",
+   "hash": "c322957a"
   }
  },
  "devices": {
