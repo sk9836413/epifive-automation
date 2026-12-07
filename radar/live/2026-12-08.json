@@ -2,7 +2,7 @@
  "date": "2026-12-08",
  "title": "Tech news today, 8 December 2026",
  "published": "2026-12-07T19:43:59.657Z",
- "updated": "2026-12-07T21:22:14.453Z",
+ "updated": "2026-12-07T22:22:30.690Z",
  "items": [
   {
    "id": "d0e09762",
@@ -357,7 +357,97 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "22544a5d",
+   "key": "https://bloomberg.com/news/articles/2026-12-07/nvidia-board-asked-if-top-lawyer-would-resign-when-ceo-came-back",
+   "time": "2026-12-07T22:20:14.000Z",
+   "seen": "2026-12-07T22:22:30.690Z",
+   "kind": "trending",
+   "topic": "leadership",
+   "tier": 2,
+   "trending": true,
+   "trendKey": "leadership:nvidia",
+   "techmeme": true,
+   "headline": "Transcript: Nvidia's board asked Tim Teter whether he would resign if it reinstated Jensen Huang as CEO; Teter responded he wanted to stay and help the company",
+   "summary": "Nvidia Corp. asked its top lawyer whether he would resign if the company moved to reinstate Jensen Huang as chief executive officer …",
+   "lines": [
+    "Reported by Bloomberg: Nvidia's board asked its top lawyer, Tim Teter, whether he would resign if the company moved to reinstate Jensen Huang as chief executive officer.",
+    "Teter responded that he wanted to stay and help the company, according to the transcript."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-board-asked-if-top-lawyer-would-resign-when-ceo-came-back"
+   },
+   "sourceId": "techmeme",
+   "sourceMax": 4,
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 11,
+   "story": "trend:leadership:nvidia"
+  },
+  {
+   "id": "25c933a9",
+   "key": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally",
+   "time": "2026-12-07T21:52:18.000Z",
+   "seen": "2026-12-07T22:22:30.690Z",
+   "kind": "outage",
+   "tier": 2,
+   "headline": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
+   "summary": "In an internal video obtained by TechCrunch, Allstate’s leadership discussed security threats but stopped short of confirming a cyberattack.",
+   "lines": [
+    "Reported by TechCrunch: In an internal video, Allstate's leadership discussed security threats but stopped short of confirming a cyberattack behind a widespread tech outage.",
+    "The CEO described the outage as 'necessary' and done 'intentionally', according to the headline.",
+    "Widespread outages disrupt service availability, so IT teams may want to review continuity plans and incident communication procedures."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/"
+   },
+   "sourceId": "techcrunch",
+   "sourceMax": 3,
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "families": [],
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "f58d50f1",
+   "key": "https://bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach",
+   "time": "2026-12-07T22:15:18.000Z",
+   "seen": "2026-12-07T22:22:30.690Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+   "summary": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
+   "lines": [
+    "Reported by BleepingComputer: NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers.",
+    "The headline describes the incident as a hypervisor breach.",
+    "Compromised GPU drivers in cloud infrastructure can expose hosted workloads, so IT teams may want to confirm their GPU driver patch status."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "12 technology updates from official sources, updated hourly: SpaceX and Tesla terminate merger talks after valuation clash; HashiCorp GitHub breach exposes keys used to publish software; Sheets canvas is now available in 28 additional languages."
+ "description": "15 technology updates from official sources, updated hourly: SpaceX and Tesla terminate merger talks after valuation clash; Transcript: Nvidia's board asked Tim Teter whether he would resign if it reinstated Jensen Huang as CEO; Teter responded he wanted to stay and help the company; HashiCorp GitHu"
 }

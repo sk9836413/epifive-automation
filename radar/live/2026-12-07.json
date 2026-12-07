@@ -2,7 +2,7 @@
  "date": "2026-12-07",
  "title": "Tech news today, 7 December 2026",
  "published": "2026-12-06T18:43:58.473Z",
- "updated": "2026-12-07T18:21:47.146Z",
+ "updated": "2026-12-07T22:22:30.690Z",
  "items": [
   {
    "id": "868fdc26",
@@ -88,25 +88,29 @@
   },
   {
    "id": "9ef91bb0",
-   "key": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0zYnJoX1I4ZEl4eUhhVWZVSGRqanVjWGMyWUdXT1Ytd01vbTl4LXRKMlplSjAxUWpfZE40dVR0NW5EUWNWTV9abXlTSy1yc2RVT09V?oc=5",
+   "key": "https://status.cloud.microsoft/#2026-12-07-users-aren-t-receiving-responses-from-microsoft-copilot-to-t",
    "time": "2026-12-07T01:53:10.000Z",
    "seen": "2026-12-07T02:19:00.261Z",
    "kind": "outage",
    "tier": 2,
-   "headline": "Can Delayed Tesla FSD Disrupt China's Auto Market? Key Impacts & Market Outlook",
-   "summary": "",
+   "headline": "Users aren't receiving responses from Microsoft Copilot to their prompts relating to uploaded local files",
+   "summary": "User impact: Users aren't receiving responses from Microsoft Copilot to their prompts relating to uploaded local files. Current status: Our service health monitoring alerted us to an increase in failures when users prompt Microsoft Copilot regarding local files. We've identified a recent service change that's causing impact and we're reversing this change to resolve the issue. Start time: Monday, December 7, 2026, at 6:00 PM UTC Next update by: Monday, December 7, 2026, at 11:00 PM UTC",
    "lines": [
-    "Reported by 36Kr: The article examines whether the delayed Tesla FSD rollout could disrupt China's auto market and offers a market outlook.",
-    "For IT teams and business users, the piece covers possible shifts in China's auto market tied to a delayed Tesla software feature."
+    "Microsoft Copilot users are not receiving responses to prompts about uploaded local files.",
+    "Microsoft identified a recent service change as the cause and is reversing it to resolve the issue.",
+    "The start time was Monday, December 7, 2026, at 6:00 PM UTC, with the next update due by 11:00 PM UTC the same day.",
+    "Affected users cannot get Copilot answers based on local files until the fix is complete, which may affect productivity for business users."
    ],
    "linesBy": "claude",
    "source": {
-    "name": "36Kr",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0zYnJoX1I4ZEl4eUhhVWZVSGRqanVjWGMyWUdXT1Ytd01vbTl4LXRKMlplSjAxUWpfZE40dVR0NW5EUWNWTV9abXlTSy1yc2RVT09V?oc=5"
+    "name": "Microsoft 365 consumer status (status.cloud.microsoft)",
+    "url": "https://status.cloud.microsoft/#2026-12-07-users-aren-t-receiving-responses-from-microsoft-copilot-to-t"
    },
-   "sourceId": "gnews-milestones",
-   "reported": true,
-   "also": [],
+   "sourceId": "status-m365-consumer",
+   "reported": false,
+   "also": [
+    "36Kr"
+   ],
    "post": null,
    "device": null,
    "ai": null,
@@ -114,7 +118,8 @@
     "microsoft"
    ],
    "score": 6,
-   "story": "outage:microsoft"
+   "story": "outage:microsoft",
+   "upgradedAt": "2026-12-07T22:22:30.690Z"
   },
   {
    "id": "66494fb3",
