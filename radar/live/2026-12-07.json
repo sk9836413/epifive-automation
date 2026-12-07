@@ -2,7 +2,7 @@
  "date": "2026-12-07",
  "title": "Tech news today, 7 December 2026",
  "published": "2026-12-06T18:43:58.473Z",
- "updated": "2026-12-07T14:43:57.091Z",
+ "updated": "2026-12-07T15:21:17.976Z",
  "items": [
   {
    "id": "868fdc26",
@@ -620,7 +620,64 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "795c9871",
+   "key": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+   "time": "2026-12-07T12:00:00.000Z",
+   "seen": "2026-12-07T15:21:17.976Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "How Anthropic's engineers turn ideas into AI agents",
+   "summary": "The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.",
+   "lines": [
+    "Anthropic's forward deployed engineers described the process they use to move AI agents through use case intake, design, evals, and sign-off, and into production in large enterprises.",
+    "This gives IT and business teams a view of the steps involved in taking agents from idea to production in enterprise settings."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Claude by Anthropic: articles (product updates)",
+    "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents"
+   },
+   "sourceId": "claude-articles",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "473441af",
+   "key": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+   "time": "2026-12-07T12:56:26.000Z",
+   "seen": "2026-12-07T15:21:17.976Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+   "summary": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maximum severity. \"Successful exploitation could allow an attacker to execute code on affected devices over a network.",
+   "lines": [
+    "Reported by The Hacker News: TeamViewer released security updates on Monday for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network.",
+    "The vulnerability, tracked as CVE-2026-125690, has a CVSS score of 10.0, which indicates maximum severity.",
+    "IT teams that run TeamViewer should review the updates and apply them, since the flaw could allow remote code execution."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [
+    "gnews-tech"
+   ],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 6,
+   "story": null
   }
  ],
- "description": "21 technology updates from official sources, updated hourly: Microsoft warns of Exchange Server zero-day exploited in attacks; Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned; CISA warns of actively exploited Microsoft Azure vulnerability."
+ "description": "23 technology updates from official sources, updated hourly: Microsoft warns of Exchange Server zero-day exploited in attacks; Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned; CISA warns of actively exploited Microsoft Azure vulnerability."
 }
