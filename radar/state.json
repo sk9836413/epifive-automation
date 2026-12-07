@@ -8243,7 +8243,7 @@
     "+2 large incident (impact major, 0 service(s))",
     "backlog teams-not-working-today-fix-windows-mac-us"
    ],
-   "status": "writing",
+   "status": "skipped",
    "hash": "514f9799",
    "families": [
     "microsoft"
@@ -8252,6 +8252,36 @@
    "kind": "new",
    "extra": false,
    "taskAt": "2026-12-07T21:37:18.575Z",
+   "attempts": 1,
+   "resultAt": "2026-12-07T21:38:37.830Z",
+   "skipReason": "RADAR-SKIP: Microsoft 365 Copilot Chat status post is only a 'potential problem' (single update, 21:35 UTC 7 Dec, impact not confirmed, all other services operational); niche feature, nothing concrete"
+  },
+  "https://status.cloud.microsoft/#2026-12-07-users-aren-t-receiving-responses-from-microsoft-copilot-to-t": {
+   "title": "Users aren't receiving responses from Microsoft Copilot to their prompts relating to uploaded local files",
+   "link": "https://status.cloud.microsoft/#2026-12-07-users-aren-t-receiving-responses-from-microsoft-copilot-to-t",
+   "source": "status-m365-consumer",
+   "topic": "microsoft-365",
+   "category": "outage",
+   "date": "2026-12-07T21:45:25.867Z",
+   "updated": "2026-12-07T21:45:25.867Z",
+   "summary": "User impact: Users aren't receiving responses from Microsoft Copilot to their prompts relating to uploaded local files. Current status: We've",
+   "first": "2026-12-07T21:52:22.504Z",
+   "score": 11,
+   "reasons": [
+    "+6 status-page incident \"service degradation\"",
+    "+3 major platform (microsoft)",
+    "+2 large incident (impact major, 0 service(s))",
+    "backlog teams-not-working-today-fix-windows-mac-us"
+   ],
+   "status": "writing",
+   "hash": "84bcb909",
+   "families": [
+    "microsoft"
+   ],
+   "backlog": "teams-not-working-today-fix-windows-mac-us",
+   "kind": "new",
+   "extra": false,
+   "taskAt": "2026-12-07T21:52:22.504Z",
    "attempts": 1
   }
  },
@@ -8552,5 +8582,5 @@
   "covered": 0,
   "items": []
  },
- "lastLaneScan": "2026-12-07T21:37:18.575Z"
+ "lastLaneScan": "2026-12-07T21:52:22.504Z"
 }
