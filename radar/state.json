@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-07T08:19:47.846Z",
+ "lastScan": "2026-12-07T09:19:57.911Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -4417,57 +4417,6 @@
    "status": "below",
    "hash": "5c6369df"
   },
-  "https://manageengine.com/blog/iam/identity-lifecycle-management-beyond-onboarding-and-offboarding.html": {
-   "title": "Identity Lifecycle Management: Beyond Onboarding and Offboarding",
-   "link": "https://www.manageengine.com/blog/iam/identity-lifecycle-management-beyond-onboarding-and-offboarding.html",
-   "source": "manageengine-blog",
-   "topic": "security-identity",
-   "category": "launch",
-   "date": "2026-12-04T13:22:43.000Z",
-   "updated": null,
-   "summary": "Granting access is part of everyday IT operations. Knowing when that access is no longer needed is a far greater challenge.How confident are you that every employee in your organization has only the access they need today—not the access they needed six months ago?This article explores where identity",
-   "first": "2026-12-04T09:08:21.367Z",
-   "score": -2,
-   "reasons": [
-    "-2 source manageengine-blog"
-   ],
-   "status": "below",
-   "hash": "11e9d9ba"
-  },
-  "https://manageengine.com/products/desktop-central/blog/endpoint-central-extension-for-it-teams.html": {
-   "title": "Your device has been trying to tell your ticket what’s wrong—Endpoint Central’s extension finally lets it",
-   "link": "https://www.manageengine.com/products/desktop-central/blog/endpoint-central-extension-for-it-teams.html",
-   "source": "manageengine-blog",
-   "topic": "security-identity",
-   "category": "launch",
-   "date": "2026-12-03T22:30:00.000Z",
-   "updated": null,
-   "summary": "Imagine that your device data and ticket live in two separate rooms within the same building. Your device already has the performance metrics needed to explain the problem—yet, just to make sense of the ticket, your help desk tech still has to walk into the first room, find the data, and carry it ba",
-   "first": "2026-12-04T09:08:21.367Z",
-   "score": -2,
-   "reasons": [
-    "-2 source manageengine-blog"
-   ],
-   "status": "below",
-   "hash": "6dcbb667"
-  },
-  "https://manageengine.com/blog/general/top-tips-5-ways-to-maintain-your-documentsharing-hygiene.html": {
-   "title": "Top Tips: 5 Ways to maintain your document-sharing hygiene",
-   "link": "https://www.manageengine.com/blog/general/top-tips-5-ways-to-maintain-your-documentsharing-hygiene.html",
-   "source": "manageengine-blog",
-   "topic": "security-identity",
-   "category": "launch",
-   "date": "2026-12-03T17:30:00.000Z",
-   "updated": null,
-   "summary": "Top tips is a weekly column where we highlight what’s trending in the tech world and share ways to stay ahead. This week, we’re looking at some healthy habits to maintain share your documents with others safely.You’re working on an important project and you need to send this file to someone fast. Ty",
-   "first": "2026-12-04T09:08:21.367Z",
-   "score": -2,
-   "reasons": [
-    "-2 source manageengine-blog"
-   ],
-   "status": "below",
-   "hash": "8c08ac54"
-  },
   "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64121": {
    "title": "Government Stock - Auction Results: Cut-off",
    "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64121",
@@ -7462,6 +7411,70 @@
    ],
    "status": "below",
    "hash": "796866ee"
+  },
+  "https://bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks": {
+   "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-07T08:30:41.000Z",
+   "updated": null,
+   "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
+   "first": "2026-12-07T09:19:57.911Z",
+   "score": 18,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+3 incident \"zero-day\"",
+    "+3 major platform (outlook)",
+    "+2 exploited \"zero-day\"",
+    "+5 critical flaw in widely used software \"Exchange Server\" / \"critical\"",
+    "+2 user action \"mitigations\"",
+    "+1 category (Security, Microsoft)",
+    "+1 autocomplete (5)"
+   ],
+   "status": "writing",
+   "hash": "58a7ce90",
+   "kind": "new",
+   "extra": false,
+   "taskAt": "2026-12-07T09:19:57.911Z",
+   "attempts": 1
+  },
+  "https://manageengine.com/blog/general/how-to-measure-the-business-value-and-roi-of-enterprise-ai.html": {
+   "title": "How to measure the business value and ROI of enterprise AI",
+   "link": "https://www.manageengine.com/blog/general/how-to-measure-the-business-value-and-roi-of-enterprise-ai.html",
+   "source": "manageengine-blog",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-07T10:00:00.000Z",
+   "updated": null,
+   "summary": "According to McKinsey's State of AI 2026 report, 80% of respondents say AI has improved their individual productivity, yet only 37% report a positive impact on their organization's earnings before interest and taxes (EBIT). This highlights a growing challenge for enterprises: translating AI-driven i",
+   "first": "2026-12-07T09:19:57.911Z",
+   "score": 0,
+   "reasons": [
+    "-2 source manageengine-blog",
+    "+2 user steps \"How to\""
+   ],
+   "status": "below",
+   "hash": "b80f8d33"
+  },
+  "https://tallysolutions.com/business-guides/how-small-business-owners-can-stay-updated-on-business-finances-on-the-go": {
+   "title": "How Small Business Owners Can Stay Updated on Business Finances on the Go",
+   "link": "https://tallysolutions.com/business-guides/how-small-business-owners-can-stay-updated-on-business-finances-on-the-go/",
+   "source": "tally-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-07T08:23:29.000Z",
+   "updated": null,
+   "summary": "Running a small business often means spending time outside the office. You may be meeting customers, visiting suppliers, checking a new location or handling other business responsibilities. However, financial decisions cannot always wait until you return to your desk. You may need to check whether a",
+   "first": "2026-12-07T09:19:57.911Z",
+   "score": -1,
+   "reasons": [
+    "-2 source tally-blog",
+    "+1 plans/price/availability \"paid\""
+   ],
+   "status": "below",
+   "hash": "b07c1afc"
   }
  },
  "devices": {
