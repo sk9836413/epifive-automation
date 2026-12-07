@@ -2,7 +2,7 @@
  "date": "2026-12-07",
  "title": "Tech news today, 7 December 2026",
  "published": "2026-12-06T18:43:58.473Z",
- "updated": "2026-12-07T05:13:20.301Z",
+ "updated": "2026-12-07T07:19:36.911Z",
  "items": [
   {
    "id": "868fdc26",
@@ -149,7 +149,65 @@
    "ai": null,
    "score": 4,
    "story": "device:xiaomi 18"
+  },
+  {
+   "id": "357d6b37",
+   "key": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+   "time": "2026-12-07T05:42:14.000Z",
+   "seen": "2026-12-07T07:19:36.911Z",
+   "kind": "security",
+   "tier": 1,
+   "headline": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+   "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authentication. At a high level, the issue allows authorization rules on the API to be bypassed,",
+   "lines": [
+    "Reported by The Hacker News: Apache disclosed a critical, unpatched flaw in Submarine, its end-to-end machine learning platform, that could be exploited to sidestep API access restrictions.",
+    "The vulnerability, tracked as CVE-2026-129817, has a CVSS score of 9.8 and has been described as improper authentication.",
+    "The issue allows authorization rules on the API to be bypassed, and the headline states that no patch is planned.",
+    "Teams running Submarine may want to review API access controls and consider compensating measures while no fix is available."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 13,
+   "story": null
+  },
+  {
+   "id": "ed71126c",
+   "key": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+   "time": "2026-12-07T06:16:21.000Z",
+   "seen": "2026-12-07T07:19:36.911Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+   "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions are met. The flaw, tracked as CVE-2026-145693 (CVSS score: 9.3), affects",
+   "lines": [
+    "Reported by The Hacker News: Attackers are exploiting a previously unknown flaw in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday.",
+    "A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions are met.",
+    "The flaw is tracked as CVE-2026-145693 (CVSS score: 9.3), and the headline states that no patch is available.",
+    "Administrators of on-premises Exchange environments may need to assess their exposure and limit risk until a fix is released."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 11,
+   "story": null
   }
  ],
- "description": "5 technology updates from official sources, updated hourly: Principal Financial Group hit by cyberattack, takes systems offline; Liberty Mutual investigates data breach after hackers email customers; Can Delayed Tesla FSD Disrupt China's Auto Market? Key Impacts & Market Outlook."
+ "description": "7 technology updates from official sources, updated hourly: Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned; New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available; Principal Financial Group hit by cyberattack, takes systems offli"
 }
