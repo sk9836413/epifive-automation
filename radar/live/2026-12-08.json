@@ -2,7 +2,7 @@
  "date": "2026-12-08",
  "title": "Tech news today, 8 December 2026",
  "published": "2026-12-07T19:43:59.657Z",
- "updated": "2026-12-07T20:22:07.211Z",
+ "updated": "2026-12-07T21:22:14.453Z",
  "items": [
   {
    "id": "d0e09762",
@@ -239,7 +239,125 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "d717ef42",
+   "key": "https://workspaceupdates.googleblog.com/2026/12/sheets-canvas-is-now-available-in-28-additional-languages.html",
+   "time": "2026-12-07T18:51:31.651Z",
+   "seen": "2026-12-07T21:22:14.453Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Sheets canvas is now available in 28 additional languages",
+   "summary": "Earlier this year, we introduced Sheets canvas , a Gemini-powered capability that turns your spreadsheet data into custom, interactive mini-apps using simple natural language prompts. Previously available in English, Sheets canvas is now expanding to 28 additional languages: Spanish, Portuguese, Japanese, Korean, Italian, French, German, Chinese Simplified, Dutch, Hebrew, Polish, Turkish, Czech, Indonesian, Malay, Swedish, Danish, Norwegian, Arabic, Finnish, Vietnamese, Ukrainian, Greek, Thai, Romanian, Russian, Catalan, and Hungarian. When you work with Sheets canvas in one of these languages: You can describe the canvas you want in your preferred language. The canvas is generated in the la",
+   "lines": [
+    "Earlier this year, we introduced Sheets canvas , a Gemini-powered capability that turns your spreadsheet data into custom, interactive mini-apps using simple natural language prompts.",
+    "Previously available in English, Sheets canvas is now expanding to 28 additional languages: Spanish, Portuguese, Japanese, Korean, Italian, French, German, Chinese Simplified, Dutch, Hebrew, Polish, Turkish, Czech, Indonesian, Malay, Swedish, Danish, Norwegian, Arabic, Finnish, Vietnamese, Ukrainian, Greek, Thai, Roman"
+   ],
+   "linesBy": "template",
+   "source": {
+    "name": "Google Workspace Updates",
+    "url": "http://workspaceupdates.googleblog.com/2026/12/sheets-canvas-is-now-available-in-28-additional-languages.html"
+   },
+   "sourceId": "workspace-updates",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 6,
+   "story": null,
+   "linesNote": "line too long"
+  },
+  {
+   "id": "559c35b4",
+   "key": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-edged-columbus",
+   "time": "2026-12-07T20:00:00.000Z",
+   "seen": "2026-12-07T21:22:14.453Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "AWS Direct Connect announces new location near Columbus, Ohio",
+   "summary": "Today, AWS announced a new AWS Direct Connect location at the Edged data center near Columbus, Ohio. This is the second Direct Connect location in Ohio. From this location, you can establish private, direct network access to all public AWS Regions (except those in China), AWS GovCloud (US) Regions, and AWS Local Zones. The site offers dedicated 10 Gbps and 100 Gbps connections, with MACsec encryption available. Direct Connect lets you establish a private, physical network connection between AWS and your data center, office, or colocation environment. These connections can provide a more consistent network experience than the public internet. For more information on the over 150 Direct Connec",
+   "lines": [
+    "AWS announced a new Direct Connect location at the Edged data center near Columbus, Ohio, its second Direct Connect location in Ohio.",
+    "From this location, users can establish private, direct network access to all public AWS Regions except those in China, AWS GovCloud (US) Regions, and AWS Local Zones.",
+    "The site offers dedicated 10 Gbps and 100 Gbps connections, with MACsec encryption available.",
+    "Direct Connect provides a private physical link between AWS and a data center, office, or colocation environment, which can offer a more consistent network experience than the public internet."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "AWS What's New",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-edged-columbus/"
+   },
+   "sourceId": "aws-whats-new",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "f0ce38e5",
+   "key": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-run-parameters-by-reference",
+   "time": "2026-12-07T17:34:00.000Z",
+   "seen": "2026-12-07T21:22:14.453Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "AWS HealthOmics now supports up to 60K run parameters",
+   "summary": "AWS HealthOmics now supports specifying run parameters by reference using a JSON file stored in Amazon S3, enabling you to start runs with up to 60,000 Amazon S3 URIs and 100 MiB in total. This lets you process large cohorts and population-scale studies in a single run, without splitting inputs across multiple runs or restructuring your workflow. AWS HealthOmics is a HIPAA-eligible service that helps healthcare and life sciences customers accelerate scientific breakthroughs at scale with fully managed bioinformatics workflows. Inline run parameters are limited to 256 KB, which constrains runs that list hundreds or thousands of input files. With this launch, you can store your parameters in a",
+   "lines": [
+    "AWS HealthOmics now supports specifying run parameters by reference, using a JSON file stored in Amazon S3.",
+    "Users can start a run with up to 60,000 Amazon S3 URIs and 100 MiB in total.",
+    "Previously, inline run parameters were limited to 256 KB, which constrained runs that list hundreds or thousands of input files.",
+    "Teams processing large cohorts or population-scale studies can run them in a single run without splitting inputs across multiple runs."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "AWS What's New",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-run-parameters-by-reference/"
+   },
+   "sourceId": "aws-whats-new",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "63e73474",
+   "key": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-runtime-nextflow-configuration",
+   "time": "2026-12-07T17:30:00.000Z",
+   "seen": "2026-12-07T21:22:14.453Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "AWS HealthOmics now supports runtime Nextflow configuration",
+   "summary": "AWS HealthOmics now supports Nextflow configuration for private workflows at run time, enabling you to customize settings such as task retry strategies, resource allocations, and process directives at run time. With runtime Nextflow configuration, you can iterate faster and adapt a single Nextflow workflow to different datasets, cost targets, and operational requirements. AWS HealthOmics is a HIPAA-eligible service that helps healthcare and life sciences customers accelerate scientific breakthroughs at scale with fully managed bioinformatics workflows. With runtime Nextflow configuration, you can provide a Nextflow configuration at run time that overrides matching settings in your workflow d",
+   "lines": [
+    "AWS HealthOmics now supports Nextflow configuration for private workflows at run time.",
+    "Users can customize settings such as task retry strategies, resource allocations, and process directives at run time.",
+    "A run-time Nextflow configuration overrides matching settings in the workflow definition.",
+    "Teams can adapt a single Nextflow workflow to different datasets, cost targets, and operational requirements."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "AWS What's New",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-runtime-nextflow-configuration/"
+   },
+   "sourceId": "aws-whats-new",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "8 technology updates from official sources, updated hourly: SpaceX and Tesla terminate merger talks after valuation clash; HashiCorp GitHub breach exposes keys used to publish software; Join Google and Kaggle’s new AI Evaluation Intensive."
+ "description": "12 technology updates from official sources, updated hourly: SpaceX and Tesla terminate merger talks after valuation clash; HashiCorp GitHub breach exposes keys used to publish software; Sheets canvas is now available in 28 additional languages."
 }

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-07T20:22:07.211Z",
+ "lastScan": "2026-12-07T21:22:14.453Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -4503,24 +4503,6 @@
    "backlog": "mc1532259-microsoft-team-retirement-translate-slide-powerpoint",
    "post": "best-webcam-microsoft-teams-zoom-2026"
   },
-  "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases": {
-   "title": "GitHub Copilot in VS Code, November 2026 releases",
-   "link": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
-   "source": "github-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-04T20:53:47.000Z",
-   "updated": null,
-   "summary": "This changelog highlights key updates from VS Code v1.145, v1.146, v1.147, and v1.148, shipped throughout November 2026. The post GitHub Copilot in VS Code, November 2026 releases appeared first on The GitHub Blog .",
-   "first": "2026-12-04T21:10:32.070Z",
-   "score": 2,
-   "reasons": [
-    "-1 source github-changelog",
-    "+3 niche (copilot, github copilot)"
-   ],
-   "status": "below",
-   "hash": "99c80972"
-  },
   "https://zoom.com/en/blog/personal-ai-agents-contact-center": {
    "title": "What personal AI agents mean for your contact center",
    "link": "https://www.zoom.com/en/blog/personal-ai-agents-contact-center/",
@@ -8104,6 +8086,145 @@
    ],
    "status": "below",
    "hash": "848c28c"
+  },
+  "https://workspaceupdates.googleblog.com/2026/12/sheets-canvas-is-now-available-in-28-additional-languages.html": {
+   "title": "Sheets canvas is now available in 28 additional languages",
+   "link": "http://workspaceupdates.googleblog.com/2026/12/sheets-canvas-is-now-available-in-28-additional-languages.html",
+   "source": "workspace-updates",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-07T18:51:31.651Z",
+   "updated": "2026-12-07T18:51:31.652Z",
+   "summary": "Earlier this year, we introduced Sheets canvas , a Gemini-powered capability that turns your spreadsheet data into custom, interactive mini-apps using simple natural language prompts. Previously available in English, Sheets canvas is now expanding to 28 additional languages: Spanish, Portuguese, Jap",
+   "first": "2026-12-07T21:22:14.453Z",
+   "score": 8,
+   "reasons": [
+    "+1 source workspace-updates",
+    "+2 niche (gemini)",
+    "+2 launch \"now available\"",
+    "+2 user steps \"You can\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "eaebfa32"
+  },
+  "https://microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/07/service-agent-microsoft-365": {
+   "title": "Service Agent in Microsoft 365: Scale customer service across your organization",
+   "link": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/07/service-agent-microsoft-365/",
+   "source": "dynamics-365-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-07T16:00:00.000Z",
+   "updated": null,
+   "summary": "Service Agent in Microsoft 365 brings autonomous service capabilities into the flow of work, helping employees resolve issues, coordinate follow-up, and deliver consistent customer experiences across the enterprise. The post Service Agent in Microsoft 365: Scale customer service across your organiza",
+   "first": "2026-12-07T21:22:14.453Z",
+   "score": 2,
+   "reasons": [
+    "-1 source dynamics-365-blog",
+    "+3 niche (microsoft 365, agent)"
+   ],
+   "status": "below",
+   "hash": "1d23528"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-edged-columbus": {
+   "title": "AWS Direct Connect announces new location near Columbus, Ohio",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-edged-columbus/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-07T20:00:00.000Z",
+   "updated": null,
+   "summary": "Today, AWS announced a new AWS Direct Connect location at the Edged data center near Columbus, Ohio. This is the second Direct Connect location in Ohio. From this location, you can establish private, direct network access to all public AWS Regions (except those in China), AWS GovCloud (US) Regions, ",
+   "first": "2026-12-07T21:22:14.453Z",
+   "score": 1,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 user steps \"you can\"",
+    "+1 plans/price/availability \"Regions\""
+   ],
+   "status": "below",
+   "hash": "3c15af9e"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-run-parameters-by-reference": {
+   "title": "AWS HealthOmics now supports up to 60K run parameters",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-run-parameters-by-reference/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-07T17:34:00.000Z",
+   "updated": null,
+   "summary": "AWS HealthOmics now supports specifying run parameters by reference using a JSON file stored in Amazon S3, enabling you to start runs with up to 60,000 Amazon S3 URIs and 100 MiB in total. This lets you process large cohorts and population-scale studies in a single run, without splitting inputs acro",
+   "first": "2026-12-07T21:22:14.453Z",
+   "score": 4,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now supports\"",
+    "+2 user steps \"you can\"",
+    "+1 plans/price/availability \"eligible\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "f2b044e6"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-runtime-nextflow-configuration": {
+   "title": "AWS HealthOmics now supports runtime Nextflow configuration",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-runtime-nextflow-configuration/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-07T17:30:00.000Z",
+   "updated": null,
+   "summary": "AWS HealthOmics now supports Nextflow configuration for private workflows at run time, enabling you to customize settings such as task retry strategies, resource allocations, and process directives at run time. With runtime Nextflow configuration, you can iterate faster and adapt a single Nextflow w",
+   "first": "2026-12-07T21:22:14.453Z",
+   "score": 4,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now supports\"",
+    "+2 user steps \"you can\"",
+    "+1 plans/price/availability \"eligible\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "308f7018"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-custom-output-prefixes": {
+   "title": "AWS HealthOmics introduces custom S3 prefixes for run outputs",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-custom-output-prefixes/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-07T17:00:00.000Z",
+   "updated": null,
+   "summary": "Today, AWS HealthOmics adds custom output prefixes, giving you control over where run outputs land in Amazon S3. This simplifies integration of run outputs into downstream systems, eliminating the need to move files after a run completes. AWS HealthOmics is a HIPAA-eligible service that helps health",
+   "first": "2026-12-07T21:22:14.453Z",
+   "score": 2,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"introduces\"",
+    "+1 plans/price/availability \"eligible\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "eae3f21c"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio": {
+   "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+   "link": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+   "source": "aws-ml-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-07T21:20:42.000Z",
+   "updated": null,
+   "summary": "Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio. Data scientists can submit PyTorch and Ray training jobs, deploy models, and diagnose workloads through single-page forms and embedded metrics and logs, without writing Kub",
+   "first": "2026-12-07T21:22:14.453Z",
+   "score": 0,
+   "reasons": [
+    "-3 source aws-ml-blog",
+    "+2 launch \"Introducing\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "bef1fed3"
   }
  },
  "devices": {
