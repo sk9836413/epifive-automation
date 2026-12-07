@@ -2,7 +2,7 @@
  "date": "2026-12-07",
  "title": "Tech news today, 7 December 2026",
  "published": "2026-12-06T18:43:58.473Z",
- "updated": "2026-12-07T12:20:34.286Z",
+ "updated": "2026-12-07T13:16:57.199Z",
  "items": [
   {
    "id": "868fdc26",
@@ -500,7 +500,35 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "749b05a1",
+   "key": "https://bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain",
+   "time": "2026-12-07T12:21:42.000Z",
+   "seen": "2026-12-07T13:16:57.199Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "TeamViewer urges customers to patch max severity RCE chain",
+   "summary": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]",
+   "lines": [
+    "Reported by BleepingComputer: TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems.",
+    "The headline describes the chain as maximum severity remote code execution (RCE).",
+    "IT teams that run TeamViewer should confirm which systems are unpatched, since the warning covers remote code execution on those systems."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 6,
+   "story": null
   }
  ],
- "description": "17 technology updates from official sources, updated hourly: Microsoft warns of Exchange Server zero-day exploited in attacks; Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned; CISA warns of actively exploited Microsoft Azure vulnerability."
+ "description": "18 technology updates from official sources, updated hourly: Microsoft warns of Exchange Server zero-day exploited in attacks; Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned; CISA warns of actively exploited Microsoft Azure vulnerability."
 }
