@@ -15,3 +15,4 @@
 - 2026-12-04 | startup-credits-programs-2026 | ig-en: https://www.instagram.com/reel/DggdUdMMoJN/
 - 2026-12-05 | aws-activate-credits-apply-founders-portfolio | ig-en: https://www.instagram.com/reel/DgjBY2jtMBb/
 - 2026-12-06 | what-is-erp-small-business-guide | ig-en: https://www.instagram.com/reel/DglmLDEtQYr/
+- 2026-12-07 | odoo-install-ubuntu-step-by-step | ig-en: https://www.instagram.com/reel/DgoK-R2OD31/
