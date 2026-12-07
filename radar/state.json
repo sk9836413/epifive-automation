@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-07T10:20:05.572Z",
+ "lastScan": "2026-12-07T11:20:13.663Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -4436,41 +4436,6 @@
    "status": "below",
    "hash": "6e975a39"
   },
-  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64122": {
-   "title": "Government Stock - Full Auction Results",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64122",
-   "source": "rbi-press",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-12-04T15:40:00.000Z",
-   "updated": null,
-   "summary": "(Amount in ₹ Crore) Auction Results 7.06% GS 2041 7.43% GS 2076 I. Notified Amount 23,000 13,000 II. Competitive Bids Received (i) Number 360 230 (ii) Amount 57,363.000 31,297.500 III. Cut-off price (₹) / Yield 95.78 94.16 (YTM: 7.5394%) (YTM: 7.9009%) IV. Competitive Bids Accepted (i) Number 119 70",
-   "first": "2026-12-04T10:44:06.459Z",
-   "score": 0,
-   "reasons": [
-    "-1 source rbi-press",
-    "+1 plans/price/availability \"price\""
-   ],
-   "status": "below",
-   "hash": "78334340"
-  },
-  "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk": {
-   "title": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
-   "link": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/",
-   "source": "github-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-04T09:57:29.000Z",
-   "updated": null,
-   "summary": "CodeQL is the static analysis engine behind GitHub code scanning, which finds and remediates security issues in your code. We've recently released CodeQL 2.27.5 and 2.27.6. CodeQL 2.27.5 brings detec… The post CodeQL 2.27.5/6 improves precision and updates bundled JDK appeared first on The GitHub Bl",
-   "first": "2026-12-04T10:44:06.459Z",
-   "score": -1,
-   "reasons": [
-    "-1 source github-changelog"
-   ],
-   "status": "below",
-   "hash": "2e816d42"
-  },
   "https://bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august": {
    "title": "Hackers now exploiting critical Veeam flaws patched in August",
    "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
@@ -7520,6 +7485,61 @@
    ],
    "status": "below",
    "hash": "3dc7001b"
+  },
+  "https://bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information": {
+   "title": "NRG Energy discloses data breach exposing customer information",
+   "link": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-07T11:18:27.000Z",
+   "updated": null,
+   "summary": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]",
+   "first": "2026-12-07T11:20:13.663Z",
+   "score": 6,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+3 incident \"breach\"",
+    "+1 user data or credentials exposed",
+    "+1 category (Security)"
+   ],
+   "status": "below",
+   "hash": "415f3d50"
+  },
+  "https://blog.webex.com/workspaces/next-frontier-meeting-room-audio-deployments-cisco-ceiling-speaker-pro": {
+   "title": "The Next Frontier in Meeting Room Audio Deployments: Cisco ...",
+   "link": "https://blog.webex.com/workspaces/next-frontier-meeting-room-audio-deployments-cisco-ceiling-speaker-pro/",
+   "source": "webex-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-07T11:00:00.000Z",
+   "updated": null,
+   "summary": "The Cisco Ceiling Speaker Pro transforms meeting room audio deployments with IP simplicity, self-configuration, built-in DSP, and unified management for streamlined installs and lower TCO. The post The Next Frontier in Meeting Room Audio Deployments: Cisco ... appeared first on Webex Blog .",
+   "first": "2026-12-07T11:20:13.663Z",
+   "score": -1,
+   "reasons": [
+    "-1 source webex-blog"
+   ],
+   "status": "below",
+   "hash": "4852f973"
+  },
+  "https://salesforce.com/blog/email-deliverability-across-salesforce-marketing-cloud-account-engagement-sales-cloud-compared": {
+   "title": "Email Deliverability Across Salesforce: Marketing Cloud, Account Engagement & Sales Cloud Compared",
+   "link": "https://www.salesforce.com/blog/email-deliverability-across-salesforce-marketing-cloud-account-engagement-sales-cloud-compared/",
+   "source": "salesforce-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-07T10:41:42.000Z",
+   "updated": null,
+   "summary": "Here is a situation I see repeatedly in support cases: a company has Marketing Cloud set up for campaigns, Account Engagement running nurture programs, and their sales reps sending emails directly from Sales…",
+   "first": "2026-12-07T11:20:13.663Z",
+   "score": 1,
+   "reasons": [
+    "-1 source salesforce-blog",
+    "+2 user steps \"set up\""
+   ],
+   "status": "below",
+   "hash": "a5313b31"
   }
  },
  "devices": {
