@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-07T17:21:39.522Z",
+ "lastScan": "2026-12-07T18:21:47.146Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -676,68 +676,6 @@
    "attempts": 1,
    "slug": "cisco-expressway-cve-2026-76466-exploited-patch",
    "resultAt": "2026-11-23T12:20:12.125Z"
-  },
-  "https://thehackernews.com/2026/11/webworm-suspected-of-modifying.html": {
-   "title": "Webworm Suspected of Modifying SoftEther VPN to Evade Detection and Hide Remote Access",
-   "link": "https://thehackernews.com/2026/11/webworm-suspected-of-modifying.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-11-23T17:45:15.000Z",
-   "updated": null,
-   "summary": "The China-aligned threat actor known as Webworm is suspected to be using a custom version of the open-source SoftEther VPN Bridge tool in an attempt to remove recognizable detection fingerprints, while disguising it as network-monitoring software to establish covert remote access to compromised netw",
-   "first": "2026-11-23T18:17:46.191Z",
-   "score": 6,
-   "reasons": [
-    "+1 source thn",
-    "+3 incident \"compromised\"",
-    "+2 user action \"remove\""
-   ],
-   "status": "below",
-   "hash": "593909d"
-  },
-  "https://workspaceupdates.googleblog.com/2026/11/google-meet-on-web-now-supports-sending-1080p-video-for-all-users-enabled-by-default.html": {
-   "title": "Google Meet on the web now supports sending 1080p video for all users, enabled by default",
-   "link": "http://workspaceupdates.googleblog.com/2026/11/google-meet-on-web-now-supports-sending-1080p-video-for-all-users-enabled-by-default.html",
-   "source": "workspace-updates",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-11-23T16:16:33.518Z",
-   "updated": "2026-11-23T16:18:34.901Z",
-   "summary": "We’re expanding 1080p Full HD video sending in Google Meet on the web (previously limited to select paid editions) to all users. It is now enabled by default on computers with a 1080p camera and sufficient compute and bandwidth. Meet transmits 1080p only when a participant's video tile is large enou",
-   "first": "2026-11-23T18:17:46.191Z",
-   "score": 6,
-   "reasons": [
-    "+1 source workspace-updates",
-    "+1 niche (google meet)",
-    "+2 launch \"now supports\"",
-    "+1 plans/price/availability \"paid\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "49b95017"
-  },
-  "https://sophos.com/en-us/security-advisories/sophos-sa-20261118-nginx2root": {
-   "title": "Advisory: NGINX Vulnerabilities - nginx2root (CVE-2026-123007 and others)",
-   "link": "https://www.sophos.com/en-us/security-advisories/sophos-sa-20261118-nginx2root",
-   "source": "sophos-advisories",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-11-23T00:00:00.000Z",
-   "updated": null,
-   "summary": "Severity: Informational CVE: CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-121810, CVE-2026-113425 First Published: Wed, 18 Nov 2026 16:55:00 GMT Updated: Mon, 23 Nov 2026 00:00:00 GMT Publication ID: sophos-sa-20261118-nginx2root Article Version: 5",
-   "first": "2026-11-23T18:17:46.191Z",
-   "score": 5,
-   "reasons": [
-    "-1 source sophos-advisories",
-    "+2 vulnerability \"Vulnerabilities\"",
-    "+2 user action \"Advisory\"",
-    "+2 corroborated by cisco-psirt (CVE-2026-123007)",
-    "covered by /blog/nginx-http2-cve-2026-123007-patch-guide"
-   ],
-   "status": "duplicate",
-   "hash": "31eec90",
-   "post": "nginx-http2-cve-2026-123007-patch-guide"
   },
   "https://openai.com/index/introducing-shirudo": {
    "title": "OpenAI and Cisco introduce Shirudo",
@@ -4488,152 +4426,6 @@
    "status": "below",
    "hash": "5ed27959"
   },
-  "https://workspaceupdates.googleblog.com/2026/12/use-file-upload-questions-in-google-forms-stored-in-shared-drives.html": {
-   "title": "Use file upload questions in Google Forms stored in shared drives",
-   "link": "http://workspaceupdates.googleblog.com/2026/12/use-file-upload-questions-in-google-forms-stored-in-shared-drives.html",
-   "source": "workspace-updates",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-04T16:36:44.360Z",
-   "updated": "2026-12-04T16:36:44.360Z",
-   "summary": "File upload questions in Google Forms now work for forms stored in shared drives. Previously, file upload questions were only available for forms in My Drive, so teams that keep their work in shared drives had to keep forms that collect files elsewhere. Now, teams can collect files—like applications",
-   "first": "2026-12-04T17:43:58.755Z",
-   "score": 1,
-   "reasons": [
-    "+1 source workspace-updates"
-   ],
-   "status": "below",
-   "hash": "7c7a6503"
-  },
-  "https://salesforce.com/blog/introducing-the-revenue-cloud-skills-library": {
-   "title": "Introducing the Revenue Cloud Skills Library: Let Your AI Agent Do the Setup",
-   "link": "https://www.salesforce.com/blog/introducing-the-revenue-cloud-skills-library/",
-   "source": "salesforce-blog",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-04T17:36:30.000Z",
-   "updated": null,
-   "summary": "A library of ready-to-use skills that helps AI coding agents navigate complex Revenue Cloud setup, configuration, and testing.",
-   "first": "2026-12-04T17:43:58.755Z",
-   "score": 5,
-   "reasons": [
-    "-1 source salesforce-blog",
-    "+1 niche (agent)",
-    "+2 launch \"Introducing\"",
-    "+2 user steps \"Setup\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "7b350f3b"
-  },
-  "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud": {
-   "title": "What’s new with Google Cloud",
-   "link": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
-   "source": "gcloud-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-04T17:00:00.000Z",
-   "updated": null,
-   "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog",
-   "first": "2026-12-04T17:43:58.755Z",
-   "score": 1,
-   "reasons": [
-    "-1 source gcloud-blog",
-    "+2 niche (gemini)"
-   ],
-   "status": "below",
-   "hash": "c17df2e4"
-  },
-  "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud": {
-   "title": "What’s new with Google Data Cloud",
-   "link": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
-   "source": "gcloud-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-03T17:00:00.000Z",
-   "updated": null,
-   "summary": "November 30 - December 4 Fine-Grained Access Control (FGAC) for Apache Iceberg tables managed by the Lakehouse runtime catalog in general availability : Bring robust Row-Level and Column-Level Security—including Dynamic Data Masking—directly to the BigQuery engine. This helps you secure sensitive da",
-   "first": "2026-12-04T17:43:58.755Z",
-   "score": 3,
-   "reasons": [
-    "-1 source gcloud-blog",
-    "+2 launch \"general availability\"",
-    "+2 user steps \"You can\""
-   ],
-   "status": "below",
-   "hash": "b3f39ea7"
-  },
-  "https://blogs.windows.com/windows-insider/2026/12/04/announcing-new-builds-for-4-december-2026": {
-   "title": "Announcing new builds for 4 December 2026",
-   "link": "https://blogs.windows.com/windows-insider/2026/12/04/announcing-new-builds-for-4-december-2026/",
-   "source": "windows-blog",
-   "topic": "how-to-tips",
-   "category": "launch",
-   "date": "2026-12-04T18:05:50.000Z",
-   "updated": null,
-   "summary": "Hello Windows Insiders, Today, we’re releasing new Windows 11 Insider Preview builds to the Beta and Experimental channels. New builds this week Select your channel below to view its release notes: Beta: The post Announcing new builds for 4 December 2026 appeared first on Windows Blog .",
-   "first": "2026-12-04T18:10:03.704Z",
-   "score": 5,
-   "reasons": [
-    "+1 source windows-blog",
-    "+3 niche (windows 11, windows)",
-    "+1 also on windows-insider"
-   ],
-   "status": "below",
-   "hash": "c5ef4cd4"
-  },
-  "https://blog.webex.com/customer-experience/why-the-contact-center-needs-both-humans-and-an-ai-wingman": {
-   "title": "Why the contact center needs both humans and an AI wingman to ...",
-   "link": "https://blog.webex.com/customer-experience/why-the-contact-center-needs-both-humans-and-an-ai-wingman/",
-   "source": "webex-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-04T17:42:53.000Z",
-   "updated": null,
-   "summary": "AI can bring speed and context to customer service, while human agents provide judgment, empathy, and ownership. The opportunity for contact centers is to pair the two so customers get efficient support without losing the human connection. The post Why the contact center needs both humans and an AI ",
-   "first": "2026-12-04T18:10:03.704Z",
-   "score": 0,
-   "reasons": [
-    "-1 source webex-blog",
-    "+1 niche (agents)"
-   ],
-   "status": "below",
-   "hash": "1ccffb5c"
-  },
-  "https://blog.xero.com/accountants-bookkeepers/xpac-cohort-incoming-members": {
-   "title": "Together We Drive Innovation: Meet our new XPAC cohort",
-   "link": "https://blog.xero.com/accountants-bookkeepers/xpac-cohort-incoming-members/",
-   "source": "xero-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-04T18:07:46.000Z",
-   "updated": null,
-   "summary": "The accounting and bookkeeping profession is evolving faster than ever. To continue building the tools our partners and their small business clients need, we have to listen closely to the people leading on the... The post Together We Drive Innovation: Meet our new XPAC cohort appeared first on Xero ",
-   "first": "2026-12-04T18:10:03.704Z",
-   "score": -1,
-   "reasons": [
-    "-1 source xero-blog"
-   ],
-   "status": "below",
-   "hash": "f404e985"
-  },
-  "https://docker.com/blog/docker-and-the-move-to-post-quantum-cryptography": {
-   "title": "Docker and the move to post-quantum cryptography",
-   "link": "https://www.docker.com/blog/docker-and-the-move-to-post-quantum-cryptography/",
-   "source": "docker-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-04T18:07:50.000Z",
-   "updated": null,
-   "summary": "On December 2, the NSA advised organizations to speed up their move to post-quantum cryptography. A joint statement from ONCD, NSA and CISA said recent advances do not present an immediate and widespread threat. We agree with the direction, and we are speeding up our own work.",
-   "first": "2026-12-04T18:10:03.704Z",
-   "score": -1,
-   "reasons": [
-    "-1 source docker-blog"
-   ],
-   "status": "below",
-   "hash": "7d4ed9a7"
-  },
   "https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for": {
    "title": "Copilot Code (Preview) now available to Windows Insiders: build the tool you’ve been wishing for",
    "link": "https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/",
@@ -7999,6 +7791,188 @@
    ],
    "status": "below",
    "hash": "f7ec1615"
+  },
+  "https://blog.google/products-and-platforms/devices/fitbit/fitbit-edge-december-2026-update": {
+   "title": "Fitbit Edge adds smarter workout controls, automatic bedtime mode, and more.",
+   "link": "https://blog.google/products-and-platforms/devices/fitbit/fitbit-edge-december-2026-update/",
+   "source": "google-keyword",
+   "topic": "how-to-tips",
+   "category": "launch",
+   "date": "2026-12-07T18:00:00.000Z",
+   "updated": null,
+   "summary": "Google updates Fitbit Edge with smarter workout controls, auto-bedtime mode, and custom themes. Get the details on what's new.",
+   "first": "2026-12-07T18:21:47.146Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "2bd8db41"
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update": {
+   "title": "Pomelli can now turn your photos and video clips into short promo videos.",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/",
+   "source": "google-keyword",
+   "topic": "how-to-tips",
+   "category": "launch",
+   "date": "2026-12-07T18:00:00.000Z",
+   "updated": null,
+   "summary": "Pomelli from Google Labs now turns photos and phone clips into promo videos, highlight reels, and motion images. Get the details and try it.",
+   "first": "2026-12-07T18:21:47.146Z",
+   "score": 2,
+   "reasons": [
+    "+2 user steps \"try it\""
+   ],
+   "status": "below",
+   "hash": "c9ff1d37"
+  },
+  "https://salesforce.com/blog/ai-first-back-office": {
+   "title": "How Salesforce Is Building an AI-First Back Office: Start Small, Measure, Scale",
+   "link": "https://www.salesforce.com/blog/ai-first-back-office/",
+   "source": "salesforce-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-07T18:15:04.000Z",
+   "updated": null,
+   "summary": "As Regrello's Customer Zero, Salesforce is showing that becoming AI-first doesn't take a massive transformation project. Business leaders redesign their own processes while IT keeps governance in place, and each process adds value.",
+   "first": "2026-12-07T18:21:47.146Z",
+   "score": -1,
+   "reasons": [
+    "-1 source salesforce-blog"
+   ],
+   "status": "below",
+   "hash": "fcaf8e32"
+  },
+  "https://salesforce.com/blog/your-workflows-are-live-now-prove-theyre-working": {
+   "title": "Your Workflows Are Live. Now Prove They’re Working.",
+   "link": "https://www.salesforce.com/blog/your-workflows-are-live-now-prove-theyre-working/",
+   "source": "salesforce-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-07T17:48:59.000Z",
+   "updated": null,
+   "summary": "The new Apromore and Regrello integration connects process mining with workflow automation, so you can see what to automate, automate it, and prove it worked, all within Salesforce. Key takeaways The new workflow…",
+   "first": "2026-12-07T18:21:47.146Z",
+   "score": 1,
+   "reasons": [
+    "-1 source salesforce-blog",
+    "+2 user steps \"you can\""
+   ],
+   "status": "below",
+   "hash": "75cbcd62"
+  },
+  "https://ninjaone.com/blog/how-to-choose-noc-remote-management-software": {
+   "title": "How to Choose NOC Remote Management Software for Enterprise Teams",
+   "link": "https://www.ninjaone.com/blog/how-to-choose-noc-remote-management-software/",
+   "source": "ninjaone-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-07T09:31:41.000Z",
+   "updated": null,
+   "summary": "Network Operations Centers (NOCs) centralize infrastructure management. Think of it as a central hub, with your NOC remote management software in the forefront, helping technicians detect issues, access affected endpoints, and troubleshoot compromised devices from a single pane of glass. A NOC needs",
+   "first": "2026-12-07T18:21:47.146Z",
+   "score": 1,
+   "reasons": [
+    "-1 source ninjaone-blog",
+    "+2 user steps \"How to\""
+   ],
+   "status": "below",
+   "hash": "ef568274"
+  },
+  "https://ninjaone.com/blog/how-to-choose-a-secure-remote-desktop-agent-for-banks": {
+   "title": "How to choose a secure remote desktop agent for banks",
+   "link": "https://www.ninjaone.com/blog/how-to-choose-a-secure-remote-desktop-agent-for-banks/",
+   "source": "ninjaone-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-07T09:29:01.000Z",
+   "updated": null,
+   "summary": "Banks are among the most frequent targets of cyberattacks, which makes remote access a difficult balancing act. IT teams need a way to troubleshoot systems and respond to issues quickly. At the same time, they can’t afford to give users or technicians more access than necessary. A secure remote desk",
+   "first": "2026-12-07T18:21:47.146Z",
+   "score": 2,
+   "reasons": [
+    "-1 source ninjaone-blog",
+    "+1 niche (agent)",
+    "+2 user steps \"How to\""
+   ],
+   "status": "below",
+   "hash": "4751fa88"
+  },
+  "https://ninjaone.com/blog/how-to-calculate-roi-before-switching-rmm-providers": {
+   "title": "How to Calculate ROI Before Switching RMM Providers",
+   "link": "https://www.ninjaone.com/blog/how-to-calculate-roi-before-switching-rmm-providers/",
+   "source": "ninjaone-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-07T09:24:33.000Z",
+   "updated": null,
+   "summary": "Replacing a core platform like your RMM (Remote Monitoring and Management) tool is a big decision that requires rigorous scrutiny. This is because the financial and operational effects of the change will touch almost every corner of how your team delivers managed services. However, many IT leaders a",
+   "first": "2026-12-07T18:21:47.146Z",
+   "score": 1,
+   "reasons": [
+    "-1 source ninjaone-blog",
+    "+2 user steps \"How to\""
+   ],
+   "status": "below",
+   "hash": "6dc3d05e"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/elasticache-durability-european-sovereign-cloud": {
+   "title": "Durability for Amazon ElastiCache for Valkey is now available in the AWS European Sovereign Cloud",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/elasticache-durability-european-sovereign-cloud/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-07T14:35:00.000Z",
+   "updated": null,
+   "summary": "Durability for Amazon ElastiCache for Valkey is now available in the AWS European Sovereign Cloud (Germany) Region. With durability, you can use ElastiCache for workloads that need microsecond read latency and can't tolerate data loss, while meeting the data residency, operational autonomy, and resi",
+   "first": "2026-12-07T18:21:47.146Z",
+   "score": 4,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now available\"",
+    "+2 user steps \"you can\"",
+    "+1 plans/price/availability \"Region\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "8d618602"
+  },
+  "https://azure.microsoft.com/updates?id=582502": {
+   "title": "[In preview] Public Preview: Submit Databricks support cases directly from Azure Databricks workspaces",
+   "link": "https://azure.microsoft.com/updates?id=582502",
+   "source": "azure-updates",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-07T17:34:29.000Z",
+   "updated": "2026-12-07T17:34:29.000Z",
+   "summary": "Customers who meet the prerequisites can now open a support case with Databricks directly from their Azure Databricks workspace, using the Get support form. The feature is in Public Preview and is currently available in global Azure public regions only. T",
+   "first": "2026-12-07T18:21:47.146Z",
+   "score": 1,
+   "reasons": [
+    "-2 source azure-updates",
+    "+2 launch \"available in\"",
+    "+1 plans/price/availability \"regions\""
+   ],
+   "status": "below",
+   "hash": "dbb251f2"
+  },
+  "https://azure.microsoft.com/updates?id=578291": {
+   "title": "[Launched] Generally Available: Terraform support for Azure HorizonDB",
+   "link": "https://azure.microsoft.com/updates?id=578291",
+   "source": "azure-updates",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-07T16:52:26.000Z",
+   "updated": "2026-12-07T16:52:26.000Z",
+   "summary": "Azure HorizonDB adds native support in the Azure Provider for Terraform, enabling you to provision and manage HorizonDB resources using declarative infrastructure-as-code workflows. With this support, you can: Define supported Azure HorizonDB resources",
+   "first": "2026-12-07T18:21:47.146Z",
+   "score": 3,
+   "reasons": [
+    "-2 source azure-updates",
+    "+2 launch \"Launched\"",
+    "+2 user steps \"you can\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "9e15420f"
   }
  },
  "devices": {
@@ -8284,6 +8258,33 @@
    "parkOnly": false,
    "last": "2026-12-07T06:16:00.000Z",
    "date": "2026-12-07T06:16:00.000Z",
+   "score": 11,
+   "post": "exchange-server-cve-2026-145693-owa-xss-mitigation"
+  },
+  "security:exchange server|88b499c": {
+   "first": "2026-12-07T08:30:41.000Z",
+   "decision": "covered",
+   "key": "security:exchange server",
+   "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+   "titles": [
+    "Microsoft warns of Exchange Server zero-day exploited in attacks"
+   ],
+   "links": [
+    "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbmdxZFM0Vm9qV3N3ekhhOUpJTXFiaDN1bS1lVFFKazNLZ0kwWmdqSGJkRGVjYVA1TTlZZ0trWVFDVjRhSXZHRGVfeU5ia09XVmpMOEJIWFZiM0J1eEpyVkxGSXh2eTdjazdwYkdIR2pXTE5SV21SRlg3WXpQQ1JpVEE0RFZDeWhuNjdRZWI3WjdYWXpJdXE4cGNSSkNPU1F5SmlLY0ZfTnNGMVhkaVlUN0t30gG3AUFVX3lxTFBpQUJfTUNCUW9rNjNQdDJCSkJCU1pzUmczUFJXaHNYXzZibXZ6V2JRbDFYRmFFeXEzVFlfT0tHU1hHNjIwZnk4bExkRWJEM0dVUm41YzR0N05aYUotd0U3Q2UyczZCZUFtOU03Q3hpRVAyVldYVWFRTE10dzlRZDBGTnNjT0E4cEtwRUdhNFFuSV92alpWRlRJdVNkeThBX1VncnhfVzJsM2dfaE5HSXFnck8tOXdGdw?oc=5"
+   ],
+   "link": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+   "outlets": [
+    "BleepingComputer",
+    "The Hacker News",
+    "SecurityWeek"
+   ],
+   "techmeme": false,
+   "category": "incident",
+   "topic": "security-identity",
+   "parkOnly": false,
+   "last": "2026-12-07T08:30:41.000Z",
+   "date": "2026-12-07T08:30:41.000Z",
    "score": 11,
    "post": "exchange-server-cve-2026-145693-owa-xss-mitigation"
   }

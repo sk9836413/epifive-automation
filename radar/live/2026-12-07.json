@@ -2,7 +2,7 @@
  "date": "2026-12-07",
  "title": "Tech news today, 7 December 2026",
  "published": "2026-12-06T18:43:58.473Z",
- "updated": "2026-12-07T15:21:17.976Z",
+ "updated": "2026-12-07T18:21:47.146Z",
  "items": [
   {
    "id": "868fdc26",
@@ -677,7 +677,149 @@
    "ai": null,
    "score": 6,
    "story": null
+  },
+  {
+   "id": "8a038e28",
+   "key": "https://blog.google/products-and-platforms/devices/fitbit/fitbit-edge-december-2026-update",
+   "time": "2026-12-07T18:00:00.000Z",
+   "seen": "2026-12-07T18:21:47.146Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Fitbit Edge adds smarter workout controls, automatic bedtime mode, and more",
+   "summary": "Google updates Fitbit Edge with smarter workout controls, auto-bedtime mode, and custom themes. Get the details on what's new.",
+   "lines": [
+    "Google updates Fitbit Edge with smarter workout controls, automatic bedtime mode, and custom themes.",
+    "Owners of Fitbit Edge devices get new workout controls and a bedtime mode that turns on automatically."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Google: The Keyword",
+    "url": "https://blog.google/products-and-platforms/devices/fitbit/fitbit-edge-december-2026-update/"
+   },
+   "sourceId": "google-keyword",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "ca6f3ab6",
+   "key": "https://salesforce.com/blog/ai-first-back-office",
+   "time": "2026-12-07T18:15:04.000Z",
+   "seen": "2026-12-07T18:21:47.146Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "How Salesforce Is Building an AI-First Back Office: Start Small, Measure, Scale",
+   "summary": "As Regrello's Customer Zero, Salesforce is showing that becoming AI-first doesn't take a massive transformation project. Business leaders redesign their own processes while IT keeps governance in place, and each process adds value.",
+   "lines": [
+    "Salesforce describes how it is building an AI-first back office, with Regrello as its Customer Zero.",
+    "Business leaders redesign their own processes while IT keeps governance in place, and each process adds value.",
+    "The approach starts small and measures results before scaling, rather than requiring a massive transformation project."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Salesforce Blog",
+    "url": "https://www.salesforce.com/blog/ai-first-back-office/"
+   },
+   "sourceId": "salesforce-blog",
+   "sourceMax": 3,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "b52c2606",
+   "key": "https://aws.amazon.com/about-aws/whats-new/2026/12/elasticache-durability-european-sovereign-cloud",
+   "time": "2026-12-07T14:35:00.000Z",
+   "seen": "2026-12-07T18:21:47.146Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Durability for Amazon ElastiCache for Valkey is now available in the AWS European Sovereign Cloud",
+   "summary": "Durability for Amazon ElastiCache for Valkey is now available in the AWS European Sovereign Cloud (Germany) Region. With durability, you can use ElastiCache for workloads that need microsecond read latency and can't tolerate data loss, while meeting the data residency, operational autonomy, and resiliency needs of the AWS European Sovereign Cloud. ElastiCache durability stores your data in a Multi-AZ transactional log, which supports fast failover, recovery, and node restarts. You can choose from two write options. Synchronous writes persist data across at least two Availability Zones before responding to the client, providing zero data loss with single-digit millisecond write latency. Async",
+   "lines": [
+    "Durability for Amazon ElastiCache for Valkey is now available in the AWS European Sovereign Cloud (Germany) Region.",
+    "Durability stores data in a Multi-AZ transactional log that supports fast failover, recovery, and node restarts.",
+    "Synchronous writes persist data across at least two Availability Zones before responding to the client, providing zero data loss.",
+    "Workloads that need microsecond read latency and cannot tolerate data loss can use ElastiCache while meeting data residency needs."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "AWS What's New",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/elasticache-durability-european-sovereign-cloud/"
+   },
+   "sourceId": "aws-whats-new",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "9cfbe4e0",
+   "key": "https://azure.microsoft.com/updates?id=582502",
+   "time": "2026-12-07T17:34:29.000Z",
+   "seen": "2026-12-07T18:21:47.146Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "[In preview] Public Preview: Submit Databricks support cases directly from Azure Databricks workspaces",
+   "summary": "Customers who meet the prerequisites can now open a support case with Databricks directly from their Azure Databricks workspace, using the Get support form. The feature is in Public Preview and is currently available in global Azure public regions only. T",
+   "lines": [
+    "Customers who meet the prerequisites can now open a Databricks support case directly from their Azure Databricks workspace using the Get support form.",
+    "The feature is in Public Preview and is currently available in global Azure public regions only."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Azure Updates",
+    "url": "https://azure.microsoft.com/updates?id=582502"
+   },
+   "sourceId": "azure-updates",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "15be03ce",
+   "key": "https://azure.microsoft.com/updates?id=578291",
+   "time": "2026-12-07T16:52:26.000Z",
+   "seen": "2026-12-07T18:21:47.146Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "[Launched] Generally Available: Terraform support for Azure HorizonDB",
+   "summary": "Azure HorizonDB adds native support in the Azure Provider for Terraform, enabling you to provision and manage HorizonDB resources using declarative infrastructure-as-code workflows. With this support, you can: Define supported Azure HorizonDB resources",
+   "lines": [
+    "Azure HorizonDB now has native support in the Azure Provider for Terraform, and this support is generally available.",
+    "Teams can provision and manage HorizonDB resources using declarative infrastructure-as-code workflows."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Azure Updates",
+    "url": "https://azure.microsoft.com/updates?id=578291"
+   },
+   "sourceId": "azure-updates",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "23 technology updates from official sources, updated hourly: Microsoft warns of Exchange Server zero-day exploited in attacks; Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned; CISA warns of actively exploited Microsoft Azure vulnerability."
+ "description": "28 technology updates from official sources, updated hourly: Microsoft warns of Exchange Server zero-day exploited in attacks; Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned; CISA warns of actively exploited Microsoft Azure vulnerability."
 }
