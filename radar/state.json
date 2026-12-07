@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-07T16:21:25.716Z",
+ "lastScan": "2026-12-07T17:21:39.522Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -4488,190 +4488,6 @@
    "status": "below",
    "hash": "5ed27959"
   },
-  "https://salesforce.com/blog/win-the-ai-first-shopper": {
-   "title": "Five Ways to Win the AI-First Shopper",
-   "link": "https://www.salesforce.com/blog/win-the-ai-first-shopper/",
-   "source": "salesforce-blog",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-04T16:43:55.000Z",
-   "updated": null,
-   "summary": "What agentic holiday shopping tells us about the future of retail",
-   "first": "2026-12-04T16:44:00.760Z",
-   "score": -1,
-   "reasons": [
-    "-1 source salesforce-blog"
-   ],
-   "status": "below",
-   "hash": "d28a0bcd"
-  },
-  "https://salesforce.com/blog/sales/evolution-sales-performance-ai": {
-   "title": "More Tools Won’t Fix Sales Performance. One Connected System Will.",
-   "link": "https://www.salesforce.com/blog/sales/evolution-sales-performance-ai/",
-   "source": "salesforce-blog",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-04T16:36:53.000Z",
-   "updated": null,
-   "summary": "As AI reshapes how sales teams work, the advantage will go to organizations that connect the people, intelligence, and incentives behind performance.",
-   "first": "2026-12-04T16:44:00.760Z",
-   "score": -1,
-   "reasons": [
-    "-1 source salesforce-blog"
-   ],
-   "status": "below",
-   "hash": "f1acac29"
-  },
-  "https://intuit.com/blog/global-stories/intuit-food-truck-program-student-entrepreneurs-financial-literacy": {
-   "title": "Food Truck to Founder: How Intuit is Empowering the Next Generation of Entrepreneurs",
-   "link": "https://www.intuit.com/blog/global-stories/intuit-food-truck-program-student-entrepreneurs-financial-literacy/",
-   "source": "intuit-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-04T16:00:00.000Z",
-   "updated": null,
-   "summary": "The businesses shaping our communities start with someone willing to learn, build, and take a chance, and for some high school students, that journey starts with a food truck. The Intuit Food Truck Program is Intuit for Education’s free work-based learning program that gives high school districts fu",
-   "first": "2026-12-04T16:44:00.760Z",
-   "score": -1,
-   "reasons": [
-    "-2 source intuit-blog",
-    "+1 plans/price/availability \"free\""
-   ],
-   "status": "below",
-   "hash": "a4618b01"
-  },
-  "https://crowdstrike.com/en-us/blog/falcon-exposure-management-compensating-control-awareness": {
-   "title": "Falcon Exposure Management Introduces Compensating Control Awareness",
-   "link": "https://www.crowdstrike.com/en-us/blog/falcon-exposure-management-compensating-control-awareness/",
-   "source": "crowdstrike-blog",
-   "topic": "security-identity",
-   "category": "launch",
-   "date": "2026-12-04T06:00:00.000Z",
-   "updated": null,
-   "summary": "",
-   "first": "2026-12-04T17:09:41.178Z",
-   "score": 2,
-   "reasons": [
-    "-1 source crowdstrike-blog",
-    "+2 launch \"Introduces\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "d10366ca"
-  },
-  "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent": {
-   "title": "Add a knowledge and context layer to Gemini with the Neo4j Agent",
-   "link": "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/",
-   "source": "gcloud-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-04T17:00:00.000Z",
-   "updated": null,
-   "summary": "With Gemini , you can bring third-party agents from leading enterprise applications into one place and use them together to answer complex questions. But those agents don't know how the entities in one system relate to the entities in another. In this post, we show how adding the Neo4j Agent gives G",
-   "first": "2026-12-04T17:09:41.178Z",
-   "score": 4,
-   "reasons": [
-    "-1 source gcloud-blog",
-    "+3 niche (gemini, agent)",
-    "+2 user steps \"you can\""
-   ],
-   "status": "below",
-   "hash": "e3f472d0"
-  },
-  "https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks": {
-   "title": "A guide to improve your brand safety",
-   "link": "https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/",
-   "source": "gcloud-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-04T17:00:00.000Z",
-   "updated": null,
-   "summary": "As part of Google Cloud's forward deployed engineering (FDE) team, we build and launch consumer-facing AI agents with our enterprise customers. Across these deployments, we consistently see customers face hurdles across industries. That’s why we’ve compiled this guide to help you identify ways to ge",
-   "first": "2026-12-04T17:09:41.178Z",
-   "score": 3,
-   "reasons": [
-    "-1 source gcloud-blog",
-    "+1 niche (agents)",
-    "+2 launch \"launch\"",
-    "+1 plans/price/availability \"plan\""
-   ],
-   "status": "below",
-   "hash": "452f1f6"
-  },
-  "https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre": {
-   "title": "How GKE customers use Managed Lustre to keep accelerators busy during AI training and inference",
-   "link": "https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre/",
-   "source": "gcloud-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-04T17:00:00.000Z",
-   "updated": null,
-   "summary": "As enterprise AI usage evolves from isolated model experiments to massive multi-node training runs and long-context agentic inference, the primary bottleneck shifts from raw compute to intensive data movement. GPUs and TPUs process data at extraordinary speeds but frequently sit idle when loading da",
-   "first": "2026-12-04T17:09:41.178Z",
-   "score": -5,
-   "reasons": [
-    "-1 source gcloud-blog",
-    "-4 customer story"
-   ],
-   "status": "below",
-   "hash": "81ce491f"
-  },
-  "https://cloud.google.com/blog/topics/financial-services/modernizing-cross-border-payment-settlement-with-google-cloud-universal-ledger": {
-   "title": "Modernizing cross-border payment settlement with Google Cloud Universal Ledger",
-   "link": "https://cloud.google.com/blog/topics/financial-services/modernizing-cross-border-payment-settlement-with-google-cloud-universal-ledger/",
-   "source": "gcloud-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-04T17:00:00.000Z",
-   "updated": null,
-   "summary": "As one of the Middle East’s leaders in crafting cryptocurrency policy and the first country in the region to mandate open banking, it’s natural that the Kingdom of Bahrain now has a vision of becoming an architect of next-generation payments infrastructure. That ambition is driven by strong governme",
-   "first": "2026-12-04T17:09:41.178Z",
-   "score": 0,
-   "reasons": [
-    "-1 source gcloud-blog",
-    "+1 plans/price/availability \"region\""
-   ],
-   "status": "below",
-   "hash": "45e8d0a0"
-  },
-  "https://changelog.shopify.com/posts/translate-adapt-auto-sync-translations-for-up-to-8-languages-1": {
-   "title": "GA Release - Translate & Adapt: Auto-sync translations for up to 8 languages",
-   "link": "https://changelog.shopify.com/posts/translate-adapt-auto-sync-translations-for-up-to-8-languages-1",
-   "source": "shopify-changelog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-04T17:00:00.000Z",
-   "updated": null,
-   "summary": "We've added automatic translation updates to Translate & Adapt, now available to all merchants globally. Until now, editing a product description or any other store content meant going back into the app to re-translate it yourself. As a result, translated storefronts fell behind and buyers landed on",
-   "first": "2026-12-04T17:09:41.178Z",
-   "score": 3,
-   "reasons": [
-    "-2 source shopify-changelog",
-    "+2 launch \"now available\"",
-    "+2 user steps \"you can\"",
-    "+1 plans/price/availability \"available to\""
-   ],
-   "status": "below",
-   "hash": "e62b67f6"
-  },
-  "https://elevenlabs.io/blog/agentic-contact-center-report": {
-   "title": "The agentic contact center: a new report from ElevenLabs",
-   "link": "https://elevenlabs.io/blog/agentic-contact-center-report",
-   "source": "elevenlabs-blog",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-04T12:00:00.000Z",
-   "updated": null,
-   "summary": "ElevenLabs’ new report, The Agentic Contact Center, shows what changes when AI agents work alongside contact center staff.",
-   "first": "2026-12-04T17:09:41.178Z",
-   "score": -1,
-   "reasons": [
-    "-2 source elevenlabs-blog",
-    "+1 niche (agents)"
-   ],
-   "status": "below",
-   "hash": "e9ab2032"
-  },
   "https://workspaceupdates.googleblog.com/2026/12/use-file-upload-questions-in-google-forms-stored-in-shared-drives.html": {
    "title": "Use file upload questions in Google Forms stored in shared drives",
    "link": "http://workspaceupdates.googleblog.com/2026/12/use-file-upload-questions-in-google-forms-stored-in-shared-drives.html",
@@ -7946,6 +7762,243 @@
    ],
    "status": "below",
    "hash": "58f3e1b7"
+  },
+  "https://workspaceupdates.googleblog.com/2026/12/view-student-information-system-assignment-grades-in-Google-Classroom-analytics.html": {
+   "title": "View Student Information System assignment grades in Google Classroom analytics",
+   "link": "http://workspaceupdates.googleblog.com/2026/12/view-student-information-system-assignment-grades-in-Google-Classroom-analytics.html",
+   "source": "workspace-updates",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-07T16:19:57.680Z",
+   "updated": "2026-12-07T16:19:57.681Z",
+   "summary": "Building on existing OneRoster Student Information System (SIS) integrations in Google Classroom —which let educators import class rosters, co-teachers, grading categories, and grading periods, as well as export grades—Classroom can now automatically import assignment and grade data from supported S",
+   "first": "2026-12-07T17:21:39.522Z",
+   "score": 1,
+   "reasons": [
+    "+1 source workspace-updates"
+   ],
+   "status": "below",
+   "hash": "f3adb8d4"
+  },
+  "https://about.fb.com/news/2026/12/how-to-make-your-posts-go-further-on-threads": {
+   "title": "Learn How to Make Your Posts Go Further on Threads",
+   "link": "https://about.fb.com/news/2026/12/how-to-make-your-posts-go-further-on-threads/",
+   "source": "meta-newsroom",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-07T16:30:02.000Z",
+   "updated": null,
+   "summary": "We're sharing an overview of how posts get recommended on Threads, with practical guidance to help your posts find an audience. The post Learn How to Make Your Posts Go Further on Threads appeared first on Meta Newsroom .",
+   "first": "2026-12-07T17:21:39.522Z",
+   "score": 2,
+   "reasons": [
+    "+2 user steps \"How to\""
+   ],
+   "status": "below",
+   "hash": "a120be26"
+  },
+  "https://crowdstrike.com/en-us/blog/crowdstrike-integrates-sgnl-into-falcon": {
+   "title": "CrowdStrike Integrates SGNL into Falcon to Advance Continuous Identity",
+   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-integrates-sgnl-into-falcon/",
+   "source": "crowdstrike-blog",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-07T06:00:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-07T17:21:39.522Z",
+   "score": -1,
+   "reasons": [
+    "-1 source crowdstrike-blog"
+   ],
+   "status": "below",
+   "hash": "fa209d8b"
+  },
+  "https://veeam.com/blog/invisible-work-it-security-teams.html": {
+   "title": "Here’s to the people who made nothing happen",
+   "link": "https://www.veeam.com/blog/invisible-work-it-security-teams.html",
+   "source": "veeam-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-07T15:15:36.000Z",
+   "updated": null,
+   "summary": "We celebrate those who keep their companies’ data safe and their operations running smoothly. Even when nobody else notices. The post Here’s to the people who made nothing happen appeared first on Veeam Software Official Blog .",
+   "first": "2026-12-07T17:21:39.522Z",
+   "score": -1,
+   "reasons": [
+    "-1 source veeam-blog"
+   ],
+   "status": "below",
+   "hash": "c8c1d6fb"
+  },
+  "https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents": {
+   "title": "Automating CI/CD and AgentOps for BigQuery data agents",
+   "link": "https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents/",
+   "source": "gcloud-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-07T17:00:00.000Z",
+   "updated": null,
+   "summary": "With Conversational Analytics in BigQuery generally available (GA), domain experts and analysts can build and publish no-code data agents in minutes. Putting those agents into production across an enterprise, however, requires more than manual console updates. In this post, we share a practical Agen",
+   "first": "2026-12-07T17:21:39.522Z",
+   "score": 4,
+   "reasons": [
+    "-1 source gcloud-blog",
+    "+1 niche (agents)",
+    "+2 launch \"generally available\"",
+    "+2 user steps \"you can\""
+   ],
+   "status": "below",
+   "hash": "60188290"
+  },
+  "https://docker.com/blog/docker-sandboxes-claude-code-in-zed": {
+   "title": "How to use Docker Sandboxes with Zed and Claude Code",
+   "link": "https://www.docker.com/blog/docker-sandboxes-claude-code-in-zed/",
+   "source": "docker-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-07T17:09:52.000Z",
+   "updated": null,
+   "summary": "Run Claude Code in Zed inside Docker Sandboxes. Connect the sandbox over ACP so the agent builds and runs containers in a microVM, away from your host Docker.",
+   "first": "2026-12-07T17:21:39.522Z",
+   "score": 0,
+   "reasons": [
+    "-1 source docker-blog",
+    "+3 niche (claude, agent)",
+    "+2 user steps \"How to\"",
+    "-4 customer story"
+   ],
+   "status": "below",
+   "hash": "23c91552"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache": {
+   "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
+   "link": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
+   "source": "aws-ml-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-07T17:08:31.000Z",
+   "updated": null,
+   "summary": "Conversational document agents re-download, re-extract, and re-invoke vision models on every follow-up question, even when the document has not changed. This post builds a multi-tiered cache on Amazon Bedrock AgentCore and Amazon ElastiCache that processes each document once and serves every follow-",
+   "first": "2026-12-07T17:21:39.522Z",
+   "score": 0,
+   "reasons": [
+    "-3 source aws-ml-blog",
+    "+1 niche (agents)",
+    "+2 user steps \"download\""
+   ],
+   "status": "below",
+   "hash": "3a37ca36"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway": {
+   "title": "Unify multi-service authentication for AI agents with AgentCore Gateway",
+   "link": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
+   "source": "aws-ml-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-07T16:54:18.000Z",
+   "updated": null,
+   "summary": "If you build AI agents that reach multiple backend services, you juggle a different credential for each one. Amazon Bedrock AgentCore Gateway unifies them behind a single MCP endpoint using three outbound authentication strategies (3LO, 2LO, and IAM), so your agent code handles no credentials.",
+   "first": "2026-12-07T17:21:39.522Z",
+   "score": -2,
+   "reasons": [
+    "-3 source aws-ml-blog",
+    "+1 niche (agents)"
+   ],
+   "status": "below",
+   "hash": "917f1bbf"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage": {
+   "title": "How Commonwealth Bank of Australia built agentic data lineage",
+   "link": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/",
+   "source": "aws-ml-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-07T16:45:13.000Z",
+   "updated": null,
+   "summary": "Commonwealth Bank of Australia and the AWS Generative AI Innovation Center built CommDataIQ, an agentic data lineage application on Amazon Bedrock AgentCore and Amazon Neptune Analytics. It answers natural-language questions about the bank's data estate and simulates downstream impact in seconds, cu",
+   "first": "2026-12-07T17:21:39.522Z",
+   "score": -3,
+   "reasons": [
+    "-3 source aws-ml-blog"
+   ],
+   "status": "below",
+   "hash": "2bfbb193"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai": {
+   "title": "Phoenix AWS Quick User Group gets hands-on with agentic AI",
+   "link": "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/",
+   "source": "aws-ml-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-07T16:25:10.000Z",
+   "updated": null,
+   "summary": "The Phoenix Area AWS Quick User Group met at the Amazon PHX12 office in Tempe, Arizona for a live, hands-on workshop. Attendees built agents, schedules, and workflows in AWS Quick, worked through the latest releases, and shared their own use cases. This post recaps the day and shows how to find or s",
+   "first": "2026-12-07T17:21:39.522Z",
+   "score": 0,
+   "reasons": [
+    "-3 source aws-ml-blog",
+    "+1 niche (agents)",
+    "+2 user steps \"how to\""
+   ],
+   "status": "below",
+   "hash": "fed35cb2"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation": {
+   "title": "Bring dashboards, datasets, and agents into one AWS Quick conversation",
+   "link": "https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/",
+   "source": "aws-ml-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-07T16:24:34.000Z",
+   "updated": null,
+   "summary": "Most organizations keep their numbers in vetted dashboards and governed datasets, yet users still have to know which one holds the answer. This post shows an architecture that brings dashboards, datasets, and agents into one AWS Quick conversation, using MCP and Amazon Bedrock AgentCore so the right",
+   "first": "2026-12-07T17:21:39.522Z",
+   "score": -2,
+   "reasons": [
+    "-3 source aws-ml-blog",
+    "+1 niche (agents)"
+   ],
+   "status": "below",
+   "hash": "11b42559"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick": {
+   "title": "Migrate your Microsoft Copilot agents to AWS Quick",
+   "link": "https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick/",
+   "source": "aws-ml-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-07T16:24:27.000Z",
+   "updated": null,
+   "summary": "If you have built agents in Microsoft Copilot, that investment doesn't have to be stranded when you move to AWS Quick. This post shows how to use the Agent To Quick Skill workflow to adapt a Copilot agent for AWS Quick: choosing a skill or an agent, capturing the source configuration, remapping know",
+   "first": "2026-12-07T17:21:39.522Z",
+   "score": 2,
+   "reasons": [
+    "-3 source aws-ml-blog",
+    "+3 niche (copilot, agents)",
+    "+2 user steps \"Migrate\""
+   ],
+   "status": "below",
+   "hash": "87e01c19"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore": {
+   "title": "Enforce content safety with guardrails with Policy in Amazon Bedrock AgentCore",
+   "link": "https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/",
+   "source": "aws-ml-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-07T16:22:10.000Z",
+   "updated": null,
+   "summary": "Learn how to enforce content safety on an agent and a tool behind an Amazon Bedrock AgentCore Gateway. With Policy in AgentCore and native Amazon Bedrock Guardrails, you evaluate requests and tool outputs at the gateway boundary and block harmful content before it reaches your agent, without adding ",
+   "first": "2026-12-07T17:21:39.522Z",
+   "score": 0,
+   "reasons": [
+    "-3 source aws-ml-blog",
+    "+1 niche (agent)",
+    "+2 user steps \"how to\""
+   ],
+   "status": "below",
+   "hash": "f7ec1615"
   }
  },
  "devices": {
@@ -7996,48 +8049,6 @@
   ]
  },
  "trends": {
-  "milestone:nvidia|a6caa193": {
-   "first": "2026-12-01T00:36:08.000Z",
-   "decision": "parked",
-   "key": "milestone:nvidia",
-   "title": "MiniMax launches M4, a 2.74T-parameter model it says runs more efficiently on Huawei Ascend 950DT chips than many smaller open-weight models do on Nvidia GB300s",
-   "titles": [
-    "Nvidia unveils Nemotron 4, its new open-weight frontier models, and a decision model; Nemotron 4 Super launches in early 2027, followed by Ultra and Lightning",
-    "Nvidia unveils Kyber Galaxy, a space-designed AI system that packs 72 Rubin GPUs and 36 Vera CPUs into a compact box, set to launch via SpaceX in 2027",
-    "NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX",
-    "Nvidia develops compact AI system for a planned SpaceX launch in 2027",
-    "Nvidia, in collaboration with SpaceX, has adapted its chips for space; the launch is scheduled for 2027",
-    "Nvidia, SpaceX Launch Computing Hardware for Data Centers in Space",
-    "NVIDIA Unveils Rubin AI System for Orbit With SpaceX",
-    "Nvidia unveils Kyber Galaxy, a 72-GPU AI system for SpaceX orbital data centers",
-    "Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral",
-    "Nvidia debuts space-based AI server for orbital data centers designed with SpaceX"
-   ],
-   "links": [
-    "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html",
-    "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html",
-    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNnA4LXhyOGM0UEtramh4MDBwQXlVQjExT21lcHd0UmpVNjlDandMbjVwdG1QWEFNT0luVG9HNFdiXzNZSzRIWThtTzk0Y0lseUUxLVJYR0xwMVRtd0t1NVoyNUMtb3lNSHBqWEFHRGZfS1lhUUVabjNrYVNjSkRiaUw2WWlQTjJ1UFJpdm1zNFNTeElPd0FXY3hyZUtGUjdWdUtsSHhmOFlrWC05RzMyVXRNRVh4TlVJdFE?oc=5",
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWHRBNDlGRkxHZlZzdDRNMVRDNWI0dHk5N2Q0Qm5mcUNpcGdfQ2lmUFpzd1VtUXdOZDdmVEFNS2E3VGxpX0VsNU8yTkUzWGx5cHlYNVdrX0dESzM2bkpQZHhvdlQycUJhUWJIc2tIWWJ5NF9xdlctaVFqRG9idHpqMHo5VjZvTjhPTTJ4NE5qeGhWNi0ydHJYMDczY3lIYkFTVWNmQmdn?oc=5",
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxNenRXYUxheG81M0VLVXNuVHNZNDdJZWxnMHZ4VHJPeGIwajJ4N3pWSVprcklvRHNwSXZDQ3V5UEpGX2dVeDRWVGM5QVpsdFVadkVuVks5NmpfTEVqNlVTVy1reFRWMTQzUG9EOW5RS0xteURnb2g3NmtMTWRkb3hyVU03VkRoZjFTeEV1Z2VhU2ZlVklPVWtPalJkbDg1T00z?oc=5",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcVZRUm5IMWtwLXhXOHdOMzJ3TXpsaWljNVlGdWtQQUZWMGFweEpJZ0FsbWRWNzhyY3pPcUkwelBvS21rOGVMMldRQ0J6T2U0ZExLVjk3M040R2Q0Z2FBWWNteXU4cEp3UzdVeDJUM2JjaTZ1WFQ2Ni1RZmFFNDc5ZVA0ZG4taDBGdkZMTHBLQkdNakFZMTg0S2VjRUpHemtpRHc?oc=5",
-    "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZ2Z4U1AwUWFJWDYyZ0NzTlZPZnpsT3BrNlZkYlRmZTZwMVZlNVFSWFlqWDhtYXZjYWxLS1lGOVBQcUdKb25qdktSTUthOTc5S2w0MHp6ZENWZF9Gd0UtUGVmeDRZc1JDd0Y5UlcyS1hHbVJMcm81NWdQTk1rY3dWMTYxNE1sNFh5ZHhwZzdZbWotN0JSMWtQNVpzYlVYUW9yUTRyV0g5S1V6Z1RmTkhzMmRfYXJOVlNwUy1vdFdCLTJMeHktNWFFeDAxOVg?oc=5",
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVFlnZ21WWjE5R2xDUE9HeW1lVnFGeDNhTTNsdVlSSkEtZFA4MnpqUXdCbktDZzJhSGl1OU1Ia2NLUWxTSXoxSlMzSURHZ3ZGTEhMLUdlWUFEMV8wUEV0YUxZZ1k1UVNLd2ZBaEhKSE5BcE9BdnBld29HbGpRaGdvMWRmODl2ajAxS3NXUm84SllHeXlHa2ZxazBQeEo3dXZGcUtlRW1tb2ZyRC14c1dfWFpxVHExaXRwSTc0?oc=5",
-    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSEJhbWNaZEFyR1BZSkVQdTZacGtDQVktcEU5TnQ1NTBEa0ZwZl9iMDJqUGFVOENtUFZSNXdFR0dFM0hTSnVIWjZROHZMSGtpOGNGOFgzSDZhNGVkbUYyUUNaTTdsM1hfZUxoQ0RNYkk2SFE2akFBQ0VUZ0RaQVB1NWQwbHNsYnJ2Njk3ay1QbF9FZ2RVMVIzTE5VOG53U1FySnA3Mzk1Y2dRUUtNX09QTjVPRGZIMmo0NnFOSlhfSVk4eU5kVDJyWW9wUUZuT042NE1xRjI5Mms?oc=5",
-    "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNek5OQ2tlVm1EZy1Xenl0aXlaNXBNQnRaYTNpRXFjcmRFY3RjVFM4ZmVqV2F0ZTd1LUNYTDl5VGVGMkt0TndYb0JLZ1B2aEJWT0NqZnVUbVdwRzE3Nk10Qy1Xc1htZFg3NlRvQjN4ZV9rZEM3bE5XUWY0Vy12Y3VVWXpmQ2NGU3Rpb1ptUlVRdUFfZjhNTWpIWWU4enZtQ3MwYnNjbU94aDdiLXJKSEkxbW83c3JTTUNQc1owdnltcjNYUEhEdUNpTE10elQ1c0E0cHNSYlg3bDRGZlhmYWtEUzV4QQ?oc=5"
-   ],
-   "link": "https://www.bloomberg.com/news/articles/2026-12-03/minimax-unveils-new-ai-model-built-to-run-on-chinese-chips",
-   "outlets": [
-    "Bloomberg"
-   ],
-   "techmeme": true,
-   "category": "launch",
-   "topic": "ai-automation",
-   "parkOnly": false,
-   "last": "2026-12-03T16:40:02.000Z",
-   "date": "2026-12-03T16:40:02.000Z",
-   "score": 11,
-   "ref": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
-  },
   "ipo:anthropic|3550a7b0": {
    "first": "2026-12-01T04:11:06.000Z",
    "decision": "parked",
