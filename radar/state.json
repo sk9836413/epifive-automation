@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-07T11:20:13.663Z",
+ "lastScan": "2026-12-07T12:20:34.286Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -676,50 +676,6 @@
    "attempts": 1,
    "slug": "cisco-expressway-cve-2026-76466-exploited-patch",
    "resultAt": "2026-11-23T12:20:12.125Z"
-  },
-  "https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html": {
-   "title": "Hackers Exploit Critical ASP.NET Anti-CSRF Library Flaw Allowing Unauthenticated RCE",
-   "link": "https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-11-23T09:11:56.000Z",
-   "updated": null,
-   "summary": "Cybersecurity researchers have urged users to discontinue using a legacy ASP.NET anti-CSRF library named Idunno.AntiCsrf (\"Idunno.AntiCsrf.dll\") following the discovery of a critical vulnerability that has been exploited in the wild. The vulnerability, tracked as CVE-2026-131914, carries a CVSS scor",
-   "first": "2026-11-23T12:11:08.778Z",
-   "score": 8,
-   "reasons": [
-    "+1 source thn",
-    "+3 incident \"Hackers\"",
-    "+2 exploited \"exploited\"",
-    "+2 user action \"urged users\""
-   ],
-   "status": "below",
-   "hash": "d189b967"
-  },
-  "https://thehackernews.com/2026/11/hackers-exploited-glinet-cloud-flaw-to.html": {
-   "title": "Hackers Exploited GL.iNet Cloud Flaw to Install Malware on Routers and KVM Devices",
-   "link": "https://thehackernews.com/2026/11/hackers-exploited-glinet-cloud-flaw-to.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-11-23T09:04:08.000Z",
-   "updated": null,
-   "summary": "Hackers exploited a vulnerability in GL.iNet's GoodCloud remote management service to install malware on some customer routers and KVM devices, the maker of travel routers and remote-access KVM hardware said in a security notice updated today. The company identified and fixed the flaw on Friday and ",
-   "first": "2026-11-23T12:11:08.778Z",
-   "score": 11,
-   "reasons": [
-    "+1 source thn",
-    "+3 incident \"Hackers\"",
-    "+3 major platform (gl.inet)",
-    "+2 exploited \"Exploited\"",
-    "+2 user action \"fixed\"",
-    "re-scored (was 8)",
-    "covered by /blog/glinet-goodcloud-compromise-check-update"
-   ],
-   "status": "duplicate",
-   "hash": "e85f621d",
-   "post": "glinet-goodcloud-compromise-check-update"
   },
   "https://thehackernews.com/2026/11/hackers-exploit-critical-screenconnect.html": {
    "title": "Hackers Exploit Critical ScreenConnect Flaw to Hijack MSP Technician PCs Without Warning",
@@ -4464,43 +4420,6 @@
    "slug": "veeam-service-provider-console-exploited-flaws-patch",
    "resultAt": "2026-12-04T18:54:54.264Z"
   },
-  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64124": {
-   "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64124",
-   "source": "rbi-press",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-12-04T17:00:00.000Z",
-   "updated": null,
-   "summary": "1. Reserve Bank of India - Liabilities and Assets* (₹ Crore) Item 2025 2026 Variation Nov. 28 Nov. 20 Nov. 27 Week Year 1 2 3 4 5 4 Loans and Advances 4.1 Central Government 0 0 0 0 0 4.2 State Governments 18966 19965 15934 -4031 -3032 * Data are provisional; difference, if any, is due to rounding o",
-   "first": "2026-12-04T11:43:57.207Z",
-   "score": 1,
-   "reasons": [
-    "-1 source rbi-press",
-    "+1 niche (exchange)",
-    "+1 plans/price/availability \"India\""
-   ],
-   "status": "below",
-   "hash": "9eca35f"
-  },
-  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64123": {
-   "title": "RBI releases the results of Forward Looking Surveys",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64123",
-   "source": "rbi-press",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-12-04T17:00:00.000Z",
-   "updated": null,
-   "summary": "The Reserve Bank of India today released on its website the results of the following Surveys: Urban Consumer Confidence Survey (UCCS) – November 2026 Inflation Expectations Survey of Households (IESH) – November 2026 Rural Consumer Confidence Survey (RCCS) – November 2026 Survey of Professional Fore",
-   "first": "2026-12-04T11:43:57.207Z",
-   "score": 0,
-   "reasons": [
-    "-1 source rbi-press",
-    "+1 plans/price/availability \"India\""
-   ],
-   "status": "below",
-   "hash": "a3ff3911"
-  },
   "https://medianama.com/2026/12/223-meta-eu-regulator-preliminary-finding": {
    "title": "Meta failed to protect users from scam ads: EU regulator preliminary finding",
    "link": "https://www.medianama.com/2026/12/223-meta-eu-regulator-preliminary-finding/",
@@ -7540,6 +7459,129 @@
    ],
    "status": "below",
    "hash": "a5313b31"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64144": {
+   "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2021-22 Series III due on December 08, 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64144",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-07T17:40:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-07T12:20:34.286Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"Price\""
+   ],
+   "status": "below",
+   "hash": "65fef55d"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64143": {
+   "title": "Reserve Bank of India imposes monetary penalty on Himachal Pradesh Grameen Bank, Mandi",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64143",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-07T17:35:00.000Z",
+   "updated": null,
+   "summary": "The Reserve Bank of India (RBI) has, by an order dated December 2, 2026, imposed a monetary penalty of ₹58 lakh (Rupees Fifty Eight Lakh only) on Himachal Pradesh Grameen Bank, Mandi (the bank) for contravention of the provisions of Section 26A and Section 35 read with Section 51 of the Banking Regu",
+   "first": "2026-12-07T12:20:34.286Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"India\""
+   ],
+   "status": "below",
+   "hash": "68498dcb"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64142": {
+   "title": "RBI imposes monetary penalty on The Karnatak Central Co-operative Bank Ltd., Dharwad, Karnataka",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64142",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-07T17:35:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-07T12:20:34.286Z",
+   "score": -1,
+   "reasons": [
+    "-1 source rbi-press"
+   ],
+   "status": "below",
+   "hash": "b46ac383"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64140": {
+   "title": "RBI imposes monetary penalty on Hardoi District Co-operative Bank Ltd., Hardoi, Uttar Pradesh",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64140",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-07T17:35:00.000Z",
+   "updated": null,
+   "summary": "The Reserve Bank of India (RBI) has, by an order dated December 2, 2026, imposed a monetary penalty of ₹5000/- (Rupees Five Thousand Only) on Hardoi District Co-operative Bank Ltd., Hardoi, Uttar Pradesh (the bank) for non-compliance with certain directions issued by RBI on 'Credit Information Repor",
+   "first": "2026-12-07T12:20:34.286Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"India\""
+   ],
+   "status": "below",
+   "hash": "db6857df"
+  },
+  "https://newsroom.ibm.com/2026-12-07-ibm-accelerates-efforts-to-help-businesses-and-governments-transition-to-post-quantum-cryptography": {
+   "title": "IBM Accelerates Efforts to Help Businesses and Governments Transition to Post-Quantum Cryptography",
+   "link": "https://newsroom.ibm.com/2026-12-07-ibm-accelerates-efforts-to-help-businesses-and-governments-transition-to-post-quantum-cryptography",
+   "source": "ibm-newsroom",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-07T12:00:00.000Z",
+   "updated": null,
+   "summary": "New event series planned to provide practical guidance on accelerating migration following NSA directive",
+   "first": "2026-12-07T12:20:34.286Z",
+   "score": 1,
+   "reasons": [
+    "-1 source ibm-newsroom",
+    "+2 user steps \"migration\""
+   ],
+   "status": "below",
+   "hash": "220db8fa"
+  },
+  "https://news.sap.com/2026/12/redwood-keeps-sap-background-processes-running": {
+   "title": "Keeping SAP’s Background Processes Running",
+   "link": "https://news.sap.com/2026/12/redwood-keeps-sap-background-processes-running/",
+   "source": "sap-news",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-07T12:15:00.000Z",
+   "updated": null,
+   "summary": "Available on SAP Store, Redwood Software's RunMyJobs orchestrates the background processes that large, complex SAP environments depend on.",
+   "first": "2026-12-07T12:20:34.286Z",
+   "score": -1,
+   "reasons": [
+    "-1 source sap-news"
+   ],
+   "status": "below",
+   "hash": "f636f82d"
+  },
+  "https://news.sap.com/2026/12/sap-expands-finance-leadership-roles-of-sebastian-behrendt-and-alexandra-steiger": {
+   "title": "SAP Expands Finance Leadership Roles of Sebastian Behrendt and Alexandra Steiger",
+   "link": "https://news.sap.com/2026/12/sap-expands-finance-leadership-roles-of-sebastian-behrendt-and-alexandra-steiger/",
+   "source": "sap-news",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-07T08:00:00.000Z",
+   "updated": null,
+   "summary": "WALLDORF — Changes within Global Finance and Administration will be effective February 2027.",
+   "first": "2026-12-07T12:20:34.286Z",
+   "score": -1,
+   "reasons": [
+    "-1 source sap-news"
+   ],
+   "status": "below",
+   "hash": "2321c935"
   }
  },
  "devices": {
