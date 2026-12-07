@@ -8225,6 +8225,34 @@
    ],
    "status": "below",
    "hash": "bef1fed3"
+  },
+  "https://status.cloud.microsoft/#2026-12-07-we-re-looking-into-a-potential-problem-impacting-microsoft-3": {
+   "title": "We're looking into a potential problem impacting Microsoft 365 Copilot Chat",
+   "link": "https://status.cloud.microsoft/#2026-12-07-we-re-looking-into-a-potential-problem-impacting-microsoft-3",
+   "source": "status-m365-consumer",
+   "topic": "microsoft-365",
+   "category": "outage",
+   "date": "2026-12-07T21:35:02.980Z",
+   "updated": "2026-12-07T21:35:02.980Z",
+   "summary": "User impact: We're checking for potential impact to your users. Current status: We're investigating a potential issue impacting Microsoft 365 Copilot Chat and checking for impact to your organization. We'll provide an update within 30 minutes.",
+   "first": "2026-12-07T21:37:18.575Z",
+   "score": 11,
+   "reasons": [
+    "+6 status-page incident \"service degradation\"",
+    "+3 major platform (microsoft)",
+    "+2 large incident (impact major, 0 service(s))",
+    "backlog teams-not-working-today-fix-windows-mac-us"
+   ],
+   "status": "writing",
+   "hash": "514f9799",
+   "families": [
+    "microsoft"
+   ],
+   "backlog": "teams-not-working-today-fix-windows-mac-us",
+   "kind": "new",
+   "extra": false,
+   "taskAt": "2026-12-07T21:37:18.575Z",
+   "attempts": 1
   }
  },
  "devices": {
@@ -8523,5 +8551,6 @@
   "checked": 0,
   "covered": 0,
   "items": []
- }
+ },
+ "lastLaneScan": "2026-12-07T21:37:18.575Z"
 }
