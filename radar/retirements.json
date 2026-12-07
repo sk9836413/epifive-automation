@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T13:20:31.204Z",
+ "generated": "2026-12-07T19:44:36.027Z",
  "about": "Microsoft 365 / Azure / GitHub retirements for https://www.epifive.com/microsoft-365-retirements. Built by radar/retirements.mjs from official notices; see that file for sources and date rules.",
  "sources": {
   "message-center": 111,
@@ -2501,6 +2501,23 @@
    "guide": null,
    "firstSeen": "2026-11-19T04:58:43.152Z",
    "action": "If you are using only native controls, actions, and connectors, and as long as you are not providing pre-authenticated URLs from SharePoint, then there is no action needed."
+  },
+  {
+   "id": "MC1582700",
+   "source": "message-center",
+   "product": "power-platform",
+   "title": "Power Apps - Information regarding the end of availability for Test Studio",
+   "date": "2027-04-02",
+   "precision": "day",
+   "dateText": "On April 2, 2027, Test Studio will no longer be available.",
+   "dateBasis": "stated",
+   "affected": "Makers and administrators will no longer be able to create, edit, manage, or run tests in Test Studio. We will have a phased deprecation for this feature: February 5, 2027 - Tests cannot be created or edited.",
+   "action": "Please review your Test Studio tests and dependencies, then recreate any required automated tests using Playwright-based testing .",
+   "url": "https://admin.microsoft.com/#/MessageCenter/:/messages/MC1582700",
+   "mirror": "https://mc.merill.net/message/MC1582700",
+   "published": "2026-12-07T14:18:26Z",
+   "guide": null,
+   "firstSeen": "2026-12-07T19:44:36.027Z"
   },
   {
    "id": "AZ502936",
