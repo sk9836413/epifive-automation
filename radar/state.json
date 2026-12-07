@@ -8273,7 +8273,7 @@
     "+2 large incident (impact major, 0 service(s))",
     "backlog teams-not-working-today-fix-windows-mac-us"
    ],
-   "status": "writing",
+   "status": "skipped",
    "hash": "84bcb909",
    "families": [
     "microsoft"
@@ -8282,7 +8282,9 @@
    "kind": "new",
    "extra": false,
    "taskAt": "2026-12-07T21:52:22.504Z",
-   "attempts": 1
+   "attempts": 1,
+   "resultAt": "2026-12-07T21:53:32.128Z",
+   "skipReason": "RADAR-SKIP: niche feature only (consumer Copilot replies about uploaded local files, one service degraded, no incident ID, vendor text truncated at \"Current status: We've\", nothing readers can verify "
   }
  },
  "devices": {
