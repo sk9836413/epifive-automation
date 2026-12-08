@@ -7837,12 +7837,14 @@
     "+2 user action \"mitigate\"",
     "+1 category (Security)"
    ],
-   "status": "writing",
+   "status": "skipped",
    "hash": "d2be00fa",
    "kind": "new",
    "extra": false,
    "taskAt": "2026-12-08T20:26:02.910Z",
-   "attempts": 1
+   "attempts": 1,
+   "resultAt": "2026-12-08T20:29:02.690Z",
+   "skipReason": "RADAR-SKIP: covered by /blog/exchange-server-cve-2026-145693-owa-xss-mitigation"
   },
   "https://about.fb.com/news/2026/12/meta-continues-fight-against-sextortion-educating-teens-and-empowering-parents": {
    "title": "Continuing Our Fight Against Sextortion: Educating Teens and Empowering Parents",
