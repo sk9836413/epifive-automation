@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-08T14:16:49.994Z",
+ "lastScan": "2026-12-08T14:43:59.617Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -8453,6 +8453,96 @@
    ],
    "status": "below",
    "hash": "b2556f9f"
+  },
+  "https://bitwarden.com/blog/credential-management-in-the-enterprise": {
+   "title": "DO NOT PUBLISH without kasey (12/8/26) Beyond passwords: a complete approach to enterprise credential management",
+   "link": "https://bitwarden.com/blog/credential-management-in-the-enterprise/",
+   "source": "bitwarden-blog",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-08T00:00:00.000Z",
+   "updated": null,
+   "summary": "Your workforce applications are diverse and one poorly managed credential could have severe consequences. It’s time for stronger credential management.",
+   "first": "2026-12-08T14:43:59.617Z",
+   "score": -1,
+   "reasons": [
+    "-1 source bitwarden-blog"
+   ],
+   "status": "below",
+   "hash": "a95c0a54"
+  },
+  "https://bitwarden.com/blog/additional-enterprise-options-for-least-privileged-access-control": {
+   "title": "DO NOT PUBLISH without kasey (12/8/26) Enterprise options for least privilege security access control systems",
+   "link": "https://bitwarden.com/blog/additional-enterprise-options-for-least-privileged-access-control/",
+   "source": "bitwarden-blog",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-08T00:00:00.000Z",
+   "updated": null,
+   "summary": "Collections are the backbone of sharing in Bitwarden. Learn about the flexibility in collections management and configurations that allow owners to choose how much, or how little, access admins and users have.",
+   "first": "2026-12-08T14:43:59.617Z",
+   "score": -1,
+   "reasons": [
+    "-1 source bitwarden-blog"
+   ],
+   "status": "below",
+   "hash": "ddad48f4"
+  },
+  "https://bitwarden.com/blog/bitwarden-privileged-controls-now-available": {
+   "title": "Privileged Controls now built into Bitwarden apps employees use every day",
+   "link": "https://bitwarden.com/blog/bitwarden-privileged-controls-now-available/",
+   "source": "bitwarden-blog",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-08T00:00:00.000Z",
+   "updated": null,
+   "summary": "Now available for Bitwarden Enterprise plans, Bitwarden Privileged Controls empowers organizations of all sizes to quickly secure privileged and business-critical accounts without the complexity of legacy PAM solutions.",
+   "first": "2026-12-08T14:43:59.617Z",
+   "score": 2,
+   "reasons": [
+    "-1 source bitwarden-blog",
+    "+2 launch \"Now available\"",
+    "+1 plans/price/availability \"plans\""
+   ],
+   "status": "below",
+   "hash": "4bcd58a4"
+  },
+  "https://sophos.com/en-us/security-advisories/sophos-sa-20261102-linux-kernel-tcp": {
+   "title": "Advisory: Linux Kernel TCP Vulnerability (CVE-2026-98432)",
+   "link": "https://www.sophos.com/en-us/security-advisories/sophos-sa-20261102-linux-kernel-tcp",
+   "source": "sophos-advisories",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-08T00:00:00.000Z",
+   "updated": null,
+   "summary": "Severity: High CVE: CVE-2026-98432 First Published: Mon, 02 Nov 2026 16:00:00 GMT Updated: Tue, 08 Dec 2026 00:00:00 GMT Publication ID: sophos-sa-20261102-linux-kernel-tcp Article Version: 7",
+   "first": "2026-12-08T14:43:59.617Z",
+   "score": 3,
+   "reasons": [
+    "-1 source sophos-advisories",
+    "+2 vulnerability \"Vulnerability\"",
+    "+2 user action \"Advisory\""
+   ],
+   "status": "below",
+   "hash": "9477c1c2"
+  },
+  "https://blog.scalefusion.com/identity-fabric": {
+   "title": "What Is an Identity Fabric? How It Works, Use Cases, and Implementation",
+   "link": "https://blog.scalefusion.com/identity-fabric/",
+   "source": "scalefusion-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-08T14:26:26.000Z",
+   "updated": null,
+   "summary": "An identity fabric is an architectural approach that connects identity data, lifecycle workflows, governance, authentication, authorization, and access enforcement across an organization’s systems. When employees change roles or leave an organization, IT and security teams may need to update directo",
+   "first": "2026-12-08T14:43:59.617Z",
+   "score": -6,
+   "reasons": [
+    "-2 source scalefusion-blog",
+    "-4 customer story"
+   ],
+   "status": "below",
+   "hash": "c1e33954"
   }
  },
  "devices": {
