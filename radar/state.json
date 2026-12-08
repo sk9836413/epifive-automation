@@ -4217,41 +4217,6 @@
    "status": "below",
    "hash": "5e55aa22"
   },
-  "https://microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/04/dynamics-365-supply-chain-management-whats-new": {
-   "title": "What’s new in Dynamics 365 Supply Chain Management: Build operations that adapts faster than your markets shift",
-   "link": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/04/dynamics-365-supply-chain-management-whats-new/",
-   "source": "dynamics-365-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-04T23:00:00.000Z",
-   "updated": null,
-   "summary": "Discover what’s new in Dynamics 365 Supply Chain Management and how the latest capabilities help organizations build more agile, resilient operations that can adapt faster as markets shift. The post What’s new in Dynamics 365 Supply Chain Management: Build operations that adapts faster than your mar",
-   "first": "2026-12-05T18:43:56.494Z",
-   "score": -1,
-   "reasons": [
-    "-1 source dynamics-365-blog"
-   ],
-   "status": "below",
-   "hash": "b99e0a7f"
-  },
-  "https://microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/04/dynamics-365-project-operations-profitable-growth": {
-   "title": "What’s new in Dynamics 365 Project Operations: Turn project performance into more profitable growth",
-   "link": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/04/dynamics-365-project-operations-profitable-growth/",
-   "source": "dynamics-365-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-04T19:52:03.000Z",
-   "updated": null,
-   "summary": "Discover what’s new in Dynamics 365 Project Operations, including Copilot and agents, flexible resource planning, connected service delivery, enhanced financial management, and new billing models. See how these capabilities help project-based businesses improve performance and drive profitable growt",
-   "first": "2026-12-05T18:43:56.494Z",
-   "score": 2,
-   "reasons": [
-    "-1 source dynamics-365-blog",
-    "+3 niche (copilot, agents)"
-   ],
-   "status": "below",
-   "hash": "9c161002"
-  },
   "https://ninjaone.com/blog/monitoring-tools-root-cause-analysis": {
    "title": "How to Use Monitoring Tools for Root Cause Analysis",
    "link": "https://www.ninjaone.com/blog/monitoring-tools-root-cause-analysis/",
@@ -9194,7 +9159,7 @@
     "+2 large incident (impact major, 0 service(s))",
     "backlog teams-not-working-today-fix-windows-mac-us"
    ],
-   "status": "writing",
+   "status": "skipped",
    "hash": "544ca857",
    "families": [
     "microsoft"
@@ -9203,7 +9168,9 @@
    "kind": "new",
    "extra": false,
    "taskAt": "2026-12-08T18:40:39.788Z",
-   "attempts": 1
+   "attempts": 1,
+   "resultAt": "2026-12-08T18:42:03.874Z",
+   "skipReason": "RADAR-SKIP: Outlook.com send-mail issue is a single Microsoft status post (service degradation, \"a subset of users\", no incident ID, no scope, cause not stated); too thin and too small for an outage g"
   }
  },
  "devices": {
