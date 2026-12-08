@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-08T05:43:56.323Z",
+ "lastScan": "2026-12-08T06:23:40.851Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -762,27 +762,6 @@
    "attempts": 1,
    "slug": "entra-choose-your-own-telephony-provider-setup",
    "resultAt": "2026-11-24T20:38:00.893Z"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/device-farm-device-connect": {
-   "title": "AWS Device Farm launches Device Connect for local access to remote Android devices",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/device-farm-device-connect/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-11-23T08:00:00.000Z",
-   "updated": null,
-   "summary": "AWS Device Farm , a service for testing mobile and web apps, now offers Device Connect. With Device Connect, you and AI agents can use remote Android devices from your local machine in an IDE, terminal, or development environment of your choice, as if it were plugged into your laptop. You can attach",
-   "first": "2026-11-24T06:20:50.738Z",
-   "score": 6,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+3 niche (android, agents)",
-    "+2 launch \"launches\"",
-    "+2 user steps \"You can\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "30e1eb6d"
   },
   "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control": {
    "title": "Introducing Muse in the UK: A Personal AI Agent You Control",
@@ -4295,56 +4274,6 @@
    "attempts": 1,
    "slug": "azure-apim-classic-pingidm-kev-what-to-do",
    "resultAt": "2026-12-05T18:56:37.351Z"
-  },
-  "https://zoho.com/blog/writer/reusable-content-blocks-quick-parts.html%E2%80%89": {
-   "title": "Meet Quick Parts: Zoho Writer's richer, reusable content repository",
-   "link": "https://www.zoho.com/blog/writer/reusable-content-blocks-quick-parts.html%E2%80%89",
-   "source": "zoho-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-04T16:13:22.000Z",
-   "updated": null,
-   "summary": "Create once and reuse it anywhere in documents across your organization.Proposals need logos. Brochures need product descriptions. Contracts need disclaimers. Every document has content you’ve written before, and recreating it or hunting through old files to copy it wastes time.Quick text let you sa",
-   "first": "2026-12-05T06:11:55.432Z",
-   "score": 0,
-   "reasons": [],
-   "status": "below",
-   "hash": "b9090b37"
-  },
-  "https://zoho.com/blog/cpaas/introducing-idempotency-key.html": {
-   "title": "Introducing idempotency key support in Zoho CPaaS",
-   "link": "https://www.zoho.com/blog/cpaas/introducing-idempotency-key.html",
-   "source": "zoho-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-04T12:43:42.000Z",
-   "updated": null,
-   "summary": "Network timeouts and transient connection drops are an unavoidable reality in distributed systems. When a transactional message request times out, your application faces a familiar dilemma: Retry the request and risk sending duplicate OTPs, order confirmations, and automated voice calls, or just hol",
-   "first": "2026-12-05T06:11:55.432Z",
-   "score": 3,
-   "reasons": [
-    "+2 launch \"Introducing\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "56a3e2c6"
-  },
-  "https://zoho.com/blog/lens/session-events.html": {
-   "title": "Capture now, correct now, share later: Session events for cleaner service records",
-   "link": "https://www.zoho.com/blog/lens/session-events.html",
-   "source": "zoho-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-04T11:02:10.000Z",
-   "updated": null,
-   "summary": "A lot can happen in a visual support session. Besides guiding a customer, the technician is busy getting his records straight. He scans barcodes, captures snapshots of the component’s nameplate, and verifies the customer’s location for his work order. Just 20 minutes later, the call ends and the tec",
-   "first": "2026-12-05T06:11:55.432Z",
-   "score": -3,
-   "reasons": [
-    "-3 corporate/announcement \"events\""
-   ],
-   "status": "below",
-   "hash": "48729192"
   },
   "https://mc.merill.net/message/MC1470884": {
    "title": "MC1470884: Microsoft Purview eDiscovery: Select user-owned SharePoint Embedded containers as a data source",
@@ -8218,6 +8147,40 @@
    ],
    "status": "below",
    "hash": "e641785f"
+  },
+  "https://zoho.com/blog/general/update_on_ruby_vulnerability%28cve-2026-132825%29.html": {
+   "title": "Update on Ruby vulnerability (CVE-2026-132825)",
+   "link": "https://www.zoho.com/blog/general/update_on_ruby_vulnerability%28cve-2026-132825%29.html",
+   "source": "zoho-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-07T20:01:23.000Z",
+   "updated": null,
+   "summary": "Overview On November 18, 2026, Ruby released security updates for CVE-2026-132825 (Ruby2Shell/GHSA-34m4-m9fh-gqp5), a critical one-byte heap buffer overflow in Ruby’s string case-conversion logic when handling crafted single-byte encodings (such as ISO-8859-1 or Windows-1252), which can lead to memo",
+   "first": "2026-12-08T06:23:40.851Z",
+   "score": 1,
+   "reasons": [
+    "+1 niche (windows)",
+    "covered by /blog/cert-flag-high-severity-vulnerability-egov-digit"
+   ],
+   "status": "duplicate",
+   "hash": "9e31ae3f",
+   "post": "cert-flag-high-severity-vulnerability-egov-digit"
+  },
+  "https://zoho.com/blog/bigin/holiday_automation.html": {
+   "title": "Jingle all the way out of office. Let Bigin handle your business!",
+   "link": "https://www.zoho.com/blog/bigin/holiday_automation.html",
+   "source": "zoho-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-07T15:39:09.000Z",
+   "updated": null,
+   "summary": "It’s that time of the year when we sleigh our business woes away and deck the halls with joy, not follow-ups! The holidays are right around the corner, and we know running a business can sometimes turn you into a Grinch. So here’s how Bigin, your cheery small business CRM, can put the ho-ho-ho back ",
+   "first": "2026-12-08T06:23:40.851Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "bf9e3751"
   }
  },
  "devices": {
