@@ -2,7 +2,7 @@
  "date": "2026-12-08",
  "title": "Tech news today, 8 December 2026",
  "published": "2026-12-07T19:43:59.657Z",
- "updated": "2026-12-08T12:24:31.806Z",
+ "updated": "2026-12-08T13:17:08.282Z",
  "items": [
   {
    "id": "d0e09762",
@@ -901,7 +901,95 @@
    "ai": null,
    "score": 11,
    "story": null
+  },
+  {
+   "id": "c5e1d401",
+   "key": "https://googlecloudpresscorner.com/2026-12-08-Legora-and-Google-Cloud-Bring-Gemini-4-Models-and-Workspace-Integration-to-Legal-Teams",
+   "time": "2026-12-08T13:00:00.000Z",
+   "seen": "2026-12-08T13:17:08.282Z",
+   "kind": "ai-model",
+   "tier": 2,
+   "headline": "Legora and Google Cloud Bring Gemini 4 Models and Workspace Integration to Legal Teams",
+   "summary": "Customer Partner Workspace Artificial intelligence Industry Solutions Startups EMEA Legal teams can now enable Gemini 4 Neon and Gemini 4 Carbon in Legora, which also connects to Google Drive, Gmail, and Calendar through its Google Workspace integration STOCKHOLM, Sweden and SUNNYVALE, Calif — Dec. 8, 2026 — Legora, the agentic operating system for legal professionals, today announced an expanded collaboration with Google Cloud to bring Google's Gemini 4 model family to law firms and corporate legal departments worldwide, advancing verifiable artificial intelligence (AI) across complex legal workflows. Legal work requires high precision, full traceability, and clause-level citation accuracy ",
+   "lines": [
+    "Legora and Google Cloud announced an expanded collaboration to bring Google's Gemini 4 model family to legal teams, including Gemini 4 Neon and Gemini 4 Carbon.",
+    "Announced December 8, 2026; the collaboration targets law firms and corporate legal departments worldwide.",
+    "Legora connects to Google Drive, Gmail, and Calendar through its Google Workspace integration, which IT teams supporting legal departments should review."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Google Cloud Press Corner (press releases)",
+    "url": "https://www.googlecloudpresscorner.com/2026-12-08-Legora-and-Google-Cloud-Bring-Gemini-4-Models-and-Workspace-Integration-to-Legal-Teams"
+   },
+   "sourceId": "gcloud-press",
+   "sourceMax": 3,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": {
+    "model": "Gemini 4",
+    "kind": "release"
+   },
+   "score": 6,
+   "story": "ai:gemini 4:release"
+  },
+  {
+   "id": "842e0c20",
+   "key": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+   "time": "2026-12-08T12:00:00.000Z",
+   "seen": "2026-12-08T13:17:08.282Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Bringing QuickBooks Financial Platform into Claude",
+   "summary": "Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved.",
+   "lines": [
+    "Intuit's QuickBooks and Accountant Suite plugins bring bookkeeping into Claude for businesses and accountants.",
+    "Users can review changes before they are saved."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Claude by Anthropic: articles (product updates)",
+    "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude"
+   },
+   "sourceId": "claude-articles",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "500ab47b",
+   "key": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+   "time": "2026-12-08T11:20:18.000Z",
+   "seen": "2026-12-08T13:17:08.282Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+   "summary": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. The bug, tracked as CVE-2026-143532, was announced on the kernel's CVE list at the close of a two-week stretch, November 24 to December 7, in which the project issued more than",
+   "lines": [
+    "Reported by The Hacker News: A nine-year-old Linux kernel flaw lets an unprivileged local user take over a TCP port that another user's service is listening on.",
+    "New connections meant for that service would reach the attacker instead.",
+    "The bug is tracked as CVE-2026-143532 and was announced in a two-week stretch from November 24 to December 7, when the kernel project issued more than 2,300 CVE notices.",
+    "IT teams running Linux systems with multiple local users should track this CVE."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 5,
+   "story": null
   }
  ],
- "description": "31 technology updates from official sources, updated hourly: Hackers flood GitHub with fake Windows apps to spread infostealers; SpaceX and Tesla terminate merger talks after valuation clash; Transcript: Nvidia's board asked Tim Teter whether he would resign if it reinstated Jensen Huang as CEO; Tet"
+ "description": "34 technology updates from official sources, updated hourly: Hackers flood GitHub with fake Windows apps to spread infostealers; SpaceX and Tesla terminate merger talks after valuation clash; Transcript: Nvidia's board asked Tim Teter whether he would resign if it reinstated Jensen Huang as CEO; Tet"
 }

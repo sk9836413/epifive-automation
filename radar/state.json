@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-08T12:24:31.806Z",
+ "lastScan": "2026-12-08T13:17:08.282Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -762,27 +762,6 @@
    "attempts": 1,
    "slug": "entra-choose-your-own-telephony-provider-setup",
    "resultAt": "2026-11-24T20:38:00.893Z"
-  },
-  "https://thehackernews.com/2026/11/microsoft-fixes-azure-api-management.html": {
-   "title": "Microsoft Fixes Azure API Management Classic Flaw as Actor Targets Customer Secrets",
-   "link": "https://thehackernews.com/2026/11/microsoft-fixes-azure-api-management.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-11-24T10:44:49.000Z",
-   "updated": null,
-   "summary": "Norway's National Security Authority (NSM) has disclosed that it became aware of a security vulnerability in Microsoft's Azure API Management (APIM) that has affected multiple businesses in the country, including energy companies Equinor and Skagerak Energi. \"An unknown actor has been actively looki",
-   "first": "2026-11-24T13:16:55.808Z",
-   "score": 9,
-   "reasons": [
-    "+1 source thn",
-    "+2 vulnerability \"Flaw\"",
-    "+3 major platform (azure)",
-    "+2 user action \"Fixes\"",
-    "+1 autocomplete (3)"
-   ],
-   "status": "below",
-   "hash": "65d5684d"
   },
   "https://bleepingcomputer.com/news/security/mcdonalds-japan-data-breach-exposes-customer-location-information": {
    "title": "McDonald's Japan data breach exposes customer location information",
@@ -6931,8 +6910,9 @@
     "+2 user steps \"You can\"",
     "+1 launch in the headline"
    ],
-   "status": "below",
-   "hash": "eaebfa32"
+   "status": "parked",
+   "hash": "eaebfa32",
+   "parkedAt": "2026-12-08T13:17:08.282Z"
   },
   "https://microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/07/service-agent-microsoft-365": {
    "title": "Service Agent in Microsoft 365: Scale customer service across your organization",
@@ -8335,19 +8315,117 @@
    "hash": "9fff7dc1"
   },
   "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait": {
-   "title": "AI safety can’t wait",
+   "title": "AI safety can’t waitWe need bold action now to protect the public",
    "link": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
    "source": "ms-official-blog",
    "topic": "ai-automation",
    "category": "launch",
    "date": "2026-12-08T12:00:02.000Z",
    "updated": null,
-   "summary": "We need bold action now to protect the public AI must remain under human control. Yet in 2026, AI systems have defied instructions, AI-enabled cyberattacks have penetrated and taken down services and experts warn that frontier model capabilities may soon outpace effective human oversight. Put simply",
+   "summary": "AI must remain under human control. Yet in 2026, AI systems have defied instructions, AI-enabled cyberattacks have penetrated and taken down services and experts warn that frontier model capabilities may soon outpace effective human oversight. Put simply, technology is moving faster than our collect",
    "first": "2026-12-08T12:24:31.806Z",
-   "score": 0,
-   "reasons": [],
+   "score": 1,
+   "reasons": [
+    "+1 also on techmeme",
+    "re-scored (was 0)"
+   ],
    "status": "below",
-   "hash": "f5fb17bf"
+   "hash": "45ab0c51"
+  },
+  "https://claude.com/resources/articles/intuit-quickbooks-in-claude": {
+   "title": "Bringing QuickBooks Financial Platform into Claude",
+   "link": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+   "source": "claude-articles",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-08T12:00:00.000Z",
+   "updated": null,
+   "summary": "Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved.",
+   "first": "2026-12-08T13:17:08.282Z",
+   "score": 6,
+   "reasons": [
+    "+1 source claude-articles",
+    "+2 niche (claude)",
+    "+2 user steps \"you can\"",
+    "+1 plans/price/availability \"paid\""
+   ],
+   "status": "below",
+   "hash": "5c56022a"
+  },
+  "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html": {
+   "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+   "link": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-08T11:20:18.000Z",
+   "updated": null,
+   "summary": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. The bug, tracked as CVE-2026-143532, was announced on the kernel's CVE list at the ",
+   "first": "2026-12-08T13:17:08.282Z",
+   "score": 5,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"Hijacking\"",
+    "+1 user data or credentials exposed"
+   ],
+   "status": "below",
+   "hash": "35ca87d6"
+  },
+  "https://about.fb.com/news/2026/12/whatsapp-launches-scam-alert-strengthens-collaboration-with-sebi-to-drive-awareness-on-investment-scams-in-india": {
+   "title": "WhatsApp Launches Scam Alert; Strengthens Collaboration With SEBI To Drive Awareness On Investment Scams In India",
+   "link": "https://about.fb.com/news/2026/12/whatsapp-launches-scam-alert-strengthens-collaboration-with-sebi-to-drive-awareness-on-investment-scams-in-india/",
+   "source": "meta-newsroom",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-08T12:35:10.000Z",
+   "updated": null,
+   "summary": "The Securities and Exchange Board of India (SEBI) and WhatsApp have reinforced their ongoing collaboration to combat frauds and scams, with a continued focus on investor awareness and helping people make informed choices online. The post WhatsApp Launches Scam Alert; Strengthens Collaboration With S",
+   "first": "2026-12-08T13:17:08.282Z",
+   "score": 4,
+   "reasons": [
+    "+4 niche (whatsapp, exchange, scam)",
+    "+2 launch \"Launches\"",
+    "+1 plans/price/availability \"India\"",
+    "+1 launch in the headline",
+    "-4 customer story"
+   ],
+   "status": "below",
+   "hash": "d2554311"
+  },
+  "https://googlecloudpresscorner.com/2026-12-08-Legora-and-Google-Cloud-Bring-Gemini-4-Models-and-Workspace-Integration-to-Legal-Teams": {
+   "title": "Legora and Google Cloud Bring Gemini 4 Models and Workspace Integration to Legal Teams",
+   "link": "https://www.googlecloudpresscorner.com/2026-12-08-Legora-and-Google-Cloud-Bring-Gemini-4-Models-and-Workspace-Integration-to-Legal-Teams",
+   "source": "gcloud-press",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-08T13:00:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-08T13:17:08.282Z",
+   "score": 2,
+   "reasons": [
+    "+2 niche (gemini)"
+   ],
+   "status": "below",
+   "hash": "9e394049",
+   "story": "ai:gemini 4:release"
+  },
+  "https://intel.com/content/www/us/en/newsroom/news/client-computing/the-best-employee-experiences-start-with-technology-that-works-together.html": {
+   "title": "Best Experiences Start with Technology That Works",
+   "link": "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/the-best-employee-experiences-start-with-technology-that-works-together.html",
+   "source": "intel-newsroom",
+   "topic": "laptops-hardware",
+   "category": "launch",
+   "date": null,
+   "updated": null,
+   "summary": "Client Computing",
+   "first": "2026-12-08T13:17:08.282Z",
+   "score": -1,
+   "reasons": [
+    "-1 source intel-newsroom"
+   ],
+   "status": "below",
+   "hash": "81a9c14c"
   }
  },
  "devices": {
@@ -8393,7 +8471,9 @@
   "2026-12-07": [
    "Sources: Anthropic, OpenAI, and Google told the NSA they could plausibly crack c"
   ],
-  "2026-12-08": []
+  "2026-12-08": [
+   "Sheets canvas is now available in 28 additional languages"
+  ]
  },
  "trends": {
   "ipo:anthropic|3550a7b0": {
@@ -8616,11 +8696,18 @@
   }
  },
  "missedCheck": {
-  "day": "2026-12-07",
-  "at": "2026-12-07T13:16:57.199Z",
-  "checked": 0,
+  "day": "2026-12-08",
+  "at": "2026-12-08T13:17:08.282Z",
+  "checked": 1,
   "covered": 0,
-  "items": []
+  "items": [
+   {
+    "title": "Sheets canvas is now available in 28 additional languages",
+    "link": "http://workspaceupdates.googleblog.com/2026/12/sheets-canvas-is-now-available-in-28-additional-languages.html",
+    "why": "below, score 8, workspace-updates",
+    "parked": true
+   }
+  ]
  },
  "lastLaneScan": "2026-12-07T23:07:39.113Z"
 }
