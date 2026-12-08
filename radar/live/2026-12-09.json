@@ -2,7 +2,7 @@
  "date": "2026-12-09",
  "title": "Tech news today, 9 December 2026",
  "published": "2026-12-08T19:25:47.558Z",
- "updated": "2026-12-08T20:26:02.910Z",
+ "updated": "2026-12-08T21:26:15.720Z",
  "items": [
   {
    "id": "4a694127",
@@ -287,7 +287,189 @@
    "ai": null,
    "score": 4,
    "story": null
+  },
+  {
+   "id": "a8e57cc7",
+   "key": "https://openai.com/index/vulnerability-response-with-ai",
+   "time": "2026-12-08T18:00:00.000Z",
+   "seen": "2026-12-08T21:26:15.720Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Scaling a coordinated response to critical vulnerabilities",
+   "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+   "lines": [
+    "OpenAI describes how it uses Codex to coordinate its response to critical vulnerabilities.",
+    "The approach covers assessing risks across software products and testing defenses before patches are available.",
+    "For IT teams, it shows an AI coding tool applied to vulnerability response and pre-patch defense testing."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "OpenAI News",
+    "url": "https://openai.com/index/vulnerability-response-with-ai"
+   },
+   "sourceId": "openai-news",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 6,
+   "story": null
+  },
+  {
+   "id": "5a542744",
+   "key": "https://microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent",
+   "time": "2026-12-08T19:31:32.000Z",
+   "seen": "2026-12-08T21:26:15.720Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "ClickFix campaign targets crypto users with AI coding agent",
+   "summary": "Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that deploys a malicious browser extension and abuses a legitimate AI coding agent to steal data. The post ClickFix campaign targets crypto users with AI coding agent appeared first on Microsoft Security Blog .",
+   "lines": [
+    "Microsoft Threat Intelligence identified a ClickFix campaign that targets cryptocurrency users.",
+    "The campaign deploys a malicious browser extension and abuses a legitimate AI coding agent to steal data.",
+    "IT teams may want to review installed browser extensions and monitor how AI coding agents are used on managed devices."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Microsoft Security Blog",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/"
+   },
+   "sourceId": "ms-security-blog",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "58eb45de",
+   "key": "https://ir.amd.com/news-events/press-releases/detail/1309/amd-announces-executive-appointments-and-leadership-transitions-to-support-next-phase-of-growth",
+   "time": "2026-12-08T21:05:00.000Z",
+   "seen": "2026-12-08T21:26:15.720Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "AMD Announces Executive Appointments and Leadership Transitions to Support Next Phase of Growth",
+   "summary": "News Highlights: Mark Papermaster promoted to president and chief technology officer. Dan McNamara, Vamsi Boppana, Jack Huynh and Salil Raje…... News Highlights: Mark Papermaster promoted to president and chief technology officer. Dan McNamara, Vamsi Boppana, Jack Huynh and Salil Raje promoted to executive vice president. Anush Elangovan promoted to senior vice president, Central Software Engineering, joining the AMD executive team. Forrest Norrod and David Wang to retire in 2027. SANTA CLARA, Calif., Dec. 08, 2026 (GLOBE NEWSWIRE) -- AMD (NASDAQ: AMD) today announced a series of executive appointments and organizational changes to accelerate its next phase of growth. As demand for compute g",
+   "lines": [
+    "AMD announced executive appointments and organizational changes to accelerate its next phase of growth.",
+    "Mark Papermaster was promoted to president and chief technology officer, and Dan McNamara, Vamsi Boppana, Jack Huynh and Salil Raje were promoted to executive vice president.",
+    "Anush Elangovan was promoted to senior vice president, Central Software Engineering, and Forrest Norrod and David Wang are set to retire in 2027.",
+    "Business users and partners who work with AMD may need to update their executive contacts."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "AMD press releases",
+    "url": "https://ir.amd.com/news-events/press-releases/detail/1309/amd-announces-executive-appointments-and-leadership-transitions-to-support-next-phase-of-growth"
+   },
+   "sourceId": "amd-press",
+   "sourceMax": 3,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "8074bd14",
+   "key": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mysql-extended-support-minor-5744-8046-rds",
+   "time": "2026-12-08T17:00:00.000Z",
+   "seen": "2026-12-08T21:26:15.720Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Amazon RDS for MySQL announces Amazon RDS Extended Support minor versions 5.7.44-rds.20261202 and 8.0.46-rds.20261202",
+   "summary": "Amazon Relational Database Service (RDS) for MySQL announces Amazon RDS Extended Support minor versions 5.7.44-rds.20261202 and 8.0.46-rds.20261202. For more details, refer to the Amazon RDS for MySQL release notes . Amazon RDS Extended Support provides up to three additional years of fixes for critical Common Vulnerabilities and Exposures (CVE) and bugs beyond a major version's end of standard support date, giving you more time to upgrade to a new major version. You can upgrade your database using Amazon RDS Blue/Green Deployments , in-place upgrade, or restore from a snapshot. Learn more about performing version upgrades in the Amazon RDS User Guide . This release is supported in all AWS R",
+   "lines": [
+    "Amazon RDS for MySQL announced Extended Support minor versions 5.7.44-rds.20261202 and 8.0.46-rds.20261202.",
+    "Amazon RDS Extended Support provides up to three additional years of fixes for critical CVEs and bugs after a major version's end of standard support date.",
+    "Databases can be upgraded using Blue/Green Deployments, an in-place upgrade, or a snapshot restore.",
+    "IT teams running older MySQL major versions get more time to move to a new major version while still receiving critical security fixes."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "AWS What's New",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mysql-extended-support-minor-5744-8046-rds/"
+   },
+   "sourceId": "aws-whats-new",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "db397754",
+   "key": "https://bloomberg.com/news/articles/2026-12-08/clickhouse-in-talks-for-25-billion-value-with-goldman-led-round",
+   "time": "2026-12-08T21:00:54.000Z",
+   "seen": "2026-12-08T21:26:15.720Z",
+   "kind": "trending",
+   "topic": "ipo",
+   "tier": 2,
+   "trending": true,
+   "trendKey": "ipo:meta",
+   "techmeme": true,
+   "headline": "Sources: database management startup ClickHouse is in talks to raise ~$500M at a $25B valuation, up from $15B in January; it has 4,000 customers, including Meta",
+   "summary": "ClickHouse Inc. is in talks for a new funding round that would value the startup at about $25 billion, according to people familiar …",
+   "lines": [
+    "Reported by Bloomberg: ClickHouse Inc., a database management startup, is in talks to raise about $500 million at a $25 billion valuation.",
+    "The valuation would be up from $15 billion in January, and the company has 4,000 customers, including Meta.",
+    "For IT teams, the report describes a database software vendor with a large existing customer base."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-08/clickhouse-in-talks-for-25-billion-value-with-goldman-led-round"
+   },
+   "sourceId": "techmeme",
+   "sourceMax": 4,
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 11,
+   "story": "trend:ipo:meta"
+  },
+  {
+   "id": "4c1a9eab",
+   "key": "https://bloomberg.com/news/articles/2026-12-08/apple-eyes-2027-launch-for-ai-powered-homeview-with-a-robotic-arm-larger-screen",
+   "time": "2026-12-08T20:40:01.000Z",
+   "seen": "2026-12-08T21:26:15.720Z",
+   "kind": "trending",
+   "topic": "milestone",
+   "tier": 2,
+   "trending": true,
+   "trendKey": "milestone:apple",
+   "techmeme": true,
+   "headline": "Sources: Apple is pushing to launch a HomeView version with a robotic arm that moves the screen before the end of 2027, with a preview as early as WWDC in June",
+   "summary": "Apple Inc. is pushing to introduce a robotic version of its new HomeView device next year, looking to demonstrate progress in artificial intelligence-powered hardware.",
+   "lines": [
+    "Reported by Bloomberg: Apple is pushing to launch a HomeView version with a robotic arm that moves the screen before the end of 2027.",
+    "A preview could come as early as WWDC in June, according to the report.",
+    "The report describes Apple's effort to demonstrate progress in AI-powered hardware."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-08/apple-eyes-2027-launch-for-ai-powered-homeview-with-a-robotic-arm-larger-screen"
+   },
+   "sourceId": "techmeme",
+   "sourceMax": 4,
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 10,
+   "story": "trend:milestone:apple"
   }
  ],
- "description": "10 technology updates from official sources, updated hourly: Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days; Vulnerabilities in nginx Affecting Cisco Products: November 2026; Windows 11 KB5135566 & KB5131087 cumulative updates released."
+ "description": "16 technology updates from official sources, updated hourly: Sources: database management startup ClickHouse is in talks to raise ~$500M at a $25B valuation, up from $15B in January; it has 4,000 customers, including Meta; Sources: Apple is pushing to launch a HomeView version with a robotic arm tha"
 }

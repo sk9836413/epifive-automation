@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-08T20:26:02.910Z",
+ "lastScan": "2026-12-08T21:26:15.720Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -8224,8 +8224,12 @@
     "+1 category (Security)",
     "+1 autocomplete (5)"
    ],
-   "status": "queued",
-   "hash": "56374a9e"
+   "status": "writing",
+   "hash": "56374a9e",
+   "kind": "new",
+   "extra": true,
+   "taskAt": "2026-12-08T21:26:15.720Z",
+   "attempts": 1
   },
   "https://crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense": {
    "title": "CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense",
@@ -9259,6 +9263,236 @@
    ],
    "status": "below",
    "hash": "6575836c"
+  },
+  "https://openai.com/index/vulnerability-response-with-ai": {
+   "title": "Scaling a coordinated response to critical vulnerabilities",
+   "link": "https://openai.com/index/vulnerability-response-with-ai",
+   "source": "openai-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-08T18:00:00.000Z",
+   "updated": null,
+   "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+   "first": "2026-12-08T21:26:15.720Z",
+   "score": 3,
+   "reasons": [
+    "+2 source openai-news",
+    "+2 niche (openai, codex)",
+    "-1 category (Security)"
+   ],
+   "status": "below",
+   "hash": "54dfa71"
+  },
+  "https://microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent": {
+   "title": "ClickFix campaign targets crypto users with AI coding agent",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+   "source": "ms-security-blog",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-08T19:31:32.000Z",
+   "updated": null,
+   "summary": "Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that deploys a malicious browser extension and abuses a legitimate AI coding agent to steal data. The post ClickFix campaign targets crypto users with AI coding agent appeared first on Microsoft Security Blog",
+   "first": "2026-12-08T21:26:15.720Z",
+   "score": 4,
+   "reasons": [
+    "+3 incident \"steal\"",
+    "+1 user data or credentials exposed",
+    "covered by /blog/docker-sandboxes-cve-2026-136998-api-key-check"
+   ],
+   "status": "duplicate",
+   "hash": "78dc5946",
+   "post": "docker-sandboxes-cve-2026-136998-api-key-check"
+  },
+  "https://ir.amd.com/news-events/press-releases/detail/1309/amd-announces-executive-appointments-and-leadership-transitions-to-support-next-phase-of-growth": {
+   "title": "AMD Announces Executive Appointments and Leadership Transitions to Support Next Phase of Growth",
+   "link": "https://ir.amd.com/news-events/press-releases/detail/1309/amd-announces-executive-appointments-and-leadership-transitions-to-support-next-phase-of-growth",
+   "source": "amd-press",
+   "topic": "laptops-hardware",
+   "category": "launch",
+   "date": "2026-12-08T21:05:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-08T21:26:15.720Z",
+   "score": -4,
+   "reasons": [
+    "-1 source amd-press",
+    "-3 corporate/announcement \"Appointments\""
+   ],
+   "status": "below",
+   "hash": "749df55f"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-email-extraction": {
+   "title": "Amazon Connect Customer supports information extraction for customer emails",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-email-extraction/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-08T20:15:00.000Z",
+   "updated": null,
+   "summary": "Amazon Connect Customer automatically extracts key details from customer emails and their attachments so you can prioritize urgent requests, route emails to the right team, and resolve customer issues faster. The new Information Extraction flow block identifies the customer's intent, sentiment, and ",
+   "first": "2026-12-08T21:26:15.720Z",
+   "score": 0,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 user steps \"you can\""
+   ],
+   "status": "below",
+   "hash": "427bcf33"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mysql-extended-support-minor-5744-8046-rds": {
+   "title": "Amazon RDS for MySQL announces Amazon RDS Extended Support minor versions 5.7.44-rds.20261202 and 8.0.46-rds.20261202",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mysql-extended-support-minor-5744-8046-rds/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-08T17:00:00.000Z",
+   "updated": null,
+   "summary": "Amazon Relational Database Service (RDS) for MySQL announces Amazon RDS Extended Support minor versions 5.7.44-rds.20261202 and 8.0.46-rds.20261202. For more details, refer to the Amazon RDS for MySQL release notes . Amazon RDS Extended Support provides up to three additional years of fixes for crit",
+   "first": "2026-12-08T21:26:15.720Z",
+   "score": 0,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 user steps \"upgrade\""
+   ],
+   "status": "below",
+   "hash": "5645656f"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-19-rds-database-preview": {
+   "title": "Amazon Aurora now supports PostgreSQL 19.0 in the Amazon RDS Database Preview Environment",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-19-rds-database-preview/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-08T17:00:00.000Z",
+   "updated": null,
+   "summary": "Starting today, Amazon Aurora PostgreSQL-Compatible Edition 19.0 is available in the Amazon RDS Database Preview Environment , allowing you to evaluate PostgreSQL 19.0 on Amazon Aurora PostgreSQL-Compatible Edition. This preview supports the open-source pg_textsearch extension and data groups . The ",
+   "first": "2026-12-08T21:26:15.720Z",
+   "score": 3,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now supports\"",
+    "+2 user steps \"you can\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "b1b2efe2"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-orgs-one-time-passcode-verification": {
+   "title": "AWS Organizations introduces one-time passcode verification for accepting account invitations",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-orgs-one-time-passcode-verification/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-08T08:00:00.000Z",
+   "updated": null,
+   "summary": "AWS Organizations now supports one-time passcode (OTP) verification for accepting account invitations. With OTP verification, an account joins an organization only after someone with access to the account's primary email address approves the invitation. This helps protect your accounts from unauthor",
+   "first": "2026-12-08T21:26:15.720Z",
+   "score": 1,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"introduces\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "28c6e03f"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls": {
+   "title": "AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-08T08:00:00.000Z",
+   "updated": null,
+   "summary": "AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API. With these controls, your identity provider (IdP) can control which IAM roles a federated principal can assume, and set the name and maximum duration of t",
+   "first": "2026-12-08T21:26:15.720Z",
+   "score": 0,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now supports\"",
+    "+1 launch in the headline",
+    "-1 narrow audience \"API\""
+   ],
+   "status": "below",
+   "hash": "42c4cd00"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-cloudwatch-metrics": {
+   "title": "Amazon S3 Tables now support CloudWatch metrics for table replication",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-cloudwatch-metrics/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-08T08:00:00.000Z",
+   "updated": null,
+   "summary": "Amazon S3 Tables now support Amazon CloudWatch metrics for table replication, so you can track how up to date each replica table is, with metrics updated every minute. With Amazon S3 Tables replication metrics, you can now track replication latency, table updates pending replication, and whether tab",
+   "first": "2026-12-08T21:26:15.720Z",
+   "score": 4,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now support\"",
+    "+2 user steps \"you can\"",
+    "+1 plans/price/availability \"Regions\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "98f5084a"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/healthomics-flexible-accelerator-selection": {
+   "title": "AWS HealthOmics now supports flexible accelerator selection",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/healthomics-flexible-accelerator-selection/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-08T08:00:00.000Z",
+   "updated": null,
+   "summary": "AWS HealthOmics private workflows now support flexible accelerator selection, allowing you to specify multiple accelerator types and a range of resource requirements for a task, rather than a single accelerator type and size. This allows HealthOmics to search a broader set of instances, increasing t",
+   "first": "2026-12-08T21:26:15.720Z",
+   "score": 4,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now supports\"",
+    "+2 user steps \"you can\"",
+    "+1 plans/price/availability \"eligible\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "ad4c3537"
+  },
+  "https://elevenlabs.io/blog/knowmad-institut-verbatim-audiopapers": {
+   "title": "Knowmad Institut brings audio to open science research",
+   "link": "https://elevenlabs.io/blog/knowmad-institut-verbatim-audiopapers",
+   "source": "elevenlabs-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-08T12:00:00.000Z",
+   "updated": null,
+   "summary": "Knowmad Institut uses ElevenLabs Text to Speech to turn open-access research papers into audio editions in English, Spanish, and German.",
+   "first": "2026-12-08T21:26:15.720Z",
+   "score": -5,
+   "reasons": [
+    "-2 source elevenlabs-blog",
+    "-3 corporate/announcement \"research\""
+   ],
+   "status": "below",
+   "hash": "d1249507"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api": {
+   "title": "Get transcripts in seconds with the new Amazon Transcribe synchronous API",
+   "link": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/",
+   "source": "aws-ml-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-08T21:02:36.000Z",
+   "updated": null,
+   "summary": "Amazon Transcribe now offers a synchronous transcription API, TranscribeAudio. Send a complete audio file in one request and get the full transcript back in a single response within seconds, with batch-level accuracy and no job to start, no status to poll, and no streaming connection to manage.",
+   "first": "2026-12-08T21:26:15.720Z",
+   "score": -4,
+   "reasons": [
+    "-3 source aws-ml-blog",
+    "-1 narrow audience \"API\""
+   ],
+   "status": "below",
+   "hash": "da525268"
   }
  },
  "devices": {
@@ -9489,10 +9723,8 @@
    ],
    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
    "outlets": [
-    "ZDNet",
     "BleepingComputer",
     "The Hacker News",
-    "SecurityWeek",
     "Dark Reading"
    ],
    "techmeme": false,
@@ -9501,7 +9733,7 @@
    "parkOnly": false,
    "last": "2026-12-08T19:03:53.000Z",
    "date": "2026-12-08T19:03:53.000Z",
-   "score": 13,
+   "score": 11,
    "post": "exchange-server-cve-2026-145693-owa-xss-mitigation"
   },
   "security:exchange server|88b499c": {
