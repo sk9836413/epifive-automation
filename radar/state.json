@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-08T18:25:35.971Z",
+ "lastScan": "2026-12-08T19:25:47.558Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -9138,9 +9138,13 @@
    "reasons": [
     "Patch Tuesday 2026-12 (monthly security release, Tier 1)"
    ],
-   "status": "queued",
+   "status": "writing",
    "patchTuesday": "2026-12",
-   "backlog": "patch-tuesday-december-2026"
+   "backlog": "patch-tuesday-december-2026",
+   "kind": "new",
+   "extra": false,
+   "taskAt": "2026-12-08T19:25:47.558Z",
+   "attempts": 1
   },
   "https://status.cloud.microsoft/#2026-12-08-some-users-may-be-unable-to-send-email-messages-to-intended-": {
    "title": "Some users may be unable to send email messages to intended recipients through Outlook.com",
@@ -9171,6 +9175,238 @@
    "attempts": 1,
    "resultAt": "2026-12-08T18:42:03.874Z",
    "skipReason": "RADAR-SKIP: Outlook.com send-mail issue is a single Microsoft status post (service degradation, \"a subset of users\", no incident ID, no scope, cause not stated); too thin and too small for an outage g"
+  },
+  "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex": {
+   "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+   "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+   "source": "openai-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-08T08:00:00.000Z",
+   "updated": null,
+   "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+   "first": "2026-12-08T19:25:47.558Z",
+   "score": -1,
+   "reasons": [
+    "+2 source openai-news",
+    "+1 niche (codex)",
+    "-4 customer story"
+   ],
+   "status": "below",
+   "hash": "7c25048b"
+  },
+  "https://claude.com/resources/articles/claude-tag-generally-available-in-slack": {
+   "title": "Claude Tag is now generally available in Slack",
+   "link": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+   "source": "claude-articles",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-08T12:00:00.000Z",
+   "updated": null,
+   "summary": "Tag @Claude in Slack like a teammate or have it monitor a channel to triage, investigate, and finish work alongside your team.",
+   "first": "2026-12-08T19:25:47.558Z",
+   "score": 9,
+   "reasons": [
+    "+1 source claude-articles",
+    "+2 niche (claude)",
+    "+2 launch \"generally available\"",
+    "+2 user steps \"you can\"",
+    "+1 plans/price/availability \"countries\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "42077ea0"
+  },
+  "https://bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days": {
+   "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-08T19:03:53.000Z",
+   "updated": null,
+   "summary": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks. [...]",
+   "first": "2026-12-08T19:25:47.558Z",
+   "score": 9,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+3 incident \"zero days\"",
+    "+2 exploited \"zero days\"",
+    "+2 user action \"Patch\"",
+    "+1 category (Microsoft, Security)",
+    "covered by /blog/azure-apim-classic-pingidm-kev-what-to-do"
+   ],
+   "status": "update-candidate",
+   "hash": "3697919c",
+   "post": "azure-apim-classic-pingidm-kev-what-to-do"
+  },
+  "https://bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released": {
+   "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-08T18:41:02.000Z",
+   "updated": null,
+   "summary": "Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features. [...]",
+   "first": "2026-12-08T19:25:47.558Z",
+   "score": 7,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+2 vulnerability \"vulnerabilities\"",
+    "+3 major platform (windows)",
+    "+2 user action \"Patch\"",
+    "-1 category (Microsoft, Software)"
+   ],
+   "status": "below",
+   "hash": "dbcedce6"
+  },
+  "https://workspaceupdates.googleblog.com/2026/12/google-pics-upgrades-to-nano-banana-3-with-layer-editing-one-click-image-tools-and-visual-inspiration.html": {
+   "title": "Google Pics upgrades to Nano Banana 3 with layer editing, one-click image tools, and visual inspiration",
+   "link": "http://workspaceupdates.googleblog.com/2026/12/google-pics-upgrades-to-nano-banana-3-with-layer-editing-one-click-image-tools-and-visual-inspiration.html",
+   "source": "workspace-updates",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-08T18:04:42.446Z",
+   "updated": "2026-12-08T18:04:42.446Z",
+   "summary": "Starting today, we’re beginning to upgrade Google Pics to Nano Banana 3 , as well as introducing layer-based precision editing, transparent backgrounds, and a rich gallery of inspiration you can remix. These improvements will benefit users across the standalone Pics app and Google Drive integration,",
+   "first": "2026-12-08T19:25:47.558Z",
+   "score": 6,
+   "reasons": [
+    "+1 source workspace-updates",
+    "+1 niche (google drive)",
+    "+2 launch \"Starting today\"",
+    "+2 user steps \"upgrade\""
+   ],
+   "status": "below",
+   "hash": "1a5df8f5"
+  },
+  "https://zoom.com/en/blog/how-to-build-ai-customer-service-agent": {
+   "title": "How to build an AI customer service agent by describing it: a guide for CX leaders",
+   "link": "https://www.zoom.com/en/blog/how-to-build-ai-customer-service-agent/",
+   "source": "zoom-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-08T16:07:12.000Z",
+   "updated": null,
+   "summary": "Learn how to build an AI customer service agent by describing it in plain language. Zoom Virtual Agent's Agent Architect builds a working draft for your team to review.",
+   "first": "2026-12-08T19:25:47.558Z",
+   "score": 3,
+   "reasons": [
+    "+1 niche (agent)",
+    "+2 user steps \"How to\""
+   ],
+   "status": "below",
+   "hash": "f08780e4"
+  },
+  "https://blogs.vmware.com/cloud-foundation/2026/12/08/vcf-memory-tiering-what-savings-could-it-deliver-in-your-environment": {
+   "title": "VCF Memory Tiering: What Savings Could it Deliver in Your Environment?",
+   "link": "https://blogs.vmware.com/cloud-foundation/2026/12/08/vcf-memory-tiering-what-savings-could-it-deliver-in-your-environment/",
+   "source": "vmware-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-08T17:35:06.000Z",
+   "updated": null,
+   "summary": "For any IT executive who recently received an OEM quotation for an upcoming server purchase, one line item would have stood out immediately: the cost of DRAM. DRAM can represent a substantial share of the host acquisition price, especially in hosts with large memory configurations. Multiplied across",
+   "first": "2026-12-08T19:25:47.558Z",
+   "score": 0,
+   "reasons": [
+    "-1 source vmware-blog",
+    "+1 plans/price/availability \"price\""
+   ],
+   "status": "below",
+   "hash": "f07256b4"
+  },
+  "https://blog.cloudflare.com/ai-discovery": {
+   "title": "Making sites using Cloudflare easier to find",
+   "link": "https://blog.cloudflare.com/ai-discovery/",
+   "source": "cloudflare-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-08T19:06:08.000Z",
+   "updated": null,
+   "summary": "Our pilot helped discover hundreds of millions of new pages using just 1% of our network. Now we're bringing the same benefit to every site using Cloudflare.",
+   "first": "2026-12-08T19:25:47.558Z",
+   "score": -1,
+   "reasons": [
+    "-1 source cloudflare-blog"
+   ],
+   "status": "below",
+   "hash": "f301d018"
+  },
+  "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana": {
+   "title": "The ultimate Nano Banana 3 prompting guide",
+   "link": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana/",
+   "source": "gcloud-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-08T17:00:00.000Z",
+   "updated": null,
+   "summary": "Creativity starts with a prompt. Our earlier guide shared best practices for creating compelling images with Nano Banana 2 and Nano Banana Pro. Now, Nano Banana 3 is our best image model yet, built to give creatives more precision and control, including understanding individual objects, depth layers",
+   "first": "2026-12-08T19:25:47.558Z",
+   "score": 1,
+   "reasons": [
+    "-1 source gcloud-blog",
+    "+2 launch \"available in\""
+   ],
+   "status": "below",
+   "hash": "b5b9fa66"
+  },
+  "https://salesforce.com/blog/syngenta-cut-build-time-from-30-days-to-3-heres-how-the-team-did-it": {
+   "title": "Syngenta cut build time from 30 days to 3. Here’s how the team did it.",
+   "link": "https://www.salesforce.com/blog/syngenta-cut-build-time-from-30-days-to-3-heres-how-the-team-did-it/",
+   "source": "salesforce-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-08T18:57:12.000Z",
+   "updated": null,
+   "summary": "In this new series, we sit down with Marketing Cloud customers for unfiltered conversations about real campaigns and real results. This is Marketing Cloud Unplugged.",
+   "first": "2026-12-08T19:25:47.558Z",
+   "score": -1,
+   "reasons": [
+    "-1 source salesforce-blog"
+   ],
+   "status": "below",
+   "hash": "d0481fe9"
+  },
+  "https://azure.microsoft.com/updates?id=582662": {
+   "title": "[Launched] Generally Available: Microsoft Azure now available from new cloud region in Taiwan",
+   "link": "https://azure.microsoft.com/updates?id=582662",
+   "source": "azure-updates",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-08T18:30:10.000Z",
+   "updated": "2026-12-08T18:30:10.000Z",
+   "summary": "Microsoft announces the opening of its cloud region in Taiwan to accelerate digital transformation and AI innovation. The Taiwan North region provides Taiwanese customers with local, secure cloud infrastructure, supporting local data residency, low latenc",
+   "first": "2026-12-08T19:25:47.558Z",
+   "score": 2,
+   "reasons": [
+    "-2 source azure-updates",
+    "+2 launch \"Launched\"",
+    "+1 plans/price/availability \"region\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "e39b09db"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime": {
+   "title": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime",
+   "link": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/",
+   "source": "aws-ml-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-08T19:17:05.000Z",
+   "updated": null,
+   "summary": "Strands Box now runs on Amazon Bedrock AgentCore, so you can run your agent in the same policy-governed sandbox locally and in production. This post walks through building an agent with the AgentCore CLI, testing it locally, adding a GitHub tool through the gateway, and deploying it to AgentCore run",
+   "first": "2026-12-08T19:25:47.558Z",
+   "score": 0,
+   "reasons": [
+    "-3 source aws-ml-blog",
+    "+1 niche (agents)",
+    "+2 user steps \"you can\""
+   ],
+   "status": "below",
+   "hash": "1d19d0d6"
   }
  },
  "devices": {
@@ -9385,27 +9621,31 @@
    "first": "2026-12-07T06:16:00.000Z",
    "decision": "covered",
    "key": "security:microsoft",
-   "title": "Microsoft Warns of Exploited Exchange Zero-Day",
+   "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
    "titles": [
     "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
-    "Microsoft Warns of Exploited Exchange Zero-Day"
+    "Microsoft Warns of Exploited Exchange Zero-Day",
+    "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+    "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts"
    ],
    "links": [
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yZDc5VjVwZXlWaTQ2MGNnck1OQXVnZ1paNldFa0EwQjdLM0w3UFB6Yng2Y0pJX0FLQ1pGZTVCc21OMW41VmU2b0pZNF8xSmY5elAzQnZsYXNNN09pUlAya19BenlZVlRSZUhFUzA0Qk5aRWYzcG1VQnJPM1diYlk?oc=5",
-    "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQ3Z0QWxWcTJIOHhDZlc2NmhjN2o1SFAwMDc0WVpiWnJCNmdCQkZid0RrTlVjSmR6VkFHcExPZ29iTUI5aVhBWEx1cjNPeU83WVU1TkREZGh6OGx5Q1pjaTdvaXpuZ0NMQlN3TUoycTdKSW01d19UYVBWTkhJV214S29n0gGHAUFVX3lxTE5EOFNPMkZpeGFuT3Zqc2xlMUk3Nko0T0hxR0VKQmI1ZTdIVXdvaXdlRzBobkh4QjFKWUNlaVp0cWVzLXZCdlVoWnBweUhlTzVWQkZVejZWUlA5dl9fWnBscHQxRFhZODRxN21yWUplb1lOdVo5cWV5ZldNYS1Sc0plMWJQVTU0NA?oc=5"
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQ3Z0QWxWcTJIOHhDZlc2NmhjN2o1SFAwMDc0WVpiWnJCNmdCQkZid0RrTlVjSmR6VkFHcExPZ29iTUI5aVhBWEx1cjNPeU83WVU1TkREZGh6OGx5Q1pjaTdvaXpuZ0NMQlN3TUoycTdKSW01d19UYVBWTkhJV214S29n0gGHAUFVX3lxTE5EOFNPMkZpeGFuT3Zqc2xlMUk3Nko0T0hxR0VKQmI1ZTdIVXdvaXdlRzBobkh4QjFKWUNlaVp0cWVzLXZCdlVoWnBweUhlTzVWQkZVejZWUlA5dl9fWnBscHQxRFhZODRxN21yWUplb1lOdVo5cWV5ZldNYS1Sc0plMWJQVTU0NA?oc=5",
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWUGJxTXBLWU1mX2dkLS1tSmY2T1lPd010VTcxUU1TM3hnUmpmdDRTUXdZd2ZaakpQeVpwcmEwZzJONHpCNmpHYnhDV2J6UWV5WFJHaDBYVERETmdBZ3N5aEl2NXRRcWlCOUlJWVlyWXJMV3BlcEltTVZDdw?oc=5"
    ],
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQ3Z0QWxWcTJIOHhDZlc2NmhjN2o1SFAwMDc0WVpiWnJCNmdCQkZid0RrTlVjSmR6VkFHcExPZ29iTUI5aVhBWEx1cjNPeU83WVU1TkREZGh6OGx5Q1pjaTdvaXpuZ0NMQlN3TUoycTdKSW01d19UYVBWTkhJV214S29n0gGHAUFVX3lxTE5EOFNPMkZpeGFuT3Zqc2xlMUk3Nko0T0hxR0VKQmI1ZTdIVXdvaXdlRzBobkh4QjFKWUNlaVp0cWVzLXZCdlVoWnBweUhlTzVWQkZVejZWUlA5dl9fWnBscHQxRFhZODRxN21yWUplb1lOdVo5cWV5ZldNYS1Sc0plMWJQVTU0NA?oc=5",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
    "outlets": [
-    "The Hacker News",
-    "SecurityWeek",
-    "Dark Reading"
+    "The Register",
+    "BleepingComputer",
+    "The Hacker News"
    ],
    "techmeme": false,
    "category": "incident",
    "topic": "security-identity",
    "parkOnly": false,
-   "last": "2026-12-07T07:48:45.000Z",
-   "date": "2026-12-07T07:48:45.000Z",
+   "last": "2026-12-08T19:03:53.000Z",
+   "date": "2026-12-08T19:03:53.000Z",
    "score": 11,
    "post": "exchange-server-cve-2026-145693-owa-xss-mitigation"
   },
@@ -9474,9 +9714,7 @@
    ],
    "link": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
    "outlets": [
-    "Bloomberg",
-    "Ars Technica",
-    "Wired"
+    "Ars Technica"
    ],
    "techmeme": true,
    "category": "launch",
@@ -9484,7 +9722,7 @@
    "parkOnly": false,
    "last": "2026-12-08T17:14:00.000Z",
    "date": "2026-12-08T17:14:00.000Z",
-   "score": 12,
+   "score": 11,
    "ref": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3"
   }
  },
