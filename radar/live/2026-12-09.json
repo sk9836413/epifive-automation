@@ -2,7 +2,7 @@
  "date": "2026-12-09",
  "title": "Tech news today, 9 December 2026",
  "published": "2026-12-08T19:25:47.558Z",
- "updated": "2026-12-08T22:26:26.905Z",
+ "updated": "2026-12-08T23:26:54.148Z",
  "items": [
   {
    "id": "4a694127",
@@ -526,7 +526,93 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "456d9193",
+   "key": "https://workspaceupdates.googleblog.com/2026/12/google-meet-now-supports-sending-1080p-HD-video-from-Android-based-meeting-room-hardware-by-Logitech.html",
+   "time": "2026-12-08T22:33:40.411Z",
+   "seen": "2026-12-08T23:26:54.148Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Google Meet now supports sending 1080p HD video from Android-based meeting room hardware by Logitech",
+   "summary": "We previously launched support for sending full HD video (1080p) in Meet from room hardware based on ChromeOS . We’re gradually extending that capability to Google Meet room hardware based on Android. This release brings full HD video to Android-based Logitech devices running Meet. Google Meet will use full HD when the additional resolution is needed for sharp video from the room, such as: On large screens: When others in the call are viewing the room on large monitors or TVs with a layout that makes 1080p necessary, such as full-screen views in Spotlight mode, 1:1 calls or dual-screen rooms.​ When someone pins your video: If a person in the meeting \"pins\" the room, Meet will send the highes",
+   "lines": [
+    "Google Meet now supports sending 1080p full HD video from Android-based meeting room hardware by Logitech, extending a capability previously available on ChromeOS room hardware.",
+    "Meet uses full HD when extra resolution is needed, such as full-screen Spotlight views, 1:1 calls, dual-screen rooms, or when a participant pins the room.",
+    "IT teams with Android-based Logitech Meet room devices can get sharper video on large displays, bringing these devices closer to ChromeOS room hardware."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Google Workspace Updates",
+    "url": "http://workspaceupdates.googleblog.com/2026/12/google-meet-now-supports-sending-1080p-HD-video-from-Android-based-meeting-room-hardware-by-Logitech.html"
+   },
+   "sourceId": "workspace-updates",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 6,
+   "story": null
+  },
+  {
+   "id": "d4f83791",
+   "key": "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga",
+   "time": "2026-12-08T22:21:55.000Z",
+   "seen": "2026-12-08T23:26:54.148Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Dependabot self-hosted runners will require Docker 23+",
+   "summary": "Starting February 1, 2027, Dependabot updates on self-hosted runners using Docker will require Docker Engine 23.0.0 or higher (released February 2023). If you manually pull Dependabot images for an a… The post Dependabot self-hosted runners will require Docker 23+ appeared first on The GitHub Blog .",
+   "lines": [
+    "Starting February 1, 2027, Dependabot updates on self-hosted runners that use Docker will require Docker Engine 23.0.0 or higher.",
+    "Docker Engine 23.0.0 was released in February 2023.",
+    "Teams running self-hosted runners with older Docker Engine versions will need to upgrade before that date to keep Dependabot updates working."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "GitHub Changelog",
+    "url": "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga/"
+   },
+   "sourceId": "github-changelog",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "580b09db",
+   "key": "https://aws.amazon.com/about-aws/whats-new/2026/12/account-resolution-center",
+   "time": "2026-12-08T23:00:00.000Z",
+   "seen": "2026-12-08T23:26:54.148Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Account Resolution Center is now available in AWS Support",
+   "summary": "AWS announces Account Resolution Center, a guided, self-service experience in AWS Support Center. Previously, customers with restricted account access completed verification or recovery through separate tools and communications, often contacting multiple AWS teams without a single view of required actions and status. Account Resolution Center streamlines account verification and recovery in a unified experience with guided steps and clear progress tracking at no additional cost. For account verification, customers can provide requested identity or business information and documents. For account recovery, customers can secure account access, review the resources found in their account, confir",
+   "lines": [
+    "AWS announced Account Resolution Center, a guided, self-service experience now available in AWS Support Center.",
+    "It offers guided steps and clear progress tracking for account verification and recovery, at no additional cost.",
+    "Customers with restricted account access can complete verification or recovery in one place instead of contacting multiple AWS teams through separate tools."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "AWS What's New",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/account-resolution-center/"
+   },
+   "sourceId": "aws-whats-new",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "18 technology updates from official sources, updated hourly: Sources: database management startup ClickHouse is in talks to raise ~$500M at a $25B valuation, up from $15B in January; it has 4,000 customers, including Meta; Sources: Apple is pushing to launch a HomeView version with a robotic arm tha"
+ "description": "21 technology updates from official sources, updated hourly: Sources: database management startup ClickHouse is in talks to raise ~$500M at a $25B valuation, up from $15B in January; it has 4,000 customers, including Meta; Sources: Apple is pushing to launch a HomeView version with a robotic arm tha"
 }
