@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-08T17:25:26.209Z",
+ "lastScan": "2026-12-08T18:25:35.971Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -4216,45 +4216,6 @@
    ],
    "status": "below",
    "hash": "5e55aa22"
-  },
-  "https://anthropic.com/news/joint-statement-cryptography": {
-   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-   "link": "https://www.anthropic.com/news/joint-statement-cryptography",
-   "source": "anthropic-news",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-05T00:00:00.000Z",
-   "updated": null,
-   "summary": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
-   "first": "2026-12-05T17:43:56.314Z",
-   "score": 5,
-   "reasons": [
-    "+1 source anthropic-news",
-    "+1 niche (openai)",
-    "+2 user steps \"migration\"",
-    "+1 also on techmeme"
-   ],
-   "status": "below",
-   "hash": "b7877bbf"
-  },
-  "https://openai.com/index/joint-statement-recent-advances-cryptography": {
-   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-   "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-   "source": "openai-news",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-05T09:00:00.000Z",
-   "updated": null,
-   "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-   "first": "2026-12-05T18:13:49.931Z",
-   "score": 2,
-   "reasons": [
-    "+2 source openai-news",
-    "+1 niche (openai)",
-    "-1 category (Security)"
-   ],
-   "status": "below",
-   "hash": "fba5fbe0"
   },
   "https://microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/04/dynamics-365-supply-chain-management-whats-new": {
    "title": "What’s new in Dynamics 365 Supply Chain Management: Build operations that adapts faster than your markets shift",
@@ -9078,6 +9039,143 @@
    ],
    "status": "below",
    "hash": "b8e7806e"
+  },
+  "https://claude.com/resources/articles/workload-authorization-grant": {
+   "title": "Workload Authorization Grant: an open standard for secure agent access",
+   "link": "https://claude.com/resources/articles/workload-authorization-grant",
+   "source": "claude-articles",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-08T12:00:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-08T18:25:35.971Z",
+   "score": 4,
+   "reasons": [
+    "+1 source claude-articles",
+    "+4 niche (claude, openai, agent)",
+    "+2 user steps \"setup\"",
+    "-3 corporate/announcement \"Grant\""
+   ],
+   "status": "below",
+   "hash": "cbb18fb6"
+  },
+  "https://ai.google.dev/gemini-api/docs/changelog#2026-12-08-lyria-realtime-deprecation": {
+   "title": "Lyria RealTime deprecation",
+   "link": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-08-lyria-realtime-deprecation",
+   "source": "gemini-api-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-08T12:00:00.000Z",
+   "updated": null,
+   "summary": "lyria-realtime-exp is deprecated and will shut down on December 15, 2026. Starting on that date, Lyria RealTime will no longer be available in the Gemini API or Google AI Studio. API requests won't automatically reroute. Live Music sessions will fail with WebSocket close errors, and REST calls to ly",
+   "first": "2026-12-08T18:25:35.971Z",
+   "score": 6,
+   "reasons": [
+    "+2 niche (gemini)",
+    "+2 launch \"available in\"",
+    "+2 user steps \"disable\"",
+    "+1 retirement/migration",
+    "-1 in /news 2026-12-04-nginx-windows-boot-autopatch-finesse",
+    "covered by /blog/gemini-api-tool-retrieval-set-up"
+   ],
+   "status": "duplicate",
+   "hash": "45ea5ae2",
+   "news": "2026-12-04-nginx-windows-boot-autopatch-finesse",
+   "post": "gemini-api-tool-retrieval-set-up"
+  },
+  "https://salesforce.com/news/linked-content/smallbusinessloans-launches-alto-an-ai-agent-powered-by-salesforce-to-modernize-small-business-marketplace-experiences": {
+   "title": "SmallBusinessLoans Launches Alto, an AI Agent Powered by Salesforce, to Modernize Small Business Marketplace Experiences",
+   "link": "https://www.salesforce.com/news/linked-content/smallbusinessloans-launches-alto-an-ai-agent-powered-by-salesforce-to-modernize-small-business-marketplace-experiences/",
+   "source": "salesforce-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-08T17:43:30.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-08T18:25:35.971Z",
+   "score": -1,
+   "reasons": [
+    "+1 niche (agent)",
+    "+2 launch \"Launches\"",
+    "+1 launch in the headline",
+    "-1 narrow audience \"Marketplace\"",
+    "-4 customer story"
+   ],
+   "status": "below",
+   "hash": "f1f0a723"
+  },
+  "https://zoom.com/en/blog/event-marketing-plan": {
+   "title": "Event marketing plan: a step-by-step guide for in-person, virtual, and hybrid events",
+   "link": "https://www.zoom.com/en/blog/event-marketing-plan/",
+   "source": "zoom-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-08T17:59:00.000Z",
+   "updated": null,
+   "summary": "Build an event marketing plan that helps fill your room. Follow 8 steps, use a timeline and metrics table, and see how Zoom Events and webinars can help.",
+   "first": "2026-12-08T18:25:35.971Z",
+   "score": 0,
+   "reasons": [
+    "+2 user steps \"step-by-step\"",
+    "+1 plans/price/availability \"plan\"",
+    "-3 corporate/announcement \"Event\""
+   ],
+   "status": "below",
+   "hash": "7368b047"
+  },
+  "https://crowdstrike.com/en-us/blog/crowdstrike-advances-open-standards-ai-agent-security": {
+   "title": "CrowdStrike Advances Open Standards for AI Agent Security",
+   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-open-standards-ai-agent-security/",
+   "source": "crowdstrike-blog",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-08T06:00:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-08T18:25:35.971Z",
+   "score": 0,
+   "reasons": [
+    "-1 source crowdstrike-blog",
+    "+1 niche (agent)"
+   ],
+   "status": "below",
+   "hash": "5afaf2a5"
+  },
+  "https://bitwarden.com/blog/bitwarden-privileged-controls-secure-your-most-sensitive-accounts-in-minutes": {
+   "title": "Bitwarden Privileged Controls: Secure your most sensitive accounts in minutes",
+   "link": "https://bitwarden.com/blog/bitwarden-privileged-controls-secure-your-most-sensitive-accounts-in-minutes/",
+   "source": "bitwarden-blog",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-08T00:00:00.000Z",
+   "updated": null,
+   "summary": "Now available in private preview, Privileged Controls delivers PAM functionality inside the same platform teams already use for everyday credentials.",
+   "first": "2026-12-08T18:25:35.971Z",
+   "score": 1,
+   "reasons": [
+    "-1 source bitwarden-blog",
+    "+2 launch \"Now available\""
+   ],
+   "status": "below",
+   "hash": "de8fb5c5"
+  },
+  "patch-tuesday-2026-12": {
+   "title": "Microsoft December 2026 Patch Tuesday security updates",
+   "link": "https://msrc.microsoft.com/update-guide/releaseNote/2026-Dec",
+   "source": "patch-tuesday",
+   "topic": "security-identity",
+   "category": "patch-tuesday",
+   "date": "2026-12-08T18:25:35.971Z",
+   "first": "2026-12-08T18:25:35.971Z",
+   "summary": "Microsoft's monthly security release of 2026-12-08. Write the month's summary as /blog/patch-tuesday-december-2026 (RADAR.md \"Patch Tuesday\").",
+   "score": 30,
+   "reasons": [
+    "Patch Tuesday 2026-12 (monthly security release, Tier 1)"
+   ],
+   "status": "queued",
+   "patchTuesday": "2026-12",
+   "backlog": "patch-tuesday-december-2026"
   }
  },
  "devices": {
@@ -9381,11 +9479,14 @@
    ],
    "links": [
     "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
-    "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+    "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYmNqMmQxS2hxclZlUXBydHhQeVd5VU1tUXp5N0VaZDZXR0g1Vy1yQkhLbE5sRXFFa2tfdFhTRHhvd29yekxQYjVnOGk4ek8zOUZQejMzWGttbXRxS25WeXhvOEFOT20yb21GZU0yYmw1VVRyNTdWX1pvTVBpOGMyWHBhRkNQcGxhbVNYb2FfNGtPUXZueTJsMXVTb1ZsemNuanA0a3RzUnJaOTh4WWhtSg?oc=5"
    ],
    "link": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
    "outlets": [
-    "Ars Technica"
+    "Bloomberg",
+    "Ars Technica",
+    "Wired"
    ],
    "techmeme": true,
    "category": "launch",
@@ -9393,7 +9494,7 @@
    "parkOnly": false,
    "last": "2026-12-08T17:14:00.000Z",
    "date": "2026-12-08T17:14:00.000Z",
-   "score": 11,
+   "score": 12,
    "ref": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3"
   }
  },
