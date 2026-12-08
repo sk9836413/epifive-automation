@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-08T10:24:19.395Z",
+ "lastScan": "2026-12-08T11:21:18.659Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -8236,6 +8236,79 @@
    ],
    "status": "below",
    "hash": "23034fe9"
+  },
+  "https://blogs.vmware.com/cloud-foundation/2026/12/08/introducing-the-vcf-recovery-coordinator": {
+   "title": "Introducing the VCF Recovery Coordinator",
+   "link": "https://blogs.vmware.com/cloud-foundation/2026/12/08/introducing-the-vcf-recovery-coordinator/",
+   "source": "vmware-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-08T10:24:04.000Z",
+   "updated": null,
+   "summary": "During a VCF recovery, there’s plenty to keep track of. Which tasks can run together? What’s still waiting on a dependency? If a task fails, where do you pick up again? The VCF Recovery Coordinator is a PowerShell UI that brings the recovery plan, its inputs and live PowerShell output into one place",
+   "first": "2026-12-08T11:21:18.659Z",
+   "score": 5,
+   "reasons": [
+    "-1 source vmware-blog",
+    "+2 launch \"Introducing\"",
+    "+2 user steps \"You can\"",
+    "+1 plans/price/availability \"plan\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "d4fcd083"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64151": {
+   "title": "State Government Securities - Full Auction Result",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64151",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-08T16:30:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-08T11:21:18.659Z",
+   "score": -1,
+   "reasons": [
+    "-1 source rbi-press"
+   ],
+   "status": "below",
+   "hash": "9f0a3e7d"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64150": {
+   "title": "RBI issues Draft Amendment Directions for ‘Disclosure of Interest Rates on Loans by Regulated Entities’",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64150",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-08T16:05:00.000Z",
+   "updated": null,
+   "summary": "Reserve Bank has issued certain instructions on matters related to disclosure of interest rates on loans extended by banks. Further, certain instructions on disclosure of interest rates have been issued specifically in microfinance loans to all regulated entities (REs). It has been decided to review",
+   "first": "2026-12-08T11:21:18.659Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"India\""
+   ],
+   "status": "below",
+   "hash": "c07829d6"
+  },
+  "https://news.sap.com/2026/12/first-un-youth-townhall-prepare-next-generation-ai-shaped-future": {
+   "title": "SAP Is Part of the First United Nations Youth Townhall to Prepare the Next Generation for an AI-Shaped Future",
+   "link": "https://news.sap.com/2026/12/first-un-youth-townhall-prepare-next-generation-ai-shaped-future/",
+   "source": "sap-news",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-08T11:15:00.000Z",
+   "updated": null,
+   "summary": "The UN Youth Office is hosting its inaugural Youth Townhall in Heidelberg, Germany.",
+   "first": "2026-12-08T11:21:18.659Z",
+   "score": -1,
+   "reasons": [
+    "-1 source sap-news"
+   ],
+   "status": "below",
+   "hash": "f71b6b7c"
   }
  },
  "devices": {
@@ -8423,33 +8496,6 @@
    "score": 11,
    "ref": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNElRdHYyV3EwR3RLVzZ3SzRKREdQYk1fWTU4RUlHQllTcUlhX3JSQllacjVzdmVlNVZ6ZVM2TW4yS2drZHlWNW1xeFdBUDN0dG5QNnpvWmhYNUx5UlFOVXlqWkNtUVFLdThSYUJqSVBOUGlELTRoeVVKa2xFSkI5Ni15bUgtemhSSlJhN2RvaEZXdWh6WV9SQnVDbzRMcHNyM3h3RVNMVDVmckIwamZMYVg2RVpVaTNUTlNv?oc=5"
   },
-  "security:veeam|c79a2894": {
-   "first": "2026-12-04T10:50:25.000Z",
-   "decision": "covered",
-   "key": "security:veeam",
-   "title": "Hackers now exploiting critical Veeam flaws patched in August",
-   "titles": [
-    "Hackers now exploiting critical Veeam flaws patched in August"
-   ],
-   "links": [
-    "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLVVEYzdzQjZIU0xXSl9Fd3lSTHFnOFlDcE5FOEZsN0YyVFhTd20zVFFOMmJTT09RV21xckRZUG5PbEs2Q1JUWDYtNGE3SzdkV09OMEgxbkhaSm0zQW5SU2dkZ1ByUE9uWVpfUnlVSHVWWnI3QXJrTy1EZld4MXBxb3MxNGI2QW9BNVJnVzF6Rk1zM05oS2w2TnJBZ1RmMWU2Qnl4UnNXSWFyTGNYTXfSAbMBQVVfeXFMT1VSSHRMYUJ1ZGp1UF9adWtEVnp3WkNnTGRqamplV1V2UWhMbjFaeThWbkJscVhySVJCcXhMYlgydWlGVkNxMGZEZXFHWHg4TkVZeXU5c0liTk04LTVTbjBmTDZEbGdScXR2LWxPUUF0MWdKQnVOald1Qk9BN1pWS3hHaHR0cWNlWVVCSzJBbG5LNTYxdFVWbVY3X0VFakt6bjRYTDFnWHhOb2lqNU1Pb2RwcWc?oc=5"
-   ],
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-   "outlets": [
-    "The Register",
-    "BleepingComputer",
-    "The Hacker News"
-   ],
-   "techmeme": false,
-   "category": "incident",
-   "topic": "security-identity",
-   "parkOnly": false,
-   "last": "2026-12-04T10:50:25.000Z",
-   "date": "2026-12-04T10:50:25.000Z",
-   "score": 11,
-   "post": "veeam-service-provider-console-exploited-flaws-patch"
-  },
   "milestone:anthropic|12d38e44": {
    "first": "2026-12-06T18:35:22.000Z",
    "decision": "queued",
@@ -8478,14 +8524,16 @@
    "first": "2026-12-07T06:16:00.000Z",
    "decision": "covered",
    "key": "security:microsoft",
-   "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+   "title": "Microsoft Warns of Exploited Exchange Zero-Day",
    "titles": [
-    "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available"
+    "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+    "Microsoft Warns of Exploited Exchange Zero-Day"
    ],
    "links": [
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yZDc5VjVwZXlWaTQ2MGNnck1OQXVnZ1paNldFa0EwQjdLM0w3UFB6Yng2Y0pJX0FLQ1pGZTVCc21OMW41VmU2b0pZNF8xSmY5elAzQnZsYXNNN09pUlAya19BenlZVlRSZUhFUzA0Qk5aRWYzcG1VQnJPM1diYlk?oc=5"
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yZDc5VjVwZXlWaTQ2MGNnck1OQXVnZ1paNldFa0EwQjdLM0w3UFB6Yng2Y0pJX0FLQ1pGZTVCc21OMW41VmU2b0pZNF8xSmY5elAzQnZsYXNNN09pUlAya19BenlZVlRSZUhFUzA0Qk5aRWYzcG1VQnJPM1diYlk?oc=5",
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQ3Z0QWxWcTJIOHhDZlc2NmhjN2o1SFAwMDc0WVpiWnJCNmdCQkZid0RrTlVjSmR6VkFHcExPZ29iTUI5aVhBWEx1cjNPeU83WVU1TkREZGh6OGx5Q1pjaTdvaXpuZ0NMQlN3TUoycTdKSW01d19UYVBWTkhJV214S29n0gGHAUFVX3lxTE5EOFNPMkZpeGFuT3Zqc2xlMUk3Nko0T0hxR0VKQmI1ZTdIVXdvaXdlRzBobkh4QjFKWUNlaVp0cWVzLXZCdlVoWnBweUhlTzVWQkZVejZWUlA5dl9fWnBscHQxRFhZODRxN21yWUplb1lOdVo5cWV5ZldNYS1Sc0plMWJQVTU0NA?oc=5"
    ],
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yZDc5VjVwZXlWaTQ2MGNnck1OQXVnZ1paNldFa0EwQjdLM0w3UFB6Yng2Y0pJX0FLQ1pGZTVCc21OMW41VmU2b0pZNF8xSmY5elAzQnZsYXNNN09pUlAya19BenlZVlRSZUhFUzA0Qk5aRWYzcG1VQnJPM1diYlk?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQ3Z0QWxWcTJIOHhDZlc2NmhjN2o1SFAwMDc0WVpiWnJCNmdCQkZid0RrTlVjSmR6VkFHcExPZ29iTUI5aVhBWEx1cjNPeU83WVU1TkREZGh6OGx5Q1pjaTdvaXpuZ0NMQlN3TUoycTdKSW01d19UYVBWTkhJV214S29n0gGHAUFVX3lxTE5EOFNPMkZpeGFuT3Zqc2xlMUk3Nko0T0hxR0VKQmI1ZTdIVXdvaXdlRzBobkh4QjFKWUNlaVp0cWVzLXZCdlVoWnBweUhlTzVWQkZVejZWUlA5dl9fWnBscHQxRFhZODRxN21yWUplb1lOdVo5cWV5ZldNYS1Sc0plMWJQVTU0NA?oc=5",
    "outlets": [
     "The Hacker News",
     "SecurityWeek",
@@ -8495,8 +8543,8 @@
    "category": "incident",
    "topic": "security-identity",
    "parkOnly": false,
-   "last": "2026-12-07T06:16:00.000Z",
-   "date": "2026-12-07T06:16:00.000Z",
+   "last": "2026-12-07T07:48:45.000Z",
+   "date": "2026-12-07T07:48:45.000Z",
    "score": 11,
    "post": "exchange-server-cve-2026-145693-owa-xss-mitigation"
   },
