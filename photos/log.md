@@ -26,3 +26,4 @@
 - 2026-12-05 | windows-11-update-stuck-failed-fix-0x800f0922 | slides 8 (planned) | fb: https://www.facebook.com/1428744796978054_122129918157497479 | ig: https://www.instagram.com/p/DgjnQHsD7ey/
 - 2026-12-06 | outlook-stuck-in-outbox-fix-not-sending | slides 7 (planned) | fb: https://www.facebook.com/1428744796978054_122130295683497479 | ig: https://www.instagram.com/p/DgmMPLUDEby/
 - 2026-12-07 | find-lost-phone-android-iphone-steps | slides 7 (planned) | fb: https://www.facebook.com/1428744796978054_122130738147497479 | ig: https://www.instagram.com/p/DgoxgMkDk5T/
+- 2026-12-08 | small-business-mfa-rollout-staff-checklist | slides 8 (planned) | fb: https://www.facebook.com/1428744796978054_122131070595497479 | ig: https://www.instagram.com/p/DgrW6qwnIUg/
