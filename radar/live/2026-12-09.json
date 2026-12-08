@@ -2,7 +2,7 @@
  "date": "2026-12-09",
  "title": "Tech news today, 9 December 2026",
  "published": "2026-12-08T19:25:47.558Z",
- "updated": "2026-12-08T19:25:47.558Z",
+ "updated": "2026-12-08T20:26:02.910Z",
  "items": [
   {
    "id": "4a694127",
@@ -116,7 +116,178 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "4d321ba9",
+   "key": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+   "time": "2026-12-08T19:25:19.000Z",
+   "seen": "2026-12-08T20:26:02.910Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
+   "summary": "On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9.5 through 1.31.8 and is fixed in releases 1.31.9 (mainline) and 1.30.7 (stable). These vulnerabilities were identified by the following CVEs: CVE-2026-113425: NGINX ngx_mail_proxy_module vulnerability CVE-2026-121810: NGINX ngx_http_v3_module vulnerability CVE-2026-123007: NGINX ngx_http_v2_module vulnerability CVE-2026-123633: NGINX ngx_http_v2_module vulnerability CVE-2026-123634: NGINX resolver vulnerability For more information, see the nginx Security Advisories . This advisory will be upda",
+   "lines": [
+    "nginx announced a fix on November 18, 2026, for multiple critical vulnerabilities that could lead to remote code execution, identified by five CVEs.",
+    "Affected releases are nginx 1.9.5 through 1.31.8. Fixes are in 1.31.9 (mainline) and 1.30.7 (stable).",
+    "The headline says the vulnerabilities affect Cisco products, so IT teams running nginx should check their versions and review the nginx Security Advisories."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Cisco Security Advisories (PSIRT)",
+    "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1"
+   },
+   "sourceId": "cisco-psirt",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 8,
+   "story": null
+  },
+  {
+   "id": "dd10f9d1",
+   "key": "https://workspaceupdates.googleblog.com/2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html",
+   "time": "2026-12-08T18:53:22.080Z",
+   "seen": "2026-12-08T20:26:02.910Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "“Take notes for me” and meeting transcripts in Google Meet expand to 25 languages",
+   "summary": "Google Meet is expanding spoken language support for “Take notes for me” (for both virtual and in-person meetings ), meeting transcripts , and Meet-generated captions in meeting recordings from 8 languages to 25 languages across web, mobile (Android and iOS), and Google Meet hardware, wherever each feature is supported. Previously, these features were available in English, French, German, Italian, Japanese, Korean, Portuguese (Brazil), and Spanish. Adding 17 new spoken languages, along with European Portuguese and regional variants for Arabic and Mandarin Chinese, enables global and distributed organizations across EMEA and APAC to capture meetings in the local languages their teams and cust",
+   "lines": [
+    "Google Meet is expanding spoken language support for \"Take notes for me,\" meeting transcripts, and Meet-generated captions in recordings from 8 languages to 25 languages.",
+    "The expansion applies to web, Android and iOS, and Google Meet hardware, wherever each feature is supported.",
+    "Organizations across EMEA and APAC can capture meetings in the languages their teams and customers use."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Google Workspace Updates",
+    "url": "http://workspaceupdates.googleblog.com/2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html"
+   },
+   "sourceId": "workspace-updates",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 6,
+   "story": null
+  },
+  {
+   "id": "8a00bb1c",
+   "key": "https://bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports",
+   "time": "2026-12-08T19:34:56.000Z",
+   "seen": "2026-12-08T20:26:02.910Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Texas Workforce Commission down for days amid account hijack reports",
+   "summary": "The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing \"emergency maintenance.\" The outage followed reports from Texas residents that attackers hijacked their accounts overnight, changing email addresses, bank details and MFA settings. [...]",
+   "lines": [
+    "Reported by BleepingComputer: The Texas Workforce Commission has kept its unemployment benefits portal and other online systems offline for days, citing \"emergency maintenance.\"",
+    "The outage followed reports from Texas residents that attackers hijacked their accounts overnight, changing email addresses, bank details and MFA settings.",
+    "IT teams may want to review account recovery and MFA change controls in light of these reports."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 6,
+   "story": null
+  },
+  {
+   "id": "3cbaf965",
+   "key": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption",
+   "time": "2026-12-08T19:45:07.000Z",
+   "seen": "2026-12-08T20:26:02.910Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+   "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+   "lines": [
+    "Reported by TechCrunch: Anthropic has introduced guardrails designed to stop Claude users from researching ways to break widely used encryption algorithms.",
+    "The headline describes the change as a ban on using Claude to research vulnerabilities in widely used encryption.",
+    "Business users planning encryption-related research with Claude should account for this restriction."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+   },
+   "sourceId": "techcrunch",
+   "sourceMax": 3,
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 5,
+   "story": null
+  },
+  {
+   "id": "849e65a5",
+   "key": "https://zdnet.com/tech/december-patch-tuesday-windows-11-update",
+   "time": "2026-12-08T19:33:36.000Z",
+   "seen": "2026-12-08T20:26:02.910Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Microsoft patches 1,329 Windows bugs – and 2 are being exploited",
+   "summary": "Microsoft’s December Patch Tuesday brings several new Windows 11 features like a better Search function, along with security fixes.",
+   "lines": [
+    "Reported by ZDNET: Microsoft's December Patch Tuesday fixes 1,329 Windows bugs, and 2 of them are being exploited.",
+    "The update also brings new Windows 11 features, including a better Search function, along with security fixes.",
+    "Because two of the bugs are reported as exploited, IT teams may want to prioritize those fixes and test the update before wide deployment."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "ZDNET",
+    "url": "https://www.zdnet.com/tech/december-patch-tuesday-windows-11-update/"
+   },
+   "sourceId": "zdnet",
+   "sourceMax": 3,
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 5,
+   "story": null
+  },
+  {
+   "id": "0426b10c",
+   "key": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories",
+   "time": "2026-12-08T19:22:29.000Z",
+   "seen": "2026-12-08T20:26:02.910Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+   "summary": "NYT wants all Grok models trained on its articles destroyed.",
+   "lines": [
+    "Reported by Ars Technica: The New York Times has sued SpaceX over Grok's use of its news content in real time.",
+    "The New York Times wants all Grok models trained on its articles destroyed.",
+    "The case concerns how AI models use publisher content, which may matter to businesses that deploy AI tools."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Ars Technica",
+    "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/"
+   },
+   "sourceId": "ars-technica",
+   "sourceMax": 3,
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
   }
  ],
- "description": "4 technology updates from official sources, updated hourly: Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days; Windows 11 KB5135566 & KB5131087 cumulative updates released; [Launched] Generally Available: Microsoft Azure now available from new cloud region in Taiwan."
+ "description": "10 technology updates from official sources, updated hourly: Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days; Vulnerabilities in nginx Affecting Cisco Products: November 2026; Windows 11 KB5135566 & KB5131087 cumulative updates released."
 }

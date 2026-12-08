@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-08T19:25:47.558Z",
+ "lastScan": "2026-12-08T20:26:02.910Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -801,167 +801,6 @@
    "attempts": 1,
    "slug": "claude-install-artifact-as-app-mac-windows",
    "resultAt": "2026-11-25T03:55:47.127Z"
-  },
-  "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more": {
-   "title": "MCP servers can now ship skills, run tasks, and more with Claude",
-   "link": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
-   "source": "claude-articles",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-11-24T12:00:00.000Z",
-   "updated": null,
-   "summary": "",
-   "first": "2026-11-24T20:23:44.941Z",
-   "score": 7,
-   "reasons": [
-    "+1 source claude-articles",
-    "+3 niche (claude, agents)",
-    "+2 user steps \"how to\"",
-    "+1 plans/price/availability \"plans\""
-   ],
-   "status": "below",
-   "hash": "63c50fe4"
-  },
-  "https://bleepingcomputer.com/news/security/radware-discloses-breach-exposing-customer-cloud-access-keys": {
-   "title": "Radware discloses breach exposing customer cloud access keys",
-   "link": "https://www.bleepingcomputer.com/news/security/radware-discloses-breach-exposing-customer-cloud-access-keys/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-11-24T17:49:05.000Z",
-   "updated": null,
-   "summary": "Cybersecurity company Radware says attackers gained access to some of its customers' account details and cloud access keys through an unsecured internal Cloud WAF (Web Application Firewall) management API that was left exposed online. [...]",
-   "first": "2026-11-24T20:23:44.941Z",
-   "score": 6,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+3 incident \"breach\"",
-    "+1 user data or credentials exposed",
-    "+1 category (Security)"
-   ],
-   "status": "below",
-   "hash": "7c4f0b10"
-  },
-  "https://bleepingcomputer.com/news/security/european-commission-confirms-data-theft-in-eu-academy-breach": {
-   "title": "European Commission confirms data theft in EU Academy breach",
-   "link": "https://www.bleepingcomputer.com/news/security/european-commission-confirms-data-theft-in-eu-academy-breach/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-11-24T16:22:44.000Z",
-   "updated": null,
-   "summary": "The European Commission, the European Union's main executive body, has confirmed that attackers breached its EU Academy online learning hub and stole the personal data of an undisclosed number of users. [...]",
-   "first": "2026-11-24T20:23:44.941Z",
-   "score": 6,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+3 incident \"breach\"",
-    "+1 user data or credentials exposed",
-    "+1 category (Security)"
-   ],
-   "status": "below",
-   "hash": "cab94452"
-  },
-  "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html": {
-   "title": "Simplifying agent access while keeping organizations in control: MCP servers, CLI, standardized usage tiers, and admin policies",
-   "link": "http://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html",
-   "source": "workspace-updates",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-11-24T17:02:59.959Z",
-   "updated": "2026-11-24T17:02:59.959Z",
-   "summary": "As AI agents transform how people work, we want to make it simple for developers to build agentic workflows while keeping organizations in control of their data in Google Workspace. We are making Workspace Model Context Protocol (MCP) servers and the official Workspace CLI generally available alongs",
-   "first": "2026-11-24T20:23:44.941Z",
-   "score": 6,
-   "reasons": [
-    "+1 source workspace-updates",
-    "+3 niche (google workspace, agent)",
-    "+2 launch \"generally available\""
-   ],
-   "status": "below",
-   "hash": "9807bd42"
-  },
-  "https://workspaceupdates.googleblog.com/2026/11/new-study-enhancements-for-flashcards-in-Gemini-Notebook.html": {
-   "title": "New study enhancements for Flashcards in Gemini Notebook",
-   "link": "http://workspaceupdates.googleblog.com/2026/11/new-study-enhancements-for-flashcards-in-Gemini-Notebook.html",
-   "source": "workspace-updates",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-11-24T16:37:41.444Z",
-   "updated": "2026-11-24T16:37:41.444Z",
-   "summary": "We introduced three updates to flashcards in Gemini Notebook to help users better retain information, measure recall speed, and maintain consistent review routines. Images: Flashcards now automatically incorporate relevant images directly from uploaded source materials, providing visual context alon",
-   "first": "2026-11-24T20:23:44.941Z",
-   "score": 7,
-   "reasons": [
-    "+1 source workspace-updates",
-    "+2 niche (gemini)",
-    "+2 launch \"introduced\"",
-    "+2 user steps \"Users can\""
-   ],
-   "status": "below",
-   "hash": "efeb030e"
-  },
-  "https://reuters.com/business/microsoft-declares-code-red-after-historic-outage-internal-memos-show-2026-11-24": {
-   "title": "Internal memos: Microsoft declared a \"Code Red\" drive to overhaul how it prevents and responds to major service failures after the 24-hour Microsoft 365 outage",
-   "link": "https://www.reuters.com/business/microsoft-declares-code-red-after-historic-outage-internal-memos-show-2026-11-24/",
-   "source": "techmeme",
-   "topic": "microsoft-365",
-   "category": "outage",
-   "date": "2026-11-24T16:35:02.000Z",
-   "updated": null,
-   "summary": "Microsoft has declared a “Code Red” drive to overhaul how it prevents and responds to major service failures …",
-   "first": "2026-11-24T20:23:44.941Z",
-   "score": 11,
-   "reasons": [
-    "+6 outage \"outage\"",
-    "+3 major platform (microsoft)",
-    "+1 scale \"major\"",
-    "backlog teams-not-working-today-fix-windows-mac-us",
-    "+1 autocomplete (3)"
-   ],
-   "status": "skipped",
-   "hash": "10910f9d",
-   "families": [
-    "microsoft"
-   ],
-   "backlog": "teams-not-working-today-fix-windows-mac-us",
-   "kind": "new",
-   "extra": true,
-   "taskAt": "2026-11-25T04:43:53.191Z",
-   "attempts": 1,
-   "resultAt": "2026-11-25T04:46:27.832Z",
-   "skipReason": "RADAR-SKIP: covered by /blog/microsoft-365-outage-november-2026-what-to-do (Reuters report on Microsoft's internal \"Code Red\" memos is business news about the Nov 12-13 outage; no new reader action)"
-  },
-  "https://bloomberg.com/news/articles/2026-11-24/xai-founders-unveil-new-ai-startup-to-predict-future-events": {
-   "title": "Three xAI founding members launch Epochal to build AI agents that achieve \"superhuman prediction\"; source: co-founder Guodong Zhang personally invested $100M",
-   "link": "https://www.bloomberg.com/news/articles/2026-11-24/xai-founders-unveil-new-ai-startup-to-predict-future-events",
-   "source": "techmeme",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-11-24T17:25:02.000Z",
-   "summary": "Three founding members of Elon Musk's artificial intelligence business, xAI, have teamed up to build a new AI company …",
-   "first": "2026-11-24T20:23:44.941Z",
-   "score": 11,
-   "reasons": [
-    "+1 trending: Techmeme top headline, Bloomberg"
-   ],
-   "trending": {
-    "key": "milestone:xai",
-    "titles": [
-     "Three xAI founding members launch Epochal to build AI agents that achieve \"superhuman prediction\"; source: co-founder Guodong Zhang personally invested $100M"
-    ],
-    "links": [
-     "https://www.bloomberg.com/news/articles/2026-11-24/xai-founders-unveil-new-ai-startup-to-predict-future-events"
-    ],
-    "outlets": [
-     "Bloomberg"
-    ],
-    "techmeme": true
-   },
-   "trendDay": "2026-11-25",
-   "hash": "64d750df",
-   "status": "parked",
-   "parkedAt": "2026-11-25T03:42:04.583Z"
   },
   "https://bleepingcomputer.com/news/security/rackspace-shuts-down-spot-cloud-platform-after-security-breach": {
    "title": "Rackspace shuts down Spot cloud platform after security breach",
@@ -4216,116 +4055,6 @@
    ],
    "status": "below",
    "hash": "5e55aa22"
-  },
-  "https://ninjaone.com/blog/monitoring-tools-root-cause-analysis": {
-   "title": "How to Use Monitoring Tools for Root Cause Analysis",
-   "link": "https://www.ninjaone.com/blog/monitoring-tools-root-cause-analysis/",
-   "source": "ninjaone-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-05T02:33:04.000Z",
-   "updated": null,
-   "summary": "In complex IT environments, incident resolution is rarely straightforward. Critical data is often fragmented across multiple systems, tools, and teams, making it difficult to see the full picture. You might have infrastructure metrics in one dashboard, application logs in another, and user experienc",
-   "first": "2026-12-05T20:14:09.265Z",
-   "score": -3,
-   "reasons": [
-    "-1 source ninjaone-blog",
-    "+2 user steps \"How to\"",
-    "-4 customer story"
-   ],
-   "status": "below",
-   "hash": "e155f7a4"
-  },
-  "https://ninjaone.com/blog/data-stewardship-in-data-governance": {
-   "title": "How Data Stewards Improve Data Governance and Quality",
-   "link": "https://www.ninjaone.com/blog/data-stewardship-in-data-governance/",
-   "source": "ninjaone-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-05T02:36:33.000Z",
-   "updated": null,
-   "summary": "If you’ve ever pulled a report and realized the numbers don’t match what another team is seeing, you’ve already felt the problem. As your systems grow, keeping data accurate, consistent, and secure can get harder. For example, customer data might live in your CRM, product usage in another tool, and ",
-   "first": "2026-12-05T20:14:09.265Z",
-   "score": -1,
-   "reasons": [
-    "-1 source ninjaone-blog"
-   ],
-   "status": "below",
-   "hash": "eb9f1ee0"
-  },
-  "https://ninjaone.com/blog/ai-in-federal-networking": {
-   "title": "How AI Will Transform Networking in Federal IT Environments",
-   "link": "https://www.ninjaone.com/blog/ai-in-federal-networking/",
-   "source": "ninjaone-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-05T02:29:02.000Z",
-   "updated": null,
-   "summary": "Federal networks now span complex mixes of on-prem infrastructure, cloud platforms, mobile endpoints, and edge systems, all while operating under increasingly strict compliance and zero-trust requirements. Agencies must maintain end-to-end visibility, respond rapidly to incidents, and remain continu",
-   "first": "2026-12-05T20:14:09.265Z",
-   "score": -5,
-   "reasons": [
-    "-1 source ninjaone-blog",
-    "-4 customer story"
-   ],
-   "status": "below",
-   "hash": "7dbc8be4"
-  },
-  "https://ninjaone.com/blog/itil-guiding-principles": {
-   "title": "How to Apply ITIL Guiding Principles to Service Desk Operations",
-   "link": "https://www.ninjaone.com/blog/itil-guiding-principles/",
-   "source": "ninjaone-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-05T02:27:40.000Z",
-   "updated": null,
-   "summary": "Your service desk is where users interact directly with IT. When workflows are rigid, or success is measured only by ticket volume, it becomes difficult to tell whether the service is actually improving or just processing more requests. You may be closing tickets faster, but the same incidents may k",
-   "first": "2026-12-05T20:14:09.265Z",
-   "score": -2,
-   "reasons": [
-    "-1 source ninjaone-blog",
-    "+2 user steps \"How to\"",
-    "-3 corporate/announcement \"Principles\""
-   ],
-   "status": "below",
-   "hash": "3ec8a713"
-  },
-  "https://ninjaone.com/blog/application-portfolio-management": {
-   "title": "How to Build a Roadmap for Application Portfolio Management Success",
-   "link": "https://www.ninjaone.com/blog/application-portfolio-management/",
-   "source": "ninjaone-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-05T02:26:18.000Z",
-   "updated": null,
-   "summary": "Organizations today are grappling with unprecedented application sprawl. According to Zylo’s 2026 SaaS Management Index report, the average organization manages between 162 and 696 SaaS applications, depending on its size. That includes a mix of on-prem and SaaS applications, each with different lic",
-   "first": "2026-12-05T20:14:09.265Z",
-   "score": 1,
-   "reasons": [
-    "-1 source ninjaone-blog",
-    "+2 user steps \"How to\""
-   ],
-   "status": "below",
-   "hash": "28d77e9"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4": {
-   "title": "GLM 5.4 by Z.ai is now generally available on Amazon Bedrock",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-04T21:43:00.000Z",
-   "updated": null,
-   "summary": "Amazon Bedrock now supports GLM 5.4 from Z.ai, a model that extends coding beyond traditional software development to tasks such as building games, creating videos, and designing 3D and mechanical models. Customers using GLM 5.4 on Amazon Bedrock get Z.ai's latest flagship model with the security an",
-   "first": "2026-12-05T20:14:09.265Z",
-   "score": 1,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"generally available\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "c62592ba"
   },
   "https://bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers": {
    "title": "Mixpanel discloses new security breach impacting customers",
@@ -8108,8 +7837,12 @@
     "+2 user action \"mitigate\"",
     "+1 category (Security)"
    ],
-   "status": "queued",
-   "hash": "d2be00fa"
+   "status": "writing",
+   "hash": "d2be00fa",
+   "kind": "new",
+   "extra": false,
+   "taskAt": "2026-12-08T20:26:02.910Z",
+   "attempts": 1
   },
   "https://about.fb.com/news/2026/12/meta-continues-fight-against-sextortion-educating-teens-and-empowering-parents": {
    "title": "Continuing Our Fight Against Sextortion: Educating Teens and Empowering Parents",
@@ -9409,6 +9142,121 @@
    ],
    "status": "below",
    "hash": "1d19d0d6"
+  },
+  "https://bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports": {
+   "title": "Texas Workforce Commission down for days amid account hijack reports",
+   "link": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-08T19:34:56.000Z",
+   "updated": null,
+   "summary": "The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing \"emergency maintenance.\" The outage followed reports from Texas residents that attackers hijacked their accounts overnight, changing email addresses, bank details and MFA ",
+   "first": "2026-12-08T20:26:02.910Z",
+   "score": 6,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+3 incident \"hijack\"",
+    "+1 user data or credentials exposed",
+    "+1 category (Security)"
+   ],
+   "status": "below",
+   "hash": "acf51bb4"
+  },
+  "https://workspaceupdates.googleblog.com/2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html": {
+   "title": "“Take notes for me” and meeting transcripts in Google Meet expand to 25 languages",
+   "link": "http://workspaceupdates.googleblog.com/2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html",
+   "source": "workspace-updates",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-08T18:53:22.080Z",
+   "updated": "2026-12-08T18:53:22.080Z",
+   "summary": "Google Meet is expanding spoken language support for “Take notes for me” (for both virtual and in-person meetings ), meeting transcripts , and Meet-generated captions in meeting recordings from 8 languages to 25 languages across web, mobile (Android and iOS), and Google Meet hardware, wherever each ",
+   "first": "2026-12-08T20:26:02.910Z",
+   "score": 7,
+   "reasons": [
+    "+1 source workspace-updates",
+    "+3 niche (android, google meet)",
+    "+2 launch \"expand to\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "5835efbc"
+  },
+  "https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga": {
+   "title": "New Lightfield detector, fewer Google false positives",
+   "link": "https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga/",
+   "source": "github-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-08T19:32:08.000Z",
+   "updated": null,
+   "summary": "This update expands secret scanning's detection coverage: The post New Lightfield detector, fewer Google false positives appeared first on The GitHub Blog .",
+   "first": "2026-12-08T20:26:02.910Z",
+   "score": -1,
+   "reasons": [
+    "-1 source github-changelog"
+   ],
+   "status": "below",
+   "hash": "c984833d"
+  },
+  "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1": {
+   "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
+   "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+   "source": "cisco-psirt",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-08T19:25:19.000Z",
+   "updated": null,
+   "summary": "On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9.5 through 1.31.8 and is fixed in releases 1.31.9 (mainline) and 1.30.7 (stable). These vulnerabilit",
+   "first": "2026-12-08T20:26:02.910Z",
+   "score": 8,
+   "reasons": [
+    "-1 source cisco-psirt",
+    "+2 vulnerability \"Vulnerabilities\"",
+    "+5 critical flaw in widely used software \"nginx\" / \"critical\"",
+    "+2 user action \"fix\"",
+    "covered by /blog/cisco-expressway-cve-2026-76466-exploited-patch"
+   ],
+   "status": "update-candidate",
+   "hash": "b46c307f",
+   "post": "cisco-expressway-cve-2026-76466-exploited-patch"
+  },
+  "https://changelog.shopify.com/posts/analytics-can-now-count-sessions-that-browser-tracking-misses": {
+   "title": "Analytics can now count sessions that browser tracking misses",
+   "link": "https://changelog.shopify.com/posts/analytics-can-now-count-sessions-that-browser-tracking-misses",
+   "source": "shopify-changelog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-08T20:00:00.000Z",
+   "updated": null,
+   "summary": "What's changing Currently, Shopify counts a session, a visit to your store, when tracking runs in the shopper's browser. Sometimes that tracking doesn't run, for example when an ad blocker or privacy setting stops it, or the page loads slowly, even though the shopper really did visit your store. Sta",
+   "first": "2026-12-08T20:26:02.910Z",
+   "score": -2,
+   "reasons": [
+    "-2 source shopify-changelog"
+   ],
+   "status": "below",
+   "hash": "c084fbb5"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development": {
+   "title": "How CentralSquare builds and tests software with AI-driven development",
+   "link": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/",
+   "source": "aws-ml-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-08T19:52:51.000Z",
+   "updated": null,
+   "summary": "CentralSquare Technologies applied the AI-Driven Development Lifecycle across five hands-on AWS workshops, using Kiro and Claude Code with Anthropic Claude models on Amazon Bedrock. Learn the practices their engineering teams used to bring AI into real work, and where the approach did not fit.",
+   "first": "2026-12-08T20:26:02.910Z",
+   "score": -5,
+   "reasons": [
+    "-3 source aws-ml-blog",
+    "+2 niche (claude)",
+    "-4 customer story"
+   ],
+   "status": "below",
+   "hash": "6575836c"
   }
  },
  "devices": {
@@ -9634,13 +9482,16 @@
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yZDc5VjVwZXlWaTQ2MGNnck1OQXVnZ1paNldFa0EwQjdLM0w3UFB6Yng2Y0pJX0FLQ1pGZTVCc21OMW41VmU2b0pZNF8xSmY5elAzQnZsYXNNN09pUlAya19BenlZVlRSZUhFUzA0Qk5aRWYzcG1VQnJPM1diYlk?oc=5",
     "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQ3Z0QWxWcTJIOHhDZlc2NmhjN2o1SFAwMDc0WVpiWnJCNmdCQkZid0RrTlVjSmR6VkFHcExPZ29iTUI5aVhBWEx1cjNPeU83WVU1TkREZGh6OGx5Q1pjaTdvaXpuZ0NMQlN3TUoycTdKSW01d19UYVBWTkhJV214S29n0gGHAUFVX3lxTE5EOFNPMkZpeGFuT3Zqc2xlMUk3Nko0T0hxR0VKQmI1ZTdIVXdvaXdlRzBobkh4QjFKWUNlaVp0cWVzLXZCdlVoWnBweUhlTzVWQkZVejZWUlA5dl9fWnBscHQxRFhZODRxN21yWUplb1lOdVo5cWV5ZldNYS1Sc0plMWJQVTU0NA?oc=5",
     "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
-    "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWUGJxTXBLWU1mX2dkLS1tSmY2T1lPd010VTcxUU1TM3hnUmpmdDRTUXdZd2ZaakpQeVpwcmEwZzJONHpCNmpHYnhDV2J6UWV5WFJHaDBYVERETmdBZ3N5aEl2NXRRcWlCOUlJWVlyWXJMV3BlcEltTVZDdw?oc=5"
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWUGJxTXBLWU1mX2dkLS1tSmY2T1lPd010VTcxUU1TM3hnUmpmdDRTUXdZd2ZaakpQeVpwcmEwZzJONHpCNmpHYnhDV2J6UWV5WFJHaDBYVERETmdBZ3N5aEl2NXRRcWlCOUlJWVlyWXJMV3BlcEltTVZDdw?oc=5",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQkZTcTZQdGVSLXFuQ2RhSnFMNUV6OTg5OEhPYmpmTjBwTzV3UjdMZEEyQ2xEcTlaeHhDcmpKcmpRUW5ZQVdPaGNhOWhCblFnaGwyQVZWOFlQX0tzRUNtNWJaTU1keFpmb0pWek1aS3c0SFQ3NF9uU0J2eHFSTFB2aGVuRlJleEhJRzVBaTNpUWF4bC12eUkyVVdVM2RVTmpKN1RyYUM3QVlDYWtHR21sblNtUUY4dkZLcVRn?oc=5"
    ],
    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
    "outlets": [
-    "The Register",
+    "ZDNet",
     "BleepingComputer",
-    "The Hacker News"
+    "The Hacker News",
+    "SecurityWeek",
+    "Dark Reading"
    ],
    "techmeme": false,
    "category": "incident",
@@ -9648,7 +9499,7 @@
    "parkOnly": false,
    "last": "2026-12-08T19:03:53.000Z",
    "date": "2026-12-08T19:03:53.000Z",
-   "score": 11,
+   "score": 13,
    "post": "exchange-server-cve-2026-145693-owa-xss-mitigation"
   },
   "security:exchange server|88b499c": {
