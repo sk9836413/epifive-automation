@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-08T09:24:06.385Z",
+ "lastScan": "2026-12-08T10:24:19.395Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -762,61 +762,6 @@
    "attempts": 1,
    "slug": "entra-choose-your-own-telephony-provider-setup",
    "resultAt": "2026-11-24T20:38:00.893Z"
-  },
-  "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control": {
-   "title": "Introducing Muse in the UK: A Personal AI Agent You Control",
-   "link": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/",
-   "source": "meta-newsroom",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-11-24T06:00:40.000Z",
-   "updated": null,
-   "summary": "Muse is now in the UK: a personal AI agent that doesn't just answer questions, but one that you can task to get things done on your behalf The post Introducing Muse in the UK: A Personal AI Agent You Control appeared first on Meta Newsroom .",
-   "first": "2026-11-24T09:40:16.115Z",
-   "score": 11,
-   "reasons": [
-    "+1 niche (agent)",
-    "+2 launch \"Introducing\"",
-    "+2 user steps \"you can\"",
-    "+1 launch in the headline",
-    "+1 trending: Techmeme top headline, no reputable outlet named"
-   ],
-   "status": "parked",
-   "hash": "1d63db0",
-   "trending": {
-    "key": "milestone:meta",
-    "titles": [
-     "Meta rolls out Muse to UK adults to help with everyday tasks, the first Big Tech company to launch an AI agent in the UK; UK watchdogs have warned about agents"
-    ],
-    "links": [
-     "https://www.politico.eu/article/meta-ai-agent-muse-launch-uk/"
-    ],
-    "outlets": [],
-    "techmeme": true
-   },
-   "trendDay": "2026-11-24",
-   "parkedAt": "2026-11-24T09:40:16.115Z"
-  },
-  "https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control": {
-   "title": "Muse Now Available in the UK: Muse Does the Work, You Stay in Control",
-   "link": "https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control/",
-   "source": "meta-newsroom",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-11-24T06:00:04.000Z",
-   "updated": null,
-   "summary": "Muse, Meta’s personal AI agent, is now available to adults in the UK. Think of it as a helping hand for the jobs that pile up, like chasing a refund, renewing car insurance or keeping on top of the school calendar. To get those jobs done you can connect Muse to the apps you already use, from your em",
-   "first": "2026-11-24T09:40:16.115Z",
-   "score": 7,
-   "reasons": [
-    "+1 niche (agent)",
-    "+2 launch \"Now Available\"",
-    "+2 user steps \"you can\"",
-    "+1 plans/price/availability \"available to\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "d2208e7f"
   },
   "https://thehackernews.com/2026/11/microsoft-fixes-azure-api-management.html": {
    "title": "Microsoft Fixes Azure API Management Classic Flaw as Actor Targets Customer Secrets",
@@ -8215,6 +8160,82 @@
    ],
    "status": "below",
    "hash": "a80c6de8"
+  },
+  "https://bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers": {
+   "title": "Australia Post discloses data breach affecting 5 million customers",
+   "link": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-08T09:57:06.000Z",
+   "updated": null,
+   "summary": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
+   "first": "2026-12-08T10:24:19.395Z",
+   "score": 8,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+3 incident \"breach\"",
+    "+2 large scale \"5 million\"",
+    "+1 user data or credentials exposed",
+    "+1 category (Security)"
+   ],
+   "status": "below",
+   "hash": "80153fc5"
+  },
+  "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html": {
+   "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+   "link": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-08T08:48:17.000Z",
+   "updated": null,
+   "summary": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move follows an attack late last week in which the infrastructure software maker's own automation accounts were used to run credential-stealing co",
+   "first": "2026-12-08T10:24:19.395Z",
+   "score": 6,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"stealing\"",
+    "+2 user action \"Urges Users\""
+   ],
+   "status": "below",
+   "hash": "26e7df9a"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64149": {
+   "title": "Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 – Mogaveera Co-operative Bank Ltd., Bombay – Extension of Period",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64149",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-08T15:25:00.000Z",
+   "updated": null,
+   "summary": "The Reserve Bank of India issued Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 to Mogaveera Co-operative Bank Ltd., Bombay vide Directive No. CO.DOS.SED.No.S1887/12-22-144/2026-2027 dated June 11, 2026, for a period of six months up to close of business on Dec",
+   "first": "2026-12-08T10:24:19.395Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"India\""
+   ],
+   "status": "below",
+   "hash": "4d922e36"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64148": {
+   "title": "Result of Yield/Price Based Auction of State Government Securities",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64148",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-08T14:55:00.000Z",
+   "updated": null,
+   "summary": "Sr. No State/UT Amount to be raised (₹ Crore) Amount Accepted (₹ Crore) Cut off Price (₹)/ Yield (%) Tenor (Year) 1. Assam 1000 1000 100.63/8.0096 Re-issue of 8.10% Assam SGS 2037, issued on October 14, 2026 2. Bihar* 2000 2000 100.29/8.0680 Re-issue of 8.10% Bihar SGS 2044, issued on November 11, 2",
+   "first": "2026-12-08T10:24:19.395Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"Price\""
+   ],
+   "status": "below",
+   "hash": "23034fe9"
   }
  },
  "devices": {

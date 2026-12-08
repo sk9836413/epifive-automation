@@ -2,7 +2,7 @@
  "date": "2026-12-08",
  "title": "Tech news today, 8 December 2026",
  "published": "2026-12-07T19:43:59.657Z",
- "updated": "2026-12-08T09:24:06.385Z",
+ "updated": "2026-12-08T10:24:19.395Z",
  "items": [
   {
    "id": "d0e09762",
@@ -762,7 +762,62 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "ce8d16c3",
+   "key": "https://bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers",
+   "time": "2026-12-08T09:57:06.000Z",
+   "seen": "2026-12-08T10:24:19.395Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Australia Post discloses data breach affecting 5 million customers",
+   "summary": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
+   "lines": [
+    "Reported by BleepingComputer: Australia Post has disclosed a data breach in which attackers stole data of 5 million customers and 335,000 current and former employees.",
+    "IT teams and business users that hold customer or staff data may want to review their own exposure to breaches at service providers."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 8,
+   "story": null
+  },
+  {
+   "id": "3846db54",
+   "key": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+   "time": "2026-12-08T08:48:17.000Z",
+   "seen": "2026-12-08T10:24:19.395Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+   "summary": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move follows an attack late last week in which the infrastructure software maker's own automation accounts were used to run credential-stealing code in its repositories, researchers found. So far, \"we have not identified evidence that",
+   "lines": [
+    "Reported by The Hacker News: HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products.",
+    "The move follows an attack in which the company's own automation accounts were used to run credential-stealing code in its repositories, researchers found.",
+    "IT teams that run automated Terraform or Vault upgrades may need to review those pipelines while the company's advice remains in effect."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 6,
+   "story": null
   }
  ],
- "description": "26 technology updates from official sources, updated hourly: Hackers flood GitHub with fake Windows apps to spread infostealers; SpaceX and Tesla terminate merger talks after valuation clash; Transcript: Nvidia's board asked Tim Teter whether he would resign if it reinstated Jensen Huang as CEO; Tet"
+ "description": "28 technology updates from official sources, updated hourly: Hackers flood GitHub with fake Windows apps to spread infostealers; SpaceX and Tesla terminate merger talks after valuation clash; Transcript: Nvidia's board asked Tim Teter whether he would resign if it reinstated Jensen Huang as CEO; Tet"
 }
