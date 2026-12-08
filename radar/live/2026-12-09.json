@@ -2,7 +2,7 @@
  "date": "2026-12-09",
  "title": "Tech news today, 9 December 2026",
  "published": "2026-12-08T19:25:47.558Z",
- "updated": "2026-12-08T21:26:15.720Z",
+ "updated": "2026-12-08T22:26:26.905Z",
  "items": [
   {
    "id": "4a694127",
@@ -469,7 +469,64 @@
    "ai": null,
    "score": 10,
    "story": "trend:milestone:apple"
+  },
+  {
+   "id": "e147079c",
+   "key": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs",
+   "time": "2026-12-08T21:48:06.000Z",
+   "seen": "2026-12-08T22:26:26.905Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Secret scanning for GitHub Actions workflow logs is generally available",
+   "summary": "Secret scanning alerts for GitHub Actions workflow logs are now generally available. They flag supported secrets exposed in workflow logs, in addition to the masking that Actions already applies. The post Secret scanning for GitHub Actions workflow logs is generally available appeared first on The GitHub Blog .",
+   "lines": [
+    "Secret scanning alerts for GitHub Actions workflow logs are now generally available.",
+    "The alerts flag supported secrets exposed in workflow logs, in addition to the masking that Actions already applies.",
+    "IT teams can detect supported secrets that appear in workflow logs, beyond the masking Actions already provides."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "GitHub Changelog",
+    "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/"
+   },
+   "sourceId": "github-changelog",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "aa9feb88",
+   "key": "https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api",
+   "time": "2026-12-08T21:56:25.000Z",
+   "seen": "2026-12-08T22:26:26.905Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Manage custom pattern dry runs via REST API",
+   "summary": "You can now start, monitor, and request cancellation of secret scanning custom pattern dry runs with the REST API. The post Manage custom pattern dry runs via REST API appeared first on The GitHub Blog .",
+   "lines": [
+    "GitHub now lets users start, monitor, and request cancellation of secret scanning custom pattern dry runs through the REST API.",
+    "Teams that automate secret scanning can manage custom pattern dry runs programmatically."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "GitHub Changelog",
+    "url": "https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api/"
+   },
+   "sourceId": "github-changelog",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "16 technology updates from official sources, updated hourly: Sources: database management startup ClickHouse is in talks to raise ~$500M at a $25B valuation, up from $15B in January; it has 4,000 customers, including Meta; Sources: Apple is pushing to launch a HomeView version with a robotic arm tha"
+ "description": "18 technology updates from official sources, updated hourly: Sources: database management startup ClickHouse is in talks to raise ~$500M at a $25B valuation, up from $15B in January; it has 4,000 customers, including Meta; Sources: Apple is pushing to launch a HomeView version with a robotic arm tha"
 }
