@@ -9176,6 +9176,34 @@
    "status": "queued",
    "patchTuesday": "2026-12",
    "backlog": "patch-tuesday-december-2026"
+  },
+  "https://status.cloud.microsoft/#2026-12-08-some-users-may-be-unable-to-send-email-messages-to-intended-": {
+   "title": "Some users may be unable to send email messages to intended recipients through Outlook.com",
+   "link": "https://status.cloud.microsoft/#2026-12-08-some-users-may-be-unable-to-send-email-messages-to-intended-",
+   "source": "status-m365-consumer",
+   "topic": "microsoft-365",
+   "category": "outage",
+   "date": "2026-12-08T18:35:53.240Z",
+   "updated": "2026-12-08T18:35:53.240Z",
+   "summary": "User impact: Users may be unable to send email messages to intended recipients through Outlook.com. More info: Users may be returned a Non-Delivery Report (NDR). Current status: Our service monitors alerted us to impact to a subset of users who may be unable to send messages to intended recipients i",
+   "first": "2026-12-08T18:40:39.788Z",
+   "score": 11,
+   "reasons": [
+    "+6 status-page incident \"service degradation\"",
+    "+3 major platform (microsoft)",
+    "+2 large incident (impact major, 0 service(s))",
+    "backlog teams-not-working-today-fix-windows-mac-us"
+   ],
+   "status": "writing",
+   "hash": "544ca857",
+   "families": [
+    "microsoft"
+   ],
+   "backlog": "teams-not-working-today-fix-windows-mac-us",
+   "kind": "new",
+   "extra": false,
+   "taskAt": "2026-12-08T18:40:39.788Z",
+   "attempts": 1
   }
  },
  "devices": {
@@ -9192,12 +9220,6 @@
   }
  },
  "trendBudget": {
-  "2026-12-01": [
-   "Amazon's Eero debuts Eero Enterprise, a cloud-managed Wi-Fi and networking syste",
-   "Nvidia announces an AI infrastructure buildout in Israel, working with Crusoe, H",
-   "Sources: OpenAI has been struggling to close a $20B round at a $1.25T valuation,",
-   "Nvidia unveils Nemotron 4, its new open-weight frontier models, and a decision m"
-  ],
   "2026-12-02": [
    "Google unveils Favorites, combining Preferred Sources in Search and Follows in D",
    "Anthropic shakes off post-IPO slump to surpass debut opening price",
@@ -9225,7 +9247,8 @@
    "Sheets canvas is now available in 28 additional languages",
    "Meta launches Muse Ember 1.1, saying it is smarter across agents, coding, and mu",
    "Google unveils Nano Banana 3 image model supporting transparency and layers"
-  ]
+  ],
+  "2026-12-09": []
  },
  "trends": {
   "ipo:anthropic|3550a7b0": {
@@ -9512,5 +9535,5 @@
    }
   ]
  },
- "lastLaneScan": "2026-12-07T23:07:39.113Z"
+ "lastLaneScan": "2026-12-08T18:40:39.788Z"
 }
