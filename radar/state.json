@@ -8224,12 +8224,14 @@
     "+1 category (Security)",
     "+1 autocomplete (5)"
    ],
-   "status": "writing",
+   "status": "skipped",
    "hash": "56374a9e",
    "kind": "new",
    "extra": true,
    "taskAt": "2026-12-08T21:26:15.720Z",
-   "attempts": 1
+   "attempts": 1,
+   "resultAt": "2026-12-08T21:28:58.000Z",
+   "skipReason": "RADAR-SKIP: news only (vendor-sponsored best-practice piece on zero-day layers, no specific incident or primary source)"
   },
   "https://crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense": {
    "title": "CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense",
@@ -9827,5 +9829,5 @@
    }
   ]
  },
- "lastLaneScan": "2026-12-08T18:40:39.788Z"
+ "lastLaneScan": "2026-12-08T21:41:30.075Z"
 }
