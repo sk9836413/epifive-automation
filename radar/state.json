@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-08T00:49:31.212Z",
+ "lastScan": "2026-12-08T01:23:00.649Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -7654,6 +7654,226 @@
    ],
    "status": "below",
    "hash": "a1599283"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=582698": {
+   "title": "Microsoft Purview: DLP for Microsoft Foundry agents",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582698",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-08T00:19:29.000Z",
+   "updated": "2026-12-08T00:19:29.000Z",
+   "summary": "Admins can now use Microsoft Purview Data Loss Prevention (DLP) to protect sensitive data in interactions with agents built in Microsoft Foundry. Create a DLP policy for the Agents location, scope it to specific agents, and block sensitive information in user prompts, agent responses, and supported ",
+   "first": "2026-12-08T01:23:00.649Z",
+   "score": -2,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+2 niche (defender, agents)",
+    "+2 user steps \"Admins can\"",
+    "-5 category (In development, General Availability, Preview)",
+    "backlog purview-dlp-copilot-prompts-sensitive-info",
+    "covered by /blog/purview-dlp-microsoft-365-copilot"
+   ],
+   "status": "duplicate",
+   "hash": "db7ea0bb",
+   "backlog": "purview-dlp-copilot-prompts-sensitive-info",
+   "post": "purview-dlp-microsoft-365-copilot"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=582579": {
+   "title": "OneNote: Dark Mode in OneNote for the web",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582579",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-08T00:19:29.000Z",
+   "updated": "2026-12-08T00:19:29.000Z",
+   "summary": "Users can turn on Dark Mode in OneNote for the web from View > Dark Mode. The ribbon, navigation pane and page switch to a dark color scheme, text and ink colors are adjusted so they stay readable, and OneNote remembers each user's choice. Notebook content is not changed. GA date: January CY2027",
+   "first": "2026-12-08T01:23:00.649Z",
+   "score": -3,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+2 user steps \"Users can\"",
+    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
+   ],
+   "status": "below",
+   "hash": "458d68fb"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=582565": {
+   "title": "Microsoft Teams: Spot network issues before your Teams event with expanded support for 1080p resolution",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582565",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-08T00:19:29.000Z",
+   "updated": "2026-12-08T00:19:29.000Z",
+   "summary": "Check whether your network is ready for your next Teams event at the resolution you plan to use. IT admins can now choose between 720p and 1080p (4 Mbps) when scheduling a silent test for Teams events in the Teams admin center. This helps you assess bandwidth needs, evaluate network performance, and",
+   "first": "2026-12-08T01:23:00.649Z",
+   "score": -3,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+2 niche (microsoft teams)",
+    "+2 user steps \"admins can\"",
+    "+1 plans/price/availability \"plan\"",
+    "-3 corporate/announcement \"event\"",
+    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
+   ],
+   "status": "below",
+   "hash": "f4d70fc3"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=581741": {
+   "title": "Planner: Measurable goals in Microsoft Planner",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581741",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-08T00:19:29.000Z",
+   "updated": "2026-12-08T00:19:29.000Z",
+   "summary": "Define and track measurable outcomes for your goals in Planner. Set initial, target, current, and aspirational values, and capture progress updates in Notes. View current values directly in the Goals grid, open goal details to make updates, and include the new fields when exporting goals to Excel. G",
+   "first": "2026-12-08T01:23:00.649Z",
+   "score": -4,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+1 niche (excel)",
+    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
+   ],
+   "status": "below",
+   "hash": "cca76849"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=581730": {
+   "title": "SharePoint: SharePoint setting modernization",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581730",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-08T00:19:29.000Z",
+   "updated": "2026-12-08T00:19:29.000Z",
+   "summary": "Classic SharePoint site settings pages will be updated to match the modern SharePoint visual style. As part of this update, the Site Settings page will use a two-level menu instead of a list of links, making it easier for you to find settings by category. The settings and the data behind them won’t ",
+   "first": "2026-12-08T01:23:00.649Z",
+   "score": -4,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+1 niche (sharepoint)",
+    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
+   ],
+   "status": "below",
+   "hash": "2636d330"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=580882": {
+   "title": "Dynamics 365 Contact Center: Queued webhook recovery for messaging API",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=580882",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-08T00:19:29.000Z",
+   "updated": "2026-12-08T00:19:29.000Z",
+   "summary": "Queued webhook recovery enables messaging API customers to receive and process messages sent by their contact center representatives while the customer's webhook service was offline. When a customer's webhook service stops responding, Dynamics 365 Contact Center will queue any pending messages for u",
+   "first": "2026-12-08T01:23:00.649Z",
+   "score": -6,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "-1 narrow audience \"API\"",
+    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
+   ],
+   "status": "below",
+   "hash": "f5008f03"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=580461": {
+   "title": "Dynamics 365 Contact Center: Contact Center Workspace Embedded experience",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=580461",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-08T00:19:29.000Z",
+   "updated": "2026-12-08T00:19:29.000Z",
+   "summary": "Contact Center Workspace is a new, performance-oriented experience that embeds in a customer’s CRM, including Salesforce. Rebuilt from the ground up around contact center workflows, it brings incoming requests, active sessions, customer context, and transfers into one streamlined interface. By reduc",
+   "first": "2026-12-08T01:23:00.649Z",
+   "score": -5,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
+   ],
+   "status": "below",
+   "hash": "d80a8fdf"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=575273": {
+   "title": "Microsoft Contact Center Intelligence: conversational agent builder",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=575273",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-08T00:18:46.000Z",
+   "updated": "2026-12-08T00:18:46.000Z",
+   "summary": "The new Contact Center Intelligence Conversational Agent Builder provides an end-to-end experience for creating and managing omnichannel conversational agents across voice and chat. Makers can author, test, evaluate, deploy, and monitor agents through a purpose-built conversational AI experience acc",
+   "first": "2026-12-08T01:23:00.649Z",
+   "score": 2,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+3 niche (copilot, agent)"
+   ],
+   "status": "below",
+   "hash": "e08ed420"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=573289": {
+   "title": "Microsoft Copilot (Microsoft 365): Dataverse Data Available in Agent Builder Declarative Agents",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=573289",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-08T00:18:46.000Z",
+   "updated": "2026-12-08T00:18:46.000Z",
+   "summary": "Makers can now select Power Apps and Dynamics 365 data as a knowledge data source when creating and editing Declarative Agents built in Agent Builder. GA date: November CY2026 Preview date: September CY2026",
+   "first": "2026-12-08T01:23:00.649Z",
+   "score": 6,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+4 niche (copilot, microsoft 365, agent)",
+    "+2 launch \"Available in\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "852ea80e"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/msk-express-deleterecords-api": {
+   "title": "Amazon MSK Express brokers now support Apache Kafka DeleteRecords API",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/msk-express-deleterecords-api/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-07T22:21:00.000Z",
+   "updated": null,
+   "summary": "Amazon Managed Streaming for Apache Kafka ( Amazon MSK ) now supports the DeleteRecords API on Express brokers. DeleteRecords API allows applications to delete records before a specified offset in a topic partition. This allows customers to reduce storage costs by removing data that has been consume",
+   "first": "2026-12-08T01:23:00.649Z",
+   "score": 0,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now support\"",
+    "+1 launch in the headline",
+    "-1 narrow audience \"API\""
+   ],
+   "status": "below",
+   "hash": "e03425ed"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-5-5-japan-cris": {
+   "title": "Claude Sonnet 5.5 on Amazon Bedrock cross-Region inference is now available in Japan",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-5-5-japan-cris/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-07T08:00:00.000Z",
+   "updated": null,
+   "summary": "Anthropic's Claude Sonnet 5.5 is now available on Amazon Bedrock with Japan cross-Region inference. Customers in Asia Pacific (Tokyo) and Asia Pacific (Osaka) can now use Claude Sonnet 5.5 while keeping inference processing within Japan. With the Japan geographic inference profile, Amazon Bedrock ro",
+   "first": "2026-12-08T01:23:00.649Z",
+   "score": 4,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 niche (claude)",
+    "+2 launch \"now available\"",
+    "+1 plans/price/availability \"Region\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "cd196c7a",
+   "story": "ai:claude sonnet 5.5:release"
   }
  },
  "devices": {
