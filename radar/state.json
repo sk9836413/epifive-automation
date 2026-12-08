@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-08T03:23:17.186Z",
+ "lastScan": "2026-12-08T04:23:25.773Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -734,29 +734,6 @@
    "attempts": 1,
    "slug": "cross-tenant-free-busy-xtap-migration",
    "resultAt": "2026-11-24T03:53:10.562Z"
-  },
-  "https://microsoft.com/microsoft-365/roadmap?id=580889": {
-   "title": "Microsoft Copilot (Microsoft 365): The more you use Copilot in Office the better it gets",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=580889",
-   "source": "m365-roadmap",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-11-24T00:13:11.000Z",
-   "updated": "2026-11-24T00:13:11.000Z",
-   "summary": "Copilot in Word, Excel, PowerPoint, and Workspaces across Copilot App and OneNote will use memory to learn your work patterns and personalize responses. With memory, Copilot can offer more relevant suggestions, hold the pen in a way that represents you, and adapt to your preferences over time GA dat",
-   "first": "2026-11-24T03:43:45.804Z",
-   "score": -2,
-   "reasons": [
-    "-1 source m365-roadmap",
-    "+4 niche (copilot, microsoft 365, excel)",
-    "-5 category (In development, Current Channel, General Availability)",
-    "backlog mimecast-vs-proofpoint-vs-defender-office-365",
-    "covered by /blog/copilot-chat-vs-microsoft-365-copilot-what-business-pays-for"
-   ],
-   "status": "duplicate",
-   "hash": "4e597939",
-   "backlog": "mimecast-vs-proofpoint-vs-defender-office-365",
-   "post": "copilot-chat-vs-microsoft-365-copilot-what-business-pays-for"
   },
   "https://thenewstack.io/aws-strands-decider-v2": {
    "title": "AWS debuts Strands Decider v2, a family of five open decision models based on Google's Gemma 4, ranging from 2B to 31B parameters, under the Apache 2.0 license",
@@ -7874,6 +7851,44 @@
    "status": "below",
    "hash": "cd196c7a",
    "story": "ai:claude sonnet 5.5:release"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64146": {
+   "title": "Money Market Operations as on December 07, 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64146",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-08T09:00:00.000Z",
+   "updated": null,
+   "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 8,04,312.44 5.99 1.00-6.50 I. Call Money 17,113.25 6.06 4.30-6.20 II. Triparty Repo 5,83,471.90 5.97 5.00-6.25 III. Market Repo 1,94,855.74 6.02 1",
+   "first": "2026-12-08T04:23:25.773Z",
+   "score": -1,
+   "reasons": [
+    "-1 source rbi-press"
+   ],
+   "status": "below",
+   "hash": "de748679"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/free-tier-credits-amplify-dynamodb": {
+   "title": "AWS Free Tier adds new ways to earn credits with AWS Amplify and Amazon DynamoDB",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/free-tier-credits-amplify-dynamodb/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-07T08:00:00.000Z",
+   "updated": null,
+   "summary": "New AWS customers can now earn AWS Free Tier credits with two new activities: deploying a full-stack web app with AWS Amplify and creating a table with Amazon DynamoDB. Each activity guides you step by step from the AWS Console Home so you can get hands-on with AWS services. With seven activities av",
+   "first": "2026-12-08T04:23:25.773Z",
+   "score": 4,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+1 niche (agent)",
+    "+2 launch \"launch\"",
+    "+2 user steps \"step by step\"",
+    "+1 plans/price/availability \"Free\""
+   ],
+   "status": "below",
+   "hash": "62b56768"
   }
  },
  "devices": {
