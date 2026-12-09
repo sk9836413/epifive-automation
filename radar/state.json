@@ -10365,12 +10365,14 @@
     "contains claims: label them as claims",
     "+2 corroborated by mc-merill, bleepingcomputer (windows)"
    ],
-   "status": "writing",
+   "status": "published",
    "hash": "2a017e6",
    "kind": "new",
    "extra": true,
    "taskAt": "2026-12-09T20:31:15.951Z",
-   "attempts": 1
+   "attempts": 1,
+   "slug": "iis2bleed-cve-2026-145705-http-sys-iis-what-to-do",
+   "resultAt": "2026-12-09T20:41:43.670Z"
   },
   "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html": {
    "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
@@ -11902,8 +11904,8 @@
    "topic": "microsoft-365",
    "category": "outage",
    "date": "2026-12-09T18:37:22.443Z",
-   "updated": "2026-12-09T18:37:22.443Z",
-   "summary": "User impact: Users may be unable to send email messages to intended recipients through Outlook.com. More info: Users may be returned a Non-Delivery Report (NDR). Current status: We've identified problematic traffic contributing to impact and we're implementing remediation actions to block problemati",
+   "updated": "2026-12-09T21:03:21.877Z",
+   "summary": "User impact: Users may be unable to send email messages to intended recipients through Outlook.com. More info: Users may be returned a Non-Delivery Report (NDR). Final status: After further review, we've determined that the Outlook.com service is operating as expected and that no broad mail flow imp",
    "first": "2026-12-09T18:40:43.534Z",
    "score": 11,
    "reasons": [
@@ -11912,18 +11914,19 @@
     "+2 large incident (impact major, 0 service(s))",
     "backlog teams-not-working-today-fix-windows-mac-us"
    ],
-   "status": "published",
-   "hash": "48e019c5",
+   "status": "writing",
+   "hash": "7069c050",
    "families": [
     "microsoft"
    ],
    "backlog": "teams-not-working-today-fix-windows-mac-us",
-   "kind": "new",
+   "kind": "update",
    "extra": false,
-   "taskAt": "2026-12-09T18:40:43.534Z",
-   "attempts": 1,
+   "taskAt": "2026-12-09T21:06:14.087Z",
+   "attempts": 2,
    "slug": "outlook-com-cant-send-email-ndr-december-2026",
-   "resultAt": "2026-12-09T18:50:59.110Z"
+   "resultAt": "2026-12-09T18:50:59.110Z",
+   "update": "close"
   },
   "https://techcommunity.microsoft.com/t5/exchange-team-blog/teams-typing-indicator-sequence/ba-p/4580418": {
    "title": "Teams typing indicator sequence",
@@ -12508,5 +12511,5 @@
    }
   ]
  },
- "lastLaneScan": "2026-12-09T18:40:43.534Z"
+ "lastLaneScan": "2026-12-09T21:06:14.087Z"
 }
