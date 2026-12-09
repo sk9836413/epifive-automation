@@ -10727,12 +10727,15 @@
     "+1 category (Security)",
     "+2 corroborated by thn (ivanti)"
    ],
-   "status": "writing",
+   "status": "parked",
    "hash": "d162dd08",
    "kind": "new",
    "extra": false,
    "taskAt": "2026-12-09T18:30:38.754Z",
-   "attempts": 1
+   "attempts": 1,
+   "resultAt": "2026-12-09T18:33:51.761Z",
+   "skipReason": "RADAR-SKIP: Ivanti ITSM advisory page (hub.ivanti.com) renders only with JavaScript and could not be read, and the CVE IDs in the report could not be confirmed on any other source, so no primary-sourc",
+   "parkedAt": "2026-12-09T18:40:43.534Z"
   },
   "https://blogs.vmware.com/cloud-foundation/2026/12/09/modernizing-infrastructure-plan-your-vmware-cloud-foundation-9-1-2-upgrade-sequence": {
    "title": "Modernizing Infrastructure: Plan Your VMware Cloud Foundation 9.1.2 Upgrade Sequence",
@@ -11881,6 +11884,34 @@
    ],
    "status": "below",
    "hash": "f0db7bbb"
+  },
+  "https://status.cloud.microsoft/#2026-12-09-some-users-may-be-unable-to-send-email-messages-to-intended-": {
+   "title": "Some users may be unable to send email messages to intended recipients through Outlook.com",
+   "link": "https://status.cloud.microsoft/#2026-12-09-some-users-may-be-unable-to-send-email-messages-to-intended-",
+   "source": "status-m365-consumer",
+   "topic": "microsoft-365",
+   "category": "outage",
+   "date": "2026-12-09T18:37:22.443Z",
+   "updated": "2026-12-09T18:37:22.443Z",
+   "summary": "User impact: Users may be unable to send email messages to intended recipients through Outlook.com. More info: Users may be returned a Non-Delivery Report (NDR). Current status: We've identified problematic traffic contributing to impact and we're implementing remediation actions to block problemati",
+   "first": "2026-12-09T18:40:43.534Z",
+   "score": 11,
+   "reasons": [
+    "+6 status-page incident \"service degradation\"",
+    "+3 major platform (microsoft)",
+    "+2 large incident (impact major, 0 service(s))",
+    "backlog teams-not-working-today-fix-windows-mac-us"
+   ],
+   "status": "writing",
+   "hash": "48e019c5",
+   "families": [
+    "microsoft"
+   ],
+   "backlog": "teams-not-working-today-fix-windows-mac-us",
+   "kind": "new",
+   "extra": false,
+   "taskAt": "2026-12-09T18:40:43.534Z",
+   "attempts": 1
   }
  },
  "devices": {
@@ -12195,5 +12226,5 @@
    }
   ]
  },
- "lastLaneScan": "2026-12-09T07:13:23.828Z"
+ "lastLaneScan": "2026-12-09T18:40:43.534Z"
 }
