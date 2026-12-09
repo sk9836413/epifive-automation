@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-08T23:26:54.148Z",
+ "lastScan": "2026-12-09T00:26:55.331Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -9685,6 +9685,101 @@
    ],
    "status": "below",
    "hash": "da7df018"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-oct-2026-ru-spb": {
+   "title": "Amazon RDS for Oracle now supports October 2026 Release Update and Supplemental Patch Bundle",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-oct-2026-ru-spb/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-08T23:30:00.000Z",
+   "updated": null,
+   "summary": "Amazon Relational Database Service (Amazon RDS) for Oracle now supports the Oracle October 2026 Release Update (RU) for Oracle Database versions 19c, 21c, and 26ai, and the corresponding Supplemental Patch Bundle (SPB) for Oracle Database versions 19c and 26ai. We recommend upgrading to the October ",
+   "first": "2026-12-09T00:26:55.331Z",
+   "score": 1,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now supports\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "afd60232"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-100k-per-bucket": {
+   "title": "Amazon S3 Tables now support up to 100,000 tables per table bucket",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-100k-per-bucket/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-08T23:00:00.000Z",
+   "updated": null,
+   "summary": "Amazon S3 Tables now support up to 100,000 tables per table bucket, an increase from 10,000. Combined with the quota of 100 table buckets per AWS Region, you can now create up to 10 million tables per Region in an AWS account. The higher quota applies by default to all accounts at no additional cost",
+   "first": "2026-12-09T00:26:55.331Z",
+   "score": 4,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now support\"",
+    "+2 user steps \"you can\"",
+    "+1 plans/price/availability \"Region\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "8a547780"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-major-version-upgrades-preview": {
+   "title": "Amazon Aurora DSQL previews always-online upgrade to MVR 2026.1",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-major-version-upgrades-preview/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-08T22:43:00.000Z",
+   "updated": null,
+   "summary": "Amazon Aurora DSQL now offers a preview of Major Version Release 2026.1 (MVR.2026.1), a new Aurora DSQL major version that features PostgreSQL 18. This preview also introduces always-online major version upgrades, which move a cluster to a new major version release while it remains online and access",
+   "first": "2026-12-09T00:26:55.331Z",
+   "score": 3,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"introduces\"",
+    "+2 user steps \"upgrade\"",
+    "+1 plans/price/availability \"Region\""
+   ],
+   "status": "below",
+   "hash": "55d838bc"
+  },
+  "https://intuit.com/blog/innovative-thinking/is-accounting-a-good-career": {
+   "title": "Is Accounting a Good Career?",
+   "link": "https://www.intuit.com/blog/innovative-thinking/is-accounting-a-good-career/",
+   "source": "intuit-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-09T00:18:58.000Z",
+   "updated": null,
+   "summary": "Accounting is a good career path for people who like working with financial data and solving complex, data-driven problems. It’s stable, too. The US Bureau of Labor Statistics (BLS) projects 5% job growth for accountants and auditors over the next decade. Starting pay is solid, and there’s a clear p",
+   "first": "2026-12-09T00:26:55.331Z",
+   "score": -5,
+   "reasons": [
+    "-2 source intuit-blog",
+    "-3 corporate/announcement \"Career\""
+   ],
+   "status": "below",
+   "hash": "93c4c373"
+  },
+  "https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers": {
+   "title": "Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers",
+   "link": "https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/",
+   "source": "kubernetes-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-08T18:00:00.000Z",
+   "updated": null,
+   "summary": "Many teams run batch and AI/ML workloads on clusters that grow and shrink with demand. Kueue decides when those workloads can start, and an autoscaler such as Karpenter adds the nodes they need. Until now, Kueue could admit a job before Karpenter had the nodes for it, because Kueue had no way to ask",
+   "first": "2026-12-09T00:26:55.331Z",
+   "score": -2,
+   "reasons": [
+    "-2 source kubernetes-blog"
+   ],
+   "status": "below",
+   "hash": "4f790c43"
   }
  },
  "devices": {
@@ -9915,6 +10010,7 @@
    ],
    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
    "outlets": [
+    "The Register",
     "BleepingComputer",
     "The Hacker News",
     "Dark Reading"
@@ -9925,7 +10021,7 @@
    "parkOnly": false,
    "last": "2026-12-08T19:03:53.000Z",
    "date": "2026-12-08T19:03:53.000Z",
-   "score": 11,
+   "score": 12,
    "post": "exchange-server-cve-2026-145693-owa-xss-mitigation"
   },
   "security:exchange server|88b499c": {

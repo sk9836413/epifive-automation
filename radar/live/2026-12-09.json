@@ -2,7 +2,7 @@
  "date": "2026-12-09",
  "title": "Tech news today, 9 December 2026",
  "published": "2026-12-08T19:25:47.558Z",
- "updated": "2026-12-08T23:26:54.148Z",
+ "updated": "2026-12-09T00:26:55.331Z",
  "items": [
   {
    "id": "4a694127",
@@ -612,7 +612,36 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "d663ebab",
+   "key": "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-100k-per-bucket",
+   "time": "2026-12-08T23:00:00.000Z",
+   "seen": "2026-12-09T00:26:55.331Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Amazon S3 Tables now support up to 100,000 tables per table bucket",
+   "summary": "Amazon S3 Tables now support up to 100,000 tables per table bucket, an increase from 10,000. Combined with the quota of 100 table buckets per AWS Region, you can now create up to 10 million tables per Region in an AWS account. The higher quota applies by default to all accounts at no additional cost. The higher quota helps you scale data lakes that use many tables, such as platforms that create a table for each tenant, application, or data source, or workloads that create tables dynamically. You can keep related tables in a single table bucket and apply bucket-level settings, such as encryption, access policies, and replication, to all of them, without splitting them across buckets to stay u",
+   "lines": [
+    "Amazon S3 Tables now supports up to 100,000 tables per table bucket, up from 10,000.",
+    "The higher quota applies by default to all accounts at no additional cost. Combined with the quota of 100 table buckets per AWS Region, accounts can create up to 10 million tables per Region.",
+    "The higher limit helps IT teams scale data lakes that use many tables, such as platforms that create a table for each tenant, application, or data source. Related tables can stay in one bucket with shared bucket-level settings for encryption, access policies, and replication."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "AWS What's New",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-100k-per-bucket/"
+   },
+   "sourceId": "aws-whats-new",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "21 technology updates from official sources, updated hourly: Sources: database management startup ClickHouse is in talks to raise ~$500M at a $25B valuation, up from $15B in January; it has 4,000 customers, including Meta; Sources: Apple is pushing to launch a HomeView version with a robotic arm tha"
+ "description": "22 technology updates from official sources, updated hourly: Sources: database management startup ClickHouse is in talks to raise ~$500M at a $25B valuation, up from $15B in January; it has 4,000 customers, including Meta; Sources: Apple is pushing to launch a HomeView version with a robotic arm tha"
 }
