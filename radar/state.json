@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-09T12:29:19.804Z",
+ "lastScan": "2026-12-09T13:17:07.000Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -832,93 +832,6 @@
    "slug": "cve-2026-112732-office-visio-rce-check-update",
    "resultAt": "2026-11-25T22:52:00.616Z"
   },
-  "https://bleepingcomputer.com/news/microsoft/microsoft-confirms-authentication-issues-after-november-updates": {
-   "title": "Microsoft confirms authentication issues after November updates",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-authentication-issues-after-november-updates/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-11-25T09:02:57.000Z",
-   "updated": null,
-   "summary": "Microsoft has confirmed that customers may experience authentication issues after installing November security updates that address a high-severity remote code execution vulnerability. [...]",
-   "first": "2026-11-25T13:16:59.116Z",
-   "score": 6,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+2 vulnerability \"vulnerability\"",
-    "+2 user action \"security updates\"",
-    "+1 category (Microsoft, Security)",
-    "covered by /blog/defender-for-identity-classic-alerts-retire-migrate"
-   ],
-   "status": "duplicate",
-   "hash": "1bc0921c",
-   "post": "defender-for-identity-classic-alerts-retire-migrate"
-  },
-  "https://thehackernews.com/2026/11/credential-remediation-is-slow-when-you.html": {
-   "title": "Credential Remediation Is Slow When You Don’t Know What Will Break",
-   "link": "https://thehackernews.com/2026/11/credential-remediation-is-slow-when-you.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-11-25T11:51:48.000Z",
-   "updated": null,
-   "summary": "TL;DR More than 64% still valid after four years: GitGuardian’s State of Secrets Sprawl 2026 found that most valid secrets discovered in 2022 still worked in January 2026, because teams stall on what a revoke will break. Validity-only triage misses 46% of critical secrets: Prioritize by impact inste",
-   "first": "2026-11-25T13:16:59.116Z",
-   "score": 6,
-   "reasons": [
-    "+1 source thn",
-    "+3 incident \"leaked\"",
-    "+2 user action \"revoke\"",
-    "contains claims: label them as claims"
-   ],
-   "status": "below",
-   "hash": "5d45f4e5"
-  },
-  "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html": {
-   "title": "Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation",
-   "link": "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-11-25T11:23:26.000Z",
-   "updated": null,
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added a critical flaw impacting Drupal to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by November 27, 2026. The vulnerability, tracked as CVE-2026-132165 aka Fail2Install ",
-   "first": "2026-11-25T13:16:59.116Z",
-   "score": 17,
-   "reasons": [
-    "+1 source thn",
-    "+3 incident \"Flaw\"",
-    "+2 exploited \"Exploited\"",
-    "+5 critical flaw in widely used software \"Drupal\" / \"Critical\"",
-    "+2 government alert \"Known Exploited Vulnerabilities\"",
-    "+2 user action \"fixes\"",
-    "+2 corroborated by bleepingcomputer (drupal)",
-    "covered by /blog/drupal-sa-core-2026-017-rce-update-check"
-   ],
-   "status": "duplicate",
-   "hash": "ef01fd7c",
-   "post": "drupal-sa-core-2026-017-rce-update-check"
-  },
-  "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html": {
-   "title": "Hackers Exploited CVSS 10.0 Hex.pm RCE Flaw to Compromise 6 Package Registry Servers",
-   "link": "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-11-25T09:06:59.000Z",
-   "updated": null,
-   "summary": "An attacker ran operating system commands on Monday on six production servers of Hex.pm, the package registry that Elixir and Erlang developers fetch their dependencies from. The flaw used in the attack had been in the registry's code since February 2016, and the team that maintains the service had ",
-   "first": "2026-11-25T13:16:59.116Z",
-   "score": 8,
-   "reasons": [
-    "+1 source thn",
-    "+3 incident \"Hackers\"",
-    "+2 exploited \"Exploited\"",
-    "+2 user action \"patched\""
-   ],
-   "status": "below",
-   "hash": "c49066"
-  },
   "https://techcommunity.microsoft.com/t5/excel-blog/what-s-new-in-excel-november-2026/ba-p/4573867": {
    "title": "What's New in Excel (November 2026)",
    "link": "https://techcommunity.microsoft.com/t5/excel-blog/what-s-new-in-excel-november-2026/ba-p/4573867",
@@ -944,30 +857,6 @@
    "attempts": 1,
    "slug": "excel-november-2026-copilot-error-cards-pivot-grouping",
    "resultAt": "2026-11-26T03:54:20.013Z"
-  },
-  "https://news.google.com/rss/articles/CBMidkFVX3lxTE83TFY5Y2xsZHdrSjJyS0xfMVY3RHpRU0pOdlYzQ3hHQ1B3SkJyeVZtdkhFWW9UeTRJWVBweHZCQlFNLTdobjZfbWF2aXAtSGNWSWFPMElNck4tRVVNdmJlTTNxS3Q1UDRHeHZ1dkZlcjM3LURjLXc?oc=5": {
-   "title": "Outlook, FAA, bank outage, oh my!",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83TFY5Y2xsZHdrSjJyS0xfMVY3RHpRU0pOdlYzQ3hHQ1B3SkJyeVZtdkhFWW9UeTRJWVBweHZCQlFNLTdobjZfbWF2aXAtSGNWSWFPMElNck4tRVVNdmJlTTNxS3Q1UDRHeHZ1dkZlcjM3LURjLXc?oc=5",
-   "source": "gnews-infra",
-   "topic": "microsoft-365",
-   "category": "outage",
-   "date": "2026-11-25T13:14:39.000Z",
-   "updated": null,
-   "summary": "",
-   "first": "2026-11-25T13:16:59.116Z",
-   "score": 8,
-   "reasons": [
-    "-1 source gnews-infra",
-    "+6 outage \"outage\"",
-    "+3 major platform (microsoft)",
-    "backlog teams-not-working-today-fix-windows-mac-us"
-   ],
-   "status": "below",
-   "hash": "8f2adfd5",
-   "families": [
-    "microsoft"
-   ],
-   "backlog": "teams-not-working-today-fix-windows-mac-us"
   },
   "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html": {
    "title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
@@ -8811,8 +8700,9 @@
     "+1 plans/price/availability \"countries\"",
     "+1 launch in the headline"
    ],
-   "status": "below",
-   "hash": "42077ea0"
+   "status": "parked",
+   "hash": "42077ea0",
+   "parkedAt": "2026-12-09T13:17:07.000Z"
   },
   "https://bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days": {
    "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
@@ -11061,6 +10951,118 @@
    ],
    "status": "below",
    "hash": "e056321a"
+  },
+  "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html": {
+   "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+   "link": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-09T12:40:00.000Z",
+   "updated": null,
+   "summary": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterday. The escape worked in gVisor's default configur",
+   "first": "2026-12-09T13:17:07.000Z",
+   "score": 8,
+   "reasons": [
+    "+1 source thn",
+    "+2 vulnerability \"Flaws\"",
+    "+3 major platform (google)",
+    "+2 user action \"fix\""
+   ],
+   "status": "below",
+   "hash": "1414d1e7"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64162": {
+   "title": "Second Meeting of Payments Regulatory Board",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64162",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-09T18:30:00.000Z",
+   "updated": null,
+   "summary": "The second meeting of the Payments Regulatory Board (PRB) was held today in Mumbai under the Chairmanship of Shri Sanjay Malhotra, Governor. The Board took note of the major policy changes in payment systems, developments in domestic and cross border payments and the measures being explored by RBI t",
+   "first": "2026-12-09T13:17:07.000Z",
+   "score": -1,
+   "reasons": [
+    "-1 source rbi-press"
+   ],
+   "status": "below",
+   "hash": "80f13ab9"
+  },
+  "https://newsroom.ibm.com/2026-12-09-ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks": {
+   "title": "IBM and AWS Launch New Transformation Group to Help Enterprises Scale Certified AI Agents and Prepare for Quantum Risks",
+   "link": "https://newsroom.ibm.com/2026-12-09-ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks",
+   "source": "ibm-newsroom",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-09T13:00:00.000Z",
+   "updated": null,
+   "summary": "- Dedicated forward-deployed engineers from IBM Consulting and AWS to help enterprises put AI to work on the core systems, data and processes that run their business",
+   "first": "2026-12-09T13:17:07.000Z",
+   "score": 3,
+   "reasons": [
+    "-1 source ibm-newsroom",
+    "+1 niche (agents)",
+    "+2 launch \"Launch\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "c08b5d71"
+  },
+  "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/stellar-talent-and-a-world-class-network-at-the-brooklyn-paramount.html": {
+   "title": "Stellar talent and a world-class network at the Brooklyn Paramount",
+   "link": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/stellar-talent-and-a-world-class-network-at-the-brooklyn-paramount.html?source=rss",
+   "source": "cisco-newsroom",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-09T13:00:00.000Z",
+   "updated": null,
+   "summary": "Cisco and Live Nation modernized an iconic 1928 venue. For Sting fans, that meant an evening of seamless, secure connectivity — and great music. More RSS Feeds: https://newsroom.cisco.com/c/r/newsroom/en/us/rss-feeds.html",
+   "first": "2026-12-09T13:17:07.000Z",
+   "score": -1,
+   "reasons": [
+    "-1 source cisco-newsroom"
+   ],
+   "status": "below",
+   "hash": "7211bcb5"
+  },
+  "https://news.sap.com/2026/12/sap-data-migration-acceleration-by-palantir-generally-available-sap-solution-extensions": {
+   "title": "SAP Data Migration Acceleration by Palantir Now Generally Available in SAP Solution Extensions",
+   "link": "https://news.sap.com/2026/12/sap-data-migration-acceleration-by-palantir-generally-available-sap-solution-extensions/",
+   "source": "sap-news",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-09T13:00:00.000Z",
+   "updated": null,
+   "summary": "Joint customers have a production-ready path to accelerate their migration programs.",
+   "first": "2026-12-09T13:17:07.000Z",
+   "score": 4,
+   "reasons": [
+    "-1 source sap-news",
+    "+2 launch \"Generally Available\"",
+    "+2 user steps \"Migration\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "ee5e788"
+  },
+  "https://blog.scalefusion.com/iam-modernization": {
+   "title": "IAM modernization: A practical roadmap beyond SSO",
+   "link": "https://blog.scalefusion.com/iam-modernization/",
+   "source": "scalefusion-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-09T12:47:11.000Z",
+   "updated": null,
+   "summary": "Identity and access management (IAM) modernization is the coordinated upgrade of authentication, federation, account provisioning, authorization, identity lifecycle processes, and access governance. Single sign-on (SSO) is an important part of that work, but it does not remove inappropriate applicat",
+   "first": "2026-12-09T13:17:07.000Z",
+   "score": 0,
+   "reasons": [
+    "-2 source scalefusion-blog",
+    "+2 user steps \"upgrade\""
+   ],
+   "status": "below",
+   "hash": "cb95f515"
   }
  },
  "devices": {
@@ -11106,7 +11108,8 @@
    "Google unveils Nano Banana 3 image model supporting transparency and layers"
   ],
   "2026-12-09": [
-   "Rapidus announces Rapidus Dream, an initiative backed by Nvidia to use AI and di"
+   "Rapidus announces Rapidus Dream, an initiative backed by Nvidia to use AI and di",
+   "Claude Tag is now generally available in Slack"
   ]
  },
  "trends": {
@@ -11335,15 +11338,15 @@
   }
  },
  "missedCheck": {
-  "day": "2026-12-08",
-  "at": "2026-12-08T13:17:08.282Z",
+  "day": "2026-12-09",
+  "at": "2026-12-09T13:17:07.000Z",
   "checked": 1,
   "covered": 0,
   "items": [
    {
-    "title": "Sheets canvas is now available in 28 additional languages",
-    "link": "http://workspaceupdates.googleblog.com/2026/12/sheets-canvas-is-now-available-in-28-additional-languages.html",
-    "why": "below, score 8, workspace-updates",
+    "title": "Claude Tag is now generally available in Slack",
+    "link": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+    "why": "below, score 9, claude-articles",
     "parked": true
    }
   ]

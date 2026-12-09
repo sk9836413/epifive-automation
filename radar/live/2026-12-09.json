@@ -2,7 +2,7 @@
  "date": "2026-12-09",
  "title": "Tech news today, 9 December 2026",
  "published": "2026-12-08T19:25:47.558Z",
- "updated": "2026-12-09T12:29:19.804Z",
+ "updated": "2026-12-09T13:17:07.000Z",
  "items": [
   {
    "id": "4a694127",
@@ -1276,7 +1276,93 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "ccadbf45",
+   "key": "https://newsroom.ibm.com/2026-12-09-ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks",
+   "time": "2026-12-09T13:00:00.000Z",
+   "seen": "2026-12-09T13:17:07.000Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "IBM and AWS Launch New Transformation Group to Help Enterprises Scale Certified AI Agents and Prepare for Quantum Risks",
+   "summary": "- Dedicated forward-deployed engineers from IBM Consulting and AWS to help enterprises put AI to work on the core systems, data and processes that run their business",
+   "lines": [
+    "IBM and AWS launched a new transformation group to help enterprises scale certified AI agents and prepare for quantum risks.",
+    "The group includes dedicated forward-deployed engineers from IBM Consulting and AWS.",
+    "The engineers will help enterprises apply AI to the core systems, data and processes that run their business, which may help IT teams and business users move AI agents into production work."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "IBM Newsroom: announcements",
+    "url": "https://newsroom.ibm.com/2026-12-09-ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks"
+   },
+   "sourceId": "ibm-newsroom",
+   "sourceMax": 3,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "e3077979",
+   "key": "https://news.sap.com/2026/12/sap-data-migration-acceleration-by-palantir-generally-available-sap-solution-extensions",
+   "time": "2026-12-09T13:00:00.000Z",
+   "seen": "2026-12-09T13:17:07.000Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "SAP Data Migration Acceleration by Palantir Now Generally Available in SAP Solution Extensions",
+   "summary": "Joint customers have a production-ready path to accelerate their migration programs.",
+   "lines": [
+    "SAP Data Migration Acceleration by Palantir is now generally available in SAP Solution Extensions.",
+    "Joint customers have a production-ready path to accelerate their migration programs.",
+    "IT teams planning SAP data migrations have a generally available option for speeding up those projects."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "SAP News Center",
+    "url": "https://news.sap.com/2026/12/sap-data-migration-acceleration-by-palantir-generally-available-sap-solution-extensions/"
+   },
+   "sourceId": "sap-news",
+   "sourceMax": 4,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "6e706bc5",
+   "key": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+   "time": "2026-12-09T12:40:00.000Z",
+   "seen": "2026-12-09T13:17:07.000Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+   "summary": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterday. The escape worked in gVisor's default configuration, and the last fix was shipped last week. Operators who run untrusted containers on gVisor",
+   "lines": [
+    "Reported by The Hacker News: Researchers at the vulnerability discovery platform Xint chained four flaws in gVisor, the open-source sandbox created by Google, to escape the container sandbox and gain root on the host.",
+    "The escape worked in gVisor's default configuration, and the most recent fix was shipped last week.",
+    "Teams that run untrusted containers on gVisor should review their exposure and confirm they have the latest fix applied."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 8,
+   "story": null
   }
  ],
- "description": "44 technology updates from official sources, updated hourly: Ivanti warns of max-severity ITSM remote code execution flaw; Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them; Microsoft fixes boot issues caused by recent Windows updates."
+ "description": "47 technology updates from official sources, updated hourly: Ivanti warns of max-severity ITSM remote code execution flaw; Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them; Microsoft fixes boot issues caused by recent Windows updates."
 }
