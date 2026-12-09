@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-09T17:30:26.034Z",
+ "lastScan": "2026-12-09T18:30:38.754Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -10727,8 +10727,12 @@
     "+1 category (Security)",
     "+2 corroborated by thn (ivanti)"
    ],
-   "status": "queued",
-   "hash": "d162dd08"
+   "status": "writing",
+   "hash": "d162dd08",
+   "kind": "new",
+   "extra": false,
+   "taskAt": "2026-12-09T18:30:38.754Z",
+   "attempts": 1
   },
   "https://blogs.vmware.com/cloud-foundation/2026/12/09/modernizing-infrastructure-plan-your-vmware-cloud-foundation-9-1-2-upgrade-sequence": {
    "title": "Modernizing Infrastructure: Plan Your VMware Cloud Foundation 9.1.2 Upgrade Sequence",
@@ -11740,6 +11744,143 @@
    ],
    "status": "below",
    "hash": "99f63971"
+  },
+  "https://salesforce.com/blog/from-1m-to-15m-how-high-scale-flow-and-the-time-queue-re-architected-enterprise-queuing": {
+   "title": "From 1M to 15M: How High Scale Flow and the Time Queue Re-Architected Enterprise Queuing",
+   "link": "https://www.salesforce.com/blog/from-1m-to-15m-how-high-scale-flow-and-the-time-queue-re-architected-enterprise-queuing/",
+   "source": "salesforce-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-09T17:49:30.000Z",
+   "updated": null,
+   "summary": "How High Scale Flow and the E360 Time Queue became one engine for enterprise message rendering, and how the team scaled it from 1M to 15M messages per hour.",
+   "first": "2026-12-09T18:30:38.754Z",
+   "score": -1,
+   "reasons": [
+    "-1 source salesforce-blog"
+   ],
+   "status": "below",
+   "hash": "ca502bfd"
+  },
+  "https://digitalocean.com/blog/harness-runtime-app-platform-integration": {
+   "title": "Build, ship, and debug apps with DigitalOcean Harness Runtime and App Platform",
+   "link": "https://www.digitalocean.com/blog/harness-runtime-app-platform-integration",
+   "source": "digitalocean-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-09T18:01:14.828Z",
+   "updated": "2026-12-09T18:01:14.828Z",
+   "summary": "An agent in a DigitalOcean Harness Runtime session can build a working app. Running that app for other people takes a separate set of steps: extract the workspace, push it to Git, create an app, pick a region and size, and wire up config and databases by hand. We’re launching the App Builder pack fo",
+   "first": "2026-12-09T18:30:38.754Z",
+   "score": 3,
+   "reasons": [
+    "-1 source digitalocean-blog",
+    "+1 niche (agent)",
+    "+2 launch \"launching\"",
+    "+1 plans/price/availability \"region\""
+   ],
+   "status": "below",
+   "hash": "ab78e601"
+  },
+  "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-oct2026-node-js-Jj3SQ19u?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20Node.js%20and%20Brotli%20Affecting%20Cisco%20Products:%20October%202026%26vs_k=1": {
+   "title": "Vulnerabilities in Node.js and Brotli Affecting Cisco Products: October 2026",
+   "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-oct2026-node-js-Jj3SQ19u?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20Node.js%20and%20Brotli%20Affecting%20Cisco%20Products:%20October%202026%26vs_k=1",
+   "source": "cisco-psirt",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-09T18:24:24.000Z",
+   "updated": null,
+   "summary": "On October 21, 2026, Node.js announced the availability of fixes for multiple vulnerabilities across the following supported release lines: 22.x, 24.x, and 26.x. These vulnerabilities impact critical operations such as the Brotli decoder, DNS resolution, and TLS certificate validation. The vulnerabi",
+   "first": "2026-12-09T18:30:38.754Z",
+   "score": 8,
+   "reasons": [
+    "-1 source cisco-psirt",
+    "+2 vulnerability \"Vulnerabilities\"",
+    "+5 critical flaw in widely used software \"Node.js\" / \"critical\"",
+    "+2 user action \"fixes\"",
+    "covered by /blog/cisco-expressway-cve-2026-76466-exploited-patch"
+   ],
+   "status": "update-candidate",
+   "hash": "2cdc0230",
+   "post": "cisco-expressway-cve-2026-76466-exploited-patch"
+  },
+  "https://changelog.shopify.com/posts/flow-new-evaluate-data-task": {
+   "title": "Flow: New \"Evaluate data\" task",
+   "link": "https://changelog.shopify.com/posts/flow-new-evaluate-data-task",
+   "source": "shopify-changelog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-09T18:00:00.000Z",
+   "updated": null,
+   "summary": "You can now use the new Evaluate data action in Shopify Flow to ask AI a question about workflow data and branch on the answer (using a Condition step). The Evaluate data task is most helpful when evaluating free form text, such as evaluating the sentiment of an order note or review, flagging bad pr",
+   "first": "2026-12-09T18:30:38.754Z",
+   "score": 0,
+   "reasons": [
+    "-2 source shopify-changelog",
+    "+2 launch \"You can now\"",
+    "+2 user steps \"You can\"",
+    "+1 plans/price/availability \"free\"",
+    "-3 corporate/announcement \"Evaluate\""
+   ],
+   "status": "below",
+   "hash": "ddddea50"
+  },
+  "https://elevenlabs.io/blog/great-learning": {
+   "title": "Great Learning builds an AI-assisted salesforce with ElevenAgents",
+   "link": "https://elevenlabs.io/blog/great-learning",
+   "source": "elevenlabs-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-09T12:00:00.000Z",
+   "updated": null,
+   "summary": "How Great Learning used ElevenAgents to hold 15,000+ voice conversations across four markets, with live handover to human program advisors.",
+   "first": "2026-12-09T18:30:38.754Z",
+   "score": -6,
+   "reasons": [
+    "-2 source elevenlabs-blog",
+    "-4 customer story"
+   ],
+   "status": "below",
+   "hash": "2aa0a2ed"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments": {
+   "title": "Enable safe agentic payments through your agent with AgentCore payments",
+   "link": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/",
+   "source": "aws-ml-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-09T17:59:42.000Z",
+   "updated": null,
+   "summary": "Amazon Bedrock AgentCore payments brings agentic checkout to your shopping agent. Add payments across Stripe, PayPal, and Amazon Pay through one API, with hosted buyer approval, signed mandates, and built-in observability, so your agent can complete a purchase in the same conversation.",
+   "first": "2026-12-09T18:30:38.754Z",
+   "score": 0,
+   "reasons": [
+    "-3 source aws-ml-blog",
+    "+1 niche (agent)",
+    "+2 user steps \"Enable\""
+   ],
+   "status": "below",
+   "hash": "cdaf1a46"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay": {
+   "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
+   "link": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
+   "source": "aws-ml-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-09T17:59:36.000Z",
+   "updated": null,
+   "summary": "AgentCore payments, a capability of Amazon Bedrock AgentCore, now supports agentic commerce. Merchants can build shopping agents that complete a sale inside a chat window, with Stripe, PayPal, and Amazon Pay at launch, while the buyer approves every charge.",
+   "first": "2026-12-09T18:30:38.754Z",
+   "score": 1,
+   "reasons": [
+    "-3 source aws-ml-blog",
+    "+1 niche (agents)",
+    "+2 launch \"now supports\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "f0db7bbb"
   }
  },
  "devices": {
@@ -11756,12 +11897,6 @@
   }
  },
  "trendBudget": {
-  "2026-12-02": [
-   "Google unveils Favorites, combining Preferred Sources in Search and Follows in D",
-   "Anthropic shakes off post-IPO slump to surpass debut opening price",
-   "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerab",
-   "Google fixes Authenticator bug that locked iPhone users out of their accounts"
-  ],
   "2026-12-03": [
    "Anthropic details methods for using LLMs to identify logic bugs, saying agentic ",
    "Bringing dots to more people in ChatGPT"
@@ -11787,7 +11922,8 @@
   "2026-12-09": [
    "Rapidus announces Rapidus Dream, an initiative backed by Nvidia to use AI and di",
    "Claude Tag is now generally available in Slack"
-  ]
+  ],
+  "2026-12-10": []
  },
  "trends": {
   "security:openai|f5049a91": {
@@ -11874,10 +12010,9 @@
    ],
    "link": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
    "outlets": [
-    "ZDNet",
-    "The Register",
     "BleepingComputer",
-    "The Hacker News"
+    "The Hacker News",
+    "SecurityWeek"
    ],
    "techmeme": false,
    "category": "incident",
@@ -11885,7 +12020,7 @@
    "parkOnly": false,
    "last": "2026-12-09T09:00:37.000Z",
    "date": "2026-12-09T09:00:37.000Z",
-   "score": 12,
+   "score": 11,
    "post": "exchange-server-cve-2026-145693-owa-xss-mitigation"
   },
   "security:exchange server|88b499c": {
@@ -12023,11 +12158,13 @@
    "title": "Google Cloud rolls out Gemini agent globally to Workspace and launches customizable, avatar-equipped AI coworker agents called minis to handle recurring tasks",
    "titles": [
     "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-    "Google Cloud rolls out Gemini agent globally to Workspace and launches customizable, avatar-equipped AI coworker agents called minis to handle recurring tasks"
+    "Google Cloud rolls out Gemini agent globally to Workspace and launches customizable, avatar-equipped AI coworker agents called minis to handle recurring tasks",
+    "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger"
    ],
    "links": [
     "https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic",
-    "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/"
+    "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+    "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
    ],
    "link": "https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic",
    "outlets": [
@@ -12038,8 +12175,8 @@
    "category": "launch",
    "topic": "ai-automation",
    "parkOnly": false,
-   "last": "2026-12-09T14:40:00.000Z",
-   "date": "2026-12-09T14:40:00.000Z",
+   "last": "2026-12-09T17:50:19.000Z",
+   "date": "2026-12-09T17:50:19.000Z",
    "score": 11,
    "ref": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-08-managed-agents-dashboard-in-google-ai-studio"
   }

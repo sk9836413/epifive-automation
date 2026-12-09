@@ -1,0 +1,94 @@
+{
+ "date": "2026-12-10",
+ "title": "Tech news today, 10 December 2026",
+ "published": "2026-12-09T18:30:38.754Z",
+ "updated": "2026-12-09T18:30:38.754Z",
+ "items": [
+  {
+   "id": "62962abf",
+   "key": "https://digitalocean.com/blog/harness-runtime-app-platform-integration",
+   "time": "2026-12-09T18:01:14.828Z",
+   "seen": "2026-12-09T18:30:38.754Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Build, ship, and debug apps with DigitalOcean Harness Runtime and App Platform",
+   "summary": "An agent in a DigitalOcean Harness Runtime session can build a working app. Running that app for other people takes a separate set of steps: extract the workspace, push it to Git, create an app, pick a region and size, and wire up config and databases by hand. We’re launching the App Builder pack for Harness Runtime, now in public preview. Add the pack when you create an environment, and the agent can take a session’s code to a running DigitalOcean App Platform app. It checks whether the code can run there, proposes a plan, and asks for your approval before it pushes to GitHub and creates or updates the app. The session and the app stay linked in the Control Panel. As you iterate in the same",
+   "lines": [
+    "DigitalOcean has launched the App Builder pack for Harness Runtime, now in public preview. It lets an agent take a session's code to a running DigitalOcean App Platform app.",
+    "The pack is added when an environment is created. The agent checks whether the code can run on App Platform, proposes a plan, and asks for approval before it pushes to GitHub and creates or updates the app.",
+    "Teams can move code from an agent session to a hosted app without the manual steps of extracting the workspace, pushing to Git, and wiring up config and databases by hand. The session and app stay linked in the Control Panel."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "DigitalOcean Blog",
+    "url": "https://www.digitalocean.com/blog/harness-runtime-app-platform-integration"
+   },
+   "sourceId": "digitalocean-blog",
+   "sourceMax": 1,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "8a4a447e",
+   "key": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+   "time": "2026-12-09T14:27:04.000Z",
+   "seen": "2026-12-09T18:30:38.754Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+   "summary": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil and gas, and manufacturing sites at scale. The malware has been codenamed TURNTAG by Dragos, which attributed the artifact to a threat group it calls",
+   "lines": [
+    "Reported by The Hacker News: Cybersecurity researchers have disclosed TURNTAG, the tenth ICS-focused malware known to target internet-exposed Rockwell Automation programmable logic controllers.",
+    "Dragos codenamed the malware TURNTAG. It has been used to target Rockwell PLCs at water, wastewater, oil and gas, and manufacturing sites at scale, and the headline says it alters alarm and safety settings.",
+    "Operations and IT teams that run internet-exposed Rockwell PLCs in these sectors face risk to alarm and safety functions, which makes controller exposure a priority to review."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "f61a4485",
+   "key": "https://bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce",
+   "time": "2026-12-09T15:52:58.000Z",
+   "seen": "2026-12-09T18:30:38.754Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+   "summary": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]",
+   "lines": [
+    "Reported by BleepingComputer: A new Microsoft Windows vulnerability, dubbed IIS2Bleed (CVE-2026-145705), lets unauthenticated remote attackers read server memory and steal sensitive data.",
+    "The flaw can lead to remote code execution under certain IIS/ASP.NET configurations, and the headline says it lets attackers steal ASP.NET keys.",
+    "Administrators of IIS/ASP.NET servers face risk of data exposure and code execution, so they should check whether their configurations are affected."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  }
+ ],
+ "description": "3 technology updates from official sources, updated hourly: Build, ship, and debug apps with DigitalOcean Harness Runtime and App Platform; New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs; Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE."
+}
