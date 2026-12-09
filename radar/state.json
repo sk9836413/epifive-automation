@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-09T14:43:59.603Z",
+ "lastScan": "2026-12-09T15:29:57.682Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -11287,6 +11287,46 @@
    ],
    "status": "below",
    "hash": "acf4d534"
+  },
+  "https://veeam.com/blog/microsoft-365-data-readiness.html": {
+   "title": "What Microsoft 365 Backup Can’t Tell You About Your Data",
+   "link": "https://www.veeam.com/blog/microsoft-365-data-readiness.html",
+   "source": "veeam-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-09T15:24:35.000Z",
+   "updated": null,
+   "summary": "A large share of enterprise data is now stored in Microsoft 365. At Ignite 2026, Microsoft said that the service holds more than 19.5 exabytes of data and that customers add 10 billion new files every week. IDC forecasts that enterprise data will grow by about 31% a year through 2030. AI agents are ",
+   "first": "2026-12-09T15:29:57.682Z",
+   "score": 3,
+   "reasons": [
+    "-1 source veeam-blog",
+    "+4 niche (copilot, microsoft 365, sharepoint, agents)",
+    "backlog microsoft-365-to-google-workspace-migration",
+    "covered by /blog/microsoft-365-backup-small-business-options"
+   ],
+   "status": "duplicate",
+   "hash": "daffaae8",
+   "backlog": "microsoft-365-to-google-workspace-migration",
+   "post": "microsoft-365-backup-small-business-options"
+  },
+  "https://docker.com/blog/ito-ai-is-joining-docker": {
+   "title": "Ito.ai is Joining Docker",
+   "link": "https://www.docker.com/blog/ito-ai-is-joining-docker/",
+   "source": "docker-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-09T15:00:00.000Z",
+   "updated": null,
+   "summary": "Among the many reasons I was personally so excited to join Docker was it was clear to me that the company is determined to find and hire the best. Everywhere you look at Docker, you find innovative, fast-moving teams who know the developer space like the backs of their hands. They know what keeps de",
+   "first": "2026-12-09T15:29:57.682Z",
+   "score": 0,
+   "reasons": [
+    "-1 source docker-blog",
+    "+1 niche (agents)"
+   ],
+   "status": "below",
+   "hash": "e4091ac0"
   }
  },
  "devices": {
@@ -11414,13 +11454,14 @@
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQkZTcTZQdGVSLXFuQ2RhSnFMNUV6OTg5OEhPYmpmTjBwTzV3UjdMZEEyQ2xEcTlaeHhDcmpKcmpRUW5ZQVdPaGNhOWhCblFnaGwyQVZWOFlQX0tzRUNtNWJaTU1keFpmb0pWek1aS3c0SFQ3NF9uU0J2eHFSTFB2aGVuRlJleEhJRzVBaTNpUWF4bC12eUkyVVdVM2RVTmpKN1RyYUM3QVlDYWtHR21sblNtUUY4dkZLcVRn?oc=5",
     "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRHdjd0dFdHVZMHB6ek1UVDZBSVIyYUVMbTkwdmZWdXlFTENIaWgwLVBKVjhWMkkxd0txSEJjMnIyazg0MzgzRDJla3dsd3NxOXlOSlVnR2twS0diR3dLUDBNdk1XdktZWEdJc2RBZmdqMmRJcjF1enJDRF9kQmlxMmE5RUNqcVowaGQ0MHV2Y1FLWnc0b2hV?oc=5",
     "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxQamZRbk56SHBBSE5WejhVaFRQVi1MT2VuTVN0MjZxMDNpMU9VX2dVdFJZeFNYY1RZaVA5RWVUVjhZc1JzYnhVLU1FZkN5amotbmJFUmxpTmtrSV9URGotUkpOeE9QdkFTNjV3MEMxdFFyUjhTY3pCdGNwTGZ3N2tubnNuWQ?oc=5"
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxQamZRbk56SHBBSE5WejhVaFRQVi1MT2VuTVN0MjZxMDNpMU9VX2dVdFJZeFNYY1RZaVA5RWVUVjhZc1JzYnhVLU1FZkN5amotbmJFUmxpTmtrSV9URGotUkpOeE9QdkFTNjV3MEMxdFFyUjhTY3pCdGNwTGZ3N2tubnNuWQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS05lZTh0UHZjTlk5RXZWbm9LVGpPTFRwb0FNcWFGS1lpdXhQZVRXSW1kazRLaThMTUxjNnNDMUN1dlh1NGJhTHJCcDR3NnNQY3NVU1V4eG15Z29SV3dXejBQOG5VUEExemVZRTg3NWozYVFlNGlYZU9xREZvU2piNmJyOVBjWVR4Wl90akhlclUtWm4tUGZFWnhIZENTRlQ5YkV5NkpsaGVQOFc4QnRLRGw2UQ?oc=5"
    ],
    "link": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
    "outlets": [
+    "ZDNet",
     "BleepingComputer",
-    "The Hacker News",
-    "SecurityWeek"
+    "The Hacker News"
    ],
    "techmeme": false,
    "category": "incident",
