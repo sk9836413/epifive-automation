@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-09T08:28:31.201Z",
+ "lastScan": "2026-12-09T09:28:41.963Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -10729,6 +10729,92 @@
    "hash": "28f84173",
    "status": "parked",
    "parkedAt": "2026-12-09T08:28:31.201Z"
+  },
+  "https://news.sap.com/2026/12/techem-sap-next-generation-ai-powered-building-energy-intelligence-solutions": {
+   "title": "Techem Leverages SAP to Build Next-Generation AI-Powered Building Energy Intelligence Solutions",
+   "link": "https://news.sap.com/2026/12/techem-sap-next-generation-ai-powered-building-energy-intelligence-solutions/",
+   "source": "sap-news",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-09T09:00:00.000Z",
+   "updated": null,
+   "summary": "WALLDORF — The European leader in building energy services will scale AI-driven innovation.",
+   "first": "2026-12-09T09:28:41.963Z",
+   "score": -1,
+   "reasons": [
+    "-1 source sap-news"
+   ],
+   "status": "below",
+   "hash": "5f377d1"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64156": {
+   "title": "Treasury Bills: Full Auction Result",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64156",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-09T14:40:00.000Z",
+   "updated": null,
+   "summary": "(Amount in ₹ crore) Auction Results 91-Day 182-Day 364-Day I. Notified Amount 8,000 8,000 7,000 II. Competitive Bids Received (i) Number 184 80 151 (ii) Amount 56,216.500 22,847.000 21,653.000 III. Cut-off price (₹) / Yield 98.4911 96.7912 93.6950 (YTM: 6.1449%) (YTM: 6.6486%) (YTM: 6.7478%) IV. Com",
+   "first": "2026-12-09T09:28:41.963Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"price\""
+   ],
+   "status": "below",
+   "hash": "4f3fb839"
+  },
+  "https://odoo.com/blog/odoo-news-5/odoo-becomes-the-first-belgian-decacorn-2588": {
+   "title": "Odoo becomes the first Belgian decacorn",
+   "link": "https://www.odoo.com/blog/odoo-news-5/odoo-becomes-the-first-belgian-decacorn-2588",
+   "source": "odoo-news",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-09T09:21:00.000Z",
+   "updated": "2026-12-09T09:21:00.000Z",
+   "summary": "Odoo , a provider of a comprehensive suite of open-source business applications, officially announces its €10 billion valuation . This follows a new secondary €300 million investment from General Atla...",
+   "first": "2026-12-09T09:28:41.963Z",
+   "score": -1,
+   "reasons": [
+    "-1 source odoo-news"
+   ],
+   "status": "below",
+   "hash": "bea86b37"
+  },
+  "https://manageengine.com/products/desktop-central/blog/your-pam-console-holds-the-keys-is-access-to-it-properly-secured.html": {
+   "title": "Your PAM console holds the keys. Is access to it properly secured?",
+   "link": "https://www.manageengine.com/products/desktop-central/blog/your-pam-console-holds-the-keys-is-access-to-it-properly-secured.html",
+   "source": "manageengine-blog",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-08T22:30:00.000Z",
+   "updated": null,
+   "summary": "Organizations rely on privileged accounts to manage critical IT infrastructure, including servers, databases, network devices, applications and cloud environments. These accounts carry elevated permissions, making them valuable targets for attackers.Privileged access management (PAM) solutions help ",
+   "first": "2026-12-09T09:28:41.963Z",
+   "score": -2,
+   "reasons": [
+    "-2 source manageengine-blog"
+   ],
+   "status": "below",
+   "hash": "1d16d339"
+  },
+  "https://manageengine.com/blog/general/five-ais-one-scorecard-which-one-fits-your-work.html": {
+   "title": "Five AIs, one scorecard: Which one fits your work?",
+   "link": "https://www.manageengine.com/blog/general/five-ais-one-scorecard-which-one-fits-your-work.html",
+   "source": "manageengine-blog",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-08T17:30:00.000Z",
+   "updated": null,
+   "summary": "Open any app store and you'll find a dozen AI assistants promising to save you hours. They don't all do the same job. One is great at long documents, another lives inside your inbox, and another knows what's trending right now.This guide puts five popular assistants through the same scorecard—best u",
+   "first": "2026-12-09T09:28:41.963Z",
+   "score": -2,
+   "reasons": [
+    "-2 source manageengine-blog"
+   ],
+   "status": "below",
+   "hash": "71127fb"
   }
  },
  "devices": {
@@ -10879,13 +10965,14 @@
    "first": "2026-12-07T06:16:00.000Z",
    "decision": "covered",
    "key": "security:microsoft",
-   "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+   "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
    "titles": [
     "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
     "Microsoft Warns of Exploited Exchange Zero-Day",
     "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
     "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
-    "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day"
+    "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+    "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks"
    ],
    "links": [
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yZDc5VjVwZXlWaTQ2MGNnck1OQXVnZ1paNldFa0EwQjdLM0w3UFB6Yng2Y0pJX0FLQ1pGZTVCc21OMW41VmU2b0pZNF8xSmY5elAzQnZsYXNNN09pUlAya19BenlZVlRSZUhFUzA0Qk5aRWYzcG1VQnJPM1diYlk?oc=5",
@@ -10893,9 +10980,10 @@
     "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
     "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWUGJxTXBLWU1mX2dkLS1tSmY2T1lPd010VTcxUU1TM3hnUmpmdDRTUXdZd2ZaakpQeVpwcmEwZzJONHpCNmpHYnhDV2J6UWV5WFJHaDBYVERETmdBZ3N5aEl2NXRRcWlCOUlJWVlyWXJMV3BlcEltTVZDdw?oc=5",
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQkZTcTZQdGVSLXFuQ2RhSnFMNUV6OTg5OEhPYmpmTjBwTzV3UjdMZEEyQ2xEcTlaeHhDcmpKcmpRUW5ZQVdPaGNhOWhCblFnaGwyQVZWOFlQX0tzRUNtNWJaTU1keFpmb0pWek1aS3c0SFQ3NF9uU0J2eHFSTFB2aGVuRlJleEhJRzVBaTNpUWF4bC12eUkyVVdVM2RVTmpKN1RyYUM3QVlDYWtHR21sblNtUUY4dkZLcVRn?oc=5",
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRHdjd0dFdHVZMHB6ek1UVDZBSVIyYUVMbTkwdmZWdXlFTENIaWgwLVBKVjhWMkkxd0txSEJjMnIyazg0MzgzRDJla3dsd3NxOXlOSlVnR2twS0diR3dLUDBNdk1XdktZWEdJc2RBZmdqMmRJcjF1enJDRF9kQmlxMmE5RUNqcVowaGQ0MHV2Y1FLWnc0b2hV?oc=5"
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRHdjd0dFdHVZMHB6ek1UVDZBSVIyYUVMbTkwdmZWdXlFTENIaWgwLVBKVjhWMkkxd0txSEJjMnIyazg0MzgzRDJla3dsd3NxOXlOSlVnR2twS0diR3dLUDBNdk1XdktZWEdJc2RBZmdqMmRJcjF1enJDRF9kQmlxMmE5RUNqcVowaGQ0MHV2Y1FLWnc0b2hV?oc=5",
+    "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/"
    ],
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+   "link": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
    "outlets": [
     "The Register",
     "BleepingComputer",
@@ -10906,8 +10994,8 @@
    "category": "incident",
    "topic": "security-identity",
    "parkOnly": false,
-   "last": "2026-12-09T02:13:59.000Z",
-   "date": "2026-12-09T02:13:59.000Z",
+   "last": "2026-12-09T09:00:37.000Z",
+   "date": "2026-12-09T09:00:37.000Z",
    "score": 12,
    "post": "exchange-server-cve-2026-145693-owa-xss-mitigation"
   },
