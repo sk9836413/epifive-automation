@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-09T11:29:08.692Z",
+ "lastScan": "2026-12-09T12:29:19.804Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -10878,6 +10878,189 @@
    ],
    "status": "below",
    "hash": "5ab8d740"
+  },
+  "https://bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates": {
+   "title": "Microsoft resolves SQL Server issues caused by Windows updates",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
+   "source": "bleepingcomputer",
+   "topic": "cloud",
+   "category": "incident",
+   "date": "2026-12-09T11:56:28.000Z",
+   "updated": null,
+   "summary": "Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]",
+   "first": "2026-12-09T12:29:19.804Z",
+   "score": 14,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+5 broken Microsoft update \"issues\"",
+    "+3 major platform (windows)",
+    "+2 Microsoft-confirmed \"known issue\"",
+    "+1 user action \"fixed\"",
+    "+2 corroborated by mc-merill, thn (windows)",
+    "same incident as \"Microsoft fixes boot issues caused by recent Windows updates\""
+   ],
+   "status": "duplicate",
+   "hash": "4ab1796f"
+  },
+  "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html": {
+   "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+   "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-09T11:26:24.000Z",
+   "updated": null,
+   "summary": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execution affecting Micro",
+   "first": "2026-12-09T12:29:19.804Z",
+   "score": 7,
+   "reasons": [
+    "+1 source thn",
+    "+2 vulnerability \"Flaw\"",
+    "+2 user action \"patched\"",
+    "+2 corroborated by bleepingcomputer (CVE-2026-142748)",
+    "covered by /blog/patch-tuesday-december-2026"
+   ],
+   "status": "duplicate",
+   "hash": "e4927c7f",
+   "post": "patch-tuesday-december-2026"
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit": {
+   "title": "Bringing a Google quantum computer to MIT’s campus",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/",
+   "source": "google-keyword",
+   "topic": "how-to-tips",
+   "category": "launch",
+   "date": "2026-12-09T11:30:00.000Z",
+   "updated": null,
+   "summary": "MIT will site Google’s first on-premises commercial quantum computer at the new Quantum Systems Laboratory.",
+   "first": "2026-12-09T12:29:19.804Z",
+   "score": 1,
+   "reasons": [
+    "+1 also on techmeme"
+   ],
+   "status": "below",
+   "hash": "8ca73f59"
+  },
+  "https://about.fb.com/news/2026/12/helping-older-adults-stay-safe-from-scams": {
+   "title": "Helping Older Adults Stay Safe From Scams",
+   "link": "https://about.fb.com/news/2026/12/helping-older-adults-stay-safe-from-scams/",
+   "source": "meta-newsroom",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-09T12:00:59.000Z",
+   "updated": null,
+   "summary": "We're partnering with the American Society on Aging to help older adults and their families recognize commong scams. The post Helping Older Adults Stay Safe From Scams appeared first on Meta Newsroom .",
+   "first": "2026-12-09T12:29:19.804Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "bef306e1"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64161": {
+   "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2019-20 Series VII due on December 10, 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64161",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-09T17:35:00.000Z",
+   "updated": null,
+   "summary": "In terms of GOI notification F.No. 4(7)-B(W&M)/2019 dated September 30, 2019 (SGB 2019-20 Series VII - Issue date December 10, 2019) on Sovereign Gold Bond Scheme, premature redemption of Gold Bond may be permitted after fifth year from the date of issue of such Gold Bond on the date on which intere",
+   "first": "2026-12-09T12:29:19.804Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"Price\""
+   ],
+   "status": "below",
+   "hash": "66f3fa"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64160": {
+   "title": "Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 – The U.P Civil Secretariat Primary Co-operative Bank Ltd., Vidhan Bhawan, Lucknow, U.P – Extension of period",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64160",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-09T17:30:00.000Z",
+   "updated": null,
+   "summary": "The Reserve Bank of India issued Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 to The U.P. Civil Secretariat Primary Co-operative Bank Ltd., Lucknow vide Directive No. LKO.DOS.SED.No.S796/10-12-294/2025-26 dated March 11, 2026, for a period of six months up to",
+   "first": "2026-12-09T12:29:19.804Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"India\""
+   ],
+   "status": "below",
+   "hash": "16a212cd"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64159": {
+   "title": "Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 – Amanath Co-operative Bank Ltd., Bangalore - Extension of Period",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64159",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-09T17:15:00.000Z",
+   "updated": null,
+   "summary": "The Reserve Bank of India issued Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 to Amanath Co-operative Bank Ltd., Bangalore vide Directive No. CO.DOS.SED.No.S1931/12-23-001/2024-2025 dated June 12, 2024, for a period of six months up to close of business on De",
+   "first": "2026-12-09T12:29:19.804Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"India\""
+   ],
+   "status": "below",
+   "hash": "ea17b5ba"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64158": {
+   "title": "Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 – Kanaka Pattana Sahakara Bank Niyamita, Davangere - Extension of Period",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64158",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-09T17:10:00.000Z",
+   "updated": null,
+   "summary": "The Reserve Bank of India issued Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 to Kanaka Pattana Sahakara Bank Niyamita, Davangere vide Directive No.BLR.DOS.QAG.No.S1362/12-07-248/2025-2026 dated March 11, 2026 for a period of six months up to close of busines",
+   "first": "2026-12-09T12:29:19.804Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"India\""
+   ],
+   "status": "below",
+   "hash": "aedbf212"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64157": {
+   "title": "Reserve Money and Money Supply for the fortnight ended on November 30, 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64157",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-09T17:05:00.000Z",
+   "updated": null,
+   "summary": "The Reserve Bank has today released data on Reserve Money and Money Supply for the fortnight ended on November 30, 2026. Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1679",
+   "first": "2026-12-09T12:29:19.804Z",
+   "score": -1,
+   "reasons": [
+    "-1 source rbi-press"
+   ],
+   "status": "below",
+   "hash": "ca6ece48"
+  },
+  "https://news.sap.com/2026/12/promocean-puts-ai-to-work-on-procurement-with-sap-business-ai": {
+   "title": "Promocean Puts AI to Work on Procurement with SAP Business AI",
+   "link": "https://news.sap.com/2026/12/promocean-puts-ai-to-work-on-procurement-with-sap-business-ai/",
+   "source": "sap-news",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-09T12:15:00.000Z",
+   "updated": null,
+   "summary": "Promocean was named a 2026 SAP Innovation Awards winner in the Technology Pathfinder category.",
+   "first": "2026-12-09T12:29:19.804Z",
+   "score": -1,
+   "reasons": [
+    "-1 source sap-news"
+   ],
+   "status": "below",
+   "hash": "e056321a"
   }
  },
  "devices": {

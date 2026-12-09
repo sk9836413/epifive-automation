@@ -2,7 +2,7 @@
  "date": "2026-12-09",
  "title": "Tech news today, 9 December 2026",
  "published": "2026-12-08T19:25:47.558Z",
- "updated": "2026-12-09T11:29:08.692Z",
+ "updated": "2026-12-09T12:29:19.804Z",
  "items": [
   {
    "id": "4a694127",
@@ -1186,7 +1186,97 @@
    "ai": null,
    "score": 14,
    "story": null
+  },
+  {
+   "id": "75b37bda",
+   "key": "https://gsmarena.com/oneplus_pad_go_2r_launches_with_126inch_90hz_display_bundled_stylus_and_11000mah_battery-news-75828.php",
+   "time": "2026-12-09T12:16:02.000Z",
+   "seen": "2026-12-09T12:29:19.804Z",
+   "kind": "device",
+   "tier": 2,
+   "headline": "OnePlus Pad Go 2r launches with 12.6-inch 90Hz display, bundled stylus and 11,000mAh battery",
+   "summary": "The OnePlus Pad Go 2r is now official as the latest tablet entry from the brand. It bets on a solid formula with a big 12.6-inch screen alongside a 11,000 mAh battery and ColorOS 17 based on Android 17 on the software side. Pad Go 2r is built around a 12.6-inch IPS LCD with 2400 x 1600px resolution, a 90Hz refresh rate and a 3:2 aspect ratio. The panel also supports stylus input via the bundled Smart Stylus pen, and you also get quad speakers which are split between the top and bottom sides of the device. The back houses an 8MP camera while the front features a 5MP...",
+   "lines": [
+    "Reported by GSMArena news: OnePlus has launched the Pad Go 2r, its latest tablet, with a 12.6-inch IPS LCD at 2400 x 1600 resolution and a 90Hz refresh rate.",
+    "The tablet has an 11,000 mAh battery, runs ColorOS 17 based on Android 17, and supports stylus input through the bundled Smart Stylus pen.",
+    "It has quad speakers split between the top and bottom sides and an 8MP rear camera. Its large display, stylus support and battery may matter to teams evaluating tablets for mobile work."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "GSMArena news",
+    "url": "https://www.gsmarena.com/oneplus_pad_go_2r_launches_with_126inch_90hz_display_bundled_stylus_and_11000mah_battery-news-75828.php"
+   },
+   "sourceId": "gsmarena-news",
+   "sourceMax": 3,
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": {
+    "model": "OnePlus Pad",
+    "brand": "OnePlus",
+    "category": "phone",
+    "key": "oneplus pad"
+   },
+   "ai": null,
+   "score": 7,
+   "story": "device:oneplus pad"
+  },
+  {
+   "id": "0fbaf0e2",
+   "key": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+   "time": "2026-12-09T11:26:24.000Z",
+   "seen": "2026-12-09T12:29:19.804Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+   "summary": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execution affecting Microsoft Internet Information Services (IIS) servers that have ASP.NET enabled. .NET 5+ and .NET Core",
+   "lines": [
+    "Reported by The Hacker News: A critical flaw in classic ASP.NET, tracked as CVE-2026-142748 with a CVSS score of 9.8, is already being actively exploited less than 24 hours after public disclosure.",
+    "The flaw is an unauthenticated remote code execution issue affecting Microsoft IIS servers that have ASP.NET enabled.",
+    "Because the flaw is newly patched and already under attack, IT teams running IIS with ASP.NET face an urgent patching priority."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 5,
+   "story": null
+  },
+  {
+   "id": "90719f86",
+   "key": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+   "time": "2026-12-09T11:07:42.000Z",
+   "seen": "2026-12-09T12:29:19.804Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+   "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts. \"The attackers did not modify plugin source code on WordPress.org. Instead, the threat actors poisoned the remote notification feeds",
+   "lines": [
+    "Reported by The Hacker News: Cybersecurity researchers disclosed a software supply chain attack targeting the ExtendThemes ecosystem.",
+    "The attackers poisoned the remote notification feeds for eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts.",
+    "The attackers did not modify plugin source code on WordPress.org, so site owners using these plugins should review administrator accounts for unauthorized additions."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "41 technology updates from official sources, updated hourly: Ivanti warns of max-severity ITSM remote code execution flaw; Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them; Microsoft fixes boot issues caused by recent Windows updates."
+ "description": "44 technology updates from official sources, updated hourly: Ivanti warns of max-severity ITSM remote code execution flaw; Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them; Microsoft fixes boot issues caused by recent Windows updates."
 }
