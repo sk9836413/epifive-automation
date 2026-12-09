@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-09T10:29:02.277Z",
+ "lastScan": "2026-12-09T11:29:08.692Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -10836,6 +10836,48 @@
    ],
    "status": "queued",
    "hash": "841b9be2"
+  },
+  "https://bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw": {
+   "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
+   "link": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-09T10:50:25.000Z",
+   "updated": null,
+   "summary": "​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]",
+   "first": "2026-12-09T11:29:08.692Z",
+   "score": 16,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+3 incident \"flaw\"",
+    "+2 exploited \"exploited\"",
+    "+5 critical flaw in widely used software \"Ivanti\" / \"remote code execution\"",
+    "+2 user action \"patched\"",
+    "+1 category (Security)",
+    "+2 corroborated by thn (ivanti)"
+   ],
+   "status": "queued",
+   "hash": "d162dd08"
+  },
+  "https://blogs.vmware.com/cloud-foundation/2026/12/09/modernizing-infrastructure-plan-your-vmware-cloud-foundation-9-1-2-upgrade-sequence": {
+   "title": "Modernizing Infrastructure: Plan Your VMware Cloud Foundation 9.1.2 Upgrade Sequence",
+   "link": "https://blogs.vmware.com/cloud-foundation/2026/12/09/modernizing-infrastructure-plan-your-vmware-cloud-foundation-9-1-2-upgrade-sequence/",
+   "source": "vmware-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-09T09:29:30.000Z",
+   "updated": null,
+   "summary": "If you are planning an upgrade or patch to VMware Cloud Foundation (VCF) 9.1.2, the first questions that usually come up are: “How do I upgrade from my current version to VCF 9.1.2?” “What is the exact upgrade sequence for my environment?” Instead of manually piecing together release notes, interope",
+   "first": "2026-12-09T11:29:08.692Z",
+   "score": 2,
+   "reasons": [
+    "-1 source vmware-blog",
+    "+2 user steps \"Upgrade\"",
+    "+1 plans/price/availability \"Plan\""
+   ],
+   "status": "below",
+   "hash": "5ab8d740"
   }
  },
  "devices": {
@@ -10993,7 +11035,8 @@
     "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
     "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
     "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-    "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks"
+    "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+    "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them"
    ],
    "links": [
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yZDc5VjVwZXlWaTQ2MGNnck1OQXVnZ1paNldFa0EwQjdLM0w3UFB6Yng2Y0pJX0FLQ1pGZTVCc21OMW41VmU2b0pZNF8xSmY5elAzQnZsYXNNN09pUlAya19BenlZVlRSZUhFUzA0Qk5aRWYzcG1VQnJPM1diYlk?oc=5",
@@ -11002,7 +11045,8 @@
     "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWUGJxTXBLWU1mX2dkLS1tSmY2T1lPd010VTcxUU1TM3hnUmpmdDRTUXdZd2ZaakpQeVpwcmEwZzJONHpCNmpHYnhDV2J6UWV5WFJHaDBYVERETmdBZ3N5aEl2NXRRcWlCOUlJWVlyWXJMV3BlcEltTVZDdw?oc=5",
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQkZTcTZQdGVSLXFuQ2RhSnFMNUV6OTg5OEhPYmpmTjBwTzV3UjdMZEEyQ2xEcTlaeHhDcmpKcmpRUW5ZQVdPaGNhOWhCblFnaGwyQVZWOFlQX0tzRUNtNWJaTU1keFpmb0pWek1aS3c0SFQ3NF9uU0J2eHFSTFB2aGVuRlJleEhJRzVBaTNpUWF4bC12eUkyVVdVM2RVTmpKN1RyYUM3QVlDYWtHR21sblNtUUY4dkZLcVRn?oc=5",
     "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRHdjd0dFdHVZMHB6ek1UVDZBSVIyYUVMbTkwdmZWdXlFTENIaWgwLVBKVjhWMkkxd0txSEJjMnIyazg0MzgzRDJla3dsd3NxOXlOSlVnR2twS0diR3dLUDBNdk1XdktZWEdJc2RBZmdqMmRJcjF1enJDRF9kQmlxMmE5RUNqcVowaGQ0MHV2Y1FLWnc0b2hV?oc=5",
-    "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/"
+    "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxQamZRbk56SHBBSE5WejhVaFRQVi1MT2VuTVN0MjZxMDNpMU9VX2dVdFJZeFNYY1RZaVA5RWVUVjhZc1JzYnhVLU1FZkN5amotbmJFUmxpTmtrSV9URGotUkpOeE9QdkFTNjV3MEMxdFFyUjhTY3pCdGNwTGZ3N2tubnNuWQ?oc=5"
    ],
    "link": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
    "outlets": [
@@ -11117,6 +11161,36 @@
    "date": "2026-12-09T07:50:01.000Z",
    "score": 11,
    "ref": "https://asia.nikkei.com/business/tech/semiconductors/japan-s-rapidus-taps-nvidia-to-speed-up-chipmaking"
+  },
+  "security:windows|746dec07": {
+   "first": "2026-12-08T19:33:36.000Z",
+   "decision": "covered",
+   "key": "security:windows",
+   "title": "Microsoft patches 1,329 Windows bugs – and 2 are being exploited",
+   "titles": [
+    "Microsoft releases Windows 10 KB5134642 extended security update",
+    "Microsoft patches 1,329 Windows bugs – and 2 are being exploited",
+    "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers"
+   ],
+   "links": [
+    "https://www.zdnet.com/tech/december-patch-tuesday-windows-11-update/",
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kazNDLUgwZ205U3pRbUxiNC1MQWpxZW5vVTBYSXJXam52MndrTWRVWFdpRDB0cGRNWW8tQXNEWllrNlBSUVllc2R1eTJsWEdhVzhzdVBMYm5sZm5YSExJd0VoM2FiX1Z0clB4Z3ZaS1JmeU83eXpXLXQ1a0I5SHc?oc=5"
+   ],
+   "link": "https://www.zdnet.com/tech/december-patch-tuesday-windows-11-update/",
+   "outlets": [
+    "ZDNet",
+    "BleepingComputer",
+    "The Hacker News"
+   ],
+   "techmeme": false,
+   "category": "incident",
+   "topic": "security-identity",
+   "parkOnly": false,
+   "last": "2026-12-09T07:04:00.000Z",
+   "date": "2026-12-09T07:04:00.000Z",
+   "score": 11,
+   "post": "cve-2026-112732-office-visio-rce-check-update"
   }
  },
  "missedCheck": {
