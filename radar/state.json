@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-09T04:27:40.992Z",
+ "lastScan": "2026-12-09T05:13:21.150Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -10332,6 +10332,25 @@
    ],
    "status": "below",
    "hash": "5a37fe03"
+  },
+  "https://microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/08/whats-new-dynamics-365-commerce": {
+   "title": "What’s new in Dynamics 365 Commerce: Turn changing buying behavior into profitable growth",
+   "link": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/08/whats-new-dynamics-365-commerce/",
+   "source": "dynamics-365-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-08T17:00:00.000Z",
+   "updated": null,
+   "summary": "Discover the latest Dynamics 365 Commerce innovations across Copilot and agents, B2B selling, mobile POS, pricing, inventory, fulfillment, and extensibility. The post What’s new in Dynamics 365 Commerce: Turn changing buying behavior into profitable growth appeared first on Microsoft Dynamics 365 Bl",
+   "first": "2026-12-09T05:13:21.150Z",
+   "score": 3,
+   "reasons": [
+    "-1 source dynamics-365-blog",
+    "+3 niche (copilot, agents)",
+    "+1 plans/price/availability \"pricing\""
+   ],
+   "status": "below",
+   "hash": "f859990f"
   }
  },
  "devices": {
@@ -10496,6 +10515,7 @@
    ],
    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
    "outlets": [
+    "The Register",
     "BleepingComputer",
     "The Hacker News",
     "Dark Reading"
@@ -10506,7 +10526,7 @@
    "parkOnly": false,
    "last": "2026-12-08T19:03:53.000Z",
    "date": "2026-12-08T19:03:53.000Z",
-   "score": 11,
+   "score": 12,
    "post": "exchange-server-cve-2026-145693-owa-xss-mitigation"
   },
   "security:exchange server|88b499c": {
