@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-09T18:30:38.754Z",
+ "lastScan": "2026-12-09T19:30:51.215Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -10704,8 +10704,12 @@
     "+2 Microsoft-confirmed \"Microsoft fixes\"",
     "+1 user action \"fixes\""
    ],
-   "status": "queued",
-   "hash": "841b9be2"
+   "status": "writing",
+   "hash": "841b9be2",
+   "kind": "new",
+   "extra": false,
+   "taskAt": "2026-12-09T19:30:51.215Z",
+   "attempts": 1
   },
   "https://bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw": {
    "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
@@ -11914,6 +11918,168 @@
    "attempts": 1,
    "slug": "outlook-com-cant-send-email-ndr-december-2026",
    "resultAt": "2026-12-09T18:50:59.110Z"
+  },
+  "https://techcommunity.microsoft.com/t5/exchange-team-blog/teams-typing-indicator-sequence/ba-p/4580418": {
+   "title": "Teams typing indicator sequence",
+   "link": "https://techcommunity.microsoft.com/t5/exchange-team-blog/teams-typing-indicator-sequence/ba-p/4580418",
+   "source": "tc-exchange",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-08T22:52:43.000Z",
+   "updated": null,
+   "summary": "I recently noticed that the Microsoft Teams typing indicator repeats the following pattern: 1-2-3-2-3-1-3-2-3 After investigating, I discovered that this exact sequence appears in a mathematical research paper titled The One Hundred and Twelve Point Three Degree Theorem, where it represents a period",
+   "first": "2026-12-09T19:30:51.215Z",
+   "score": 3,
+   "reasons": [
+    "+1 source tc-exchange",
+    "+2 niche (microsoft teams)"
+   ],
+   "status": "below",
+   "hash": "42abca0e"
+  },
+  "https://claude.com/resources/articles/explore-artifacts": {
+   "title": "Find and build on artifacts your coworkers share",
+   "link": "https://claude.com/resources/articles/explore-artifacts",
+   "source": "claude-articles",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-09T12:00:00.000Z",
+   "updated": null,
+   "summary": "A new Explore page helps your team find what coworkers share, plus a public page for ideas",
+   "first": "2026-12-09T19:30:51.215Z",
+   "score": 8,
+   "reasons": [
+    "+1 source claude-articles",
+    "+4 niche (claude, windows, mac)",
+    "+2 user steps \"you can\"",
+    "+1 plans/price/availability \"pricing\""
+   ],
+   "status": "below",
+   "hash": "9563fde0"
+  },
+  "https://zoom.com/en/blog/ai-note-taking-use-cases": {
+   "title": "6 real-world use cases for AI note-taking across your teams",
+   "link": "https://www.zoom.com/en/blog/ai-note-taking-use-cases/",
+   "source": "zoom-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-09T18:50:39.000Z",
+   "updated": null,
+   "summary": "Sales, account teams, IT, and everyone in between: here's how your teams can spend less time on follow-up.",
+   "first": "2026-12-09T19:30:51.215Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "1e53db86"
+  },
+  "https://blog.webex.com/collaboration/cisco-calling-in-2026-a-year-of-innovation-and-transformation": {
+   "title": "Cisco Calling in 2026: A Year of Innovation and Transformation",
+   "link": "https://blog.webex.com/collaboration/cisco-calling-in-2026-a-year-of-innovation-and-transformation/",
+   "source": "webex-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-09T18:42:34.000Z",
+   "updated": null,
+   "summary": "Discover how Cisco Calling advanced AI, customer experiences, on-premises Cisco Unified Communications Manager (UCM) modernization, security, and intelligent operations in 2026, and explore what’s next. The post Cisco Calling in 2026: A Year of Innovation and Transformation appeared first on Webex B",
+   "first": "2026-12-09T19:30:51.215Z",
+   "score": -1,
+   "reasons": [
+    "-1 source webex-blog"
+   ],
+   "status": "below",
+   "hash": "39293651"
+  },
+  "https://salesforce.com/blog/channel-architecture-personal-ai-agents": {
+   "title": "Prepare Your Channel Architecture for Personal AI Agents",
+   "link": "https://www.salesforce.com/blog/channel-architecture-personal-ai-agents/",
+   "source": "salesforce-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-09T19:11:05.000Z",
+   "updated": null,
+   "summary": "Learn how to keep personal AI agents within your access, ownership, and identity rules.",
+   "first": "2026-12-09T19:30:51.215Z",
+   "score": 2,
+   "reasons": [
+    "-1 source salesforce-blog",
+    "+1 niche (agents)",
+    "+2 user steps \"how to\""
+   ],
+   "status": "below",
+   "hash": "8ba82c9d"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-federated-permissions-multi-warehouse": {
+   "title": "Amazon Redshift simplifies federated permissions setup across multiple warehouses",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-federated-permissions-multi-warehouse",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-09T18:06:00.000Z",
+   "updated": null,
+   "summary": "Amazon Redshift now simplifies federated permissions setup and supports trusted identity propagation (TIP) across warehouses. With this simplified setup, you register a warehouse to use federated permissions and define data permissions once, and Amazon Redshift automatically enforces them for TIP id",
+   "first": "2026-12-09T19:30:51.215Z",
+   "score": 2,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now support\"",
+    "+2 user steps \"setup\""
+   ],
+   "status": "below",
+   "hash": "41ed6bb2"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/atx-dotnet-validation": {
+   "title": "AWS Transform now validates modernized .NET applications (Preview)",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/atx-dotnet-validation",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-09T17:00:00.000Z",
+   "updated": null,
+   "summary": "Today, AWS announced the preview of validation capabilities for .NET modernization in AWS Transform . AWS Transform now checks that a transformed application behaves like the original by running three types of validation: code completeness validation, UI validation, and functional validation. When A",
+   "first": "2026-12-09T19:30:51.215Z",
+   "score": -4,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 user steps \"you can\"",
+    "-4 customer story"
+   ],
+   "status": "below",
+   "hash": "37057841"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/direct-connect-maintenance-bgp": {
+   "title": "AWS Direct Connect announces maintenance signaling BGP communities",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/direct-connect-maintenance-bgp/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-09T08:00:00.000Z",
+   "updated": null,
+   "summary": "AWS Direct Connect now signals planned maintenance events using BGP communities, giving customers an explicit trigger to fail over traffic before routes are withdrawn. Previously, Direct Connect prepended the AS path before maintenance, but this wasn't always sufficient to shift traffic — particular",
+   "first": "2026-12-09T19:30:51.215Z",
+   "score": 0,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 user steps \"configure\""
+   ],
+   "status": "below",
+   "hash": "7a5b8602"
+  },
+  "https://azure.microsoft.com/updates?id=582477": {
+   "title": "[In preview] Public Preview: PostgreSQL 19 support for the AI extension stack on Azure Database for PostgreSQL",
+   "link": "https://azure.microsoft.com/updates?id=582477",
+   "source": "azure-updates",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-09T18:13:23.000Z",
+   "updated": "2026-12-09T18:13:23.000Z",
+   "summary": "We’re excited to announce PostgreSQL 19 support for the AI extension stack on Azure Database for PostgreSQL Flexible Server: azure_ai, pg_diskann, Apache AGE, and pgvector. Together, these extensions help you connect to AI models, generate and work with e",
+   "first": "2026-12-09T19:30:51.215Z",
+   "score": -2,
+   "reasons": [
+    "-2 source azure-updates"
+   ],
+   "status": "below",
+   "hash": "b22020a3"
   }
  },
  "devices": {

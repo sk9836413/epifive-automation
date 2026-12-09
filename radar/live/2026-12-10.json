@@ -2,7 +2,7 @@
  "date": "2026-12-10",
  "title": "Tech news today, 10 December 2026",
  "published": "2026-12-09T18:30:38.754Z",
- "updated": "2026-12-09T18:30:38.754Z",
+ "updated": "2026-12-09T19:30:51.215Z",
  "items": [
   {
    "id": "62962abf",
@@ -88,7 +88,97 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "2fcfba41",
+   "key": "https://status.cloud.microsoft/#2026-12-09-some-users-may-be-unable-to-send-email-messages-to-intended-",
+   "time": "2026-12-09T18:37:22.443Z",
+   "seen": "2026-12-09T19:30:51.215Z",
+   "kind": "outage",
+   "tier": 2,
+   "headline": "Some users may be unable to send email messages to intended recipients through Outlook.com",
+   "summary": "User impact: Users may be unable to send email messages to intended recipients through Outlook.com. More info: Users may be returned a Non-Delivery Report (NDR). Current status: We've identified problematic traffic contributing to impact and we're implementing remediation actions to block problematic IP addresses and reduce service load for affected users. Start time: Tuesday, December 8, 2026, at 12:00 AM UTC Next update by: Thursday, December 10, 2026, at 2:00 AM UTC",
+   "lines": [
+    "Microsoft 365 consumer status reports that some users may be unable to send email messages to intended recipients through Outlook.com.",
+    "Affected users may receive a Non-Delivery Report (NDR). The start time was Tuesday, December 8, 2026, at 12:00 AM UTC.",
+    "Microsoft has identified problematic traffic and is blocking problematic IP addresses and reducing service load for affected users. The next update is due Thursday, December 10, 2026, at 2:00 AM UTC.",
+    "Business users who rely on Outlook.com for email may be unable to reach recipients during this incident, so IT teams may want to track the status updates."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Microsoft 365 consumer status (status.cloud.microsoft)",
+    "url": "https://status.cloud.microsoft/#2026-12-09-some-users-may-be-unable-to-send-email-messages-to-intended-"
+   },
+   "sourceId": "status-m365-consumer",
+   "reported": false,
+   "also": [],
+   "post": "outlook-com-cant-send-email-ndr-december-2026",
+   "device": null,
+   "ai": null,
+   "families": [
+    "microsoft"
+   ],
+   "score": 11,
+   "story": "outage:microsoft"
+  },
+  {
+   "id": "9e9f5237",
+   "key": "https://azure.microsoft.com/updates?id=582477",
+   "time": "2026-12-09T18:13:23.000Z",
+   "seen": "2026-12-09T19:30:51.215Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "[In preview] Public Preview: PostgreSQL 19 support for the AI extension stack on Azure Database for PostgreSQL",
+   "summary": "We’re excited to announce PostgreSQL 19 support for the AI extension stack on Azure Database for PostgreSQL Flexible Server: azure_ai, pg_diskann, Apache AGE, and pgvector. Together, these extensions help you connect to AI models, generate and work with e",
+   "lines": [
+    "PostgreSQL 19 support is announced for the AI extension stack on Azure Database for PostgreSQL Flexible Server.",
+    "The stack includes azure_ai, pg_diskann, Apache AGE, and pgvector. The item is listed as Public Preview.",
+    "Teams running PostgreSQL on Azure can evaluate PostgreSQL 19 with these AI extensions while the feature is in preview."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Azure Updates",
+    "url": "https://azure.microsoft.com/updates?id=582477"
+   },
+   "sourceId": "azure-updates",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "2560dfde",
+   "key": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+   "time": "2026-12-09T17:28:54.000Z",
+   "seen": "2026-12-09T19:30:51.215Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+   "summary": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point Research (CPR) under the moniker Caspian Raven, is assessed to be a Russian state-aligned operation targeting Kazakhstan, Uzbekistan, Armenia, Azerbaijan, Georgia, and Türkiye.",
+   "lines": [
+    "Reported by The Hacker News: Cybersecurity researchers disclosed a cyber espionage campaign targeting energy, defense, government, and aviation organizations in Central Asia and the Caucasus.",
+    "Check Point Research tracks the activity as Caspian Raven, which is assessed to be a Russian state-aligned operation.",
+    "Targets named include Kazakhstan, Uzbekistan, Armenia, Azerbaijan, Georgia, and Türkiye. The headline cites 36 targeted entities.",
+    "Security teams in the affected regions and sectors may want to review this campaign in their threat intelligence."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "3 technology updates from official sources, updated hourly: Build, ship, and debug apps with DigitalOcean Harness Runtime and App Platform; New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs; Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE."
+ "description": "6 technology updates from official sources, updated hourly: Some users may be unable to send email messages to intended recipients through Outlook.com; Build, ship, and debug apps with DigitalOcean Harness Runtime and App Platform; New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exp"
 }
