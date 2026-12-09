@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-09T21:31:18.954Z",
+ "lastScan": "2026-12-09T22:17:43.934Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -12389,6 +12389,64 @@
    ],
    "status": "below",
    "hash": "9f39d1fa"
+  },
+  "https://microsoft.com/en-us/dynamics-365/blog/business-leader/2026/12/09/delivering-the-next-wave-of-agentic-business-processes-in-dynamics-365": {
+   "title": "Delivering the next wave of agentic business processes in Dynamics 365",
+   "link": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/12/09/delivering-the-next-wave-of-agentic-business-processes-in-dynamics-365/",
+   "source": "dynamics-365-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-09T15:00:00.000Z",
+   "updated": null,
+   "summary": "Discover the latest Dynamics 365 innovations bringing Copilot, agents, and business context together to help organizations transform business processes across sales, service, finance, and operations. The post Delivering the next wave of agentic business processes in Dynamics 365 appeared first on Mi",
+   "first": "2026-12-09T22:17:43.934Z",
+   "score": 2,
+   "reasons": [
+    "-1 source dynamics-365-blog",
+    "+3 niche (copilot, agents)"
+   ],
+   "status": "below",
+   "hash": "f7c129fc"
+  },
+  "https://fortiguard.fortinet.com/psirt/FG-IR-26-290": {
+   "title": "Authentication bypass in administrative interface",
+   "link": "https://fortiguard.fortinet.com/psirt/FG-IR-26-290",
+   "source": "fortinet-psirt",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-09T07:00:00.000Z",
+   "updated": null,
+   "summary": "CVSSv3 Score: 9.6 An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests.This vulnerability was found being exploited in the wild on FortiManager with the f",
+   "first": "2026-12-09T22:17:43.934Z",
+   "score": 6,
+   "reasons": [
+    "-1 source fortinet-psirt",
+    "+3 incident \"exploited in the wild\"",
+    "+2 exploited \"exploited\"",
+    "+2 user action \"indicators of compromise\""
+   ],
+   "status": "below",
+   "hash": "804785c4"
+  },
+  "https://fortiguard.fortinet.com/psirt/FG-IR-26-287": {
+   "title": "Session Hijacking via Global Scope Override in SSLVPN Portal JavaScript",
+   "link": "https://fortiguard.fortinet.com/psirt/FG-IR-26-287",
+   "source": "fortinet-psirt",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-09T07:00:00.000Z",
+   "updated": null,
+   "summary": "CVSSv3 Score: 4.9 Improperly Implemented Security Check for Standard vulnerability [CWE-358] in FortiOS Web-Mode SSLVPN may allow a remote unauthenticated attacker to hijack a user session via a Global Scope Override in the SSL VPN Portal JavaScript. This requires the victim to visit an attacker own",
+   "first": "2026-12-09T22:17:43.934Z",
+   "score": 8,
+   "reasons": [
+    "-1 source fortinet-psirt",
+    "+3 incident \"Hijacking\"",
+    "+5 critical flaw in widely used software \"FortiOS\" / \"unauthenticated\"",
+    "+1 user data or credentials exposed"
+   ],
+   "status": "below",
+   "hash": "1bca8ddf"
   }
  },
  "devices": {
