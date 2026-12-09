@@ -10704,12 +10704,14 @@
     "+2 Microsoft-confirmed \"Microsoft fixes\"",
     "+1 user action \"fixes\""
    ],
-   "status": "writing",
+   "status": "skipped",
    "hash": "841b9be2",
    "kind": "new",
    "extra": false,
    "taskAt": "2026-12-09T19:30:51.215Z",
-   "attempts": 1
+   "attempts": 1,
+   "resultAt": "2026-12-09T19:33:37.049Z",
+   "skipReason": "RADAR-SKIP: covered by /blog/windows-11-pxhlpa64-sys-boot-failure-fix"
   },
   "https://bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw": {
    "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
