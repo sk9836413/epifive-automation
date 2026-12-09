@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-09T13:43:56.521Z",
+ "lastScan": "2026-12-09T14:16:39.746Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -857,26 +857,6 @@
    "attempts": 1,
    "slug": "excel-november-2026-copilot-error-cards-pivot-grouping",
    "resultAt": "2026-11-26T03:54:20.013Z"
-  },
-  "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html": {
-   "title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
-   "link": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-11-25T12:48:54.000Z",
-   "updated": null,
-   "summary": "Threat actors are actively exploiting two newly patched security flaws in GeoServer, according to watchTowr. The vulnerabilities in question are CVE-2026-120705 and CVE-2026-129243, details of which are below - CVE-2026-120705 (CVSS score: 8.6) - An arbitrary file read vulnerability that could enabl",
-   "first": "2026-11-25T14:16:38.554Z",
-   "score": 8,
-   "reasons": [
-    "+1 source thn",
-    "+3 incident \"Hackers\"",
-    "+2 exploited \"Hackers Exploit\"",
-    "+2 user action \"patched\""
-   ],
-   "status": "below",
-   "hash": "862ce299"
   },
   "https://bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach": {
    "title": "1Password customer data stolen after employee GitHub account breach",
@@ -11063,6 +11043,128 @@
    ],
    "status": "below",
    "hash": "cb95f515"
+  },
+  "https://techcommunity.microsoft.com/t5/exchange-team-blog/released-december-2026-exchange-server-security-updates/ba-p/4579442": {
+   "title": "Released: December 2026 Exchange Server Security Updates",
+   "link": "https://techcommunity.microsoft.com/t5/exchange-team-blog/released-december-2026-exchange-server-security-updates/ba-p/4579442",
+   "source": "tc-exchange",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-08T20:57:59.000Z",
+   "updated": null,
+   "summary": "Microsoft has released Security Updates (SUs) for vulnerabilities found in: Exchange Server Subscription Edition (SE) SUs are available for the following specific versions of Exchange Server: Exchange SE RTM The December 2026 SUs address vulnerabilities responsibly reported to Microsoft by security ",
+   "first": "2026-12-09T14:16:39.746Z",
+   "score": 3,
+   "reasons": [
+    "+1 source tc-exchange",
+    "+1 niche (exchange)",
+    "+1 plans/price/availability \"Subscription\""
+   ],
+   "status": "below",
+   "hash": "6e7c37a"
+  },
+  "https://news.lenovo.com/ai-capable-next-generation-devices-must-be-ai-native": {
+   "title": "AI-capable isn’t enough: why the next generation of devices must be AI-native",
+   "link": "https://news.lenovo.com/ai-capable-next-generation-devices-must-be-ai-native/",
+   "source": "lenovo-news",
+   "topic": "laptops-hardware",
+   "category": "launch",
+   "date": "2026-12-09T14:00:55.000Z",
+   "updated": null,
+   "summary": "Luca Rossi shares four principles for the next Generation of AI-native devices.",
+   "first": "2026-12-09T14:16:39.746Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "6d39d8c0"
+  },
+  "https://crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services": {
+   "title": "CrowdStrike Named a Market Shaper in the Gartner&reg; Emerging Market Quadrant for AI TRiSM Services as of November 2026",
+   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/",
+   "source": "crowdstrike-blog",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-09T06:00:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-09T14:16:39.746Z",
+   "score": -1,
+   "reasons": [
+    "-1 source crowdstrike-blog"
+   ],
+   "status": "below",
+   "hash": "e37e3c38"
+  },
+  "https://blog.cloudflare.com/consent-aware-rum-zaraz": {
+   "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
+   "link": "https://blog.cloudflare.com/consent-aware-rum-zaraz/",
+   "source": "cloudflare-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-09T14:00:00.000Z",
+   "updated": null,
+   "summary": "Cloudflare RUM now integrates with our tag manager Zaraz, letting you collect performance data with visitor consent, including in the European Economic Area, the UK, and Switzerland. RUM excludes these regions by default on Free plans.",
+   "first": "2026-12-09T14:16:39.746Z",
+   "score": 0,
+   "reasons": [
+    "-1 source cloudflare-blog",
+    "+1 plans/price/availability \"regions\""
+   ],
+   "status": "below",
+   "hash": "43497f02"
+  },
+  "https://blog.cloudflare.com/freedom-on-the-net": {
+   "title": "Why Cloudflare supports Freedom House's Freedom on the Net",
+   "link": "https://blog.cloudflare.com/freedom-on-the-net/",
+   "source": "cloudflare-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-09T14:00:00.000Z",
+   "updated": null,
+   "summary": "Global Internet freedom has declined for 16 consecutive years, and funding cuts threaten independent monitoring. Starting in 2027, Cloudflare will become the first private-sector lead sponsor of Freedom House’s Freedom on the Net report.",
+   "first": "2026-12-09T14:16:39.746Z",
+   "score": -1,
+   "reasons": [
+    "-1 source cloudflare-blog"
+   ],
+   "status": "below",
+   "hash": "c203dca6"
+  },
+  "https://veeam.com/blog/q4-2026-innovation-pulse-resilience-security-stack.html": {
+   "title": "Resilience inside your security stack: Veeam’s Q4 Innovation Pulse",
+   "link": "https://www.veeam.com/blog/q4-2026-innovation-pulse-resilience-security-stack.html",
+   "source": "veeam-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-09T14:00:31.000Z",
+   "updated": null,
+   "summary": "In minutes, an AI agent can change thousands of files. Was it a mistake or an attack? The post Resilience inside your security stack: Veeam’s Q4 Innovation Pulse appeared first on Veeam Software Official Blog .",
+   "first": "2026-12-09T14:16:39.746Z",
+   "score": 0,
+   "reasons": [
+    "-1 source veeam-blog",
+    "+1 niche (agent)"
+   ],
+   "status": "below",
+   "hash": "ba42661e"
+  },
+  "https://salesforce.com/blog/small-business/inside-the-state-of-small-business-top-insights": {
+   "title": "Inside the State of Small Business: 4 Top Insights and Trends",
+   "link": "https://www.salesforce.com/blog/small-business/inside-the-state-of-small-business-top-insights/",
+   "source": "salesforce-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-09T14:00:00.000Z",
+   "updated": null,
+   "summary": "Catch the latest business trends from 3,100 leaders highlights in AI, growth, challenges, and strategic plans for the future.",
+   "first": "2026-12-09T14:16:39.746Z",
+   "score": 0,
+   "reasons": [
+    "-1 source salesforce-blog",
+    "+1 plans/price/availability \"plans\""
+   ],
+   "status": "below",
+   "hash": "6daa80c6"
   }
  },
  "devices": {
@@ -11196,8 +11298,7 @@
    "outlets": [
     "BleepingComputer",
     "The Hacker News",
-    "SecurityWeek",
-    "Dark Reading"
+    "SecurityWeek"
    ],
    "techmeme": false,
    "category": "incident",
@@ -11205,7 +11306,7 @@
    "parkOnly": false,
    "last": "2026-12-09T09:00:37.000Z",
    "date": "2026-12-09T09:00:37.000Z",
-   "score": 12,
+   "score": 11,
    "post": "exchange-server-cve-2026-145693-owa-xss-mitigation"
   },
   "security:exchange server|88b499c": {
