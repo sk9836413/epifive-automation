@@ -1,0 +1,64 @@
+# CRM email sender. The EpiFive CRM (crm.epifive.com) starts this with workflow_dispatch and only the email's number.
+# It claims that queued email from the CRM (INGEST_TOKEN), sends it with Resend (RESEND_API_KEY, kept here so the
+# CRM needs no copy of the key) and reports the result back. Public repo: the log shows only the number and status,
+# never addresses, subjects or bodies.
+name: CRM email
+
+on:
+  workflow_dispatch:
+    inputs:
+      email_id:
+        description: CRM email number (the CRM starts this; nothing to type by hand)
+        required: true
+
+permissions: {}
+
+concurrency:
+  group: crm-email-${{ inputs.email_id }}
+  cancel-in-progress: false
+
+jobs:
+  send:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Send one CRM email
+        env:
+          CRM_URL: ${{ vars.CRM_URL }}
+          INGEST_TOKEN: ${{ secrets.INGEST_TOKEN }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          EMAIL_ID: ${{ inputs.email_id }}
+        run: |
+          node --input-type=module <<'JS'
+          const id = process.env.EMAIL_ID || '';
+          if (!/^\d{1,10}$/.test(id)) { console.log('::error::email_id must be a number'); process.exit(1); }
+          if (!process.env.CRM_URL || !process.env.INGEST_TOKEN || !process.env.RESEND_API_KEY) {
+            console.log('::error::CRM_URL, INGEST_TOKEN or RESEND_API_KEY is missing'); process.exit(1);
+          }
+          const base = process.env.CRM_URL.replace(/\/+$/, '');
+          const headers = { 'X-Ingest-Token': process.env.INGEST_TOKEN, 'Content-Type': 'application/json' };
+          const claim = await fetch(`${base}/api/ingest/emails/${id}/claim`, { method: 'POST', headers, body: '{}' });
+          if (claim.status === 404 || claim.status === 409) {
+            console.log(`::notice::email ${id} is not waiting (HTTP ${claim.status}); nothing sent`);
+            process.exit(0);
+          }
+          if (!claim.ok) { console.log(`::error::claim failed (HTTP ${claim.status})`); process.exit(1); }
+          const { payload } = await claim.json();
+          let result;
+          try {
+            const res = await fetch('https://api.resend.com/emails', {
+              method: 'POST',
+              headers: { Authorization: `Bearer ${process.env.RESEND_API_KEY}`, 'Content-Type': 'application/json' },
+              body: JSON.stringify(payload),
+            });
+            const data = await res.json().catch(() => ({}));
+            result = res.ok ? { ok: true, provider_id: data.id || null }
+              : { ok: false, error: `Resend ${res.status}: ${String(data.message || '').slice(0, 200)}` };
+          } catch (e) {
+            result = { ok: false, error: `Could not reach Resend: ${String(e && e.message).slice(0, 200)}` };
+          }
+          const back = await fetch(`${base}/api/ingest/emails/${id}/result`, { method: 'POST', headers, body: JSON.stringify(result) });
+          if (!back.ok) console.log(`::warning::could not report the result to the CRM (HTTP ${back.status})`);
+          if (!result.ok) { console.log(`::error::email ${id} was not sent (${result.error.split(':')[0]})`); process.exit(1); }
+          console.log(`email ${id} sent`);
+          JS
