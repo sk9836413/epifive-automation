@@ -2,7 +2,7 @@
  "date": "2026-12-09",
  "title": "Tech news today, 9 December 2026",
  "published": "2026-12-08T19:25:47.558Z",
- "updated": "2026-12-09T14:43:59.603Z",
+ "updated": "2026-12-09T16:30:14.466Z",
  "items": [
   {
    "id": "4a694127",
@@ -1385,7 +1385,9 @@
    },
    "sourceId": "salesforce-news",
    "reported": false,
-   "also": [],
+   "also": [
+    "Google Cloud Press Corner (press releases)"
+   ],
    "post": null,
    "device": null,
    "ai": null,
@@ -1489,7 +1491,118 @@
    "score": 7,
    "story": "device:samsung galaxy s26",
    "devicePage": "samsung-galaxy-s26"
+  },
+  {
+   "id": "f20c463e",
+   "key": "https://openai.com/index/mazda-openai-automotive-design-astra",
+   "time": "2026-12-09T16:00:00.000Z",
+   "seen": "2026-12-09T16:30:14.466Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "How Mazda and OpenAI are rethinking automotive design with Astra",
+   "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+   "lines": [
+    "Mazda and OpenAI are exploring AI agents for automotive design, using simulations to test crash components and improve aerodynamics.",
+    "The work applies AI agents to engineering simulation, showing how such tools may be tested in vehicle design research."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "OpenAI News",
+    "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+   },
+   "sourceId": "openai-news",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 5,
+   "story": null
+  },
+  {
+   "id": "6c0f8901",
+   "key": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Email%20Gateway%20Code%20Injection%20Vulnerability%26vs_k=1",
+   "time": "2026-12-09T16:00:00.000Z",
+   "seen": "2026-12-09T16:30:14.466Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Cisco Secure Email Gateway Code Injection Vulnerability",
+   "summary": "A vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system. This vulnerability is due to insufficient protections in the email headers parsing logic. An attacker could exploit this vulnerability by sending a crafted email message that contains arbitrary code hidden in certain SMTP headers through an affected device. A successful exploit could allow the attacker to inject arbitrary code, leading to command execution with root privileges on the underlying operating system. Note: Cisco has assigned t",
+   "lines": [
+    "Cisco disclosed a code injection vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway.",
+    "An unauthenticated remote attacker could send a crafted email with code hidden in SMTP headers to run commands with root privileges on the underlying OS.",
+    "Admins running affected gateways face remote command execution risk from a single crafted message, caused by weak email header parsing."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Cisco Security Advisories (PSIRT)",
+    "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Email%20Gateway%20Code%20Injection%20Vulnerability%26vs_k=1"
+   },
+   "sourceId": "cisco-psirt",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "74bf8ee2",
+   "key": "https://elevenlabs.io/blog/elevenai",
+   "time": "2026-12-09T12:00:00.000Z",
+   "seen": "2026-12-09T16:30:14.466Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Introducing ElevenAI: Building for the hybrid workforce",
+   "summary": "Why we built ElevenAI, a desktop app for accurate meeting notes and dictation that connects what teams decide to their AI tools and agents.",
+   "lines": [
+    "ElevenLabs introduced ElevenAI, a desktop app for accurate meeting notes and dictation.",
+    "The app connects what teams decide in meetings to their AI tools and agents, aimed at hybrid workforces."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "ElevenLabs Blog",
+    "url": "https://elevenlabs.io/blog/elevenai"
+   },
+   "sourceId": "elevenlabs-blog",
+   "sourceMax": 2,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "1a694063",
+   "key": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+   "time": "2026-12-09T14:54:01.000Z",
+   "seen": "2026-12-09T16:30:14.466Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+   "summary": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday. glibc ships with major Linux distributions, and fixed packages are already out for Ubuntu and Debian. Tracked as CVE-2026-136270 (CVSS score: 7.8), the issue affects glibc versions 2.2 through",
+   "lines": [
+    "Reported by The Hacker News: A glibc flaw present since November 2000 could let a local attacker gain elevated privileges through setuid programs, according to the library's maintainers.",
+    "Fixed packages are already available for Ubuntu and Debian.",
+    "Tracked as CVE-2026-136270 with a CVSS score of 7.8. glibc ships with major Linux distributions, so Linux admins should check patch status."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 5,
+   "story": null
   }
  ],
- "description": "51 technology updates from official sources, updated hourly: Ivanti warns of max-severity ITSM remote code execution flaw; Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them; Microsoft fixes boot issues caused by recent Windows updates."
+ "description": "55 technology updates from official sources, updated hourly: Ivanti warns of max-severity ITSM remote code execution flaw; Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them; Microsoft fixes boot issues caused by recent Windows updates."
 }
