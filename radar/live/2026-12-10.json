@@ -2,7 +2,7 @@
  "date": "2026-12-10",
  "title": "Tech news today, 10 December 2026",
  "published": "2026-12-09T18:30:38.754Z",
- "updated": "2026-12-09T22:43:57.810Z",
+ "updated": "2026-12-09T23:31:43.236Z",
  "items": [
   {
    "id": "62962abf",
@@ -464,7 +464,92 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "95f5e96b",
+   "key": "https://salesforce.com/blog/nemesiis-critical-microsoft-iis-and-asp-net-vulnerability-cve-2026-142748",
+   "time": "2026-12-09T22:45:33.000Z",
+   "seen": "2026-12-09T23:31:43.236Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "NemesIIS – Critical Microsoft IIS and ASP.NET Vulnerability (CVE-2026-142748)",
+   "summary": "Salesforce is aware of the situation around the Microsoft vulnerability CVE-2026-142748. For updates on Salesforce’s status regarding this vulnerability, please see our Trust Post. Overview On December 8, 2026, Microsoft released fixes for…",
+   "lines": [
+    "Salesforce says it is aware of Microsoft vulnerability CVE-2026-142748, a critical flaw in IIS and ASP.NET, and directs readers to its Trust Post for status updates.",
+    "The post states that Microsoft released fixes on December 8, 2026, but the excerpt is cut off before details are given.",
+    "IT teams running IIS or ASP.NET need to track both Microsoft's fixes and Salesforce's status updates to assess their exposure."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Salesforce Blog",
+    "url": "https://www.salesforce.com/blog/nemesiis-critical-microsoft-iis-and-asp-net-vulnerability-cve-2026-142748/"
+   },
+   "sourceId": "salesforce-blog",
+   "sourceMax": 3,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 5,
+   "story": null
+  },
+  {
+   "id": "e0982ccf",
+   "key": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
+   "time": "2026-12-09T22:36:10.000Z",
+   "seen": "2026-12-09T23:31:43.236Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Severity filters for GitHub Copilot code review",
+   "summary": "You can now choose which comment severities GitHub Copilot code review posts on your pull requests, using a new repository setting. The post Severity filters for GitHub Copilot code review appeared first on The GitHub Blog .",
+   "lines": [
+    "GitHub now lets users choose which comment severities GitHub Copilot code review posts on pull requests, using a new repository setting.",
+    "Teams can limit Copilot code review comments to the severity levels they want to see on pull requests."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "GitHub Changelog",
+    "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/"
+   },
+   "sourceId": "github-changelog",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "e4deaf87",
+   "key": "https://bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services",
+   "time": "2026-12-09T23:05:10.000Z",
+   "seen": "2026-12-09T23:31:43.236Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "HashiCorp confirms Terraform cloud breach, suspends services",
+   "summary": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week. [...]",
+   "lines": [
+    "Reported by BleepingComputer: IBM subsidiary HashiCorp suspended its HCP Terraform cloud services after finding that attackers gained unauthorized access to the environment.",
+    "The company is still investigating a security breach that it disclosed earlier this week.",
+    "IT teams that rely on HCP Terraform for infrastructure management may lose access to those services while the suspension and investigation continue."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "16 technology updates from official sources, updated hourly: Some users may be unable to send email messages to intended recipients through Outlook.com; ClickFix attacks install OpenCode AI agent to steal victim’s data; OpenAI and Moonshot partner to introduce earlier interventions to help prevent v"
+ "description": "19 technology updates from official sources, updated hourly: Some users may be unable to send email messages to intended recipients through Outlook.com; ClickFix attacks install OpenCode AI agent to steal victim’s data; OpenAI and Moonshot partner to introduce earlier interventions to help prevent v"
 }

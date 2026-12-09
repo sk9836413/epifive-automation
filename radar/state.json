@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-09T22:43:57.810Z",
+ "lastScan": "2026-12-09T23:31:43.236Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -12430,6 +12430,155 @@
    "hash": "95327e05",
    "status": "parked",
    "parkedAt": "2026-12-09T22:43:57.810Z"
+  },
+  "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook": {
+   "title": "Raising the bar on quality in Gemini Notebook",
+   "link": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/",
+   "source": "google-keyword",
+   "topic": "how-to-tips",
+   "category": "launch",
+   "date": "2026-12-09T23:00:00.000Z",
+   "updated": null,
+   "summary": "Learn about the upgrades across Gemini Notebook chat to make complex research sharper, faster, and easier to control",
+   "first": "2026-12-09T23:31:43.236Z",
+   "score": 2,
+   "reasons": [
+    "+2 niche (gemini)"
+   ],
+   "status": "below",
+   "hash": "147c41d1"
+  },
+  "https://crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis": {
+   "title": "CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally",
+   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/",
+   "source": "crowdstrike-blog",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-09T06:00:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-09T23:31:43.236Z",
+   "score": -1,
+   "reasons": [
+    "-1 source crowdstrike-blog"
+   ],
+   "status": "below",
+   "hash": "c632dfe3"
+  },
+  "https://salesforce.com/blog/nemesiis-critical-microsoft-iis-and-asp-net-vulnerability-cve-2026-142748": {
+   "title": "NemesIIS – Critical Microsoft IIS and ASP.NET Vulnerability (CVE-2026-142748)",
+   "link": "https://www.salesforce.com/blog/nemesiis-critical-microsoft-iis-and-asp-net-vulnerability-cve-2026-142748/",
+   "source": "salesforce-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-09T22:45:33.000Z",
+   "updated": null,
+   "summary": "Salesforce is aware of the situation around the Microsoft vulnerability CVE-2026-142748. For updates on Salesforce’s status regarding this vulnerability, please see our Trust Post. Overview On December 8, 2026, Microsoft released fixes for…",
+   "first": "2026-12-09T23:31:43.236Z",
+   "score": -1,
+   "reasons": [
+    "-1 source salesforce-blog"
+   ],
+   "status": "below",
+   "hash": "daece59c"
+  },
+  "https://sentinelone.com/blog/detecting-nemesiis-flaw-how-sentinelone-protects-against-unauthenticated-requests-running-code-on-iis-servers": {
+   "title": "Detecting NemesIIS Flaw: How SentinelOne Protects Against Unauthenticated Requests Running Code on IIS Servers",
+   "link": "https://www.sentinelone.com/blog/detecting-nemesiis-flaw-how-sentinelone-protects-against-unauthenticated-requests-running-code-on-iis-servers/",
+   "source": "sentinelone-blog",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-09T22:34:25.000Z",
+   "updated": null,
+   "summary": "Learn how to detect, hunt, and patch NemesIIS (CVE-2026-142748), an actively exploited ASP.NET and IIS code injection flaw, with SentinelOne protection.",
+   "first": "2026-12-09T23:31:43.236Z",
+   "score": 1,
+   "reasons": [
+    "-1 source sentinelone-blog",
+    "+2 user steps \"how to\""
+   ],
+   "status": "below",
+   "hash": "e58c6be2"
+  },
+  "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga": {
+   "title": "Severity filters for GitHub Copilot code review",
+   "link": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
+   "source": "github-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-09T22:36:10.000Z",
+   "updated": null,
+   "summary": "You can now choose which comment severities GitHub Copilot code review posts on your pull requests, using a new repository setting. The post Severity filters for GitHub Copilot code review appeared first on The GitHub Blog .",
+   "first": "2026-12-09T23:31:43.236Z",
+   "score": 6,
+   "reasons": [
+    "-1 source github-changelog",
+    "+3 niche (copilot, github copilot)",
+    "+2 launch \"You can now\"",
+    "+2 user steps \"You can\""
+   ],
+   "status": "below",
+   "hash": "ba241d1"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-workload-credentials-provider-failover": {
+   "title": "AWS Workload Credentials Provider now supports Region failover for AWS Secrets Manager",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-workload-credentials-provider-failover/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-09T08:00:00.000Z",
+   "updated": null,
+   "summary": "The AWS Workload Credentials Provider now supports Region failover, improving availability for applications that use AWS Secrets Manager during Regional disruptions or throttling. If your primary Region becomes unavailable, the provider automatically retrieves secrets from a failover Region that you",
+   "first": "2026-12-09T23:31:43.236Z",
+   "score": 4,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now supports\"",
+    "+2 user steps \"configure\"",
+    "+1 plans/price/availability \"Region\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "3dbce293"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/11/rds-sql-server-byom-and-developer-edition-enhancements": {
+   "title": "Amazon RDS for SQL Server supports BYOM major version upgrade and Developer Edition snapshot restore",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/rds-sql-server-byom-and-developer-edition-enhancements/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-09T08:00:00.000Z",
+   "updated": null,
+   "summary": "Amazon Relational Database Service (Amazon RDS) for SQL Server now supports major version upgrades for Bring Your Own Media (BYOM) instances. You can also now restore snapshots from License Included instances to Developer Edition, and from Developer Edition instances to BYOM. With BYOM, you can brin",
+   "first": "2026-12-09T23:31:43.236Z",
+   "score": 1,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now supports\"",
+    "+2 user steps \"upgrade\"",
+    "-1 narrow audience \"Developer\""
+   ],
+   "status": "below",
+   "hash": "cb5fd8c8"
+  },
+  "https://elevenlabs.io/blog/enterprise-conversational-ai-buyers-guide": {
+   "title": "Enterprise conversational AI buyer's guide for voice agents",
+   "link": "https://elevenlabs.io/blog/enterprise-conversational-ai-buyers-guide",
+   "source": "elevenlabs-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-09T12:00:00.000Z",
+   "updated": null,
+   "summary": "Use this enterprise conversational AI buyer's guide to compare voice agent platforms on accuracy, pricing, integrations, security, scale, and contracts.",
+   "first": "2026-12-09T23:31:43.236Z",
+   "score": 0,
+   "reasons": [
+    "-2 source elevenlabs-blog",
+    "+1 niche (agents)",
+    "+1 plans/price/availability \"pricing\""
+   ],
+   "status": "below",
+   "hash": "c91b12cf"
   }
  },
  "devices": {
