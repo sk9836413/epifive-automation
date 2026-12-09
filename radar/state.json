@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-09T19:30:51.215Z",
+ "lastScan": "2026-12-09T20:31:15.951Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -10365,8 +10365,12 @@
     "contains claims: label them as claims",
     "+2 corroborated by mc-merill, bleepingcomputer (windows)"
    ],
-   "status": "queued",
-   "hash": "2a017e6"
+   "status": "writing",
+   "hash": "2a017e6",
+   "kind": "new",
+   "extra": true,
+   "taskAt": "2026-12-09T20:31:15.951Z",
+   "attempts": 1
   },
   "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html": {
    "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
@@ -12082,6 +12086,114 @@
    ],
    "status": "below",
    "hash": "b22020a3"
+  },
+  "https://bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data": {
+   "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+   "link": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-09T20:11:08.000Z",
+   "updated": null,
+   "summary": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
+   "first": "2026-12-09T20:31:15.951Z",
+   "score": 9,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+3 incident \"steal\"",
+    "+3 major platform (windows)",
+    "+1 user data or credentials exposed",
+    "+1 category (Security, Artificial Intelligence)"
+   ],
+   "status": "below",
+   "hash": "ad7d5b5f"
+  },
+  "https://microsoft.com/en-us/education/blog/2026/12/empowering-active-learning-and-creative-thinking-this-computer-science-education-week": {
+   "title": "What a Minecraft farm can teach kids about AI",
+   "link": "https://www.microsoft.com/en-us/education/blog/2026/12/empowering-active-learning-and-creative-thinking-this-computer-science-education-week/",
+   "source": "ms-source",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-08T19:51:38.000Z",
+   "updated": null,
+   "summary": "The post What a Minecraft farm can teach kids about AI appeared first on Source .",
+   "first": "2026-12-09T20:31:15.951Z",
+   "score": -1,
+   "reasons": [
+    "-1 source ms-source"
+   ],
+   "status": "below",
+   "hash": "1cacf2d2"
+  },
+  "https://salesforce.com/blog/live-voice-agent-deploy-tips": {
+   "title": "9 Ways to Deploy Agentforce Voice Changes Without Skipping a Beat",
+   "link": "https://www.salesforce.com/blog/live-voice-agent-deploy-tips/",
+   "source": "salesforce-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-09T19:54:59.000Z",
+   "updated": null,
+   "summary": "Updating a live voice agent doesn’t have to mean dropping active calls. These nine steps cover everything you need to know.",
+   "first": "2026-12-09T20:31:15.951Z",
+   "score": 0,
+   "reasons": [
+    "-1 source salesforce-blog",
+    "+1 niche (agent)"
+   ],
+   "status": "below",
+   "hash": "738c8f14"
+  },
+  "https://blog.cloudflare.com/new-security-audit-skill": {
+   "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
+   "link": "https://blog.cloudflare.com/new-security-audit-skill/",
+   "source": "cloudflare-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-09T20:27:24.000Z",
+   "updated": null,
+   "summary": "Our open source security-audit skill has a new version. It finds bugs that other open source tools miss, runs on any modern frontier model, and is built from everything we’ve learned finding bugs at scale.",
+   "first": "2026-12-09T20:31:15.951Z",
+   "score": -1,
+   "reasons": [
+    "-1 source cloudflare-blog"
+   ],
+   "status": "below",
+   "hash": "8e9aaac6"
+  },
+  "https://elevenlabs.io/blog/pocket-fm": {
+   "title": "Pocket FM gives 300,000 writers tools to produce audio series with ElevenLabs",
+   "link": "https://elevenlabs.io/blog/pocket-fm",
+   "source": "elevenlabs-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-10T11:30:23.000Z",
+   "updated": null,
+   "summary": "Pocket FM produces audio 10x faster and has generated 50B+ characters with ElevenLabs across 4+ Indian languages.",
+   "first": "2026-12-09T20:31:15.951Z",
+   "score": -2,
+   "reasons": [
+    "-2 source elevenlabs-blog"
+   ],
+   "status": "below",
+   "hash": "bd9cfea4"
+  },
+  "https://elevenlabs.io/blog/cars24": {
+   "title": "Cars24 uses ElevenAgents to power India’s largest voice-driven car retail operation",
+   "link": "https://elevenlabs.io/blog/cars24",
+   "source": "elevenlabs-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-09T11:30:00.000Z",
+   "updated": null,
+   "summary": "How Cars24 uses ElevenAgents to increase conversions, reduce operational gaps, and standardize quality across 300+ hubs.",
+   "first": "2026-12-09T20:31:15.951Z",
+   "score": -1,
+   "reasons": [
+    "-2 source elevenlabs-blog",
+    "+1 plans/price/availability \"India\""
+   ],
+   "status": "below",
+   "hash": "af09ebb8"
   }
  },
  "devices": {

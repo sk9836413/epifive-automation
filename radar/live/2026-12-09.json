@@ -2,7 +2,7 @@
  "date": "2026-12-09",
  "title": "Tech news today, 9 December 2026",
  "published": "2026-12-08T19:25:47.558Z",
- "updated": "2026-12-09T19:30:51.215Z",
+ "updated": "2026-12-09T20:31:15.951Z",
  "items": [
   {
    "id": "4a694127",
@@ -939,7 +939,7 @@
    "time": "2026-12-09T07:04:21.000Z",
    "seen": "2026-12-09T07:43:57.791Z",
    "kind": "security",
-   "tier": 2,
+   "tier": 1,
    "headline": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
    "summary": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's cryptographic keys, allowing an attacker to run commands without logging in. Microsoft fixed the flaw, tracked as",
    "lines": [
@@ -1775,5 +1775,5 @@
    "story": null
   }
  ],
- "description": "61 technology updates from official sources, updated hourly: Ivanti warns of max-severity ITSM remote code execution flaw; Microsoft fixes boot issues caused by recent Windows updates; Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them."
+ "description": "61 technology updates from official sources, updated hourly: Ivanti warns of max-severity ITSM remote code execution flaw; Microsoft fixes boot issues caused by recent Windows updates; IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers."
 }

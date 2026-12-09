@@ -2,7 +2,7 @@
  "date": "2026-12-10",
  "title": "Tech news today, 10 December 2026",
  "published": "2026-12-09T18:30:38.754Z",
- "updated": "2026-12-09T19:30:51.215Z",
+ "updated": "2026-12-09T20:31:15.951Z",
  "items": [
   {
    "id": "62962abf",
@@ -178,7 +178,35 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "8447936b",
+   "key": "https://bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data",
+   "time": "2026-12-09T20:11:08.000Z",
+   "seen": "2026-12-09T20:31:15.951Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+   "summary": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
+   "lines": [
+    "Reported by BleepingComputer: A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems.",
+    "The headline says the attacks are meant to steal victims' data.",
+    "IT teams running AI agent tools on Windows endpoints may want to review the scripts those tools run, since attackers are using a legitimate app to pass instructions to agents."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 9,
+   "story": null
   }
  ],
- "description": "6 technology updates from official sources, updated hourly: Some users may be unable to send email messages to intended recipients through Outlook.com; Build, ship, and debug apps with DigitalOcean Harness Runtime and App Platform; New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exp"
+ "description": "7 technology updates from official sources, updated hourly: Some users may be unable to send email messages to intended recipients through Outlook.com; ClickFix attacks install OpenCode AI agent to steal victim’s data; Build, ship, and debug apps with DigitalOcean Harness Runtime and App Platform."
 }
