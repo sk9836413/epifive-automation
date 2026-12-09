@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-09T20:31:15.951Z",
+ "lastScan": "2026-12-09T21:31:18.954Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -11914,7 +11914,7 @@
     "+2 large incident (impact major, 0 service(s))",
     "backlog teams-not-working-today-fix-windows-mac-us"
    ],
-   "status": "writing",
+   "status": "updated",
    "hash": "7069c050",
    "families": [
     "microsoft"
@@ -11925,7 +11925,7 @@
    "taskAt": "2026-12-09T21:06:14.087Z",
    "attempts": 2,
    "slug": "outlook-com-cant-send-email-ndr-december-2026",
-   "resultAt": "2026-12-09T18:50:59.110Z",
+   "resultAt": "2026-12-09T21:18:08.478Z",
    "update": "close"
   },
   "https://techcommunity.microsoft.com/t5/exchange-team-blog/teams-typing-indicator-sequence/ba-p/4580418": {
@@ -12197,6 +12197,198 @@
    ],
    "status": "below",
    "hash": "af09ebb8"
+  },
+  "https://openai.com/index/violence-interventions-in-chatgpt": {
+   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+   "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "source": "openai-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-09T18:00:00.000Z",
+   "updated": null,
+   "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+   "first": "2026-12-09T21:31:18.954Z",
+   "score": 6,
+   "reasons": [
+    "+2 source openai-news",
+    "+4 niche (chatgpt, openai)"
+   ],
+   "status": "below",
+   "hash": "56cd695a"
+  },
+  "https://openai.com/index/how-much-water-and-electricity-does-ai-use": {
+   "title": "How much water and electricity does AI use?",
+   "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+   "source": "openai-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-09T09:00:00.000Z",
+   "updated": null,
+   "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+   "first": "2026-12-09T21:31:18.954Z",
+   "score": -1,
+   "reasons": [
+    "+2 source openai-news",
+    "+4 niche (chatgpt, codex)",
+    "-4 customer story",
+    "-3 category (Global Affairs)"
+   ],
+   "status": "below",
+   "hash": "17323542"
+  },
+  "https://claude.com/resources/articles/async-tools": {
+   "title": "Keep agents working while they wait for tools",
+   "link": "https://claude.com/resources/articles/async-tools",
+   "source": "claude-articles",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-09T12:00:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-09T21:31:18.954Z",
+   "score": 6,
+   "reasons": [
+    "+1 source claude-articles",
+    "+3 niche (claude, agents)",
+    "+2 user steps \"You can\""
+   ],
+   "status": "below",
+   "hash": "ae9938f5"
+  },
+  "https://bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks": {
+   "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+   "link": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-09T20:57:15.000Z",
+   "updated": null,
+   "summary": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
+   "first": "2026-12-09T21:31:18.954Z",
+   "score": 6,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+3 incident \"breach\"",
+    "+1 user data or credentials exposed",
+    "+1 category (Security, Cloud)"
+   ],
+   "status": "below",
+   "hash": "d1aa610"
+  },
+  "https://about.fb.com/news/2026/12/introducing-reeltalk-jimmy-rees-asks-what-shapes-your-instagram-algorithms": {
+   "title": "Introducing ReelTalk: Jimmy Rees asks what shapes your Instagram algorithms",
+   "link": "https://about.fb.com/news/2026/12/introducing-reeltalk-jimmy-rees-asks-what-shapes-your-instagram-algorithms/",
+   "source": "meta-newsroom",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-09T21:26:36.000Z",
+   "updated": null,
+   "summary": "In a new Instagram video podcast series, Jimmy Rees put people’s questions about algorithms to Instagram's VP of Product, Tessa Lyons. The post Introducing ReelTalk: Jimmy Rees asks what shapes your Instagram algorithms appeared first on Meta Newsroom .",
+   "first": "2026-12-09T21:31:18.954Z",
+   "score": 4,
+   "reasons": [
+    "+1 niche (instagram)",
+    "+2 launch \"Introducing\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "dc7b8509"
+  },
+  "https://salesforce.com/blog/how-marketers-should-adjust-to-ais-impact-on-decision-making": {
+   "title": "How marketers should adjust to AI’s impact on decision making",
+   "link": "https://www.salesforce.com/blog/how-marketers-should-adjust-to-ais-impact-on-decision-making/",
+   "source": "salesforce-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-09T20:33:15.000Z",
+   "updated": null,
+   "summary": "Being the best gets you considered. Being the easiest gets you chosen. That’s why marketing matters more in the AI era, not less.",
+   "first": "2026-12-09T21:31:18.954Z",
+   "score": -1,
+   "reasons": [
+    "-1 source salesforce-blog"
+   ],
+   "status": "below",
+   "hash": "4fbde248"
+  },
+  "https://news.sap.com/2026/12/angelini-technologies-fameccanica-selects-rise-with-sap-drive-future-growth": {
+   "title": "Angelini Technologies – Fameccanica Selects RISE with SAP to Drive Future Growth",
+   "link": "https://news.sap.com/2026/12/angelini-technologies-fameccanica-selects-rise-with-sap-drive-future-growth/",
+   "source": "sap-news",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-09T21:05:00.000Z",
+   "updated": null,
+   "summary": "WALLDORF — The company now has a scalable, data-driven system.",
+   "first": "2026-12-09T21:31:18.954Z",
+   "score": -1,
+   "reasons": [
+    "-1 source sap-news"
+   ],
+   "status": "below",
+   "hash": "1ec5f5a"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-talk-preview": {
+   "title": "You can now talk with AWS Quick (Preview)",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-talk-preview/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-09T18:44:00.000Z",
+   "updated": null,
+   "summary": "You can now have a spoken conversation with AWS Quick about your calendar, email, and messages on desktop and mobile, in preview. This update is built for moments when you need answers and typing isn’t practical, like when you’re between meetings or away from your desk. For example, you can catch up",
+   "first": "2026-12-09T21:31:18.954Z",
+   "score": 4,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"You can now\"",
+    "+2 user steps \"You can\"",
+    "+1 plans/price/availability \"Regions\"",
+    "+1 launch in the headline",
+    "covered by /blog/aws-quick-docs-preview-regions-request-access"
+   ],
+   "status": "duplicate",
+   "hash": "274d2891",
+   "post": "aws-quick-docs-preview-regions-request-access"
+  },
+  "https://changelog.shopify.com/posts/shopify-pos-is-now-supported-in-sweden": {
+   "title": "Shopify POS is now supported in Sweden",
+   "link": "https://changelog.shopify.com/posts/shopify-pos-is-now-supported-in-sweden",
+   "source": "shopify-changelog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-09T18:20:00.000Z",
+   "updated": null,
+   "summary": "If you sell in person in Sweden, you can now run payments, hardware, and cash register compliance with Shopify POS. With one unified system for everything you need to sell, you won’t need to reconcile separate tools or keep a separate compliance device in your store. Here’s what’s now supported in S",
+   "first": "2026-12-09T21:31:18.954Z",
+   "score": 6,
+   "reasons": [
+    "-2 source shopify-changelog",
+    "+4 niche (iphone, android)",
+    "+2 launch \"you can now\"",
+    "+2 user steps \"you can\""
+   ],
+   "status": "below",
+   "hash": "f5a23f82"
+  },
+  "https://elevenlabs.io/blog/urbancompany": {
+   "title": "Urban Company scales partner support by 6x with voice agents",
+   "link": "https://elevenlabs.io/blog/urbancompany",
+   "source": "elevenlabs-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-10T11:30:00.000Z",
+   "updated": null,
+   "summary": "86% of CX queries 55% of partner experience queries are now resolved with AI agents powered by ElevenLabs",
+   "first": "2026-12-09T21:31:18.954Z",
+   "score": -5,
+   "reasons": [
+    "-2 source elevenlabs-blog",
+    "+1 niche (agents)",
+    "-4 customer story"
+   ],
+   "status": "below",
+   "hash": "9f39d1fa"
   }
  },
  "devices": {
@@ -12310,7 +12502,8 @@
     "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
     "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
     "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
-    "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure"
+    "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
+    "Attackers pounce on critical Microsoft vulnerability within hours of disclosure"
    ],
    "links": [
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yZDc5VjVwZXlWaTQ2MGNnck1OQXVnZ1paNldFa0EwQjdLM0w3UFB6Yng2Y0pJX0FLQ1pGZTVCc21OMW41VmU2b0pZNF8xSmY5elAzQnZsYXNNN09pUlAya19BenlZVlRSZUhFUzA0Qk5aRWYzcG1VQnJPM1diYlk?oc=5",
@@ -12326,6 +12519,7 @@
    ],
    "link": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
    "outlets": [
+    "BBC",
     "BleepingComputer",
     "The Hacker News",
     "SecurityWeek"
@@ -12334,9 +12528,9 @@
    "category": "incident",
    "topic": "security-identity",
    "parkOnly": false,
-   "last": "2026-12-09T09:00:37.000Z",
-   "date": "2026-12-09T09:00:37.000Z",
-   "score": 11,
+   "last": "2026-12-09T16:59:34.000Z",
+   "date": "2026-12-09T16:59:34.000Z",
+   "score": 12,
    "post": "exchange-server-cve-2026-145693-owa-xss-mitigation"
   },
   "security:exchange server|88b499c": {
