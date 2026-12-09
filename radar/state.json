@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-09T09:28:41.963Z",
+ "lastScan": "2026-12-09T10:29:02.277Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -10815,6 +10815,27 @@
    ],
    "status": "below",
    "hash": "71127fb"
+  },
+  "https://bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates": {
+   "title": "Microsoft fixes boot issues caused by recent Windows updates",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
+   "source": "bleepingcomputer",
+   "topic": "cloud",
+   "category": "incident",
+   "date": "2026-12-09T09:44:22.000Z",
+   "updated": null,
+   "summary": "Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]",
+   "first": "2026-12-09T10:29:02.277Z",
+   "score": 12,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+5 broken Microsoft update \"issues\"",
+    "+3 major platform (windows)",
+    "+2 Microsoft-confirmed \"Microsoft fixes\"",
+    "+1 user action \"fixes\""
+   ],
+   "status": "queued",
+   "hash": "841b9be2"
   }
  },
  "devices": {
@@ -10985,10 +11006,10 @@
    ],
    "link": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
    "outlets": [
-    "The Register",
     "BleepingComputer",
     "The Hacker News",
-    "SecurityWeek"
+    "SecurityWeek",
+    "Dark Reading"
    ],
    "techmeme": false,
    "category": "incident",

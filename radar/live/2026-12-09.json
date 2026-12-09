@@ -2,7 +2,7 @@
  "date": "2026-12-09",
  "title": "Tech news today, 9 December 2026",
  "published": "2026-12-08T19:25:47.558Z",
- "updated": "2026-12-09T09:28:41.963Z",
+ "updated": "2026-12-09T10:29:02.277Z",
  "items": [
   {
    "id": "4a694127",
@@ -1102,7 +1102,34 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "64a46f19",
+   "key": "https://bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates",
+   "time": "2026-12-09T09:44:22.000Z",
+   "seen": "2026-12-09T10:29:02.277Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Microsoft fixes boot issues caused by recent Windows updates",
+   "summary": "Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]",
+   "lines": [
+    "Reported by BleepingComputer: Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026.",
+    "For IT teams, this affects Windows 11 devices that run outdated PxHlpa64.sys drivers, so checking driver versions on managed systems is relevant to avoiding boot failures after updates."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 12,
+   "story": null
   }
  ],
- "description": "38 technology updates from official sources, updated hourly: Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them; Sources: database management startup ClickHouse is in talks to raise ~$500M at a $25B valuation, up from $15B in January; it has 4,000 customers, includ"
+ "description": "39 technology updates from official sources, updated hourly: Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them; Microsoft fixes boot issues caused by recent Windows updates; Sources: database management startup ClickHouse is in talks to raise ~$500M at a $25B valu"
 }
