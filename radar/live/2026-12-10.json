@@ -2,7 +2,7 @@
  "date": "2026-12-10",
  "title": "Tech news today, 10 December 2026",
  "published": "2026-12-09T18:30:38.754Z",
- "updated": "2026-12-09T21:31:18.954Z",
+ "updated": "2026-12-09T22:43:57.810Z",
  "items": [
   {
    "id": "62962abf",
@@ -348,7 +348,123 @@
    "ai": null,
    "score": 6,
    "story": null
+  },
+  {
+   "id": "c0153b2b",
+   "key": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
+   "time": "2026-12-09T22:30:00.000Z",
+   "seen": "2026-12-09T22:43:57.810Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Try your Google AI Ultra plan in eligible coding agents",
+   "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+   "lines": [
+    "Google says users of its AI Ultra plan can use Gemini 4 in eligible coding agents.",
+    "The listed agents are Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+    "Developers and business users on the plan can check whether their coding agent is on the list."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Google: Gemini app blog",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+   },
+   "sourceId": "gemini-blog",
+   "reported": false,
+   "also": [
+    "google-keyword"
+   ],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 5,
+   "story": null
+  },
+  {
+   "id": "81d8109f",
+   "key": "https://security.paloaltonetworks.com/CVE-2026-0336",
+   "time": "2026-12-09T22:20:00.000Z",
+   "seen": "2026-12-09T22:43:57.810Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "CVE-2026-0336 Idira PAM Self-Hosted - Digital Vault: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)",
+   "summary": "Palo Alto Networks Security Advisory: CVE-2026-0336 Idira PAM Self-Hosted - Digital Vault: Sensitive Information Disclosure in Deployment Logs A sensitive information disclosure vulnerability in the deployment automation for Idira PAM Self-Hosted Digital Vault enables a user with access to server logs to view sensitive information. CVE-2026-0336 Idira PAM Self-Hosted - Digital Vault: Sensitive Information Disclosure in Deployment Logs Description A sensitive information disclosure vulnerability in the deployment automation for Idira PAM Self-Hosted Digital Vault enables a user with access to server logs to view sensitive information. Product Status Note: Upgrading prevents further exposure b",
+   "lines": [
+    "Palo Alto Networks disclosed CVE-2026-0336, a MEDIUM-severity flaw in Idira PAM Self-Hosted Digital Vault.",
+    "The deployment automation can expose sensitive information in logs to a user with access to server logs.",
+    "The advisory states that upgrading prevents further exposure.",
+    "Admins running Idira PAM Self-Hosted should review who can access server logs and plan the upgrade."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Palo Alto Networks Security Advisories",
+    "url": "https://security.paloaltonetworks.com/CVE-2026-0336"
+   },
+   "sourceId": "paloalto-advisories",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "5a3c6bfc",
+   "key": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
+   "time": "2026-12-09T22:20:00.000Z",
+   "seen": "2026-12-09T22:43:57.810Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)",
+   "summary": "Palo Alto Networks Security Advisory: PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) Palo Alto Networks incorporated the following Chromium security fixes into our products: * https://chromereleases.googleblog.com/2025/10/stable-channel-update-for-desktop_28.html PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) Description Palo Alto Networks incorporated the following Chromium security fixes into our products: https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_01734282054.html https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_01699533288.html https://chromereleases.googleblog.com/2026/1",
+   "lines": [
+    "Palo Alto Networks incorporated Chromium security fixes into its products in advisory PAN-SA-2026-0016.",
+    "The advisory is rated HIGH severity and covers the monthly Chromium vulnerability update.",
+    "IT teams running Palo Alto Networks products with Chromium components should check the advisory to confirm which products are affected."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Palo Alto Networks Security Advisories",
+    "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0016"
+   },
+   "sourceId": "paloalto-advisories",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "7ce4d4b3",
+   "key": "https://security.paloaltonetworks.com/CVE-2026-0343",
+   "time": "2026-12-09T22:20:00.000Z",
+   "seen": "2026-12-09T22:43:57.810Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
+   "summary": "Palo Alto Networks Security Advisory: CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) A remote code execution (RCE) vulnerability in the Palo Alto Networks PAN-OS® software enables an authenticated administrator with network access to execute arbitrary code with root privileges. The security risk posed by this issue is minimized by restricting access to the management interface to only trusted internal IP addresses according to our recommended best practice deployment guidelines (https://docs.paloaltonetworks.com/best-practices/10-1/administrative-access-best-practices/administrative-access-best-practices/deploy-administrative-access-best-practices#id2f3da1a1-21d4-4b15-917b-f",
+   "lines": [
+    "Palo Alto Networks disclosed CVE-2026-0343, a MEDIUM-severity remote code execution flaw in PAN-OS.",
+    "An authenticated administrator with network access can run arbitrary code with root privileges.",
+    "The advisory says restricting management interface access to trusted internal IP addresses minimizes the risk.",
+    "Admins of PAN-OS devices should confirm that management interface access is limited to trusted internal addresses."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Palo Alto Networks Security Advisories",
+    "url": "https://security.paloaltonetworks.com/CVE-2026-0343"
+   },
+   "sourceId": "paloalto-advisories",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "12 technology updates from official sources, updated hourly: Some users may be unable to send email messages to intended recipients through Outlook.com; ClickFix attacks install OpenCode AI agent to steal victim’s data; OpenAI and Moonshot partner to introduce earlier interventions to help prevent v"
+ "description": "16 technology updates from official sources, updated hourly: Some users may be unable to send email messages to intended recipients through Outlook.com; ClickFix attacks install OpenCode AI agent to steal victim’s data; OpenAI and Moonshot partner to introduce earlier interventions to help prevent v"
 }

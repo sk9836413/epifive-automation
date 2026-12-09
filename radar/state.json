@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-09T22:17:43.934Z",
+ "lastScan": "2026-12-09T22:43:57.810Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -857,95 +857,6 @@
    "attempts": 1,
    "slug": "excel-november-2026-copilot-error-cards-pivot-grouping",
    "resultAt": "2026-11-26T03:54:20.013Z"
-  },
-  "https://bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach": {
-   "title": "1Password customer data stolen after employee GitHub account breach",
-   "link": "https://www.bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-11-25T21:33:33.000Z",
-   "updated": null,
-   "summary": "1Password has disclosed a data breach after a an employee's corporate GitHub account was hacked and used to deploy malicious code to the company's backend services to steal customer data. [...]",
-   "first": "2026-11-25T22:42:19.087Z",
-   "score": 9,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+3 incident \"stolen\"",
-    "+3 major platform (github)",
-    "+1 user data or credentials exposed",
-    "+1 category (Security)"
-   ],
-   "status": "below",
-   "hash": "600a520d"
-  },
-  "https://githubstatus.com/incidents/qn8mfv6q5hlx": {
-   "title": "Investigating degraded experiences across GitHub products",
-   "link": "https://www.githubstatus.com/incidents/qn8mfv6q5hlx",
-   "source": "status-github",
-   "topic": "ai-engineering",
-   "category": "outage",
-   "date": "2026-11-25T15:55:19.600Z",
-   "updated": "2026-11-25T16:52:16.321Z",
-   "summary": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
-   "first": "2026-11-25T22:42:19.087Z",
-   "score": 11,
-   "reasons": [
-    "+6 status-page incident \"resolved\"",
-    "+3 major platform (github)",
-    "+2 large incident (impact critical, 8 service(s))",
-    "resolved or retrospective: may update an existing outage guide, never a new one"
-   ],
-   "status": "resolved",
-   "hash": "663eddbe",
-   "families": [
-    "github"
-   ]
-  },
-  "https://mc.merill.net/message/MC1481313": {
-   "title": "MC1481313: Microsoft Purview | DLM: Legacy Teams retention policies that cover Copilot will be treated as Teams-only",
-   "link": "https://mc.merill.net/message/MC1481313",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-11-25T17:12:08.000Z",
-   "updated": null,
-   "summary": "Starting mid-January 2027, legacy Microsoft Teams retention policies will apply only to Teams data, excluding Microsoft 365 Copilot interactions. Organizations must create separate retention policies for Copilot to maintain compliance. Existing Teams retention behavior remains unchanged, but action ",
-   "first": "2026-11-25T22:42:19.087Z",
-   "score": 2,
-   "reasons": [
-    "-2 source mc-merill",
-    "+4 niche (copilot, microsoft 365, microsoft teams)",
-    "covered by /blog/copilot-interactions-audit-retention-ediscovery"
-   ],
-   "status": "duplicate",
-   "hash": "668c3a46",
-   "post": "copilot-interactions-audit-retention-ediscovery"
-  },
-  "https://news.google.com/rss/articles/CBMinwFBVV95cUxQakpXUnNLQVVnckxaaXFzYWhNaFlqUi1iX0wtcW5uYXhZN0lhZVJWRlB3SlVFUzNmYWIyaGd6SGtEVWdRSnRrY2JNOEd6WUdFUC1ROEMxTFprQW8zV2EwcEI5Y3QyNXkzcXcyTEVpTXNGMVJwWVJwLXpHRjJTOGpxQkRqSzV0X2JMLWVQdHRrRURZdDBOS2Q0RW11amdmRkE?oc=5": {
-   "title": "Microsoft 365 and US air traffic outages expose travel insurance gaps",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQakpXUnNLQVVnckxaaXFzYWhNaFlqUi1iX0wtcW5uYXhZN0lhZVJWRlB3SlVFUzNmYWIyaGd6SGtEVWdRSnRrY2JNOEd6WUdFUC1ROEMxTFprQW8zV2EwcEI5Y3QyNXkzcXcyTEVpTXNGMVJwWVJwLXpHRjJTOGpxQkRqSzV0X2JMLWVQdHRrRURZdDBOS2Q0RW11amdmRkE?oc=5",
-   "source": "gnews-infra",
-   "topic": "microsoft-365",
-   "category": "outage",
-   "date": "2026-11-25T12:25:54.000Z",
-   "updated": null,
-   "summary": "",
-   "first": "2026-11-25T22:42:19.087Z",
-   "score": 9,
-   "reasons": [
-    "-1 source gnews-infra",
-    "+6 outage \"outages\"",
-    "+3 major platform (microsoft)",
-    "backlog teams-not-working-today-fix-windows-mac-us",
-    "+1 autocomplete (10)"
-   ],
-   "status": "below",
-   "hash": "baed5e00",
-   "families": [
-    "microsoft"
-   ],
-   "backlog": "teams-not-working-today-fix-windows-mac-us"
   },
   "https://medianama.com/2026/11/223-cert-in-high-severity-vulnerability-egov-digit-platform": {
    "title": "CERT-In flags high-severity vulnerability in eGov’s DIGIT platforms",
@@ -12447,6 +12358,78 @@
    ],
    "status": "below",
    "hash": "1bca8ddf"
+  },
+  "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents": {
+   "title": "Try your Google AI Ultra plan in eligible coding agents",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "source": "gemini-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-09T22:30:00.000Z",
+   "updated": null,
+   "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+   "first": "2026-12-09T22:43:57.810Z",
+   "score": 6,
+   "reasons": [
+    "+1 source gemini-blog",
+    "+3 niche (gemini, agents)",
+    "+1 plans/price/availability \"plan\"",
+    "+1 also on google-keyword"
+   ],
+   "status": "below",
+   "hash": "ead618a5"
+  },
+  "https://sentinelone.com/blog/detecting-nemesiis-flaw-how-sentinelone-protects-against-unauthenticated-requests-run-code-on-iis-servers": {
+   "title": "Detecting NemesIIS Flaw: How SentinelOne Protects Against Unauthenticated Requests Run Code on IIS Servers",
+   "link": "https://www.sentinelone.com/blog/detecting-nemesiis-flaw-how-sentinelone-protects-against-unauthenticated-requests-run-code-on-iis-servers/",
+   "source": "sentinelone-blog",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-09T22:34:25.000Z",
+   "updated": null,
+   "summary": "Learn how to detect, hunt, and patch NemesIIS (CVE-2026-142748), an actively exploited ASP.NET and IIS code injection flaw, with SentinelOne protection.",
+   "first": "2026-12-09T22:43:57.810Z",
+   "score": 1,
+   "reasons": [
+    "-1 source sentinelone-blog",
+    "+2 user steps \"how to\""
+   ],
+   "status": "below",
+   "hash": "40814ecc"
+  },
+  "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZGVTbjJxTXVYNzJpNEJ6QkdnaXpXTWtXOGNEX2pzZlRYME5UR21oTnNmcDRSWENnQzB4OXBLb3NvM1pkZ3BELVpfS2FMTGV1UHhaSFRBcmJhTlBkUjM0YmptdE1jYUNoSnNCeEd5bjVvSzRCUGVfU2RVODE4N0dsMEI3dTFJWlBtaW9SNG1LaC1YUmhJcGREMHpKRU1CeWIxUGhuMmtDZ0lwMmhlakM1Wnlibi1tanc?oc=5": {
+   "title": "Amazon’s $100 AI Notetaker Snaps Onto Your Phone But Has a Big Flaw",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZGVTbjJxTXVYNzJpNEJ6QkdnaXpXTWtXOGNEX2pzZlRYME5UR21oTnNmcDRSWENnQzB4OXBLb3NvM1pkZ3BELVpfS2FMTGV1UHhaSFRBcmJhTlBkUjM0YmptdE1jYUNoSnNCeEd5bjVvSzRCUGVfU2RVODE4N0dsMEI3dTFJWlBtaW9SNG1LaC1YUmhJcGREMHpKRU1CeWIxUGhuMmtDZ0lwMmhlakM1Wnlibi1tanc?oc=5",
+   "source": "gnews-tech",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-09T14:00:07.000Z",
+   "summary": "",
+   "first": "2026-12-09T22:43:57.810Z",
+   "score": 12,
+   "reasons": [
+    "+2 trending: Bloomberg, TechCrunch, Wired, Engadget"
+   ],
+   "trending": {
+    "key": "security:amazon",
+    "titles": [
+     "Amazon’s $100 AI Notetaker Snaps Onto Your Phone But Has a Big Flaw"
+    ],
+    "links": [
+     "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZGVTbjJxTXVYNzJpNEJ6QkdnaXpXTWtXOGNEX2pzZlRYME5UR21oTnNmcDRSWENnQzB4OXBLb3NvM1pkZ3BELVpfS2FMTGV1UHhaSFRBcmJhTlBkUjM0YmptdE1jYUNoSnNCeEd5bjVvSzRCUGVfU2RVODE4N0dsMEI3dTFJWlBtaW9SNG1LaC1YUmhJcGREMHpKRU1CeWIxUGhuMmtDZ0lwMmhlakM1Wnlibi1tanc?oc=5"
+    ],
+    "outlets": [
+     "Bloomberg",
+     "TechCrunch",
+     "Wired",
+     "Engadget"
+    ],
+    "techmeme": false
+   },
+   "trendDay": "2026-12-10",
+   "hash": "95327e05",
+   "status": "parked",
+   "parkedAt": "2026-12-09T22:43:57.810Z"
   }
  },
  "devices": {
@@ -12489,7 +12472,9 @@
    "Rapidus announces Rapidus Dream, an initiative backed by Nvidia to use AI and di",
    "Claude Tag is now generally available in Slack"
   ],
-  "2026-12-10": []
+  "2026-12-10": [
+   "Amazon’s $100 AI Notetaker Snaps Onto Your Phone But Has a Big Flaw"
+  ]
  },
  "trends": {
   "security:openai|f5049a91": {
@@ -12577,10 +12562,9 @@
    ],
    "link": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
    "outlets": [
+    "Reuters",
     "BBC",
-    "BleepingComputer",
-    "The Hacker News",
-    "SecurityWeek"
+    "BleepingComputer"
    ],
    "techmeme": false,
    "category": "incident",
@@ -12588,7 +12572,7 @@
    "parkOnly": false,
    "last": "2026-12-09T16:59:34.000Z",
    "date": "2026-12-09T16:59:34.000Z",
-   "score": 12,
+   "score": 11,
    "post": "exchange-server-cve-2026-145693-owa-xss-mitigation"
   },
   "security:exchange server|88b499c": {
@@ -12697,25 +12681,29 @@
    "titles": [
     "Microsoft releases Windows 10 KB5134642 extended security update",
     "Microsoft patches 1,329 Windows bugs – and 2 are being exploited",
-    "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers"
+    "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+    "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+    "Windows 11’s Final Major Update Of 2026 Brings Faster Search, A Modernized Run Dialog & Over 1,300 Security Vulnerabilities Addressed Across Microsoft Products"
    ],
    "links": [
     "https://www.zdnet.com/tech/december-patch-tuesday-windows-11-update/",
     "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kazNDLUgwZ205U3pRbUxiNC1MQWpxZW5vVTBYSXJXam52MndrTWRVWFdpRDB0cGRNWW8tQXNEWllrNlBSUVllc2R1eTJsWEdhVzhzdVBMYm5sZm5YSExJd0VoM2FiX1Z0clB4Z3ZaS1JmeU83eXpXLXQ1a0I5SHc?oc=5"
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kazNDLUgwZ205U3pRbUxiNC1MQWpxZW5vVTBYSXJXam52MndrTWRVWFdpRDB0cGRNWW8tQXNEWllrNlBSUVllc2R1eTJsWEdhVzhzdVBMYm5sZm5YSExJd0VoM2FiX1Z0clB4Z3ZaS1JmeU83eXpXLXQ1a0I5SHc?oc=5",
+    "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+    "https://news.google.com/rss/articles/CBMihwJBVV95cUxPZ1NBTzRvaXF3empIUkFYTUJOQS00QjNpYnNmQWdPYmlTMTNTc0ljbGx1eGFGdm45Q0V0R2RQcXN0dzRoQmhpMEJobmlhd3diUm9nR0dmTUV6WWVBeEwxSEVHWkZhY0hUYWxIWFZpaENjMUlMQ1h1ZVBja20zVDJuOUZrZjkyYjlmTEJIeGRUcER4TlZySWthNE01MUF2WlM5eVhJck9PRWh0YVZfZjZLcl9fTDJIZDF5dl84ZzJJcDVqclprby1jcWh1enNPazVSVHZkRTdTMUoyREVKZGx0OWpaLURNVEVURXRfSFY4Y2l5VFg5S25WNFhyTUxrVlhWU0VRUXhUUdIBjAJBVV95cUxNN3pscm15OC1yUkRmdkFfS0EzUEp3Y1RvY0lycGltRnZZYktTdzUwdm1ISjNpeU90NGNKQUllcko0Z3dLMmt1dmQ0QjVQMFN0dGlXR3VMQWhZRm1raXh2QTJWVHFFc0FaLUY3SDdCdG9rNDRYY2dFdGdyMHFlV2lQQ3dsSXR2TXNoTDJkZkZDTTdLVDNtbkd3bnFWSVByRk5NaU5qRGpxRWdvR2VTY2h6SVJjeFYzYWY1ankyNEFXa0d6ZFJlVllrX3FTX2lHd0ZMc05hZnA4cVU4dlU1UnFwdW5mR1p0R29QZHBubl9takIzOU5ySXY0R2xhdzFFOGFKZ3lzY1J6a1JYNDhu?oc=5"
    ],
    "link": "https://www.zdnet.com/tech/december-patch-tuesday-windows-11-update/",
    "outlets": [
+    "Ars Technica",
     "ZDNet",
-    "BleepingComputer",
-    "The Hacker News"
+    "BleepingComputer"
    ],
    "techmeme": false,
    "category": "incident",
    "topic": "security-identity",
    "parkOnly": false,
-   "last": "2026-12-09T07:04:00.000Z",
-   "date": "2026-12-09T07:04:00.000Z",
+   "last": "2026-12-09T15:52:58.000Z",
+   "date": "2026-12-09T15:52:58.000Z",
    "score": 11,
    "post": "cve-2026-112732-office-visio-rce-check-update"
   },
@@ -12747,6 +12735,33 @@
    "date": "2026-12-09T17:50:19.000Z",
    "score": 11,
    "ref": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-08-managed-agents-dashboard-in-google-ai-studio"
+  },
+  "security:amazon|95327e05": {
+   "first": "2026-12-09T14:00:07.000Z",
+   "decision": "parked",
+   "key": "security:amazon",
+   "title": "Amazon’s $100 AI Notetaker Snaps Onto Your Phone But Has a Big Flaw",
+   "titles": [
+    "Amazon’s $100 AI Notetaker Snaps Onto Your Phone But Has a Big Flaw"
+   ],
+   "links": [
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZGVTbjJxTXVYNzJpNEJ6QkdnaXpXTWtXOGNEX2pzZlRYME5UR21oTnNmcDRSWENnQzB4OXBLb3NvM1pkZ3BELVpfS2FMTGV1UHhaSFRBcmJhTlBkUjM0YmptdE1jYUNoSnNCeEd5bjVvSzRCUGVfU2RVODE4N0dsMEI3dTFJWlBtaW9SNG1LaC1YUmhJcGREMHpKRU1CeWIxUGhuMmtDZ0lwMmhlakM1Wnlibi1tanc?oc=5"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZGVTbjJxTXVYNzJpNEJ6QkdnaXpXTWtXOGNEX2pzZlRYME5UR21oTnNmcDRSWENnQzB4OXBLb3NvM1pkZ3BELVpfS2FMTGV1UHhaSFRBcmJhTlBkUjM0YmptdE1jYUNoSnNCeEd5bjVvSzRCUGVfU2RVODE4N0dsMEI3dTFJWlBtaW9SNG1LaC1YUmhJcGREMHpKRU1CeWIxUGhuMmtDZ0lwMmhlakM1Wnlibi1tanc?oc=5",
+   "outlets": [
+    "Bloomberg",
+    "TechCrunch",
+    "Wired",
+    "Engadget"
+   ],
+   "techmeme": false,
+   "category": "incident",
+   "topic": "security-identity",
+   "parkOnly": false,
+   "last": "2026-12-09T14:00:07.000Z",
+   "date": "2026-12-09T14:00:07.000Z",
+   "score": 12,
+   "ref": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZGVTbjJxTXVYNzJpNEJ6QkdnaXpXTWtXOGNEX2pzZlRYME5UR21oTnNmcDRSWENnQzB4OXBLb3NvM1pkZ3BELVpfS2FMTGV1UHhaSFRBcmJhTlBkUjM0YmptdE1jYUNoSnNCeEd5bjVvSzRCUGVfU2RVODE4N0dsMEI3dTFJWlBtaW9SNG1LaC1YUmhJcGREMHpKRU1CeWIxUGhuMmtDZ0lwMmhlakM1Wnlibi1tanc?oc=5"
   }
  },
  "missedCheck": {
