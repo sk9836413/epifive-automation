@@ -2,7 +2,7 @@
  "date": "2026-12-09",
  "title": "Tech news today, 9 December 2026",
  "published": "2026-12-08T19:25:47.558Z",
- "updated": "2026-12-09T06:28:18.475Z",
+ "updated": "2026-12-09T07:43:57.791Z",
  "items": [
   {
    "id": "4a694127",
@@ -876,7 +876,119 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "251ba050",
+   "key": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+   "time": "2026-12-09T06:22:36.000Z",
+   "seen": "2026-12-09T07:43:57.791Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+   "summary": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release. Of these vulnerabilities, 811 security flaws have been addressed in Windows, 220 in Office, 104 in SQL Server, 78 in Developer Tools, and 43 in SharePoint Server. In addition, the updates also address 197",
+   "lines": [
+    "Reported by The Hacker News: Microsoft patched a record 1,329 security flaws across its products, and hackers are actively exploiting two of them.",
+    "The fixes cover 811 flaws in Windows, 220 in Office, 104 in SQL Server, 78 in Developer Tools, and 43 in SharePoint Server.",
+    "IT teams managing these Microsoft products should prioritize the two actively exploited flaws when applying the updates."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 12,
+   "story": null
+  },
+  {
+   "id": "c3ef97f0",
+   "key": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+   "time": "2026-12-09T06:22:09.000Z",
+   "seen": "2026-12-09T07:43:57.791Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+   "summary": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit. The most severe allows a remote attacker to run code on Ivanti IT Service Management (ITSM) servers, while the other two allow outsiders to read and change protected data in SAP Commerce Cloud",
+   "lines": [
+    "Reported by The Hacker News: Ivanti, SAP, and WatchGuard released patches for critical flaws in enterprise software and firewalls, including three rated 10.0 on the CVSS scale that need no login to exploit.",
+    "The most severe flaw lets a remote attacker run code on Ivanti IT Service Management (ITSM) servers, while two others let outsiders read and change protected data in SAP Commerce Cloud.",
+    "Admins running these products should review and apply the patches promptly, since the flaws need no login to exploit."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 10,
+   "story": null
+  },
+  {
+   "id": "0ff9af73",
+   "key": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+   "time": "2026-12-09T07:04:21.000Z",
+   "seen": "2026-12-09T07:43:57.791Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+   "summary": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's cryptographic keys, allowing an attacker to run commands without logging in. Microsoft fixed the flaw, tracked as",
+   "lines": [
+    "Reported by The Hacker News: A flaw in HTTP.sys, the Windows driver that handles web requests for IIS, can leak server memory to anyone who can reach the server over the network.",
+    "Researchers at HWG Sababa and Equixly showed in a lab that the leak can expose an ASP.NET application's cryptographic keys, letting an attacker run commands without logging in.",
+    "Microsoft has fixed the flaw, so IIS administrators should confirm the update is installed on their Windows servers."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 9,
+   "story": null
+  },
+  {
+   "id": "60b1ff1c",
+   "key": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+   "time": "2026-12-09T06:42:54.000Z",
+   "seen": "2026-12-09T07:43:57.791Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+   "summary": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft fixed the flaw, tracked as CVE-2026-142748 and called NemesIIS, in yesterday's monthly security updates, and no attacks using it have been reported. The flaw",
+   "lines": [
+    "Reported by The Hacker News: A critical ASP.NET flaw rated 9.8 lets attackers run code without logging in on unpatched IIS servers that have ASP.NET enabled.",
+    "Microsoft fixed the flaw, tracked as CVE-2026-142748 and called NemesIIS, in its monthly security updates, and no attacks using it have been reported.",
+    "Administrators running ASP.NET on IIS should install the monthly security updates to close this exposure."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 5,
+   "story": null
   }
  ],
- "description": "30 technology updates from official sources, updated hourly: Sources: database management startup ClickHouse is in talks to raise ~$500M at a $25B valuation, up from $15B in January; it has 4,000 customers, including Meta; Sources: ex-OpenAI COO Brad Lightcap is in talks to raise ~$300M led by Thriv"
+ "description": "34 technology updates from official sources, updated hourly: Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them; Sources: database management startup ClickHouse is in talks to raise ~$500M at a $25B valuation, up from $15B in January; it has 4,000 customers, includ"
 }
