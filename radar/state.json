@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-10T12:33:35.895Z",
+ "lastScan": "2026-12-10T13:16:58.483Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -857,74 +857,6 @@
    "attempts": 1,
    "slug": "excel-november-2026-copilot-error-cards-pivot-grouping",
    "resultAt": "2026-11-26T03:54:20.013Z"
-  },
-  "https://medianama.com/2026/11/223-cert-in-high-severity-vulnerability-egov-digit-platform": {
-   "title": "CERT-In flags high-severity vulnerability in eGov’s DIGIT platforms",
-   "link": "https://www.medianama.com/2026/11/223-cert-in-high-severity-vulnerability-egov-digit-platform/",
-   "source": "medianama",
-   "topic": "online-safety",
-   "category": "incident",
-   "date": "2026-11-26T10:09:55.000Z",
-   "updated": null,
-   "summary": "CERT-In did not say whether the flaw has been exploited or the time it took for fixing the patch. The post CERT-In flags high-severity vulnerability in eGov’s DIGIT platforms appeared first on MEDIANAMA .",
-   "first": "2026-11-26T13:16:56.472Z",
-   "score": 13,
-   "reasons": [
-    "+1 source medianama",
-    "+3 incident \"vulnerability\"",
-    "+5 India banking/payments/identity \"CERT-In\"",
-    "+2 exploited \"exploited\"",
-    "+2 user action \"patch\""
-   ],
-   "status": "parked",
-   "hash": "144e62c9",
-   "kind": "new",
-   "extra": true,
-   "taskAt": "2026-11-26T13:16:56.472Z",
-   "attempts": 1,
-   "resultAt": "2026-11-26T13:20:20.470Z",
-   "skipReason": "RADAR-SKIP: niche enterprise product (eGov DIGIT, used by government platform operators only); CERT-In CIVN-2026-0570 says only \"upgrade to v2.9.3\" and the release has no notes, so there is no reader-",
-   "parkedAt": "2026-11-26T14:16:50.172Z"
-  },
-  "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html": {
-   "title": "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",
-   "link": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-11-26T10:57:25.000Z",
-   "updated": null,
-   "summary": "Popular password management software 1Password on Wednesday disclosed a security incident involving its backend systems that led to the unauthorized access of some customer information, but emphasized that customer password vaults and other secrets were not accessed. \"While we took immediate steps t",
-   "first": "2026-11-26T13:16:56.472Z",
-   "score": 8,
-   "reasons": [
-    "+1 source thn",
-    "+3 incident \"Hacked\"",
-    "+3 major platform (github)",
-    "+1 user data or credentials exposed"
-   ],
-   "status": "below",
-   "hash": "e18c797e"
-  },
-  "https://bitdefender.com/en-us/blog/labs/sys010-reloaded-malvertising-campaign-targeting-meta-business-accounts": {
-   "title": "SYS010 Reloaded: The new malvertising campaign targeting Meta Business Accounts",
-   "link": "https://www.bitdefender.com/en-us/blog/labs/sys010-reloaded-malvertising-campaign-targeting-meta-business-accounts",
-   "source": "bitdefender-labs",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-11-26T08:55:20.000Z",
-   "updated": null,
-   "summary": "Bitdefender Labs has uncovered SYS010, a new malvertising campaign that uses Meta ads promoting free animated wallpaper apps to target Meta Business accounts. The campaign uses paid ads to direct users to install malicious browser extensions that steal browser cookies, collect Meta Business data, re",
-   "first": "2026-11-26T13:16:56.472Z",
-   "score": 6,
-   "reasons": [
-    "-1 source bitdefender-labs",
-    "+3 incident \"steal\"",
-    "+3 major platform (meta)",
-    "+1 user data or credentials exposed"
-   ],
-   "status": "below",
-   "hash": "536f4494"
   },
   "https://cloudflarestatus.com/incidents/xiqj67vl5pqm": {
    "title": "Cloudflare Dashboard and Cloudflare API service issues",
@@ -3998,75 +3930,6 @@
    ],
    "status": "below",
    "hash": "96c29004"
-  },
-  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64141": {
-   "title": "Auction of Government of India Dated Security",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64141",
-   "source": "rbi-press",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-12-07T18:35:00.000Z",
-   "updated": null,
-   "summary": "",
-   "first": "2026-12-07T13:16:57.199Z",
-   "score": 0,
-   "reasons": [
-    "-1 source rbi-press",
-    "+1 plans/price/availability \"India\""
-   ],
-   "status": "below",
-   "hash": "a37423fa"
-  },
-  "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/the-switch-ep-2-optics-connecting-at-the-speed-of-light.html": {
-   "title": "The Switch Ep. 2: Optics - Connecting at the Speed of Light",
-   "link": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/the-switch-ep-2-optics-connecting-at-the-speed-of-light.html?source=rss",
-   "source": "cisco-newsroom",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-07T13:00:00.000Z",
-   "updated": null,
-   "summary": "The Switch is a video series exploring the technology and systems that power modern life. More RSS Feeds: https://newsroom.cisco.com/c/r/newsroom/en/us/rss-feeds.html",
-   "first": "2026-12-07T13:16:57.199Z",
-   "score": -1,
-   "reasons": [
-    "-1 source cisco-newsroom"
-   ],
-   "status": "below",
-   "hash": "8b522ce9"
-  },
-  "https://blog.scalefusion.com/user-access-reviews": {
-   "title": "What Are User Access Reviews? Process, Best Practices, and Evidence",
-   "link": "https://blog.scalefusion.com/user-access-reviews/",
-   "source": "scalefusion-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-07T12:44:31.000Z",
-   "updated": null,
-   "summary": "A user access review is a documented reassessment of whether users, application accounts, and service identities still require their assigned permissions based on current business needs and least-privilege requirements. When employees change roles, contractors complete assignments, or temporary acce",
-   "first": "2026-12-07T13:16:57.199Z",
-   "score": -2,
-   "reasons": [
-    "-2 source scalefusion-blog"
-   ],
-   "status": "below",
-   "hash": "c3e544ec"
-  },
-  "https://ivanti.com/blog/dex-monitoring-and-remediation": {
-   "title": "Digital Employee Experience: The Outcome of Autonomous Endpoint Management",
-   "link": "https://www.ivanti.com/blog/dex-monitoring-and-remediation",
-   "source": "ivanti-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-07T13:00:09.000Z",
-   "updated": null,
-   "summary": "Back to Basics: Autonomous Endpoint Management Fundamentals | Part 4 of 5 Throughout this series, we've been building autonomous endpoint management from the ground up. Part 1 established the foundation: a trusted system of record. Part 2 covered the Unified Endpoint Management layer, the visibility",
-   "first": "2026-12-07T13:16:57.199Z",
-   "score": -2,
-   "reasons": [
-    "-2 source ivanti-blog"
-   ],
-   "status": "below",
-   "hash": "3db0afc7"
   },
   "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64145": {
    "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 08, 2026",
@@ -13284,14 +13147,16 @@
    "category": "launch",
    "date": "2026-12-10T18:00:00.000Z",
    "updated": null,
-   "summary": "",
+   "summary": "Reserve Bank vide press release dated August 6, 2026 on “Review of Guidelines on Concentration Risk Management - Rural Co-operative Banks” had issued the following two draft directions seeking feedback from stakeholders: Draft Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Mana",
    "first": "2026-12-10T12:33:35.895Z",
-   "score": -1,
+   "score": 0,
    "reasons": [
-    "-1 source rbi-press"
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"India\"",
+    "re-scored (was -1)"
    ],
    "status": "below",
-   "hash": "ae7a861f"
+   "hash": "69f73d8b"
   },
   "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64172": {
    "title": "Developments in India’s Balance of Payments for the Month of October 2026",
@@ -13350,6 +13215,62 @@
    "status": "duplicate",
    "hash": "554a91ac",
    "post": "iis2bleed-cve-2026-145705-http-sys-iis-what-to-do"
+  },
+  "https://about.fb.com/news/2026/12/instagram-launches-a-real-time-microdrama-celebrating-the-connections-behind-creative-collaboration": {
+   "title": "Instagram Launches a Real-Time Microdrama, Celebrating the Connections Behind Creative Collaboration",
+   "link": "https://about.fb.com/news/2026/12/instagram-launches-a-real-time-microdrama-celebrating-the-connections-behind-creative-collaboration/",
+   "source": "meta-newsroom",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-10T13:03:47.000Z",
+   "updated": null,
+   "summary": "Today Instagram released its second microdrama series in India. The series is aimed at highlighting how connections often prompt people to take creative chances. The post Instagram Launches a Real-Time Microdrama, Celebrating the Connections Behind Creative Collaboration appeared first on Meta Newsr",
+   "first": "2026-12-10T13:16:58.483Z",
+   "score": 1,
+   "reasons": [
+    "+1 niche (instagram)",
+    "+2 launch \"Launches\"",
+    "+1 plans/price/availability \"India\"",
+    "+1 launch in the headline",
+    "-4 customer story"
+   ],
+   "status": "below",
+   "hash": "382d57a1"
+  },
+  "https://blogs.vmware.com/cloud-foundation/2026/12/10/run-ai-workloads-on-vmware-vsphere-kubernetes-service-with-the-gpu-operator-add-on": {
+   "title": "Run AI workloads on VMware vSphere Kubernetes Service with the GPU Operator Add-On",
+   "link": "https://blogs.vmware.com/cloud-foundation/2026/12/10/run-ai-workloads-on-vmware-vsphere-kubernetes-service-with-the-gpu-operator-add-on/",
+   "source": "vmware-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-10T11:41:36.000Z",
+   "updated": null,
+   "summary": "AI workloads need GPUs, and a GPU is usually the part of a cluster that you have the least of and don’t want to go unused. When a model-serving or AI application developer team asks the platform team for one, the questions start. Which GPU does the workload need? How does Kubernetes find one that … ",
+   "first": "2026-12-10T13:16:58.483Z",
+   "score": -1,
+   "reasons": [
+    "-1 source vmware-blog"
+   ],
+   "status": "below",
+   "hash": "aee51107"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64174": {
+   "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2019-20 Series I due on December 11, 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64174",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-10T18:25:00.000Z",
+   "updated": null,
+   "summary": "In terms of GOI notification F.No. 4(7)-B(W&M)/2019 dated May 30, 2019 (SGB 2019-20 Series I - Issue date June 11, 2019) on Sovereign Gold Bond Scheme, premature redemption of Gold Bond may be permitted after fifth year from the date of issue of such Gold Bond on the date on which interest is payabl",
+   "first": "2026-12-10T13:16:58.483Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"Price\""
+   ],
+   "status": "below",
+   "hash": "9e4313ef"
   }
  },
  "devices": {
@@ -13760,16 +13681,22 @@
   }
  },
  "missedCheck": {
-  "day": "2026-12-09",
-  "at": "2026-12-09T13:17:07.000Z",
-  "checked": 1,
-  "covered": 0,
+  "day": "2026-12-10",
+  "at": "2026-12-10T13:16:58.483Z",
+  "checked": 3,
+  "covered": 1,
   "items": [
    {
-    "title": "Claude Tag is now generally available in Slack",
-    "link": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
-    "why": "below, score 9, claude-articles",
-    "parked": true
+    "title": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
+    "link": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
+    "why": "below, score 9, github-changelog",
+    "parked": false
+   },
+   {
+    "title": "Bringing context to Gemini agent: Introducing 20+ partner plugins and 300+ connectors",
+    "link": "https://cloud.google.com/blog/topics/partners/introducing-partner-plugins/",
+    "why": "below, score 8, gcloud-blog",
+    "parked": false
    }
   ]
  },
