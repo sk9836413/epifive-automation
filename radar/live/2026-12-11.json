@@ -2,7 +2,7 @@
  "date": "2026-12-11",
  "title": "Tech news today, 11 December 2026",
  "published": "2026-12-10T18:34:41.740Z",
- "updated": "2026-12-10T22:35:27.107Z",
+ "updated": "2026-12-10T23:35:31.133Z",
  "items": [
   {
    "id": "4b0a8343",
@@ -427,7 +427,9 @@
    },
    "sourceId": "thn",
    "reported": true,
-   "also": [],
+   "also": [
+    "BleepingComputer"
+   ],
    "post": "fortigate-vs-palo-alto-firewall-comparison",
    "device": null,
    "ai": null,
@@ -805,7 +807,63 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "b9fbb88e",
+   "key": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-snmpv3-qKEYvzsy?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20IOS%20and%20IOS%20XE%20Software%20SNMPv3%20Configuration%20Restriction%20Vulnerability%26vs_k=1",
+   "time": "2026-12-10T22:30:25.000Z",
+   "seen": "2026-12-10T23:35:31.133Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Cisco IOS and IOS XE Software SNMPv3 Configuration Restriction Vulnerability",
+   "summary": "A vulnerability in the implementation of the Simple Network Management Protocol Version 3 (SNMPv3) feature of Cisco IOS Software and Cisco IOS XE Software could allow an authenticated, remote attacker to poll an affected device using SNMP, even if the device is configured to deny SNMP traffic from an unauthorized source or the SNMPv3 username is removed from the configuration. This vulnerability exists because of the way that the SNMPv3 configuration is stored in the Cisco IOS Software and Cisco IOS XE Software startup configuration. An attacker could exploit this vulnerability by polling an affected device from a source address that should have been denied. A successful exploit could allow",
+   "lines": [
+    "Cisco Security Advisories published details of a vulnerability in the SNMPv3 feature of Cisco IOS Software and Cisco IOS XE Software.",
+    "An authenticated remote attacker could poll an affected device using SNMP even if SNMP traffic from that source is denied or the SNMPv3 username is removed. The flaw involves how SNMPv3 configuration is stored in the startup configuration.",
+    "IT teams running affected Cisco IOS or IOS XE devices may need to review their SNMPv3 configurations and access controls."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Cisco Security Advisories (PSIRT)",
+    "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-snmpv3-qKEYvzsy?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20IOS%20and%20IOS%20XE%20Software%20SNMPv3%20Configuration%20Restriction%20Vulnerability%26vs_k=1"
+   },
+   "sourceId": "cisco-psirt",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "4f1188e4",
+   "key": "https://bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls",
+   "time": "2026-12-10T23:15:51.000Z",
+   "seen": "2026-12-10T23:35:31.133Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+   "summary": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]",
+   "lines": [
+    "Reported by BleepingComputer: an exposed ransomware staging server revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries.",
+    "The campaign aimed to steal credentials and breach corporate networks for use in ransomware attacks.",
+    "Administrators of Fortinet FortiGate firewalls may want to review their devices and credentials for signs of compromise."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "28 technology updates from official sources, updated hourly: Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws; Microsoft releases emergency patch for new IIS zero-day exploited in attacks; Get more done in Chrome with 3 updates to skills."
+ "description": "30 technology updates from official sources, updated hourly: Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws; Microsoft releases emergency patch for new IIS zero-day exploited in attacks; Get more done in Chrome with 3 updates to skills."
 }
