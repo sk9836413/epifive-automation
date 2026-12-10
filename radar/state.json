@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-09T23:31:43.236Z",
+ "lastScan": "2026-12-10T00:31:57.033Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -12579,6 +12579,23 @@
    ],
    "status": "below",
    "hash": "c91b12cf"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/eks-cluster-insights-ca-rotation-status": {
+   "title": "Amazon EKS Cluster Insights now provides CA rotation worker node status",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/eks-cluster-insights-ca-rotation-status/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-09T08:00:00.000Z",
+   "updated": null,
+   "summary": "Amazon Elastic Kubernetes Service (Amazon EKS) now includes a cluster insight that shows whether your worker nodes are ready for a certificate authority (CA) rotation. Cluster Insights automatically scans your Amazon EKS clusters for issues that can affect operations and upgrades. The new insight he",
+   "first": "2026-12-10T00:31:57.033Z",
+   "score": -2,
+   "reasons": [
+    "-2 source aws-whats-new"
+   ],
+   "status": "below",
+   "hash": "a050730d"
   }
  },
  "devices": {
@@ -12713,7 +12730,9 @@
    "outlets": [
     "Reuters",
     "BBC",
-    "BleepingComputer"
+    "BleepingComputer",
+    "The Hacker News",
+    "SecurityWeek"
    ],
    "techmeme": false,
    "category": "incident",
@@ -12721,7 +12740,7 @@
    "parkOnly": false,
    "last": "2026-12-09T16:59:34.000Z",
    "date": "2026-12-09T16:59:34.000Z",
-   "score": 11,
+   "score": 13,
    "post": "exchange-server-cve-2026-145693-owa-xss-mitigation"
   },
   "security:exchange server|88b499c": {
