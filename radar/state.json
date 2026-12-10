@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-10T06:32:47.746Z",
+ "lastScan": "2026-12-10T07:32:53.453Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -3881,60 +3881,6 @@
    "attempts": 1,
    "slug": "apache-submarine-cve-2026-129817-no-patch-what-to-do",
    "resultAt": "2026-12-07T07:30:28.737Z"
-  },
-  "https://tallysolutions.com/accounting/how-to-migrate-accounts-to-new-software": {
-   "title": "How to Migrate Your Business Accounts to New Accounting Software?",
-   "link": "https://tallysolutions.com/accounting/how-to-migrate-accounts-to-new-software/",
-   "source": "tally-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-07T07:16:31.000Z",
-   "updated": null,
-   "summary": "Changing accounting software can be a big step for a business, particularly when years of financial records are stored in the existing system. You may need better reporting, easier access to accounts or features that support growing operations. However, moving to a new system involves more than inst",
-   "first": "2026-12-07T07:19:36.911Z",
-   "score": 0,
-   "reasons": [
-    "-2 source tally-blog",
-    "+2 user steps \"How to\"",
-    "backlog freshbooks-vs-quickbooks-online"
-   ],
-   "status": "below",
-   "hash": "10e31ceb",
-   "backlog": "freshbooks-vs-quickbooks-online"
-  },
-  "https://tallysolutions.com/accounting/accounting-data-security-for-smes": {
-   "title": "Accounting Data Security: What Every SME Should Check Before Choosing Software",
-   "link": "https://tallysolutions.com/accounting/accounting-data-security-for-smes/",
-   "source": "tally-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-07T07:10:10.000Z",
-   "updated": null,
-   "summary": "Accounting software holds some of the most important information in a small or medium-sized enterprise (SME). It may contain customer details, supplier records, invoices, bank transactions, employee payment information, tax-related documents, and financial reports. If this information is lost, expos",
-   "first": "2026-12-07T07:19:36.911Z",
-   "score": -2,
-   "reasons": [
-    "-2 source tally-blog"
-   ],
-   "status": "below",
-   "hash": "9665756c"
-  },
-  "https://tallysolutions.com/accounting/hidden-costs-of-manual-bookkeeping-for-small-businesses": {
-   "title": "Hidden Costs of Manual Bookkeeping for Small Businesses",
-   "link": "https://tallysolutions.com/accounting/hidden-costs-of-manual-bookkeeping-for-small-businesses/",
-   "source": "tally-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-07T06:50:15.000Z",
-   "updated": null,
-   "summary": "For many small businesses, bookkeeping begins with a spreadsheet, a notebook, or a collection of invoices and receipts. When the number of transactions is limited, this approach may seem practical. The owner or an employee can record sales, expenses, payments, and outstanding amounts without investi",
-   "first": "2026-12-07T07:19:36.911Z",
-   "score": -2,
-   "reasons": [
-    "-2 source tally-blog"
-   ],
-   "status": "below",
-   "hash": "67d4d74e"
   },
   "https://tallysolutions.com/accounting/how-much-does-accounting-software-cost-for-a-small-business-in-india": {
    "title": "How Much Does Accounting Software Cost for a Small Business in India?",
@@ -9628,18 +9574,20 @@
    "source": "mc-merill",
    "topic": "microsoft-365",
    "category": "launch",
-   "date": "2026-12-08T17:58:33.000Z",
+   "date": "2026-12-09T17:19:25.000Z",
    "updated": null,
-   "summary": "Microsoft Teams is replacing the Copilot meeting policy with two policies—MeetingAI and TranscriptionWithMeetingAI—for clearer control of AI and transcription in meetings. New meeting options offer granular management of AI use. Rollout begins December 2026; existing settings will be automatically m",
+   "summary": "Microsoft Teams is replacing the Copilot meeting policy with two new policies—MeetingAI and TranscriptionWithMeetingAI—to provide clearer, more granular control over AI features and transcription in meetings. Rollout begins mid-January 2027, with automatic migration of existing settings and no requi",
    "first": "2026-12-09T03:27:31.328Z",
-   "score": 3,
+   "score": 5,
    "reasons": [
     "-2 source mc-merill",
     "+4 niche (copilot, microsoft teams)",
-    "+1 plans/price/availability \"Rollout\""
+    "+2 user steps \"migration\"",
+    "+1 plans/price/availability \"Rollout\"",
+    "re-scored (was 3)"
    ],
    "status": "below",
-   "hash": "d6d85422"
+   "hash": "60f225a"
   },
   "https://mc.merill.net/message/MC1528014": {
    "title": "MC1528014: Microsoft Teams: Two presenters can share their screens or windows simultaneously in meetings",
@@ -12718,15 +12666,17 @@
    "category": "launch",
    "date": "2026-12-10T11:55:00.000Z",
    "updated": null,
-   "summary": "",
+   "summary": "The Reserve Bank of India today released the data showing daily merchant and Inter-Bank transactions in foreign exchange for the period November 23, 2026 – November 27, 2026. All Figures are in USD Millions Position Date MERCHANT INTER BANK FCY / INR FCY / FCY FCY / INR FCY / FCY Spot Forward Cancel",
    "first": "2026-12-10T06:32:47.746Z",
-   "score": 0,
+   "score": 1,
    "reasons": [
     "-1 source rbi-press",
-    "+1 niche (exchange)"
+    "+1 niche (exchange)",
+    "+1 plans/price/availability \"India\"",
+    "re-scored (was 0)"
    ],
    "status": "below",
-   "hash": "e9227896"
+   "hash": "c4926a"
   },
   "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64167": {
    "title": "Foreign Exchange Turnover Data: November 16, 2026 – November 20, 2026",
@@ -12736,15 +12686,17 @@
    "category": "launch",
    "date": "2026-12-10T11:50:00.000Z",
    "updated": null,
-   "summary": "",
+   "summary": "The Reserve Bank of India today released the data showing daily merchant and Inter-Bank transactions in foreign exchange for the period November 16, 2026 – November 20, 2026. All Figures are in USD Millions Position Date MERCHANT INTER BANK FCY / INR FCY / FCY FCY / INR FCY / FCY Spot Forward Cancel",
    "first": "2026-12-10T06:32:47.746Z",
-   "score": 0,
+   "score": 1,
    "reasons": [
     "-1 source rbi-press",
-    "+1 niche (exchange)"
+    "+1 niche (exchange)",
+    "+1 plans/price/availability \"India\"",
+    "re-scored (was 0)"
    ],
    "status": "below",
-   "hash": "a4ec459d"
+   "hash": "44a78d94"
   },
   "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64166": {
    "title": "Foreign Exchange Turnover Data: November 09, 2026 – November 13, 2026",
@@ -12754,15 +12706,17 @@
    "category": "launch",
    "date": "2026-12-10T11:45:00.000Z",
    "updated": null,
-   "summary": "",
+   "summary": "The Reserve Bank of India today released the data showing daily merchant and Inter-Bank transactions in foreign exchange for the period November 09, 2026 – November 13, 2026. All Figures are in USD Millions Position Date MERCHANT INTER BANK FCY / INR FCY / FCY FCY / INR FCY / FCY Spot Forward Cancel",
    "first": "2026-12-10T06:32:47.746Z",
-   "score": 0,
+   "score": 1,
    "reasons": [
     "-1 source rbi-press",
-    "+1 niche (exchange)"
+    "+1 niche (exchange)",
+    "+1 plans/price/availability \"India\"",
+    "re-scored (was 0)"
    ],
    "status": "below",
-   "hash": "bd453b7"
+   "hash": "f2f43e4f"
   },
   "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64165": {
    "title": "Foreign Exchange Turnover Data: November 02, 2026 – November 06, 2026",
@@ -12772,15 +12726,17 @@
    "category": "launch",
    "date": "2026-12-10T11:40:00.000Z",
    "updated": null,
-   "summary": "",
+   "summary": "The Reserve Bank of India today released the data showing daily merchant and Inter-Bank transactions in foreign exchange for the period November 02, 2026 – November 06, 2026. All Figures are in USD Millions Position Date MERCHANT INTER BANK FCY / INR FCY / FCY FCY / INR FCY / FCY Spot Forward Cancel",
    "first": "2026-12-10T06:32:47.746Z",
-   "score": 0,
+   "score": 1,
    "reasons": [
     "-1 source rbi-press",
-    "+1 niche (exchange)"
+    "+1 niche (exchange)",
+    "+1 plans/price/availability \"India\"",
+    "re-scored (was 0)"
    ],
    "status": "below",
-   "hash": "14b12daa"
+   "hash": "7ac9577d"
   },
   "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64164": {
    "title": "Underwriting Auction for sale of Government Security for ₹34,000 crore on December 11, 2026",
@@ -12799,6 +12755,335 @@
    ],
    "status": "below",
    "hash": "f79e524c"
+  },
+  "https://zoom.com/en/blog/aeo-for-small-business": {
+   "title": "What is AEO? A step-by-step guide for small businesses and solopreneurs",
+   "link": "https://www.zoom.com/en/blog/aeo-for-small-business/",
+   "source": "zoom-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-10T06:57:47.000Z",
+   "updated": null,
+   "summary": "How to get your small business cited by ChatGPT, Google AI Overviews, and beyond.",
+   "first": "2026-12-10T07:32:53.453Z",
+   "score": 5,
+   "reasons": [
+    "+3 niche (chatgpt)",
+    "+2 user steps \"step-by-step\""
+   ],
+   "status": "below",
+   "hash": "896cbea6"
+  },
+  "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app": {
+   "title": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
+   "link": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
+   "source": "github-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-10T06:51:01.000Z",
+   "updated": null,
+   "summary": "Not all your work happens in code, and now you can work with Word, Excel, and PowerPoint files without leaving the GitHub Copilot app. Draft a product plan, build a release presentation, or analyze p… The post Work with Word, Excel and PowerPoint files in the GitHub Copilot app appeared first on The",
+   "first": "2026-12-10T07:32:53.453Z",
+   "score": 9,
+   "reasons": [
+    "-1 source github-changelog",
+    "+4 niche (copilot, excel, github copilot)",
+    "+2 launch \"now you can\"",
+    "+2 user steps \"you can\"",
+    "+1 plans/price/availability \"plan\"",
+    "+1 autocomplete (3)"
+   ],
+   "status": "below",
+   "hash": "b127231f"
+  },
+  "https://mc.merill.net/message/MC1585921": {
+   "title": "MC1585921: Update a shared deck without restarting PowerPoint Live in Microsoft Teams",
+   "link": "https://mc.merill.net/message/MC1585921",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-09T23:29:32.000Z",
+   "updated": null,
+   "summary": "Presenters in Microsoft Teams can now refresh a shared PowerPoint Live deck mid-meeting to show saved changes without restarting the presentation or changing the current slide. This update, rolling out late December 2026 to early January 2027, improves continuity for all attendees across devices. No",
+   "first": "2026-12-10T07:32:53.453Z",
+   "score": 3,
+   "reasons": [
+    "-2 source mc-merill",
+    "+3 niche (microsoft teams, powerpoint)",
+    "+2 launch \"rolling out\""
+   ],
+   "status": "below",
+   "hash": "4c47b57e"
+  },
+  "https://mc.merill.net/message/MC1585918": {
+   "title": "MC1585918: Updated All settings experience for Copilot settings",
+   "link": "https://mc.merill.net/message/MC1585918",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-09T23:28:06.000Z",
+   "updated": null,
+   "summary": "The Copilot settings page in Microsoft 365 admin center is renamed to \"All settings\" with new filters for Chat, Cowork, Code, and Autopilot, plus five categorized setting groups. The Applies to column now specifies affected experiences. Existing settings remain unchanged; no admin action is required",
+   "first": "2026-12-10T07:32:53.453Z",
+   "score": 2,
+   "reasons": [
+    "-2 source mc-merill",
+    "+4 niche (copilot, microsoft 365, autopilot)"
+   ],
+   "status": "below",
+   "hash": "c46978e4"
+  },
+  "https://mc.merill.net/message/MC1585917": {
+   "title": "MC1585917: Quick Actions for Calendar Events on Outlook Mobile",
+   "link": "https://mc.merill.net/message/MC1585917",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-09T23:25:03.000Z",
+   "updated": null,
+   "summary": "Outlook Mobile will add quick actions for calendar events, allowing users to edit, duplicate, RSVP, and manage events via long-press on the calendar grid. Rolling out globally and in GCC regions in January 2027, this feature enhances efficiency without requiring admin action or compliance changes.",
+   "first": "2026-12-10T07:32:53.453Z",
+   "score": 0,
+   "reasons": [
+    "-2 source mc-merill",
+    "+2 niche (outlook)",
+    "+2 launch \"Rolling out\"",
+    "+1 plans/price/availability \"regions\"",
+    "-3 corporate/announcement \"Events\""
+   ],
+   "status": "below",
+   "hash": "df0d469"
+  },
+  "https://mc.merill.net/message/MC1585915": {
+   "title": "MC1585915: Microsoft 365 Copilot: Add design guidelines to Brand Kits",
+   "link": "https://mc.merill.net/message/MC1585915",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-09T23:23:08.000Z",
+   "updated": null,
+   "summary": "Brand managers can now upload design guidelines to Brand Kits, enabling Microsoft 365 Copilot to create presentations that better follow brand instructions. This feature rolls out worldwide in mid-December 2026. Brand Kits without guidelines remain unchanged. No compliance issues identified.",
+   "first": "2026-12-10T07:32:53.453Z",
+   "score": 4,
+   "reasons": [
+    "-2 source mc-merill",
+    "+4 niche (copilot, microsoft 365)",
+    "+2 launch \"rolls out\""
+   ],
+   "status": "below",
+   "hash": "f654f8b9"
+  },
+  "https://mc.merill.net/message/MC1585914": {
+   "title": "MC1585914: Search Most Relevant or Most Recent on Outlook Mobile",
+   "link": "https://mc.merill.net/message/MC1585914",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-09T23:21:58.000Z",
+   "updated": null,
+   "summary": "Outlook Mobile will add a search option to choose Most Relevant or Most Recent results, rolling out worldwide from early to mid-January 2027. No admin action or compliance concerns are required.",
+   "first": "2026-12-10T07:32:53.453Z",
+   "score": 2,
+   "reasons": [
+    "-2 source mc-merill",
+    "+2 niche (outlook)",
+    "+2 launch \"rolling out\""
+   ],
+   "status": "below",
+   "hash": "abd78eac"
+  },
+  "https://mc.merill.net/message/MC1585913": {
+   "title": "MC1585913: Reminder: Deprecation for Manifest V2 (MV2) browser extensions support in Microsoft Edge",
+   "link": "https://mc.merill.net/message/MC1585913",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-09T23:21:24.000Z",
+   "updated": null,
+   "summary": "Microsoft Edge will retire support for Manifest V2 browser extensions, fully transitioning to Manifest V3 by April 2027. The rollout starts in January 2027 across all environments. No compliance issues identified; organizations should review and prepare accordingly. For details, see MC1467356.",
+   "first": "2026-12-10T07:32:53.453Z",
+   "score": 11,
+   "reasons": [
+    "-2 source mc-merill",
+    "+1 plans/price/availability \"rollout\"",
+    "+1 retirement/migration",
+    "+11 M365 retirement due in 52 days"
+   ],
+   "status": "queued",
+   "hash": "bf32655c"
+  },
+  "https://mc.merill.net/message/MC1585908": {
+   "title": "MC1585908: Microsoft 365 Apps: Rollback of Windows 10 devices to version 2608",
+   "link": "https://mc.merill.net/message/MC1585908",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-09T23:16:55.000Z",
+   "updated": null,
+   "summary": "Microsoft will roll back Microsoft 365 Apps on Windows 10, Server 2019, and 2022 devices to version 2608 starting December 2026, as it's the last version receiving feature updates. Security updates continue until October 10, 2028. Upgrading to supported OS versions is strongly recommended.",
+   "first": "2026-12-10T07:32:53.453Z",
+   "score": 2,
+   "reasons": [
+    "-2 source mc-merill",
+    "+4 niche (microsoft 365, windows 10, windows)"
+   ],
+   "status": "below",
+   "hash": "32dd54c6"
+  },
+  "https://mc.merill.net/message/MC1585902": {
+   "title": "MC1585902: Browser on by default in Copilot Cowork",
+   "link": "https://mc.merill.net/message/MC1585902",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-09T23:12:48.000Z",
+   "updated": null,
+   "summary": "Browser use is now enabled by default in Copilot Cowork, allowing web tasks without manual activation. Rollout starts December 15, 2026 (Frontier) and January 21, 2027 (worldwide). Existing security policies apply, with user consent required. Admins can manage or restrict browser use via Microsoft 3",
+   "first": "2026-12-10T07:32:53.453Z",
+   "score": 5,
+   "reasons": [
+    "-2 source mc-merill",
+    "+4 niche (copilot, microsoft 365)",
+    "+2 user steps \"Admins can\"",
+    "+1 plans/price/availability \"Rollout\""
+   ],
+   "status": "below",
+   "hash": "56937baa"
+  },
+  "https://mc.merill.net/message/MC1585699": {
+   "title": "MC1585699: Data Privacy: Microsoft Online Services Subprocessor Disclosure",
+   "link": "https://mc.merill.net/message/MC1585699",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-09T22:44:32.000Z",
+   "updated": null,
+   "summary": "A Data Privacy message regarding your organization is available within Message Center. The contents of this message can be accessed within Message Center by a Global Administrator or someone designated as a Message Center Privacy Reader. Please sign in to Admin Center to view the details of this mes",
+   "first": "2026-12-10T07:32:53.453Z",
+   "score": 0,
+   "reasons": [
+    "-2 source mc-merill",
+    "+2 niche (m365)"
+   ],
+   "status": "below",
+   "hash": "9060e1f7"
+  },
+  "https://mc.merill.net/message/MC1484009": {
+   "title": "MC1484009: Microsoft Defender for Office 365: New email submissions data in Advanced Hunting",
+   "link": "https://mc.merill.net/message/MC1484009",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-09T22:35:28.000Z",
+   "updated": null,
+   "summary": "Microsoft Defender for Office 365 will add two new Advanced Hunting tables—SubmissionEvents and SubmissionResults—providing enhanced visibility into email submissions. Public Preview starts December 2026, General Availability in January 2027. No immediate action or compliance concerns; documentation",
+   "first": "2026-12-10T07:32:53.453Z",
+   "score": 2,
+   "reasons": [
+    "-2 source mc-merill",
+    "+3 niche (office 365, defender)",
+    "+2 launch \"General Availability\"",
+    "-1 in /news 2026-10-29-entra-memberof-retirement-emudhra-ca-block"
+   ],
+   "status": "below",
+   "hash": "b52dfeb1",
+   "news": "2026-10-29-entra-memberof-retirement-emudhra-ca-block"
+  },
+  "https://mc.merill.net/message/MC1450128": {
+   "title": "MC1450128: Microsoft Purview: Adaptive scopes add lifecycle status evaluation controls for recipients and site owners",
+   "link": "https://mc.merill.net/message/MC1450128",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-09T22:26:42.000Z",
+   "updated": null,
+   "summary": "Microsoft Purview is updating adaptive scopes to evaluate only active recipients and site owners by default, with options to include inactive or soft-deleted ones. This includes support for ISO 8601 durations in queries. Rollout begins December 2026; no immediate action is required.",
+   "first": "2026-12-10T07:32:53.453Z",
+   "score": -4,
+   "reasons": [
+    "-2 source mc-merill",
+    "+1 plans/price/availability \"Rollout\"",
+    "-3 corporate/announcement \"evaluation\""
+   ],
+   "status": "below",
+   "hash": "991a5d0b"
+  },
+  "https://mc.merill.net/message/MC1505609": {
+   "title": "MC1505609: Microsoft 365 Copilot and Power Apps: Retirement of App Builder agent and vibe.powerapps.com",
+   "link": "https://mc.merill.net/message/MC1505609",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-09T22:20:41.000Z",
+   "updated": null,
+   "summary": "Microsoft is retiring the App Builder agent and vibe.powerapps.com by December 31, 2026. New app creation there ends early November 2026. Makers must migrate or download apps by year-end and use Copilot Cowork or Microsoft Copilot Studio for new apps. Migration tools will be available from early Nov",
+   "first": "2026-12-10T07:32:53.453Z",
+   "score": 11,
+   "reasons": [
+    "-2 source mc-merill",
+    "+4 niche (copilot, microsoft 365, agent)",
+    "+2 user steps \"migrate\"",
+    "+1 retirement/migration",
+    "+6 M365 retirement due in 21 days"
+   ],
+   "status": "queued",
+   "hash": "4a981ff4"
+  },
+  "https://mc.merill.net/message/MC1574655": {
+   "title": "MC1574655: Microsoft Purview | Data Lifecycle Management - Support version trimming for retained data in OneDrive and SharePoint",
+   "link": "https://mc.merill.net/message/MC1574655",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-09T18:53:40.000Z",
+   "updated": null,
+   "summary": "Microsoft Purview will support version trimming for retained data in OneDrive and SharePoint, allowing admins to reduce storage bloat while maintaining compliance. Public preview starts January 2027, general availability by March 2027. Admins should review the version trimming guide to implement thi",
+   "first": "2026-12-10T07:32:53.453Z",
+   "score": 1,
+   "reasons": [
+    "-2 source mc-merill",
+    "+1 niche (onedrive)",
+    "+2 launch \"general availability\""
+   ],
+   "status": "below",
+   "hash": "99cc83be"
+  },
+  "https://mc.merill.net/message/MC1511052": {
+   "title": "MC1511052: Upcoming changes to Agents in SharePoint and OneDrive",
+   "link": "https://mc.merill.net/message/MC1511052",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-09T17:27:38.000Z",
+   "updated": null,
+   "summary": "SharePoint and OneDrive agents using the .agent file format will stop working after March 2027. Users must transition to Microsoft Copilot Agent Builder, upgrade agents, or convert them to skills. New agent creation and management will integrate with the Copilot ecosystem, Plugin store, and Agent 36",
+   "first": "2026-12-10T07:32:53.453Z",
+   "score": 4,
+   "reasons": [
+    "-2 source mc-merill",
+    "+4 niche (copilot, sharepoint, agents)",
+    "+2 user steps \"upgrade\""
+   ],
+   "status": "below",
+   "hash": "6e01ed66"
+  },
+  "https://mc.merill.net/message/MC1585009": {
+   "title": "MC1585009: Out-of-band hotpatch update for Windows Server 2025",
+   "link": "https://mc.merill.net/message/MC1585009",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-09T04:40:10.000Z",
+   "updated": null,
+   "summary": "Microsoft has released a Windows out-of-band (OOB) hotpatch update for Windows Server 2025 to address an issue affecting a limited number of hotpatch-enabled devices. The issue prevented the security fix for CVE-2026-122215, included in the December 2026 hotpatch update, from applying to devices tha",
+   "first": "2026-12-10T07:32:53.453Z",
+   "score": -1,
+   "reasons": [
+    "-2 source mc-merill",
+    "+1 niche (windows)"
+   ],
+   "status": "below",
+   "hash": "ba2ced64"
   }
  },
  "devices": {
