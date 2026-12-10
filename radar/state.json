@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-10T15:34:04.056Z",
+ "lastScan": "2026-12-10T16:34:19.437Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -4030,361 +4030,6 @@
    ],
    "status": "below",
    "hash": "93d0d44e"
-  },
-  "https://microsoft.ai/news/mai-transcribe-2-is-the-fastest-most-accurate-and-cheapest-speech-recognition-model-in-the-world": {
-   "title": "Mai transcribe 2 is the fastest most accurate and cheapest speech recognition model in the world",
-   "link": "https://microsoft.ai/news/mai-transcribe-2-is-the-fastest-most-accurate-and-cheapest-speech-recognition-model-in-the-world/",
-   "source": "microsoft-ai",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-07T15:56:39.000Z",
-   "updated": null,
-   "summary": "",
-   "first": "2026-12-07T16:21:25.716Z",
-   "score": 0,
-   "reasons": [],
-   "status": "below",
-   "hash": "dd77b61d"
-  },
-  "https://salesforce.com/news/stories/ask-slackbot-transition-to-slack-tips": {
-   "title": "Ask (a Trailblazer’s) Slackbot",
-   "link": "https://www.salesforce.com/news/stories/ask-slackbot-transition-to-slack-tips/",
-   "source": "salesforce-news",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-07T16:00:00.000Z",
-   "updated": null,
-   "summary": "Advice for the agentic age from a columnist that always has the right context",
-   "first": "2026-12-07T16:21:25.716Z",
-   "score": 0,
-   "reasons": [],
-   "status": "below",
-   "hash": "5c196f3c"
-  },
-  "https://salesforce.com/blog/life-sciences-cloud-partner-selection": {
-   "title": "Accelerate Your Life Sciences Cloud Journey: Three Signals for Choosing the Right Partner.",
-   "link": "https://www.salesforce.com/blog/life-sciences-cloud-partner-selection/",
-   "source": "salesforce-blog",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-07T16:07:52.000Z",
-   "updated": null,
-   "summary": "Salesforce is built on a partner-first model. Today, thousands of consulting and ISV partners implement and extend Salesforce solutions for customers worldwide — and now nearly 150 of them have over 2500 credentialed…",
-   "first": "2026-12-07T16:21:25.716Z",
-   "score": -1,
-   "reasons": [
-    "-1 source salesforce-blog"
-   ],
-   "status": "below",
-   "hash": "d71caaec"
-  },
-  "https://blog.scalefusion.com/saas-access-management": {
-   "title": "What Is SaaS Access Management? Lifecycle and Best Practices",
-   "link": "https://blog.scalefusion.com/saas-access-management/",
-   "source": "scalefusion-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-07T15:26:11.000Z",
-   "updated": null,
-   "summary": "SaaS access management is the process of granting, managing, reviewing, and revoking access to software-as-a-service (SaaS) applications based on business needs and security requirements. When employees join an organization, change roles, or leave, IT and identity administrators must coordinate chan",
-   "first": "2026-12-07T16:21:25.716Z",
-   "score": -2,
-   "reasons": [
-    "-2 source scalefusion-blog"
-   ],
-   "status": "below",
-   "hash": "54bf555b"
-  },
-  "https://machinelearning.apple.com/research/rubrics-privileged-information": {
-   "title": "Rubrics as Privileged Information for Open-Ended Generation",
-   "link": "https://machinelearning.apple.com/research/rubrics-privileged-information",
-   "source": "apple-ml",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-07T00:00:00.000Z",
-   "updated": null,
-   "summary": "On-policy self-distillation (OPSD), where a single model acts as both student and teacher with different contexts, has shown promise in verifiable domains like math, where hard privileged information (PI) in the form of ground-truth answers structurally constrains valid continuations. We extend OPSD",
-   "first": "2026-12-07T16:21:25.716Z",
-   "score": -2,
-   "reasons": [
-    "-2 source apple-ml"
-   ],
-   "status": "below",
-   "hash": "41059314"
-  },
-  "https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies": {
-   "title": "Best practices for reducing image summarization costs with prompt engineering strategies",
-   "link": "https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/",
-   "source": "aws-ml-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-07T16:20:50.000Z",
-   "updated": null,
-   "summary": "These prompt engineering strategies reduced image summarization inference costs while improving quality: task decomposition, anti-fabrication guardrails, and tier-specific prompt tuning. The post also shares a multi-judge evaluation framework for validating quality improvements in vision-language pi",
-   "first": "2026-12-07T16:21:25.716Z",
-   "score": -2,
-   "reasons": [
-    "-3 source aws-ml-blog",
-    "+1 plans/price/availability \"tier\""
-   ],
-   "status": "below",
-   "hash": "ee353be9"
-  },
-  "https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock": {
-   "title": "Governed AI at scale: How CNX built Dwight on Amazon Bedrock",
-   "link": "https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock/",
-   "source": "aws-ml-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-07T16:20:15.000Z",
-   "updated": null,
-   "summary": "CNX Resources built governed enterprise AI on Amazon Bedrock with AWS Partner Pariveda. Its first workload, an assistant called Dwight, answers plain-language questions across 76 TB of documents and a Snowflake data lake with citations, while content stays inside CNX's own environment. See the three",
-   "first": "2026-12-07T16:21:25.716Z",
-   "score": -3,
-   "reasons": [
-    "-3 source aws-ml-blog"
-   ],
-   "status": "below",
-   "hash": "1fefbdde"
-  },
-  "https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai": {
-   "title": "How to use prompt caching for LLMs on Amazon SageMaker AI",
-   "link": "https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai/",
-   "source": "aws-ml-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-07T16:19:03.000Z",
-   "updated": null,
-   "summary": "Prompt caching is a property of the inference engine, not only a managed-API feature. This post shows how to turn on SGLang prefix caching for open-weight LLMs on Amazon SageMaker AI, and measures the time-to-first-token, throughput, and cost savings on real-time endpoints.",
-   "first": "2026-12-07T16:21:25.716Z",
-   "score": -5,
-   "reasons": [
-    "-3 source aws-ml-blog",
-    "+2 user steps \"How to\"",
-    "-4 customer story"
-   ],
-   "status": "below",
-   "hash": "a7bd879e"
-  },
-  "https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore": {
-   "title": "Governed AI access to file data with Nasuni and Amazon Bedrock AgentCore",
-   "link": "https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore/",
-   "source": "aws-ml-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-07T16:16:39.000Z",
-   "updated": null,
-   "summary": "Nasuni built AI Activate to give AI agents governed, permission-aware access to petabytes of enterprise file data. It uses Amazon Bedrock AgentCore to host Model Context Protocol (MCP) servers that enforce each file's existing permissions before results are returned, with no data duplication and no ",
-   "first": "2026-12-07T16:21:25.716Z",
-   "score": -2,
-   "reasons": [
-    "-3 source aws-ml-blog",
-    "+1 niche (agents)"
-   ],
-   "status": "below",
-   "hash": "3543ba5a"
-  },
-  "https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning": {
-   "title": "Optimize biomedical database agents on AgentCore with reinforcement learning",
-   "link": "https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/",
-   "source": "aws-ml-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-07T16:15:32.000Z",
-   "updated": null,
-   "summary": "AWS and Phylo used Amazon Bedrock AgentCore and the AgentCore RL Toolkit to train two biomedical database agents with reinforcement learning, then exposed them as MCP tools for frontier agents. Reinforcement learning raised accuracy from 47.8% to 73.2%, and delegating database tasks cut frontier-mod",
-   "first": "2026-12-07T16:21:25.716Z",
-   "score": -2,
-   "reasons": [
-    "-3 source aws-ml-blog",
-    "+1 niche (agents)"
-   ],
-   "status": "below",
-   "hash": "fac50c28"
-  },
-  "https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents": {
-   "title": "Agentic OS: How AWS Quick runs and coordinates agents",
-   "link": "https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents/",
-   "source": "aws-ml-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-07T16:13:29.000Z",
-   "updated": null,
-   "summary": "AWS Quick runs its agents on an agentic OS: a deterministic coordinator over isolated workers and durable, append-only event-log sessions that keep long-running agents alive, crash-tolerant, and coordinated. This post walks through how it works, from the coordinator to deep research, and how we open",
-   "first": "2026-12-07T16:21:25.716Z",
-   "score": -2,
-   "reasons": [
-    "-3 source aws-ml-blog",
-    "+1 niche (agents)"
-   ],
-   "status": "below",
-   "hash": "180938c3"
-  },
-  "https://aws.amazon.com/blogs/machine-learning/foundation-first-an-agentic-approach-to-foundation-model-development": {
-   "title": "Foundation first: an agentic approach to foundation model development",
-   "link": "https://aws.amazon.com/blogs/machine-learning/foundation-first-an-agentic-approach-to-foundation-model-development/",
-   "source": "aws-ml-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-07T16:12:16.000Z",
-   "updated": null,
-   "summary": "Learn an agentic approach to foundation model development that begins with the system around the model instead of the model itself. Combine an existing model with your data, tools, and guardrails, prove business value quickly, and train a custom model only when your evaluations show the system can't",
-   "first": "2026-12-07T16:21:25.716Z",
-   "score": -3,
-   "reasons": [
-    "-3 source aws-ml-blog"
-   ],
-   "status": "below",
-   "hash": "63d6c6ad"
-  },
-  "https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock": {
-   "title": "Build a governed generative AI inference solution on Amazon Bedrock",
-   "link": "https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock/",
-   "source": "aws-ml-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-07T16:10:22.000Z",
-   "updated": null,
-   "summary": "Platform and IT teams rolling out Claude, OpenAI, and open-weight models on Amazon Bedrock rebuild sign-in, model and Region policy, and usage tracking for every client. This post deploys a governed inference sample so supported clients share one sign-in, one IAM policy, and optional per-user quotas",
-   "first": "2026-12-07T16:21:25.716Z",
-   "score": 3,
-   "reasons": [
-    "-3 source aws-ml-blog",
-    "+3 niche (claude, openai)",
-    "+2 launch \"rolling out\"",
-    "+1 plans/price/availability \"Region\""
-   ],
-   "status": "below",
-   "hash": "63e9a602"
-  },
-  "https://aws.amazon.com/blogs/machine-learning/scale-your-existing-agent-cli-with-aws-batch-and-amazon-bedrock": {
-   "title": "Scale your existing agent CLI with AWS Batch and Amazon Bedrock",
-   "link": "https://aws.amazon.com/blogs/machine-learning/scale-your-existing-agent-cli-with-aws-batch-and-amazon-bedrock/",
-   "source": "aws-ml-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-07T16:07:56.000Z",
-   "updated": null,
-   "summary": "You built an agent CLI that works on a single item. This post shows how to run it unchanged across thousands of items by wrapping it in a container and running one container per work item on AWS Batch with AWS Fargate, using Amazon Bedrock for model access, with fault isolation, per-item cost accoun",
-   "first": "2026-12-07T16:21:25.716Z",
-   "score": 0,
-   "reasons": [
-    "-3 source aws-ml-blog",
-    "+1 niche (agent)",
-    "+2 user steps \"how to\""
-   ],
-   "status": "below",
-   "hash": "e366bb38"
-  },
-  "https://aws.amazon.com/blogs/machine-learning/how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore": {
-   "title": "How Telia scales team-owned AI agents on Amazon Bedrock AgentCore",
-   "link": "https://aws.amazon.com/blogs/machine-learning/how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore/",
-   "source": "aws-ml-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-07T16:04:49.000Z",
-   "updated": null,
-   "summary": "Fewer than half of enterprise AI pilots reach production. Telia Play took the opposite route: each team builds and owns the agent for its domain, behind a shared orchestration layer, with identity verified at every hop and a human on every write. The first agent cut support effort by close to 90%. S",
-   "first": "2026-12-07T16:21:25.716Z",
-   "score": -6,
-   "reasons": [
-    "-3 source aws-ml-blog",
-    "+1 niche (agents)",
-    "-4 customer story"
-   ],
-   "status": "below",
-   "hash": "5db16738"
-  },
-  "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore": {
-   "title": "How Carbon Arc builds data pipelines in hours with Amazon Bedrock AgentCore",
-   "link": "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/",
-   "source": "aws-ml-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-07T16:03:32.000Z",
-   "updated": null,
-   "summary": "Carbon Arc, a data-infrastructure startup, used Amazon Bedrock AgentCore to turn pipeline onboarding from a median of 59 days of hand-written code into a single automated run of about two and a half hours. Engineers now review and approve the results instead of building every pipeline by hand.",
-   "first": "2026-12-07T16:21:25.716Z",
-   "score": -7,
-   "reasons": [
-    "-3 source aws-ml-blog",
-    "-4 customer story"
-   ],
-   "status": "below",
-   "hash": "997fffe0"
-  },
-  "https://aws.amazon.com/blogs/machine-learning/cross-agent-semantic-memory-with-amazon-bedrock-agentcore": {
-   "title": "Cross-agent semantic memory with Amazon Bedrock AgentCore",
-   "link": "https://aws.amazon.com/blogs/machine-learning/cross-agent-semantic-memory-with-amazon-bedrock-agentcore/",
-   "source": "aws-ml-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-07T16:01:53.000Z",
-   "updated": null,
-   "summary": "Learn how to architect cross-agent semantic memory with Amazon Bedrock AgentCore so your Sales, Support, and Recommendations agents share one continuously learning memory store without custom sync code. This post covers creating shared memory, ingesting events, retrieving cross-agent context, namesp",
-   "first": "2026-12-07T16:21:25.716Z",
-   "score": 0,
-   "reasons": [
-    "-3 source aws-ml-blog",
-    "+1 niche (agent)",
-    "+2 user steps \"how to\""
-   ],
-   "status": "below",
-   "hash": "a682593"
-  },
-  "https://aws.amazon.com/blogs/machine-learning/how-capital-one-associates-built-agentic-ai-skills-in-the-aws-ai-league": {
-   "title": "How Capital One associates built agentic AI skills in the AWS AI League",
-   "link": "https://aws.amazon.com/blogs/machine-learning/how-capital-one-associates-built-agentic-ai-skills-in-the-aws-ai-league/",
-   "source": "aws-ml-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-07T16:00:44.000Z",
-   "updated": null,
-   "summary": "See how more than 330 Capital One associates built autonomous AI agents on production AWS services (Amazon Bedrock AgentCore, AWS Lambda, Amazon Bedrock Guardrails, and Amazon SageMaker AI) through the AWS AI League, a gamified, competition-based upskilling program themed around fraud and anti-money",
-   "first": "2026-12-07T16:21:25.716Z",
-   "score": -1,
-   "reasons": [
-    "-3 source aws-ml-blog",
-    "+2 niche (fraud, agents)"
-   ],
-   "status": "below",
-   "hash": "420c89a7"
-  },
-  "https://aws.amazon.com/blogs/machine-learning/building-a-scalable-evaluation-framework-for-intelligent-document-processing-with-amazon-bedrock-agentcore": {
-   "title": "Building a scalable evaluation framework for intelligent document processing with Amazon Bedrock AgentCore",
-   "link": "https://aws.amazon.com/blogs/machine-learning/building-a-scalable-evaluation-framework-for-intelligent-document-processing-with-amazon-bedrock-agentcore/",
-   "source": "aws-ml-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-07T15:58:22.000Z",
-   "updated": null,
-   "summary": "Learn how NMDP and AWS built a serverless, agentic evaluation framework on Amazon Bedrock AgentCore that validates intelligent document processing (IDP) output against configurable, natural-language business rules, onboarding new document types without code changes and using AgentCore Evaluations to",
-   "first": "2026-12-07T16:21:25.716Z",
-   "score": -5,
-   "reasons": [
-    "-3 source aws-ml-blog",
-    "+1 niche (agent)",
-    "-3 corporate/announcement \"evaluation\""
-   ],
-   "status": "below",
-   "hash": "6851943e"
-  },
-  "https://aws.amazon.com/blogs/machine-learning/policy-documents-to-reliable-logic-with-amazon-bedrock-automated-reasoning-checks": {
-   "title": "Policy documents to reliable logic with Amazon Bedrock Automated Reasoning checks",
-   "link": "https://aws.amazon.com/blogs/machine-learning/policy-documents-to-reliable-logic-with-amazon-bedrock-automated-reasoning-checks/",
-   "source": "aws-ml-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-07T15:57:09.000Z",
-   "updated": null,
-   "summary": "Amazon Payroll turned payroll policy documents into verified, deployable rules using Automated Reasoning checks in Amazon Bedrock. Its Policy-as-Code system pairs the formal logic they generate with five domain-specific extensions, so a probabilistic model interprets each policy while the pay calcul",
-   "first": "2026-12-07T16:21:25.716Z",
-   "score": -3,
-   "reasons": [
-    "-3 source aws-ml-blog"
-   ],
-   "status": "below",
-   "hash": "58f3e1b7"
   },
   "https://workspaceupdates.googleblog.com/2026/12/view-student-information-system-assignment-grades-in-Google-Classroom-analytics.html": {
    "title": "View Student Information System assignment grades in Google Classroom analytics",
@@ -10321,10 +9966,12 @@
    "updated": null,
    "summary": "From LAN parties in a friend's basement to handheld sessions on the go, Windows has been home to PC gaming for more than 30 years. Some players hand-pick every part in their rig. Others play on the same device they use for The post Windows PC gaming in 2026: More playing, less waiting appeared first",
    "first": "2026-12-09T16:30:14.466Z",
-   "score": 2,
+   "score": 3,
    "reasons": [
     "+1 source windows-blog",
-    "+1 niche (windows)"
+    "+1 niche (windows)",
+    "+1 also on ms-source",
+    "re-scored (was 2)"
    ],
    "status": "below",
    "hash": "94460c22"
@@ -13505,6 +13152,179 @@
    ],
    "status": "below",
    "hash": "e8230b80"
+  },
+  "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership": {
+   "title": "Our work with the Farm Bureau to support U.S. farmers",
+   "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+   "source": "google-keyword",
+   "topic": "how-to-tips",
+   "category": "launch",
+   "date": "2026-12-10T16:00:00.000Z",
+   "updated": null,
+   "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
+   "first": "2026-12-10T16:34:19.437Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "41cb39c"
+  },
+  "https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026": {
+   "title": "Our latest fraud and scams advisory",
+   "link": "https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/",
+   "source": "google-keyword",
+   "topic": "how-to-tips",
+   "category": "launch",
+   "date": "2026-12-10T16:00:00.000Z",
+   "updated": null,
+   "summary": "An overview from Google’s Responsibility, Trust & Safety teams on the most recent online scam trends.",
+   "first": "2026-12-10T16:34:19.437Z",
+   "score": 1,
+   "reasons": [
+    "+1 niche (fraud)"
+   ],
+   "status": "below",
+   "hash": "2b548451"
+  },
+  "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia": {
+   "title": "Less busywork, more room to grow: Muse for Small Business launches in Australia",
+   "link": "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/",
+   "source": "meta-newsroom",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-10T16:00:49.000Z",
+   "updated": null,
+   "summary": "Muse for Small Business launches in Australia today bringing connected business tools and Meta activity together to help owners get work done. The post Less busywork, more room to grow: Muse for Small Business launches in Australia appeared first on Meta Newsroom .",
+   "first": "2026-12-10T16:34:19.437Z",
+   "score": 3,
+   "reasons": [
+    "+2 launch \"launches\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "7e614f67"
+  },
+  "https://sentinelone.com/blog/cybersecurity-2027-the-year-ahead-in-agents-trust-and-resilience": {
+   "title": "Cybersecurity 2027 | The Year Ahead in Agents, Trust and Resilience",
+   "link": "https://www.sentinelone.com/blog/cybersecurity-2027-the-year-ahead-in-agents-trust-and-resilience/",
+   "source": "sentinelone-blog",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-10T15:37:56.000Z",
+   "updated": null,
+   "summary": "SentinelLABS predicts what 2027 holds for cybersecurity, from agentic intrusions and hijacked AI agents to contested attribution and stalled recoveries.",
+   "first": "2026-12-10T16:34:19.437Z",
+   "score": 0,
+   "reasons": [
+    "-1 source sentinelone-blog",
+    "+1 niche (agents)"
+   ],
+   "status": "below",
+   "hash": "a2c4ad4d"
+  },
+  "https://blog.xero.com/product-updates/muse-ai-integration": {
+   "title": "Xero Wherever You Work: Real-Time Financial Intelligence in AI Tools You Already Use",
+   "link": "https://blog.xero.com/product-updates/muse-ai-integration/",
+   "source": "xero-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-10T16:13:41.000Z",
+   "updated": null,
+   "summary": "Updated December 10, 2026 to include new Xero plugin for Muse from Meta Small business owners and their advisors shouldn’t have to navigate a complex web of tools and workflows to manage their finances.... The post Xero Wherever You Work: Real-Time Financial Intelligence in AI Tools You Already Use ",
+   "first": "2026-12-10T16:34:19.437Z",
+   "score": -1,
+   "reasons": [
+    "-1 source xero-blog"
+   ],
+   "status": "below",
+   "hash": "230a6874"
+  },
+  "https://veeam.com/blog/compromise-must-be-assumed-lessons-from-the-latest-wave-of-cyber-incidents-in-asia-pacific.html": {
+   "title": "Compromise must be assumed: lessons from the latest wave of cyber incidents in Asia Pacific",
+   "link": "https://www.veeam.com/blog/compromise-must-be-assumed-lessons-from-the-latest-wave-of-cyber-incidents-in-asia-pacific.html",
+   "source": "veeam-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-10T16:30:20.000Z",
+   "updated": null,
+   "summary": "The cyber incidents we have seen across Asia Pacific (and any region for that matter) are a reminder that disruption can move quickly and that the work of getting back to business can take much longer. My thoughts are with the organizations, teams, and individuals dealing with the impact. It would b",
+   "first": "2026-12-10T16:34:19.437Z",
+   "score": 0,
+   "reasons": [
+    "-1 source veeam-blog",
+    "+1 plans/price/availability \"region\""
+   ],
+   "status": "below",
+   "hash": "5e91cfab"
+  },
+  "https://dell.com/en-us/blog/moving-forward-with-ai-literacy": {
+   "title": "Moving Forward With AI Literacy",
+   "link": "https://www.dell.com/en-us/blog/moving-forward-with-ai-literacy",
+   "source": "dell-blog",
+   "topic": "laptops-hardware",
+   "category": "launch",
+   "date": "2026-12-10T16:00:00.000Z",
+   "updated": null,
+   "summary": "A district-focused perspective on why AI literacy can’t wait—and how policy, professional learning, and teacher involvement help initiatives stick.",
+   "first": "2026-12-10T16:34:19.437Z",
+   "score": -1,
+   "reasons": [
+    "-1 source dell-blog"
+   ],
+   "status": "below",
+   "hash": "d73679dc"
+  },
+  "https://intel.com/content/www/us/en/newsroom/news/corporate/gordon-moore-hero-award-2026.html": {
+   "title": "2026 Gordon Moore Hero Award Winner",
+   "link": "https://www.intel.com/content/www/us/en/newsroom/news/corporate/gordon-moore-hero-award-2026.html",
+   "source": "intel-newsroom",
+   "topic": "laptops-hardware",
+   "category": "launch",
+   "date": "2026-12-10T12:00:00.000Z",
+   "updated": null,
+   "summary": "Corporate Information",
+   "first": "2026-12-10T16:34:19.437Z",
+   "score": -4,
+   "reasons": [
+    "-1 source intel-newsroom",
+    "-3 corporate/announcement \"Award\""
+   ],
+   "status": "below",
+   "hash": "59d3676d"
+  },
+  "https://machinelearning.apple.com/research/unified-framework-probability-estimation": {
+   "title": "A Unified Framework for Probability Estimation of Data-Dependent Events",
+   "link": "https://machinelearning.apple.com/research/unified-framework-probability-estimation",
+   "source": "apple-ml",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-10T00:00:00.000Z",
+   "updated": null,
+   "summary": "We study the general problem of estimating D(G(S)), the probability that an unknown distribution D assigns to an event determined by a sample S of n i.i.d. draws from D through a known mapping G. The estimation algorithm knows G and S but does not have access to any additional samples from D. This f",
+   "first": "2026-12-10T16:34:19.437Z",
+   "score": -5,
+   "reasons": [
+    "-2 source apple-ml",
+    "-3 corporate/announcement \"Events\""
+   ],
+   "status": "below",
+   "hash": "2eb248a4"
+  },
+  "https://elevenlabs.io/blog/ai-csm": {
+   "title": "How our AI customer success manager improved response time by 96%",
+   "link": "https://elevenlabs.io/blog/ai-csm",
+   "source": "elevenlabs-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-10T12:00:00.000Z",
+   "updated": null,
+   "summary": "We used ElevenAgents to build El, our AI CSM,. El is now a single front door to customer requests, solving 45% on its own.",
+   "first": "2026-12-10T16:34:19.437Z",
+   "score": -2,
+   "reasons": [
+    "-2 source elevenlabs-blog"
+   ],
+   "status": "below",
+   "hash": "21a088aa"
   }
  },
  "devices": {
@@ -13791,28 +13611,27 @@
    "first": "2026-12-09T14:30:00.000Z",
    "decision": "radar duplicate",
    "key": "milestone:google",
-   "title": "Google Cloud rolls out Gemini agent globally to Workspace and launches customizable, avatar-equipped AI coworker agents called minis to handle recurring tasks",
+   "title": "Google launches a 30-day pilot letting AI Ultra subscribers use Gemini 4 models in OpenClaw, OpenCode, and other coding agents, with a separate allowance",
    "titles": [
     "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
     "Google Cloud rolls out Gemini agent globally to Workspace and launches customizable, avatar-equipped AI coworker agents called minis to handle recurring tasks",
-    "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger"
+    "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+    "Google launches a 30-day pilot letting AI Ultra subscribers use Gemini 4 models in OpenClaw, OpenCode, and other coding agents, with a separate allowance"
    ],
    "links": [
     "https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic",
     "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-    "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
+    "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+    "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
    ],
-   "link": "https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic",
-   "outlets": [
-    "Axios",
-    "TechCrunch"
-   ],
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "outlets": [],
    "techmeme": true,
    "category": "launch",
    "topic": "ai-automation",
    "parkOnly": false,
-   "last": "2026-12-09T17:50:19.000Z",
-   "date": "2026-12-09T17:50:19.000Z",
+   "last": "2026-12-10T15:55:00.000Z",
+   "date": "2026-12-10T15:55:00.000Z",
    "score": 11,
    "ref": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-08-managed-agents-dashboard-in-google-ai-studio"
   },
