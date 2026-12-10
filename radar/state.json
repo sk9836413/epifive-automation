@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-10T14:16:38.769Z",
+ "lastScan": "2026-12-10T14:43:59.589Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -3991,23 +3991,6 @@
    "status": "duplicate",
    "hash": "d4090907",
    "post": "meta-muse-personal-ai-agent-uk-us-availability-safe-setup"
-  },
-  "https://docs.cohere.com/changelog/transcribe-2": {
-   "title": "Announcing Cohere Transcribe 2 and Transcribe 2 Nano",
-   "link": "https://docs.cohere.com/changelog/transcribe-2",
-   "source": "cohere-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-07T00:00:00.000Z",
-   "updated": null,
-   "summary": "Announcement for Cohere Transcribe 2 and Transcribe 2 Nano, open-weight speech recognition models with word-level timestamps and automatic language detection.",
-   "first": "2026-12-07T14:43:57.091Z",
-   "score": -1,
-   "reasons": [
-    "-1 source cohere-changelog"
-   ],
-   "status": "below",
-   "hash": "f4ea5f58"
   },
   "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents": {
    "title": "How Anthropic's engineers turn ideas into AI agents",
@@ -13383,6 +13366,122 @@
    ],
    "status": "below",
    "hash": "4d3642c6"
+  },
+  "https://openai.com/index/honoring-human-rights-defenders": {
+   "title": "Honoring human rights defenders",
+   "link": "https://openai.com/index/honoring-human-rights-defenders",
+   "source": "openai-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-10T14:00:00.000Z",
+   "updated": null,
+   "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+   "first": "2026-12-10T14:43:59.589Z",
+   "score": 2,
+   "reasons": [
+    "+2 source openai-news",
+    "+1 niche (openai)",
+    "+2 user steps \"how to\"",
+    "-3 category (Global Affairs)"
+   ],
+   "status": "below",
+   "hash": "8b0c751a"
+  },
+  "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html": {
+   "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
+   "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-10T14:00:57.000Z",
+   "updated": null,
+   "summary": "A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure. The vulnerability, tracked as CVE-2026-142748 (CVSS score: 9.8), was discovered by Searchlight Cyber researcher Adam Kues ",
+   "first": "2026-12-10T14:43:59.589Z",
+   "score": 10,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"Flaw\"",
+    "+2 exploited \"Mass Exploitation\"",
+    "+2 user action \"patched\"",
+    "+2 corroborated by crowdstrike-blog, sentinelone-blog, sophos-advisories (CVE-2026-142748)",
+    "covered by /blog/iis2bleed-cve-2026-145705-http-sys-iis-what-to-do"
+   ],
+   "status": "writing",
+   "hash": "1ec7e7fb",
+   "post": "iis2bleed-cve-2026-145705-http-sys-iis-what-to-do",
+   "kind": "update",
+   "extra": false,
+   "taskAt": "2026-12-10T14:43:59.589Z",
+   "attempts": 1
+  },
+  "https://news.lenovo.com/pressroom/press-releases/tech-world-ces-2027-yann-lecun-lisa-su-lip-bu-tan-david-beckham-sphere": {
+   "title": "Lenovo Tech World @CES 2027 Brings Yann LeCun, Lisa Su, Lip-Bu Tan, Sir David Beckham, and World-Class Entertainers to Sphere",
+   "link": "https://news.lenovo.com/pressroom/press-releases/tech-world-ces-2027-yann-lecun-lisa-su-lip-bu-tan-david-beckham-sphere/",
+   "source": "lenovo-news",
+   "topic": "laptops-hardware",
+   "category": "launch",
+   "date": "2026-12-10T14:22:17.000Z",
+   "updated": null,
+   "summary": "The global tech powerhouse will also bring deadmau5, Lindsey Stirling, and Tiff in Tech to the stage for an unforgettable experience of its vision of Smarter Technology for All.",
+   "first": "2026-12-10T14:43:59.589Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "3c330d61"
+  },
+  "https://news.microsoft.com/source/emea/features/ai-on-pointe-how-dutch-national-opera-ballet-is-aiming-to-help-more-people-experience-the-magic-of-swan-lake": {
+   "title": "AI on pointe: How Dutch National Opera & Ballet is aiming to help more people experience the magic of Swan Lake",
+   "link": "https://news.microsoft.com/source/emea/features/ai-on-pointe-how-dutch-national-opera-ballet-is-aiming-to-help-more-people-experience-the-magic-of-swan-lake/",
+   "source": "ms-source",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-10T14:29:42.000Z",
+   "updated": null,
+   "summary": "The post AI on pointe: How Dutch National Opera & Ballet is aiming to help more people experience the magic of Swan Lake appeared first on Source .",
+   "first": "2026-12-10T14:43:59.589Z",
+   "score": -1,
+   "reasons": [
+    "-1 source ms-source"
+   ],
+   "status": "below",
+   "hash": "aaa0a56"
+  },
+  "https://paloaltonetworks.com/blog/2026/12/when-cyber-shifts-at-ai-speed-why-prisma-browser-is-a-smart-first-step-for-education-and-now-e-rate-eligible": {
+   "title": "When Cyber Shifts at AI Speed: Why Prisma Browser Is a Smart First Step for Education and Now E-Rate Eligible",
+   "link": "https://www.paloaltonetworks.com/blog/2026/12/when-cyber-shifts-at-ai-speed-why-prisma-browser-is-a-smart-first-step-for-education-and-now-e-rate-eligible/",
+   "source": "paloalto-blog",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-09T18:47:16.000Z",
+   "updated": null,
+   "summary": "Every student deserves a safe digital learning environment. Every teacher should be able to embrace new technologies without worrying about cybersecurity. And every school should be able to afford the foundational perimeter … The post When Cyber Shifts at AI Speed: Why Prisma Browser Is a Smart Firs",
+   "first": "2026-12-10T14:43:59.589Z",
+   "score": 0,
+   "reasons": [
+    "-1 source paloalto-blog",
+    "+1 plans/price/availability \"Eligible\""
+   ],
+   "status": "below",
+   "hash": "d5eaf669"
+  },
+  "https://paloaltonetworks.com/blog/2026/12/uk-ncap-a-new-era-of-collective-defence": {
+   "title": "UK NCAP: A New Era of Collective Defence",
+   "link": "https://www.paloaltonetworks.com/blog/2026/12/uk-ncap-a-new-era-of-collective-defence/",
+   "source": "paloalto-blog",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-09T10:19:49.000Z",
+   "updated": null,
+   "summary": "The UK National Cyber Action Plan (NCAP), arrives at a watershed moment for national resilience. Alongside the 10th anniversary of the National Cyber Security Centre in October and the progression of the … The post UK NCAP: A New Era of Collective Defence appeared first on Palo Alto Networks Blog .",
+   "first": "2026-12-10T14:43:59.589Z",
+   "score": 2,
+   "reasons": [
+    "-1 source paloalto-blog",
+    "+2 launch \"arrives\"",
+    "+1 plans/price/availability \"Plan\""
+   ],
+   "status": "below",
+   "hash": "4823fa81"
   }
  },
  "devices": {
@@ -13804,7 +13903,9 @@
     "Anthropic’s growth has not eased valuation conc...",
     "Chinese AI Giant DeepSeek Targets $250B IPO Valuation, Well Below Anthropic $1.5T",
     "VTI’s Anthropic exposure could remain small after IPO",
-    "Anthropic Raises $81.3 Billion in Record IPO at $83 Per Share"
+    "Anthropic Raises $81.3 Billion in Record IPO at $83 Per Share",
+    "Anthropic Rated Outperform On Long-Term Enterprise Software Opportunity. New IPO Rises In Buy Zone.",
+    "Anthropic CEO Dario Amodei named TIME's 2026 Person of the Year after record-breaking AI IPO"
    ],
    "links": [
     "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/",
@@ -13814,7 +13915,9 @@
     "https://news.google.com/rss/articles/CBMigwFBVV95cUxOR0NRZGNxdTFzLXh3R2NILVpxZ1JIN2kzSXVhRzJiRC10UG9zdlBTNkNibkxnNGZhb3R1LWVnWEVtMXo5NmVaR3NqTVl6a3ZXV05KcjZORXI2aGQxTnlhSFhoQmNWWmhZVkEyd294QTRINEU0czh0UTU1WTBkMC11ODJCWQ?oc=5",
     "https://news.google.com/rss/articles/CBMifkFVX3lxTE1SZzlJOFhFMGZnQlpfRTBnd19nSHZwenJyMGZ2V09rZ1RsNzlXeTRkenJMdU1vUWN3dnMwUXBoVTk5UXMtanJPb0xsakpIbHhOMTlHVk8yZlpveE5TWUxmNnV4S0M1TzhYVlJJN1FURnRFR1JNSFdsR2ZXVkJQdw?oc=5",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxQd0s0X3k4elY5VGpoY0EwcGsxLWVqdkFEOHdiUGdIT25VR0NQbmpHeTZ4d3FtODRZZnN5MDRhMTNPWE9Dc3duN1RYYmdYeFB3elQ4ZFFfZnZJMGlpZUtjZWpMeXVndHRqU1BJRG1hLUw2SmRMMGY1Y1FaenFKRUFYNA?oc=5",
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNjNkaGxaMWJydmdKVlNKTEFYcWdmTHZnMzhnamhacENNeEZXSm1lRXpTeXBiSlFkNS0yWUdFOERvSTNTNDhTTkNwM1ZNNkgzaktYOVZ2OWxCQWtQYVV4X002U3lReVZnQm5lcGtfNzh4T2x5bWFERjE3NTNoMEdGMzdGbXlmYl9zNURWNFcxeUtIUHdfaFcwdDdpRQ?oc=5"
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNjNkaGxaMWJydmdKVlNKTEFYcWdmTHZnMzhnamhacENNeEZXSm1lRXpTeXBiSlFkNS0yWUdFOERvSTNTNDhTTkNwM1ZNNkgzaktYOVZ2OWxCQWtQYVV4X002U3lReVZnQm5lcGtfNzh4T2x5bWFERjE3NTNoMEdGMzdGbXlmYl9zNURWNFcxeUtIUHdfaFcwdDdpRQ?oc=5",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMEhKYjR0d01IelladWNLd3JnMkczUlNBVV9GelV0ZWh5VGlrQ2NQdERJYXNOaFMwa3FSUEV5QUpVM3E3R3Z5ZHBKaXFMVnJZM3RkU0F6Y0Rza01tVHo5blI5c1ktY0RoVktaTWFjbjVleEhCRmFpSlhrQjFjeUloNGg1UVdlV3BmalV1aGhn?oc=5",
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9JUkV1d0djZzR0YlNQUzFHLWEwT044dU03dzZOb1JSVEk2T1pkcDVTZ0hiaXMyaThLTXh6UFRiN3o1SDh4ekl1WVBQZGNhNm9GaExF?oc=5"
    ],
    "link": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/",
    "outlets": [],
@@ -13822,8 +13925,8 @@
    "category": "launch",
    "topic": "ai-engineering",
    "parkOnly": false,
-   "last": "2026-12-10T13:27:00.000Z",
-   "date": "2026-12-10T13:27:00.000Z",
+   "last": "2026-12-10T14:35:21.000Z",
+   "date": "2026-12-10T14:35:21.000Z",
    "score": 11,
    "backlog": "anthropic-shake-off-post-ipo-slump-surpass"
   }
