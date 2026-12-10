@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-10T14:43:59.589Z",
+ "lastScan": "2026-12-10T15:34:04.056Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -4030,92 +4030,6 @@
    ],
    "status": "below",
    "hash": "93d0d44e"
-  },
-  "https://veeam.com/blog/we-see-you-it-security-teams.html": {
-   "title": "Here’s to the people who made nothing happen",
-   "link": "https://www.veeam.com/blog/we-see-you-it-security-teams.html",
-   "source": "veeam-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-07T15:15:36.000Z",
-   "updated": null,
-   "summary": "We celebrate those who keep their companies’ data safe and their operations running smoothly. Even when nobody else notices. The post Here’s to the people who made nothing happen appeared first on Veeam Software Official Blog .",
-   "first": "2026-12-07T15:21:17.976Z",
-   "score": -1,
-   "reasons": [
-    "-1 source veeam-blog"
-   ],
-   "status": "below",
-   "hash": "c8c1d6fb"
-  },
-  "https://dell.com/en-us/blog/advancing-safety-security-and-operational-intelligence-with-fogsphere-and-dell": {
-   "title": "Advancing Safety, Security, and Operational Intelligence with Fogsphere and Dell",
-   "link": "https://www.dell.com/en-us/blog/advancing-safety-security-and-operational-intelligence-with-fogsphere-and-dell",
-   "source": "dell-blog",
-   "topic": "laptops-hardware",
-   "category": "launch",
-   "date": "2026-12-07T15:00:00.000Z",
-   "updated": null,
-   "summary": "Learn how Fogsphere on Dell AI Factory with NVIDIA uses edge vision AI and workflows to support safety, security and operational event detection and response.",
-   "first": "2026-12-07T15:21:17.976Z",
-   "score": -1,
-   "reasons": [
-    "-1 source dell-blog"
-   ],
-   "status": "below",
-   "hash": "d9927651"
-  },
-  "https://dell.com/en-us/blog/the-client-device-economics-conversation-federal-agencies-need": {
-   "title": "The Client Device Economics Conversation Federal Agencies Need",
-   "link": "https://www.dell.com/en-us/blog/the-client-device-economics-conversation-federal-agencies-need",
-   "source": "dell-blog",
-   "topic": "laptops-hardware",
-   "category": "launch",
-   "date": "2026-12-07T15:00:00.000Z",
-   "updated": null,
-   "summary": "Learn how federal agencies can evaluate client devices using cost per mission outcome, factoring in deployment, management, security and downtime.",
-   "first": "2026-12-07T15:21:17.976Z",
-   "score": -1,
-   "reasons": [
-    "-1 source dell-blog"
-   ],
-   "status": "below",
-   "hash": "bf9214e9"
-  },
-  "https://mc.merill.net/message/MC1582730": {
-   "title": "MC1582730: Power Platform - Planned maintenance",
-   "link": "https://mc.merill.net/message/MC1582730",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-07T14:51:55.000Z",
-   "updated": null,
-   "summary": "We have scheduled your Power Platform environment for planned service maintenance. This maintenance is intended to provide increased stability, reliability, and performance for your business-critical applications and environments. Maintenance downtime duration: Up to 10 minutes Maintenance window st",
-   "first": "2026-12-07T15:21:17.976Z",
-   "score": -2,
-   "reasons": [
-    "-2 source mc-merill"
-   ],
-   "status": "below",
-   "hash": "a9ac008"
-  },
-  "https://mc.merill.net/message/MC1582700": {
-   "title": "MC1582700: Power Apps - Information regarding the end of availability for Test Studio",
-   "link": "https://mc.merill.net/message/MC1582700",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-07T14:20:11.000Z",
-   "updated": null,
-   "summary": "On April 2, 2027, Test Studio will no longer be available. How does this affect me? Makers and administrators will no longer be able to create, edit, manage, or run tests in Test Studio. We will have a phased deprecation for this feature:February 5, 2027 - Tests cannot be created or edited. Tests ca",
-   "first": "2026-12-07T15:21:17.976Z",
-   "score": -1,
-   "reasons": [
-    "-2 source mc-merill",
-    "+1 retirement/migration"
-   ],
-   "status": "below",
-   "hash": "4152ab1a"
   },
   "https://microsoft.ai/news/mai-transcribe-2-is-the-fastest-most-accurate-and-cheapest-speech-recognition-model-in-the-world": {
    "title": "Mai transcribe 2 is the fastest most accurate and cheapest speech recognition model in the world",
@@ -13406,13 +13320,15 @@
     "+2 corroborated by crowdstrike-blog, sentinelone-blog, sophos-advisories (CVE-2026-142748)",
     "covered by /blog/iis2bleed-cve-2026-145705-http-sys-iis-what-to-do"
    ],
-   "status": "writing",
+   "status": "updated",
    "hash": "1ec7e7fb",
    "post": "iis2bleed-cve-2026-145705-http-sys-iis-what-to-do",
    "kind": "update",
    "extra": false,
    "taskAt": "2026-12-10T14:43:59.589Z",
-   "attempts": 1
+   "attempts": 1,
+   "slug": "iis2bleed-cve-2026-145705-http-sys-iis-what-to-do",
+   "resultAt": "2026-12-10T14:53:37.396Z"
   },
   "https://news.lenovo.com/pressroom/press-releases/tech-world-ces-2027-yann-lecun-lisa-su-lip-bu-tan-david-beckham-sphere": {
    "title": "Lenovo Tech World @CES 2027 Brings Yann LeCun, Lisa Su, Lip-Bu Tan, Sir David Beckham, and World-Class Entertainers to Sphere",
@@ -13482,6 +13398,113 @@
    ],
    "status": "below",
    "hash": "4823fa81"
+  },
+  "https://openai.com/index/investing-in-san-francisco-housing": {
+   "title": "Investing in San Francisco",
+   "link": "https://openai.com/index/investing-in-san-francisco-housing",
+   "source": "openai-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-10T15:00:00.000Z",
+   "updated": null,
+   "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+   "first": "2026-12-10T15:34:04.056Z",
+   "score": 4,
+   "reasons": [
+    "+2 source openai-news",
+    "+1 niche (openai)",
+    "+1 plans/price/availability \"$1\""
+   ],
+   "status": "below",
+   "hash": "17037b01"
+  },
+  "https://newsroom.ibm.com/2026-12-10-ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade": {
+   "title": "IBM Showcases Scale of its Quantum Business; Projects Annual Revenue Potential of $30 Billion Within a Decade",
+   "link": "https://newsroom.ibm.com/2026-12-10-ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade",
+   "source": "ibm-newsroom",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-10T15:30:00.000Z",
+   "updated": null,
+   "summary": "Company advances its comprehensive quantum commercialization strategy, accelerating progress in hardware, software, ecosystem development and manufacturing while delivering on every milestone of its roadmap to fault tolerance.",
+   "first": "2026-12-10T15:34:04.056Z",
+   "score": 0,
+   "reasons": [
+    "-1 source ibm-newsroom",
+    "+1 plans/price/availability \"$3\""
+   ],
+   "status": "below",
+   "hash": "46e5f8ec"
+  },
+  "https://crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations": {
+   "title": "CrowdStrike’s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security",
+   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/",
+   "source": "crowdstrike-blog",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-10T06:00:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-10T15:34:04.056Z",
+   "score": -4,
+   "reasons": [
+    "-1 source crowdstrike-blog",
+    "-3 corporate/announcement \"Research\""
+   ],
+   "status": "below",
+   "hash": "7eccc591"
+  },
+  "https://dell.com/en-us/blog/pqc-without-the-panic-building-trust-for-the-hybrid-intelligence-era": {
+   "title": "PQC Without the Panic: Building Trust for the Hybrid-Intelligence Era",
+   "link": "https://www.dell.com/en-us/blog/pqc-without-the-panic-building-trust-for-the-hybrid-intelligence-era",
+   "source": "dell-blog",
+   "topic": "laptops-hardware",
+   "category": "launch",
+   "date": "2026-12-10T15:00:00.000Z",
+   "updated": null,
+   "summary": "Learn how organizations can prepare for post-quantum cryptography (PQC) by strengthening PC endpoint trust, building a cryptographic inventory and planning for crypto-agility.",
+   "first": "2026-12-10T15:34:04.056Z",
+   "score": -1,
+   "reasons": [
+    "-1 source dell-blog"
+   ],
+   "status": "below",
+   "hash": "9c2875cd"
+  },
+  "https://dell.com/en-us/blog/how-to-choose-the-right-dock-for-your-setup": {
+   "title": "How to Choose the Right Dock for Your Setup",
+   "link": "https://www.dell.com/en-us/blog/how-to-choose-the-right-dock-for-your-setup",
+   "source": "dell-blog",
+   "topic": "laptops-hardware",
+   "category": "launch",
+   "date": "2026-12-10T15:00:00.000Z",
+   "updated": null,
+   "summary": "Compare Dell Pro WD Docks and Dell Pro Smart Docks by display needs, power delivery, Thunderbolt bandwidth and remote management to choose the right dock for your notebooks.",
+   "first": "2026-12-10T15:34:04.056Z",
+   "score": 1,
+   "reasons": [
+    "-1 source dell-blog",
+    "+2 user steps \"How to\""
+   ],
+   "status": "below",
+   "hash": "7c6bdf33"
+  },
+  "https://salesforce.com/blog/trailblazer-community-20-years-grassroots-era-part-1": {
+   "title": "20 Years of the Trailblazer Community: the Grassroots Era (Part 1)",
+   "link": "https://www.salesforce.com/blog/trailblazer-community-20-years-grassroots-era-part-1/",
+   "source": "salesforce-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-09T18:28:48.000Z",
+   "updated": null,
+   "summary": "From regional Dreamin' conferences to local coffee shop meetups, Salesforce practitioners built a global peer-to-peer learning movement between 2011 and 2015.",
+   "first": "2026-12-10T15:34:04.056Z",
+   "score": -1,
+   "reasons": [
+    "-1 source salesforce-blog"
+   ],
+   "status": "below",
+   "hash": "e8230b80"
   }
  },
  "devices": {
@@ -13925,8 +13948,8 @@
    "category": "launch",
    "topic": "ai-engineering",
    "parkOnly": false,
-   "last": "2026-12-10T14:35:21.000Z",
-   "date": "2026-12-10T14:35:21.000Z",
+   "last": "2026-12-10T15:12:22.000Z",
+   "date": "2026-12-10T15:12:22.000Z",
    "score": 11,
    "backlog": "anthropic-shake-off-post-ipo-slump-surpass"
   }
