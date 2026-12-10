@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-10T19:34:48.343Z",
+ "lastScan": "2026-12-10T20:35:05.338Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -4097,234 +4097,6 @@
    "status": "duplicate",
    "hash": "7fdeb0c2",
    "post": "azure-apim-classic-pingidm-kev-what-to-do"
-  },
-  "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027": {
-   "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-   "source": "gemini-blog",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-07T18:00:00.000Z",
-   "updated": null,
-   "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
-   "first": "2026-12-07T19:43:59.657Z",
-   "score": 1,
-   "reasons": [
-    "+1 source gemini-blog",
-    "+2 launch \"launching\"",
-    "+1 also on google-keyword",
-    "-3 corporate/announcement \"Evaluation\"",
-    "re-scored (was -1)"
-   ],
-   "status": "below",
-   "hash": "3ed93f99"
-  },
-  "https://salesforce.com/blog/activate-microsoft-fabric-onelake-data-salesforce-data-360-zero-copy": {
-   "title": "Activate Microsoft Fabric OneLake Data in Salesforce Data 360 with Zero Copy File Federation",
-   "link": "https://www.salesforce.com/blog/activate-microsoft-fabric-onelake-data-salesforce-data-360-zero-copy/",
-   "source": "salesforce-blog",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-07T18:34:40.000Z",
-   "updated": null,
-   "summary": "Overview Enterprises run on data that lives in more than one place. Customer relationships sit in Salesforce, while analytics, telemetry, finance and supply chain data sit in Microsoft Fabric OneLake. Without data fluidity,…",
-   "first": "2026-12-07T19:43:59.657Z",
-   "score": -1,
-   "reasons": [
-    "-1 source salesforce-blog"
-   ],
-   "status": "below",
-   "hash": "3aa54509"
-  },
-  "https://bitwarden.com/blog/delivering-post-quantum-cryptography": {
-   "title": "Delivering post-quantum cryptography",
-   "link": "https://bitwarden.com/blog/delivering-post-quantum-cryptography/",
-   "source": "bitwarden-blog",
-   "topic": "security-identity",
-   "category": "launch",
-   "date": "2026-12-07T00:00:00.000Z",
-   "updated": null,
-   "summary": "",
-   "first": "2026-12-07T19:43:59.657Z",
-   "score": -1,
-   "reasons": [
-    "-1 source bitwarden-blog"
-   ],
-   "status": "below",
-   "hash": "aabaf546"
-  },
-  "https://dell.com/en-us/blog/hybrid-intelligence-takes-center-stage-at-ignite-2026": {
-   "title": "Hybrid Intelligence Takes Center Stage at Ignite 2026",
-   "link": "https://www.dell.com/en-us/blog/hybrid-intelligence-takes-center-stage-at-ignite-2026",
-   "source": "dell-blog",
-   "topic": "laptops-hardware",
-   "category": "launch",
-   "date": "2026-12-07T19:20:02.000Z",
-   "updated": null,
-   "summary": "See what Dell Technologies and Microsoft shared at Ignite 2026, from Dell Private Cloud AI solutions to on-demand sessions on moving AI from pilot to production.",
-   "first": "2026-12-07T19:43:59.657Z",
-   "score": -1,
-   "reasons": [
-    "-1 source dell-blog"
-   ],
-   "status": "below",
-   "hash": "60066b2c"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-new-console-runtime": {
-   "title": "Introducing the new Amazon Bedrock console",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-new-console-runtime/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-07T15:43:00.000Z",
-   "updated": null,
-   "summary": "Today, Amazon Bedrock introduces a new console that helps you build, govern, and scale generative AI applications across your organization. Redesigned for the bedrock-runtime endpoint, the new console brings model discovery, testing, API access, and monitoring into one streamlined workflow, so you c",
-   "first": "2026-12-07T19:43:59.657Z",
-   "score": 4,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+1 niche (openai)",
-    "+2 launch \"Introducing\"",
-    "+2 user steps \"you can\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "8f3e5583"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-web-search-runtime": {
-   "title": "Web Search on Amazon Bedrock now available for OpenAI GPT models on the bedrock-runtime endpoint",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-web-search-runtime/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-07T15:11:00.000Z",
-   "updated": null,
-   "summary": "Today, Web Search on Amazon Bedrock is available on the bedrock-runtime endpoint for all OpenAI GPT frontier models supported on Bedrock. Web Search on Amazon Bedrock already works with the bedrock-mantle endpoint. You can now add web grounding to applications you run on bedrock-runtime, without swi",
-   "first": "2026-12-07T19:43:59.657Z",
-   "score": 5,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+1 niche (openai)",
-    "+2 launch \"now available\"",
-    "+2 user steps \"You can\"",
-    "+1 plans/price/availability \"Region\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "4472f3b2"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-multilingual-analytics": {
-   "title": "Amazon Connect Customer now supports multilingual conversational analytics",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-multilingual-analytics/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-07T08:00:00.000Z",
-   "updated": null,
-   "summary": "Amazon Connect Customer now supports analytics for conversations in up to five different languages. The spoken language is automatically detected for each conversation turn, creating transcripts that follow language switches. Language-specific analytics, such as sentiment analysis and redaction, are",
-   "first": "2026-12-07T19:43:59.657Z",
-   "score": 1,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"now supports\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "2a3b6046"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-real-time-analytics-self-service": {
-   "title": "Amazon Connect Customer provides real-time conversational analytics for end-customer self-service experiences",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-real-time-analytics-self-service/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-07T08:00:00.000Z",
-   "updated": null,
-   "summary": "Amazon Connect Customer now provides real-time conversational analytics for end-customer self-service experiences. Analytics include customer sentiment throughout the call which helps identify opportunities to improve AI-driven experiences based on actual conversations. Additionally, when automated ",
-   "first": "2026-12-07T19:43:59.657Z",
-   "score": 0,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+1 niche (agents)",
-    "+1 plans/price/availability \"Region\""
-   ],
-   "status": "below",
-   "hash": "8c1ac728"
-  },
-  "https://azure.microsoft.com/updates?id=582748": {
-   "title": "[Launched] Generally Available: Post-quantum TLS key exchange for Azure App Service and Azure Functions",
-   "link": "https://azure.microsoft.com/updates?id=582748",
-   "source": "azure-updates",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-07T18:20:41.000Z",
-   "updated": "2026-12-07T18:20:41.000Z",
-   "summary": "Azure App Service and Azure Functions are rolling out post-quantum TLS protection in public Azure. Compatible TLS 1.3 clients automatically negotiate the hybrid X25519MLKEM768 key exchange, combining classical X25519 with post-quantum ML-KEM-768.The rollo",
-   "first": "2026-12-07T19:43:59.657Z",
-   "score": 2,
-   "reasons": [
-    "-2 source azure-updates",
-    "+1 niche (exchange)",
-    "+2 launch \"Launched\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "1352ba58"
-  },
-  "https://blogs.vmware.com/tanzu/12-16-open-source-data-under-pressure-maintainers-security-and-the-ai-effect": {
-   "title": "12/16: Open Source Data Under Pressure – Maintainers, Security, and the AI Effect",
-   "link": "https://blogs.vmware.com/tanzu/12-16-open-source-data-under-pressure-maintainers-security-and-the-ai-effect/",
-   "source": "vmware-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-07T18:34:57.000Z",
-   "updated": null,
-   "summary": "Open Source Data Under Pressure: Maintainers, Security, and the AI EffectDecember 16, 2026 @ 1:00 pm ESTRegister Now Artificial intelligence is changing how vulnerabilities are discovered, reported, and fixed, raising fundamental questions for the people maintaining open source data infrastructure. ",
-   "first": "2026-12-07T20:22:07.211Z",
-   "score": -1,
-   "reasons": [
-    "-1 source vmware-blog"
-   ],
-   "status": "below",
-   "hash": "d88968c2"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-introduces-usage-datasets-organization-wide-observability": {
-   "title": "AWS Quick introduces usage datasets for organization-wide observability",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-introduces-usage-datasets-organization-wide-observability/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-07T19:00:00.000Z",
-   "updated": null,
-   "summary": "AWS Quick now provides usage datasets that help administrators monitor adoption and resource consumption across their organization. With usage datasets, administrators can understand who uses Quick, how usage compares across desktop and web, how agent hours are consumed by service, and how users rat",
-   "first": "2026-12-07T20:22:07.211Z",
-   "score": 4,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+1 niche (agent)",
-    "+2 launch \"introduces\"",
-    "+2 user steps \"setup\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "ec0ac7a8"
-  },
-  "https://iru.com/blog/quarterly-threat-report-december-2026": {
-   "title": "Iru Quarterly Threat Report: ARTEX and AI frameworks",
-   "link": "https://www.iru.com/blog/quarterly-threat-report-december-2026",
-   "source": "iru-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-07T20:16:34.000Z",
-   "updated": null,
-   "summary": "Executive summary 2026 has been the year that redefined the dynamics of cybersecurity. From August through October, defenders have witnessed some of the most powerful AI-driven offensive tools become open source, potentially the largest crypto heist in history to date, and more vulnerabilities discl",
-   "first": "2026-12-07T20:22:07.211Z",
-   "score": -2,
-   "reasons": [
-    "-2 source iru-blog"
-   ],
-   "status": "below",
-   "hash": "848c28c"
   },
   "https://workspaceupdates.googleblog.com/2026/12/sheets-canvas-is-now-available-in-28-additional-languages.html": {
    "title": "Sheets canvas is now available in 28 additional languages",
@@ -8605,8 +8377,12 @@
     "+5 critical flaw in widely used software \"Ivanti\" / \"Critical\"",
     "+2 user action \"Patch\""
    ],
-   "status": "queued",
-   "hash": "b15bdbfb"
+   "status": "writing",
+   "hash": "b15bdbfb",
+   "kind": "new",
+   "extra": true,
+   "taskAt": "2026-12-10T20:35:05.338Z",
+   "attempts": 1
   },
   "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64154": {
    "title": "Report of the Expert Committee on Quantum Secure and Adaptive Financial Ecosystem (Q-SAFE) on Quantum Technology",
@@ -11529,12 +11305,14 @@
     "+1 retirement/migration",
     "+11 M365 retirement due in 52 days"
    ],
-   "status": "writing",
+   "status": "published",
    "hash": "bf32655c",
    "kind": "new",
    "extra": false,
    "taskAt": "2026-12-10T19:34:48.343Z",
-   "attempts": 1
+   "attempts": 1,
+   "slug": "edge-manifest-v2-extensions-retirement-2027-admin-guide",
+   "resultAt": "2026-12-10T19:49:44.931Z"
   },
   "https://mc.merill.net/message/MC1585908": {
    "title": "MC1585908: Microsoft 365 Apps: Rollback of Windows 10 devices to version 2608",
@@ -13889,6 +13667,160 @@
    "hash": "a5a49f8",
    "status": "parked",
    "parkedAt": "2026-12-10T19:34:48.343Z"
+  },
+  "https://bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks": {
+   "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-10T20:18:19.000Z",
+   "updated": null,
+   "summary": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
+   "first": "2026-12-10T20:35:05.338Z",
+   "score": 10,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+3 incident \"zero-day\"",
+    "+2 exploited \"zero-day\"",
+    "+2 user action \"emergency patch\"",
+    "+1 category (Security, Microsoft)",
+    "+1 autocomplete (5)"
+   ],
+   "status": "queued",
+   "hash": "852d62ef"
+  },
+  "https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview": {
+   "title": "Issue statuses and repository boards preview improvements",
+   "link": "https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview/",
+   "source": "github-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-10T19:43:04.000Z",
+   "updated": null,
+   "summary": "Since launching the public preview of issue statuses and repository boards, we've made several improvements based on your feedback. The post Issue statuses and repository boards preview improvements appeared first on The GitHub Blog .",
+   "first": "2026-12-10T20:35:05.338Z",
+   "score": 1,
+   "reasons": [
+    "-1 source github-changelog",
+    "+2 launch \"launching\""
+   ],
+   "status": "below",
+   "hash": "99aff96a"
+  },
+  "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot": {
+   "title": "Programmatic tool calling in GitHub Copilot",
+   "link": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+   "source": "github-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-10T19:34:24.000Z",
+   "updated": null,
+   "summary": "You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, and the Copilot SDK, available in public preview. The post Programmatic tool calling in GitHub Copilot appeared first on The GitHub Blog .",
+   "first": "2026-12-10T20:35:05.338Z",
+   "score": 6,
+   "reasons": [
+    "-1 source github-changelog",
+    "+3 niche (copilot, github copilot)",
+    "+2 launch \"You can now\"",
+    "+2 user steps \"You can\""
+   ],
+   "status": "below",
+   "hash": "428e1dd9"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-marketplace-colombia-tax-collection": {
+   "title": "AWS Marketplace now supports Tax collection and self-service tax management for sellers in Colombia",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-marketplace-colombia-tax-collection/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-10T08:00:00.000Z",
+   "updated": null,
+   "summary": "AWS Marketplace now collects Colombian value added tax (IVA) on professional services purchases between buyers and sellers in Colombia. When buyers and sellers transact through AWS Marketplace, applicable Colombia VAT is calculated at the time of purchase and included on the commercial invoice. To a",
+   "first": "2026-12-10T20:35:05.338Z",
+   "score": 0,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now supports\"",
+    "+1 launch in the headline",
+    "-1 narrow audience \"Marketplace\""
+   ],
+   "status": "below",
+   "hash": "11c146e6"
+  },
+  "https://iru.com/blog/iru-context-graph": {
+   "title": "The Iru Context Graph: Your organization, understood",
+   "link": "https://www.iru.com/blog/iru-context-graph",
+   "source": "iru-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-10T19:46:31.000Z",
+   "updated": null,
+   "summary": "The Iru Context Graph is the layer that understands your people, devices, apps, AI agents and controls as one connected system, and today it has a new name and a new set of features. With AI that already knows how your organization works, you get more-accurate answers you can act on, not generic adv",
+   "first": "2026-12-10T20:35:05.338Z",
+   "score": 1,
+   "reasons": [
+    "-2 source iru-blog",
+    "+1 niche (agents)",
+    "+2 user steps \"you can\""
+   ],
+   "status": "below",
+   "hash": "7b33bbbf"
+  },
+  "https://machinelearning.apple.com/research/knack-sample-efficient-learning": {
+   "title": "Knack: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks",
+   "link": "https://machinelearning.apple.com/research/knack-sample-efficient-learning",
+   "source": "apple-ml",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-10T00:00:00.000Z",
+   "updated": null,
+   "summary": "Small language models rarely run production decisions because they trail large models without fine-tuning. Yet parameter count mainly limits knowledge and single-pass depth limits multi-step reasoning. For classification, tagging and reranking, a 0.8B model’s pretrained features already suffice and ",
+   "first": "2026-12-10T20:35:05.338Z",
+   "score": -2,
+   "reasons": [
+    "-2 source apple-ml"
+   ],
+   "status": "below",
+   "hash": "302bf6bc"
+  },
+  "https://machinelearning.apple.com/research/astra-bench": {
+   "title": "ASTRA-bench: Evaluating Tool-Use Agent Reasoning and Action Planning with Personal User Context",
+   "link": "https://machinelearning.apple.com/research/astra-bench",
+   "source": "apple-ml",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-10T00:00:00.000Z",
+   "updated": null,
+   "summary": "Next-generation AI must manage vast personal data, diverse tools, and multi-step reasoning, yet most benchmarks remain context-free and single-turn. We present ASTRA-bench (Assistant Skills in Tool-use, Reasoning & Action-planning), a benchmark that uniquely unifies time-evolving personal context wi",
+   "first": "2026-12-10T20:35:05.338Z",
+   "score": -3,
+   "reasons": [
+    "-2 source apple-ml",
+    "+1 niche (agent)",
+    "+1 plans/price/availability \"free\"",
+    "-3 corporate/announcement \"Evaluating\""
+   ],
+   "status": "below",
+   "hash": "5ee77f1d"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory": {
+   "title": "How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory",
+   "link": "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/",
+   "source": "aws-ml-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-10T20:12:17.000Z",
+   "updated": null,
+   "summary": "Databox gave Genie, its AI analyst, long-term memory with Amazon Bedrock AgentCore Memory, so it carries each user's context from one conversation to the next. See why a small team chose a managed memory service, how Genie loads memory before each turn, and the results after launching to every user.",
+   "first": "2026-12-10T20:35:05.338Z",
+   "score": -1,
+   "reasons": [
+    "-3 source aws-ml-blog",
+    "+2 launch \"launching\""
+   ],
+   "status": "below",
+   "hash": "9e12b586"
   }
  },
  "devices": {
