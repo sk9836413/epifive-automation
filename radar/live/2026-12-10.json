@@ -2,7 +2,7 @@
  "date": "2026-12-10",
  "title": "Tech news today, 10 December 2026",
  "published": "2026-12-09T18:30:38.754Z",
- "updated": "2026-12-10T08:33:04.690Z",
+ "updated": "2026-12-10T12:33:35.895Z",
  "items": [
   {
    "id": "62962abf",
@@ -487,7 +487,9 @@
    "sourceId": "salesforce-blog",
    "sourceMax": 3,
    "reported": false,
-   "also": [],
+   "also": [
+    "Sophos Security Advisories"
+   ],
    "post": null,
    "device": null,
    "ai": null,
@@ -985,7 +987,35 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "44ed6ed7",
+   "key": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
+   "time": "2026-12-10T10:45:54.000Z",
+   "seen": "2026-12-10T12:33:35.895Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+   "summary": "Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent. \"The campaign uses a fake CAPTCHA to instruct targets to paste a PowerShell command into the Windows Run dialog box,\" the tech giant said. \"The command downloads an installer that adds a malicious PDF",
+   "lines": [
+    "Reported by The Hacker News: Microsoft disclosed details of a ClickFix campaign that targets cryptocurrency users, using a fake CAPTCHA to install a malicious browser extension and abuse the OpenCode AI coding agent.",
+    "The campaign tells targets to paste a PowerShell command into the Windows Run dialog, which downloads an installer.",
+    "IT teams may want to warn users not to paste commands from unexpected CAPTCHA prompts, since this lure depends on user action."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "34 technology updates from official sources, updated hourly: Some users may be unable to send email messages to intended recipients through Outlook.com; Anthropic launches Explore, a Claude page for finding and adapting shared artifacts, with a public page for all users and company pages for Team an"
+ "description": "35 technology updates from official sources, updated hourly: Some users may be unable to send email messages to intended recipients through Outlook.com; Anthropic launches Explore, a Claude page for finding and adapting shared artifacts, with a public page for all users and company pages for Team an"
 }
