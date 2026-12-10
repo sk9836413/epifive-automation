@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-10T01:31:57.638Z",
+ "lastScan": "2026-12-10T02:32:09.922Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -3807,25 +3807,6 @@
    ],
    "status": "below",
    "hash": "5004d57b"
-  },
-  "https://elevenlabs.io/blog/introducing-audio-effects": {
-   "title": "Introducing Audio Effects in ElevenCreative",
-   "link": "https://elevenlabs.io/blog/introducing-audio-effects",
-   "source": "elevenlabs-blog",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-07T12:00:00.000Z",
-   "updated": null,
-   "summary": "Choose where the voice is, what it's coming through and what's happening around it, then generate.",
-   "first": "2026-12-07T02:19:00.261Z",
-   "score": 1,
-   "reasons": [
-    "-2 source elevenlabs-blog",
-    "+2 launch \"Introducing\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "a72a3ad1"
   },
   "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0zYnJoX1I4ZEl4eUhhVWZVSGRqanVjWGMyWUdXT1Ytd01vbTl4LXRKMlplSjAxUWpfZE40dVR0NW5EUWNWTV9abXlTSy1yc2RVT09V?oc=5": {
    "title": "Can Delayed Tesla FSD Disrupt China's Auto Market? Key Impacts & Market Outlook",
@@ -12714,6 +12695,44 @@
    ],
    "status": "below",
    "hash": "5712e454"
+  },
+  "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026": {
+   "title": "GitHub availability report: November 2026",
+   "link": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+   "source": "github-security-blog",
+   "topic": "ai-engineering",
+   "category": "outage",
+   "date": "2026-12-10T01:36:41.000Z",
+   "updated": null,
+   "summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog .",
+   "first": "2026-12-10T02:32:09.922Z",
+   "score": 7,
+   "reasons": [
+    "+1 source github-security-blog",
+    "+2 outage \"degraded\" (summary only)",
+    "+3 major platform (github)",
+    "+1 also on github-startups"
+   ],
+   "status": "below",
+   "hash": "38158255",
+   "families": [
+    "github"
+   ]
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026": {
+   "title": "These organizations are applying AI to climate and nature solutions",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/",
+   "source": "google-keyword",
+   "topic": "how-to-tips",
+   "category": "launch",
+   "date": "2026-12-10T02:00:00.000Z",
+   "updated": null,
+   "summary": "From cutting fertilizer use to tracking mangroves, 16 Asia-Pacific teams share climate and nature tools at Google DeepMind Demo Day.",
+   "first": "2026-12-10T02:32:09.922Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "177ceaa"
   }
  },
  "devices": {
@@ -12846,7 +12865,6 @@
    ],
    "link": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
    "outlets": [
-    "Reuters",
     "BBC",
     "BleepingComputer",
     "The Hacker News",
@@ -12858,7 +12876,7 @@
    "parkOnly": false,
    "last": "2026-12-09T16:59:34.000Z",
    "date": "2026-12-09T16:59:34.000Z",
-   "score": 13,
+   "score": 12,
    "post": "exchange-server-cve-2026-145693-owa-xss-mitigation"
   },
   "security:exchange server|88b499c": {
