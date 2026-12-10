@@ -2,7 +2,7 @@
  "date": "2026-12-11",
  "title": "Tech news today, 11 December 2026",
  "published": "2026-12-10T18:34:41.740Z",
- "updated": "2026-12-10T18:34:41.740Z",
+ "updated": "2026-12-10T19:34:48.343Z",
  "items": [
   {
    "id": "4b0a8343",
@@ -261,7 +261,206 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "3255082d",
+   "key": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga",
+   "time": "2026-12-10T18:37:50.000Z",
+   "seen": "2026-12-10T19:34:48.343Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Issue artifacts are now generally available",
+   "summary": "Issue artifacts are now generally available, giving you a place to attach agent-generated outputs and other important context directly to an issue. By keeping plans, research, links, and visualizatio… The post Issue artifacts are now generally available appeared first on The GitHub Blog .",
+   "lines": [
+    "GitHub has made issue artifacts generally available.",
+    "Issue artifacts let users attach agent-generated outputs and other context, such as plans, research, and links, directly to an issue.",
+    "Teams can keep related context in the same place as the issue it concerns."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "GitHub Changelog",
+    "url": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/"
+   },
+   "sourceId": "github-changelog",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "9cd03985",
+   "key": "https://salesforce.com/blog/darl",
+   "time": "2026-12-10T19:13:30.000Z",
+   "seen": "2026-12-10T19:34:48.343Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "DARL: Training Forecasting Models to Cut Operational Costs, Not Just Error",
+   "summary": "Every enterprise relies on forecasts to make costly operational commitments before demand arrives. Contact centers schedule support agents ahead of incoming call volume. Cloud teams reserve computing capacity before traffic spikes. Energy operators…",
+   "lines": [
+    "A Salesforce Blog post covers DARL, which focuses on training forecasting models to cut operational costs, not just error.",
+    "The post notes that enterprises make costly commitments before demand arrives, such as scheduling contact center agents or reserving cloud computing capacity.",
+    "Business and IT teams that plan capacity ahead of demand may find the focus on operational cost relevant to forecasting decisions."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Salesforce Blog",
+    "url": "https://www.salesforce.com/blog/darl/"
+   },
+   "sourceId": "salesforce-blog",
+   "sourceMax": 3,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "5fbd291c",
+   "key": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
+   "time": "2026-12-10T17:43:18.000Z",
+   "seen": "2026-12-10T19:34:48.343Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
+   "summary": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. The attacks work when an application serializes or parses data that an attacker can influence, and both teams demonstrated them in testing. No fixed orjson release exists, and the",
+   "lines": [
+    "Reported by The Hacker News: Trail of Bits and OpenAI said unpatched flaws in orjson, a widely used Python JSON library, can let attackers run their own code and change what applications read from parsed JSON.",
+    "The attacks work when an application serializes or parses data that an attacker can influence, and both teams demonstrated them in testing.",
+    "No fixed orjson release exists, according to the report.",
+    "IT teams running Python applications that use orjson should check whether those applications serialize or parse data an attacker can influence."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 10,
+   "story": null
+  },
+  {
+   "id": "ee11df14",
+   "key": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages",
+   "time": "2026-12-10T19:18:10.000Z",
+   "seen": "2026-12-10T19:34:48.343Z",
+   "kind": "outage",
+   "tier": 2,
+   "headline": "Allstate’s website is down again, while agents complain of continued outages",
+   "summary": "Allstate's tech outage continues, as its website goes down again. Agents said their internal software is still impacted.",
+   "lines": [
+    "Reported by TechCrunch: Allstate's website is down again, and agents say their internal software is still affected by the ongoing outage.",
+    "Business users who depend on Allstate's systems, including its agents, are affected while the outage continues."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/"
+   },
+   "sourceId": "techcrunch",
+   "sourceMax": 3,
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "families": [],
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "2b13117e",
+   "key": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+   "time": "2026-12-10T18:44:25.000Z",
+   "seen": "2026-12-10T19:34:48.343Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+   "summary": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface. \"An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated",
+   "lines": [
+    "Reported by The Hacker News: Fortinet disclosed that a critical vulnerability in FortiManager and FortiAnalyzer is under active exploitation in the wild.",
+    "Tracked as CVE-2026-147577 (CVSS 9.6), the flaw is an authentication bypass in the administrative interface that can allow unauthenticated code execution.",
+    "IT security teams running these products should treat the flaw as a priority for review."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "83e45c4e",
+   "key": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+   "time": "2026-12-10T18:18:28.000Z",
+   "seen": "2026-12-10T19:34:48.343Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+   "summary": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature validation flaw. \"An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS software allows an",
+   "lines": [
+    "Reported by The Hacker News: Palo Alto Networks disclosed a critical PAN-OS flaw that is under active exploitation in the wild.",
+    "Tracked as CVE-2026-0342 (CVSS 8.3), the flaw is an improper signature validation issue in the SAML authentication feature.",
+    "Firewall administrators running PAN-OS with SAML authentication should review their exposure, since the flaw can disrupt firewalls."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": "fortigate-vs-palo-alto-firewall-comparison",
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "895f4ed7",
+   "key": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
+   "time": "2026-12-10T18:07:02.000Z",
+   "seen": "2026-12-10T19:34:48.343Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
+   "summary": "How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up helping the wrong people. There’s also a strange gap between what attackers are already doing with AI and what researchers are still trying to understand about it. Meanwhile, some",
+   "lines": [
+    "Reported by The Hacker News: this weekly ThreatsDay roundup covers an NVIDIA zero-click RCE, a returning Linux backdoor, and an antivirus-killing driver, plus 18 more stories.",
+    "Security teams may use the roundup to scan for recent threats that could affect their environments."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "9 technology updates from official sources, updated hourly: Get more done in Chrome with 3 updates to skills; Shared drives in Google Drive now support up to 1 million items; Preview HTML files natively in Google Drive."
+ "description": "16 technology updates from official sources, updated hourly: Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws; Get more done in Chrome with 3 updates to skills; Shared drives in Google Drive now support up to 1 million items."
 }

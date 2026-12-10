@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-10T18:34:41.740Z",
+ "lastScan": "2026-12-10T19:34:48.343Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -11200,12 +11200,14 @@
     "+2 user action \"security updates\"",
     "+2 corroborated by cisco-psirt (cisco)"
    ],
-   "status": "writing",
+   "status": "published",
    "hash": "55498fec",
    "kind": "new",
    "extra": false,
    "taskAt": "2026-12-10T18:34:41.740Z",
-   "attempts": 1
+   "attempts": 1,
+   "slug": "cisco-secure-email-gateway-cve-2026-131530-patch",
+   "resultAt": "2026-12-10T18:46:32.850Z"
   },
   "https://zoho.com/blog/marketplace/why-subscriber-data-matters-for-effective-email-marketing-workflows.html": {
    "title": "Why subscriber data matters for effective email marketing workflows",
@@ -11527,8 +11529,12 @@
     "+1 retirement/migration",
     "+11 M365 retirement due in 52 days"
    ],
-   "status": "queued",
-   "hash": "bf32655c"
+   "status": "writing",
+   "hash": "bf32655c",
+   "kind": "new",
+   "extra": false,
+   "taskAt": "2026-12-10T19:34:48.343Z",
+   "attempts": 1
   },
   "https://mc.merill.net/message/MC1585908": {
    "title": "MC1585908: Microsoft 365 Apps: Rollback of Windows 10 devices to version 2608",
@@ -13637,7 +13643,252 @@
    },
    "trendDay": "2026-12-11",
    "hash": "53f486af",
-   "status": "queued"
+   "status": "parked",
+   "parkedAt": "2026-12-10T19:34:48.343Z"
+  },
+  "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html": {
+   "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
+   "link": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-10T17:43:18.000Z",
+   "updated": null,
+   "summary": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. The attacks work when an application serializes or parses data that an attacker ca",
+   "first": "2026-12-10T19:34:48.343Z",
+   "score": 10,
+   "reasons": [
+    "+1 source thn",
+    "+2 vulnerability \"Flaws\"",
+    "+3 major platform (openai)",
+    "+2 large scale \"238 Million\"",
+    "+2 user action \"fixed\""
+   ],
+   "status": "queued",
+   "hash": "129fc96c"
+  },
+  "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/cisco-is-a-2026-inc-best-in-business.html": {
+   "title": "Cisco is a 2026 Inc. Best in Business",
+   "link": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/cisco-is-a-2026-inc-best-in-business.html?source=rss",
+   "source": "cisco-newsroom",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-09T13:00:00.000Z",
+   "updated": null,
+   "summary": "Cisco is a 2026 Inc. Best in Business More RSS Feeds: https://newsroom.cisco.com/c/r/newsroom/en/us/rss-feeds.html",
+   "first": "2026-12-10T19:34:48.343Z",
+   "score": -1,
+   "reasons": [
+    "-1 source cisco-newsroom",
+    "covered by /blog/best-endpoint-protection-small-business-2026"
+   ],
+   "status": "duplicate",
+   "hash": "e0f1aaf5",
+   "post": "best-endpoint-protection-small-business-2026"
+  },
+  "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/liz-named-an-inc-business-leader.html": {
+   "title": "Liz named an Inc. Business Leader",
+   "link": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/liz-named-an-inc-business-leader.html?source=rss",
+   "source": "cisco-newsroom",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-09T13:00:00.000Z",
+   "updated": null,
+   "summary": "Liz named an Inc. Business Leader More RSS Feeds: https://newsroom.cisco.com/c/r/newsroom/en/us/rss-feeds.html",
+   "first": "2026-12-10T19:34:48.343Z",
+   "score": -1,
+   "reasons": [
+    "-1 source cisco-newsroom"
+   ],
+   "status": "below",
+   "hash": "59aa3471"
+  },
+  "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework": {
+   "title": "From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework",
+   "link": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/",
+   "source": "gcloud-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-10T23:00:00.000Z",
+   "updated": null,
+   "summary": "Written by: Chris Eastwood, Jayson Frost, John Palmisano, Mike Hunhoff, Mike Stokkel, Nicole JeNaye, Paul Tarter, Tufail Ahmed Introduction Between July 2025 and July 2026, Google Threat Intelligence Group (GTIG) and Mandiant Consulting investigated multiple months-long intrusions conducted by a sus",
+   "first": "2026-12-10T19:34:48.343Z",
+   "score": 0,
+   "reasons": [
+    "-1 source gcloud-blog",
+    "+1 niche (windows)"
+   ],
+   "status": "below",
+   "hash": "f55d8a66"
+  },
+  "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-notice-j8koP0jH?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Advance%20Notification%20for%20Publication%20of%20December%2016,%202026,%20Security%20Advisories%26vs_k=1": {
+   "title": "Cisco Advance Notification for Publication of December 16, 2026, Security Advisories",
+   "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-notice-j8koP0jH?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Advance%20Notification%20for%20Publication%20of%20December%2016,%202026,%20Security%20Advisories%26vs_k=1",
+   "source": "cisco-psirt",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-10T19:15:00.000Z",
+   "updated": null,
+   "summary": "On December 16, 2026, the Cisco Product Security Incident Response Team (PSIRT) will publish advisories to disclose security vulnerability information along with fixed software releases for the following Cisco products: Secure Firewall Adaptive Security Appliance (ASA) Software Secure Firewall Threa",
+   "first": "2026-12-10T19:34:48.343Z",
+   "score": 5,
+   "reasons": [
+    "-1 source cisco-psirt",
+    "+2 vulnerability \"vulnerability\"",
+    "+2 user action \"fixed\"",
+    "+2 corroborated by bleepingcomputer, thn (cisco)"
+   ],
+   "status": "below",
+   "hash": "a40e0c2"
+  },
+  "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga": {
+   "title": "Issue artifacts are now generally available",
+   "link": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/",
+   "source": "github-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-10T18:37:50.000Z",
+   "updated": null,
+   "summary": "Issue artifacts are now generally available, giving you a place to attach agent-generated outputs and other important context directly to an issue. By keeping plans, research, links, and visualizatio… The post Issue artifacts are now generally available appeared first on The GitHub Blog .",
+   "first": "2026-12-10T19:34:48.343Z",
+   "score": 4,
+   "reasons": [
+    "-1 source github-changelog",
+    "+1 niche (agent)",
+    "+2 launch \"generally available\"",
+    "+1 plans/price/availability \"plans\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "8b42c981"
+  },
+  "https://salesforce.com/blog/darl": {
+   "title": "DARL: Training Forecasting Models to Cut Operational Costs, Not Just Error",
+   "link": "https://www.salesforce.com/blog/darl/",
+   "source": "salesforce-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-10T19:13:30.000Z",
+   "updated": null,
+   "summary": "Every enterprise relies on forecasts to make costly operational commitments before demand arrives. Contact centers schedule support agents ahead of incoming call volume. Cloud teams reserve computing capacity before traffic spikes. Energy operators…",
+   "first": "2026-12-10T19:34:48.343Z",
+   "score": 2,
+   "reasons": [
+    "-1 source salesforce-blog",
+    "+1 niche (agents)",
+    "+2 launch \"arrives\""
+   ],
+   "status": "below",
+   "hash": "e57e2fca"
+  },
+  "https://salesforce.com/blog/introducing-the-revenue-cloud-skills-library": {
+   "title": "Introducing the Revenue Cloud Skills Library: Let Your AI Agent Do the Setup",
+   "link": "https://www.salesforce.com/blog/introducing-the-revenue-cloud-skills-library/",
+   "source": "salesforce-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-10T18:53:05.000Z",
+   "updated": null,
+   "summary": "A library of ready-to-use skills that helps AI coding agents navigate complex Revenue Cloud setup, configuration, and testing.",
+   "first": "2026-12-10T19:34:48.343Z",
+   "score": 5,
+   "reasons": [
+    "-1 source salesforce-blog",
+    "+1 niche (agent)",
+    "+2 launch \"Introducing\"",
+    "+2 user steps \"Setup\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "7b350f3b"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/route-53-resolver-outpost-gen-2": {
+   "title": "Route 53 Resolver endpoints is now available on Second Generation Outpost",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/route-53-resolver-outpost-gen-2/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-10T08:00:00.000Z",
+   "updated": null,
+   "summary": "Amazon Route 53 Resolver endpoints are now available on multi-rack second-generation AWS Outposts racks. Enabling managed DNS resolution between your Outpost and your on-premises network, and it runs locally on the Outpost. You can create inbound and outbound IPv4 Resolver endpoints on multi-rack se",
+   "first": "2026-12-10T19:34:48.343Z",
+   "score": 4,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now available\"",
+    "+2 user steps \"You can\"",
+    "+1 plans/price/availability \"Region\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "c00c4ddc"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore": {
+   "title": "Track agent failures with continuous insights in Amazon Bedrock AgentCore",
+   "link": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/",
+   "source": "aws-ml-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-10T19:11:01.000Z",
+   "updated": null,
+   "summary": "Continuous insights is a new capability in Amazon Bedrock AgentCore that tracks recurring agent failures over time. Starting from your first evaluated sessions, it groups failures into named insights with stable IDs, so you can see which problems recur and whether a prompt, tool, or model change fix",
+   "first": "2026-12-10T19:34:48.343Z",
+   "score": 0,
+   "reasons": [
+    "-3 source aws-ml-blog",
+    "+1 niche (agent)",
+    "+2 user steps \"you can\""
+   ],
+   "status": "below",
+   "hash": "3d8acbb"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context": {
+   "title": "Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context",
+   "link": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/",
+   "source": "aws-ml-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-10T18:52:09.000Z",
+   "updated": null,
+   "summary": "Amazon SageMaker AI now integrates with AWS Glue Data Catalog and AWS Context. Teams can discover, govern, and reuse models, feature groups, evaluators, and datasets alongside their data assets, using the same catalog, permissions, and lineage they already use for analytics.",
+   "first": "2026-12-10T19:34:48.343Z",
+   "score": -3,
+   "reasons": [
+    "-3 source aws-ml-blog"
+   ],
+   "status": "below",
+   "hash": "7c3d53b1"
+  },
+  "https://bloomberg.com/news/articles/2026-12-10/youtube-enters-audiobook-market-to-take-on-spotify-amazon": {
+   "title": "YouTube debuts a books landing page with free audiobooks, \"BookTube\" content, and direct sales via YouTube Shopping, competing with Spotify and Amazon's Audible",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-10/youtube-enters-audiobook-market-to-take-on-spotify-amazon",
+   "source": "techmeme",
+   "topic": "how-to-tips",
+   "category": "launch",
+   "date": "2026-12-10T16:45:58.000Z",
+   "summary": "YouTube viewers can begin streaming audiobooks for free Biggest audiobook publishers have yet to opt into the offering",
+   "first": "2026-12-10T19:34:48.343Z",
+   "score": 11,
+   "reasons": [
+    "+1 trending: Techmeme top headline, Bloomberg"
+   ],
+   "trending": {
+    "key": "milestone:amazon",
+    "titles": [
+     "YouTube debuts a books landing page with free audiobooks, \"BookTube\" content, and direct sales via YouTube Shopping, competing with Spotify and Amazon's Audible"
+    ],
+    "links": [
+     "https://www.bloomberg.com/news/articles/2026-12-10/youtube-enters-audiobook-market-to-take-on-spotify-amazon"
+    ],
+    "outlets": [
+     "Bloomberg"
+    ],
+    "techmeme": true
+   },
+   "trendDay": "2026-12-11",
+   "hash": "a5a49f8",
+   "status": "parked",
+   "parkedAt": "2026-12-10T19:34:48.343Z"
   }
  },
  "devices": {
@@ -13683,7 +13934,8 @@
    "Cloudflare CEO Matthew Prince sparks crypto industry backlash over his \"vaguepos"
   ],
   "2026-12-11": [
-   "Apple rolls out iPhone purchases with Managed Financing, starting with South Afr"
+   "Apple rolls out iPhone purchases with Managed Financing, starting with South Afr",
+   "YouTube debuts a books landing page with free audiobooks, \"BookTube\" content, an"
   ]
  },
  "trends": {
@@ -13717,30 +13969,6 @@
    "date": "2026-12-08T22:45:01.000Z",
    "score": 11,
    "ref": "https://bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes"
-  },
-  "milestone:anthropic|12d38e44": {
-   "first": "2026-12-06T18:35:22.000Z",
-   "decision": "queued",
-   "key": "milestone:anthropic",
-   "title": "Sources: Anthropic, OpenAI, and Google told the NSA they could plausibly crack current encryption with enough compute; the NSA at times slows new model releases",
-   "titles": [
-    "Sources: Anthropic, OpenAI, and Google told the NSA they could plausibly crack current encryption with enough compute; the NSA at times slows new model releases"
-   ],
-   "links": [
-    "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models"
-   ],
-   "link": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models",
-   "outlets": [
-    "Axios"
-   ],
-   "techmeme": true,
-   "category": "launch",
-   "topic": "ai-automation",
-   "parkOnly": false,
-   "last": "2026-12-06T18:35:22.000Z",
-   "date": "2026-12-06T18:35:22.000Z",
-   "score": 11,
-   "ref": "https://axios.com/2026/12/06/ai-encryption-nsa-slow-down-models"
   },
   "security:microsoft|60990237": {
    "first": "2026-12-07T06:16:00.000Z",
@@ -13979,23 +14207,23 @@
    "first": "2026-12-10T03:15:01.000Z",
    "decision": "parked",
    "key": "milestone:anthropic",
-   "title": "Anthropic launches Explore, a Claude page for finding and adapting shared artifacts, with a public page for all users and company pages for Team and Enterprise",
+   "title": "Anthropic's Claude Duet agent exits research preview and is now available with no waitlist in over 150 countries for Pro, Max, Ultra, and Team subscribers",
    "titles": [
-    "Anthropic launches Explore, a Claude page for finding and adapting shared artifacts, with a public page for all users and company pages for Team and Enterprise"
+    "Anthropic launches Explore, a Claude page for finding and adapting shared artifacts, with a public page for all users and company pages for Team and Enterprise",
+    "Anthropic's Claude Duet agent exits research preview and is now available with no waitlist in over 150 countries for Pro, Max, Ultra, and Team subscribers"
    ],
    "links": [
-    "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/"
+    "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+    "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
    ],
-   "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-   "outlets": [
-    "TechCrunch"
-   ],
+   "link": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+   "outlets": [],
    "techmeme": true,
    "category": "launch",
    "topic": "ai-automation",
    "parkOnly": false,
-   "last": "2026-12-10T03:15:01.000Z",
-   "date": "2026-12-10T03:15:01.000Z",
+   "last": "2026-12-10T19:20:01.000Z",
+   "date": "2026-12-10T19:20:01.000Z",
    "score": 11,
    "ref": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues"
   },
@@ -14087,7 +14315,7 @@
   },
   "milestone:apple|53f486af": {
    "first": "2026-12-10T17:20:03.000Z",
-   "decision": "queued",
+   "decision": "parked",
    "key": "milestone:apple",
    "title": "Apple rolls out iPhone purchases with Managed Financing, starting with South Africa, including a Restricted Mode that blocks most apps if users miss a payment",
    "titles": [
@@ -14128,6 +14356,30 @@
    "date": "2026-12-10T18:25:01.000Z",
    "score": 11,
    "ref": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-10-gemini-transcribe-1-gemini-transcribe-1"
+  },
+  "milestone:amazon|a5a49f8": {
+   "first": "2026-12-10T16:45:58.000Z",
+   "decision": "parked",
+   "key": "milestone:amazon",
+   "title": "YouTube debuts a books landing page with free audiobooks, \"BookTube\" content, and direct sales via YouTube Shopping, competing with Spotify and Amazon's Audible",
+   "titles": [
+    "YouTube debuts a books landing page with free audiobooks, \"BookTube\" content, and direct sales via YouTube Shopping, competing with Spotify and Amazon's Audible"
+   ],
+   "links": [
+    "https://www.bloomberg.com/news/articles/2026-12-10/youtube-enters-audiobook-market-to-take-on-spotify-amazon"
+   ],
+   "link": "https://www.bloomberg.com/news/articles/2026-12-10/youtube-enters-audiobook-market-to-take-on-spotify-amazon",
+   "outlets": [
+    "Bloomberg"
+   ],
+   "techmeme": true,
+   "category": "launch",
+   "topic": "how-to-tips",
+   "parkOnly": false,
+   "last": "2026-12-10T16:45:58.000Z",
+   "date": "2026-12-10T16:45:58.000Z",
+   "score": 11,
+   "ref": "https://bloomberg.com/news/articles/2026-12-10/youtube-enters-audiobook-market-to-take-on-spotify-amazon"
   }
  },
  "missedCheck": {
