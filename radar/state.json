@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-10T20:35:05.338Z",
+ "lastScan": "2026-12-10T21:35:16.651Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -4119,124 +4119,6 @@
    "status": "parked",
    "hash": "eaebfa32",
    "parkedAt": "2026-12-08T13:17:08.282Z"
-  },
-  "https://microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/07/service-agent-microsoft-365": {
-   "title": "Service Agent in Microsoft 365: Scale customer service across your organization",
-   "link": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/07/service-agent-microsoft-365/",
-   "source": "dynamics-365-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-07T16:00:00.000Z",
-   "updated": null,
-   "summary": "Service Agent in Microsoft 365 brings autonomous service capabilities into the flow of work, helping employees resolve issues, coordinate follow-up, and deliver consistent customer experiences across the enterprise. The post Service Agent in Microsoft 365: Scale customer service across your organiza",
-   "first": "2026-12-07T21:22:14.453Z",
-   "score": 2,
-   "reasons": [
-    "-1 source dynamics-365-blog",
-    "+3 niche (microsoft 365, agent)"
-   ],
-   "status": "below",
-   "hash": "1d23528"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-edged-columbus": {
-   "title": "AWS Direct Connect announces new location near Columbus, Ohio",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-edged-columbus/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-07T20:00:00.000Z",
-   "updated": null,
-   "summary": "Today, AWS announced a new AWS Direct Connect location at the Edged data center near Columbus, Ohio. This is the second Direct Connect location in Ohio. From this location, you can establish private, direct network access to all public AWS Regions (except those in China), AWS GovCloud (US) Regions, ",
-   "first": "2026-12-07T21:22:14.453Z",
-   "score": 1,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 user steps \"you can\"",
-    "+1 plans/price/availability \"Regions\""
-   ],
-   "status": "below",
-   "hash": "3c15af9e"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-run-parameters-by-reference": {
-   "title": "AWS HealthOmics now supports up to 60K run parameters",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-run-parameters-by-reference/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-07T17:34:00.000Z",
-   "updated": null,
-   "summary": "AWS HealthOmics now supports specifying run parameters by reference using a JSON file stored in Amazon S3, enabling you to start runs with up to 60,000 Amazon S3 URIs and 100 MiB in total. This lets you process large cohorts and population-scale studies in a single run, without splitting inputs acro",
-   "first": "2026-12-07T21:22:14.453Z",
-   "score": 4,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"now supports\"",
-    "+2 user steps \"you can\"",
-    "+1 plans/price/availability \"eligible\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "f2b044e6"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-runtime-nextflow-configuration": {
-   "title": "AWS HealthOmics now supports runtime Nextflow configuration",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-runtime-nextflow-configuration/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-07T17:30:00.000Z",
-   "updated": null,
-   "summary": "AWS HealthOmics now supports Nextflow configuration for private workflows at run time, enabling you to customize settings such as task retry strategies, resource allocations, and process directives at run time. With runtime Nextflow configuration, you can iterate faster and adapt a single Nextflow w",
-   "first": "2026-12-07T21:22:14.453Z",
-   "score": 4,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"now supports\"",
-    "+2 user steps \"you can\"",
-    "+1 plans/price/availability \"eligible\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "308f7018"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-custom-output-prefixes": {
-   "title": "AWS HealthOmics introduces custom S3 prefixes for run outputs",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-custom-output-prefixes/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-07T17:00:00.000Z",
-   "updated": null,
-   "summary": "Today, AWS HealthOmics adds custom output prefixes, giving you control over where run outputs land in Amazon S3. This simplifies integration of run outputs into downstream systems, eliminating the need to move files after a run completes. AWS HealthOmics is a HIPAA-eligible service that helps health",
-   "first": "2026-12-07T21:22:14.453Z",
-   "score": 2,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"introduces\"",
-    "+1 plans/price/availability \"eligible\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "eae3f21c"
-  },
-  "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio": {
-   "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
-   "link": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
-   "source": "aws-ml-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-07T21:20:42.000Z",
-   "updated": null,
-   "summary": "Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio. Data scientists can submit PyTorch and Ray training jobs, deploy models, and diagnose workloads through single-page forms and embedded metrics and logs, without writing Kub",
-   "first": "2026-12-07T21:22:14.453Z",
-   "score": 0,
-   "reasons": [
-    "-3 source aws-ml-blog",
-    "+2 launch \"Introducing\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "bef1fed3"
   },
   "https://status.cloud.microsoft/#2026-12-07-we-re-looking-into-a-potential-problem-impacting-microsoft-3": {
    "title": "We're looking into a potential problem impacting Microsoft 365 Copilot Chat",
@@ -8377,12 +8259,14 @@
     "+5 critical flaw in widely used software \"Ivanti\" / \"Critical\"",
     "+2 user action \"Patch\""
    ],
-   "status": "writing",
+   "status": "published",
    "hash": "b15bdbfb",
    "kind": "new",
    "extra": true,
    "taskAt": "2026-12-10T20:35:05.338Z",
-   "attempts": 1
+   "attempts": 1,
+   "slug": "watchguard-wsm-fireware-cve-2026-142511-patch",
+   "resultAt": "2026-12-10T20:46:52.620Z"
   },
   "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64154": {
    "title": "Report of the Expert Committee on Quantum Secure and Adaptive Financial Ecosystem (Q-SAFE) on Quantum Technology",
@@ -13270,17 +13154,31 @@
    "updated": "2026-12-10T16:36:31.914Z",
    "summary": "Plugins are rolling out in the Gemini app to help students, teachers, and other professionals set up useful skills and discover relevant apps for topics they care about. Plugins are bundles of Connected Apps and skills in categories like business or travel to help users get more done. Users can inst",
    "first": "2026-12-10T18:34:41.740Z",
-   "score": 9,
+   "score": 11,
    "reasons": [
     "+1 source workspace-updates",
     "+2 niche (gemini)",
     "+2 launch \"rolling out\"",
     "+2 user steps \"set up\"",
     "+1 plans/price/availability \"available to\"",
-    "+1 autocomplete (7)"
+    "+1 autocomplete (7)",
+    "+1 trending: Techmeme top headline, no reputable outlet named"
    ],
-   "status": "below",
-   "hash": "c253f726"
+   "status": "parked",
+   "hash": "c253f726",
+   "trending": {
+    "key": "milestone:apple",
+    "titles": [
+     "Apple releases HomeView 27.3, adding support for third-party \"conversational apps\", which include AI chatbot apps like ChatGPT, Claude, and Gemini"
+    ],
+    "links": [
+     "https://9to5mac.com/2026/12/10/homeview-adds-chatgpt-claude-gemini-more-with-new-update/"
+    ],
+    "outlets": [],
+    "techmeme": true
+   },
+   "trendDay": "2026-12-11",
+   "parkedAt": "2026-12-10T21:35:16.651Z"
   },
   "https://salesforce.com/news/stories/ai-shopping-brand-agents": {
    "title": "As Shopping Goes AI, Brand Agents Step up as Stores’ Star Associates",
@@ -13821,6 +13719,134 @@
    ],
    "status": "below",
    "hash": "9e12b586"
+  },
+  "https://openai.com/policies/au-privacy-information": {
+   "title": "Additional privacy information for Australian users",
+   "link": "https://openai.com/policies/au-privacy-information",
+   "source": "openai-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-10T12:00:00.000Z",
+   "updated": null,
+   "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+   "first": "2026-12-10T21:35:16.651Z",
+   "score": 1,
+   "reasons": [
+    "+2 source openai-news",
+    "+1 niche (openai)",
+    "-2 category (none)"
+   ],
+   "status": "below",
+   "hash": "7648b232"
+  },
+  "https://openai.com/index/reconstructing-molecular-structures-with-ai": {
+   "title": "Reconstructing molecular structures with AI",
+   "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "source": "openai-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-10T08:00:00.000Z",
+   "updated": null,
+   "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+   "first": "2026-12-10T21:35:16.651Z",
+   "score": 1,
+   "reasons": [
+    "+2 source openai-news",
+    "+1 niche (openai)",
+    "-2 category (Research)"
+   ],
+   "status": "below",
+   "hash": "6212de26"
+  },
+  "https://crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign": {
+   "title": "New Details Emerge on VAPOR PANDA’s Ongoing Global ARTEX Campaign",
+   "link": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/",
+   "source": "crowdstrike-blog",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-10T06:00:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-10T21:35:16.651Z",
+   "score": -1,
+   "reasons": [
+    "-1 source crowdstrike-blog"
+   ],
+   "status": "below",
+   "hash": "18154e8f"
+  },
+  "https://salesforce.com/blog/how-to-audit-analytics-data-pipelines-and-defend-their-numbers": {
+   "title": "How to Audit Analytics Data Pipelines and Defend Their Numbers",
+   "link": "https://www.salesforce.com/blog/how-to-audit-analytics-data-pipelines-and-defend-their-numbers/",
+   "source": "salesforce-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-10T21:13:39.000Z",
+   "updated": null,
+   "summary": "Find the evidence that the design decisions behind your analytics pipelines still hold, with an audit you can run today.",
+   "first": "2026-12-10T21:35:16.651Z",
+   "score": 1,
+   "reasons": [
+    "-1 source salesforce-blog",
+    "+2 user steps \"How to\""
+   ],
+   "status": "below",
+   "hash": "aaad095b"
+  },
+  "https://blogs.vmware.com/cloud-foundation/2026/12/10/navigating-cve-2026-142748-nemesiis-putting-your-vmware-cloud-foundation-toolkit-to-work": {
+   "title": "Navigating CVE-2026-142748 (“NemesIIS”): Putting Your VMware Cloud Foundation Toolkit to Work",
+   "link": "https://blogs.vmware.com/cloud-foundation/2026/12/10/navigating-cve-2026-142748-nemesiis-putting-your-vmware-cloud-foundation-toolkit-to-work/",
+   "source": "vmware-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-10T21:03:48.000Z",
+   "updated": null,
+   "summary": "Work When a critical vulnerability like CVE-2026-142748 (“NemesIIS”) is disclosed, security and infrastructure teams immediately face the same checklist: Where is this running in our environment? How do we reduce exposure while we test and roll out updates? How do we make sure patching or investigat",
+   "first": "2026-12-10T21:35:16.651Z",
+   "score": 1,
+   "reasons": [
+    "-1 source vmware-blog",
+    "+2 launch \"roll out\""
+   ],
+   "status": "below",
+   "hash": "3c42a53b"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/neptunememory-amazon-neptune": {
+   "title": "Amazon Neptune announces NeptuneMemory, open source persistent memory for AI agents",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/neptunememory-amazon-neptune/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-10T17:07:00.000Z",
+   "updated": null,
+   "summary": "Today we are announcing the release of NeptuneMemory, an open source, graph-based memory system that gives AI agents long-term memory across sessions, teams, and projects. Most agents start every session from nothing. They repeat mistakes, lose the reasons behind decisions, and cannot share what the",
+   "first": "2026-12-10T21:35:16.651Z",
+   "score": 2,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+4 niche (claude, codex, agents)"
+   ],
+   "status": "below",
+   "hash": "6a22bd70"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs": {
+   "title": "Build conversational voice agents on WebRTC with Amazon IVS",
+   "link": "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/",
+   "source": "aws-ml-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-10T21:29:28.000Z",
+   "updated": null,
+   "summary": "Learn how to build a conversational voice agent on WebRTC with Amazon IVS Real-Time Streaming and Amazon Nova 2.5 Sonic. A headless Linux Go service joins an Amazon IVS stage, receives browser audio over WebRTC, and connects to Nova 2.5 Sonic through Amazon Bedrock to deliver low-latency, real-time ",
+   "first": "2026-12-10T21:35:16.651Z",
+   "score": 0,
+   "reasons": [
+    "-3 source aws-ml-blog",
+    "+1 niche (agents)",
+    "+2 user steps \"how to\""
+   ],
+   "status": "below",
+   "hash": "74140d82"
   }
  },
  "devices": {
@@ -13867,7 +13893,8 @@
   ],
   "2026-12-11": [
    "Apple rolls out iPhone purchases with Managed Financing, starting with South Afr",
-   "YouTube debuts a books landing page with free audiobooks, \"BookTube\" content, an"
+   "YouTube debuts a books landing page with free audiobooks, \"BookTube\" content, an",
+   "Apple releases HomeView 27.3, adding support for third-party \"conversational app"
   ]
  },
  "trends": {
@@ -14312,6 +14339,28 @@
    "date": "2026-12-10T16:45:58.000Z",
    "score": 11,
    "ref": "https://bloomberg.com/news/articles/2026-12-10/youtube-enters-audiobook-market-to-take-on-spotify-amazon"
+  },
+  "milestone:apple|48748da": {
+   "first": "2026-12-10T20:35:01.000Z",
+   "decision": "parked",
+   "key": "milestone:apple",
+   "title": "Apple releases HomeView 27.3, adding support for third-party \"conversational apps\", which include AI chatbot apps like ChatGPT, Claude, and Gemini",
+   "titles": [
+    "Apple releases HomeView 27.3, adding support for third-party \"conversational apps\", which include AI chatbot apps like ChatGPT, Claude, and Gemini"
+   ],
+   "links": [
+    "https://9to5mac.com/2026/12/10/homeview-adds-chatgpt-claude-gemini-more-with-new-update/"
+   ],
+   "link": "https://9to5mac.com/2026/12/10/homeview-adds-chatgpt-claude-gemini-more-with-new-update/",
+   "outlets": [],
+   "techmeme": true,
+   "category": "launch",
+   "topic": "ai-automation",
+   "parkOnly": false,
+   "last": "2026-12-10T20:35:01.000Z",
+   "date": "2026-12-10T20:35:01.000Z",
+   "score": 11,
+   "ref": "https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html"
   }
  },
  "missedCheck": {

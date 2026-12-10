@@ -2,7 +2,7 @@
  "date": "2026-12-11",
  "title": "Tech news today, 11 December 2026",
  "published": "2026-12-10T18:34:41.740Z",
- "updated": "2026-12-10T20:35:05.338Z",
+ "updated": "2026-12-10T21:35:16.651Z",
  "items": [
   {
    "id": "4b0a8343",
@@ -566,13 +566,101 @@
    },
    "sourceId": "bleepingcomputer",
    "reported": true,
+   "also": [
+    "TechCrunch"
+   ],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "914b6abd",
+   "key": "https://blogs.vmware.com/cloud-foundation/2026/12/10/navigating-cve-2026-142748-nemesiis-putting-your-vmware-cloud-foundation-toolkit-to-work",
+   "time": "2026-12-10T21:03:48.000Z",
+   "seen": "2026-12-10T21:35:16.651Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Navigating CVE-2026-142748 (“NemesIIS”): Putting Your VMware Cloud Foundation Toolkit to Work",
+   "summary": "Work When a critical vulnerability like CVE-2026-142748 (“NemesIIS”) is disclosed, security and infrastructure teams immediately face the same checklist: Where is this running in our environment? How do we reduce exposure while we test and roll out updates? How do we make sure patching or investigating a suspicious host does not create a bigger outage? … Continued The post Navigating CVE-2026-142748 (“NemesIIS”): Putting Your VMware Cloud Foundation Toolkit to Work appeared first on VMware Blogs .",
+   "lines": [
+    "VMware by Broadcom published a blog post on using the VMware Cloud Foundation Toolkit to respond to critical vulnerability CVE-2026-142748, known as NemesIIS.",
+    "The post addresses where the vulnerability may be running, how to reduce exposure while testing and rolling out updates, and how to patch or investigate a suspicious host without causing a larger outage."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "VMware by Broadcom Blogs",
+    "url": "https://blogs.vmware.com/cloud-foundation/2026/12/10/navigating-cve-2026-142748-nemesiis-putting-your-vmware-cloud-foundation-toolkit-to-work/"
+   },
+   "sourceId": "vmware-blog",
+   "sourceMax": 4,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 5,
+   "story": null
+  },
+  {
+   "id": "d8be02d2",
+   "key": "https://aws.amazon.com/about-aws/whats-new/2026/12/neptunememory-amazon-neptune",
+   "time": "2026-12-10T17:07:00.000Z",
+   "seen": "2026-12-10T21:35:16.651Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Amazon Neptune announces NeptuneMemory, open source persistent memory for AI agents",
+   "summary": "Today we are announcing the release of NeptuneMemory, an open source, graph-based memory system that gives AI agents long-term memory across sessions, teams, and projects. Most agents start every session from nothing. They repeat mistakes, lose the reasons behind decisions, and cannot share what they learned. NeptuneMemory keeps that knowledge in a shared context graph on Amazon Neptune Analytics, so every agent starts with what the team already knows, without managing memory files and copying them between projects and tools. NeptuneMemory is a Model Context Protocol (MCP) server that works with Kiro CLI, Claude Code, Codex, Cursor, and any other MCP-compatible harness, so memory is not tied",
+   "lines": [
+    "Amazon Neptune announced NeptuneMemory, an open source, graph-based memory system that gives AI agents long-term memory across sessions, teams, and projects.",
+    "NeptuneMemory is a Model Context Protocol (MCP) server that works with Kiro CLI, Claude Code, Codex, Cursor, and other MCP-compatible harnesses.",
+    "It stores shared knowledge in a context graph on Amazon Neptune Analytics, so agents can start with what the team already knows without managing memory files."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "AWS What's New",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/neptunememory-amazon-neptune/"
+   },
+   "sourceId": "aws-whats-new",
+   "sourceMax": 6,
+   "reported": false,
    "also": [],
    "post": null,
    "device": null,
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "c887972f",
+   "key": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries",
+   "time": "2026-12-10T21:02:53.000Z",
+   "seen": "2026-12-10T21:35:16.651Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+   "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
+   "lines": [
+    "Reported by Ars Technica: A critical Windows vulnerability is under mass exploitation, and thousands of organizations have already been hit by NemesIIS exploits.",
+    "Many affected organizations may not know they have been hit.",
+    "IT teams may need to check their environments for signs of compromise, since affected organizations may not be aware of the breach."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Ars Technica",
+    "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
+   },
+   "sourceId": "ars-technica",
+   "sourceMax": 3,
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
   }
  ],
- "description": "20 technology updates from official sources, updated hourly: Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws; Microsoft releases emergency patch for new IIS zero-day exploited in attacks; Get more done in Chrome with 3 updates to skills."
+ "description": "23 technology updates from official sources, updated hourly: Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws; Microsoft releases emergency patch for new IIS zero-day exploited in attacks; Get more done in Chrome with 3 updates to skills."
 }
