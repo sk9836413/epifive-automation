@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-10T00:31:57.033Z",
+ "lastScan": "2026-12-10T01:31:57.638Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -3807,25 +3807,6 @@
    ],
    "status": "below",
    "hash": "5004d57b"
-  },
-  "https://salesforce.com/blog/build-it-watch-it-improve-it-how-continuous-process-intelligence-transforms-every-salesforce-cloud": {
-   "title": "Build It, Watch It, Improve It: How Continuous Process Intelligence Transforms Every Salesforce Cloud",
-   "link": "https://www.salesforce.com/blog/build-it-watch-it-improve-it-how-continuous-process-intelligence-transforms-every-salesforce-cloud/",
-   "source": "salesforce-blog",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-07T00:21:45.000Z",
-   "updated": null,
-   "summary": "Your Salesforce Processes Look Great on Paper — Here’s How To See What’s Really Happening You’ve done the work. You mapped out the ideal loan origination journey, step by step, in Salesforce Financial…",
-   "first": "2026-12-07T00:43:57.506Z",
-   "score": -3,
-   "reasons": [
-    "-1 source salesforce-blog",
-    "+2 user steps \"How To\"",
-    "-4 customer story"
-   ],
-   "status": "below",
-   "hash": "7b10e247"
   },
   "https://elevenlabs.io/blog/introducing-audio-effects": {
    "title": "Introducing Audio Effects in ElevenCreative",
@@ -12596,6 +12577,143 @@
    ],
    "status": "below",
    "hash": "a050730d"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=583106": {
+   "title": "Microsoft Copilot (Microsoft 365): Polished HTML reports by default in SharePoint",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583106",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-10T00:09:47.000Z",
+   "updated": "2026-12-10T00:09:47.000Z",
+   "summary": "When you ask Microsoft Copilot in SharePoint to create an HTML report or dashboard from files in a document library or from a list, Copilot now applies a built-in design skill automatically. Reports get a consistent, professional look: clean layouts, color used to show status and meaning, accessible",
+   "first": "2026-12-10T01:31:57.638Z",
+   "score": -1,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+4 niche (copilot, microsoft 365, sharepoint)",
+    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
+   ],
+   "status": "below",
+   "hash": "338d625d"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=582983": {
+   "title": "Microsoft 365 Apps: Cloud Update – Improvements to update delivery and rollout scheduling",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582983",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-10T00:09:47.000Z",
+   "updated": "2026-12-10T00:09:47.000Z",
+   "summary": "Cloud Update is introducing improvements to policy delivery and update scheduling, making rollouts more predictable and giving IT admins more control over timing. Here is what this means for you: Updates start sooner: Each device will receive its update schedule in advance, so updates can start imme",
+   "first": "2026-12-10T01:31:57.638Z",
+   "score": 1,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+2 niche (microsoft 365)",
+    "+2 launch \"introducing\"",
+    "+2 user steps \"you can\"",
+    "+1 plans/price/availability \"rollout\"",
+    "-5 category (In development, General Availability, Preview)"
+   ],
+   "status": "below",
+   "hash": "49627b2"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=582978": {
+   "title": "Microsoft Edge: Skills Recorder",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582978",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-10T00:09:47.000Z",
+   "updated": "2026-12-10T00:09:47.000Z",
+   "summary": "Teach Copilot Cowork a repeatable browser workflow by demonstrating it in Microsoft Edge. Skills Recorder turns your actions into a reusable personal skill that you can review, save, and ask Cowork to run later. GA date: March CY2027 Preview date: December CY2026",
+   "first": "2026-12-10T01:31:57.638Z",
+   "score": -2,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+2 niche (copilot)",
+    "+2 user steps \"you can\"",
+    "-5 category (In development, General Availability, Preview)"
+   ],
+   "status": "below",
+   "hash": "330bef24"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=582831": {
+   "title": "Microsoft Teams: Drag and Drop Video Participants in a meeting",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582831",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-10T00:09:47.000Z",
+   "updated": "2026-12-10T00:09:47.000Z",
+   "summary": "Meeting participants can now drag and drop video tiles on the main meeting stage to rearrange the order in which people appear. This lets you keep the people who matter most to the conversation in view. Changes apply only to your view and don't affect what other attendees see.\" GA date: March CY2027",
+   "first": "2026-12-10T01:31:57.638Z",
+   "score": -3,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+2 niche (microsoft teams)",
+    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
+   ],
+   "status": "below",
+   "hash": "f89cab48"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=582699": {
+   "title": "Dynamics 365 Finance: Recipient generated electronic self-billed invoices in India",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582699",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-10T00:09:47.000Z",
+   "updated": "2026-12-10T00:09:47.000Z",
+   "summary": "Starting from 01 January 2027, taxpayers in India must submit electronic invoices on behalf of their vendors for any acquisitions from unregistered Indian suppliers or when ordering services from foreign suppliers. GA date: December CY2026",
+   "first": "2026-12-10T01:31:57.638Z",
+   "score": -4,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+1 plans/price/availability \"India\"",
+    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
+   ],
+   "status": "below",
+   "hash": "732d7d0"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=581897": {
+   "title": "Dynamics 365 Project Operations: Expense Agent using MCP & business skills",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581897",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-10T00:09:47.000Z",
+   "updated": "2026-12-10T00:09:47.000Z",
+   "summary": "The Expense Agent in Dynamics 365 Project Operations takes the manual work out of expense reporting by automatically creating, itemizing and matching expenses. With MCP and business skills, you can also manage your expenses by chatting with an assistant on Microsoft Teams. Employees can now spend le",
+   "first": "2026-12-10T01:31:57.638Z",
+   "score": -1,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+3 niche (microsoft teams, agent)",
+    "+2 user steps \"you can\"",
+    "-5 category (In development, General Availability, Preview)"
+   ],
+   "status": "below",
+   "hash": "7c6dd6dc"
+  },
+  "https://machinelearning.apple.com/research/persistent-awareness-external-memory": {
+   "title": "AI Agents Need Persistent Awareness, Not Just External Memory",
+   "link": "https://machinelearning.apple.com/research/persistent-awareness-external-memory",
+   "source": "apple-ml",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-09T00:00:00.000Z",
+   "updated": null,
+   "summary": "Agentic AI systems are increasingly expected to operate over long horizons, yet current architectures lack a scalable mechanism for maintaining awareness of past interactions. We formalize awareness of the past as an agent’s ability to condition its behavior on a structured, selective representation",
+   "first": "2026-12-10T01:31:57.638Z",
+   "score": 0,
+   "reasons": [
+    "-2 source apple-ml",
+    "+2 niche (windows, agents)"
+   ],
+   "status": "below",
+   "hash": "5712e454"
   }
  },
  "devices": {
