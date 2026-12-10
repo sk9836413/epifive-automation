@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-10T21:35:16.651Z",
+ "lastScan": "2026-12-10T22:35:27.107Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -4179,79 +4179,6 @@
    "attempts": 1,
    "resultAt": "2026-12-07T21:53:32.128Z",
    "skipReason": "RADAR-SKIP: niche feature only (consumer Copilot replies about uploaded local files, one service degraded, no incident ID, vendor text truncated at \"Current status: We've\", nothing readers can verify "
-  },
-  "https://zoom.com/en/blog/new-template-basic-blog-post25": {
-   "title": "What is event management? A complete guide to planning virtual and hybrid events",
-   "link": "https://www.zoom.com/en/blog/new-template-basic-blog-post25/",
-   "source": "zoom-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-07T22:00:00.000Z",
-   "updated": null,
-   "summary": "Learn what event management is, explore five key phases, compare event formats, and see how Zoom Events supports virtual and hybrid programs.",
-   "first": "2026-12-07T22:22:30.690Z",
-   "score": -3,
-   "reasons": [
-    "-3 corporate/announcement \"event\""
-   ],
-   "status": "below",
-   "hash": "607d046f"
-  },
-  "https://blogs.nvidia.com/blog/neurips-open-models-research": {
-   "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
-   "link": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
-   "source": "nvidia-news",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-07T22:09:17.000Z",
-   "updated": null,
-   "summary": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, D",
-   "first": "2026-12-07T22:22:30.690Z",
-   "score": -1,
-   "reasons": [
-    "-1 source nvidia-news"
-   ],
-   "status": "below",
-   "hash": "e37b0b85"
-  },
-  "https://salesforce.com/blog/agentic-ai-trust-reuse": {
-   "title": "Why 65% of the Trust Work Behind One AI Agent Can Be Reused for the Next",
-   "link": "https://www.salesforce.com/blog/agentic-ai-trust-reuse/",
-   "source": "salesforce-blog",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-07T21:33:50.000Z",
-   "updated": null,
-   "summary": "Key takeaways Getting your first AI agent into production is a big moment. Then the requests start: a second agent, a third, another team that wants one too. That’s when you find out…",
-   "first": "2026-12-07T22:22:30.690Z",
-   "score": 0,
-   "reasons": [
-    "-1 source salesforce-blog",
-    "+1 niche (agent)"
-   ],
-   "status": "below",
-   "hash": "5de107dd"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-custom-domain-credentials": {
-   "title": "AWS IoT Core now supports custom domain names for the AWS IoT credential provider",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-custom-domain-credentials/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-07T08:00:00.000Z",
-   "updated": null,
-   "summary": "AWS IoT Core now enables you to use configurable endpoints , including custom domain names, when your devices request temporary credentials from the AWS IoT credential provider to securely call other AWS services. Your devices can now use domains you own for both messaging and credentials, and hence",
-   "first": "2026-12-07T22:22:30.690Z",
-   "score": 4,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+1 niche (exchange)",
-    "+2 launch \"now supports\"",
-    "+2 user steps \"migrate\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "66528de1"
   },
   "https://status.cloud.microsoft/#2026-12-07-users-may-not-be-receiving-responses-from-microsoft-copilot-": {
    "title": "Users may not be receiving responses from Microsoft Copilot to their prompts relating to uploaded local files",
@@ -13847,6 +13774,206 @@
    ],
    "status": "below",
    "hash": "74140d82"
+  },
+  "https://blog.google/products-and-platforms/devices/fitbit/fitbit-air-december-updates": {
+   "title": "Fitbit Air adds 12 new workouts, swim heart rate tracking, and more",
+   "link": "https://blog.google/products-and-platforms/devices/fitbit/fitbit-air-december-updates/",
+   "source": "google-keyword",
+   "topic": "how-to-tips",
+   "category": "launch",
+   "date": "2026-12-10T23:00:00.000Z",
+   "updated": null,
+   "summary": "Google Fitbit Air adds swim heart rate tracking, 12 new workouts, and improved stats to help track your fitness. Get the details.",
+   "first": "2026-12-10T22:35:27.107Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "25b9f82b"
+  },
+  "https://zoom.com/en/blog/customer-experience-trends-2027": {
+   "title": "Customer experience trends 2027: balancing AI with human connection",
+   "link": "https://www.zoom.com/en/blog/customer-experience-trends-2027/",
+   "source": "zoom-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-10T21:54:55.000Z",
+   "updated": null,
+   "summary": "Explore the top CX trends for 2027, from personal AI agents and tokenomics to human agent roles and outcome-based measurement, with analyst perspectives.",
+   "first": "2026-12-10T22:35:27.107Z",
+   "score": 1,
+   "reasons": [
+    "+1 niche (agents)"
+   ],
+   "status": "below",
+   "hash": "a3653763"
+  },
+  "https://sec.okta.com/articles/2026/12/nemesiis-iis2bleed-microsoft-asp.net-rce-security-updates-cve-2026-142748-cve-2026-145705": {
+   "title": "NemesIIS & IIS2Bleed: Microsoft ASP.NET RCE Security Updates (CVE-2026-142748, CVE-2026-145705)",
+   "link": "https://sec.okta.com/articles/2026/12/nemesiis-iis2bleed-microsoft-asp.net-rce-security-updates-cve-2026-142748-cve-2026-145705/",
+   "source": "okta-security",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-10T00:00:00.000Z",
+   "updated": null,
+   "summary": "Microsoft and researchers disclosed critical vulnerabilities, referred to as “NemesIIS” (CVE-2026-142748) and “IIS2Bleed” (CVE-2026-145705), in the .NET Framework’s ASP.NET runtime compilation pipeline and HTTP.sys that allow unauthenticated remote attackers to execute arbitrary code on Microsoft II",
+   "first": "2026-12-10T22:35:27.107Z",
+   "score": 8,
+   "reasons": [
+    "-1 source okta-security",
+    "+2 vulnerability \"CVE-2026-142748\"",
+    "+3 major platform (okta)",
+    "+2 user action \"Security Updates\"",
+    "+2 corroborated by vmware-blog, crowdstrike-blog, salesforce-blog (CVE-2026-142748)",
+    "same incident as \"Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impa\""
+   ],
+   "status": "duplicate",
+   "hash": "7d6171ad",
+   "post": "iis2bleed-cve-2026-145705-http-sys-iis-what-to-do"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-in-south-america-sao-paulo-region": {
+   "title": "AWS Quick is now available in the South America (São Paulo) Region",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-in-south-america-sao-paulo-region/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-10T19:57:00.000Z",
+   "updated": null,
+   "summary": "You can now use AWS Quick in the South America (São Paulo) Region. In this Region, business teams now get chat, research, agents, and spaces, alongside the dashboards already available there. Ask questions across your business data and connected apps, then turn the answers into documents, presentati",
+   "first": "2026-12-10T22:35:27.107Z",
+   "score": 5,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+1 niche (agents)",
+    "+2 launch \"now available\"",
+    "+2 user steps \"You can\"",
+    "+1 plans/price/availability \"Region\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "438a3d79"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-asia-pacific-mumbai-region": {
+   "title": "AWS Quick is now available in the Asia Pacific (Mumbai) Region",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-asia-pacific-mumbai-region/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-10T19:52:00.000Z",
+   "updated": null,
+   "summary": "You can now use AWS Quick in the Asia Pacific (Mumbai) Region. In this Region, business teams now get chat, research, agents, and spaces, alongside the dashboards already available there. Ask questions across your business data and connected apps, then turn the answers into documents, presentations,",
+   "first": "2026-12-10T22:35:27.107Z",
+   "score": 5,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+1 niche (agents)",
+    "+2 launch \"now available\"",
+    "+2 user steps \"You can\"",
+    "+1 plans/price/availability \"Region\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "c2136a23"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-europe-paris-region": {
+   "title": "AWS Quick is now available in the Europe (Paris) Region",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-europe-paris-region/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-10T19:46:00.000Z",
+   "updated": null,
+   "summary": "You can now use AWS Quick in the Europe (Paris) Region. In this Region, business teams now get chat, research, agents, and spaces, alongside the dashboards already available there. Ask questions across your business data and connected apps, then turn the answers into documents, presentations, and sp",
+   "first": "2026-12-10T22:35:27.107Z",
+   "score": 5,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+1 niche (agents)",
+    "+2 launch \"now available\"",
+    "+2 user steps \"You can\"",
+    "+1 plans/price/availability \"Region\"",
+    "+1 launch in the headline",
+    "covered by /blog/aws-quick-docs-preview-regions-request-access"
+   ],
+   "status": "duplicate",
+   "hash": "d2c273b8",
+   "post": "aws-quick-docs-preview-regions-request-access"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-rust-driver-wrapper-ga": {
+   "title": "AWS Advanced Rust Driver Wrapper is generally available",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-rust-driver-wrapper-ga/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-10T19:00:00.000Z",
+   "updated": null,
+   "summary": "The Amazon Web Services (AWS) Advanced Rust Driver Wrapper is now generally available for use with Amazon RDS and Amazon Aurora PostgreSQL and MySQL-compatible databases. This advanced database driver reduces RDS Blue/Green switchover, Aurora Global database switchover and database failover times, i",
+   "first": "2026-12-10T22:35:27.107Z",
+   "score": 1,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"generally available\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "47a48bd7"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-autonomous-replies": {
+   "title": "Amazon SES introduces Autonomous Replies to enable AI-powered email conversations",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-autonomous-replies/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-10T08:00:00.000Z",
+   "updated": null,
+   "summary": "Amazon Simple Email Service (Amazon SES) today announces Autonomous Replies, a new capability that enables businesses to transform email communications into intelligent, two-way conversations powered by their AI agents. Businesses can turn order confirmations, appointment reminders, newsletters, and",
+   "first": "2026-12-10T22:35:27.107Z",
+   "score": 4,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+1 niche (agents)",
+    "+2 launch \"introduces\"",
+    "+2 user steps \"enable\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "b3dd97a2"
+  },
+  "https://elevenlabs.io/blog/build-card-dispute-agent-architect": {
+   "title": "ElevenAgents for financial services: build a card dispute agent with Architect",
+   "link": "https://elevenlabs.io/blog/build-card-dispute-agent-architect",
+   "source": "elevenlabs-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-09T12:00:00.000Z",
+   "updated": null,
+   "summary": "Build a banking voice agent to verify cardholders, open disputes, freeze cards, with guardrails, tests and compliance, using ElevenAgents Architect.",
+   "first": "2026-12-10T22:35:27.107Z",
+   "score": -5,
+   "reasons": [
+    "-2 source elevenlabs-blog",
+    "+1 niche (agent)",
+    "-4 customer story"
+   ],
+   "status": "below",
+   "hash": "61f38274"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore": {
+   "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
+   "link": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
+   "source": "aws-ml-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-10T22:29:27.000Z",
+   "updated": null,
+   "summary": "Jamf built a production agentic AI assistant on AWS that lets IT administrators query their Apple device fleet in natural language. This post walks through how Jamf built, migrated, and scaled it using Amazon Bedrock, Strands Agents SDK, and Amazon Bedrock AgentCore, with the multi-tenant security a",
+   "first": "2026-12-10T22:35:27.107Z",
+   "score": -2,
+   "reasons": [
+    "-3 source aws-ml-blog",
+    "+1 niche (ai assistant)"
+   ],
+   "status": "below",
+   "hash": "29130402"
   }
  },
  "devices": {

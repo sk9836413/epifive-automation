@@ -2,7 +2,7 @@
  "date": "2026-12-11",
  "title": "Tech news today, 11 December 2026",
  "published": "2026-12-10T18:34:41.740Z",
- "updated": "2026-12-10T21:35:16.651Z",
+ "updated": "2026-12-10T22:35:27.107Z",
  "items": [
   {
    "id": "4b0a8343",
@@ -660,7 +660,152 @@
    "ai": null,
    "score": 4,
    "story": null
+  },
+  {
+   "id": "47c19755",
+   "key": "https://blog.google/products-and-platforms/devices/fitbit/fitbit-air-december-updates",
+   "time": "2026-12-10T22:35:27.107Z",
+   "seen": "2026-12-10T22:35:27.107Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Fitbit Air adds 12 new workouts, swim heart rate tracking, and more",
+   "summary": "Google Fitbit Air adds swim heart rate tracking, 12 new workouts, and improved stats to help track your fitness. Get the details.",
+   "lines": [
+    "Google added swim heart rate tracking, 12 new workouts, and improved stats to Fitbit Air.",
+    "The update is meant to help users track their fitness."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Google: The Keyword",
+    "url": "https://blog.google/products-and-platforms/devices/fitbit/fitbit-air-december-updates/"
+   },
+   "sourceId": "google-keyword",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "0751236d",
+   "key": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-asia-pacific-mumbai-region",
+   "time": "2026-12-10T19:52:00.000Z",
+   "seen": "2026-12-10T22:35:27.107Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "AWS Quick is now available in the Asia Pacific (Mumbai) Region",
+   "summary": "You can now use AWS Quick in the Asia Pacific (Mumbai) Region. In this Region, business teams now get chat, research, agents, and spaces, alongside the dashboards already available there. Ask questions across your business data and connected apps, then turn the answers into documents, presentations, and spreadsheets. You can also run research with cited sources, build custom agents, and share knowledge, agents, and dashboards with your team. For example, you can ask Quick to compare this quarter's spending against plan, pull in context from your email, and draft a summary to share. Quick connects to your business apps and knowledge bases through built-in connectors and brings pending approva",
+   "lines": [
+    "AWS Quick is now available in the Asia Pacific (Mumbai) Region.",
+    "In this Region, business teams now get chat, research, agents, and spaces, alongside the dashboards already available there.",
+    "Users can ask questions across business data and connected apps, then turn the answers into documents, presentations, and spreadsheets.",
+    "Teams can also run research with cited sources, build custom agents, and share knowledge, agents, and dashboards."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "AWS What's New",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-asia-pacific-mumbai-region/"
+   },
+   "sourceId": "aws-whats-new",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "2352521b",
+   "key": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-in-south-america-sao-paulo-region",
+   "time": "2026-12-10T19:57:00.000Z",
+   "seen": "2026-12-10T22:35:27.107Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "AWS Quick is now available in the South America (São Paulo) Region",
+   "summary": "You can now use AWS Quick in the South America (São Paulo) Region. In this Region, business teams now get chat, research, agents, and spaces, alongside the dashboards already available there. Ask questions across your business data and connected apps, then turn the answers into documents, presentations, and spreadsheets. You can also run research with cited sources, build custom agents, and share knowledge, agents, and dashboards with your team. For example, you can ask Quick to compare this quarter's spending against plan, pull in context from your email, and draft a summary to share. Quick connects to your business apps and knowledge bases through built-in connectors and brings pending app",
+   "lines": [
+    "AWS Quick is now available in the South America (São Paulo) Region.",
+    "In this Region, business teams now get chat, research, agents, and spaces, alongside the dashboards already available there.",
+    "Users can ask questions across business data and connected apps, then turn the answers into documents, presentations, and spreadsheets.",
+    "Teams can also run research with cited sources, build custom agents, and share knowledge, agents, and dashboards."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "AWS What's New",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-in-south-america-sao-paulo-region/"
+   },
+   "sourceId": "aws-whats-new",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "bdfdf21b",
+   "key": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-rust-driver-wrapper-ga",
+   "time": "2026-12-10T19:00:00.000Z",
+   "seen": "2026-12-10T22:35:27.107Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "AWS Advanced Rust Driver Wrapper is generally available",
+   "summary": "The Amazon Web Services (AWS) Advanced Rust Driver Wrapper is now generally available for use with Amazon RDS and Amazon Aurora PostgreSQL and MySQL-compatible databases. This advanced database driver reduces RDS Blue/Green switchover, Aurora Global database switchover and database failover times, improving application availability. Additionally, it supports multiple authentication mechanisms for your database, including AWS Secrets Manager authentication, and token-based authentication with AWS Identity and Access Management (IAM). The AWS Advanced Rust Driver Wrapper builds on top of the community tokio-postgres (PostgreSQL) and SQLx (PostgreSQL and MySQL) drivers to provide enhanced funct",
+   "lines": [
+    "AWS made the Advanced Rust Driver Wrapper generally available for use with Amazon RDS and Amazon Aurora PostgreSQL and MySQL-compatible databases.",
+    "The driver reduces RDS Blue/Green switchover, Aurora Global database switchover, and database failover times.",
+    "It supports AWS Secrets Manager authentication and token-based authentication with AWS Identity and Access Management (IAM).",
+    "Teams running these databases may see improved application availability during switchovers and failovers."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "AWS What's New",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-rust-driver-wrapper-ga/"
+   },
+   "sourceId": "aws-whats-new",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "26839ab6",
+   "key": "https://bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities",
+   "time": "2026-12-10T21:38:10.000Z",
+   "seen": "2026-12-10T22:35:27.107Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "New TurnTag ICS malware changed settings in attacks on water utilities",
+   "summary": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers. [...]",
+   "lines": [
+    "Reported by BleepingComputer: A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector.",
+    "The malware manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers.",
+    "IT and operational technology teams supporting water utilities should note that these controller models are targeted by this malware."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "23 technology updates from official sources, updated hourly: Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws; Microsoft releases emergency patch for new IIS zero-day exploited in attacks; Get more done in Chrome with 3 updates to skills."
+ "description": "28 technology updates from official sources, updated hourly: Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws; Microsoft releases emergency patch for new IIS zero-day exploited in attacks; Get more done in Chrome with 3 updates to skills."
 }
