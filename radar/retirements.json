@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T02:32:34.528Z",
+ "generated": "2026-12-10T08:33:38.005Z",
  "about": "Microsoft 365 / Azure / GitHub retirements for https://www.epifive.com/microsoft-365-retirements. Built by radar/retirements.mjs from official notices; see that file for sources and date rules.",
  "sources": {
   "message-center": 112,
@@ -1475,22 +1475,6 @@
    "firstSeen": "2026-11-19T04:58:43.152Z"
   },
   {
-   "id": "MC1505609",
-   "source": "message-center",
-   "product": "copilot",
-   "title": "Microsoft 365 Copilot and Power Apps: Retirement of App Builder agent and vibe.powerapps.com",
-   "date": "2026-11-30",
-   "precision": "day",
-   "dateBasis": "act-by",
-   "affected": "Makers who have built apps using the App Builder agent in Microsoft 365 Copilot; Makers who have built apps using vibe.powerapps.com; Administrators responsible for supporting these makers and applications",
-   "action": "Action is required if your organization has apps created using the App Builder agent or vibe.powerapps.com. Identify makers and teams currently using the App Builder agent or vibe.powerapps.com.",
-   "url": "https://admin.microsoft.com/#/MessageCenter/:/messages/MC1505609",
-   "mirror": "https://mc.merill.net/message/MC1505609",
-   "published": "2026-10-12T23:05:42Z",
-   "guide": null,
-   "firstSeen": "2026-11-19T04:58:43.152Z"
-  },
-  {
    "id": "MC1532182",
    "source": "message-center",
    "product": "power-platform",
@@ -1914,6 +1898,22 @@
    "firstSeen": "2026-11-19T04:58:43.152Z"
   },
   {
+   "id": "MC1505609",
+   "source": "message-center",
+   "product": "copilot",
+   "title": "Microsoft 365 Copilot and Power Apps: Retirement of App Builder agent and vibe.powerapps.com",
+   "date": "2026-12-31",
+   "precision": "day",
+   "dateBasis": "act-by",
+   "affected": "Makers who have built apps using the App Builder agent in Microsoft 365 Copilot; Makers who have built apps using vibe.powerapps.com; Administrators responsible for supporting these makers and applications",
+   "action": "Action is required if your organization has apps created using the App Builder agent or vibe.powerapps.com. Identify makers and teams currently using the App Builder agent or vibe.powerapps.com.",
+   "url": "https://admin.microsoft.com/#/MessageCenter/:/messages/MC1505609",
+   "mirror": "https://mc.merill.net/message/MC1505609",
+   "published": "2026-10-12T23:05:42Z",
+   "guide": null,
+   "firstSeen": "2026-11-19T04:58:43.152Z"
+  },
+  {
    "id": "MC1550533",
    "source": "message-center",
    "product": "copilot",
@@ -2010,6 +2010,22 @@
    "published": "2026-12-02T00:53:13Z",
    "guide": null,
    "firstSeen": "2026-12-02T10:58:54.992Z"
+  },
+  {
+   "id": "MC1585913",
+   "source": "message-center",
+   "product": "microsoft-365",
+   "title": "Reminder: Deprecation for Manifest V2 (MV2) browser extensions support in Microsoft Edge",
+   "date": "2027-01-01",
+   "precision": "month",
+   "dateText": "Enterprise deprecation is currently planned to start by the end of January 2027, with completion targeted for the end of April 2027.",
+   "dateBasis": "stated",
+   "affected": "For more information see MC1467356. Action Required/Recommendations: For more information see MC1467356.",
+   "url": "https://admin.microsoft.com/#/MessageCenter/:/messages/MC1585913",
+   "mirror": "https://mc.merill.net/message/MC1585913",
+   "published": "2026-12-09T23:21:24Z",
+   "guide": null,
+   "firstSeen": "2026-12-10T08:33:38.005Z"
   },
   {
    "id": "MC1556088",

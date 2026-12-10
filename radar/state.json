@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-10T07:32:53.453Z",
+ "lastScan": "2026-12-10T08:33:04.690Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -3901,41 +3901,6 @@
    "status": "duplicate",
    "hash": "b9061267",
    "post": "erp-implementation-cost-budget-small-business"
-  },
-  "https://news.samsung.com/in/samsung-powers-precision-research-at-national-centre-for-cell-science-with-advanced-climate-engineering": {
-   "title": "Samsung Powers Precision Research at National Centre for Cell Science with Advanced Climate Engineering",
-   "link": "https://news.samsung.com/in/samsung-powers-precision-research-at-national-centre-for-cell-science-with-advanced-climate-engineering",
-   "source": "samsung-india",
-   "topic": "mobiles",
-   "category": "launch",
-   "date": "2026-12-07T10:15:00.000Z",
-   "updated": null,
-   "summary": "Samsung India announced the successful deployment of its advanced DVM Heat Recovery commercial climate solution at the National Centre for Cell Science (NCCS), Pune, an autonomous institution under the Department of Biotechnology, Government of India. Powering Precision Research At world-class biote",
-   "first": "2026-12-07T08:19:47.846Z",
-   "score": -2,
-   "reasons": [
-    "+1 plans/price/availability \"India\"",
-    "-3 corporate/announcement \"Research\""
-   ],
-   "status": "below",
-   "hash": "625a8931"
-  },
-  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64138": {
-   "title": "Result of the Second Overnight Variable Rate Repo (VRR) auction held on December 07, 2026",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64138",
-   "source": "rbi-press",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-12-07T12:55:00.000Z",
-   "updated": null,
-   "summary": "Tenor 1-day Notified Amount (in ₹ crore) 50,000 Total amount of bids received (in ₹ crore) 5,000 Amount allotted (in ₹ crore) 5,000 Cut off Rate (%) 6.01 Weighted Average Rate (%) 6.01 Partial Allotment Percentage of bids received at cut off rate (%) NA Ajit Prasad Deputy General Manager (Communicat",
-   "first": "2026-12-07T08:19:47.846Z",
-   "score": -1,
-   "reasons": [
-    "-1 source rbi-press"
-   ],
-   "status": "below",
-   "hash": "796866ee"
   },
   "https://bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks": {
    "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
@@ -13084,6 +13049,131 @@
    ],
    "status": "below",
    "hash": "ba2ced64"
+  },
+  "https://bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark": {
+   "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+   "link": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-10T08:01:11.000Z",
+   "updated": null,
+   "summary": "The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S. Labor Department has opened a criminal probe as attacks hit unemployment systems in at least 17 states. [...]",
+   "first": "2026-12-10T08:33:04.690Z",
+   "score": 6,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+3 incident \"hijacked\"",
+    "+1 user data or credentials exposed",
+    "+1 category (Security)"
+   ],
+   "status": "below",
+   "hash": "e3899823"
+  },
+  "https://bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks": {
+   "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-10T07:35:31.000Z",
+   "updated": null,
+   "summary": "Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. [...]",
+   "first": "2026-12-10T08:33:04.690Z",
+   "score": 9,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+3 incident \"flaw\"",
+    "+2 exploited \"exploited\"",
+    "+2 user action \"patches\"",
+    "+1 category (Security, Microsoft)"
+   ],
+   "status": "below",
+   "hash": "f52db6c0"
+  },
+  "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html": {
+   "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+   "link": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-10T07:27:01.000Z",
+   "updated": null,
+   "summary": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution. Only servers that have HTTP/2 turned on and that perform reverse DNS lookups of a client's address are affec",
+   "first": "2026-12-10T08:33:04.690Z",
+   "score": 10,
+   "reasons": [
+    "+1 source thn",
+    "+2 vulnerability \"Flaw\"",
+    "+5 critical flaw in widely used software \"Apache\" / \"Critical\"",
+    "+2 user action \"Patches\"",
+    "covered by /blog/apache-http-server-http2-rce-cve-2026-119618-patch"
+   ],
+   "status": "duplicate",
+   "hash": "fcca18ec",
+   "post": "apache-http-server-http2-rce-cve-2026-119618-patch"
+  },
+  "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html": {
+   "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+   "link": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-10T06:41:22.000Z",
+   "updated": null,
+   "summary": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network. The a",
+   "first": "2026-12-10T08:33:04.690Z",
+   "score": 12,
+   "reasons": [
+    "+1 source thn",
+    "+2 vulnerability \"Flaw\"",
+    "+5 critical flaw in widely used software \"Ivanti\" / \"CVSS 10.0\"",
+    "+2 user action \"Patch\"",
+    "+2 corroborated by bleepingcomputer (ivanti)",
+    "covered by /blog/ivanti-itsm-cve-2026-126124-patch-check"
+   ],
+   "status": "writing",
+   "hash": "76d1254d",
+   "post": "ivanti-itsm-cve-2026-126124-patch-check",
+   "kind": "update",
+   "extra": false,
+   "taskAt": "2026-12-10T08:33:04.690Z",
+   "attempts": 1
+  },
+  "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/help-prevent-risky-changes-before-they-happen-with-microsoft/ba-p/4580046": {
+   "title": "Help prevent risky changes before they happen with Microsoft Entra resource policy",
+   "link": "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/help-prevent-risky-changes-before-they-happen-with-microsoft/ba-p/4580046",
+   "source": "tc-entra",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-09T21:27:12.000Z",
+   "updated": null,
+   "summary": "Managing identity securely means more than just detecting changes after they’ve occurred. In dynamic environments, administrators, automation systems, or AI agents can inadvertently make modifications that conflict with organizational standards. Microsoft Entra resource policy transforms those stand",
+   "first": "2026-12-10T08:33:04.690Z",
+   "score": 2,
+   "reasons": [
+    "+2 niche (entra, agents)"
+   ],
+   "status": "below",
+   "hash": "caed051f"
+  },
+  "https://blog.synology.com/why-your-data-needs-a-holiday-backup-plan": {
+   "title": "Why your data needs a holiday backup plan",
+   "link": "https://blog.synology.com/why-your-data-needs-a-holiday-backup-plan/",
+   "source": "synology-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-10T01:54:38.000Z",
+   "updated": null,
+   "summary": "Backups provide a safety net when things go wrong and are an important part of keeping your files recoverable this holiday season. The post Why your data needs a holiday backup plan appeared first on Synology Blog .",
+   "first": "2026-12-10T08:33:04.690Z",
+   "score": 0,
+   "reasons": [
+    "-1 source synology-blog",
+    "+1 plans/price/availability \"plan\""
+   ],
+   "status": "below",
+   "hash": "8d5de3a5"
   }
  },
  "devices": {
@@ -13192,7 +13282,7 @@
    "first": "2026-12-07T06:16:00.000Z",
    "decision": "covered",
    "key": "security:microsoft",
-   "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+   "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
    "titles": [
     "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
     "Microsoft Warns of Exploited Exchange Zero-Day",
@@ -13217,7 +13307,7 @@
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS05lZTh0UHZjTlk5RXZWbm9LVGpPTFRwb0FNcWFGS1lpdXhQZVRXSW1kazRLaThMTUxjNnNDMUN1dlh1NGJhTHJCcDR3NnNQY3NVU1V4eG15Z29SV3dXejBQOG5VUEExemVZRTg3NWozYVFlNGlYZU9xREZvU2piNmJyOVBjWVR4Wl90akhlclUtWm4tUGZFWnhIZENTRlQ5YkV5NkpsaGVQOFc4QnRLRGw2UQ?oc=5",
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRmJjM0JKS09HZFo2aDBsbEI4bnVxSkxTNWdqa012SWo4bTFiSHlMNVRlTzJnUzJNUDY4aXNTa21GUmdvNGhlMWpHdk1oQ2ZIcGk2SkZBcWR1WDY1NTYtUWpJbWRIS3hoenVxSTVEVExjcmdJVkZrRERab09UTk5xQm5kbWNWUzRlV1dNeTZJcmxGRUNGQkE2NFFOZFZVeGMz0gGmAUFVX3lxTE54R2FqNmd1TXlvakZZNHNIaXV2NWxFcFdnSllkTVdYTlJfaVRhcFYxTEFDVGU1U3BINmZ6Njd5ZzY0ekh1UjdQQXluWW16T3phYkhNN21yNlpMdFZRQm9rX3E3QnlJQlJOZ0ZubS1rbkFMODh2aXNMbWNJRjZjU2hlZDlkU2R1bmVwamg2UjBsdEJxTnBqQUNxZmlwV0ZWaGxVR240cmc?oc=5"
    ],
-   "link": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+   "link": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
    "outlets": [
     "BBC",
     "BleepingComputer",
@@ -13227,8 +13317,8 @@
    "category": "incident",
    "topic": "security-identity",
    "parkOnly": false,
-   "last": "2026-12-10T04:40:04.000Z",
-   "date": "2026-12-10T04:40:04.000Z",
+   "last": "2026-12-10T07:35:31.000Z",
+   "date": "2026-12-10T07:35:31.000Z",
    "score": 12,
    "post": "exchange-server-cve-2026-145693-owa-xss-mitigation"
   },

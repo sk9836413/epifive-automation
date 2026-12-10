@@ -2,7 +2,7 @@
  "date": "2026-12-10",
  "title": "Tech news today, 10 December 2026",
  "published": "2026-12-09T18:30:38.754Z",
- "updated": "2026-12-10T07:32:53.453Z",
+ "updated": "2026-12-10T08:33:04.690Z",
  "items": [
   {
    "id": "62962abf",
@@ -846,7 +846,146 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "160ec633",
+   "key": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+   "time": "2026-12-10T07:27:01.000Z",
+   "seen": "2026-12-10T08:33:04.690Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+   "summary": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution. Only servers that have HTTP/2 turned on and that perform reverse DNS lookups of a client's address are affected. Version 2.4.72, released yesterday, fixes the flaw. The Apache Software Foundation",
+   "lines": [
+    "Reported by The Hacker News: A critical flaw in Apache HTTP Server's HTTP/2 module lets a remote attacker corrupt server memory, crash a child process, and potentially lead to remote code execution.",
+    "Only servers that have HTTP/2 turned on and perform reverse DNS lookups of client addresses are affected. Version 2.4.72 fixes the flaw.",
+    "IT teams running Apache HTTP Server should check whether their configuration matches the affected setup and apply the fixed version."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 10,
+   "story": null
+  },
+  {
+   "id": "129ee136",
+   "key": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+   "time": "2026-12-10T06:41:22.000Z",
+   "seen": "2026-12-10T08:33:04.690Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+   "summary": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network. The activity took the form of a crafted HTTP POST request containing a JSON-based .NET",
+   "lines": [
+    "Reported by The Hacker News: Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian.",
+    "The observed activity was a crafted HTTP POST request with a JSON-based .NET payload, detected through a global honeypot network.",
+    "The activity started one day after a patch was released for a CVSS 10.0 remote code execution flaw, so IT teams running Ivanti ITSM should apply the patch promptly."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 10,
+   "story": null
+  },
+  {
+   "id": "663e753c",
+   "key": "https://bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks",
+   "time": "2026-12-10T07:35:31.000Z",
+   "seen": "2026-12-10T08:33:04.690Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+   "summary": "Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. [...]",
+   "lines": [
+    "Reported by BleepingComputer: Threat actors have begun exploiting a critical ASP.NET vulnerability, dubbed NemesIIS, in widespread attacks hours after Microsoft released security patches on Tuesday.",
+    "IT teams running ASP.NET applications should prioritize applying Microsoft's security patches."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 9,
+   "story": null
+  },
+  {
+   "id": "cc901d75",
+   "key": "https://bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark",
+   "time": "2026-12-10T08:01:11.000Z",
+   "seen": "2026-12-10T08:33:04.690Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+   "summary": "The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S. Labor Department has opened a criminal probe as attacks hit unemployment systems in at least 17 states. [...]",
+   "lines": [
+    "Reported by BleepingComputer: The Texas Workforce Commission has confirmed a cyber incident behind a days-long outage of its unemployment portal, following reports of hijacked claimant accounts.",
+    "The U.S. Labor Department has opened a criminal probe as attacks hit unemployment systems in at least 17 states.",
+    "IT teams supporting state-run online services may need to plan for outages and account-takeover risks."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 6,
+   "story": null
+  },
+  {
+   "id": "0e1d8105",
+   "key": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+   "time": "2026-12-10T06:25:53.000Z",
+   "seen": "2026-12-10T08:33:04.690Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+   "summary": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardrails and F5 AI Red Team. \"When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set",
+   "lines": [
+    "Reported by The Hacker News: F5 said Wednesday that two security vulnerabilities affecting BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team are under active exploitation.",
+    "The first flaw, CVE-2026-144435, affects the Web Interface of F5 AI Guardrails and F5 AI Red Team and has a CVSS v3 score of 6.5 and a CVSS v4 score of 8.5.",
+    "IT teams running affected F5 products should review F5's guidance and assess their exposure to these actively exploited flaws."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "29 technology updates from official sources, updated hourly: Some users may be unable to send email messages to intended recipients through Outlook.com; Anthropic launches Explore, a Claude page for finding and adapting shared artifacts, with a public page for all users and company pages for Team an"
+ "description": "34 technology updates from official sources, updated hourly: Some users may be unable to send email messages to intended recipients through Outlook.com; Anthropic launches Explore, a Claude page for finding and adapting shared artifacts, with a public page for all users and company pages for Team an"
 }
