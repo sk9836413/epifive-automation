@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-11T01:35:52.889Z",
+ "lastScan": "2026-12-11T02:36:04.718Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -14145,6 +14145,26 @@
    ],
    "status": "below",
    "hash": "a18d07b4"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-point-in-time-recovery": {
+   "title": "Amazon Aurora DSQL now supports point-in-time recovery",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-point-in-time-recovery/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-10T08:00:00.000Z",
+   "updated": null,
+   "summary": "Amazon Aurora DSQL is a serverless, distributed SQL database built for the highest levels of availability and virtually unlimited scale. With point-in-time recovery (PITR), you can now restore your Aurora DSQL cluster to any nanosecond within a configurable retention window of up to 35 days. PITR pr",
+   "first": "2026-12-11T02:36:04.718Z",
+   "score": 3,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now supports\"",
+    "+2 user steps \"you can\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "e3124c4e"
   }
  },
  "devices": {
@@ -14260,9 +14280,7 @@
    "outlets": [
     "Reuters",
     "Ars Technica",
-    "BleepingComputer",
-    "The Hacker News",
-    "Dark Reading"
+    "BleepingComputer"
    ],
    "techmeme": false,
    "category": "incident",
@@ -14270,7 +14288,7 @@
    "parkOnly": false,
    "last": "2026-12-11T00:26:09.000Z",
    "date": "2026-12-11T00:26:09.000Z",
-   "score": 13,
+   "score": 11,
    "post": "exchange-server-cve-2026-145693-owa-xss-mitigation"
   },
   "security:exchange server|88b499c": {

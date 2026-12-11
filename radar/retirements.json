@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-10T20:35:32.291Z",
+ "generated": "2026-12-11T02:36:24.666Z",
  "about": "Microsoft 365 / Azure / GitHub retirements for https://www.epifive.com/microsoft-365-retirements. Built by radar/retirements.mjs from official notices; see that file for sources and date rules.",
  "sources": {
-  "message-center": 112,
+  "message-center": 113,
   "azure": 81,
   "github": 3
  },
@@ -1072,6 +1072,23 @@
    "firstSeen": "2026-11-19T04:58:43.152Z"
   },
   {
+   "id": "MC1502773",
+   "source": "message-center",
+   "product": "power-platform",
+   "title": "Dynamics 365 Sales - Information regarding the retirement of the Dynamics 365 Sales Insights standalone add-on",
+   "date": "2026-11-01",
+   "precision": "day",
+   "dateText": "Effective November 1, 2026, the reservation option for Dynamics 365 Sales Insights standalone add-on licenses through Volume Licensing (VL) was discontinued.",
+   "dateBasis": "stated",
+   "affected": "Existing Sales Insights customers will retain access through the end of their current contract term, with no immediate disruption from this retirement. At renewal, the Sales Insights add-on will no longer be available.",
+   "action": "To prepare for this change: Before renewal, review your Dynamics 365 Sales licensing with your Microsoft account team or partner.",
+   "url": "https://admin.microsoft.com/#/MessageCenter/:/messages/MC1502773",
+   "mirror": "https://mc.merill.net/message/MC1502773",
+   "published": "2026-10-12T17:02:49Z",
+   "guide": null,
+   "firstSeen": "2026-12-11T02:36:24.666Z"
+  },
+  {
    "id": "MC1506728",
    "source": "message-center",
    "product": "entra",
@@ -2057,6 +2074,23 @@
    "published": "2026-07-15T21:23:40Z",
    "guide": "defender-cloud-apps-file-policies-purview-migration",
    "firstSeen": "2026-11-19T04:58:43.152Z"
+  },
+  {
+   "id": "MC1586949",
+   "source": "message-center",
+   "product": "power-platform",
+   "title": "Power Platform - Information regarding the deprecation of cross-environment comment import and export",
+   "date": "2027-01-11",
+   "precision": "day",
+   "dateText": "Starting January 11, 2027, the explicit actions to import and export comments on components will no longer be available in the following design experiences:",
+   "dateBasis": "stated",
+   "affected": "You can still add, view, and edit comments on components within an environment. However, you will no longer be able to import or export comments between environments.",
+   "action": "This message is for awareness, and no action is required. If you currently rely on this to pass context between environments, move that information to documentation, source control, or your ALM/DevOps pipeline instead.",
+   "url": "https://admin.microsoft.com/#/MessageCenter/:/messages/MC1586949",
+   "mirror": "https://mc.merill.net/message/MC1586949",
+   "published": "2026-12-10T16:39:25Z",
+   "guide": null,
+   "firstSeen": "2026-12-11T02:36:24.666Z"
   },
   {
    "id": "AZ549077",
