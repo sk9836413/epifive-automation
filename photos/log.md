@@ -29,3 +29,4 @@
 - 2026-12-08 | small-business-mfa-rollout-staff-checklist | slides 8 (planned) | fb: https://www.facebook.com/1428744796978054_122131070595497479 | ig: https://www.instagram.com/p/DgrW6qwnIUg/
 - 2026-12-09 | claude-prompts-for-work-copy-paste | slides 8 (planned) | fb: https://www.facebook.com/1428744796978054_122131349025497479 | ig: https://www.instagram.com/p/Dgt6XdplA84/
 - 2026-12-10 | iphone-storage-full-system-data-what-to-delete | slides 7 (planned) | fb: https://www.facebook.com/1428744796978054_122131787397497479 | ig: https://www.instagram.com/p/Dgwhc8CFyik/
+- 2026-12-11 | ai-hallucinations-verification-checklist-business | slides 7 (planned) | fb: https://www.facebook.com/1428744796978054_122132086071497479 | ig: https://www.instagram.com/p/DgzGrVxIVms/
