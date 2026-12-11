@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-11T10:37:18.230Z",
+ "lastScan": "2026-12-11T11:31:33.034Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -4356,81 +4356,6 @@
    ],
    "status": "below",
    "hash": "26e7df9a"
-  },
-  "https://blogs.vmware.com/cloud-foundation/2026/12/08/introducing-the-vcf-recovery-coordinator": {
-   "title": "Introducing the VCF Recovery Coordinator",
-   "link": "https://blogs.vmware.com/cloud-foundation/2026/12/08/introducing-the-vcf-recovery-coordinator/",
-   "source": "vmware-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-08T10:24:04.000Z",
-   "updated": null,
-   "summary": "During a VCF recovery, there’s plenty to keep track of. Which tasks can run together? What’s still waiting on a dependency? If a task fails, where do you pick up again? The VCF Recovery Coordinator is a PowerShell UI that brings the recovery plan, its inputs and live PowerShell output into one place",
-   "first": "2026-12-08T11:21:18.659Z",
-   "score": 5,
-   "reasons": [
-    "-1 source vmware-blog",
-    "+2 launch \"Introducing\"",
-    "+2 user steps \"You can\"",
-    "+1 plans/price/availability \"plan\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "d4fcd083"
-  },
-  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64151": {
-   "title": "State Government Securities - Full Auction Result",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64151",
-   "source": "rbi-press",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-12-08T16:30:00.000Z",
-   "updated": null,
-   "summary": "The result of the auction of State Government Securities held on December 08, 2026 is as under: (Amount in ₹ Crore) ASSAM SGS 2037 BIHAR SGS 2044 BIHAR SGS 2051* CHHATTISGARH SGS 2036 & Notified Amount 1000 2000 2000 1000 Tenor Re-issue of 8.10% ASSAM SGS 2037 issued on 14-OCT-2026 Re-issue of 8.10%",
-   "first": "2026-12-08T11:21:18.659Z",
-   "score": 0,
-   "reasons": [
-    "-1 source rbi-press",
-    "+1 plans/price/availability \"Price\"",
-    "re-scored (was -1)"
-   ],
-   "status": "below",
-   "hash": "4bf46814"
-  },
-  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64150": {
-   "title": "RBI issues Draft Amendment Directions for ‘Disclosure of Interest Rates on Loans by Regulated Entities’",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64150",
-   "source": "rbi-press",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-12-08T16:05:00.000Z",
-   "updated": null,
-   "summary": "Reserve Bank has issued certain instructions on matters related to disclosure of interest rates on loans extended by banks. Further, certain instructions on disclosure of interest rates have been issued specifically in microfinance loans to all regulated entities (REs). It has been decided to review",
-   "first": "2026-12-08T11:21:18.659Z",
-   "score": 0,
-   "reasons": [
-    "-1 source rbi-press",
-    "+1 plans/price/availability \"India\""
-   ],
-   "status": "below",
-   "hash": "c07829d6"
-  },
-  "https://news.sap.com/2026/12/first-un-youth-townhall-prepare-next-generation-ai-shaped-future": {
-   "title": "SAP Is Part of the First United Nations Youth Townhall to Prepare the Next Generation for an AI-Shaped Future",
-   "link": "https://news.sap.com/2026/12/first-un-youth-townhall-prepare-next-generation-ai-shaped-future/",
-   "source": "sap-news",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-08T11:15:00.000Z",
-   "updated": null,
-   "summary": "The UN Youth Office is hosting its inaugural Youth Townhall in Heidelberg, Germany.",
-   "first": "2026-12-08T11:21:18.659Z",
-   "score": -1,
-   "reasons": [
-    "-1 source sap-news"
-   ],
-   "status": "below",
-   "hash": "f71b6b7c"
   },
   "https://bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday": {
    "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
@@ -14048,6 +13973,99 @@
    ],
    "status": "queued",
    "hash": "e121873b"
+  },
+  "https://bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident": {
+   "title": "GitHub says hackers breached 4,300 internal repos in May incident",
+   "link": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-11T10:58:58.000Z",
+   "updated": null,
+   "summary": "In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident. [...]",
+   "first": "2026-12-11T11:31:33.034Z",
+   "score": 11,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+3 incident \"hackers\"",
+    "+3 major platform (github)",
+    "+2 large scale \"4,300 internal repos\"",
+    "+1 user data or credentials exposed",
+    "+1 category (Security)"
+   ],
+   "status": "queued",
+   "hash": "83e416ec"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64180": {
+   "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64180",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-11T17:00:00.000Z",
+   "updated": null,
+   "summary": "1. Reserve Bank of India - Liabilities and Assets* (₹ Crore) Item 2025 2026 Variation Dec. 5 Nov. 27 Dec. 4 Week Year 1 2 3 4 5 4 Loans and Advances 4.1 Central Government 0 0 0 0 0 4.2 State Governments 40349 15934 34444 18509 -5906 * Data are provisional; difference, if any, is due to rounding off",
+   "first": "2026-12-11T11:31:33.034Z",
+   "score": 1,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 niche (exchange)",
+    "+1 plans/price/availability \"India\""
+   ],
+   "status": "below",
+   "hash": "877f2312"
+  },
+  "https://blogs.vmware.com/cloud-foundation/2026/12/11/simplifying-kubernetes-deployment-with-vmware-vsphere-kubernetes-service-quickstart": {
+   "title": "Simplifying Kubernetes Deployment with VMware vSphere Kubernetes Service Quickstart",
+   "link": "https://blogs.vmware.com/cloud-foundation/2026/12/11/simplifying-kubernetes-deployment-with-vmware-vsphere-kubernetes-service-quickstart/",
+   "source": "vmware-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-11T10:14:04.000Z",
+   "updated": null,
+   "summary": "Standing up a production-ready Kubernetes environment on vSphere just got even faster. VMware Cloud Foundation (VCF) 9.1.2 introduces the VMware vSphere Kubernetes Service (VKS) Quickstart wizard, a guided workflow that brings Supervisor activation, Kubernetes cluster creation, and supporting servic",
+   "first": "2026-12-11T11:31:33.034Z",
+   "score": 1,
+   "reasons": [
+    "-1 source vmware-blog",
+    "+2 launch \"introduces\""
+   ],
+   "status": "below",
+   "hash": "98c7d873"
+  },
+  "https://news.sap.com/2026/12/sap-cx-wins-trustradius-buyers-choice-2027-unveiling-the-sap-autonomous-enterprise": {
+   "title": "SAP CX Wins TrustRadius Buyer’s Choice 2027: Unveiling the SAP Autonomous Enterprise",
+   "link": "https://news.sap.com/2026/12/sap-cx-wins-trustradius-buyers-choice-2027-unveiling-the-sap-autonomous-enterprise/",
+   "source": "sap-news",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-11T11:15:00.000Z",
+   "updated": null,
+   "summary": "The award is earned through authentic, verified customer feedback.",
+   "first": "2026-12-11T11:31:33.034Z",
+   "score": -1,
+   "reasons": [
+    "-1 source sap-news"
+   ],
+   "status": "below",
+   "hash": "9d1cc089"
+  },
+  "https://elevenlabs.io/blog/impact-album": {
+   "title": "ElevenLabs debuts its first compilation album composed entirely of voices restored by AI",
+   "link": "https://elevenlabs.io/blog/impact-album",
+   "source": "elevenlabs-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-11T12:00:00.000Z",
+   "updated": null,
+   "summary": "ElevenLabs releases Impact Album, Volume 1 on ElevenMusic, with seven artists singing in voices restored or created by AI after voice loss.",
+   "first": "2026-12-11T11:31:33.034Z",
+   "score": -2,
+   "reasons": [
+    "-2 source elevenlabs-blog"
+   ],
+   "status": "below",
+   "hash": "21e6adc7"
   }
  },
  "devices": {
@@ -14134,7 +14152,7 @@
    "first": "2026-12-07T06:16:00.000Z",
    "decision": "covered",
    "key": "security:microsoft",
-   "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+   "title": "Microsoft issues emergency fix for critical flaw under active attack",
    "titles": [
     "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
     "Microsoft Warns of Exploited Exchange Zero-Day",
@@ -14159,20 +14177,19 @@
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS05lZTh0UHZjTlk5RXZWbm9LVGpPTFRwb0FNcWFGS1lpdXhQZVRXSW1kazRLaThMTUxjNnNDMUN1dlh1NGJhTHJCcDR3NnNQY3NVU1V4eG15Z29SV3dXejBQOG5VUEExemVZRTg3NWozYVFlNGlYZU9xREZvU2piNmJyOVBjWVR4Wl90akhlclUtWm4tUGZFWnhIZENTRlQ5YkV5NkpsaGVQOFc4QnRLRGw2UQ?oc=5",
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRmJjM0JKS09HZFo2aDBsbEI4bnVxSkxTNWdqa012SWo4bTFiSHlMNVRlTzJnUzJNUDY4aXNTa21GUmdvNGhlMWpHdk1oQ2ZIcGk2SkZBcWR1WDY1NTYtUWpJbWRIS3hoenVxSTVEVExjcmdJVkZrRERab09UTk5xQm5kbWNWUzRlV1dNeTZJcmxGRUNGQkE2NFFOZFZVeGMz0gGmAUFVX3lxTE54R2FqNmd1TXlvakZZNHNIaXV2NWxFcFdnSllkTVdYTlJfaVRhcFYxTEFDVGU1U3BINmZ6Njd5ZzY0ekh1UjdQQXluWW16T3phYkhNN21yNlpMdFZRQm9rX3E3QnlJQlJOZ0ZubS1rbkFMODh2aXNMbWNJRjZjU2hlZDlkU2R1bmVwamg2UjBsdEJxTnBqQUNxZmlwV0ZWaGxVR240cmc?oc=5"
    ],
-   "link": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQTk5b2dVSXV3T0loa0xlSkdIQm44T2UwMXppQXVWVGFjdXhLaktUVHd2ekp6S0xvWkZKYmlEaXRmQ1pXbHFFT0J2UXJxMDhGMF8wQklWeC1JcFlLTUpFbktzbnFNLU5oUnQ5czh4Sm1wWDBHYVdSZm1zQ204aVVKSU10YVlKVnppQS1uenc1cEZUcE45MlBobUpsTUlYWVZTaXcyUVljY19vVFlqWnc?oc=5",
    "outlets": [
     "Reuters",
     "Ars Technica",
-    "BleepingComputer",
-    "The Hacker News"
+    "BleepingComputer"
    ],
    "techmeme": false,
    "category": "incident",
    "topic": "security-identity",
    "parkOnly": false,
-   "last": "2026-12-11T05:03:00.000Z",
-   "date": "2026-12-11T05:03:00.000Z",
-   "score": 12,
+   "last": "2026-12-11T09:29:07.000Z",
+   "date": "2026-12-11T09:29:07.000Z",
+   "score": 11,
    "post": "exchange-server-cve-2026-145693-owa-xss-mitigation"
   },
   "milestone:meta|c6cb8186": {
