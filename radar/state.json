@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-11T19:38:48.817Z",
+ "lastScan": "2026-12-11T20:11:22.481Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -12946,12 +12946,14 @@
     "+2 exploited \"0-Day\"",
     "+2 user action \"Patch\""
    ],
-   "status": "writing",
+   "status": "published",
    "hash": "e121873b",
    "kind": "new",
    "extra": false,
    "taskAt": "2026-12-11T19:38:48.817Z",
-   "attempts": 1
+   "attempts": 1,
+   "slug": "sharepoint-cve-2026-56164-netscaler-flashhill-check",
+   "resultAt": "2026-12-11T19:49:08.189Z"
   },
   "https://bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident": {
    "title": "GitHub says hackers breached 4,300 internal repos in May incident",
@@ -12972,8 +12974,12 @@
     "+1 user data or credentials exposed",
     "+1 category (Security)"
    ],
-   "status": "queued",
-   "hash": "83e416ec"
+   "status": "writing",
+   "hash": "83e416ec",
+   "kind": "new",
+   "extra": true,
+   "taskAt": "2026-12-11T20:11:22.481Z",
+   "attempts": 1
   },
   "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64180": {
    "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
@@ -14071,6 +14077,64 @@
    "hash": "6e703809",
    "status": "parked",
    "parkedAt": "2026-12-11T19:38:48.817Z"
+  },
+  "https://openai.com/index/introducing-gpt-6-3-astra": {
+   "title": "Introducing GPT‑6.3 Astra",
+   "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "source": "openai-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-11T19:00:00.000Z",
+   "updated": null,
+   "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+   "first": "2026-12-11T20:11:22.481Z",
+   "score": 7,
+   "reasons": [
+    "+2 source openai-news",
+    "+2 launch \"Introducing\"",
+    "+1 launch in the headline",
+    "+2 category (Product)"
+   ],
+   "status": "below",
+   "hash": "11d57f6c"
+  },
+  "https://microsoft.ai/news/microsoft-ignite-2026-mai-keynote": {
+   "title": "Microsoft ignite 2026 mai keynote",
+   "link": "https://microsoft.ai/news/microsoft-ignite-2026-mai-keynote/",
+   "source": "microsoft-ai",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-11T20:03:06.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-11T20:11:22.481Z",
+   "score": -3,
+   "reasons": [
+    "-3 corporate/announcement \"keynote\""
+   ],
+   "status": "below",
+   "hash": "13ce02cf"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-sign-in-vpc-govcloud-us": {
+   "title": "AWS Sign-In now supports interface VPC endpoints in AWS GovCloud (US) Regions",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-sign-in-vpc-govcloud-us/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-11T08:00:00.000Z",
+   "updated": null,
+   "summary": "AWS Sign-In now supports interface VPC endpoints in the AWS GovCloud (US-East) and AWS GovCloud (US-West) Regions. You can access AWS Sign-In endpoints from your Amazon VPC or connected on-premises network without sending sign-in traffic over the public internet. You can use VPC endpoint policies to",
+   "first": "2026-12-11T20:11:22.481Z",
+   "score": 4,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now supports\"",
+    "+2 user steps \"You can\"",
+    "+1 plans/price/availability \"Regions\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "751822da"
   }
  },
  "devices": {
@@ -14187,7 +14251,6 @@
    "outlets": [
     "Reuters",
     "Ars Technica",
-    "ZDNet",
     "BleepingComputer",
     "The Hacker News"
    ],
@@ -14195,9 +14258,9 @@
    "category": "incident",
    "topic": "security-identity",
    "parkOnly": false,
-   "last": "2026-12-11T05:03:00.000Z",
-   "date": "2026-12-11T05:03:00.000Z",
-   "score": 13,
+   "last": "2026-12-11T13:37:00.000Z",
+   "date": "2026-12-11T13:37:00.000Z",
+   "score": 12,
    "post": "exchange-server-cve-2026-145693-owa-xss-mitigation"
   },
   "milestone:meta|c6cb8186": {
@@ -14584,6 +14647,33 @@
    "date": "2026-12-11T19:25:01.000Z",
    "score": 11,
    "ref": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement"
+  },
+  "security:github|bf06d6de": {
+   "first": "2026-12-11T10:58:58.000Z",
+   "decision": "radar queued",
+   "key": "security:github",
+   "title": "GitHub says hackers breached 4,300 internal repos in May incident",
+   "titles": [
+    "GitHub says hackers breached 4,300 internal repos in May incident",
+    "GitHub confirms hackers took limited enterprise customer data in a May breach and says they copied ~4,300 internal repos, ~500 more than first reported"
+   ],
+   "links": [
+    "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+    "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/"
+   ],
+   "link": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+   "outlets": [
+    "BleepingComputer",
+    "SecurityWeek"
+   ],
+   "techmeme": true,
+   "category": "incident",
+   "topic": "security-identity",
+   "parkOnly": false,
+   "last": "2026-12-11T19:55:02.000Z",
+   "date": "2026-12-11T19:55:02.000Z",
+   "score": 11,
+   "ref": "https://bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident"
   }
  },
  "missedCheck": {
