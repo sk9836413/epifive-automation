@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-11T20:11:22.481Z",
+ "lastScan": "2026-12-11T20:38:51.716Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -4701,23 +4701,6 @@
    "status": "below",
    "hash": "5835efbc"
   },
-  "https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga": {
-   "title": "New Lightfield detector, fewer Google false positives",
-   "link": "https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga/",
-   "source": "github-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-08T19:32:08.000Z",
-   "updated": null,
-   "summary": "This update expands secret scanning's detection coverage: The post New Lightfield detector, fewer Google false positives appeared first on The GitHub Blog .",
-   "first": "2026-12-08T20:26:02.910Z",
-   "score": -1,
-   "reasons": [
-    "-1 source github-changelog"
-   ],
-   "status": "below",
-   "hash": "c984833d"
-  },
   "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1": {
    "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
    "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
@@ -4739,42 +4722,6 @@
    "status": "update-candidate",
    "hash": "b46c307f",
    "post": "cisco-expressway-cve-2026-76466-exploited-patch"
-  },
-  "https://changelog.shopify.com/posts/analytics-can-now-count-sessions-that-browser-tracking-misses": {
-   "title": "Analytics can now count sessions that browser tracking misses",
-   "link": "https://changelog.shopify.com/posts/analytics-can-now-count-sessions-that-browser-tracking-misses",
-   "source": "shopify-changelog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-08T20:00:00.000Z",
-   "updated": null,
-   "summary": "What's changing Currently, Shopify counts a session, a visit to your store, when tracking runs in the shopper's browser. Sometimes that tracking doesn't run, for example when an ad blocker or privacy setting stops it, or the page loads slowly, even though the shopper really did visit your store. Sta",
-   "first": "2026-12-08T20:26:02.910Z",
-   "score": -2,
-   "reasons": [
-    "-2 source shopify-changelog"
-   ],
-   "status": "below",
-   "hash": "c084fbb5"
-  },
-  "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development": {
-   "title": "How CentralSquare builds and tests software with AI-driven development",
-   "link": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/",
-   "source": "aws-ml-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-08T19:52:51.000Z",
-   "updated": null,
-   "summary": "CentralSquare Technologies applied the AI-Driven Development Lifecycle across five hands-on AWS workshops, using Kiro and Claude Code with Anthropic Claude models on Amazon Bedrock. Learn the practices their engineering teams used to bring AI into real work, and where the approach did not fit.",
-   "first": "2026-12-08T20:26:02.910Z",
-   "score": -5,
-   "reasons": [
-    "-3 source aws-ml-blog",
-    "+2 niche (claude)",
-    "-4 customer story"
-   ],
-   "status": "below",
-   "hash": "6575836c"
   },
   "https://openai.com/index/vulnerability-response-with-ai": {
    "title": "Scaling a coordinated response to critical vulnerabilities",
@@ -12974,12 +12921,14 @@
     "+1 user data or credentials exposed",
     "+1 category (Security)"
    ],
-   "status": "writing",
+   "status": "published",
    "hash": "83e416ec",
    "kind": "new",
    "extra": true,
    "taskAt": "2026-12-11T20:11:22.481Z",
-   "attempts": 1
+   "attempts": 1,
+   "slug": "github-may-2026-incident-4300-repos-what-to-check",
+   "resultAt": "2026-12-11T20:25:28.851Z"
   },
   "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64180": {
    "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
@@ -14135,6 +14084,26 @@
    ],
    "status": "below",
    "hash": "751822da"
+  },
+  "https://salesforce.com/blog/missionforce-foundry": {
+   "title": "Introducing Missionforce Foundry – The Sovereign AI Stack that secures your mission",
+   "link": "https://www.salesforce.com/blog/missionforce-foundry/",
+   "source": "salesforce-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-11T20:17:11.000Z",
+   "updated": null,
+   "summary": "At NVIDIA GTC Washington, D.C., Salesforce announced Missionforce Foundry, a sovereign AI platform that lets government agencies and regulated enterprises build, own, and deploy AI inside their own boundary. Foundry turns your agency’s…",
+   "first": "2026-12-11T20:38:51.716Z",
+   "score": -1,
+   "reasons": [
+    "-1 source salesforce-blog",
+    "+2 launch \"Introducing\"",
+    "+1 launch in the headline",
+    "-3 corporate/announcement \"mission\""
+   ],
+   "status": "below",
+   "hash": "63f4501e"
   }
  },
  "devices": {
