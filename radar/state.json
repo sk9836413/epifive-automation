@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-11T14:16:38.651Z",
+ "lastScan": "2026-12-11T14:43:56.924Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -4335,75 +4335,6 @@
    ],
    "status": "below",
    "hash": "c35bd402"
-  },
-  "https://news.lenovo.com/technical-edge-lenovo-360-tech-connect-symposium-26": {
-   "title": "Power your technical edge: Inside Lenovo 360 Tech Connect Symposium ’26",
-   "link": "https://news.lenovo.com/technical-edge-lenovo-360-tech-connect-symposium-26/",
-   "source": "lenovo-news",
-   "topic": "laptops-hardware",
-   "category": "launch",
-   "date": "2026-12-08T14:00:43.000Z",
-   "updated": null,
-   "summary": "From AI economics to the engineering behind liquid cooling, Lenovo’s technical partner community came together in North America and Europe & META to get closer to the decisions shaping customer projects.",
-   "first": "2026-12-08T14:16:49.994Z",
-   "score": 0,
-   "reasons": [],
-   "status": "below",
-   "hash": "d4c461f"
-  },
-  "https://news.lenovo.com/pressroom/press-releases/motorola-celebrates-the-pantone-color-of-the-year-2027": {
-   "title": "Motorola celebrates the Pantone Color of the Year 2027 as Pantone partnership expands across Lenovo",
-   "link": "https://news.lenovo.com/pressroom/press-releases/motorola-celebrates-the-pantone-color-of-the-year-2027/",
-   "source": "lenovo-news",
-   "topic": "laptops-hardware",
-   "category": "launch",
-   "date": "2026-12-08T14:00:21.000Z",
-   "updated": null,
-   "summary": "Alongside Pantone, Motorola, a Lenovo company, is celebrating the Pantone Color of the Year 2027, PANTONE 14-4812 Aqua Splash.",
-   "first": "2026-12-08T14:16:49.994Z",
-   "score": -4,
-   "reasons": [
-    "-4 customer story"
-   ],
-   "status": "below",
-   "hash": "d7870fe2"
-  },
-  "https://docker.com/blog/docker-sandboxes-aider": {
-   "title": "How to Use Docker Sandboxes with Aider",
-   "link": "https://www.docker.com/blog/docker-sandboxes-aider/",
-   "source": "docker-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-08T14:00:00.000Z",
-   "updated": null,
-   "summary": "Run Aider in Docker Sandboxes with a credentials kit that keeps your API key on the host, and use clone mode so agent-written Git hooks never reach your repo.",
-   "first": "2026-12-08T14:16:49.994Z",
-   "score": -2,
-   "reasons": [
-    "-1 source docker-blog",
-    "+1 niche (agent)",
-    "+2 user steps \"How to\"",
-    "-4 customer story"
-   ],
-   "status": "below",
-   "hash": "b804467a"
-  },
-  "https://salesforce.com/blog/ai-roi": {
-   "title": "AI ROI: What You Pay For, What You Cap, and What You Get Back",
-   "link": "https://www.salesforce.com/blog/ai-roi/",
-   "source": "salesforce-blog",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-08T14:00:00.000Z",
-   "updated": null,
-   "summary": "Is your AI tool delivering more or less value than what it costs? Here's a straightforward guide to understanding what you pay for, what you cap, and what you get back with AI.",
-   "first": "2026-12-08T14:16:49.994Z",
-   "score": -1,
-   "reasons": [
-    "-1 source salesforce-blog"
-   ],
-   "status": "below",
-   "hash": "b2556f9f"
   },
   "https://bitwarden.com/blog/credential-management-in-the-enterprise": {
    "title": "DO NOT PUBLISH without kasey (12/8/26) Beyond passwords: a complete approach to enterprise credential management",
@@ -14173,6 +14104,23 @@
    ],
    "status": "below",
    "hash": "fd74b086"
+  },
+  "https://ninjaone.com/blog/nemesiis-cve-2026-142748": {
+   "title": "NemesIIS (CVE-2026-142748): What to do today, and why patching isn’t the last step",
+   "link": "https://www.ninjaone.com/blog/nemesiis-cve-2026-142748/",
+   "source": "ninjaone-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-11T13:27:54.000Z",
+   "updated": null,
+   "summary": "On December 8, Microsoft fixed NemesIIS (CVE-2026-142748), a critical (CVSS 9.8) remote code execution flaw in classic ASP.NET on the .NET Framework. An attacker needs no login, no click, and no special configuration. One crafted web request to a vulnerable IIS server is enough. Attacks began Decemb",
+   "first": "2026-12-11T14:43:56.924Z",
+   "score": -1,
+   "reasons": [
+    "-1 source ninjaone-blog"
+   ],
+   "status": "below",
+   "hash": "f21d3b28"
   }
  },
  "devices": {

@@ -2,7 +2,7 @@
  "date": "2026-12-11",
  "title": "Tech news today, 11 December 2026",
  "published": "2026-12-10T18:34:41.740Z",
- "updated": "2026-12-11T13:43:56.939Z",
+ "updated": "2026-12-11T14:43:56.924Z",
  "items": [
   {
    "id": "4b0a8343",
@@ -1436,7 +1436,36 @@
    "ai": null,
    "score": 4,
    "story": null
+  },
+  {
+   "id": "8dd94283",
+   "key": "https://ninjaone.com/blog/nemesiis-cve-2026-142748",
+   "time": "2026-12-11T13:27:54.000Z",
+   "seen": "2026-12-11T14:43:56.924Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "NemesIIS (CVE-2026-142748): What to do today, and why patching isn’t the last step",
+   "summary": "On December 8, Microsoft fixed NemesIIS (CVE-2026-142748), a critical (CVSS 9.8) remote code execution flaw in classic ASP.NET on the .NET Framework. An attacker needs no login, no click, and no special configuration. One crafted web request to a vulnerable IIS server is enough. Attacks began December 9, and CISA added the flaw to its […]",
+   "lines": [
+    "Microsoft fixed NemesIIS (CVE-2026-142748) on December 8, a critical (CVSS 9.8) remote code execution flaw in classic ASP.NET on the .NET Framework.",
+    "No login, click, or special configuration is needed; one crafted web request to a vulnerable IIS server is enough. Attacks began December 9.",
+    "Since the headline says patching is not the last step, IT teams should check affected IIS servers beyond applying the fix."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "NinjaOne Blog",
+    "url": "https://www.ninjaone.com/blog/nemesiis-cve-2026-142748/"
+   },
+   "sourceId": "ninjaone-blog",
+   "sourceMax": 1,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "50 technology updates from official sources, updated hourly: SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit; GitHub says hackers breached 4,300 internal repos in May incident; Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution"
+ "description": "51 technology updates from official sources, updated hourly: SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit; GitHub says hackers breached 4,300 internal repos in May incident; Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution"
 }
