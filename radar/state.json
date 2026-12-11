@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-11T12:37:26.739Z",
+ "lastScan": "2026-12-11T13:16:56.579Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -10032,8 +10032,9 @@
     "+1 plans/price/availability \"plan\"",
     "+1 autocomplete (3)"
    ],
-   "status": "below",
-   "hash": "b127231f"
+   "status": "parked",
+   "hash": "b127231f",
+   "parkedAt": "2026-12-11T13:16:56.579Z"
   },
   "https://mc.merill.net/message/MC1585921": {
    "title": "MC1585921: Update a shared deck without restarting PowerPoint Live in Microsoft Teams",
@@ -14075,14 +14076,16 @@
    "category": "launch",
    "date": "2026-12-11T17:40:00.000Z",
    "updated": null,
-   "summary": "",
+   "summary": "The following 27 Non-Banking Financial Companies (NBFC) have surrendered the Certificate of Registration (CoR) granted to them by the Reserve Bank of India (RBI). The RBI, in exercise of powers conferred on it under Section 45-IA (6) of the Reserve Bank of India Act, 1934, has therefore cancelled th",
    "first": "2026-12-11T12:37:26.739Z",
-   "score": -1,
+   "score": 0,
    "reasons": [
-    "-1 source rbi-press"
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"India\"",
+    "re-scored (was -1)"
    ],
    "status": "below",
-   "hash": "17d15112"
+   "hash": "4b103e13"
   },
   "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64184": {
    "title": "Reserve Bank of India imposes monetary penalty on Globe Fincap Limited",
@@ -14155,6 +14158,80 @@
    ],
    "status": "below",
    "hash": "79996fb1"
+  },
+  "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html": {
+   "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+   "link": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-11T12:00:03.000Z",
+   "updated": null,
+   "summary": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported. Affected customers were notified yesterday, when the Microsoft-owned developer ",
+   "first": "2026-12-11T13:16:56.579Z",
+   "score": 11,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"Data Exposure\"",
+    "+3 major platform (github)",
+    "+2 large scale \"4,300 Internal Repositories\"",
+    "+1 user data or credentials exposed",
+    "+1 autocomplete (6)"
+   ],
+   "status": "queued",
+   "hash": "49ef7eee"
+  },
+  "https://news.lenovo.com/referee-view-powered-ai-defining-broadcast-innovations-fifa-world-cup-2026": {
+   "title": "Referee View, powered by Lenovo AI, became one of the defining broadcast innovations of FIFA World Cup 2026™",
+   "link": "https://news.lenovo.com/referee-view-powered-ai-defining-broadcast-innovations-fifa-world-cup-2026/",
+   "source": "lenovo-news",
+   "topic": "laptops-hardware",
+   "category": "launch",
+   "date": "2026-12-11T13:00:12.000Z",
+   "updated": null,
+   "summary": "The technology transformed fast-moving body camera footage into smooth, broadcast-quality video in real time.",
+   "first": "2026-12-11T13:16:56.579Z",
+   "score": -4,
+   "reasons": [
+    "-4 customer story"
+   ],
+   "status": "below",
+   "hash": "39145124"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64188": {
+   "title": "Auction of State Government Securities",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64188",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-11T18:40:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-11T13:16:56.579Z",
+   "score": -1,
+   "reasons": [
+    "-1 source rbi-press"
+   ],
+   "status": "below",
+   "hash": "4edf8eb3"
+  },
+  "https://blog.scalefusion.com/step-up-authentication": {
+   "title": "Step-Up Authentication: How to Protect Sensitive Actions",
+   "link": "https://blog.scalefusion.com/step-up-authentication/",
+   "source": "scalefusion-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-11T13:08:19.000Z",
+   "updated": null,
+   "summary": "Step-up authentication is a policy-driven process that raises the authentication assurance of an existing session when a higher level is required. Applications may also require fresh authentication before sensitive actions, although reauthentication does not necessarily increase the session’s assura",
+   "first": "2026-12-11T13:16:56.579Z",
+   "score": 0,
+   "reasons": [
+    "-2 source scalefusion-blog",
+    "+2 user steps \"How to\""
+   ],
+   "status": "below",
+   "hash": "8b5e6bd9"
   }
  },
  "devices": {
@@ -14202,7 +14279,8 @@
   "2026-12-11": [
    "Apple rolls out iPhone purchases with Managed Financing, starting with South Afr",
    "YouTube debuts a books landing page with free audiobooks, \"BookTube\" content, an",
-   "Apple releases HomeView 27.3, adding support for third-party \"conversational app"
+   "Apple releases HomeView 27.3, adding support for third-party \"conversational app",
+   "Work with Word, Excel and PowerPoint files in the GitHub Copilot app"
   ]
  },
  "trends": {
@@ -14645,21 +14723,45 @@
   }
  },
  "missedCheck": {
-  "day": "2026-12-10",
-  "at": "2026-12-10T13:16:58.483Z",
-  "checked": 3,
-  "covered": 1,
+  "day": "2026-12-11",
+  "at": "2026-12-11T13:16:56.579Z",
+  "checked": 9,
+  "covered": 3,
   "items": [
    {
     "title": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
     "link": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
     "why": "below, score 9, github-changelog",
-    "parked": false
+    "parked": true
    },
    {
     "title": "Bringing context to Gemini agent: Introducing 20+ partner plugins and 300+ connectors",
     "link": "https://cloud.google.com/blog/topics/partners/introducing-partner-plugins/",
     "why": "below, score 8, gcloud-blog",
+    "parked": false
+   },
+   {
+    "title": "Get more done in Chrome with 3 updates to skills",
+    "link": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+    "why": "below, score 8, gemini-blog",
+    "parked": false
+   },
+   {
+    "title": "Configure Windows quality update experience during OOBE",
+    "link": "https://techcommunity.microsoft.com/t5/windows-it-pro-blog/configure-windows-quality-update-experience-during-oobe/ba-p/4580795",
+    "why": "below, score 8, tc-windows-itpro",
+    "parked": false
+   },
+   {
+    "title": "Introducing the new DDM available app experience in Microsoft Intune",
+    "link": "https://techcommunity.microsoft.com/t5/intune-customer-success/introducing-the-new-ddm-available-app-experience-in-microsoft/ba-p/4580816",
+    "why": "below, score 8, tc-intune",
+    "parked": false
+   },
+   {
+    "title": "Introducing desktop onboarding for Windows Autopilot device preparation",
+    "link": "https://techcommunity.microsoft.com/t5/intune-customer-success/introducing-desktop-onboarding-for-windows-autopilot-device/ba-p/4580811",
+    "why": "below, score 8, tc-intune",
     "parked": false
    }
   ]
