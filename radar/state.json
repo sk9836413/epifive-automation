@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-11T14:43:56.924Z",
+ "lastScan": "2026-12-11T15:37:55.005Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -4336,113 +4336,6 @@
    "status": "below",
    "hash": "c35bd402"
   },
-  "https://bitwarden.com/blog/credential-management-in-the-enterprise": {
-   "title": "DO NOT PUBLISH without kasey (12/8/26) Beyond passwords: a complete approach to enterprise credential management",
-   "link": "https://bitwarden.com/blog/credential-management-in-the-enterprise/",
-   "source": "bitwarden-blog",
-   "topic": "security-identity",
-   "category": "launch",
-   "date": "2026-12-08T00:00:00.000Z",
-   "updated": null,
-   "summary": "Your workforce applications are diverse and one poorly managed credential could have severe consequences. It’s time for stronger credential management.",
-   "first": "2026-12-08T14:43:59.617Z",
-   "score": -1,
-   "reasons": [
-    "-1 source bitwarden-blog"
-   ],
-   "status": "below",
-   "hash": "a95c0a54"
-  },
-  "https://bitwarden.com/blog/additional-enterprise-options-for-least-privileged-access-control": {
-   "title": "DO NOT PUBLISH without kasey (12/8/26) Enterprise options for least privilege security access control systems",
-   "link": "https://bitwarden.com/blog/additional-enterprise-options-for-least-privileged-access-control/",
-   "source": "bitwarden-blog",
-   "topic": "security-identity",
-   "category": "launch",
-   "date": "2026-12-08T00:00:00.000Z",
-   "updated": null,
-   "summary": "Collections are the backbone of sharing in Bitwarden. Learn about the flexibility in collections management and configurations that allow owners to choose how much, or how little, access admins and users have.",
-   "first": "2026-12-08T14:43:59.617Z",
-   "score": -1,
-   "reasons": [
-    "-1 source bitwarden-blog"
-   ],
-   "status": "below",
-   "hash": "ddad48f4"
-  },
-  "https://bitwarden.com/blog/bitwarden-privileged-controls-now-available": {
-   "title": "Privileged Controls now built into Bitwarden apps employees use every day",
-   "link": "https://bitwarden.com/blog/bitwarden-privileged-controls-now-available/",
-   "source": "bitwarden-blog",
-   "topic": "security-identity",
-   "category": "launch",
-   "date": "2026-12-08T00:00:00.000Z",
-   "updated": null,
-   "summary": "Now available for Bitwarden Enterprise plans, Bitwarden Privileged Controls empowers organizations of all sizes to quickly secure privileged and business-critical accounts without the complexity of legacy PAM solutions.",
-   "first": "2026-12-08T14:43:59.617Z",
-   "score": 2,
-   "reasons": [
-    "-1 source bitwarden-blog",
-    "+2 launch \"Now available\"",
-    "+1 plans/price/availability \"plans\""
-   ],
-   "status": "below",
-   "hash": "4bcd58a4"
-  },
-  "https://sophos.com/en-us/security-advisories/sophos-sa-20261102-linux-kernel-tcp": {
-   "title": "Advisory: Linux Kernel TCP Vulnerability (CVE-2026-98432)",
-   "link": "https://www.sophos.com/en-us/security-advisories/sophos-sa-20261102-linux-kernel-tcp",
-   "source": "sophos-advisories",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-08T00:00:00.000Z",
-   "updated": null,
-   "summary": "Severity: High CVE: CVE-2026-98432 First Published: Mon, 02 Nov 2026 16:00:00 GMT Updated: Tue, 08 Dec 2026 00:00:00 GMT Publication ID: sophos-sa-20261102-linux-kernel-tcp Article Version: 7",
-   "first": "2026-12-08T14:43:59.617Z",
-   "score": 3,
-   "reasons": [
-    "-1 source sophos-advisories",
-    "+2 vulnerability \"Vulnerability\"",
-    "+2 user action \"Advisory\""
-   ],
-   "status": "below",
-   "hash": "9477c1c2"
-  },
-  "https://blog.scalefusion.com/identity-fabric": {
-   "title": "What Is an Identity Fabric? How It Works, Use Cases, and Implementation",
-   "link": "https://blog.scalefusion.com/identity-fabric/",
-   "source": "scalefusion-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-08T14:26:26.000Z",
-   "updated": null,
-   "summary": "An identity fabric is an architectural approach that connects identity data, lifecycle workflows, governance, authentication, authorization, and access enforcement across an organization’s systems. When employees change roles or leave an organization, IT and security teams may need to update directo",
-   "first": "2026-12-08T14:43:59.617Z",
-   "score": -6,
-   "reasons": [
-    "-2 source scalefusion-blog",
-    "-4 customer story"
-   ],
-   "status": "below",
-   "hash": "c1e33954"
-  },
-  "https://apple.com/newsroom/2026/12/apple-arcade-unwraps-a-festive-holiday-surprise-for-sneaky-sasquatch": {
-   "title": "Apple Arcade unwraps a festive holiday surprise for Sneaky Sasquatch",
-   "link": "https://www.apple.com/newsroom/2026/12/apple-arcade-unwraps-a-festive-holiday-surprise-for-sneaky-sasquatch/",
-   "source": "apple-newsroom",
-   "topic": "mobiles",
-   "category": "launch",
-   "date": "2026-12-08T14:59:21.694Z",
-   "updated": "2026-12-08T14:59:21.694Z",
-   "summary": "Apple Arcade is unwrapping a festive holiday update for Sneaky Sasquatch on December 15.",
-   "first": "2026-12-08T15:25:10.321Z",
-   "score": 1,
-   "reasons": [
-    "+1 source apple-newsroom"
-   ],
-   "status": "below",
-   "hash": "751e6eac"
-  },
   "https://bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks": {
    "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
    "link": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
@@ -4470,92 +4363,6 @@
    "attempts": 1,
    "resultAt": "2026-12-08T21:28:58.000Z",
    "skipReason": "RADAR-SKIP: news only (vendor-sponsored best-practice piece on zero-day layers, no specific incident or primary source)"
-  },
-  "https://crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense": {
-   "title": "CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense",
-   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/",
-   "source": "crowdstrike-blog",
-   "topic": "security-identity",
-   "category": "launch",
-   "date": "2026-12-08T06:00:00.000Z",
-   "updated": null,
-   "summary": "",
-   "first": "2026-12-08T15:25:10.321Z",
-   "score": -5,
-   "reasons": [
-    "-1 source crowdstrike-blog",
-    "-4 customer story"
-   ],
-   "status": "below",
-   "hash": "4a74896b"
-  },
-  "https://veeam.com/blog/recon-veeam-infrastructure-whats-new.html": {
-   "title": "Recon for Veeam Infrastructure: Broader threat detection across your critical systems",
-   "link": "https://www.veeam.com/blog/recon-veeam-infrastructure-whats-new.html",
-   "source": "veeam-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-08T15:24:41.000Z",
-   "updated": null,
-   "summary": "Recon for Veeam Infrastructure, powered by Coveware by Veeam, now covers up to 50 endpoints instead of 10, scans each one twice a day, and extends beyond Veeam servers to the other critical systems in your environment. The latest release also refines detection rules to reduce false positives, correl",
-   "first": "2026-12-08T15:25:10.321Z",
-   "score": -1,
-   "reasons": [
-    "-1 source veeam-blog"
-   ],
-   "status": "below",
-   "hash": "a0a663bd"
-  },
-  "https://dell.com/en-us/blog/ai-is-giving-clinicians-more-time-with-patients": {
-   "title": "AI Is Giving Clinicians More Time with Patients",
-   "link": "https://www.dell.com/en-us/blog/ai-is-giving-clinicians-more-time-with-patients",
-   "source": "dell-blog",
-   "topic": "laptops-hardware",
-   "category": "launch",
-   "date": "2026-12-08T15:00:00.000Z",
-   "updated": null,
-   "summary": "Learn how Essen University Hospital uses AI to reduce administrative work, bridge language gaps and surface safety-critical patient record details.",
-   "first": "2026-12-08T15:25:10.321Z",
-   "score": -1,
-   "reasons": [
-    "-1 source dell-blog"
-   ],
-   "status": "below",
-   "hash": "fd90b8c"
-  },
-  "https://ivanti.com/blog/december-2026-security-update": {
-   "title": "December 2026 Security Update",
-   "link": "https://www.ivanti.com/blog/december-2026-security-update",
-   "source": "ivanti-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-08T15:11:59.000Z",
-   "updated": null,
-   "summary": "Ivanti releases standard security patches on the second Tuesday of every month. In today’s rapidly evolving technology and threat landscape, we believe responsible transparency should be a cornerstone of any product security program. AI is compressing the time-to-exploit , and Ivanti uses leading te",
-   "first": "2026-12-08T15:25:10.321Z",
-   "score": -2,
-   "reasons": [
-    "-2 source ivanti-blog"
-   ],
-   "status": "below",
-   "hash": "8e268c55"
-  },
-  "https://elevenlabs.io/blog/ryanair": {
-   "title": "Ryanair goes from script to voiceover in 10 minutes with ElevenCreative",
-   "link": "https://elevenlabs.io/blog/ryanair",
-   "source": "elevenlabs-blog",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-08T12:00:00.000Z",
-   "updated": null,
-   "summary": "Ryanair’s creative team voices ad campaigns in five European markets and 200+ help center videos with Text to Speech in ElevenCreative.",
-   "first": "2026-12-08T15:25:10.321Z",
-   "score": -2,
-   "reasons": [
-    "-2 source elevenlabs-blog"
-   ],
-   "status": "below",
-   "hash": "4cb10b77"
   },
   "https://salesforce.com/news/stories/smb-ai-trends": {
    "title": "SMB Leaders Say AI Helps Them Stay Competitive and Lean, Even as 54% Lack In-House Agent-Building Expertise",
@@ -14121,6 +13928,144 @@
    ],
    "status": "below",
    "hash": "f21d3b28"
+  },
+  "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion": {
+   "title": "Easing power grid congestion",
+   "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "source": "deepmind-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-11T14:59:34.000Z",
+   "updated": null,
+   "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+   "first": "2026-12-11T15:37:55.005Z",
+   "score": 1,
+   "reasons": [
+    "+1 source deepmind-blog"
+   ],
+   "status": "below",
+   "hash": "90e6e3d"
+  },
+  "https://news.lenovo.com/lanzhou-shenyun-accelerates-it-infrastructure-production-with-lenovo-ai-driven-smarter-factory-solutions": {
+   "title": "Lanzhou Shenyun Accelerates IT Infrastructure Production with Lenovo AI-Driven Smarter Factory Solutions",
+   "link": "https://news.lenovo.com/lanzhou-shenyun-accelerates-it-infrastructure-production-with-lenovo-ai-driven-smarter-factory-solutions/",
+   "source": "lenovo-news",
+   "topic": "laptops-hardware",
+   "category": "launch",
+   "date": "2026-12-11T14:43:30.000Z",
+   "updated": null,
+   "summary": "Lanzhou Shenyun worked with Lenovo to build a comprehensive manufacturing solution combining hardware, software and services from Lenovo Manufacturing Solutions.",
+   "first": "2026-12-11T15:37:55.005Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "d2ca5b6d"
+  },
+  "https://zoom.com/en/blog/contact-center-software-evaluation": {
+   "title": "Contact center evaluation: a practical framework",
+   "link": "https://www.zoom.com/en/blog/contact-center-software-evaluation/",
+   "source": "zoom-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-11T14:24:25.000Z",
+   "updated": null,
+   "summary": "Learn how to compare contact center platforms on setup, adoption, support, AI readiness, and total cost, using verified G2 reviewer data.",
+   "first": "2026-12-11T15:37:55.005Z",
+   "score": -1,
+   "reasons": [
+    "+2 user steps \"how to\"",
+    "-3 corporate/announcement \"evaluation\""
+   ],
+   "status": "below",
+   "hash": "1cc8c65c"
+  },
+  "https://zoom.com/en/blog/zra-webinar-recap-08dec": {
+   "title": "Coaching that shows up while the buyer is still on the line",
+   "link": "https://www.zoom.com/en/blog/zra-webinar-recap-08dec/",
+   "source": "zoom-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-11T03:11:00.000Z",
+   "updated": null,
+   "summary": "Your reps make the calls, but the coaching usually lands a week later in a one-on-one. Zach and Sarah follow one deal from the first dial to a rehearsed comeback, all on Zoom Phone. Read the setup, then watch the webinar to see how it ends.",
+   "first": "2026-12-11T15:37:55.005Z",
+   "score": 2,
+   "reasons": [
+    "+2 user steps \"setup\""
+   ],
+   "status": "below",
+   "hash": "2b3ec1df"
+  },
+  "https://zoom.com/en/blog/webinar-program-planning-tips": {
+   "title": "Webinar program 2027: 11 things marketers should know",
+   "link": "https://www.zoom.com/en/blog/webinar-program-planning-tips/",
+   "source": "zoom-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-10T22:07:47.000Z",
+   "updated": null,
+   "summary": "Explore 11 webinar program 2027 tips for promotion, attendance, engagement, and follow-up, with source-attributed data and practical examples.",
+   "first": "2026-12-11T15:37:55.005Z",
+   "score": -3,
+   "reasons": [
+    "-3 corporate/announcement \"Webinar\""
+   ],
+   "status": "below",
+   "hash": "84f6bbe0"
+  },
+  "https://salesforce.com/blog/proactive-intelligence-under-the-hood-autonomous-insights": {
+   "title": "Proactive Intelligence Under the Hood: What the Agent Does, What Guides Your Action",
+   "link": "https://www.salesforce.com/blog/proactive-intelligence-under-the-hood-autonomous-insights/",
+   "source": "salesforce-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-11T15:24:39.000Z",
+   "updated": null,
+   "summary": "Follow an autonomous investigation from a change in churn to governed queries, computed evidence, and a ranked finding — and learn what to check before acting.",
+   "first": "2026-12-11T15:37:55.005Z",
+   "score": 0,
+   "reasons": [
+    "-1 source salesforce-blog",
+    "+1 niche (agent)"
+   ],
+   "status": "below",
+   "hash": "136ea96f"
+  },
+  "https://dell.com/en-us/blog/how-to-extend-pc-supply-chain-assurance-to-firmware": {
+   "title": "How to Extend PC Supply Chain Assurance to Firmware",
+   "link": "https://www.dell.com/en-us/blog/how-to-extend-pc-supply-chain-assurance-to-firmware",
+   "source": "dell-blog",
+   "topic": "laptops-hardware",
+   "category": "launch",
+   "date": "2026-12-11T15:00:00.000Z",
+   "updated": null,
+   "summary": "See how Dell Secured Firmware Verification (SFV) helps IT and security teams compare PC firmware evidence with a signed reference during device deployment.",
+   "first": "2026-12-11T15:37:55.005Z",
+   "score": 1,
+   "reasons": [
+    "-1 source dell-blog",
+    "+2 user steps \"How to\""
+   ],
+   "status": "below",
+   "hash": "e712f4d"
+  },
+  "https://elevenlabs.io/blog/post-quantum": {
+   "title": "Accelerating protection against post-quantum attacks",
+   "link": "https://elevenlabs.io/blog/post-quantum",
+   "source": "elevenlabs-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-11T12:00:00.000Z",
+   "updated": null,
+   "summary": "Hybrid post-quantum key exchange now protects connections to ElevenAPI, ElevenCreative, and ElevenAgents phone lines that carry customers' voice data",
+   "first": "2026-12-11T15:37:55.005Z",
+   "score": -1,
+   "reasons": [
+    "-2 source elevenlabs-blog",
+    "+1 niche (exchange)"
+   ],
+   "status": "below",
+   "hash": "fb758fa4"
   }
  },
  "devices": {
@@ -14236,6 +14181,7 @@
    "link": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
    "outlets": [
     "Reuters",
+    "Ars Technica",
     "BleepingComputer",
     "The Hacker News"
    ],
@@ -14243,9 +14189,9 @@
    "category": "incident",
    "topic": "security-identity",
    "parkOnly": false,
-   "last": "2026-12-11T05:03:00.000Z",
-   "date": "2026-12-11T05:03:00.000Z",
-   "score": 11,
+   "last": "2026-12-11T13:37:00.000Z",
+   "date": "2026-12-11T13:37:00.000Z",
+   "score": 12,
    "post": "exchange-server-cve-2026-145693-owa-xss-mitigation"
   },
   "milestone:meta|c6cb8186": {
