@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-11T21:39:12.599Z",
+ "lastScan": "2026-12-11T22:39:16.022Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -4743,63 +4743,6 @@
    "hash": "78dc5946",
    "post": "docker-sandboxes-cve-2026-136998-api-key-check"
   },
-  "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga": {
-   "title": "Dependabot alerts now pause on inactive repositories",
-   "link": "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/",
-   "source": "github-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-08T21:56:45.000Z",
-   "updated": null,
-   "summary": "GitHub now turns off Dependabot alerts on most repositories with no activity in the past year. Their existing alerts are archived, not deleted, and you can restore them at any time. With vulnerabilit… The post Dependabot alerts now pause on inactive repositories appeared first on The GitHub Blog .",
-   "first": "2026-12-08T22:26:26.905Z",
-   "score": 1,
-   "reasons": [
-    "-1 source github-changelog",
-    "+2 user steps \"you can\""
-   ],
-   "status": "below",
-   "hash": "cba34768"
-  },
-  "https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api": {
-   "title": "Manage custom pattern dry runs via REST API",
-   "link": "https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api/",
-   "source": "github-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-08T21:56:25.000Z",
-   "updated": null,
-   "summary": "You can now start, monitor, and request cancellation of secret scanning custom pattern dry runs with the REST API. The post Manage custom pattern dry runs via REST API appeared first on The GitHub Blog .",
-   "first": "2026-12-08T22:26:26.905Z",
-   "score": 2,
-   "reasons": [
-    "-1 source github-changelog",
-    "+2 launch \"You can now\"",
-    "+2 user steps \"You can\"",
-    "-1 narrow audience \"API\""
-   ],
-   "status": "below",
-   "hash": "ca12d5cc"
-  },
-  "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs": {
-   "title": "Secret scanning for GitHub Actions workflow logs is generally available",
-   "link": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/",
-   "source": "github-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-08T21:48:06.000Z",
-   "updated": null,
-   "summary": "Secret scanning alerts for GitHub Actions workflow logs are now generally available. They flag supported secrets exposed in workflow logs, in addition to the masking that Actions already applies. The post Secret scanning for GitHub Actions workflow logs is generally available appeared first on The G",
-   "first": "2026-12-08T22:26:26.905Z",
-   "score": 2,
-   "reasons": [
-    "-1 source github-changelog",
-    "+2 launch \"generally available\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "c290dd8d"
-  },
   "https://ivanti.com/blog/december-2026-patch-tuesday": {
    "title": "December 2026 Patch Tuesday",
    "link": "https://www.ivanti.com/blog/december-2026-patch-tuesday",
@@ -4820,42 +4763,6 @@
    "status": "duplicate",
    "hash": "57d7798e",
    "post": "android-december-2026-patch-video-decoder-ims-rce"
-  },
-  "https://intuit.com/blog/innovative-thinking/how-to-become-back-end-developer": {
-   "title": "How to Become a Back-End Developer in 7 Steps",
-   "link": "https://www.intuit.com/blog/innovative-thinking/how-to-become-back-end-developer/",
-   "source": "intuit-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-08T22:10:45.000Z",
-   "updated": null,
-   "summary": "Back-end developers build the server-side logic, databases, and infrastructure that power websites and apps. They’re the architects and engineers of the behind-the-scenes action. If you like solving puzzles and thinking in systems, back-end development can be one of the more rewarding paths in softw",
-   "first": "2026-12-08T22:26:26.905Z",
-   "score": -1,
-   "reasons": [
-    "-2 source intuit-blog",
-    "+2 user steps \"How to\"",
-    "-1 narrow audience \"Developer\""
-   ],
-   "status": "below",
-   "hash": "a14dc685"
-  },
-  "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200": {
-   "title": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200",
-   "link": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/",
-   "source": "aws-ml-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-08T21:36:23.000Z",
-   "updated": null,
-   "summary": "World models demand real-time inference, making latency a product constraint. Learn how Odyssey, working with AWS Forward Deployed Engineering, closed the performance gap migrating real-time world model inference from NVIDIA H100 to NVIDIA B200 on Amazon EC2 P6-B200 instances, improving the Blackwel",
-   "first": "2026-12-08T22:26:26.905Z",
-   "score": -3,
-   "reasons": [
-    "-3 source aws-ml-blog"
-   ],
-   "status": "below",
-   "hash": "c87e118e"
   },
   "https://workspaceupdates.googleblog.com/2026/12/google-meet-now-supports-sending-1080p-HD-video-from-Android-based-meeting-room-hardware-by-Logitech.html": {
    "title": "Google Meet now supports sending 1080p HD video from Android-based meeting room hardware by Logitech",
@@ -9012,7 +8919,7 @@
     "+1 retirement/migration",
     "+6 M365 retirement due in 21 days"
    ],
-   "status": "queued",
+   "status": "expired",
    "hash": "4a981ff4"
   },
   "https://mc.merill.net/message/MC1574655": {
@@ -13991,6 +13898,64 @@
    ],
    "status": "below",
    "hash": "32486f13"
+  },
+  "https://workspaceupdates.googleblog.com/2026/12/google-workspace-weekly-recap-december.html": {
+   "title": "Google Workspace Weekly Recap - December 11, 2026",
+   "link": "http://workspaceupdates.googleblog.com/2026/12/google-workspace-weekly-recap-december.html",
+   "source": "workspace-updates",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-11T20:01:51.613Z",
+   "updated": "2026-12-11T20:01:51.613Z",
+   "summary": "View Student Information System assignment grades in Google Classroom analytics Classroom can now automatically import assignment and grade data from supported SIS partners into Classroom analytics. | Learn more . Sheets canvas is now available in 28 additional languages Earlier this year, we introd",
+   "first": "2026-12-11T22:39:16.022Z",
+   "score": 6,
+   "reasons": [
+    "+1 source workspace-updates",
+    "+4 niche (gemini, google workspace)",
+    "+2 launch \"now available\"",
+    "+2 user steps \"upgrade\"",
+    "-3 corporate/announcement \"Recap\""
+   ],
+   "status": "below",
+   "hash": "1a7d5aa8"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-extends-no-cost-analyzer": {
+   "title": "AWS IAM extends the no-cost unused access analyzer to all accounts that disable role manager",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-extends-no-cost-analyzer/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-11T08:00:00.000Z",
+   "updated": null,
+   "summary": "Starting today, AWS Identity and Access Management (IAM) provides every account that disables role manager with a no-cost unused access analyzer in IAM Access Analyzer for 120 days, once per account. Previously, the no-cost period was 90 days, and only accounts created using the new AWS experience, ",
+   "first": "2026-12-11T22:39:16.022Z",
+   "score": 2,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"Starting today\"",
+    "+2 user steps \"disable\""
+   ],
+   "status": "below",
+   "hash": "69badd51"
+  },
+  "https://changelog.shopify.com/posts/metric-cards-have-a-new-look-and-a-new-way-to-open-reports": {
+   "title": "Metric cards have a new look and a new way to open reports",
+   "link": "https://changelog.shopify.com/posts/metric-cards-have-a-new-look-and-a-new-way-to-open-reports",
+   "source": "shopify-changelog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-11T22:00:00.000Z",
+   "updated": null,
+   "summary": "Metric cards in the Shopify admin now match the admin's new look , with larger numbers and lighter titles. You'll see them on the Analytics overview dashboard, in Live View, on the Finances summary, and on pages like Orders and Products. There's nothing to set up. Open reports from the View report i",
+   "first": "2026-12-11T22:39:16.022Z",
+   "score": 0,
+   "reasons": [
+    "-2 source shopify-changelog",
+    "+2 user steps \"set up\""
+   ],
+   "status": "below",
+   "hash": "1cd2a120"
   }
  },
  "devices": {
