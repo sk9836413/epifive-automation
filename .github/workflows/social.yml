@@ -210,6 +210,21 @@ jobs:
           echo "dir=social-drafts/$(date -u +%F)-$slug" >> "$GITHUB_OUTPUT"
           if [ -z "$slug" ]; then echo "::notice::Nothing new to share."; else echo "Sharing $slug"; fi
 
+      - name: Today's search words
+        id: words
+        if: steps.pick.outputs.slug != ''
+        continue-on-error: true
+        env:
+          SLUG: ${{ steps.pick.outputs.slug }}
+          BING_WEBMASTER_API_KEY: ${{ secrets.BING_WEBMASTER_API_KEY }}
+        run: |
+          # What people type around this article right now (owner, 11 Dec 2026): Google autocomplete for its query,
+          # Bing's queries for this page, and the matching lines of the daily digest (trends.yml).
+          if [ -d .git ]; then grep -qx '.ops-\*' .git/info/exclude || printf '.ops-*\n' >> .git/info/exclude; fi
+          node scripts/seo/search-words.mjs for "$SLUG" --live --out .ops-search-words.md
+          [ -s .ops-search-words.md ] && echo "ready=true" >> "$GITHUB_OUTPUT"
+          echo "- Search words for the writer: $(grep -c '^- ' .ops-search-words.md || true) phrases" >> "$GITHUB_STEP_SUMMARY"
+
       - name: Prompt for Write posts and render media (Claude)
         if: steps.pick.outputs.slug != ''
         env:
@@ -218,6 +233,7 @@ jobs:
           BRIEF: ${{ inputs.brief || steps.pick.outputs.brief }}
           DIALOGUE: ${{ steps.pick.outputs.format == 'dialogue' }}
           HINGLISH: ${{ steps.pick.outputs.hinglish == 'true' }}
+          SEARCH_WORDS: ${{ steps.words.outputs.ready == 'true' }}
         run: |
           if [ -d .git ]; then grep -qx '.ops-\*' .git/info/exclude || printf '.ops-*\n' >> .git/info/exclude; fi
           node ops/prompts/render.mjs ops/prompts/social-write-posts-and-render-media-claude.md .ops-prompt.md
@@ -511,6 +527,29 @@ jobs:
           cat "$RUNNER_TEMP/yt-result.json"
           echo "result=$RUNNER_TEMP/yt-result.json" >> "$GITHUB_OUTPUT"
 
+      - name: Publish to Threads
+        id: threads
+        if: steps.pick.outputs.slug != '' && vars.THREADS == 'on'
+        continue-on-error: true
+        env:
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+          META_APP_SECRET: ${{ secrets.META_APP_SECRET }}
+          REELS_HOST_REPO: ${{ github.repository }}
+          REELS_HOST_TOKEN: ${{ github.token }}
+          SLUG: ${{ steps.pick.outputs.slug }}
+          DIR: ${{ steps.pick.outputs.dir }}
+          VIDEO: ${{ steps.media.outputs.fb }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          # The English video (else the card, else text) with threads.txt and the guide link (scripts/social/threads-post.mjs).
+          set -- --slug "$SLUG" --dir "$DIR" --video "$VIDEO" --image "$DIR/card.jpg"
+          if [ "$DRY_RUN" = "true" ]; then node scripts/social/threads-post.mjs "$@" --dry-run || true; exit 0; fi
+          result="$RUNNER_TEMP/threads-result.json"
+          node scripts/social/threads-post.mjs "$@" > "$result" || echo "::warning::The Threads post failed; see the result line."
+          cat "$result"
+          echo "result=$result" >> "$GITHUB_OUTPUT"
+          echo "- Threads: $(node -p "try { const r = JSON.parse(require('fs').readFileSync('$result', 'utf8').trim().split('\n').pop()); r.threads ? r.threads.url || r.threads.id : r.status + (r.error ? ': ' + r.error : '') } catch { 'no result' }")" >> "$GITHUB_STEP_SUMMARY"
+
       - name: Log and push
         if: >-
           steps.pick.outputs.slug != '' && steps.make.outcome == 'success' &&
@@ -520,9 +559,11 @@ jobs:
           EN_META: ${{ steps.meta.outputs.en_result }}
           IG_EN: ${{ steps.hi.outputs.ok == 'true' && steps.meta.outputs.direct == 'true' && (vars.REELS_LATER == 'on' && format('queued {0}', steps.hi.outputs.en_at) || 'off (REELS_LATER not on)') || '' }}
           LI_API: ${{ steps.linkedin.outputs.result }}
+          THREADS_RESULT: ${{ steps.threads.outputs.result }}
         run: |
           set --
           [ -n "$LI_API" ] && set -- "$@" --linkedin "$LI_API"
+          [ -n "$THREADS_RESULT" ] && set -- "$@" --threads "$THREADS_RESULT"
           [ -n "$HI_YT" ] && set -- "$@" --hi-yt "$HI_YT"
           [ -n "$EN_META" ] && set -- "$@" --en-meta "$EN_META"
           [ -n "$IG_EN" ] && set -- "$@" --en-ig "$IG_EN"

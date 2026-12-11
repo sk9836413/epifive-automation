@@ -1,0 +1,228 @@
+# Threads for EpiFive (owner, 11 Dec 2026). Code, prompts and notes live in the private repo (scripts/social/threads-*.mjs).
+# Daily: keep the 60-day Threads token fresh (refreshed about weekly), then the web-dev lead list: DRAFTS ONLY, the owner
+# replies by hand (automated replies or DMs to strangers are spam to Meta, and Threads has no DM API).
+# The daily post itself is a step of social.yml; replies on our own posts are a step of replies.yml.
+# Scheduled runs act only when the repo variable THREADS is "on". Owner steps: tools/THREADS-SETUP.md.
+name: Threads
+
+on:
+  schedule:
+    - cron: '47 3 * * *'   # 09:17 IST
+  workflow_dispatch:
+    inputs:
+      task:
+        description: 'daily = token refresh + lead list; smoke = one test post now; status = token check only; test = the Threads tests only'
+        type: choice
+        options: [daily, smoke, status, test]
+        default: daily
+      slug:
+        description: 'smoke: the article to post (empty = the latest shared one)'
+        type: string
+        default: ''
+
+env:
+  SITE_REMOTE: https://x-access-token:${{ secrets.SITE_REPO_TOKEN }}@github.com/sk9836413/EPIVIFE.git
+
+permissions:
+  contents: write
+  id-token: write
+
+concurrency:
+  group: threads
+  cancel-in-progress: false
+
+jobs:
+  test:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: sk9836413/EPIVIFE
+          token: ${{ secrets.SITE_REPO_TOKEN }}
+          sparse-checkout: |
+            scripts/social
+            scripts/seo
+            scripts/stats
+            test
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Threads and search-words tests
+        run: |
+          # Only gray-matter is needed; a full npm ci of the site is not.
+          mkdir -p "$RUNNER_TEMP/gm" && (cd "$RUNNER_TEMP/gm" && npm init -y > /dev/null && npm i -s --no-audit --no-fund gray-matter@4)
+          ln -s "$RUNNER_TEMP/gm/node_modules" node_modules
+          node --test test/threads.test.mjs test/search-words.test.mjs 2>&1 | tee "$RUNNER_TEMP/test.txt"
+          { echo '```text'; grep -E '^(✔|✖|ℹ (tests|pass|fail))' "$RUNNER_TEMP/test.txt"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+
+  daily:
+    if: >-
+      (github.event_name == 'schedule' && vars.THREADS == 'on') ||
+      (github.event_name == 'workflow_dispatch' && (inputs.task == 'daily' || inputs.task == 'status'))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: sk9836413/EPIVIFE
+          token: ${{ secrets.SITE_REPO_TOKEN }}
+          sparse-checkout: |
+            scripts/social
+            ops/prompts
+            automation/threads
+            automation/threads-leads
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Token (refresh about weekly, long before day 60)
+        id: token
+        env:
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+          META_APP_SECRET: ${{ secrets.META_APP_SECRET }}
+          TASK: ${{ inputs.task || 'daily' }}
+        run: |
+          cmd=refresh; [ "$TASK" = status ] && cmd=status
+          node scripts/social/threads-token.mjs $cmd > "$RUNNER_TEMP/token.json" || true
+          cat "$RUNNER_TEMP/token.json"
+          status=$(node -p "JSON.parse(require('fs').readFileSync('$RUNNER_TEMP/token.json', 'utf8')).status")
+          left=$(node -p "JSON.parse(require('fs').readFileSync('$RUNNER_TEMP/token.json', 'utf8')).daysLeft ?? ''")
+          echo "status=$status" >> "$GITHUB_OUTPUT"
+          echo "- Threads token: $(cat "$RUNNER_TEMP/token.json")" >> "$GITHUB_STEP_SUMMARY"
+          case "$status" in
+            not-configured) echo "::notice::No THREADS_ACCESS_TOKEN secret yet (owner step: tools/THREADS-SETUP.md in epifive-automation)." ;;
+            error)
+              if [ -n "$left" ] && [ "$left" -lt 14 ]; then echo "::error::The Threads token could not be refreshed and has $left days left: log in again (tools/THREADS-SETUP.md)."; exit 1; fi
+              echo "::warning::The Threads token refresh failed (see the line above); it is retried tomorrow." ;;
+          esac
+
+      - name: Find web-dev requests (keyword search)
+        id: collect
+        if: steps.token.outputs.status != 'not-configured' && (inputs.task || 'daily') == 'daily'
+        env:
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+          META_APP_SECRET: ${{ secrets.META_APP_SECRET }}
+        run: |
+          if [ -d .git ]; then grep -qx '.ops-\*' .git/info/exclude || printf '.ops-*\n' >> .git/info/exclude; fi
+          node scripts/social/threads-leads.mjs collect --out .ops-threads-candidates.json > "$RUNNER_TEMP/collect.json" || true
+          cat "$RUNNER_TEMP/collect.json"
+          access=$(node -p "try { JSON.parse(require('fs').readFileSync('$RUNNER_TEMP/collect.json', 'utf8')).access || 'error' } catch { 'error' }")
+          count=$(node -p "try { JSON.parse(require('fs').readFileSync('$RUNNER_TEMP/collect.json', 'utf8')).candidates || 0 } catch { 0 }")
+          echo "access=$access" >> "$GITHUB_OUTPUT"
+          echo "count=$count" >> "$GITHUB_OUTPUT"
+          echo "- Lead search: access $access, $count candidates" >> "$GITHUB_STEP_SUMMARY"
+          case "$access" in
+            own-posts-only) echo "::notice::Threads keyword search only sees EpiFive's own posts until Meta approves Advanced Access for threads_keyword_search (App Review; owner step in tools/THREADS-SETUP.md). No lead list today." ;;
+            no-permission) echo "::notice::The Threads token has no threads_keyword_search permission: log in again with it ticked (tools/THREADS-SETUP.md)." ;;
+          esac
+          [ -f .ops-threads-candidates.json ] && mv .ops-threads-candidates.json .threads-candidates.json || true
+
+      - name: Prompt for Draft the lead replies (Claude)
+        if: steps.collect.outputs.count > 0
+        run: |
+          export TODAY=$(TZ=Asia/Kolkata date +%F)
+          node ops/prompts/render.mjs ops/prompts/threads-leads-draft-claude.md .ops-prompt.md
+
+      - name: Draft the lead replies (Claude)
+        if: steps.collect.outputs.count > 0
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          claude_args: |
+            --max-turns 30
+            --allowedTools "Read,Write,Glob"
+          prompt: Your task for this run is in the file .ops-prompt.md in the repository root. Read it first and follow it exactly.
+
+      - name: Check and deliver the list (CRM to-do + email)
+        if: steps.collect.outputs.count > 0
+        env:
+          CRM_URL: ${{ vars.CRM_URL || 'https://crm.epifive.com' }}
+          INGEST_TOKEN: ${{ secrets.INGEST_TOKEN }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+        run: |
+          rm -f .threads-candidates.json
+          today=$(TZ=Asia/Kolkata date +%F)
+          file="automation/threads-leads/$today.md"
+          [ -f "$file" ] || { echo "::warning::No lead list was written"; exit 0; }
+          node scripts/social/threads-leads.mjs check "$file" --fix | tee "$RUNNER_TEMP/check.json"
+          node scripts/social/threads-leads.mjs deliver "$file" --date "$today" | tee "$RUNNER_TEMP/deliver.json"
+          echo "- Lead list: $(cat "$RUNNER_TEMP/check.json") / $(cat "$RUNNER_TEMP/deliver.json")" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Save (token store, seen list, lead list)
+        if: always() && steps.token.outputs.status != 'not-configured'
+        run: |
+          rm -f .threads-candidates.json .ops-*
+          git add -A automation/threads automation/threads-leads 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "Threads: token and lead list $(TZ=Asia/Kolkata date +%F) [CF-Pages-Skip]"
+          for i in 1 2 3; do
+            if git pull -q --rebase "$SITE_REMOTE" main && git push -q "$SITE_REMOTE" HEAD:main; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            sleep 10
+          done
+          echo "::error::Could not push the Threads token store and lead list"; exit 1
+
+  smoke:
+    if: github.event_name == 'workflow_dispatch' && inputs.task == 'smoke'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: sk9836413/EPIVIFE
+          token: ${{ secrets.SITE_REPO_TOKEN }}
+          sparse-checkout: |
+            content/posts
+            scripts/social
+            automation
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Post one test share to Threads
+        id: post
+        env:
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+          META_APP_SECRET: ${{ secrets.META_APP_SECRET }}
+          SLUG_INPUT: ${{ inputs.slug }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/gm" && (cd "$RUNNER_TEMP/gm" && npm init -y > /dev/null && npm i -s --no-audit --no-fund gray-matter@4)
+          ln -s "$RUNNER_TEMP/gm/node_modules" node_modules
+          slug="$SLUG_INPUT"
+          [ -n "$slug" ] || slug=$(grep -oE '^- [0-9-]+ \| [a-z0-9-]+ \|' automation/social-log.md | tail -1 | awk -F' [|] ' '{print $2}' | tr -d ' |')
+          if ! [[ "$slug" =~ ^[a-z0-9-]+$ ]]; then echo "::error::No article to post"; exit 1; fi
+          if [ -z "$SLUG_INPUT" ] && [ -f automation/threads/smoke.json ]; then
+            echo "::notice::A smoke post was already made ($(cat automation/threads/smoke.json)); give a slug to post another."
+            exit 0
+          fi
+          node scripts/social/threads-post.mjs --slug "$slug" --dry-run
+          node scripts/social/threads-post.mjs --slug "$slug" --text-only > "$RUNNER_TEMP/r.json" || true
+          cat "$RUNNER_TEMP/r.json"
+          echo "- Threads smoke: $(cat "$RUNNER_TEMP/r.json")" >> "$GITHUB_STEP_SUMMARY"
+          status=$(node -p "JSON.parse(require('fs').readFileSync('$RUNNER_TEMP/r.json', 'utf8')).status")
+          case "$status" in
+            not-configured) echo "::notice::No THREADS_ACCESS_TOKEN secret yet: nothing was posted (owner step: tools/THREADS-SETUP.md)."; exit 0 ;;
+            ok) node -e "const r = JSON.parse(require('fs').readFileSync(process.argv[1], 'utf8')); require('fs').mkdirSync('automation/threads', { recursive: true }); require('fs').writeFileSync('automation/threads/smoke.json', JSON.stringify({ date: new Date().toISOString(), slug: process.argv[2], url: r.threads.url, id: r.threads.id }) + '\n')" "$RUNNER_TEMP/r.json" "$slug"
+                echo "posted=true" >> "$GITHUB_OUTPUT" ;;
+            *) echo "::error::The Threads smoke post failed (see the result line)"; exit 1 ;;
+          esac
+
+      - name: Save the smoke record
+        if: steps.post.outputs.posted == 'true'
+        run: |
+          git add automation/threads/smoke.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "Threads smoke post [CF-Pages-Skip]"
+          for i in 1 2 3; do
+            if git pull -q --rebase "$SITE_REMOTE" main && git push -q "$SITE_REMOTE" HEAD:main; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            sleep 10
+          done

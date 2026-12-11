@@ -20,7 +20,7 @@ on:
         type: string
         default: '8'
       resume:
-        description: Clear a pause after fixing its cause (youtube, facebook, instagram, dm or all)
+        description: Clear a pause after fixing its cause (youtube, facebook, instagram, dm, threads or all)
         type: string
         default: ''
 
@@ -87,6 +87,21 @@ jobs:
           [ "$DRY" = "true" ] && set -- "$@" --dry-run
           cd site && node scripts/social/comment-replies.mjs "$@" | tee "$RUNNER_TEMP/result.json"
           { echo '```json'; cat "$RUNNER_TEMP/result.json"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Threads replies (our own posts only)
+        if: steps.gate.outputs.skip != 'true' && vars.THREADS == 'on'
+        continue-on-error: true
+        env:
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+          META_APP_SECRET: ${{ secrets.META_APP_SECRET }}
+          DRY: ${{ inputs.dry_run }}
+          RESUME: ${{ inputs.resume }}
+        run: |
+          set -- --state ../replies/threads-state.json --max 6
+          [ "$DRY" = "true" ] && set -- "$@" --dry-run
+          { [ "$RESUME" = threads ] || [ "$RESUME" = all ]; } && set -- "$@" --resume
+          cd site && node scripts/social/threads-replies.mjs "$@" | tee "$RUNNER_TEMP/threads-result.json"
+          { echo '```json'; cat "$RUNNER_TEMP/threads-result.json"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Save state and log
         if: steps.gate.outputs.skip != 'true' && !inputs.dry_run

@@ -1,4 +1,5 @@
 # Trend research. Code, prompts and notes live in the private repo (ops/; annotated copy: ops/docs/workflow-notes/trends.yml).
+# Also writes today's search words (automation/search-words.md/.json) for the article and social writers.
 name: Trend research
 
 on:
@@ -31,20 +32,31 @@ jobs:
           today=$(TZ=Asia/Kolkata date +%F)
           echo "today=$today" >> "$GITHUB_OUTPUT"
           [ -f "automation/trends/$today.md" ] && echo "done=true" >> "$GITHUB_OUTPUT" || true
+          if node -e "process.exit(require('./automation/search-words.json').date === process.argv[1] ? 0 : 1)" "$(date -u +%F)" 2>/dev/null; then
+            echo "words=true" >> "$GITHUB_OUTPUT"
+          fi
 
       - uses: actions/setup-node@v4
-        if: steps.date.outputs.done != 'true'
+        if: steps.date.outputs.done != 'true' || steps.date.outputs.words != 'true'
         with:
           node-version: 24
 
       - name: Collect search signals
-        if: steps.date.outputs.done != 'true'
+        if: steps.date.outputs.done != 'true' || steps.date.outputs.words != 'true'
         env:
           GSC_CLIENT_ID: ${{ secrets.GSC_CLIENT_ID }}
           GSC_CLIENT_SECRET: ${{ secrets.GSC_CLIENT_SECRET }}
           GSC_REFRESH_TOKEN: ${{ secrets.GSC_REFRESH_TOKEN }}
           GSC_SITE: ${{ secrets.GSC_SITE }}
         run: node scripts/seo/trend-signals.mjs > .trend-signals.json
+
+      - name: Today's search words
+        if: steps.date.outputs.done != 'true' || steps.date.outputs.words != 'true'
+        env:
+          BING_WEBMASTER_API_KEY: ${{ secrets.BING_WEBMASTER_API_KEY }}
+        run: |
+          node scripts/seo/search-words.mjs digest --signals .trend-signals.json --md automation/search-words.md --json automation/search-words.json | tee "$RUNNER_TEMP/words.json"
+          echo "- Search words: $(cat "$RUNNER_TEMP/words.json")" >> "$GITHUB_STEP_SUMMARY"
 
       - name: Prompt for Plan articles and tools (Claude)
         if: steps.date.outputs.done != 'true'
@@ -55,6 +67,7 @@ jobs:
           node ops/prompts/render.mjs ops/prompts/trends-plan-articles-and-tools-claude.md .ops-prompt.md
 
       - name: Plan articles and tools (Claude)
+        id: claude
         if: steps.date.outputs.done != 'true'
         uses: anthropics/claude-code-action@v1
         with:
@@ -65,15 +78,57 @@ jobs:
             --allowedTools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,Bash(ls:*)"
           prompt: Your task for this run is in the file .ops-prompt.md in the repository root. Read it first and follow it exactly.
 
-      - name: Save
+      # Since 24 Nov 2026 the planner sometimes ended without writing anything while the run still showed success
+      # (9 of the 12 days 29 Nov-10 Dec). Its last words go to the log, and it gets one more try in the same run.
+      - name: Did the planner write today's note?
+        id: note
         if: steps.date.outputs.done != 'true'
+        env:
+          TODAY: ${{ steps.date.outputs.today }}
+          EXEC: ${{ steps.claude.outputs.execution_file }}
+        run: |
+          if [ -f "automation/trends/$TODAY.md" ]; then echo "- Trends note: written" >> "$GITHUB_STEP_SUMMARY"; exit 0; fi
+          last=$(node -e "try { const j = JSON.parse(require('fs').readFileSync(process.argv[1], 'utf8')); const r = [].concat(j).reverse().find((m) => m && m.type === 'result'); console.log(String(r?.result || '').replace(/\s+/g, ' ').slice(0, 500)) } catch { console.log('(no execution log)') }" "$EXEC")
+          echo "::warning::The trend planner wrote no automation/trends/$TODAY.md; trying once more. Its last message: $last"
+          echo "missing=true" >> "$GITHUB_OUTPUT"
+
+      - name: Plan articles and tools (Claude, second try)
+        id: claude2
+        if: steps.note.outputs.missing == 'true'
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          claude_args: |
+            --max-turns 60
+            --allowedTools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,Bash(ls:*)"
+          prompt: Your task for this run is in the file .ops-prompt.md in the repository root. Read it first and follow it exactly. The previous attempt ended without writing the day's trends note; you must write it this time.
+
+      - name: Second try result
+        if: steps.note.outputs.missing == 'true'
+        env:
+          TODAY: ${{ steps.date.outputs.today }}
+          EXEC: ${{ steps.claude2.outputs.execution_file }}
+        run: |
+          if [ -f "automation/trends/$TODAY.md" ]; then echo "- Trends note: written on the second try" >> "$GITHUB_STEP_SUMMARY"; exit 0; fi
+          last=$(node -e "try { const j = JSON.parse(require('fs').readFileSync(process.argv[1], 'utf8')); const r = [].concat(j).reverse().find((m) => m && m.type === 'result'); console.log(String(r?.result || '').replace(/\s+/g, ' ').slice(0, 500)) } catch { console.log('(no execution log)') }" "$EXEC")
+          echo "::warning::No trends note after two tries. The search words were still saved. Last message: $last"
+          echo "- Trends note: NOT written after two tries (search words saved). Last message: $last" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Save
+        if: steps.date.outputs.done != 'true' || steps.date.outputs.words != 'true'
         run: |
           rm -f .trend-signals.json
-          bad=$(git status --porcelain | awk '{print $2}' | grep -vE '^automation/(backlog\.md|features\.md|ideas\.md|trends/)' || true)
+          bad=$(git status --porcelain | awk '{print $2}' | grep -vE '^automation/(backlog\.md|features\.md|ideas\.md|trends/|search-words\.(md|json))' || true)
           [ -z "$bad" ] || { echo "::error::Unexpected changes: $bad"; exit 1; }
-          git add automation/backlog.md automation/features.md automation/ideas.md automation/trends
+          git add automation/backlog.md automation/features.md automation/ideas.md automation/trends automation/search-words.md automation/search-words.json
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -q -m "Trend research ${{ steps.date.outputs.today }}"
-          for i in 1 2 3; do git pull -q --rebase "$SITE_REMOTE" main && git push -q "$SITE_REMOTE" HEAD:main && break; sleep 10; done
+          git commit -q -m "Trend research ${{ steps.date.outputs.today }} [CF-Pages-Skip]"
+          for i in 1 2 3; do
+            if git pull -q --rebase "$SITE_REMOTE" main && git push -q "$SITE_REMOTE" HEAD:main; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            sleep 10
+          done
+          echo "::error::Could not push the trend research after 3 tries"; exit 1
