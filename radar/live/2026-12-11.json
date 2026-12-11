@@ -2,7 +2,7 @@
  "date": "2026-12-11",
  "title": "Tech news today, 11 December 2026",
  "published": "2026-12-10T18:34:41.740Z",
- "updated": "2026-12-11T11:31:33.034Z",
+ "updated": "2026-12-11T12:37:26.739Z",
  "items": [
   {
    "id": "4b0a8343",
@@ -1320,7 +1320,62 @@
    "ai": null,
    "score": 4,
    "story": null
+  },
+  {
+   "id": "05a36714",
+   "key": "https://techcommunity.microsoft.com/t5/exchange-team-blog/released-exchange-subscription-edition-se-cumulative-update-1/ba-p/4581076",
+   "time": "2026-12-10T21:34:30.000Z",
+   "seen": "2026-12-11T12:37:26.739Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Released: Exchange Subscription Edition (SE) Cumulative Update 1",
+   "summary": "Today, we are announcing the availability of the Cumulative Update 1 (CU1) for Exchange Server Subscription Edition (SE). Exchange SE CU1 includes new features, fixes for customer reported issues, and incorporates previously released Security Updates (SUs). CU1 contains Exchange SE security changes since the original release up to October 2026. To get fully up to date, after installation of CU1, install the latest Security Update (SU) for Exchange SE CU1 . A full list of fixes is contained in the KB article for CU1, but we also want to highlight some important changes in CU1. New Exchange SE CU1 (and later) specific product key is now required When Exchange SE originally released (Release to",
+   "lines": [
+    "Microsoft announced Cumulative Update 1 (CU1) for Exchange Server Subscription Edition (SE), which adds new features and fixes customer-reported issues.",
+    "CU1 includes previously released Security Updates and security changes through October 2026. A newer product key specific to CU1 and later is now required.",
+    "Admins should install the latest Security Update for Exchange SE CU1 after installing CU1 to be fully up to date."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Tech Community: Exchange Team Blog",
+    "url": "https://techcommunity.microsoft.com/t5/exchange-team-blog/released-exchange-subscription-edition-se-cumulative-update-1/ba-p/4581076"
+   },
+   "sourceId": "tc-exchange",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 7,
+   "story": null
+  },
+  {
+   "id": "08661925",
+   "key": "https://techcommunity.microsoft.com/t5/exchange-team-blog/released-december-2026-exchange-server-security-updates/ba-p/4579442",
+   "time": "2026-12-10T22:11:45.000Z",
+   "seen": "2026-12-11T12:37:26.739Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Released: December 2026 Exchange Server Security Updates",
+   "summary": "Microsoft has released Security Updates (SUs) for vulnerabilities found in: Exchange Server Subscription Edition (SE) SUs are available for the following specific versions of Exchange Server: Exchange SE RTM Exchange SE CU1 The December 2026 SUs address vulnerabilities responsibly reported to Microsoft by security partners and found through Microsoft’s internal processes. These vulnerabilities affect Exchange Server. Exchange Online customers are already protected from the vulnerabilities addressed by these SUs and do not need to take any action other than updating any Exchange servers or Exchange Management tools workstations in their environment. More details about specific CVEs can be fou",
+   "lines": [
+    "Microsoft released December 2026 Security Updates for Exchange Server Subscription Edition (SE) RTM and CU1 to address reported vulnerabilities.",
+    "Exchange Online customers are already protected and need no action beyond updating Exchange servers and Exchange Management Tools workstations."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Tech Community: Exchange Team Blog",
+    "url": "https://techcommunity.microsoft.com/t5/exchange-team-blog/released-december-2026-exchange-server-security-updates/ba-p/4579442"
+   },
+   "sourceId": "tc-exchange",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 7,
+   "story": null
   }
  ],
- "description": "46 technology updates from official sources, updated hourly: SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit; GitHub says hackers breached 4,300 internal repos in May incident; Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution"
+ "description": "48 technology updates from official sources, updated hourly: SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit; GitHub says hackers breached 4,300 internal repos in May incident; Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution"
 }
