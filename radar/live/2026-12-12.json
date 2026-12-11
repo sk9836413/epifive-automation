@@ -1,0 +1,96 @@
+{
+ "date": "2026-12-12",
+ "title": "Tech news today, 12 December 2026",
+ "published": "2026-12-11T18:38:31.404Z",
+ "updated": "2026-12-11T18:38:31.404Z",
+ "items": [
+  {
+   "id": "e4cf5573",
+   "key": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-additional-storage-volumes-cross-region-automated-backup",
+   "time": "2026-12-11T15:58:00.000Z",
+   "seen": "2026-12-11T18:38:31.404Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Amazon RDS for SQL Server and Oracle now support cross-Region automated backups on additional storage volumes",
+   "summary": "Amazon RDS for SQL Server and Amazon RDS for Oracle now support cross-Region automated backups for DB instances that use additional storage volumes . Cross-Region automated backups provide an additional mechanism for disaster recovery on Amazon RDS databases. Additional storage volumes allow you to add up to three additional volumes to increase your storage capacity up to 256 TiB. With cross-Region automated backup, you set up backup replication between your source and target AWS Region with a few steps. RDS then copies your automated snapshots and transaction logs to the target Region as soon as they are ready, so there is no copy process for you to manage. As transaction logs are uploaded",
+   "lines": [
+    "Amazon RDS for SQL Server and Amazon RDS for Oracle now support cross-Region automated backups for DB instances that use additional storage volumes.",
+    "Cross-Region automated backups add a disaster recovery option, and RDS copies automated snapshots and transaction logs to the target Region as they are ready, with no copy process to manage.",
+    "IT teams gain a disaster recovery option for these databases with less manual backup handling."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "AWS What's New",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-additional-storage-volumes-cross-region-automated-backup/"
+   },
+   "sourceId": "aws-whats-new",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "252fd2c4",
+   "key": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+   "time": "2026-12-11T13:37:18.000Z",
+   "seen": "2026-12-11T18:38:31.404Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+   "summary": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots. The vulnerability is a high-severity out-of-bounds read in the Windows HTTP.sys driver that could be exploited to leak the contents",
+   "lines": [
+    "Reported by The Hacker News: Threat actors have been observed probing for Microsoft's newly patched HTTP.sys vulnerability IIS2Bleed, according to Previdian.",
+    "The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score 7.5) against its decoy honeypots.",
+    "The flaw is a high-severity out-of-bounds read in the Windows HTTP.sys driver that could be exploited to leak contents.",
+    "IT teams running Windows servers with IIS should review patch status for this flaw, since the headline reports NemesIIS attacks hitting over 3,200 servers."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 13,
+   "story": null
+  },
+  {
+   "id": "3d643207",
+   "key": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+   "time": "2026-12-11T16:41:37.000Z",
+   "seen": "2026-12-11T18:38:31.404Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+   "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts. The vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), an improper escaping vulnerability in Vite that could be exploited to achieve",
+   "lines": [
+    "Reported by The Hacker News: Threat actors have been observed exploiting a critical Vite flaw, CVE-2026-140097 (CVSS score 9.1), to deliver a Rust-based shellcode loader.",
+    "The loader is designed to deploy the Havoc command-and-control (C2) framework on compromised hosts.",
+    "The vulnerability is an improper escaping flaw in Vite, a frontend build tool and development server.",
+    "Teams that use Vite for development or builds should check for this flaw and for signs of compromise."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  }
+ ],
+ "description": "3 technology updates from official sources, updated hourly: Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers; Amazon RDS for SQL Server and Oracle now support cross-Region automated backups on additional storage volumes; Hackers Exploit Critical Vite Flaw to "
+}

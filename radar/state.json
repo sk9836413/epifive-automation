@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-11T17:38:22.878Z",
+ "lastScan": "2026-12-11T18:38:31.404Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -4495,26 +4495,6 @@
    "status": "below",
    "hash": "6518d611"
   },
-  "https://claude.com/resources/articles/workload-authorization-grant": {
-   "title": "Workload Authorization Grant: an open standard for secure agent access",
-   "link": "https://claude.com/resources/articles/workload-authorization-grant",
-   "source": "claude-articles",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-08T12:00:00.000Z",
-   "updated": null,
-   "summary": "",
-   "first": "2026-12-08T18:25:35.971Z",
-   "score": 4,
-   "reasons": [
-    "+1 source claude-articles",
-    "+4 niche (claude, openai, agent)",
-    "+2 user steps \"setup\"",
-    "-3 corporate/announcement \"Grant\""
-   ],
-   "status": "below",
-   "hash": "cbb18fb6"
-  },
   "https://ai.google.dev/gemini-api/docs/changelog#2026-12-08-lyria-realtime-deprecation": {
    "title": "Lyria RealTime deprecation",
    "link": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-08-lyria-realtime-deprecation",
@@ -4538,82 +4518,6 @@
    "hash": "45ea5ae2",
    "news": "2026-12-04-nginx-windows-boot-autopatch-finesse",
    "post": "gemini-api-tool-retrieval-set-up"
-  },
-  "https://salesforce.com/news/linked-content/smallbusinessloans-launches-alto-an-ai-agent-powered-by-salesforce-to-modernize-small-business-marketplace-experiences": {
-   "title": "SmallBusinessLoans Launches Alto, an AI Agent Powered by Salesforce, to Modernize Small Business Marketplace Experiences",
-   "link": "https://www.salesforce.com/news/linked-content/smallbusinessloans-launches-alto-an-ai-agent-powered-by-salesforce-to-modernize-small-business-marketplace-experiences/",
-   "source": "salesforce-news",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-08T17:43:30.000Z",
-   "updated": null,
-   "summary": "",
-   "first": "2026-12-08T18:25:35.971Z",
-   "score": -1,
-   "reasons": [
-    "+1 niche (agent)",
-    "+2 launch \"Launches\"",
-    "+1 launch in the headline",
-    "-1 narrow audience \"Marketplace\"",
-    "-4 customer story"
-   ],
-   "status": "below",
-   "hash": "f1f0a723"
-  },
-  "https://zoom.com/en/blog/event-marketing-plan": {
-   "title": "Event marketing plan: a step-by-step guide for in-person, virtual, and hybrid events",
-   "link": "https://www.zoom.com/en/blog/event-marketing-plan/",
-   "source": "zoom-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-08T17:59:00.000Z",
-   "updated": null,
-   "summary": "Build an event marketing plan that helps fill your room. Follow 8 steps, use a timeline and metrics table, and see how Zoom Events and webinars can help.",
-   "first": "2026-12-08T18:25:35.971Z",
-   "score": 0,
-   "reasons": [
-    "+2 user steps \"step-by-step\"",
-    "+1 plans/price/availability \"plan\"",
-    "-3 corporate/announcement \"Event\""
-   ],
-   "status": "below",
-   "hash": "7368b047"
-  },
-  "https://crowdstrike.com/en-us/blog/crowdstrike-advances-open-standards-ai-agent-security": {
-   "title": "CrowdStrike Advances Open Standards for AI Agent Security",
-   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-open-standards-ai-agent-security/",
-   "source": "crowdstrike-blog",
-   "topic": "security-identity",
-   "category": "launch",
-   "date": "2026-12-08T06:00:00.000Z",
-   "updated": null,
-   "summary": "",
-   "first": "2026-12-08T18:25:35.971Z",
-   "score": 0,
-   "reasons": [
-    "-1 source crowdstrike-blog",
-    "+1 niche (agent)"
-   ],
-   "status": "below",
-   "hash": "5afaf2a5"
-  },
-  "https://bitwarden.com/blog/bitwarden-privileged-controls-secure-your-most-sensitive-accounts-in-minutes": {
-   "title": "Bitwarden Privileged Controls: Secure your most sensitive accounts in minutes",
-   "link": "https://bitwarden.com/blog/bitwarden-privileged-controls-secure-your-most-sensitive-accounts-in-minutes/",
-   "source": "bitwarden-blog",
-   "topic": "security-identity",
-   "category": "launch",
-   "date": "2026-12-08T00:00:00.000Z",
-   "updated": null,
-   "summary": "Now available in private preview, Privileged Controls delivers PAM functionality inside the same platform teams already use for everyday credentials.",
-   "first": "2026-12-08T18:25:35.971Z",
-   "score": 1,
-   "reasons": [
-    "-1 source bitwarden-blog",
-    "+2 launch \"Now available\""
-   ],
-   "status": "below",
-   "hash": "de8fb5c5"
   },
   "patch-tuesday-2026-12": {
    "title": "Microsoft December 2026 Patch Tuesday security updates",
@@ -13036,7 +12940,7 @@
     "MSRC watcher: added by Microsoft on 2026-12-10 to the December 2026 release (Patch Tuesday was 2026-12-08)",
     "Microsoft: Exploited = Yes"
    ],
-   "status": "queued",
+   "status": "writing",
    "hash": "1e833f08",
    "msrc": {
     "cve": "CVE-2026-105519",
@@ -13044,7 +12948,11 @@
      "new"
     ],
     "month": "2026-12"
-   }
+   },
+   "kind": "new",
+   "extra": false,
+   "taskAt": "2026-12-11T18:38:31.404Z",
+   "attempts": 1
   },
   "https://techcommunity.microsoft.com/t5/exchange-team-blog/released-exchange-subscription-edition-se-cumulative-update-1/ba-p/4581076": {
    "title": "Released: Exchange Subscription Edition (SE) Cumulative Update 1",
@@ -14028,6 +13936,154 @@
    ],
    "status": "below",
    "hash": "875bf5fa"
+  },
+  "https://sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-50-8": {
+   "title": "The Good, the Bad and the Ugly in Cybersecurity - Week 50 (2026)",
+   "link": "https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-50-8/",
+   "source": "sentinelone-blog",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-11T18:21:50.000Z",
+   "updated": null,
+   "summary": "EU backs sanctions and police disrupt Chaos and LeakBase, Labour Party takes member systems offline, and attackers exploit NemesIIS flaw on IIS servers.",
+   "first": "2026-12-11T18:38:31.404Z",
+   "score": -1,
+   "reasons": [
+    "-1 source sentinelone-blog"
+   ],
+   "status": "below",
+   "hash": "15c6727"
+  },
+  "https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover": {
+   "title": "Practical steps to harden your cloud against machine-speed account takeover",
+   "link": "https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover/",
+   "source": "gcloud-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-11T18:20:00.000Z",
+   "updated": null,
+   "summary": "Autonomous systems are changing threat economics and reshaping cloud defense. Nowhere is that shift clearer today than in the account takeover (ATO) events happening to enterprises across their cloud and SaaS environments. Adversaries are increasingly targeting enterprise environments across all maj",
+   "first": "2026-12-11T18:38:31.404Z",
+   "score": -1,
+   "reasons": [
+    "-1 source gcloud-blog"
+   ],
+   "status": "below",
+   "hash": "c6e0f38"
+  },
+  "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud": {
+   "title": "What’s new with Google Cloud",
+   "link": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
+   "source": "gcloud-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-11T17:00:00.000Z",
+   "updated": null,
+   "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog",
+   "first": "2026-12-11T18:38:31.404Z",
+   "score": 2,
+   "reasons": [
+    "-1 source gcloud-blog",
+    "+1 niche (agent)",
+    "+2 user steps \"how to\""
+   ],
+   "status": "below",
+   "hash": "eb0eb62"
+  },
+  "https://dell.com/en-us/blog/how-to-withstand-artex-and-other-ai-driven-attacks": {
+   "title": "How to Withstand ARTEX and Other AI-Driven Attacks",
+   "link": "https://www.dell.com/en-us/blog/how-to-withstand-artex-and-other-ai-driven-attacks",
+   "source": "dell-blog",
+   "topic": "laptops-hardware",
+   "category": "launch",
+   "date": "2026-12-11T18:00:00.000Z",
+   "updated": null,
+   "summary": "Learn how to defend against ARTEX and other AI-driven attacks with layered security, 24x7 detection, and recovery plans focused on minimal business restore.",
+   "first": "2026-12-11T18:38:31.404Z",
+   "score": 2,
+   "reasons": [
+    "-1 source dell-blog",
+    "+2 user steps \"How to\"",
+    "+1 plans/price/availability \"plans\""
+   ],
+   "status": "below",
+   "hash": "fef8d17b"
+  },
+  "https://salesforce.com/blog/with-campaign-agent-its-not-too-late-to-reach-holiday-shoppers": {
+   "title": "With Campaign Agent, it’s not too late to reach holiday shoppers",
+   "link": "https://www.salesforce.com/blog/with-campaign-agent-its-not-too-late-to-reach-holiday-shoppers/",
+   "source": "salesforce-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-11T17:42:18.000Z",
+   "updated": null,
+   "summary": "It's not too late to reach holiday shoppers. Tell Campaign Agent your goal, and build a campaign while shoppers are still shopping.",
+   "first": "2026-12-11T18:38:31.404Z",
+   "score": 0,
+   "reasons": [
+    "-1 source salesforce-blog",
+    "+1 niche (agent)"
+   ],
+   "status": "below",
+   "hash": "e5535b7d"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-additional-storage-volumes-cross-region-automated-backup": {
+   "title": "Amazon RDS for SQL Server and Oracle now support cross-Region automated backups on additional storage volumes",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-additional-storage-volumes-cross-region-automated-backup/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-11T15:58:00.000Z",
+   "updated": null,
+   "summary": "Amazon RDS for SQL Server and Amazon RDS for Oracle now support cross-Region automated backups for DB instances that use additional storage volumes . Cross-Region automated backups provide an additional mechanism for disaster recovery on Amazon RDS databases. Additional storage volumes allow you to ",
+   "first": "2026-12-11T18:38:31.404Z",
+   "score": 4,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now support\"",
+    "+2 user steps \"set up\"",
+    "+1 plans/price/availability \"Region\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "2610eb9e"
+  },
+  "https://elevenlabs.io/blog/llm-as-a-judge": {
+   "title": "LLM-as-a-judge: How to evaluate AI agents reliably at scale",
+   "link": "https://elevenlabs.io/blog/llm-as-a-judge",
+   "source": "elevenlabs-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-11T12:00:00.000Z",
+   "updated": null,
+   "summary": "Learn how LLM-as-a-judge scores AI agent conversations at scale, from writing rubrics to validating against human reviewers and improving QA iteratively.",
+   "first": "2026-12-11T18:38:31.404Z",
+   "score": -2,
+   "reasons": [
+    "-2 source elevenlabs-blog",
+    "+1 niche (agents)",
+    "+2 user steps \"How to\"",
+    "-3 corporate/announcement \"evaluate\""
+   ],
+   "status": "below",
+   "hash": "eb41113"
+  },
+  "https://elevenlabs.io/blog/sdks-rust-go-java-csharp-ruby-php": {
+   "title": "Build with ElevenLabs in Rust, Go, Java, C#, Ruby, and PHP",
+   "link": "https://elevenlabs.io/blog/sdks-rust-go-java-csharp-ruby-php",
+   "source": "elevenlabs-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-11T12:00:00.000Z",
+   "updated": null,
+   "summary": "The ElevenLabs API's new official SDKs for Rust, Go, Java, C#, Ruby, and PHP, generated from the same OpenAPI spec as the Python and TypeScript SDKs.",
+   "first": "2026-12-11T18:38:31.404Z",
+   "score": -2,
+   "reasons": [
+    "-2 source elevenlabs-blog"
+   ],
+   "status": "below",
+   "hash": "afc9d467"
   }
  },
  "devices": {
@@ -14044,9 +14100,6 @@
   }
  },
  "trendBudget": {
-  "2026-12-04": [
-   "Google releases MedGemma 2, an open model for health AI developers, built on Gem"
-  ],
   "2026-12-05": [
    "Sources: the EU plans to launch formal proceedings into Anthropic and OpenAI ove",
    "Google releases the first beta of Android 18, moving to a biweekly update cadenc",
@@ -14077,7 +14130,8 @@
    "YouTube debuts a books landing page with free audiobooks, \"BookTube\" content, an",
    "Apple releases HomeView 27.3, adding support for third-party \"conversational app",
    "Work with Word, Excel and PowerPoint files in the GitHub Copilot app"
-  ]
+  ],
+  "2026-12-12": []
  },
  "trends": {
   "security:openai|f5049a91": {
