@@ -2,7 +2,7 @@
  "date": "2026-12-12",
  "title": "Tech news today, 12 December 2026",
  "published": "2026-12-11T18:38:31.404Z",
- "updated": "2026-12-11T20:38:51.716Z",
+ "updated": "2026-12-11T21:39:12.599Z",
  "items": [
   {
    "id": "e4cf5573",
@@ -237,7 +237,122 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "d2555d9b",
+   "key": "https://digitalocean.com/blog/patching-kubernetes-without-release",
+   "time": "2026-12-11T21:08:43.608Z",
+   "seen": "2026-12-11T21:39:12.599Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Patching Kubernetes Without a Release: How DigitalOcean Closed CVE-2026-124275 Before Disclosure",
+   "summary": "Setting the stakes Every Kubernetes cluster has one front door: kube-apiserver . Every kubectl command and every controller in the cluster talks to it. In DigitalOcean Kubernetes (DOKS), we run that front door for you. The control plane, kube-apiserver included, runs on the infrastructure we operate. This puts it on DigitalOcean’s side of the shared responsibility model, which splits security duties between us and customers. In early November, through the Kubernetes project’s coordinated disclosure process, we were privately notified of a vulnerability in kube-apiserver, now public as CVE-2026-124275 . An authenticated user who can create or update a CustomResourceDefinition (CRD), and read",
+   "lines": [
+    "DigitalOcean was privately notified in early November, through the Kubernetes project's coordinated disclosure process, of a kube-apiserver vulnerability.",
+    "The flaw is now public as CVE-2026-124275, and DigitalOcean closed it before disclosure, according to its blog post.",
+    "DigitalOcean Kubernetes runs the control plane, including kube-apiserver, so IT teams using managed clusters depend on the provider for control plane patching."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "DigitalOcean Blog",
+    "url": "https://www.digitalocean.com/blog/patching-kubernetes-without-release"
+   },
+   "sourceId": "digitalocean-blog",
+   "sourceMax": 1,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 6,
+   "story": null
+  },
+  {
+   "id": "decc80db",
+   "key": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026",
+   "time": "2026-12-11T17:00:00.000Z",
+   "seen": "2026-12-11T21:39:12.599Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "14 of the top Nano Banana trends of 2026",
+   "summary": "Now that Nano Banana 3 is here, look back at 14 of the top Nano Banana trends of 2026 — like miniature worlds and travel posters.",
+   "lines": [
+    "Google's Gemini app blog lists 14 of the top Nano Banana trends of 2026, including miniature worlds and travel posters.",
+    "The post says Nano Banana 3 is here."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Google: Gemini app blog",
+    "url": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/"
+   },
+   "sourceId": "gemini-blog",
+   "reported": false,
+   "also": [
+    "google-keyword"
+   ],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 5,
+   "story": null
+  },
+  {
+   "id": "43a4ab30",
+   "key": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams",
+   "time": "2026-12-11T16:56:00.000Z",
+   "seen": "2026-12-11T21:39:12.599Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Amazon Aurora DSQL now supports AWS CloudFormation for CDC streams",
+   "summary": "Amazon Aurora DSQL now supports AWS CloudFormation for change data capture (CDC) streams. With the new AWS::DSQL::Stream resource, you can manage CDC streams as code, in the same stack as your cluster and its Kinesis target. A CDC stream delivers committed changes to a Kinesis data stream in your account, as one JSON record for each row with a net change. Using a CloudFormation template, you can pass the Aurora DSQL stream ARN and ID to other resources or stack outputs. You can update a stream's tags in place, and on a multi-Region cluster, a single stream in any one Region captures the changes committed in every Region of the cluster. The Aurora DSQL User Guide includes an example template",
+   "lines": [
+    "Amazon Aurora DSQL now supports AWS CloudFormation for change data capture (CDC) streams through the new AWS::DSQL::Stream resource.",
+    "A CDC stream delivers committed changes to a Kinesis data stream in your account as one JSON record for each row with a net change.",
+    "On a multi-Region cluster, a single stream in any one Region captures changes committed in every Region of the cluster.",
+    "IT teams can manage CDC streams as code in the same stack as the cluster and its Kinesis target, and update stream tags in place."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "AWS What's New",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/"
+   },
+   "sourceId": "aws-whats-new",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "b93d852b",
+   "key": "https://engadget.com/2342114/white-elephant-gadget-gifts-under-50-dollars-too-good-not-steal",
+   "time": "2026-12-11T21:00:00.000Z",
+   "seen": "2026-12-11T21:39:12.599Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "10 white elephant gadget gifts under $50 that are too good not to steal",
+   "summary": "Here are some gadgets everyone will actually love.",
+   "lines": [
+    "Reported by Engadget: The article lists 10 gadgets under $50 for white elephant gift exchanges."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Engadget",
+    "url": "https://www.engadget.com/2342114/white-elephant-gadget-gifts-under-50-dollars-too-good-not-steal/"
+   },
+   "sourceId": "engadget",
+   "sourceMax": 3,
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 5,
+   "story": null
   }
  ],
- "description": "8 technology updates from official sources, updated hourly: Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers; Introducing GPT‑6.3 Astra; OpenAI says GPT-6.3 Astra now natively understands video and audio."
+ "description": "12 technology updates from official sources, updated hourly: Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers; Introducing GPT‑6.3 Astra; Patching Kubernetes Without a Release: How DigitalOcean Closed CVE-2026-124275 Before Disclosure."
 }

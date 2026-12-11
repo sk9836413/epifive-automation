@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-11T20:38:51.716Z",
+ "lastScan": "2026-12-11T21:39:12.599Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -4723,25 +4723,6 @@
    "hash": "b46c307f",
    "post": "cisco-expressway-cve-2026-76466-exploited-patch"
   },
-  "https://openai.com/index/vulnerability-response-with-ai": {
-   "title": "Scaling a coordinated response to critical vulnerabilities",
-   "link": "https://openai.com/index/vulnerability-response-with-ai",
-   "source": "openai-news",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-08T18:00:00.000Z",
-   "updated": null,
-   "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-   "first": "2026-12-08T21:26:15.720Z",
-   "score": 3,
-   "reasons": [
-    "+2 source openai-news",
-    "+2 niche (openai, codex)",
-    "-1 category (Security)"
-   ],
-   "status": "below",
-   "hash": "54dfa71"
-  },
   "https://microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent": {
    "title": "ClickFix campaign targets crypto users with AI coding agent",
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
@@ -4761,197 +4742,6 @@
    "status": "duplicate",
    "hash": "78dc5946",
    "post": "docker-sandboxes-cve-2026-136998-api-key-check"
-  },
-  "https://ir.amd.com/news-events/press-releases/detail/1309/amd-announces-executive-appointments-and-leadership-transitions-to-support-next-phase-of-growth": {
-   "title": "AMD Announces Executive Appointments and Leadership Transitions to Support Next Phase of Growth",
-   "link": "https://ir.amd.com/news-events/press-releases/detail/1309/amd-announces-executive-appointments-and-leadership-transitions-to-support-next-phase-of-growth",
-   "source": "amd-press",
-   "topic": "laptops-hardware",
-   "category": "launch",
-   "date": "2026-12-08T21:05:00.000Z",
-   "updated": null,
-   "summary": "",
-   "first": "2026-12-08T21:26:15.720Z",
-   "score": -4,
-   "reasons": [
-    "-1 source amd-press",
-    "-3 corporate/announcement \"Appointments\""
-   ],
-   "status": "below",
-   "hash": "749df55f"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-email-extraction": {
-   "title": "Amazon Connect Customer supports information extraction for customer emails",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-email-extraction/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-08T20:15:00.000Z",
-   "updated": null,
-   "summary": "Amazon Connect Customer automatically extracts key details from customer emails and their attachments so you can prioritize urgent requests, route emails to the right team, and resolve customer issues faster. The new Information Extraction flow block identifies the customer's intent, sentiment, and ",
-   "first": "2026-12-08T21:26:15.720Z",
-   "score": 0,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 user steps \"you can\""
-   ],
-   "status": "below",
-   "hash": "427bcf33"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mysql-extended-support-minor-5744-8046-rds": {
-   "title": "Amazon RDS for MySQL announces Amazon RDS Extended Support minor versions 5.7.44-rds.20261202 and 8.0.46-rds.20261202",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mysql-extended-support-minor-5744-8046-rds/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-08T17:00:00.000Z",
-   "updated": null,
-   "summary": "Amazon Relational Database Service (RDS) for MySQL announces Amazon RDS Extended Support minor versions 5.7.44-rds.20261202 and 8.0.46-rds.20261202. For more details, refer to the Amazon RDS for MySQL release notes . Amazon RDS Extended Support provides up to three additional years of fixes for crit",
-   "first": "2026-12-08T21:26:15.720Z",
-   "score": 0,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 user steps \"upgrade\""
-   ],
-   "status": "below",
-   "hash": "5645656f"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-19-rds-database-preview": {
-   "title": "Amazon Aurora now supports PostgreSQL 19.0 in the Amazon RDS Database Preview Environment",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-19-rds-database-preview/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-08T17:00:00.000Z",
-   "updated": null,
-   "summary": "Starting today, Amazon Aurora PostgreSQL-Compatible Edition 19.0 is available in the Amazon RDS Database Preview Environment , allowing you to evaluate PostgreSQL 19.0 on Amazon Aurora PostgreSQL-Compatible Edition. This preview supports the open-source pg_textsearch extension and data groups . The ",
-   "first": "2026-12-08T21:26:15.720Z",
-   "score": 3,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"now supports\"",
-    "+2 user steps \"you can\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "b1b2efe2"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-orgs-one-time-passcode-verification": {
-   "title": "AWS Organizations introduces one-time passcode verification for accepting account invitations",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-orgs-one-time-passcode-verification/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-08T08:00:00.000Z",
-   "updated": null,
-   "summary": "AWS Organizations now supports one-time passcode (OTP) verification for accepting account invitations. With OTP verification, an account joins an organization only after someone with access to the account's primary email address approves the invitation. This helps protect your accounts from unauthor",
-   "first": "2026-12-08T21:26:15.720Z",
-   "score": 1,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"introduces\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "28c6e03f"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls": {
-   "title": "AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-08T08:00:00.000Z",
-   "updated": null,
-   "summary": "AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API. With these controls, your identity provider (IdP) can control which IAM roles a federated principal can assume, and set the name and maximum duration of t",
-   "first": "2026-12-08T21:26:15.720Z",
-   "score": 0,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"now supports\"",
-    "+1 launch in the headline",
-    "-1 narrow audience \"API\""
-   ],
-   "status": "below",
-   "hash": "42c4cd00"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-cloudwatch-metrics": {
-   "title": "Amazon S3 Tables now support CloudWatch metrics for table replication",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-cloudwatch-metrics/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-08T08:00:00.000Z",
-   "updated": null,
-   "summary": "Amazon S3 Tables now support Amazon CloudWatch metrics for table replication, so you can track how up to date each replica table is, with metrics updated every minute. With Amazon S3 Tables replication metrics, you can now track replication latency, table updates pending replication, and whether tab",
-   "first": "2026-12-08T21:26:15.720Z",
-   "score": 4,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"now support\"",
-    "+2 user steps \"you can\"",
-    "+1 plans/price/availability \"Regions\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "98f5084a"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/healthomics-flexible-accelerator-selection": {
-   "title": "AWS HealthOmics now supports flexible accelerator selection",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/healthomics-flexible-accelerator-selection/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-08T08:00:00.000Z",
-   "updated": null,
-   "summary": "AWS HealthOmics private workflows now support flexible accelerator selection, allowing you to specify multiple accelerator types and a range of resource requirements for a task, rather than a single accelerator type and size. This allows HealthOmics to search a broader set of instances, increasing t",
-   "first": "2026-12-08T21:26:15.720Z",
-   "score": 4,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"now supports\"",
-    "+2 user steps \"you can\"",
-    "+1 plans/price/availability \"eligible\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "ad4c3537"
-  },
-  "https://elevenlabs.io/blog/knowmad-institut-verbatim-audiopapers": {
-   "title": "Knowmad Institut brings audio to open science research",
-   "link": "https://elevenlabs.io/blog/knowmad-institut-verbatim-audiopapers",
-   "source": "elevenlabs-blog",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-08T12:00:00.000Z",
-   "updated": null,
-   "summary": "Knowmad Institut uses ElevenLabs Text to Speech to turn open-access research papers into audio editions in English, Spanish, and German.",
-   "first": "2026-12-08T21:26:15.720Z",
-   "score": -5,
-   "reasons": [
-    "-2 source elevenlabs-blog",
-    "-3 corporate/announcement \"research\""
-   ],
-   "status": "below",
-   "hash": "d1249507"
-  },
-  "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api": {
-   "title": "Get transcripts in seconds with the new Amazon Transcribe synchronous API",
-   "link": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/",
-   "source": "aws-ml-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-08T21:02:36.000Z",
-   "updated": null,
-   "summary": "Amazon Transcribe now offers a synchronous transcription API, TranscribeAudio. Send a complete audio file in one request and get the full transcript back in a single response within seconds, with batch-level accuracy and no job to start, no status to poll, and no streaming connection to manage.",
-   "first": "2026-12-08T21:26:15.720Z",
-   "score": -4,
-   "reasons": [
-    "-3 source aws-ml-blog",
-    "-1 narrow audience \"API\""
-   ],
-   "status": "below",
-   "hash": "da525268"
   },
   "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga": {
    "title": "Dependabot alerts now pause on inactive repositories",
@@ -14037,14 +13827,17 @@
    "updated": null,
    "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
    "first": "2026-12-11T20:11:22.481Z",
-   "score": 7,
+   "score": 11,
    "reasons": [
     "+2 source openai-news",
     "+2 launch \"Introducing\"",
     "+1 launch in the headline",
-    "+2 category (Product)"
+    "+1 also on techmeme",
+    "+2 category (Product)",
+    "re-scored (was 7)",
+    "+3 trending \"gpt 6.3 astra\", autocomplete (9)"
    ],
-   "status": "below",
+   "status": "queued",
    "hash": "11d57f6c"
   },
   "https://microsoft.ai/news/microsoft-ignite-2026-mai-keynote": {
@@ -14104,6 +13897,100 @@
    ],
    "status": "below",
    "hash": "63f4501e"
+  },
+  "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026": {
+   "title": "14 of the top Nano Banana trends of 2026",
+   "link": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/",
+   "source": "gemini-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-11T17:00:00.000Z",
+   "updated": null,
+   "summary": "Now that Nano Banana 3 is here, look back at 14 of the top Nano Banana trends of 2026 — like miniature worlds and travel posters.",
+   "first": "2026-12-11T21:39:12.599Z",
+   "score": 4,
+   "reasons": [
+    "+1 source gemini-blog",
+    "+2 launch \"is here\"",
+    "+1 also on google-keyword"
+   ],
+   "status": "below",
+   "hash": "373ca8b6"
+  },
+  "https://blogs.vmware.com/cloud-foundation/2026/12/11/vcf-delivers-native-kubernetes-and-agentic-ai-on-the-infrastructure-you-already-own": {
+   "title": "VCF Delivers Native Kubernetes and Agentic AI on the Infrastructure You Already Own",
+   "link": "https://blogs.vmware.com/cloud-foundation/2026/12/11/vcf-delivers-native-kubernetes-and-agentic-ai-on-the-infrastructure-you-already-own/",
+   "source": "vmware-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-11T20:54:04.000Z",
+   "updated": null,
+   "summary": "Our team from the VCF Division at Broadcom presented three sessions at Tech Field Day during KubeCon North America 2026, showing how VMware vSphere Kubernetes Service (VKS) makes VMware Cloud Foundation (VCF) a complete platform for Kubernetes. The sessions covered platform security and upgrades, th",
+   "first": "2026-12-11T21:39:12.599Z",
+   "score": 0,
+   "reasons": [
+    "-1 source vmware-blog",
+    "+1 niche (agents)"
+   ],
+   "status": "below",
+   "hash": "e1db64af"
+  },
+  "https://digitalocean.com/blog/patching-kubernetes-without-release": {
+   "title": "Patching Kubernetes Without a Release: How DigitalOcean Closed CVE-2026-124275 Before Disclosure",
+   "link": "https://www.digitalocean.com/blog/patching-kubernetes-without-release",
+   "source": "digitalocean-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-11T21:08:43.608Z",
+   "updated": "2026-12-11T21:08:43.608Z",
+   "summary": "Setting the stakes Every Kubernetes cluster has one front door: kube-apiserver . Every kubectl command and every controller in the cluster talks to it. In DigitalOcean Kubernetes (DOKS), we run that front door for you. The control plane, kube-apiserver included, runs on the infrastructure we operate",
+   "first": "2026-12-11T21:39:12.599Z",
+   "score": -1,
+   "reasons": [
+    "-1 source digitalocean-blog"
+   ],
+   "status": "below",
+   "hash": "194e36c8"
+  },
+  "https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding": {
+   "title": "Designing Better Loops: How to Build Reliable Guardrails for Multi-Agent Coding",
+   "link": "https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding/",
+   "source": "gcloud-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-11T21:00:00.000Z",
+   "updated": null,
+   "summary": "Co-authors: Jason Davenport , Engineering Manager Wei Hsia, Developer Relations Research Engineer What surprised us in 1,300+ agent runs Give an autonomous coding agent a spec and go do something else. Come back later and the job looks done. The code compiles, the unit suites pass, and the agent's s",
+   "first": "2026-12-11T21:39:12.599Z",
+   "score": 2,
+   "reasons": [
+    "-1 source gcloud-blog",
+    "+1 niche (agent)",
+    "+2 user steps \"How to\""
+   ],
+   "status": "below",
+   "hash": "e7508ee4"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams": {
+   "title": "Amazon Aurora DSQL now supports AWS CloudFormation for CDC streams",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-11T16:56:00.000Z",
+   "updated": null,
+   "summary": "Amazon Aurora DSQL now supports AWS CloudFormation for change data capture (CDC) streams. With the new AWS::DSQL::Stream resource, you can manage CDC streams as code, in the same stack as your cluster and its Kinesis target. A CDC stream delivers committed changes to a Kinesis data stream in your ac",
+   "first": "2026-12-11T21:39:12.599Z",
+   "score": 4,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now supports\"",
+    "+2 user steps \"you can\"",
+    "+1 plans/price/availability \"Region\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "32486f13"
   }
  },
  "devices": {
@@ -14597,23 +14484,24 @@
    "first": "2026-12-11T19:11:20.000Z",
    "decision": "parked",
    "key": "milestone:openai",
-   "title": "GPT-6.3 Astra introduces a persistent mode in Codex and the Responses API, which OpenAI says lets it work independently for hours, sometimes more than a day",
+   "title": "OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI Self-Improvement",
    "titles": [
     "GPT-6.3 Astra introduces a persistent mode in Codex and the Responses API, which OpenAI says lets it work independently for hours, sometimes more than a day",
     "OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI Self-Improvement"
    ],
    "links": [
     "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
-    "https://deploymentsafety.openai.com/gpt-6-3-astra"
+    "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "https://openai.com/index/introducing-gpt-6-3-astra/"
    ],
-   "link": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
+   "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
    "outlets": [],
    "techmeme": true,
    "category": "launch",
    "topic": "ai-automation",
    "parkOnly": false,
-   "last": "2026-12-11T19:25:01.000Z",
-   "date": "2026-12-11T19:25:01.000Z",
+   "last": "2026-12-11T20:55:02.000Z",
+   "date": "2026-12-11T20:55:02.000Z",
    "score": 11,
    "ref": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement"
   },
