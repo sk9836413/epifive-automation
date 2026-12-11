@@ -2,7 +2,7 @@
  "date": "2026-12-11",
  "title": "Tech news today, 11 December 2026",
  "published": "2026-12-10T18:34:41.740Z",
- "updated": "2026-12-11T16:38:14.532Z",
+ "updated": "2026-12-11T17:38:22.878Z",
  "items": [
   {
    "id": "4b0a8343",
@@ -1314,7 +1314,9 @@
    "sourceId": "ars-technica",
    "sourceMax": 3,
    "reported": true,
-   "also": [],
+   "also": [
+    "The Verge"
+   ],
    "post": null,
    "device": null,
    "ai": null,
@@ -1494,7 +1496,150 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "a0dc2ff0",
+   "key": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
+   "time": "2026-12-11T12:00:00.000Z",
+   "seen": "2026-12-11T17:38:22.878Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Giving defenders the advantage in the AI transition",
+   "summary": "Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take now to defend against AI-enabled attacks, and why he thinks AI will favor defenders in the long run.",
+   "lines": [
+    "Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take now to defend against AI-enabled attacks.",
+    "He gives his view that AI will favor defenders in the long run.",
+    "The guidance is relevant to IT and security teams planning defenses against AI-enabled attacks."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Claude by Anthropic: articles (product updates)",
+    "url": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition"
+   },
+   "sourceId": "claude-articles",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "155ca7cf",
+   "key": "https://cloud.google.com/blog/topics/consulting/a-reference-architecture-for-live-multimodal-agents",
+   "time": "2026-12-11T17:00:00.000Z",
+   "seen": "2026-12-11T17:38:22.878Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Build production-grade voice and video agents with Gemini with this reference architecture",
+   "summary": "Live audio and video agents are quickly becoming the front door to enterprise AI. Industry leaders are already prototyping live agents for customer service, financial advice, ecommerce, and troubleshooting. However, moving these prototypes into production requires a different approach beyond traditional text-based agents. In this blog, we’ll share why legacy workflows (designed for text agents) struggle with real-time conversations, introduce a reference architecture, and outline best practices for getting started. Why do live multimodal agents need a new design? Just like human conversations on the phone, live agents are expected to listen in real-time, start responding quickly after the us",
+   "lines": [
+    "Google Cloud Blog post presents a reference architecture for building production-grade voice and video agents with Gemini.",
+    "The post says moving live agent prototypes into production requires a different approach than traditional text-based agents.",
+    "The guidance may help IT and business teams planning customer service or troubleshooting agents that handle real-time conversations."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Google Cloud Blog",
+    "url": "https://cloud.google.com/blog/topics/consulting/a-reference-architecture-for-live-multimodal-agents/"
+   },
+   "sourceId": "gcloud-blog",
+   "sourceMax": 5,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "1945e936",
+   "key": "https://bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw",
+   "time": "2026-12-11T17:30:58.000Z",
+   "seen": "2026-12-11T17:38:22.878Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "FL Studio tells users 'please update' to fix code execution flaw",
+   "summary": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a user's computer. The company says it had never seen a malicious project file until late 2026. [...]",
+   "lines": [
+    "Reported by BleepingComputer: Image-Line is emailing FL Studio users to install an 'important' security update that fixes a code execution flaw in every version from FruityLoops 2.7 through 2026.1.",
+    "Opening a crafted .flp project file can run code on a user's computer.",
+    "The company says it had never seen a malicious project file until late 2026.",
+    "FL Studio users and IT teams that manage them should apply the update to address this risk."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 6,
+   "story": null
+  },
+  {
+   "id": "ff6aa30c",
+   "key": "https://zdnet.com/tech/microsoft-emergency-security-patch-business-active-exploit",
+   "time": "2026-12-11T16:27:12.000Z",
+   "seen": "2026-12-11T17:38:22.878Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Microsoft issues emergency Windows patch to business users after ‘active exploitation’",
+   "summary": "A second security flaw is discovered in Windows’ Internet Information Services, potentially allowing for remote code injection.",
+   "lines": [
+    "Reported by ZDNET: Microsoft issued an emergency Windows patch to business users after 'active exploitation.'",
+    "A second security flaw was found in Windows Internet Information Services that could potentially allow remote code injection.",
+    "IT teams that run Windows systems with Internet Information Services may need to review this flaw."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "ZDNET",
+    "url": "https://www.zdnet.com/tech/microsoft-emergency-security-patch-business-active-exploit/"
+   },
+   "sourceId": "zdnet",
+   "sourceMax": 3,
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "10f707e6",
+   "key": "https://bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit",
+   "time": "2026-12-11T17:09:20.000Z",
+   "seen": "2026-12-11T17:38:22.878Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+   "summary": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown. [...]",
+   "lines": [
+    "Reported by BleepingComputer: Police seized Chaos ransomware sites and confirmed a link to BlackSuit.",
+    "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office said investigators had kept monitoring the gang after the July 2025 BlackSuit takedown.",
+    "The action is relevant to IT teams tracking ransomware groups and their connections to earlier takedowns."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "52 technology updates from official sources, updated hourly: SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit; GitHub says hackers breached 4,300 internal repos in May incident; Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution"
+ "description": "57 technology updates from official sources, updated hourly: SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit; GitHub says hackers breached 4,300 internal repos in May incident; Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution"
 }
