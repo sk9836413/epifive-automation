@@ -2,7 +2,7 @@
  "date": "2026-12-11",
  "title": "Tech news today, 11 December 2026",
  "published": "2026-12-10T18:34:41.740Z",
- "updated": "2026-12-11T05:43:57.601Z",
+ "updated": "2026-12-11T08:36:55.069Z",
  "items": [
   {
    "id": "4b0a8343",
@@ -1123,7 +1123,91 @@
    "ai": null,
    "score": 4,
    "story": null
+  },
+  {
+   "id": "7bc2a44f",
+   "key": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+   "time": "2026-12-11T07:06:30.000Z",
+   "seen": "2026-12-11T08:36:55.069Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+   "summary": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. \"As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure development lifecycle by integrating advanced, AI-assisted code analysis to proactively identify and remediate potential",
+   "lines": [
+    "Reported by The Hacker News: Citrix has published security updates for six critical flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console.",
+    "The flaws could allow remote code execution and authentication bypass.",
+    "IT teams that run customer-managed NetScaler products should review these updates and plan to apply them."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 10,
+   "story": null
+  },
+  {
+   "id": "822c527b",
+   "key": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+   "time": "2026-12-11T07:19:57.000Z",
+   "seen": "2026-12-11T08:36:55.069Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+   "summary": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yesterday. Some functions of the spyware, including message theft, were designed to survive restarts and iOS updates. The lab has not attributed the attacks to any customer of the",
+   "lines": [
+    "Reported by The Hacker News: Citizen Lab at the University of Toronto reported that the iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with Paragon spyware.",
+    "Some spyware functions, including message theft, were designed to survive restarts and iOS updates.",
+    "The lab has not attributed the attacks to any customer. For IT teams, the report shows that spyware built to persist through restarts and OS updates is a risk for managed mobile devices."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "dfe171c1",
+   "key": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+   "time": "2026-12-11T06:35:13.000Z",
+   "seen": "2026-12-11T08:36:55.069Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+   "summary": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week. The kit, which the company calls WalletLink, runs inside the browser on a victim's Windows computer and changes the recipient, and sometimes the amount, of a transfer the victim makes themselves. It is also",
+   "lines": [
+    "Reported by The Hacker News: Cleafy, a Milan-based fraud-prevention company, said attackers are using a malicious Chrome extension to take over online banking sessions and reroute victims' money.",
+    "The kit, which Cleafy calls WalletLink, runs in the browser on Windows computers and can change the recipient, and sometimes the amount, of transfers the victim makes.",
+    "For IT teams and business users, the report shows that browser extensions can alter banking transactions on managed Windows endpoints, so extension controls matter."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "39 technology updates from official sources, updated hourly: Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws; Microsoft releases emergency patch for new IIS zero-day exploited in attacks; Get more done in Chrome with 3 updates to skills."
+ "description": "42 technology updates from official sources, updated hourly: Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws; Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass; Microsoft releases emergency patch for new IIS zero-day explo"
 }

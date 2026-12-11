@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-11T07:36:45.129Z",
+ "lastScan": "2026-12-11T08:36:55.069Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -4316,24 +4316,6 @@
    "status": "duplicate",
    "hash": "9e31ae3f",
    "post": "cert-flag-high-severity-vulnerability-egov-digit"
-  },
-  "https://news.sap.com/2026/12/pirelli-sap-business-network-enhance-vendor-managed-inventory-collaboration": {
-   "title": "SAP Business Network Selected by Pirelli to Enhance Vendor-Managed Inventory Collaboration",
-   "link": "https://news.sap.com/2026/12/pirelli-sap-business-network-enhance-vendor-managed-inventory-collaboration/",
-   "source": "sap-news",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-08T08:00:00.000Z",
-   "updated": null,
-   "summary": "MILAN — Pirelli needed a supply chain that is connected, transparent and responsive.",
-   "first": "2026-12-08T08:23:58.102Z",
-   "score": -5,
-   "reasons": [
-    "-1 source sap-news",
-    "-4 customer story"
-   ],
-   "status": "below",
-   "hash": "5626c91b"
   },
   "https://news.acer.com/acer-reports-november-revenues-at-nt3057-billion-revenues-for-both-november-and-year-to-november-mark-record-highs-in-13-years": {
    "title": "Acer Reports November Revenues at NT$30.57 Billion; Revenues for Both November and Year-to-November Mark Record Highs in 13 Years",
@@ -13927,6 +13909,125 @@
    ],
    "status": "below",
    "hash": "65167ca"
+  },
+  "https://bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates": {
+   "title": "Microsoft confirms Windows Hello issues after December updates",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+   "source": "bleepingcomputer",
+   "topic": "cloud",
+   "category": "incident",
+   "date": "2026-12-11T08:23:15.000Z",
+   "updated": null,
+   "summary": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]",
+   "first": "2026-12-11T08:36:55.069Z",
+   "score": 15,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+5 broken Microsoft update \"issues\"",
+    "+3 major platform (windows)",
+    "+2 Microsoft-confirmed \"Microsoft confirms\"",
+    "+1 update named (KB5135566)",
+    "+1 user action \"security update\"",
+    "+2 corroborated by mc-merill, paloalto-advisories, gcloud-blog (windows)",
+    "covered by /blog/azure-apim-classic-pingidm-kev-what-to-do"
+   ],
+   "status": "writing",
+   "hash": "f06ce58e",
+   "post": "azure-apim-classic-pingidm-kev-what-to-do",
+   "kind": "update",
+   "extra": false,
+   "taskAt": "2026-12-11T08:36:55.069Z",
+   "attempts": 1
+  },
+  "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html": {
+   "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+   "link": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-11T07:06:30.000Z",
+   "updated": null,
+   "summary": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. \"As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure development lifecycle by ",
+   "first": "2026-12-11T08:36:55.069Z",
+   "score": 10,
+   "reasons": [
+    "+1 source thn",
+    "+2 vulnerability \"Flaws\"",
+    "+5 critical flaw in widely used software \"Citrix\" / \"Critical\"",
+    "+2 user action \"Patches\"",
+    "covered by /blog/apache-submarine-cve-2026-129817-no-patch-what-to-do"
+   ],
+   "status": "duplicate",
+   "hash": "57d25fed",
+   "post": "apache-submarine-cve-2026-129817-no-patch-what-to-do"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64178": {
+   "title": "Government Stock - Auction Results: Cut-off",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64178",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-11T13:25:00.000Z",
+   "updated": null,
+   "summary": "New GS 2036 I. Notified Amount ₹34,000 crore II. Cut off Yield 7.21% III. Amount accepted in the auction ₹34,000 crore IV. Devolvement on Primary Dealers NIL Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1700",
+   "first": "2026-12-11T08:36:55.069Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"₹3\""
+   ],
+   "status": "below",
+   "hash": "2a04186a"
+  },
+  "msrc:CVE-2026-139933:critical": {
+   "title": "Microsoft Teams SDK Spoofing Vulnerability (CVE-2026-139933): Critical, CVSS 9.1, added to the December 2026 security release",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139933",
+   "source": "msrc",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-10T16:00:00.000Z",
+   "first": "2026-12-11T08:36:55.069Z",
+   "summary": "Microsoft Security Update Guide: CVE-2026-139933 \"Microsoft Teams SDK Spoofing Vulnerability\" (Microsoft Teams SDK), Critical, CVSS 9.1, Spoofing; exploited: No, publicly disclosed: No; added by Microsoft on 2026-12-10 to the December 2026 release (Patch Tuesday was 2026-12-08). Affected: Microsoft Teams SDK. Data: https://api.msrc.microsoft.com/sug/v2.0/en-US/vulnerability?$filter=cveNumber%20eq%20'CVE-2026-139933' Monthly summary: /blog/patch-tuesday-december-2026.",
+   "score": 14,
+   "reasons": [
+    "MSRC watcher: added by Microsoft on 2026-12-10 to the December 2026 release (Patch Tuesday was 2026-12-08)",
+    "Critical, CVSS 9.1 >= 9",
+    "covered by /blog/best-endpoint-protection-small-business-2026"
+   ],
+   "status": "duplicate",
+   "hash": "7ec10336",
+   "msrc": {
+    "cve": "CVE-2026-139933",
+    "kinds": [
+     "new"
+    ],
+    "month": "2026-12"
+   },
+   "post": "best-endpoint-protection-small-business-2026"
+  },
+  "msrc:CVE-2026-105519:exploited": {
+   "title": "Microsoft Internet Information Services Remote Code Execution Vulnerability (CVE-2026-105519): Microsoft marks it exploited",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519",
+   "source": "msrc",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-10T16:00:00.000Z",
+   "first": "2026-12-11T08:36:55.069Z",
+   "summary": "Microsoft Security Update Guide: CVE-2026-105519 \"Microsoft Internet Information Services Remote Code Execution Vulnerability\" (Microsoft Internet Information Services), Critical, CVSS 8.1, Remote Code Execution; exploited: Yes, publicly disclosed: Yes; added by Microsoft on 2026-12-10 to the December 2026 release (Patch Tuesday was 2026-12-08). Affected: Windows 10 Version 1607, Windows 10 Version 1809, Windows 10 Version 21H2, Windows 10 Version 22H2, Windows 11 Version 24H2, Windows 11 Version 25H2. Data: https://api.msrc.microsoft.com/sug/v2.0/en-US/vulnerability?$filter=cveNumber%20eq%20'CVE-2026-105519' Monthly summary: /blog/patch-tuesday-december-2026.",
+   "score": 20,
+   "reasons": [
+    "MSRC watcher: added by Microsoft on 2026-12-10 to the December 2026 release (Patch Tuesday was 2026-12-08)",
+    "Microsoft: Exploited = Yes"
+   ],
+   "status": "queued",
+   "hash": "1e833f08",
+   "msrc": {
+    "cve": "CVE-2026-105519",
+    "kinds": [
+     "new"
+    ],
+    "month": "2026-12"
+   }
   }
  },
  "devices": {
@@ -14052,33 +14153,6 @@
    "last": "2026-12-11T05:03:00.000Z",
    "date": "2026-12-11T05:03:00.000Z",
    "score": 12,
-   "post": "exchange-server-cve-2026-145693-owa-xss-mitigation"
-  },
-  "security:exchange server|88b499c": {
-   "first": "2026-12-07T08:30:41.000Z",
-   "decision": "covered",
-   "key": "security:exchange server",
-   "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
-   "titles": [
-    "Microsoft warns of Exchange Server zero-day exploited in attacks"
-   ],
-   "links": [
-    "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbmdxZFM0Vm9qV3N3ekhhOUpJTXFiaDN1bS1lVFFKazNLZ0kwWmdqSGJkRGVjYVA1TTlZZ0trWVFDVjRhSXZHRGVfeU5ia09XVmpMOEJIWFZiM0J1eEpyVkxGSXh2eTdjazdwYkdIR2pXTE5SV21SRlg3WXpQQ1JpVEE0RFZDeWhuNjdRZWI3WjdYWXpJdXE4cGNSSkNPU1F5SmlLY0ZfTnNGMVhkaVlUN0t30gG3AUFVX3lxTFBpQUJfTUNCUW9rNjNQdDJCSkJCU1pzUmczUFJXaHNYXzZibXZ6V2JRbDFYRmFFeXEzVFlfT0tHU1hHNjIwZnk4bExkRWJEM0dVUm41YzR0N05aYUotd0U3Q2UyczZCZUFtOU03Q3hpRVAyVldYVWFRTE10dzlRZDBGTnNjT0E4cEtwRUdhNFFuSV92alpWRlRJdVNkeThBX1VncnhfVzJsM2dfaE5HSXFnck8tOXdGdw?oc=5"
-   ],
-   "link": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
-   "outlets": [
-    "BleepingComputer",
-    "The Hacker News",
-    "SecurityWeek"
-   ],
-   "techmeme": false,
-   "category": "incident",
-   "topic": "security-identity",
-   "parkOnly": false,
-   "last": "2026-12-07T08:30:41.000Z",
-   "date": "2026-12-07T08:30:41.000Z",
-   "score": 11,
    "post": "exchange-server-cve-2026-145693-owa-xss-mitigation"
   },
   "milestone:meta|c6cb8186": {
