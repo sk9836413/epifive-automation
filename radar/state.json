@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-11T15:37:55.005Z",
+ "lastScan": "2026-12-11T16:38:14.532Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -4363,92 +4363,6 @@
    "attempts": 1,
    "resultAt": "2026-12-08T21:28:58.000Z",
    "skipReason": "RADAR-SKIP: news only (vendor-sponsored best-practice piece on zero-day layers, no specific incident or primary source)"
-  },
-  "https://salesforce.com/news/stories/smb-ai-trends": {
-   "title": "SMB Leaders Say AI Helps Them Stay Competitive and Lean, Even as 54% Lack In-House Agent-Building Expertise",
-   "link": "https://www.salesforce.com/news/stories/smb-ai-trends/",
-   "source": "salesforce-news",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-08T16:00:00.000Z",
-   "updated": null,
-   "summary": "A survey of 3,100 SMB leaders across 18 markets finds most say AI lets their small teams do more, and 89% expect to increase their AI investment.",
-   "first": "2026-12-08T16:25:16.872Z",
-   "score": 1,
-   "reasons": [
-    "+1 niche (agent)"
-   ],
-   "status": "below",
-   "hash": "4e12617f"
-  },
-  "https://microsoft.ai/news/governments-must-now-define-the-safe-frontier-of-ai-development": {
-   "title": "Governments must now define the safe frontier of ai development",
-   "link": "https://microsoft.ai/news/governments-must-now-define-the-safe-frontier-of-ai-development/",
-   "source": "microsoft-ai",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-08T16:18:02.000Z",
-   "updated": null,
-   "summary": "",
-   "first": "2026-12-08T16:25:16.872Z",
-   "score": 0,
-   "reasons": [],
-   "status": "below",
-   "hash": "18847aba"
-  },
-  "https://blog.webex.com/collaboration/2026-a-year-of-momentum-recognition-and-innovation-for-webex-suite": {
-   "title": "2026: A year of Momentum, Recognition and Innovation for Webex Suite",
-   "link": "https://blog.webex.com/collaboration/2026-a-year-of-momentum-recognition-and-innovation-for-webex-suite/",
-   "source": "webex-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-08T16:00:00.000Z",
-   "updated": null,
-   "summary": "In 2026, trust turned into scale. Explore Webex’s momentum, industry recognition, and the agentic AI, security, and deployment innovations behind it. The post 2026: A year of Momentum, Recognition and Innovation for Webex Suite appeared first on Webex Blog .",
-   "first": "2026-12-08T16:25:16.872Z",
-   "score": -1,
-   "reasons": [
-    "-1 source webex-blog"
-   ],
-   "status": "below",
-   "hash": "4b6f3a50"
-  },
-  "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity": {
-   "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
-   "link": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
-   "source": "nvidia-news",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-08T16:12:03.000Z",
-   "updated": null,
-   "summary": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside ",
-   "first": "2026-12-08T16:25:16.872Z",
-   "score": 0,
-   "reasons": [
-    "-1 source nvidia-news",
-    "+1 niche (agents)"
-   ],
-   "status": "below",
-   "hash": "4b0865e4"
-  },
-  "https://elevenlabs.io/blog/memory-and-routines": {
-   "title": "Introducing Memory and Routines in ElevenAgents",
-   "link": "https://elevenlabs.io/blog/memory-and-routines",
-   "source": "elevenlabs-blog",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-08T12:00:00.000Z",
-   "updated": null,
-   "summary": "Memory carries context between interactions. Routines run the operations before and after conversations. Now in beta in ElevenAgents.",
-   "first": "2026-12-08T16:25:16.872Z",
-   "score": 1,
-   "reasons": [
-    "-2 source elevenlabs-blog",
-    "+2 launch \"Introducing\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "1d29349c"
   },
   "https://research.meta.ai/blog/muse-ember-1-1": {
    "title": "Meta launches Muse Ember 1.1, saying it is smarter across agents, coding, and multimodal work, at $0.07/1M input and $0.35/1M output tokens, 30% below Ember 1.0",
@@ -14066,6 +13980,80 @@
    ],
    "status": "below",
    "hash": "fb758fa4"
+  },
+  "https://salesforce.com/news/linked-content/reimagining-workforce-forecasting-and-planning-with-moirai-time-series-model": {
+   "title": "Reimagining Workforce Forecasting and Planning with Moirai Time-Series Model",
+   "link": "https://www.salesforce.com/news/linked-content/reimagining-workforce-forecasting-and-planning-with-moirai-time-series-model/",
+   "source": "salesforce-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-11T16:00:04.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-11T16:38:14.532Z",
+   "score": -4,
+   "reasons": [
+    "-4 customer story"
+   ],
+   "status": "below",
+   "hash": "a9dbed6d"
+  },
+  "https://blog.cloudflare.com/pq-your-domain": {
+   "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+   "link": "https://blog.cloudflare.com/pq-your-domain/",
+   "source": "cloudflare-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-11T15:59:41.000Z",
+   "updated": null,
+   "summary": "Newly disclosed cryptographic weaknesses are driving an urgent migration to post-quantum cryptography, and browsers will start rejecting P-256 CA keys starting in March 2027. Here is how Cloudflare is protecting your domains today and steps you can take for better security.",
+   "first": "2026-12-11T16:38:14.532Z",
+   "score": 1,
+   "reasons": [
+    "-1 source cloudflare-blog",
+    "+2 user steps \"migration\""
+   ],
+   "status": "below",
+   "hash": "34c9ee3a"
+  },
+  "https://veeam.com/blog/microsoft-veeam-microsoft-365-resilience.html": {
+   "title": "Microsoft + Veeam: Building Microsoft 365 resilience for the AI Era",
+   "link": "https://www.veeam.com/blog/microsoft-veeam-microsoft-365-resilience.html",
+   "source": "veeam-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-11T16:23:18.000Z",
+   "updated": null,
+   "summary": "At Microsoft Ignite 2026, Microsoft announced new resilience capabilities for Microsoft 365, Entra ID, and the AI agents that now work alongside people in both. More resilience now lives inside the platform itself, so every Microsoft customer starts from a stronger baseline, and Veeam takes that fur",
+   "first": "2026-12-11T16:38:14.532Z",
+   "score": 5,
+   "reasons": [
+    "-1 source veeam-blog",
+    "+4 niche (microsoft 365, entra, agents)",
+    "+2 user steps \"how to\""
+   ],
+   "status": "below",
+   "hash": "e6c6450f"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview": {
+   "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+   "link": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+   "source": "aws-ml-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-11T16:12:47.000Z",
+   "updated": null,
+   "summary": "Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic's managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway. We explain how it works and walk t",
+   "first": "2026-12-11T16:38:14.532Z",
+   "score": 3,
+   "reasons": [
+    "-3 source aws-ml-blog",
+    "+3 niche (claude, agents)",
+    "+2 launch \"Introducing\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "cb55ec77"
   }
  },
  "devices": {
@@ -14189,8 +14177,8 @@
    "category": "incident",
    "topic": "security-identity",
    "parkOnly": false,
-   "last": "2026-12-11T13:37:00.000Z",
-   "date": "2026-12-11T13:37:00.000Z",
+   "last": "2026-12-11T05:03:00.000Z",
+   "date": "2026-12-11T05:03:00.000Z",
    "score": 12,
    "post": "exchange-server-cve-2026-145693-owa-xss-mitigation"
   },
