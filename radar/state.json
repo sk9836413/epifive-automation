@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-10T23:35:31.133Z",
+ "lastScan": "2026-12-11T00:35:43.232Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -4234,44 +4234,6 @@
    "status": "below",
    "hash": "89771307",
    "story": "ai:gemini 4 hydrogen:release"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-u7i-instances-new-zealand": {
-   "title": "Amazon EC2 High Memory U7i instances now available in AWS Asia Pacific (New Zealand) region",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-u7i-instances-new-zealand/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-07T08:00:00.000Z",
-   "updated": null,
-   "summary": "Amazon EC2 High Memory U7in-16TB instances (u7in-16tb.224xlarge) are now available in the AWS Asia Pacific (New Zealand) region. U7i instances are part of the AWS 7th generation and are powered by custom fourth generation Intel Xeon Scalable processors (Sapphire Rapids). U7in-16TB instances offer 16",
-   "first": "2026-12-08T00:22:53.731Z",
-   "score": 2,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"now available\"",
-    "+1 plans/price/availability \"region\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "5bf005b4"
-  },
-  "https://elevenlabs.io/blog/ai-in-payments": {
-   "title": "AI in payments: How voice agents support the merchant lifecycle",
-   "link": "https://elevenlabs.io/blog/ai-in-payments",
-   "source": "elevenlabs-blog",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-07T12:00:00.000Z",
-   "updated": null,
-   "summary": "Learn how AI in payments works, from voice agents that take card payments and handle disputes to outbound calls that win back quiet merchants.",
-   "first": "2026-12-08T00:22:53.731Z",
-   "score": -1,
-   "reasons": [
-    "-2 source elevenlabs-blog",
-    "+1 niche (agents)"
-   ],
-   "status": "below",
-   "hash": "a1599283"
   },
   "https://microsoft.com/microsoft-365/roadmap?id=582698": {
    "title": "Microsoft Purview: DLP for Microsoft Foundry agents",
@@ -13954,6 +13916,234 @@
    ],
    "status": "below",
    "hash": "ae1744a0"
+  },
+  "https://anthropic.com/news/risk-report-updates": {
+   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+   "link": "https://www.anthropic.com/news/risk-report-updates",
+   "source": "anthropic-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-10T00:00:00.000Z",
+   "updated": null,
+   "summary": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
+   "first": "2026-12-11T00:35:43.232Z",
+   "score": 1,
+   "reasons": [
+    "+1 source anthropic-news"
+   ],
+   "status": "below",
+   "hash": "f01d8991"
+  },
+  "https://mc.merill.net/message/MC1587361": {
+   "title": "MC1587361: Microsoft Copilot Code is now rolling out",
+   "link": "https://mc.merill.net/message/MC1587361",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-10T23:18:25.000Z",
+   "updated": null,
+   "summary": "Microsoft Copilot Code is now generally available, expanding access beyond Frontier to eligible Microsoft 365 Copilot users starting mid-December 2026. New admin controls for execution location, Sandbox, and Work IQ permissions are introduced. Administrators should review policies, user eligibility,",
+   "first": "2026-12-11T00:35:43.232Z",
+   "score": 6,
+   "reasons": [
+    "-2 source mc-merill",
+    "+4 niche (copilot, microsoft 365)",
+    "+2 launch \"rolling out\"",
+    "+1 plans/price/availability \"eligible\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "8a043328"
+  },
+  "https://mc.merill.net/message/MC1587349": {
+   "title": "MC1587349: Microsoft 365 Copilot usage report: New feature to export a single day of user-level data",
+   "link": "https://mc.merill.net/message/MC1587349",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-10T22:57:37.000Z",
+   "updated": null,
+   "summary": "Microsoft 365 Copilot usage reports now allow admins to export user-level data for a single day within the last 7 days. This feature, rolling out mid-December 2026, adds a \"By day\" export option without changing existing reports or licenses. No action is required, but updates to guides are recommend",
+   "first": "2026-12-11T00:35:43.232Z",
+   "score": 5,
+   "reasons": [
+    "-2 source mc-merill",
+    "+4 niche (copilot, microsoft 365)",
+    "+2 launch \"New feature\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "6ff55efc"
+  },
+  "https://mc.merill.net/message/MC1586949": {
+   "title": "MC1586949: Power Platform - Information regarding the deprecation of cross-environment comment import and export",
+   "link": "https://mc.merill.net/message/MC1586949",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-10T22:00:32.000Z",
+   "updated": null,
+   "summary": "Starting January 11, 2027, the explicit actions to import and export comments on components will no longer be available in the following design experiences: Canvas app designer Model-driven app designer Cloud flow designer (classic designer only) Topics and nodes for agents in Copilot Studio Power P",
+   "first": "2026-12-11T00:35:43.232Z",
+   "score": 11,
+   "reasons": [
+    "-2 source mc-merill",
+    "+3 niche (copilot, agents)",
+    "+2 launch \"available in\"",
+    "+2 user steps \"You can\"",
+    "+1 retirement/migration",
+    "+5 M365 retirement due in 31 days"
+   ],
+   "status": "queued",
+   "hash": "f3f38843"
+  },
+  "https://mc.merill.net/message/MC1502773": {
+   "title": "MC1502773: Dynamics 365 Sales - Information regarding the retirement of the Dynamics 365 Sales Insights standalone add-on",
+   "link": "https://mc.merill.net/message/MC1502773",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-10T20:15:40.000Z",
+   "updated": null,
+   "summary": "Effective November 1, 2026, the reservation option for Dynamics 365 Sales Insights standalone add-on licenses through Volume Licensing (VL) was discontinued. Customers using licenses obtained through reservations may have experienced an immediate loss of service, even before the end of their current",
+   "first": "2026-12-11T00:35:43.232Z",
+   "score": -1,
+   "reasons": [
+    "-2 source mc-merill",
+    "+1 retirement/migration"
+   ],
+   "status": "below",
+   "hash": "64cdea25"
+  },
+  "https://mc.merill.net/message/MC1587046": {
+   "title": "MC1587046: Take Action: Out-of-band update to address Internet Information Services (IIS) vulnerability",
+   "link": "https://mc.merill.net/message/MC1587046",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-10T19:15:15.000Z",
+   "updated": null,
+   "summary": "Microsoft has released a Windows out-of-band (OOB) security update to address a security vulnerability tracked as CVE-2026-105519 in Internet Information Services (IIS) that could allow an unauthenticated attacker to bypass certain application access restrictions. To learn more about this vulnerabil",
+   "first": "2026-12-11T00:35:43.232Z",
+   "score": -1,
+   "reasons": [
+    "-2 source mc-merill",
+    "+1 niche (windows)"
+   ],
+   "status": "below",
+   "hash": "583f3a7e"
+  },
+  "https://mc.merill.net/message/MC1557760": {
+   "title": "MC1557760: Microsoft Teams: Registration capacity for town halls and webinars increases to 20,000",
+   "link": "https://mc.merill.net/message/MC1557760",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-10T18:16:42.000Z",
+   "updated": null,
+   "summary": "Microsoft Teams town halls and webinars registration capacity will scale with attendee capacity, up to 20,000 registrations per event starting early 2027. Teams Enterprise allows up to 3,000; Attendee Capacity Packs enable up to 20,000. No policy changes required; organizers should ensure proper lic",
+   "first": "2026-12-11T00:35:43.232Z",
+   "score": 2,
+   "reasons": [
+    "-2 source mc-merill",
+    "+2 niche (microsoft teams)",
+    "+2 user steps \"enable\""
+   ],
+   "status": "below",
+   "hash": "c3003d61"
+  },
+  "https://mc.merill.net/message/MC1575962": {
+   "title": "MC1575962: Microsoft 365 Copilot: New language preference setting for Voice conversations",
+   "link": "https://mc.merill.net/message/MC1575962",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-10T17:10:33.000Z",
+   "updated": null,
+   "summary": "Microsoft 365 Copilot will introduce a new voice language preference setting, allowing users to select their preferred spoken language. The rollout will occur worldwide from mid to late December 2026. No admin action or compliance concerns are required.",
+   "first": "2026-12-11T00:35:43.232Z",
+   "score": 3,
+   "reasons": [
+    "-2 source mc-merill",
+    "+4 niche (copilot, microsoft 365)",
+    "+1 plans/price/availability \"rollout\""
+   ],
+   "status": "below",
+   "hash": "dadbe7b7"
+  },
+  "https://mc.merill.net/message/MC1479514": {
+   "title": "MC1479514: Microsoft Teams: Improved file sharing experience in external chats",
+   "link": "https://mc.merill.net/message/MC1479514",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-10T17:06:39.000Z",
+   "updated": null,
+   "summary": "Microsoft Teams will enable Attach file and drag-and-drop for external chats by default starting January 2027, improving file sharing while respecting existing OneDrive and SharePoint sharing policies. Admins can disable this via Teams PowerShell. Files are stored in the sender’s OneDrive with permi",
+   "first": "2026-12-11T00:35:43.232Z",
+   "score": 3,
+   "reasons": [
+    "-2 source mc-merill",
+    "+3 niche (microsoft teams, onedrive)",
+    "+2 user steps \"enable\""
+   ],
+   "status": "below",
+   "hash": "fa825a0c"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-opensearch-intelligent-ingestion-domain-structured-data-s3": {
+   "title": "Amazon OpenSearch Service supports intelligent ingestion of structured data from Amazon S3",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-opensearch-intelligent-ingestion-domain-structured-data-s3",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-10T21:22:00.000Z",
+   "updated": null,
+   "summary": "Amazon OpenSearch Service managed domains now support intelligent ingestion for structured data in Amazon S3. Intelligent ingestion is a native capability that makes data searchable in your domain without building or running an ingestion pipeline. In the AWS Management Console, choose your domain, p",
+   "first": "2026-12-11T00:35:43.232Z",
+   "score": 2,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now support\"",
+    "+2 user steps \"You can\""
+   ],
+   "status": "below",
+   "hash": "e278b1c8"
+  },
+  "https://elevenlabs.io/blog/migrate-voice-agent-or-stt-provider": {
+   "title": "How to migrate a voice agent or speech to text provider",
+   "link": "https://elevenlabs.io/blog/migrate-voice-agent-or-stt-provider",
+   "source": "elevenlabs-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-10T12:00:00.000Z",
+   "updated": null,
+   "summary": "Learn how to migrate a voice agent or speech to text provider with minimal downtime, from testing and traffic splitting to SIP trunking and rollback.",
+   "first": "2026-12-11T00:35:43.232Z",
+   "score": 1,
+   "reasons": [
+    "-2 source elevenlabs-blog",
+    "+1 niche (agent)",
+    "+2 user steps \"How to\""
+   ],
+   "status": "below",
+   "hash": "5570fd7"
+  },
+  "https://elevenlabs.io/blog/spring-financial": {
+   "title": "ElevenAgents helps Spring Financial give customers a path to building credit, at 58% lower cost per funded account",
+   "link": "https://elevenlabs.io/blog/spring-financial",
+   "source": "elevenlabs-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-10T12:00:00.000Z",
+   "updated": null,
+   "summary": "Spring Financial uses ElevenAgents to guide customers toward qualifying for loans, cutting cost per funded account by 58% and going live in 45 days.",
+   "first": "2026-12-11T00:35:43.232Z",
+   "score": -2,
+   "reasons": [
+    "-2 source elevenlabs-blog"
+   ],
+   "status": "below",
+   "hash": "bb2c64b4"
   }
  },
  "devices": {
@@ -14040,7 +14230,7 @@
    "first": "2026-12-07T06:16:00.000Z",
    "decision": "covered",
    "key": "security:microsoft",
-   "title": "Microsoft fixes printing issues triggered by security updates",
+   "title": "Microsoft issues emergency fix for critical flaw under active attack",
    "titles": [
     "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
     "Microsoft Warns of Exploited Exchange Zero-Day",
@@ -14065,20 +14255,21 @@
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS05lZTh0UHZjTlk5RXZWbm9LVGpPTFRwb0FNcWFGS1lpdXhQZVRXSW1kazRLaThMTUxjNnNDMUN1dlh1NGJhTHJCcDR3NnNQY3NVU1V4eG15Z29SV3dXejBQOG5VUEExemVZRTg3NWozYVFlNGlYZU9xREZvU2piNmJyOVBjWVR4Wl90akhlclUtWm4tUGZFWnhIZENTRlQ5YkV5NkpsaGVQOFc4QnRLRGw2UQ?oc=5",
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRmJjM0JKS09HZFo2aDBsbEI4bnVxSkxTNWdqa012SWo4bTFiSHlMNVRlTzJnUzJNUDY4aXNTa21GUmdvNGhlMWpHdk1oQ2ZIcGk2SkZBcWR1WDY1NTYtUWpJbWRIS3hoenVxSTVEVExjcmdJVkZrRERab09UTk5xQm5kbWNWUzRlV1dNeTZJcmxGRUNGQkE2NFFOZFZVeGMz0gGmAUFVX3lxTE54R2FqNmd1TXlvakZZNHNIaXV2NWxFcFdnSllkTVdYTlJfaVRhcFYxTEFDVGU1U3BINmZ6Njd5ZzY0ekh1UjdQQXluWW16T3phYkhNN21yNlpMdFZRQm9rX3E3QnlJQlJOZ0ZubS1rbkFMODh2aXNMbWNJRjZjU2hlZDlkU2R1bmVwamg2UjBsdEJxTnBqQUNxZmlwV0ZWaGxVR240cmc?oc=5"
    ],
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQTk5b2dVSXV3T0loa0xlSkdIQm44T2UwMXppQXVWVGFjdXhLaktUVHd2ekp6S0xvWkZKYmlEaXRmQ1pXbHFFT0J2UXJxMDhGMF8wQklWeC1JcFlLTUpFbktzbnFNLU5oUnQ5czh4Sm1wWDBHYVdSZm1zQ204aVVKSU10YVlKVnppQS1uenc1cEZUcE45MlBobUpsTUlYWVZTaXcyUVljY19vVFlqWnc?oc=5",
    "outlets": [
     "Reuters",
+    "Ars Technica",
     "BleepingComputer",
     "The Hacker News",
-    "SecurityWeek"
+    "Dark Reading"
    ],
    "techmeme": false,
    "category": "incident",
    "topic": "security-identity",
    "parkOnly": false,
-   "last": "2026-12-10T10:52:26.000Z",
-   "date": "2026-12-10T10:52:26.000Z",
-   "score": 12,
+   "last": "2026-12-10T20:55:51.000Z",
+   "date": "2026-12-10T20:55:51.000Z",
+   "score": 13,
    "post": "exchange-server-cve-2026-145693-owa-xss-mitigation"
   },
   "security:exchange server|88b499c": {

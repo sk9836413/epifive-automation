@@ -2,7 +2,7 @@
  "date": "2026-12-11",
  "title": "Tech news today, 11 December 2026",
  "published": "2026-12-10T18:34:41.740Z",
- "updated": "2026-12-10T23:35:31.133Z",
+ "updated": "2026-12-11T00:35:43.232Z",
  "items": [
   {
    "id": "4b0a8343",
@@ -863,7 +863,152 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "a012e8b5",
+   "key": "https://mc.merill.net/message/MC1586949",
+   "time": "2026-12-10T22:00:32.000Z",
+   "seen": "2026-12-11T00:35:43.232Z",
+   "kind": "retirement",
+   "tier": 2,
+   "headline": "MC1586949: Power Platform - Information regarding the deprecation of cross-environment comment import and export",
+   "summary": "Starting January 11, 2027, the explicit actions to import and export comments on components will no longer be available in the following design experiences: Canvas app designer Model-driven app designer Cloud flow designer (classic designer only) Topics and nodes for agents in Copilot Studio Power Pages designer How does this affect me? You can still add, view, and edit comments on components within an environment. However, you will no longer be able to import or export comments between environm...",
+   "lines": [
+    "Starting January 11, 2027, the explicit actions to import and export comments on components will no longer be available in the Canvas app designer, Model-driven app designer, Cloud flow designer (classic designer only), Copilot Studio topics and nodes for agents, and Power Pages designer.",
+    "Users can still add, view, and edit comments on components within an environment, but cannot import or export comments between environments.",
+    "Teams that move comments between environments will need another method after this change takes effect."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Microsoft 365 Message Center (community mirror mc.merill.net)",
+    "url": "https://mc.merill.net/message/MC1586949"
+   },
+   "sourceId": "mc-merill",
+   "sourceMax": 5,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 6,
+   "story": null
+  },
+  {
+   "id": "59a87b42",
+   "key": "https://mc.merill.net/message/MC1502773",
+   "time": "2026-12-10T20:15:40.000Z",
+   "seen": "2026-12-11T00:35:43.232Z",
+   "kind": "retirement",
+   "tier": 2,
+   "headline": "MC1502773: Dynamics 365 Sales - Information regarding the retirement of the Dynamics 365 Sales Insights standalone add-on",
+   "summary": "Effective November 1, 2026, the reservation option for Dynamics 365 Sales Insights standalone add-on licenses through Volume Licensing (VL) was discontinued. Customers using licenses obtained through reservations may have experienced an immediate loss of service, even before the end of their current contract term. Customers who have experienced a loss of service should contact their Microsoft Customer Executive (CE) for assistance. Existing active enrollments and seat additions through enrollmen...",
+   "lines": [
+    "Effective November 1, 2026, the reservation option for Dynamics 365 Sales Insights standalone add-on licenses through Volume Licensing (VL) was discontinued.",
+    "Customers using licenses obtained through reservations may have lost service before the end of their current contract term; affected customers should contact their Microsoft Customer Executive (CE).",
+    "IT and procurement teams should check contract status and service continuity for this add-on."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Microsoft 365 Message Center (community mirror mc.merill.net)",
+    "url": "https://mc.merill.net/message/MC1502773"
+   },
+   "sourceId": "mc-merill",
+   "sourceMax": 5,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 6,
+   "story": null
+  },
+  {
+   "id": "538a3224",
+   "key": "https://mc.merill.net/message/MC1587361",
+   "time": "2026-12-10T23:18:25.000Z",
+   "seen": "2026-12-11T00:35:43.232Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "MC1587361: Microsoft Copilot Code is now rolling out",
+   "summary": "Microsoft Copilot Code is now generally available, expanding access beyond Frontier to eligible Microsoft 365 Copilot users starting mid-December 2026. New admin controls for execution location, Sandbox, and Work IQ permissions are introduced. Administrators should review policies, user eligibility, and plugin settings to ensure smooth transition and compliance.",
+   "lines": [
+    "Microsoft Copilot Code is now generally available, expanding access beyond Frontier to eligible Microsoft 365 Copilot users starting mid-December 2026.",
+    "New admin controls are introduced for execution location, Sandbox, and Work IQ permissions.",
+    "Admins should review policies, user eligibility, and plugin settings to support a smooth transition and compliance."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Microsoft 365 Message Center (community mirror mc.merill.net)",
+    "url": "https://mc.merill.net/message/MC1587361"
+   },
+   "sourceId": "mc-merill",
+   "sourceMax": 5,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "4f85aeaa",
+   "key": "https://mc.merill.net/message/MC1587349",
+   "time": "2026-12-10T22:57:37.000Z",
+   "seen": "2026-12-11T00:35:43.232Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "MC1587349: Microsoft 365 Copilot usage report: New feature to export a single day of user-level data",
+   "summary": "Microsoft 365 Copilot usage reports now allow admins to export user-level data for a single day within the last 7 days. This feature, rolling out mid-December 2026, adds a \"By day\" export option without changing existing reports or licenses. No action is required, but updates to guides are recommended.",
+   "lines": [
+    "Microsoft 365 Copilot usage reports now let admins export user-level data for a single day within the last 7 days.",
+    "The feature, rolling out mid-December 2026, adds a \"By day\" export option without changing existing reports or licenses.",
+    "No action is required, though updates to guides are recommended."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Microsoft 365 Message Center (community mirror mc.merill.net)",
+    "url": "https://mc.merill.net/message/MC1587349"
+   },
+   "sourceId": "mc-merill",
+   "sourceMax": 5,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "8981d4be",
+   "key": "https://mc.merill.net/message/MC1587046",
+   "time": "2026-12-10T19:15:15.000Z",
+   "seen": "2026-12-11T00:35:43.232Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "MC1587046: Take Action: Out-of-band update to address Internet Information Services (IIS) vulnerability",
+   "summary": "Microsoft has released a Windows out-of-band (OOB) security update to address a security vulnerability tracked as CVE-2026-105519 in Internet Information Services (IIS) that could allow an unauthenticated attacker to bypass certain application access restrictions. To learn more about this vulnerability and recommended actions, see Customer guidance for the out-of-band IIS security update (CVE-2026-105519). This cumulative OOB update downloads and installs automatically from Windows Update and is...",
+   "lines": [
+    "Microsoft released a Windows out-of-band (OOB) security update to address CVE-2026-105519 in Internet Information Services (IIS), which could allow an unauthenticated attacker to bypass certain application access restrictions.",
+    "The cumulative OOB update downloads and installs automatically from Windows Update.",
+    "Admins should review the customer guidance for the IIS out-of-band update to confirm recommended actions and deployment status."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Microsoft 365 Message Center (community mirror mc.merill.net)",
+    "url": "https://mc.merill.net/message/MC1587046"
+   },
+   "sourceId": "mc-merill",
+   "sourceMax": 5,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
   }
  ],
- "description": "30 technology updates from official sources, updated hourly: Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws; Microsoft releases emergency patch for new IIS zero-day exploited in attacks; Get more done in Chrome with 3 updates to skills."
+ "description": "35 technology updates from official sources, updated hourly: Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws; Microsoft releases emergency patch for new IIS zero-day exploited in attacks; Get more done in Chrome with 3 updates to skills."
 }
