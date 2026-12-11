@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-11T22:39:16.022Z",
+ "lastScan": "2026-12-11T23:39:21.009Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -4783,62 +4783,6 @@
    ],
    "status": "below",
    "hash": "69ec7c8e"
-  },
-  "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga": {
-   "title": "Dependabot self-hosted runners will require Docker 23+",
-   "link": "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga/",
-   "source": "github-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-08T22:21:55.000Z",
-   "updated": null,
-   "summary": "Starting February 1, 2027, Dependabot updates on self-hosted runners using Docker will require Docker Engine 23.0.0 or higher (released February 2023). If you manually pull Dependabot images for an a… The post Dependabot self-hosted runners will require Docker 23+ appeared first on The GitHub Blog .",
-   "first": "2026-12-08T23:26:54.148Z",
-   "score": -1,
-   "reasons": [
-    "-1 source github-changelog"
-   ],
-   "status": "below",
-   "hash": "c11668f5"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/account-resolution-center": {
-   "title": "Account Resolution Center is now available in AWS Support",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/account-resolution-center/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-08T23:00:00.000Z",
-   "updated": null,
-   "summary": "AWS announces Account Resolution Center, a guided, self-service experience in AWS Support Center. Previously, customers with restricted account access completed verification or recovery through separate tools and communications, often contacting multiple AWS teams without a single view of required a",
-   "first": "2026-12-08T23:26:54.148Z",
-   "score": 1,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"now available\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "8a2afa32"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-digitalrealty-paris": {
-   "title": "AWS Direct Connect announces 100G expansion near Paris, France",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-digitalrealty-paris",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-08T17:00:00.000Z",
-   "updated": null,
-   "summary": "Today, AWS announced the expansion of 10 Gbps and 100 Gbps dedicated connections with MACsec encryption capabilities at the existing AWS Direct Connect location in the Digital Realty PAR7 data center near Paris, France. You can now establish private, direct network access to all public AWS Regions (",
-   "first": "2026-12-08T23:26:54.148Z",
-   "score": 3,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"You can now\"",
-    "+2 user steps \"You can\"",
-    "+1 plans/price/availability \"Regions\""
-   ],
-   "status": "below",
-   "hash": "da7df018"
   },
   "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-oct-2026-ru-spb": {
    "title": "Amazon RDS for Oracle now supports October 2026 Release Update and Supplemental Patch Bundle",
@@ -13956,6 +13900,91 @@
    ],
    "status": "below",
    "hash": "1cd2a120"
+  },
+  "https://salesforce.com/news/stories/rapid-innovation-squad-learnings": {
+   "title": "212 Squads. Five Days. Here’s What We Learned.",
+   "link": "https://www.salesforce.com/news/stories/rapid-innovation-squad-learnings/",
+   "source": "salesforce-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-11T22:42:19.000Z",
+   "updated": null,
+   "summary": "This is what Rapid Innovation Squads look like at enterprise scale.",
+   "first": "2026-12-11T23:39:21.009Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "3eec010f"
+  },
+  "https://microsoft.ai/news/mai-transcribe-2-5": {
+   "title": "Mai transcribe 2 5",
+   "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
+   "source": "microsoft-ai",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-11T22:56:55.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-11T23:39:21.009Z",
+   "score": 1,
+   "reasons": [
+    "+1 also on ms-source"
+   ],
+   "status": "below",
+   "hash": "fd0a84f8"
+  },
+  "https://microsoft.ai/news/rl-infrastructure-at-microsoft-ai": {
+   "title": "Rl infrastructure at microsoft ai",
+   "link": "https://microsoft.ai/news/rl-infrastructure-at-microsoft-ai/",
+   "source": "microsoft-ai",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-11T23:22:25.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-11T23:39:21.009Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "b47124a1"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock": {
+   "title": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-11T18:54:00.000Z",
+   "updated": null,
+   "summary": "Today, AWS announces the general availability of OpenAI GPT-6.3 Astra, the new flagship model for complex coding, visual design, and professional work, on Amazon Bedrock. The successor to GPT-6.2 Astra, it's smarter, faster, and designed to carry context across revisions, collaborate with less direc",
+   "first": "2026-12-11T23:39:21.009Z",
+   "score": 2,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+1 niche (openai)",
+    "+2 launch \"generally available\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "a84f869f",
+   "story": "ai:gpt-6.3:release"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-location-service-api-default-quota-increase": {
+   "title": "Amazon Location Service increases default quotas for Routes, Places, and Maps APIs",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-location-service-api-default-quota-increase/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-10T15:07:00.000Z",
+   "updated": null,
+   "summary": "Amazon Location Service now has higher default service quotas for nine Routes, Places, and Maps APIs, with default request rates up to 20 times higher than before. These are the APIs for which customers most often request quota increases. Amazon Location Service is a fully managed service that lets ",
+   "first": "2026-12-11T23:39:21.009Z",
+   "score": -2,
+   "reasons": [
+    "-2 source aws-whats-new"
+   ],
+   "status": "below",
+   "hash": "85d07e55"
   }
  },
  "devices": {

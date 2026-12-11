@@ -2,7 +2,7 @@
  "date": "2026-12-12",
  "title": "Tech news today, 12 December 2026",
  "published": "2026-12-11T18:38:31.404Z",
- "updated": "2026-12-11T21:39:12.599Z",
+ "updated": "2026-12-11T23:39:21.009Z",
  "items": [
   {
    "id": "e4cf5573",
@@ -122,27 +122,29 @@
   },
   {
    "id": "80dae938",
-   "key": "https://theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+   "key": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock",
    "time": "2026-12-11T19:00:00.000Z",
    "seen": "2026-12-11T19:38:48.817Z",
    "kind": "ai-model",
    "tier": 2,
-   "headline": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-   "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major […]",
+   "headline": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
+   "summary": "Today, AWS announces the general availability of OpenAI GPT-6.3 Astra, the new flagship model for complex coding, visual design, and professional work, on Amazon Bedrock. The successor to GPT-6.2 Astra, it's smarter, faster, and designed to carry context across revisions, collaborate with less direction, and complete more challenging professional work across coding, visual design, engineering, finance, legal, tax, and data analysis workflows. Use GPT-6.3 Astra for demanding projects that require sustained reasoning and expert judgment, such as investigating complex codebases, reconciling competing inputs, analyzing documents and data, and creating professional deliverables. The model is desi",
    "lines": [
-    "Reported by The Verge: OpenAI is rolling out GPT-6.3 Astra, a new flagship AI model that the company says is more efficient and can perceive audio and video natively for the first time.",
-    "Instead of converting motion and sound into still images and text transcripts first, the model can process that information directly."
+    "AWS announced general availability of OpenAI GPT-6.3 Astra, a new flagship model for complex coding, visual design, and professional work, on Amazon Bedrock.",
+    "The model is described as the successor to GPT-6.2 Astra and is designed to carry context across revisions and complete more challenging professional work with less direction.",
+    "IT and business teams evaluating AI tools for coding, document and data analysis, and finance or legal workflows on AWS may find this relevant."
    ],
    "linesBy": "claude",
    "source": {
-    "name": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+    "name": "AWS What's New",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/"
    },
-   "sourceId": "the-verge",
+   "sourceId": "aws-whats-new",
    "sourceMax": 3,
-   "reported": true,
+   "reported": false,
    "also": [
-    "techmeme"
+    "techmeme",
+    "The Verge"
    ],
    "post": null,
    "device": null,
@@ -151,7 +153,8 @@
     "kind": "release"
    },
    "score": 5,
-   "story": "ai:gpt-6.3:release"
+   "story": "ai:gpt-6.3:release",
+   "upgradedAt": "2026-12-11T23:39:21.009Z"
   },
   {
    "id": "b0cc563a",
