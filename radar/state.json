@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-11T03:36:18.870Z",
+ "lastScan": "2026-12-11T04:36:18.791Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -4278,44 +4278,6 @@
    ],
    "status": "below",
    "hash": "852ea80e"
-  },
-  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64146": {
-   "title": "Money Market Operations as on December 07, 2026",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64146",
-   "source": "rbi-press",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-12-08T09:00:00.000Z",
-   "updated": null,
-   "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 8,04,312.44 5.99 1.00-6.50 I. Call Money 17,113.25 6.06 4.30-6.20 II. Triparty Repo 5,83,471.90 5.97 5.00-6.25 III. Market Repo 1,94,855.74 6.02 1",
-   "first": "2026-12-08T04:23:25.773Z",
-   "score": -1,
-   "reasons": [
-    "-1 source rbi-press"
-   ],
-   "status": "below",
-   "hash": "de748679"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/free-tier-credits-amplify-dynamodb": {
-   "title": "AWS Free Tier adds new ways to earn credits with AWS Amplify and Amazon DynamoDB",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/free-tier-credits-amplify-dynamodb/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-07T08:00:00.000Z",
-   "updated": null,
-   "summary": "New AWS customers can now earn AWS Free Tier credits with two new activities: deploying a full-stack web app with AWS Amplify and creating a table with Amazon DynamoDB. Each activity guides you step by step from the AWS Console Home so you can get hands-on with AWS services. With seven activities av",
-   "first": "2026-12-08T04:23:25.773Z",
-   "score": 4,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+1 niche (agent)",
-    "+2 launch \"launch\"",
-    "+2 user steps \"step by step\"",
-    "+1 plans/price/availability \"Free\""
-   ],
-   "status": "below",
-   "hash": "62b56768"
   },
   "https://blog.whatsapp.com/scam-alert-your-new-scam-spotting-sidekick": {
    "title": "Scam alert your new scam spotting sidekick",
@@ -14200,6 +14162,85 @@
    ],
    "status": "below",
    "hash": "98950144"
+  },
+  "https://techcommunity.microsoft.com/t5/windows-it-pro-blog/configure-windows-quality-update-experience-during-oobe/ba-p/4580795": {
+   "title": "Configure Windows quality update experience during OOBE",
+   "link": "https://techcommunity.microsoft.com/t5/windows-it-pro-blog/configure-windows-quality-update-experience-during-oobe/ba-p/4580795",
+   "source": "tc-windows-itpro",
+   "topic": "how-to-tips",
+   "category": "launch",
+   "date": "2026-12-10T17:00:00.000Z",
+   "updated": null,
+   "summary": "Are you taking advantage of Windows quality updates during the out-of-box experience (OOBE)? First available in January 2026 for Windows 11, the November 2026 Windows non-security update adds new policy controls you've asked for. Gain more flexibility over the experience: configure when users see th",
+   "first": "2026-12-11T04:36:18.791Z",
+   "score": 8,
+   "reasons": [
+    "+1 source tc-windows-itpro",
+    "+3 niche (windows 11, windows)",
+    "+2 launch \"available in\"",
+    "+2 user steps \"Configure\""
+   ],
+   "status": "below",
+   "hash": "d76e91d7"
+  },
+  "https://techcommunity.microsoft.com/t5/intune-customer-success/introducing-the-new-ddm-available-app-experience-in-microsoft/ba-p/4580816": {
+   "title": "Introducing the new DDM available app experience in Microsoft Intune",
+   "link": "https://techcommunity.microsoft.com/t5/intune-customer-success/introducing-the-new-ddm-available-app-experience-in-microsoft/ba-p/4580816",
+   "source": "tc-intune",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-10T19:16:29.000Z",
+   "updated": null,
+   "summary": "By: Benjamin Flamm | Product Manager 2 - Microsoft Intune App management is one of the most critical workloads when it comes to productivity for both IT admins and users. Here on the Intune team, our goal is to leverage all of the new capabilities of declarative device management (DDM) for a seamles",
+   "first": "2026-12-11T04:36:18.791Z",
+   "score": 8,
+   "reasons": [
+    "+3 niche (ipados, intune)",
+    "+2 launch \"Introducing\"",
+    "+2 user steps \"you can\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "b03aa762"
+  },
+  "https://techcommunity.microsoft.com/t5/intune-customer-success/introducing-desktop-onboarding-for-windows-autopilot-device/ba-p/4580811": {
+   "title": "Introducing desktop onboarding for Windows Autopilot device preparation",
+   "link": "https://techcommunity.microsoft.com/t5/intune-customer-success/introducing-desktop-onboarding-for-windows-autopilot-device/ba-p/4580811",
+   "source": "tc-intune",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-10T19:00:00.000Z",
+   "updated": null,
+   "summary": "Reaching the Windows desktop should feel like progress, not a guessing game. When required apps are still installing, users need to know what is happening, what is ready, and whether anything needs their attention. IT needs a way to provide that visibility without keeping users in setup longer than ",
+   "first": "2026-12-11T04:36:18.791Z",
+   "score": 8,
+   "reasons": [
+    "+2 niche (autopilot, windows)",
+    "+2 launch \"Introducing\"",
+    "+2 user steps \"setup\"",
+    "+1 plans/price/availability \"available to\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "905b218b"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64176": {
+   "title": "Result of Underwriting Auction conducted on December 11, 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64176",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-11T09:45:00.000Z",
+   "updated": null,
+   "summary": "In the underwriting auction conducted on December 11, 2026, for Additional Competitive Underwriting (ACU) of the undernoted Government security, the Reserve Bank of India has set the cut-off rate for underwriting commission payable to Primary Dealers as given below: Nomenclature of the Security Noti",
+   "first": "2026-12-11T04:36:18.791Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"India\""
+   ],
+   "status": "below",
+   "hash": "5e11b803"
   }
  },
  "devices": {
