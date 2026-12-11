@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-11T18:38:31.404Z",
+ "lastScan": "2026-12-11T19:38:48.817Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -4572,25 +4572,6 @@
    "resultAt": "2026-12-08T18:42:03.874Z",
    "skipReason": "RADAR-SKIP: Outlook.com send-mail issue is a single Microsoft status post (service degradation, \"a subset of users\", no incident ID, no scope, cause not stated); too thin and too small for an outage g"
   },
-  "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex": {
-   "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-   "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-   "source": "openai-news",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-08T08:00:00.000Z",
-   "updated": null,
-   "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-   "first": "2026-12-08T19:25:47.558Z",
-   "score": -1,
-   "reasons": [
-    "+2 source openai-news",
-    "+1 niche (codex)",
-    "-4 customer story"
-   ],
-   "status": "below",
-   "hash": "7c25048b"
-  },
   "https://claude.com/resources/articles/claude-tag-generally-available-in-slack": {
    "title": "Claude Tag is now generally available in Slack",
    "link": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
@@ -4679,133 +4660,6 @@
    ],
    "status": "below",
    "hash": "1a5df8f5"
-  },
-  "https://zoom.com/en/blog/how-to-build-ai-customer-service-agent": {
-   "title": "How to build an AI customer service agent by describing it: a guide for CX leaders",
-   "link": "https://www.zoom.com/en/blog/how-to-build-ai-customer-service-agent/",
-   "source": "zoom-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-08T16:07:12.000Z",
-   "updated": null,
-   "summary": "Learn how to build an AI customer service agent by describing it in plain language. Zoom Virtual Agent's Agent Architect builds a working draft for your team to review.",
-   "first": "2026-12-08T19:25:47.558Z",
-   "score": 3,
-   "reasons": [
-    "+1 niche (agent)",
-    "+2 user steps \"How to\""
-   ],
-   "status": "below",
-   "hash": "f08780e4"
-  },
-  "https://blogs.vmware.com/cloud-foundation/2026/12/08/vcf-memory-tiering-what-savings-could-it-deliver-in-your-environment": {
-   "title": "VCF Memory Tiering: What Savings Could it Deliver in Your Environment?",
-   "link": "https://blogs.vmware.com/cloud-foundation/2026/12/08/vcf-memory-tiering-what-savings-could-it-deliver-in-your-environment/",
-   "source": "vmware-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-08T17:35:06.000Z",
-   "updated": null,
-   "summary": "For any IT executive who recently received an OEM quotation for an upcoming server purchase, one line item would have stood out immediately: the cost of DRAM. DRAM can represent a substantial share of the host acquisition price, especially in hosts with large memory configurations. Multiplied across",
-   "first": "2026-12-08T19:25:47.558Z",
-   "score": 0,
-   "reasons": [
-    "-1 source vmware-blog",
-    "+1 plans/price/availability \"price\""
-   ],
-   "status": "below",
-   "hash": "f07256b4"
-  },
-  "https://blog.cloudflare.com/ai-discovery": {
-   "title": "Making sites using Cloudflare easier to find",
-   "link": "https://blog.cloudflare.com/ai-discovery/",
-   "source": "cloudflare-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-08T19:06:08.000Z",
-   "updated": null,
-   "summary": "Our pilot helped discover hundreds of millions of new pages using just 1% of our network. Now we're bringing the same benefit to every site using Cloudflare.",
-   "first": "2026-12-08T19:25:47.558Z",
-   "score": -1,
-   "reasons": [
-    "-1 source cloudflare-blog"
-   ],
-   "status": "below",
-   "hash": "f301d018"
-  },
-  "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana": {
-   "title": "The ultimate Nano Banana 3 prompting guide",
-   "link": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana/",
-   "source": "gcloud-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-08T17:00:00.000Z",
-   "updated": null,
-   "summary": "Creativity starts with a prompt. Our earlier guide shared best practices for creating compelling images with Nano Banana 2 and Nano Banana Pro. Now, Nano Banana 3 is our best image model yet, built to give creatives more precision and control, including understanding individual objects, depth layers",
-   "first": "2026-12-08T19:25:47.558Z",
-   "score": 1,
-   "reasons": [
-    "-1 source gcloud-blog",
-    "+2 launch \"available in\""
-   ],
-   "status": "below",
-   "hash": "b5b9fa66"
-  },
-  "https://salesforce.com/blog/syngenta-cut-build-time-from-30-days-to-3-heres-how-the-team-did-it": {
-   "title": "Syngenta cut build time from 30 days to 3. Here’s how the team did it.",
-   "link": "https://www.salesforce.com/blog/syngenta-cut-build-time-from-30-days-to-3-heres-how-the-team-did-it/",
-   "source": "salesforce-blog",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-08T18:57:12.000Z",
-   "updated": null,
-   "summary": "In this new series, we sit down with Marketing Cloud customers for unfiltered conversations about real campaigns and real results. This is Marketing Cloud Unplugged.",
-   "first": "2026-12-08T19:25:47.558Z",
-   "score": -1,
-   "reasons": [
-    "-1 source salesforce-blog"
-   ],
-   "status": "below",
-   "hash": "d0481fe9"
-  },
-  "https://azure.microsoft.com/updates?id=582662": {
-   "title": "[Launched] Generally Available: Microsoft Azure now available from new cloud region in Taiwan",
-   "link": "https://azure.microsoft.com/updates?id=582662",
-   "source": "azure-updates",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-08T18:30:10.000Z",
-   "updated": "2026-12-08T18:30:10.000Z",
-   "summary": "Microsoft announces the opening of its cloud region in Taiwan to accelerate digital transformation and AI innovation. The Taiwan North region provides Taiwanese customers with local, secure cloud infrastructure, supporting local data residency, low latenc",
-   "first": "2026-12-08T19:25:47.558Z",
-   "score": 2,
-   "reasons": [
-    "-2 source azure-updates",
-    "+2 launch \"Launched\"",
-    "+1 plans/price/availability \"region\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "e39b09db"
-  },
-  "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime": {
-   "title": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime",
-   "link": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/",
-   "source": "aws-ml-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-08T19:17:05.000Z",
-   "updated": null,
-   "summary": "Strands Box now runs on Amazon Bedrock AgentCore, so you can run your agent in the same policy-governed sandbox locally and in production. This post walks through building an agent with the AgentCore CLI, testing it locally, adding a GitHub tool through the gateway, and deploying it to AgentCore run",
-   "first": "2026-12-08T19:25:47.558Z",
-   "score": 0,
-   "reasons": [
-    "-3 source aws-ml-blog",
-    "+1 niche (agents)",
-    "+2 user steps \"you can\""
-   ],
-   "status": "below",
-   "hash": "1d19d0d6"
   },
   "https://bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports": {
    "title": "Texas Workforce Commission down for days amid account hijack reports",
@@ -12940,7 +12794,7 @@
     "MSRC watcher: added by Microsoft on 2026-12-10 to the December 2026 release (Patch Tuesday was 2026-12-08)",
     "Microsoft: Exploited = Yes"
    ],
-   "status": "writing",
+   "status": "published",
    "hash": "1e833f08",
    "msrc": {
     "cve": "CVE-2026-105519",
@@ -12952,7 +12806,9 @@
    "kind": "new",
    "extra": false,
    "taskAt": "2026-12-11T18:38:31.404Z",
-   "attempts": 1
+   "attempts": 1,
+   "slug": "iis-cve-2026-105519-out-of-band-update-what-to-do",
+   "resultAt": "2026-12-11T18:48:54.193Z"
   },
   "https://techcommunity.microsoft.com/t5/exchange-team-blog/released-exchange-subscription-edition-se-cumulative-update-1/ba-p/4581076": {
    "title": "Released: Exchange Subscription Edition (SE) Cumulative Update 1",
@@ -13090,8 +12946,12 @@
     "+2 exploited \"0-Day\"",
     "+2 user action \"Patch\""
    ],
-   "status": "queued",
-   "hash": "e121873b"
+   "status": "writing",
+   "hash": "e121873b",
+   "kind": "new",
+   "extra": false,
+   "taskAt": "2026-12-11T19:38:48.817Z",
+   "attempts": 1
   },
   "https://bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident": {
    "title": "GitHub says hackers breached 4,300 internal repos in May incident",
@@ -14084,6 +13944,133 @@
    ],
    "status": "below",
    "hash": "afc9d467"
+  },
+  "https://workspaceupdates.googleblog.com/2026/12/more-filter-and-search-options-for-meeting-rooms-in-Google-Calendar.html": {
+   "title": "More filter and search options for meeting rooms in Google Calendar",
+   "link": "http://workspaceupdates.googleblog.com/2026/12/more-filter-and-search-options-for-meeting-rooms-in-Google-Calendar.html",
+   "source": "workspace-updates",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-11T18:14:29.092Z",
+   "updated": "2026-12-11T18:14:29.092Z",
+   "summary": "When scheduling an in-person or hybrid meeting in a multi-floor office building, finding an available room on the right floor or with the right equipment shouldn’t require checking rooms one by one. To make it faster and easier to book the right space, we’re expanding room filtering and search in Go",
+   "first": "2026-12-11T19:38:48.817Z",
+   "score": 2,
+   "reasons": [
+    "+1 source workspace-updates",
+    "+1 plans/price/availability \"free\""
+   ],
+   "status": "below",
+   "hash": "c340ea04"
+  },
+  "https://news.xbox.com/en-us/2026/12/10/new-xbox-announcements-from-the-game-awards-2026": {
+   "title": "From Springfield to Okinawa: XBOX’s biggest news from The Game Awards",
+   "link": "https://news.xbox.com/en-us/2026/12/10/new-xbox-announcements-from-the-game-awards-2026/",
+   "source": "ms-source",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-11T18:44:33.000Z",
+   "updated": null,
+   "summary": "The post From Springfield to Okinawa: XBOX’s biggest news from The Game Awards appeared first on Source .",
+   "first": "2026-12-11T19:38:48.817Z",
+   "score": -4,
+   "reasons": [
+    "-1 source ms-source",
+    "-3 corporate/announcement \"Awards\""
+   ],
+   "status": "below",
+   "hash": "474fbc28"
+  },
+  "https://microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/11/quality-evaluation-agent-coaching-development": {
+   "title": "Turn quality insights into growth with coaching and development in the Quality Evaluation Agent",
+   "link": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/11/quality-evaluation-agent-coaching-development/",
+   "source": "dynamics-365-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-11T16:30:00.000Z",
+   "updated": null,
+   "summary": "Learn how the Quality Evaluation Agent in Dynamics 365 Contact Center turns quality insights into coaching and development opportunities. The post Turn quality insights into growth with coaching and development in the Quality Evaluation Agent appeared first on Microsoft Dynamics 365 Blog .",
+   "first": "2026-12-11T19:38:48.817Z",
+   "score": -3,
+   "reasons": [
+    "-1 source dynamics-365-blog",
+    "+1 niche (agent)",
+    "-3 corporate/announcement \"Evaluation\""
+   ],
+   "status": "below",
+   "hash": "da686a0d"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging": {
+   "title": "Amazon S3 Vectors now supports server access logging",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-11T14:00:00.000Z",
+   "updated": null,
+   "summary": "Amazon S3 Vectors now supports server access logging, providing you detailed records of the requests made to your vector buckets. You can track requests to your vector buckets and indexes, including vector writes and queries, to support security audits, access analysis, and cost attribution. Log del",
+   "first": "2026-12-11T19:38:48.817Z",
+   "score": 4,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now supports\"",
+    "+2 user steps \"You can\"",
+    "+1 plans/price/availability \"Region\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "9a290b4a"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/nlb-supports-quic-cid-encryption": {
+   "title": "AWS Network Load Balancer now supports QUIC Connection ID Encryption",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/nlb-supports-quic-cid-encryption/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-11T08:00:00.000Z",
+   "updated": null,
+   "summary": "AWS Network Load Balancer (NLB) now supports QUIC Connection ID (CID) Encryption, which protects session privacy by encrypting the routing information carried in QUIC Connection IDs. This capability builds on NLB's QUIC passthrough support and prevents external observers from tracking connections or",
+   "first": "2026-12-11T19:38:48.817Z",
+   "score": 3,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now supports\"",
+    "+2 user steps \"enable\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "3424d722"
+  },
+  "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement": {
+   "title": "GPT-6.3 Astra introduces a persistent mode in Codex and the Responses API, which OpenAI says lets it work independently for hours, sometimes more than a day",
+   "link": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
+   "source": "techmeme",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-11T19:25:01.000Z",
+   "summary": "OpenAI has officially detailed its new model, GPT-6.3 Astra. OpenAI says it's smarter, faster, and better at collaborating. Details below.",
+   "first": "2026-12-11T19:38:48.817Z",
+   "score": 11,
+   "reasons": [
+    "+1 trending: Techmeme top headline, no reputable outlet named"
+   ],
+   "trending": {
+    "key": "milestone:openai",
+    "titles": [
+     "GPT-6.3 Astra introduces a persistent mode in Codex and the Responses API, which OpenAI says lets it work independently for hours, sometimes more than a day",
+     "OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI Self-Improvement"
+    ],
+    "links": [
+     "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
+     "https://deploymentsafety.openai.com/gpt-6-3-astra"
+    ],
+    "outlets": [],
+    "techmeme": true
+   },
+   "trendDay": "2026-12-12",
+   "hash": "6e703809",
+   "status": "parked",
+   "parkedAt": "2026-12-11T19:38:48.817Z"
   }
  },
  "devices": {
@@ -14131,7 +14118,9 @@
    "Apple releases HomeView 27.3, adding support for third-party \"conversational app",
    "Work with Word, Excel and PowerPoint files in the GitHub Copilot app"
   ],
-  "2026-12-12": []
+  "2026-12-12": [
+   "GPT-6.3 Astra introduces a persistent mode in Codex and the Responses API, which"
+  ]
  },
  "trends": {
   "security:openai|f5049a91": {
@@ -14198,6 +14187,7 @@
    "outlets": [
     "Reuters",
     "Ars Technica",
+    "ZDNet",
     "BleepingComputer",
     "The Hacker News"
    ],
@@ -14207,7 +14197,7 @@
    "parkOnly": false,
    "last": "2026-12-11T05:03:00.000Z",
    "date": "2026-12-11T05:03:00.000Z",
-   "score": 12,
+   "score": 13,
    "post": "exchange-server-cve-2026-145693-owa-xss-mitigation"
   },
   "milestone:meta|c6cb8186": {
@@ -14570,6 +14560,30 @@
    "date": "2026-12-10T20:35:01.000Z",
    "score": 11,
    "ref": "https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html"
+  },
+  "milestone:openai|6e703809": {
+   "first": "2026-12-11T19:11:20.000Z",
+   "decision": "parked",
+   "key": "milestone:openai",
+   "title": "GPT-6.3 Astra introduces a persistent mode in Codex and the Responses API, which OpenAI says lets it work independently for hours, sometimes more than a day",
+   "titles": [
+    "GPT-6.3 Astra introduces a persistent mode in Codex and the Responses API, which OpenAI says lets it work independently for hours, sometimes more than a day",
+    "OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI Self-Improvement"
+   ],
+   "links": [
+    "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
+    "https://deploymentsafety.openai.com/gpt-6-3-astra"
+   ],
+   "link": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
+   "outlets": [],
+   "techmeme": true,
+   "category": "launch",
+   "topic": "ai-automation",
+   "parkOnly": false,
+   "last": "2026-12-11T19:25:01.000Z",
+   "date": "2026-12-11T19:25:01.000Z",
+   "score": 11,
+   "ref": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement"
   }
  },
  "missedCheck": {

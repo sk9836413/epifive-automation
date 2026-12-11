@@ -2,7 +2,7 @@
  "date": "2026-12-12",
  "title": "Tech news today, 12 December 2026",
  "published": "2026-12-11T18:38:31.404Z",
- "updated": "2026-12-11T18:38:31.404Z",
+ "updated": "2026-12-11T19:38:48.817Z",
  "items": [
   {
    "id": "e4cf5573",
@@ -90,7 +90,69 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "0e06c17c",
+   "key": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging",
+   "time": "2026-12-11T14:00:00.000Z",
+   "seen": "2026-12-11T19:38:48.817Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Amazon S3 Vectors now supports server access logging",
+   "summary": "Amazon S3 Vectors now supports server access logging, providing you detailed records of the requests made to your vector buckets. You can track requests to your vector buckets and indexes, including vector writes and queries, to support security audits, access analysis, and cost attribution. Log delivery is available at no additional cost, and you pay only for the storage of the log files. When you enable server access logging on a vector bucket, S3 delivers logs for requests to all vector indexes in that bucket to a general purpose bucket in the same account and AWS Region. Each record captures the requester, operation, vector bucket, vector index, response status, and request timing, using",
+   "lines": [
+    "Amazon S3 Vectors now supports server access logging, which records requests made to vector buckets, including vector writes and queries.",
+    "Log delivery is available at no additional cost, and users pay only for storage of the log files. Logs go to a general purpose bucket in the same account and AWS Region.",
+    "Each record captures the requester, operation, vector bucket, vector index, response status, and request timing, which can support security audits, access analysis, and cost attribution."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "AWS What's New",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/"
+   },
+   "sourceId": "aws-whats-new",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "80dae938",
+   "key": "https://theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+   "time": "2026-12-11T19:00:00.000Z",
+   "seen": "2026-12-11T19:38:48.817Z",
+   "kind": "ai-model",
+   "tier": 2,
+   "headline": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+   "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major […]",
+   "lines": [
+    "Reported by The Verge: OpenAI is rolling out GPT-6.3 Astra, a new flagship AI model that the company says is more efficient and can perceive audio and video natively for the first time.",
+    "Instead of converting motion and sound into still images and text transcripts first, the model can process that information directly."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+   },
+   "sourceId": "the-verge",
+   "sourceMax": 3,
+   "reported": true,
+   "also": [
+    "techmeme"
+   ],
+   "post": null,
+   "device": null,
+   "ai": {
+    "model": "GPT-6.3",
+    "kind": "release"
+   },
+   "score": 5,
+   "story": "ai:gpt-6.3:release"
   }
  ],
- "description": "3 technology updates from official sources, updated hourly: Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers; Amazon RDS for SQL Server and Oracle now support cross-Region automated backups on additional storage volumes; Hackers Exploit Critical Vite Flaw to "
+ "description": "5 technology updates from official sources, updated hourly: Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers; OpenAI says GPT-6.3 Astra now natively understands video and audio; Amazon RDS for SQL Server and Oracle now support cross-Region automated backups o"
 }
