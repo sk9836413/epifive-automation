@@ -2,7 +2,7 @@
  "date": "2026-12-11",
  "title": "Tech news today, 11 December 2026",
  "published": "2026-12-10T18:34:41.740Z",
- "updated": "2026-12-11T13:16:56.579Z",
+ "updated": "2026-12-11T13:43:56.939Z",
  "items": [
   {
    "id": "4b0a8343",
@@ -1408,7 +1408,35 @@
    "ai": null,
    "score": 10,
    "story": "trend:milestone:tesla"
+  },
+  {
+   "id": "e91f310c",
+   "key": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-11-upcoming-gemini-4-prompt-caching-updates-and-prici",
+   "time": "2026-12-11T12:00:00.000Z",
+   "seen": "2026-12-11T13:43:56.939Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Upcoming Gemini 4 prompt caching updates and pricing changes (effective January 12, 2027)",
+   "summary": "Starting January 12, 2027, cache writes on all Gemini 4 models cost 1.25x your service tier's base input rate. In exchange, prompt caching becomes more predictable with a default minimum 5-minute TTL for the 95% read discount (0.05x). See Upcoming Gemini 4 caching and pricing changes for details and how to opt out ahead of time.",
+   "lines": [
+    "Gemini API release notes describe upcoming prompt caching and pricing changes for Gemini 4 models.",
+    "Starting January 12, 2027, cache writes on all Gemini 4 models cost 1.25x the service tier's base input rate. Prompt caching gets a default minimum 5-minute TTL, with reads at a 95% discount (0.05x).",
+    "IT teams and business users running Gemini 4 workloads may want to review how cache writes will be billed. The notes describe how to opt out ahead of the change."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Gemini API release notes",
+    "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-11-upcoming-gemini-4-prompt-caching-updates-and-prici"
+   },
+   "sourceId": "gemini-api-changelog",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
   }
  ],
- "description": "49 technology updates from official sources, updated hourly: SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit; GitHub says hackers breached 4,300 internal repos in May incident; Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution"
+ "description": "50 technology updates from official sources, updated hourly: SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit; GitHub says hackers breached 4,300 internal repos in May incident; Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution"
 }

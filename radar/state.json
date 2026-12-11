@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-11T13:16:56.579Z",
+ "lastScan": "2026-12-11T13:43:56.939Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -858,36 +858,6 @@
    "slug": "excel-november-2026-copilot-error-cards-pivot-grouping",
    "resultAt": "2026-11-26T03:54:20.013Z"
   },
-  "https://medianama.com/2026/11/223-cert-in-vulnerabilities-whatsapp": {
-   "title": "CERT-In flags high-severity vulnerabilities in WhatsApp across Android, iOS and desktop",
-   "link": "https://www.medianama.com/2026/11/223-cert-in-vulnerabilities-whatsapp/",
-   "source": "medianama",
-   "topic": "online-safety",
-   "category": "incident",
-   "date": "2026-11-27T07:05:50.000Z",
-   "updated": null,
-   "summary": "CERT-In has flagged five high-severity vulnerabilities in WhatsApp that attackers can exploit through specially crafted messages, attachments or URLs. The agency advises users to update their apps. The post CERT-In flags high-severity vulnerabilities in WhatsApp across Android, iOS and desktop appea",
-   "first": "2026-11-27T13:17:03.494Z",
-   "score": 16,
-   "reasons": [
-    "+1 source medianama",
-    "+2 vulnerability \"vulnerabilities\"",
-    "+4 major platform (whatsapp, android, ios)",
-    "+5 India banking/payments/identity \"CERT-In\"",
-    "+2 user action \"advises\"",
-    "+2 corroborated by theprint-tech, miradore-blog (whatsapp, ios)",
-    "backlog cert-flag-high-severity-vulnerability-egov-digit"
-   ],
-   "status": "skipped",
-   "hash": "a8c9a345",
-   "backlog": "cert-flag-high-severity-vulnerability-egov-digit",
-   "kind": "new",
-   "extra": false,
-   "taskAt": "2026-11-27T13:17:03.494Z",
-   "attempts": 1,
-   "resultAt": "2026-11-27T13:22:47.983Z",
-   "skipReason": "RADAR-SKIP: covered by /blog/whatsapp-cve-2026-23871-android-update-check (three of the five CVEs, same WhatsApp advisories; CERT-In note CIVN-2026-0576 itself could not be opened, so a CERT-In-specif"
-  },
   "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html": {
    "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
    "link": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
@@ -914,27 +884,6 @@
    "attempts": 1,
    "slug": "polinrider-github-repos-poisoned-check-and-clean",
    "resultAt": "2026-11-27T15:01:09.708Z"
-  },
-  "https://about.fb.com/news/2026/11/instagram-for-tv-comes-to-india-introducing-new-ways-to-watch-reels-together": {
-   "title": "Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together",
-   "link": "https://about.fb.com/news/2026/11/instagram-for-tv-comes-to-india-introducing-new-ways-to-watch-reels-together/",
-   "source": "meta-newsroom",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-11-27T12:33:00.000Z",
-   "updated": null,
-   "summary": "Instagram for TV will soon be available in India, bringing content from your favorite creators to the big screen in your home so you can enjoy watching them with friends. The post Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together appeared first on Meta Newsroom .",
-   "first": "2026-11-27T13:17:03.494Z",
-   "score": 7,
-   "reasons": [
-    "+1 niche (instagram)",
-    "+2 launch \"Introducing\"",
-    "+2 user steps \"you can\"",
-    "+1 plans/price/availability \"India\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "6cb4e9b0"
   },
   "https://reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27": {
    "title": "Sources: the US Air Force recently discovered a breach of Cloud One, which combines Microsoft, Amazon, Oracle, and Google clouds to power Air Force applications",
@@ -4404,81 +4353,6 @@
    ],
    "status": "below",
    "hash": "5c56022a"
-  },
-  "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html": {
-   "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
-   "link": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-08T11:20:18.000Z",
-   "updated": null,
-   "summary": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. The bug, tracked as CVE-2026-143532, was announced on the kernel's CVE list at the ",
-   "first": "2026-12-08T13:17:08.282Z",
-   "score": 5,
-   "reasons": [
-    "+1 source thn",
-    "+3 incident \"Hijacking\"",
-    "+1 user data or credentials exposed"
-   ],
-   "status": "below",
-   "hash": "35ca87d6"
-  },
-  "https://about.fb.com/news/2026/12/whatsapp-launches-scam-alert-strengthens-collaboration-with-sebi-to-drive-awareness-on-investment-scams-in-india": {
-   "title": "WhatsApp Launches Scam Alert; Strengthens Collaboration With SEBI To Drive Awareness On Investment Scams In India",
-   "link": "https://about.fb.com/news/2026/12/whatsapp-launches-scam-alert-strengthens-collaboration-with-sebi-to-drive-awareness-on-investment-scams-in-india/",
-   "source": "meta-newsroom",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-12-08T12:35:10.000Z",
-   "updated": null,
-   "summary": "The Securities and Exchange Board of India (SEBI) and WhatsApp have reinforced their ongoing collaboration to combat frauds and scams, with a continued focus on investor awareness and helping people make informed choices online. The post WhatsApp Launches Scam Alert; Strengthens Collaboration With S",
-   "first": "2026-12-08T13:17:08.282Z",
-   "score": 4,
-   "reasons": [
-    "+4 niche (whatsapp, exchange, scam)",
-    "+2 launch \"Launches\"",
-    "+1 plans/price/availability \"India\"",
-    "+1 launch in the headline",
-    "-4 customer story"
-   ],
-   "status": "below",
-   "hash": "d2554311"
-  },
-  "https://googlecloudpresscorner.com/2026-12-08-Legora-and-Google-Cloud-Bring-Gemini-4-Models-and-Workspace-Integration-to-Legal-Teams": {
-   "title": "Legora and Google Cloud Bring Gemini 4 Models and Workspace Integration to Legal Teams",
-   "link": "https://www.googlecloudpresscorner.com/2026-12-08-Legora-and-Google-Cloud-Bring-Gemini-4-Models-and-Workspace-Integration-to-Legal-Teams",
-   "source": "gcloud-press",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-08T13:00:00.000Z",
-   "updated": null,
-   "summary": "",
-   "first": "2026-12-08T13:17:08.282Z",
-   "score": 2,
-   "reasons": [
-    "+2 niche (gemini)"
-   ],
-   "status": "below",
-   "hash": "9e394049",
-   "story": "ai:gemini 4:release"
-  },
-  "https://intel.com/content/www/us/en/newsroom/news/client-computing/the-best-employee-experiences-start-with-technology-that-works-together.html": {
-   "title": "Best Experiences Start with Technology That Works",
-   "link": "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/the-best-employee-experiences-start-with-technology-that-works-together.html",
-   "source": "intel-newsroom",
-   "topic": "laptops-hardware",
-   "category": "launch",
-   "date": null,
-   "updated": null,
-   "summary": "Client Computing",
-   "first": "2026-12-08T13:17:08.282Z",
-   "score": -1,
-   "reasons": [
-    "-1 source intel-newsroom"
-   ],
-   "status": "below",
-   "hash": "81a9c14c"
   },
   "https://openai.com/index/millennium-expands-openai-access": {
    "title": "Millennium expands access to OpenAI models and expertise",
@@ -14206,14 +14080,16 @@
    "category": "launch",
    "date": "2026-12-11T18:40:00.000Z",
    "updated": null,
-   "summary": "",
+   "summary": "The following State Governments have offered to sell stock by way of auction, for an aggregate amount of ₹30,475 Crore (Face Value). Sr No State Amount to be raised (₹ Crore) Tenor (Year) Type of Auction 1. Andhra Pradesh 1000 Re-issue of 7.56% Andhra Pradesh SGS 2039, issued on July 01, 2026 Price ",
    "first": "2026-12-11T13:16:56.579Z",
-   "score": -1,
+   "score": 0,
    "reasons": [
-    "-1 source rbi-press"
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"₹3\"",
+    "re-scored (was -1)"
    ],
    "status": "below",
-   "hash": "4edf8eb3"
+   "hash": "15f3cff3"
   },
   "https://blog.scalefusion.com/step-up-authentication": {
    "title": "Step-Up Authentication: How to Protect Sensitive Actions",
@@ -14232,6 +14108,29 @@
    ],
    "status": "below",
    "hash": "8b5e6bd9"
+  },
+  "https://ai.google.dev/gemini-api/docs/changelog#2026-12-11-upcoming-gemini-4-prompt-caching-updates-and-prici": {
+   "title": "Upcoming Gemini 4 prompt caching updates and pricing changes (effective January 12, 2027)",
+   "link": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-11-upcoming-gemini-4-prompt-caching-updates-and-prici",
+   "source": "gemini-api-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-11T12:00:00.000Z",
+   "updated": null,
+   "summary": "Starting January 12, 2027, cache writes on all Gemini 4 models cost 1.25x your service tier's base input rate. In exchange, prompt caching becomes more predictable with a default minimum 5-minute TTL for the 95% read discount (0.05x). See Upcoming Gemini 4 caching and pricing changes for details and",
+   "first": "2026-12-11T13:43:56.939Z",
+   "score": 5,
+   "reasons": [
+    "+3 niche (gemini, exchange)",
+    "+2 user steps \"how to\"",
+    "+1 plans/price/availability \"pricing\"",
+    "-1 in /news 2026-12-04-nginx-windows-boot-autopatch-finesse",
+    "covered by /blog/gemini-api-tool-retrieval-set-up"
+   ],
+   "status": "duplicate",
+   "hash": "e6f902c9",
+   "news": "2026-12-04-nginx-windows-boot-autopatch-finesse",
+   "post": "gemini-api-tool-retrieval-set-up"
   }
  },
  "devices": {
@@ -14347,7 +14246,6 @@
    "link": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
    "outlets": [
     "Reuters",
-    "Ars Technica",
     "BleepingComputer",
     "The Hacker News"
    ],
@@ -14357,7 +14255,7 @@
    "parkOnly": false,
    "last": "2026-12-11T05:03:00.000Z",
    "date": "2026-12-11T05:03:00.000Z",
-   "score": 12,
+   "score": 11,
    "post": "exchange-server-cve-2026-145693-owa-xss-mitigation"
   },
   "milestone:meta|c6cb8186": {
