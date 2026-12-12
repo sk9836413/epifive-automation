@@ -2,7 +2,7 @@
  "date": "2026-12-12",
  "title": "Tech news today, 12 December 2026",
  "published": "2026-12-11T18:38:31.404Z",
- "updated": "2026-12-12T08:40:55.856Z",
+ "updated": "2026-12-12T10:35:32.320Z",
  "items": [
   {
    "id": "e4cf5573",
@@ -692,7 +692,63 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "d85d4657",
+   "key": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+   "time": "2026-12-12T09:44:28.000Z",
+   "seen": "2026-12-12T10:35:32.320Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+   "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file. The company's threat",
+   "lines": [
+    "Reported by The Hacker News: Microsoft detailed ShadowWraith, a Windows backdoor used by attackers suspected of belonging to Russia's Turla espionage group.",
+    "The backdoor compiles and runs C# source code sent by its operators in memory on an infected machine.",
+    "Because the code comes from the operators, the backdoor's behavior is set after infection rather than fixed in the file, so checking the file alone may not show what it does."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 9,
+   "story": null
+  },
+  {
+   "id": "880d74cf",
+   "key": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+   "time": "2026-12-12T10:10:06.000Z",
+   "seen": "2026-12-12T10:35:32.320Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+   "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers' code, and the searching ran for the next 21 minutes. The company does not say whether any of the",
+   "lines": [
+    "Reported by The Hacker News: Attackers using the ARTEX AI framework searched servers they had broken into through the NemesIIS flaw in classic ASP.NET for machine keys, database credentials and other secrets, Microsoft said.",
+    "On one server, the first command ran about a second after the server compiled the attackers' code, and the searching continued for 21 minutes.",
+    "Why it matters: stolen machine keys and credentials could let attackers keep access even after the flaw is patched."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 6,
+   "story": null
   }
  ],
- "description": "23 technology updates from official sources, updated hourly: Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers; Introducing GPT‑6.3 Astra; Introducing mai licensed weights."
+ "description": "25 technology updates from official sources, updated hourly: Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers; Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory; Introducing GPT‑6.3 Astra."
 }

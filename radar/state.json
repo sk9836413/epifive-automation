@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-12T09:41:00.318Z",
+ "lastScan": "2026-12-12T10:35:32.320Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -13866,6 +13866,47 @@
    ],
    "status": "below",
    "hash": "d2337654"
+  },
+  "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html": {
+   "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+   "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-12T10:10:06.000Z",
+   "updated": null,
+   "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers' ",
+   "first": "2026-12-12T10:35:32.320Z",
+   "score": 6,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"Hackers\"",
+    "+2 user action \"Patch\""
+   ],
+   "status": "below",
+   "hash": "3d12d190"
+  },
+  "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html": {
+   "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+   "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-12T09:44:28.000Z",
+   "updated": null,
+   "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators, the backdoor's beha",
+   "first": "2026-12-12T10:35:32.320Z",
+   "score": 9,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"Backdoor\"",
+    "+3 major platform (windows)",
+    "+2 user action \"fixed\"",
+    "covered by /blog/iis-cve-2026-105519-out-of-band-update-what-to-do"
+   ],
+   "status": "duplicate",
+   "hash": "b10cbdbc",
+   "post": "iis-cve-2026-105519-out-of-band-update-what-to-do"
   }
  },
  "devices": {
