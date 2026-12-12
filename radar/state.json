@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-12T00:39:32.292Z",
+ "lastScan": "2026-12-12T01:39:41.982Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -4783,40 +4783,6 @@
    ],
    "status": "below",
    "hash": "69ec7c8e"
-  },
-  "https://blogs.vmware.com/tanzu/enterprise-data-security-without-compromise-native-transparent-data-encryption-tde-in-tanzu-greenplum": {
-   "title": "Enterprise Data Security Without Compromise: Native Transparent Data Encryption (TDE) in Tanzu Greenplum",
-   "link": "https://blogs.vmware.com/tanzu/enterprise-data-security-without-compromise-native-transparent-data-encryption-tde-in-tanzu-greenplum/",
-   "source": "vmware-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-09T00:00:00.000Z",
-   "updated": null,
-   "summary": "In today’s regulatory environment, from financial institutions running multi-hundred-terabyte trading platforms to government agencies adhering to strict standards like FIPS 140-3 and PCI DSS 4.0, data-at-rest encryption is no longer optional. Yet securing an enterprise analytical database has often",
-   "first": "2026-12-09T01:27:08.401Z",
-   "score": -1,
-   "reasons": [
-    "-1 source vmware-blog"
-   ],
-   "status": "below",
-   "hash": "6cd16ab"
-  },
-  "https://blogs.vmware.com/tanzu/advancing-post-quantum-cryptography-readiness-across-vmware-tanzu-and-truesource-offerings": {
-   "title": "Advancing Post-Quantum Cryptography readiness across VMware Tanzu and TrueSource offerings",
-   "link": "https://blogs.vmware.com/tanzu/advancing-post-quantum-cryptography-readiness-across-vmware-tanzu-and-truesource-offerings/",
-   "source": "vmware-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-08T23:54:11.000Z",
-   "updated": null,
-   "summary": "The conversation around Post-Quantum Cryptography (PQC) has accelerated rapidly following recent industry advisories and updated guidance from standards bodies such as NIST and the NSA. As organizations evaluate their cryptographic posture against emerging threats—particularly “harvest now, decrypt ",
-   "first": "2026-12-09T01:27:08.401Z",
-   "score": -1,
-   "reasons": [
-    "-1 source vmware-blog"
-   ],
-   "status": "below",
-   "hash": "61a68ab5"
   },
   "https://news.samsung.com/global/samsung-advances-ai-ran-in-korea-on-the-road-to-6g": {
    "title": "Samsung Advances AI RAN in Korea on the Road to 6G",
@@ -14297,6 +14263,83 @@
    ],
    "status": "below",
    "hash": "ca6af42c"
+  },
+  "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio": {
+   "title": "Accurate, robust transcription for real-world audio",
+   "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+   "source": "deepmind-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-10T17:06:40.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-12T01:39:41.982Z",
+   "score": 2,
+   "reasons": [
+    "+1 source deepmind-blog",
+    "+1 also on google-keyword"
+   ],
+   "status": "below",
+   "hash": "78854d54"
+  },
+  "https://microsoft.ai/news/mai-image-2-6-launches-at-no-2-on-arena-ahead-of-google-meta-and-xai": {
+   "title": "Mai image 2 6 launches at no 2 on arena ahead of google meta and xai",
+   "link": "https://microsoft.ai/news/mai-image-2-6-launches-at-no-2-on-arena-ahead-of-google-meta-and-xai/",
+   "source": "microsoft-ai",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-12T00:38:12.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-12T01:39:41.982Z",
+   "score": 3,
+   "reasons": [
+    "+2 launch \"launches\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "25d6fb15",
+   "story": "ai:mai image 2:release"
+  },
+  "https://microsoft.ai/news/health-check-how-people-use-copilot-for-health": {
+   "title": "Health check how people use copilot for health",
+   "link": "https://microsoft.ai/news/health-check-how-people-use-copilot-for-health/",
+   "source": "microsoft-ai",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-12T00:44:47.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-12T01:39:41.982Z",
+   "score": 0,
+   "reasons": [
+    "+2 niche (copilot)",
+    "+2 vertical AI \"copilot for health\"",
+    "-4 customer story"
+   ],
+   "status": "below",
+   "hash": "bd17d826",
+   "story": "vertical:copilot:healthcare"
+  },
+  "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot": {
+   "title": "GPT-6.3 Astra in GitHub Copilot",
+   "link": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+   "source": "github-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-12T00:36:06.000Z",
+   "updated": null,
+   "summary": "GPT-6.3 Astra, OpenAI's latest Astra model, is now generally available in GitHub Copilot. It is designed for agentic coding, long-running tasks, and terminal work. In early testing, GPT-6.3 Astra sol… The post GPT-6.3 Astra in GitHub Copilot appeared first on The GitHub Blog .",
+   "first": "2026-12-12T01:39:41.982Z",
+   "score": 5,
+   "reasons": [
+    "-1 source github-changelog",
+    "+4 niche (copilot, openai, github copilot)",
+    "+2 launch \"generally available\""
+   ],
+   "status": "below",
+   "hash": "6cc3ce88",
+   "story": "ai:gpt-6.3:release"
   }
  },
  "devices": {
