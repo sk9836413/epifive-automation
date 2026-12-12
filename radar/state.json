@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-11T23:39:21.009Z",
+ "lastScan": "2026-12-12T00:39:32.292Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -4783,101 +4783,6 @@
    ],
    "status": "below",
    "hash": "69ec7c8e"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-oct-2026-ru-spb": {
-   "title": "Amazon RDS for Oracle now supports October 2026 Release Update and Supplemental Patch Bundle",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-oct-2026-ru-spb/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-08T23:30:00.000Z",
-   "updated": null,
-   "summary": "Amazon Relational Database Service (Amazon RDS) for Oracle now supports the Oracle October 2026 Release Update (RU) for Oracle Database versions 19c, 21c, and 26ai, and the corresponding Supplemental Patch Bundle (SPB) for Oracle Database versions 19c and 26ai. We recommend upgrading to the October ",
-   "first": "2026-12-09T00:26:55.331Z",
-   "score": 1,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"now supports\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "afd60232"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-100k-per-bucket": {
-   "title": "Amazon S3 Tables now support up to 100,000 tables per table bucket",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-100k-per-bucket/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-08T23:00:00.000Z",
-   "updated": null,
-   "summary": "Amazon S3 Tables now support up to 100,000 tables per table bucket, an increase from 10,000. Combined with the quota of 100 table buckets per AWS Region, you can now create up to 10 million tables per Region in an AWS account. The higher quota applies by default to all accounts at no additional cost",
-   "first": "2026-12-09T00:26:55.331Z",
-   "score": 4,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"now support\"",
-    "+2 user steps \"you can\"",
-    "+1 plans/price/availability \"Region\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "8a547780"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-major-version-upgrades-preview": {
-   "title": "Amazon Aurora DSQL previews always-online upgrade to MVR 2026.1",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-major-version-upgrades-preview/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-08T22:43:00.000Z",
-   "updated": null,
-   "summary": "Amazon Aurora DSQL now offers a preview of Major Version Release 2026.1 (MVR.2026.1), a new Aurora DSQL major version that features PostgreSQL 18. This preview also introduces always-online major version upgrades, which move a cluster to a new major version release while it remains online and access",
-   "first": "2026-12-09T00:26:55.331Z",
-   "score": 3,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"introduces\"",
-    "+2 user steps \"upgrade\"",
-    "+1 plans/price/availability \"Region\""
-   ],
-   "status": "below",
-   "hash": "55d838bc"
-  },
-  "https://intuit.com/blog/innovative-thinking/is-accounting-a-good-career": {
-   "title": "Is Accounting a Good Career?",
-   "link": "https://www.intuit.com/blog/innovative-thinking/is-accounting-a-good-career/",
-   "source": "intuit-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-09T00:18:58.000Z",
-   "updated": null,
-   "summary": "Accounting is a good career path for people who like working with financial data and solving complex, data-driven problems. It’s stable, too. The US Bureau of Labor Statistics (BLS) projects 5% job growth for accountants and auditors over the next decade. Starting pay is solid, and there’s a clear p",
-   "first": "2026-12-09T00:26:55.331Z",
-   "score": -5,
-   "reasons": [
-    "-2 source intuit-blog",
-    "-3 corporate/announcement \"Career\""
-   ],
-   "status": "below",
-   "hash": "93c4c373"
-  },
-  "https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers": {
-   "title": "Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers",
-   "link": "https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/",
-   "source": "kubernetes-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-08T18:00:00.000Z",
-   "updated": null,
-   "summary": "Many teams run batch and AI/ML workloads on clusters that grow and shrink with demand. Kueue decides when those workloads can start, and an autoscaler such as Karpenter adds the nodes they need. Until now, Kueue could admit a job before Karpenter had the nodes for it, because Kueue had no way to ask",
-   "first": "2026-12-09T00:26:55.331Z",
-   "score": -2,
-   "reasons": [
-    "-2 source kubernetes-blog"
-   ],
-   "status": "below",
-   "hash": "4f790c43"
   },
   "https://blogs.vmware.com/tanzu/enterprise-data-security-without-compromise-native-transparent-data-encryption-tde-in-tanzu-greenplum": {
    "title": "Enterprise Data Security Without Compromise: Native Transparent Data Encryption (TDE) in Tanzu Greenplum",
@@ -13985,6 +13890,413 @@
    ],
    "status": "below",
    "hash": "85d07e55"
+  },
+  "https://microsoft.ai/news/introducing-mai-licensed-weights": {
+   "title": "Introducing mai licensed weights",
+   "link": "https://microsoft.ai/news/introducing-mai-licensed-weights/",
+   "source": "microsoft-ai",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-11T23:38:40.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-12T00:39:32.292Z",
+   "score": 2,
+   "reasons": [
+    "+2 launch \"Introducing\"",
+    "+1 launch in the headline",
+    "-1 in /news 2026-11-25-vcenter-auth-bypass-pan-os-http2-server-2028"
+   ],
+   "status": "below",
+   "hash": "9a7db410",
+   "story": "ai:mai licensed:release",
+   "news": "2026-11-25-vcenter-auth-bypass-pan-os-http2-server-2028"
+  },
+  "https://microsoft.ai/news/introducing-mai-image-2-7": {
+   "title": "Introducing mai image 2 7",
+   "link": "https://microsoft.ai/news/introducing-mai-image-2-7/",
+   "source": "microsoft-ai",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-11T23:41:56.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-12T00:39:32.292Z",
+   "score": 3,
+   "reasons": [
+    "+2 launch \"Introducing\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "def68862",
+   "story": "ai:mai image 2:release"
+  },
+  "https://microsoft.ai/news/introducing-mai-realtime-1": {
+   "title": "Introducing mai realtime 1",
+   "link": "https://microsoft.ai/news/introducing-mai-realtime-1/",
+   "source": "microsoft-ai",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-11T23:46:55.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-12T00:39:32.292Z",
+   "score": 3,
+   "reasons": [
+    "+2 launch \"Introducing\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "9ef3314e",
+   "story": "ai:mai realtime 1:release"
+  },
+  "https://microsoft.ai/news/introducing-mai-cyber-2-flash": {
+   "title": "Introducing mai cyber 2 flash",
+   "link": "https://microsoft.ai/news/introducing-mai-cyber-2-flash/",
+   "source": "microsoft-ai",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-11T23:50:34.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-12T00:39:32.292Z",
+   "score": 3,
+   "reasons": [
+    "+2 launch \"Introducing\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "4e8044a7",
+   "story": "ai:mai cyber 2 flash:release"
+  },
+  "https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash": {
+   "title": "Introducing mai code 2 and mai code 2 flash",
+   "link": "https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/",
+   "source": "microsoft-ai",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-11T23:54:13.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-12T00:39:32.292Z",
+   "score": 3,
+   "reasons": [
+    "+2 launch \"Introducing\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "1e17ed8c",
+   "story": "ai:mai code 2:release"
+  },
+  "https://microsoft.ai/news/mai-image-2-7-debut": {
+   "title": "Mai image 2 7 debut",
+   "link": "https://microsoft.ai/news/mai-image-2-7-debut/",
+   "source": "microsoft-ai",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-12T00:02:41.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-12T00:39:32.292Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "1aa2b656"
+  },
+  "https://microsoft.ai/news/mai-cyber-1-1-flash": {
+   "title": "Mai cyber 1 1 flash",
+   "link": "https://microsoft.ai/news/mai-cyber-1-1-flash/",
+   "source": "microsoft-ai",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-12T00:06:10.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-12T00:39:32.292Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "341f4d7"
+  },
+  "https://microsoft.ai/news/building-medical-superintelligence": {
+   "title": "Building medical superintelligence",
+   "link": "https://microsoft.ai/news/building-medical-superintelligence/",
+   "source": "microsoft-ai",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-12T00:09:56.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-12T00:39:32.292Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "549ea7a2"
+  },
+  "https://microsoft.ai/news/frontier-pre-training-at-microsoft-ai": {
+   "title": "Frontier pre training at microsoft ai",
+   "link": "https://microsoft.ai/news/frontier-pre-training-at-microsoft-ai/",
+   "source": "microsoft-ai",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-12T00:13:40.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-12T00:39:32.292Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "abbef2b0"
+  },
+  "https://microsoft.ai/news/pushing-the-quality-cost-frontier-with-mai-image-2-6": {
+   "title": "Pushing the quality cost frontier with mai image 2 6",
+   "link": "https://microsoft.ai/news/pushing-the-quality-cost-frontier-with-mai-image-2-6/",
+   "source": "microsoft-ai",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-12T00:16:57.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-12T00:39:32.292Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "81b2d22b"
+  },
+  "https://microsoft.ai/news/mai-transcribe-2-is-the-fastest-most-accurate-and-cheapest-speech-recognition-model-in-the-world": {
+   "title": "Mai transcribe 2 is the fastest most accurate and cheapest speech recognition model in the world",
+   "link": "https://microsoft.ai/news/mai-transcribe-2-is-the-fastest-most-accurate-and-cheapest-speech-recognition-model-in-the-world/",
+   "source": "microsoft-ai",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-12T00:21:12.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-12T00:39:32.292Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "dd77b61d"
+  },
+  "https://microsoft.ai/news/introducing-mai-cyber-1-flash-inside-mdash": {
+   "title": "Introducing mai cyber 1 flash inside mdash",
+   "link": "https://microsoft.ai/news/introducing-mai-cyber-1-flash-inside-mdash/",
+   "source": "microsoft-ai",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-12T00:24:26.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-12T00:39:32.292Z",
+   "score": 3,
+   "reasons": [
+    "+2 launch \"Introducing\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "406a7d",
+   "story": "ai:mai cyber 1 flash:release"
+  },
+  "https://microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance": {
+   "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+   "source": "ms-security-blog",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-11T21:40:18.000Z",
+   "updated": null,
+   "summary": "Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.NET on .NET Framework) and CVE-2026-105519 (IIS). Learn how the attacks work and how to patch, investigate, and detect them with Microsoft Defender. The post Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Micr",
+   "first": "2026-12-12T00:39:32.292Z",
+   "score": 6,
+   "reasons": [
+    "+2 vulnerability \"vulnerabilities\"",
+    "+2 user action \"mitigation\"",
+    "+2 corroborated by mc-merill, vmware-blog, ninjaone-blog (CVE-2026-105519, CVE-2026-142748)",
+    "same incident as \"Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impa\""
+   ],
+   "status": "duplicate",
+   "hash": "c96b32f2",
+   "post": "iis2bleed-cve-2026-145705-http-sys-iis-what-to-do"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=583104": {
+   "title": "Microsoft Teams: Build workflows from scratch with natural language in Teams Workflows",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583104",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-11T23:02:19.000Z",
+   "updated": "2026-12-11T23:02:19.000Z",
+   "summary": "Use natural language when building a workflow from scratch in the Teams Workflows app. Describe what you want to automate, and AI helps create the workflow steps for you to review and refine. GA date: February CY2027",
+   "first": "2026-12-12T00:39:32.292Z",
+   "score": -7,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+2 niche (microsoft teams)",
+    "-4 customer story",
+    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
+   ],
+   "status": "below",
+   "hash": "105b052f"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=582951": {
+   "title": "Microsoft Teams: Refresh your deck without resharing",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582951",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-11T23:02:19.000Z",
+   "updated": "2026-12-11T23:02:19.000Z",
+   "summary": "Keep your presentation on track even when your content evolves on the fly. If a teammate fixes a number or updates a slide while you’re presenting in PowerPoint Live, click Refresh. Your deck updates in place, so you can keep going without resharing it. GA date: January CY2027",
+   "first": "2026-12-12T00:39:32.292Z",
+   "score": 0,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+3 niche (microsoft teams, powerpoint)",
+    "+2 user steps \"you can\"",
+    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
+   ],
+   "status": "below",
+   "hash": "9b46cd0d"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=581722": {
+   "title": "Microsoft Clipchamp: A seamless new recording experience with voiceovers in Clipchamp",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581722",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-11T23:02:19.000Z",
+   "updated": "2026-12-11T23:02:19.000Z",
+   "summary": "Introducing a faster, more reliable recording experience that feels like a natural part of the Clipchamp editor. The new inline recorder makes it easier to capture your screen, camera, or audio while staying connected to your editing Introducing an updated recording experience that feels like a natu",
+   "first": "2026-12-12T00:39:32.292Z",
+   "score": -1,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+2 launch \"Introducing\"",
+    "+2 user steps \"you can\"",
+    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
+   ],
+   "status": "below",
+   "hash": "44b22931"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=580476": {
+   "title": "Dynamics 365 Project Operations: Optimize Project Operations - Modern Invoicing",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=580476",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-11T23:02:19.000Z",
+   "updated": "2026-12-11T23:02:19.000Z",
+   "summary": "Brings contract information, invoice lines, and billable transactions together in a more streamlined project invoice experience. Billing teams can review financial information and make supported line-detail adjustments with less navigation, helping them prepare invoices more efficiently and spot iss",
+   "first": "2026-12-12T00:39:32.292Z",
+   "score": -5,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
+   ],
+   "status": "below",
+   "hash": "a596058a"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=580459": {
+   "title": "Microsoft Purview: Data Loss Prevention-Protect sensitive files in Cowork prompts and web search",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=580459",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-11T23:02:19.000Z",
+   "updated": "2026-12-11T23:02:19.000Z",
+   "summary": "Microsoft Purview Data Loss Prevention (DLP) policies for Microsoft Cowork will now evaluate files that users upload, reference, or attach in prompts for sensitive information types (SITs). When a file matches policy, Cowork blocks processing before the file content reaches the model, and files cont",
+   "first": "2026-12-12T00:39:32.292Z",
+   "score": -1,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+3 niche (copilot, onedrive)",
+    "+2 user steps \"setup\"",
+    "-5 category (In development, General Availability, Preview)"
+   ],
+   "status": "below",
+   "hash": "1c998737"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=579901": {
+   "title": "Work IQ: Enterprise profiles in Work IQ",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=579901",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-11T23:02:19.000Z",
+   "updated": "2026-12-11T23:02:19.000Z",
+   "summary": "We're introducing new paths in Work IQ to read the rich Microsoft 365 profile for all enterprise users. The paths /people/me, /people/byEmail and /people/byObjectId allows the Work IQ MCP to read the full rich enterprise profile from Microsoft 365 to provide enhanced responses and experiences. GA da",
+   "first": "2026-12-12T00:39:32.292Z",
+   "score": -1,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+2 niche (microsoft 365)",
+    "+2 launch \"introducing\"",
+    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))",
+    "backlog android-enterprise-work-profile-vs-fully-managed"
+   ],
+   "status": "below",
+   "hash": "e11df2b0",
+   "backlog": "android-enterprise-work-profile-vs-fully-managed"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=574127": {
+   "title": "Dynamics 365 Business Central: Governance & Administration - Match sandbox database configuration to production",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=574127",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-11T23:02:19.000Z",
+   "updated": "2026-12-11T23:02:19.000Z",
+   "summary": "Match to production lets administrators temporarily match a sandbox environment's database configuration to that of a typical production environment for up to 72 hours. This enables more realistic performance testing and migration validation without requiring a production environment. The sandbox au",
+   "first": "2026-12-12T00:39:32.292Z",
+   "score": -4,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+2 user steps \"migration\"",
+    "-5 category (In development, General Availability, Preview)"
+   ],
+   "status": "below",
+   "hash": "3de01de6"
+  },
+  "https://sec.okta.com/articles/2026/12/microsoft-iis-security-vulnerability-cve-2026-105519": {
+   "title": "Microsoft IIS Security Vulnerability (CVE-2026-105519)",
+   "link": "https://sec.okta.com/articles/2026/12/microsoft-iis-security-vulnerability-cve-2026-105519/",
+   "source": "okta-security",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-11T00:00:00.000Z",
+   "updated": null,
+   "summary": "What happened? Microsoft released an out-of-band security update for a critical vulnerability, CVE-2026-105519, in IIS. Okta’s response Our Security team has reviewed Microsoft’s IIS security advisory (CVE-2026-105519) published on December 10, 2026, ...",
+   "first": "2026-12-12T00:39:32.292Z",
+   "score": 8,
+   "reasons": [
+    "-1 source okta-security",
+    "+2 vulnerability \"Vulnerability\"",
+    "+3 major platform (okta)",
+    "+2 user action \"security update\"",
+    "+2 corroborated by mc-merill, ms-security-blog, thn (CVE-2026-105519)",
+    "same incident as \"Microsoft Internet Information Services Remote Code Executio\""
+   ],
+   "status": "duplicate",
+   "hash": "c66d5178",
+   "post": "iis-cve-2026-105519-out-of-band-update-what-to-do"
+  },
+  "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga": {
+   "title": "Improvements to GitHub Copilot usage reporting",
+   "link": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
+   "source": "github-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-12T00:11:13.000Z",
+   "updated": null,
+   "summary": "We fixed a bug that counted Copilot code review as Copilot cloud agent activity. We also changed how code review sessions are counted, so each review now counts once. You may see lower cloud agent co… The post Improvements to GitHub Copilot usage reporting appeared first on The GitHub Blog .",
+   "first": "2026-12-12T00:39:32.292Z",
+   "score": 3,
+   "reasons": [
+    "-1 source github-changelog",
+    "+4 niche (copilot, github copilot, agent)"
+   ],
+   "status": "below",
+   "hash": "ca6af42c"
   }
  },
  "devices": {
@@ -14072,7 +14384,7 @@
    "first": "2026-12-07T06:16:00.000Z",
    "decision": "covered",
    "key": "security:microsoft",
-   "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+   "title": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS",
    "titles": [
     "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
     "Microsoft Warns of Exploited Exchange Zero-Day",
@@ -14097,19 +14409,19 @@
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS05lZTh0UHZjTlk5RXZWbm9LVGpPTFRwb0FNcWFGS1lpdXhQZVRXSW1kazRLaThMTUxjNnNDMUN1dlh1NGJhTHJCcDR3NnNQY3NVU1V4eG15Z29SV3dXejBQOG5VUEExemVZRTg3NWozYVFlNGlYZU9xREZvU2piNmJyOVBjWVR4Wl90akhlclUtWm4tUGZFWnhIZENTRlQ5YkV5NkpsaGVQOFc4QnRLRGw2UQ?oc=5",
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRmJjM0JKS09HZFo2aDBsbEI4bnVxSkxTNWdqa012SWo4bTFiSHlMNVRlTzJnUzJNUDY4aXNTa21GUmdvNGhlMWpHdk1oQ2ZIcGk2SkZBcWR1WDY1NTYtUWpJbWRIS3hoenVxSTVEVExjcmdJVkZrRERab09UTk5xQm5kbWNWUzRlV1dNeTZJcmxGRUNGQkE2NFFOZFZVeGMz0gGmAUFVX3lxTE54R2FqNmd1TXlvakZZNHNIaXV2NWxFcFdnSllkTVdYTlJfaVRhcFYxTEFDVGU1U3BINmZ6Njd5ZzY0ekh1UjdQQXluWW16T3phYkhNN21yNlpMdFZRQm9rX3E3QnlJQlJOZ0ZubS1rbkFMODh2aXNMbWNJRjZjU2hlZDlkU2R1bmVwamg2UjBsdEJxTnBqQUNxZmlwV0ZWaGxVR240cmc?oc=5"
    ],
-   "link": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTHVwRWpQSE53VTZOczI5MWJIYm1wU2tER0hNc1Azck1wSFN5bWNhb2VxN2M5cUlKUWxOYnVKTW1GbmVGcVBBdnRfY3lHVUFuLUkyNHBwSEk2bk5mdnNYekZ0TGxXamRqb2drSjR0d09RN1pleU5Ud1hfMWlXcklocDVUdmVhbmpDODZwZS1QQldnXzk0ckFnLWIzM0QzZUNxRmJPZ0NURm0yTGRBbU9IVnh2UEZIakJwNjRsMTYtelFkMEQtSjVoLUFxWVk0YXR2RURBbWVldHk?oc=5",
    "outlets": [
     "Reuters",
     "Ars Technica",
-    "BleepingComputer",
-    "The Hacker News"
+    "The Register",
+    "BleepingComputer"
    ],
    "techmeme": false,
    "category": "incident",
    "topic": "security-identity",
    "parkOnly": false,
-   "last": "2026-12-11T13:37:00.000Z",
-   "date": "2026-12-11T13:37:00.000Z",
+   "last": "2026-12-11T19:31:02.000Z",
+   "date": "2026-12-11T19:31:02.000Z",
    "score": 12,
    "post": "exchange-server-cve-2026-145693-owa-xss-mitigation"
   },
