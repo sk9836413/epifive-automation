@@ -2,7 +2,7 @@
  "date": "2026-12-12",
  "title": "Tech news today, 12 December 2026",
  "published": "2026-12-11T18:38:31.404Z",
- "updated": "2026-12-12T01:39:41.982Z",
+ "updated": "2026-12-12T08:40:55.856Z",
  "items": [
   {
    "id": "e4cf5573",
@@ -543,7 +543,156 @@
    },
    "score": 7,
    "story": "ai:mai cyber 1 flash:release"
+  },
+  {
+   "id": "d389090a",
+   "key": "https://techcommunity.microsoft.com/t5/windows-it-pro-blog/vbscript-deprecation-frequently-asked-questions/ba-p/4581478",
+   "time": "2026-12-11T20:00:00.000Z",
+   "seen": "2026-12-12T08:40:55.856Z",
+   "kind": "retirement",
+   "tier": 2,
+   "headline": "VBScript deprecation: Frequently asked questions",
+   "summary": "Are you wondering what VBScript deprecation means for your scenario? As phase 2 of deprecation is approaching next year, we'd like to clarify a few details, answer some of your questions, and explore options collaboratively. Let's begin with the following topics: The scope of VBScript deprecation Affected and unaffected OS versions Specific app and services dependency cases Preliminary recommendations The scope of VBScript deprecation First, let's clarify what exactly VBScript deprecation means. What is deprecation? Deprecation refers to the stage in the product lifecycle when a feature or functionality is no longer in active development and is planned to be removed in future releases. A dep",
+   "lines": [
+    "VBScript deprecation is approaching phase 2 next year, according to a Windows IT Pro Blog FAQ.",
+    "Deprecation means a feature is no longer in active development and is planned for removal in future releases.",
+    "IT teams can review the post's coverage of affected OS versions, app and service dependencies, and preliminary recommendations."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Tech Community: Windows IT Pro Blog",
+    "url": "https://techcommunity.microsoft.com/t5/windows-it-pro-blog/vbscript-deprecation-frequently-asked-questions/ba-p/4581478"
+   },
+   "sourceId": "tc-windows-itpro",
+   "reported": false,
+   "also": [
+    "Microsoft 365 Message Center (community mirror mc.merill.net)"
+   ],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 7,
+   "story": null
+  },
+  {
+   "id": "ec085e52",
+   "key": "https://mc.merill.net/message/MC1588616",
+   "time": "2026-12-11T22:12:30.000Z",
+   "seen": "2026-12-12T08:40:55.856Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "MC1588616: Out-of-band update released to address an issue affecting applications using Bluetooth hands-free calling",
+   "summary": "Microsoft has released a Windows out-of-band (OOB) update to address an issue affecting applications using Bluetooth hands-free calling. After installing the December 2026 Windows security update, devices which use Bluetooth Hands-Free Profile (HFP) might be unable to make or receive calls. This includes Microsoft Phone Link. This cumulative non-security OOB update is available as an optional update from Windows Update and from the Microsoft Update Catalog. For devices enrolled in hotpatch updat...",
+   "lines": [
+    "Microsoft released a Windows out-of-band update to address an issue affecting applications that use Bluetooth hands-free calling.",
+    "After the December 2026 Windows security update, devices using Bluetooth Hands-Free Profile might be unable to make or receive calls, including Microsoft Phone Link.",
+    "The cumulative non-security update is an optional update available from Windows Update and the Microsoft Update Catalog.",
+    "IT teams with affected devices may need to install this optional update to restore calling."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Microsoft 365 Message Center (community mirror mc.merill.net)",
+    "url": "https://mc.merill.net/message/MC1588616"
+   },
+   "sourceId": "mc-merill",
+   "sourceMax": 5,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 5,
+   "story": null
+  },
+  {
+   "id": "2efc2298",
+   "key": "https://mc.merill.net/message/MC1166852",
+   "time": "2026-12-11T21:35:26.000Z",
+   "seen": "2026-12-12T08:40:55.856Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "MC1166852: Microsoft Viva Copilot Analytics launches new agent dashboard",
+   "summary": "The Microsoft Viva Copilot Agent Dashboard preview ends January 15, 2027, and will not reach general availability. After this date, the dashboard and its export features will be unavailable. Users should export data before then. Agent reporting continues via the Agent 365 Dashboard in Viva Insights.",
+   "lines": [
+    "The Microsoft Viva Copilot Agent Dashboard preview ends January 15, 2027, and will not reach general availability.",
+    "After that date, the dashboard and its export features will be unavailable.",
+    "Agent reporting continues through the Agent 365 Dashboard in Viva Insights.",
+    "Users who rely on the dashboard should export their data before January 15, 2027."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Microsoft 365 Message Center (community mirror mc.merill.net)",
+    "url": "https://mc.merill.net/message/MC1166852"
+   },
+   "sourceId": "mc-merill",
+   "sourceMax": 5,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "6fa2646e",
+   "key": "https://mc.merill.net/message/MC1588807",
+   "time": "2026-12-12T00:50:37.000Z",
+   "seen": "2026-12-12T08:40:55.856Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "MC1588807: Microsoft SharePoint: Create sites with Copilot using Site Builder",
+   "summary": "Microsoft SharePoint introduces Site Builder with Copilot, allowing users to create sites by describing their needs and confirming AI-generated plans. Rollout starts mid-October 2026 (public preview) and completes late December 2026 (general availability). No admin action is required; existing site creation settings apply.",
+   "lines": [
+    "Microsoft SharePoint introduces Site Builder with Copilot, which lets users create sites by describing their needs and confirming AI-generated plans.",
+    "Rollout starts mid-October 2026 as a public preview and completes in late December 2026 with general availability.",
+    "No admin action is required, and existing site creation settings apply."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Microsoft 365 Message Center (community mirror mc.merill.net)",
+    "url": "https://mc.merill.net/message/MC1588807"
+   },
+   "sourceId": "mc-merill",
+   "sourceMax": 5,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "71a26794",
+   "key": "https://mc.merill.net/message/MC1588801",
+   "time": "2026-12-12T00:43:22.000Z",
+   "seen": "2026-12-12T08:40:55.856Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "MC1588801: Microsoft Purview: Introducing a new role and role group to support long-running operations",
+   "summary": "Microsoft Purview introduces the Data Classification Contributor role and role group for long-running operations, assigned only to a Purview-managed agent after Global Administrator consent. Rollout starts January 2027. Administrators should not assign this role manually but update documentation and monitor related notifications. Existing permissions remain unchanged.",
+   "lines": [
+    "Microsoft Purview introduces the Data Classification Contributor role and role group for long-running operations.",
+    "The role is assigned only to a Purview-managed agent after Global Administrator consent.",
+    "Rollout starts January 2027.",
+    "Administrators should not assign this role manually and should instead update documentation and monitor related notifications. Existing permissions remain unchanged."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Microsoft 365 Message Center (community mirror mc.merill.net)",
+    "url": "https://mc.merill.net/message/MC1588801"
+   },
+   "sourceId": "mc-merill",
+   "sourceMax": 5,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "18 technology updates from official sources, updated hourly: Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers; Introducing GPT‑6.3 Astra; Introducing mai licensed weights."
+ "description": "23 technology updates from official sources, updated hourly: Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers; Introducing GPT‑6.3 Astra; Introducing mai licensed weights."
 }
