@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-12T10:35:32.320Z",
+ "lastScan": "2026-12-12T11:41:13.618Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -5119,25 +5119,6 @@
    "resultAt": "2026-12-09T18:33:51.761Z",
    "skipReason": "RADAR-SKIP: Ivanti ITSM advisory page (hub.ivanti.com) renders only with JavaScript and could not be read, and the CVE IDs in the report could not be confirmed on any other source, so no primary-sourc",
    "parkedAt": "2026-12-09T18:40:43.534Z"
-  },
-  "https://blogs.vmware.com/cloud-foundation/2026/12/09/modernizing-infrastructure-plan-your-vmware-cloud-foundation-9-1-2-upgrade-sequence": {
-   "title": "Modernizing Infrastructure: Plan Your VMware Cloud Foundation 9.1.2 Upgrade Sequence",
-   "link": "https://blogs.vmware.com/cloud-foundation/2026/12/09/modernizing-infrastructure-plan-your-vmware-cloud-foundation-9-1-2-upgrade-sequence/",
-   "source": "vmware-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-09T09:29:30.000Z",
-   "updated": null,
-   "summary": "If you are planning an upgrade or patch to VMware Cloud Foundation (VCF) 9.1.2, the first questions that usually come up are: “How do I upgrade from my current version to VCF 9.1.2?” “What is the exact upgrade sequence for my environment?” Instead of manually piecing together release notes, interope",
-   "first": "2026-12-09T11:29:08.692Z",
-   "score": 2,
-   "reasons": [
-    "-1 source vmware-blog",
-    "+2 user steps \"Upgrade\"",
-    "+1 plans/price/availability \"Plan\""
-   ],
-   "status": "below",
-   "hash": "5ab8d740"
   },
   "https://bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates": {
    "title": "Microsoft resolves SQL Server issues caused by Windows updates",
@@ -13907,6 +13888,25 @@
    "status": "duplicate",
    "hash": "b10cbdbc",
    "post": "iis-cve-2026-105519-out-of-band-update-what-to-do"
+  },
+  "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html": {
+   "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+   "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-12T10:53:27.000Z",
+   "updated": null,
+   "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported una",
+   "first": "2026-12-12T11:41:13.618Z",
+   "score": 5,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"Breach\"",
+    "+1 user data or credentials exposed"
+   ],
+   "status": "below",
+   "hash": "161e4023"
   }
  },
  "devices": {
@@ -14023,7 +14023,8 @@
    "outlets": [
     "Reuters",
     "Ars Technica",
-    "The Register"
+    "The Register",
+    "The Hacker News"
    ],
    "techmeme": false,
    "category": "incident",
@@ -14031,7 +14032,7 @@
    "parkOnly": false,
    "last": "2026-12-11T19:31:02.000Z",
    "date": "2026-12-11T19:31:02.000Z",
-   "score": 11,
+   "score": 12,
    "post": "exchange-server-cve-2026-145693-owa-xss-mitigation"
   },
   "milestone:meta|c6cb8186": {
