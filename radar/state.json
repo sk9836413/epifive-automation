@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-12T12:41:21.833Z",
+ "lastScan": "2026-12-12T13:16:57.315Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -920,30 +920,6 @@
    "attempts": 1,
    "slug": "sap-github-incident-what-to-do",
    "resultAt": "2026-11-27T23:10:26.956Z"
-  },
-  "https://cloudflarestatus.com/incidents/27xnfvjy0n6j": {
-   "title": "Email Delivery Delays",
-   "link": "https://www.cloudflarestatus.com/incidents/27xnfvjy0n6j",
-   "source": "status-cloudflare",
-   "topic": "cloud",
-   "category": "outage",
-   "date": "2026-11-28T07:21:21.338Z",
-   "updated": "2026-11-28T09:23:38.704Z",
-   "summary": "This incident has been resolved.",
-   "first": "2026-11-28T13:16:55.919Z",
-   "score": 12,
-   "reasons": [
-    "+6 status-page incident \"resolved\"",
-    "+3 major platform (cloudflare)",
-    "+2 large incident (impact critical, 1 service(s))",
-    "resolved or retrospective: may update an existing outage guide, never a new one",
-    "+1 autocomplete (9)"
-   ],
-   "status": "resolved",
-   "hash": "879bd687",
-   "families": [
-    "cloudflare"
-   ]
   },
   "https://bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes": {
    "title": "College Board confirms data breach after unauthorized password changes",
@@ -9443,8 +9419,9 @@
     "+2 user steps \"you can\"",
     "+1 also on google-keyword"
    ],
-   "status": "below",
-   "hash": "72745e96"
+   "status": "parked",
+   "hash": "72745e96",
+   "parkedAt": "2026-12-12T13:16:57.315Z"
   },
   "https://claude.com/resources/articles/claude-duet-waitlist-lifted": {
    "title": "Work has a new rhythm with Claude Duet",
@@ -11002,8 +10979,9 @@
     "+2 launch \"available in\"",
     "+2 user steps \"Configure\""
    ],
-   "status": "below",
-   "hash": "d76e91d7"
+   "status": "parked",
+   "hash": "d76e91d7",
+   "parkedAt": "2026-12-12T13:16:57.315Z"
   },
   "https://techcommunity.microsoft.com/t5/intune-customer-success/introducing-the-new-ddm-available-app-experience-in-microsoft/ba-p/4580816": {
    "title": "Introducing the new DDM available app experience in Microsoft Intune",
@@ -11022,8 +11000,9 @@
     "+2 user steps \"you can\"",
     "+1 launch in the headline"
    ],
-   "status": "below",
-   "hash": "b03aa762"
+   "status": "parked",
+   "hash": "b03aa762",
+   "parkedAt": "2026-12-12T13:16:57.315Z"
   },
   "https://techcommunity.microsoft.com/t5/intune-customer-success/introducing-desktop-onboarding-for-windows-autopilot-device/ba-p/4580811": {
    "title": "Introducing desktop onboarding for Windows Autopilot device preparation",
@@ -13817,7 +13796,10 @@
    "Work with Word, Excel and PowerPoint files in the GitHub Copilot app"
   ],
   "2026-12-12": [
-   "GPT-6.3 Astra introduces a persistent mode in Codex and the Responses API, which"
+   "GPT-6.3 Astra introduces a persistent mode in Codex and the Responses API, which",
+   "Get more done in Chrome with 3 updates to skills",
+   "Configure Windows quality update experience during OOBE",
+   "Introducing the new DDM available app experience in Microsoft Intune"
   ]
  },
  "trends": {
@@ -14312,40 +14294,28 @@
   }
  },
  "missedCheck": {
-  "day": "2026-12-11",
-  "at": "2026-12-11T13:16:56.579Z",
-  "checked": 9,
-  "covered": 3,
+  "day": "2026-12-12",
+  "at": "2026-12-12T13:16:57.315Z",
+  "checked": 6,
+  "covered": 2,
   "items": [
-   {
-    "title": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
-    "link": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
-    "why": "below, score 9, github-changelog",
-    "parked": true
-   },
-   {
-    "title": "Bringing context to Gemini agent: Introducing 20+ partner plugins and 300+ connectors",
-    "link": "https://cloud.google.com/blog/topics/partners/introducing-partner-plugins/",
-    "why": "below, score 8, gcloud-blog",
-    "parked": false
-   },
    {
     "title": "Get more done in Chrome with 3 updates to skills",
     "link": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
     "why": "below, score 8, gemini-blog",
-    "parked": false
+    "parked": true
    },
    {
     "title": "Configure Windows quality update experience during OOBE",
     "link": "https://techcommunity.microsoft.com/t5/windows-it-pro-blog/configure-windows-quality-update-experience-during-oobe/ba-p/4580795",
     "why": "below, score 8, tc-windows-itpro",
-    "parked": false
+    "parked": true
    },
    {
     "title": "Introducing the new DDM available app experience in Microsoft Intune",
     "link": "https://techcommunity.microsoft.com/t5/intune-customer-success/introducing-the-new-ddm-available-app-experience-in-microsoft/ba-p/4580816",
     "why": "below, score 8, tc-intune",
-    "parked": false
+    "parked": true
    },
    {
     "title": "Introducing desktop onboarding for Windows Autopilot device preparation",
