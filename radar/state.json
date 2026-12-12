@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-12T02:39:54.190Z",
+ "lastScan": "2026-12-12T03:40:00.675Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -4807,26 +4807,6 @@
    "news": "2026-12-04-nginx-windows-boot-autopatch-finesse",
    "post": "gemini-api-tool-retrieval-set-up"
   },
-  "https://mc.merill.net/message/MC1584763": {
-   "title": "MC1584763: The December 2026 Scan Cab is available",
-   "link": "https://mc.merill.net/message/MC1584763",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-09T02:11:37.000Z",
-   "updated": null,
-   "summary": "IMPORTANT: This notice only affects environments where Scan Cab is used to check for update compliance. What and why:The December 2026 Scan Cab was made available at 6:00 PM PDT today, December 8, 2026. The Scan Cab can help determine whether a Windows device needs to install necessary security upda",
-   "first": "2026-12-09T03:27:31.328Z",
-   "score": 2,
-   "reasons": [
-    "-2 source mc-merill",
-    "+1 niche (windows)",
-    "+2 user steps \"install\"",
-    "+1 plans/price/availability \"Rollout\""
-   ],
-   "status": "below",
-   "hash": "4bb9f0e3"
-  },
   "https://mc.merill.net/message/MC1584733": {
    "title": "MC1584733: Updates available for Microsoft 365 Apps for all channels",
    "link": "https://mc.merill.net/message/MC1584733",
@@ -4850,204 +4830,6 @@
    "backlog": "power-apps-pricing-licensing-explained",
    "post": "high-volume-email-hve-microsoft-365"
   },
-  "https://mc.merill.net/message/MC1546438": {
-   "title": "MC1546438: Action may be required: Claude models in Copilot are coming into the EU Data Boundary and will be enabled by default",
-   "link": "https://mc.merill.net/message/MC1546438",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-09T01:05:33.000Z",
-   "updated": null,
-   "summary": "Starting December 9, 2026, supported Claude models in Microsoft Copilot will be hosted and processed within the EU Data Boundary by default for eligible EU and EFTA tenants. Admins can choose between models hosted only in the EU or both inside and outside the EU, or disable access. The option to all",
-   "first": "2026-12-09T03:27:31.328Z",
-   "score": 4,
-   "reasons": [
-    "-2 source mc-merill",
-    "+4 niche (copilot, claude)",
-    "+2 user steps \"Admins can\"",
-    "+1 plans/price/availability \"eligible\"",
-    "-1 in /news 2026-11-10-claude-eu-default-teams-free-ews-deadline"
-   ],
-   "status": "below",
-   "hash": "51fcd221",
-   "news": "2026-11-10-claude-eu-default-teams-free-ews-deadline"
-  },
-  "https://mc.merill.net/message/MC1530957": {
-   "title": "MC1530957: Microsoft Teams: Threads will become the default layout for new channels created with Microsoft Graph",
-   "link": "https://mc.merill.net/message/MC1530957",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-09T00:13:15.000Z",
-   "updated": null,
-   "summary": "Starting late November to December 2026, new Microsoft Teams channels created via Microsoft Graph without a specified layoutType will default to the Threads layout (\"chat\"). Existing channels remain unchanged. To keep the Posts layout, specify \"layoutType\": \"post\" in channel creation requests. Notif",
-   "first": "2026-12-09T03:27:31.328Z",
-   "score": -1,
-   "reasons": [
-    "-2 source mc-merill",
-    "+2 niche (microsoft teams)",
-    "-1 in /news 2026-10-30-kev-cisco-asa-gitlab-teams-graph-layout"
-   ],
-   "status": "below",
-   "hash": "2eea1965",
-   "news": "2026-10-30-kev-cisco-asa-gitlab-teams-graph-layout"
-  },
-  "https://mc.merill.net/message/MC1584671": {
-   "title": "MC1584671: New inline experience to rewrite and adjust your messages with Copilot in Teams",
-   "link": "https://mc.merill.net/message/MC1584671",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-08T23:35:09.000Z",
-   "updated": null,
-   "summary": "Microsoft Teams introduces \"Write with Copilot,\" an inline feature allowing users to rewrite and adjust message tone and length directly in the compose box. Rolling out worldwide from mid-December to late December 2026 for Microsoft 365 Copilot license holders, no action or compliance concerns requi",
-   "first": "2026-12-09T03:27:31.328Z",
-   "score": 4,
-   "reasons": [
-    "-2 source mc-merill",
-    "+4 niche (copilot, microsoft 365, microsoft teams)",
-    "+2 launch \"introduces\""
-   ],
-   "status": "below",
-   "hash": "965716bd"
-  },
-  "https://mc.merill.net/message/MC1584670": {
-   "title": "MC1584670: Microsoft Teams: AI-based Voice Phishing Detection for external calls can alert you to potential scams",
-   "link": "https://mc.merill.net/message/MC1584670",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-08T23:33:24.000Z",
-   "updated": null,
-   "summary": "Microsoft Teams will introduce AI-based Voice Phishing Detection for inbound one-to-one external VoIP calls, alerting users to potential scams via visual or audio warnings. This feature, off by default, helps reduce social-engineering risks and requires admin activation starting December 2026 (targe",
-   "first": "2026-12-09T03:27:31.328Z",
-   "score": 0,
-   "reasons": [
-    "-2 source mc-merill",
-    "+2 niche (microsoft teams)"
-   ],
-   "status": "below",
-   "hash": "accc666b"
-  },
-  "https://mc.merill.net/message/MC1584668": {
-   "title": "MC1584668: Copilot Workspaces: Updated workspace memory",
-   "link": "https://mc.merill.net/message/MC1584668",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-08T23:32:27.000Z",
-   "updated": null,
-   "summary": "Copilot Workspaces now retain workspace memory to provide more relevant, consistent, and personalized responses, enhancing efficiency. This feature, available to Commercial users with a Copilot Premium license, will roll out from November 2026 to February 2027. No action or compliance concerns are r",
-   "first": "2026-12-09T03:27:31.328Z",
-   "score": 3,
-   "reasons": [
-    "-2 source mc-merill",
-    "+2 niche (copilot)",
-    "+2 launch \"roll out\"",
-    "+1 plans/price/availability \"available to\""
-   ],
-   "status": "below",
-   "hash": "fa9fcf7d"
-  },
-  "https://mc.merill.net/message/MC1584666": {
-   "title": "MC1584666: Microsoft Teams: Interpreter Agent for events",
-   "link": "https://mc.merill.net/message/MC1584666",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-08T23:29:50.000Z",
-   "updated": null,
-   "summary": "Microsoft Teams introduces Interpreter Agent for Events, providing real-time AI audio interpretation in up to 10 languages for town halls and webinars. Rolling out from February to April 2027, it allows organizers to enable interpretation pre-event, with attendees selecting languages and audio balan",
-   "first": "2026-12-09T03:27:31.328Z",
-   "score": 2,
-   "reasons": [
-    "-2 source mc-merill",
-    "+3 niche (microsoft teams, agent)",
-    "+2 launch \"introduces\"",
-    "+2 user steps \"enable\"",
-    "-3 corporate/announcement \"events\""
-   ],
-   "status": "below",
-   "hash": "795862c7"
-  },
-  "https://mc.merill.net/message/MC1584665": {
-   "title": "MC1584665: Microsoft 365 Archive: Archive Teams shared and private channel sites with automatic channel archival",
-   "link": "https://mc.merill.net/message/MC1584665",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-08T23:29:10.000Z",
-   "updated": null,
-   "summary": "Microsoft 365 Archive now supports archiving Teams shared and private channel SharePoint sites with PowerShell and automatic channel archival. Rollout starts late 2026. Admins with proper roles can archive/reactivate sites and channels, reducing storage costs while keeping content discoverable and p",
-   "first": "2026-12-09T03:27:31.328Z",
-   "score": 4,
-   "reasons": [
-    "-2 source mc-merill",
-    "+3 niche (microsoft 365, sharepoint)",
-    "+2 launch \"now supports\"",
-    "+1 plans/price/availability \"Rollout\""
-   ],
-   "status": "below",
-   "hash": "5d71d65e"
-  },
-  "https://mc.merill.net/message/MC1584662": {
-   "title": "MC1584662: Microsoft 365 Copilot: Updates to reading and exporting Researcher reports",
-   "link": "https://mc.merill.net/message/MC1584662",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-08T23:27:31.000Z",
-   "updated": null,
-   "summary": "Microsoft 365 Copilot updates Researcher reports by enabling users to read full reports directly in conversations and export files via a unified menu. The separate report viewer and \"Convert to\" options are retired. Rollout begins mid-December 2026, with no admin action required.",
-   "first": "2026-12-09T03:27:31.328Z",
-   "score": 3,
-   "reasons": [
-    "-2 source mc-merill",
-    "+4 niche (copilot, microsoft 365)",
-    "+1 plans/price/availability \"Rollout\""
-   ],
-   "status": "below",
-   "hash": "e9e45b7e"
-  },
-  "https://mc.merill.net/message/MC1584660": {
-   "title": "MC1584660: Sales Development Agent and Service Agent in Microsoft 365: Copilot Credits billing",
-   "link": "https://mc.merill.net/message/MC1584660",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-08T23:26:38.000Z",
-   "updated": null,
-   "summary": "Starting December 7, 2026, Sales Development and Service Agents in Microsoft 365 Frontier program enter paid preview, consuming Copilot Credits. Both require admin activation, spending policies, and enrollment in Frontier with necessary licenses. Usage billing and governance are managed via Agent 36",
-   "first": "2026-12-09T03:27:31.328Z",
-   "score": 3,
-   "reasons": [
-    "-2 source mc-merill",
-    "+4 niche (copilot, microsoft 365, agent)",
-    "+1 plans/price/availability \"paid\""
-   ],
-   "status": "below",
-   "hash": "9bd0e970"
-  },
-  "https://mc.merill.net/message/MC1438568": {
-   "title": "MC1438568: Microsoft Purview | Insider Risk Management triage agent summaries available in Microsoft Defender",
-   "link": "https://mc.merill.net/message/MC1438568",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-08T18:31:33.000Z",
-   "updated": null,
-   "summary": "Microsoft is introducing Insider Risk Management (IRM) triage agent summaries in Microsoft Defender, providing AI-generated alert insights to streamline investigations. Public preview starts mid-August 2026; general availability is late January 2027. The feature enables easier alert review without c",
-   "first": "2026-12-09T03:27:31.328Z",
-   "score": 3,
-   "reasons": [
-    "-2 source mc-merill",
-    "+2 niche (defender, agent)",
-    "+2 launch \"available in\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "cc2daf80"
-  },
   "https://mc.merill.net/message/MC1325414": {
    "title": "MC1325414: Microsoft Entra ID SSPR will require registered authentication methods starting November 9, 2026",
    "link": "https://mc.merill.net/message/MC1325414",
@@ -5070,24 +4852,6 @@
    "news": "2026-11-03-sspr-registered-methods-power-platform-models",
    "post": "entra-sspr-setup-password-writeback"
   },
-  "https://mc.merill.net/message/MC1584390": {
-   "title": "MC1584390: Notice: The December 2026 Scan Cab for Microsoft updates is delayed",
-   "link": "https://mc.merill.net/message/MC1584390",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-08T18:17:03.000Z",
-   "updated": null,
-   "summary": "Note: This notice only affects environments where Scan Cab is used to check for Microsoft update compliance. What and why:The Scan Cab for the December 2026 Microsoft security updates is currently delayed and has not yet been released. Rollout schedule:We expect to release it as soon as possible and",
-   "first": "2026-12-09T03:27:31.328Z",
-   "score": -1,
-   "reasons": [
-    "-2 source mc-merill",
-    "+1 plans/price/availability \"Rollout\""
-   ],
-   "status": "below",
-   "hash": "5503c6e1"
-  },
   "https://mc.merill.net/message/MC1584389": {
    "title": "MC1584389: The December 2026 Windows security update is now available",
    "link": "https://mc.merill.net/message/MC1584389",
@@ -5109,143 +4873,6 @@
    "status": "below",
    "hash": "28160d33"
   },
-  "https://mc.merill.net/message/MC1584388": {
-   "title": "MC1584388: Windows Server 2025 hotpatch update: Action required if you manually enabled the optional SMI-S feature, off by default",
-   "link": "https://mc.merill.net/message/MC1584388",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-08T18:16:57.000Z",
-   "updated": null,
-   "summary": "What and why:Note: Most hotpatch-enrolled Windows Server 2025 devices don't need to take any action. If you haven’t enabled SMI-S, continue to deploy the December 2026 hotpatch update (KB5134633) through your existing process, without a restart. Additional action is needed only for devices where the",
-   "first": "2026-12-09T03:27:31.328Z",
-   "score": -1,
-   "reasons": [
-    "-2 source mc-merill",
-    "+1 niche (windows)"
-   ],
-   "status": "below",
-   "hash": "2405213d"
-  },
-  "https://mc.merill.net/message/MC1506734": {
-   "title": "MC1506734: Microsoft Teams: Video sharing from OneDrive in Teams events",
-   "link": "https://mc.merill.net/message/MC1506734",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-08T18:07:06.000Z",
-   "updated": null,
-   "summary": "Microsoft Teams will enable organizers and producers to share videos directly from OneDrive during large-scale Teams events using \"Manage what attendees see,\" improving video quality and simplifying production. Rollout starts mid-November 2026, with no action required but recommendations to inform u",
-   "first": "2026-12-09T03:27:31.328Z",
-   "score": 1,
-   "reasons": [
-    "-2 source mc-merill",
-    "+3 niche (microsoft teams, onedrive)",
-    "+2 user steps \"enable\"",
-    "+1 plans/price/availability \"Rollout\"",
-    "-3 corporate/announcement \"events\""
-   ],
-   "status": "below",
-   "hash": "e8094ebc"
-  },
-  "https://mc.merill.net/message/MC1565967": {
-   "title": "MC1565967: New VDI solution for Omnissa on Mac",
-   "link": "https://mc.merill.net/message/MC1565967",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-08T18:03:03.000Z",
-   "updated": null,
-   "summary": "A new VDI optimization for Omnissa on Mac, using a SlimCore-based media engine, will roll out globally from early February 2027. It improves Teams' quality, reliability, and performance. Upgrade Horizon Client (2609.1+) and Teams (26304.1207.5384.858+) to benefit. No compliance issues noted.",
-   "first": "2026-12-09T03:27:31.328Z",
-   "score": 3,
-   "reasons": [
-    "-2 source mc-merill",
-    "+1 niche (mac)",
-    "+2 launch \"roll out\"",
-    "+2 user steps \"Upgrade\""
-   ],
-   "status": "below",
-   "hash": "40cc6def"
-  },
-  "https://mc.merill.net/message/MC1532253": {
-   "title": "MC1532253: Enhanced Copilot and AI controls for meetings",
-   "link": "https://mc.merill.net/message/MC1532253",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-09T17:19:25.000Z",
-   "updated": null,
-   "summary": "Microsoft Teams is replacing the Copilot meeting policy with two new policies—MeetingAI and TranscriptionWithMeetingAI—to provide clearer, more granular control over AI features and transcription in meetings. Rollout begins mid-January 2027, with automatic migration of existing settings and no requi",
-   "first": "2026-12-09T03:27:31.328Z",
-   "score": 5,
-   "reasons": [
-    "-2 source mc-merill",
-    "+4 niche (copilot, microsoft teams)",
-    "+2 user steps \"migration\"",
-    "+1 plans/price/availability \"Rollout\"",
-    "re-scored (was 3)"
-   ],
-   "status": "below",
-   "hash": "60f225a"
-  },
-  "https://mc.merill.net/message/MC1528014": {
-   "title": "MC1528014: Microsoft Teams: Two presenters can share their screens or windows simultaneously in meetings",
-   "link": "https://mc.merill.net/message/MC1528014",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-08T17:56:59.000Z",
-   "updated": null,
-   "summary": "Starting February 2027, Microsoft Teams will allow two presenters to share screens simultaneously in meetings, enhancing collaboration. This feature is enabled by default, with admin controls and meeting options to manage sharing. No compliance issues identified; organizations should review policies",
-   "first": "2026-12-09T03:27:31.328Z",
-   "score": 0,
-   "reasons": [
-    "-2 source mc-merill",
-    "+3 niche (microsoft teams, windows)",
-    "-1 in /news 2026-10-28-entra-sms-voice-sharepoint-mobile"
-   ],
-   "status": "below",
-   "hash": "a59f1e3d",
-   "news": "2026-10-28-entra-sms-voice-sharepoint-mobile"
-  },
-  "https://mc.merill.net/message/MC1546447": {
-   "title": "MC1546447: Microsoft Defender for Office 365: Updated recipient inclusion logic for threat protection policies",
-   "link": "https://mc.merill.net/message/MC1546447",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-08T17:53:46.000Z",
-   "updated": null,
-   "summary": "Microsoft Defender for Office 365 will change recipient inclusion logic in threat protection policies from Match all (AND) to Match any (OR), simplifying targeting and potentially expanding policy scope. Rollout begins early December 2026. Existing policies remain until modified, with warnings provi",
-   "first": "2026-12-09T03:27:31.328Z",
-   "score": 2,
-   "reasons": [
-    "-2 source mc-merill",
-    "+3 niche (office 365, defender)",
-    "+1 plans/price/availability \"Rollout\""
-   ],
-   "status": "below",
-   "hash": "9d777d40"
-  },
-  "https://mc.merill.net/message/MC1556107": {
-   "title": "MC1556107: Microsoft Defender: Similar cases comes to the unified security operations platform",
-   "link": "https://mc.merill.net/message/MC1556107",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-08T17:50:56.000Z",
-   "updated": null,
-   "summary": "Microsoft Defender now includes a Similar cases tab on incident pages, listing up to 20 related incidents to help analysts identify patterns. The Associated incidents card is renamed Recommended correlations. This update is available worldwide with no action required. It integrates Microsoft Sentine",
-   "first": "2026-12-09T03:27:31.328Z",
-   "score": -1,
-   "reasons": [
-    "-2 source mc-merill",
-    "+1 niche (defender)"
-   ],
-   "status": "below",
-   "hash": "b2e719aa"
-  },
   "https://mc.merill.net/message/MC1288531": {
    "title": "MC1288531: Microsoft Viva - Copilot Analytics: Export agent data from the Agent Dashboard",
    "link": "https://mc.merill.net/message/MC1288531",
@@ -5266,63 +4893,6 @@
    ],
    "status": "below",
    "hash": "ec8dd98"
-  },
-  "https://mc.merill.net/message/MC1173208": {
-   "title": "MC1173208: Microsoft Copilot Analytics: Data export public preview for Copilot metrics in the Copilot dashboard",
-   "link": "https://mc.merill.net/message/MC1173208",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-08T17:46:32.000Z",
-   "updated": null,
-   "summary": "Microsoft is introducing a default-on public preview of a new export feature in the Copilot Dashboard for users with full company-level access. It allows downloading de-identified, weekly Copilot usage metrics from the past six months to analyze adoption, optimize licensing, and support AI strategie",
-   "first": "2026-12-09T03:27:31.328Z",
-   "score": 2,
-   "reasons": [
-    "-2 source mc-merill",
-    "+2 niche (copilot)",
-    "+2 launch \"introducing\""
-   ],
-   "status": "below",
-   "hash": "c270288f"
-  },
-  "https://mc.merill.net/message/MC1429018": {
-   "title": "MC1429018: Microsoft Teams: Meeting memory file generation",
-   "link": "https://mc.merill.net/message/MC1429018",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-08T17:28:06.000Z",
-   "updated": null,
-   "summary": "Microsoft Teams will generate AI meeting memory files to capture key meeting insights, enhancing Microsoft 365 Copilot and Facilitator responses while ensuring privacy. Rollout starts February 2027 with admin controls available four weeks prior. Files are stored securely in SharePoint, governed by r",
-   "first": "2026-12-09T03:27:31.328Z",
-   "score": 3,
-   "reasons": [
-    "-2 source mc-merill",
-    "+4 niche (copilot, microsoft 365, microsoft teams, sharepoint)",
-    "+1 plans/price/availability \"Rollout\""
-   ],
-   "status": "below",
-   "hash": "a0d32a9e"
-  },
-  "https://mc.merill.net/message/MC1009930": {
-   "title": "MC1009930: Microsoft Teams: Distinguish invites among Attendee, Presenter, and Co-organizer emails",
-   "link": "https://mc.merill.net/message/MC1009930",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-08T17:24:20.000Z",
-   "updated": null,
-   "summary": "Microsoft Teams will send separate event invites based on participant roles (Attendee, Presenter, Co-organizer). Organizers receive role-specific emails, enabling distinct invites for town hall attendees. Rollout begins February 2027 with no admin action needed; user notification and documentation u",
-   "first": "2026-12-09T03:27:31.328Z",
-   "score": 1,
-   "reasons": [
-    "-2 source mc-merill",
-    "+2 niche (microsoft teams)",
-    "+1 plans/price/availability \"Rollout\""
-   ],
-   "status": "below",
-   "hash": "a0b4edfa"
   },
   "https://mc.merill.net/message/MC1302906": {
    "title": "MC1302906: Microsoft 365 Copilot: Schedule prompts in Agent Builder",
@@ -14271,6 +13841,24 @@
    ],
    "status": "below",
    "hash": "34740d83"
+  },
+  "https://bitwarden.com/blog/accelerate-and-customize-onboarding-with-new-invitation-links": {
+   "title": "Accelerate and customize onboarding with new invitation links!",
+   "link": "https://bitwarden.com/blog/accelerate-and-customize-onboarding-with-new-invitation-links/",
+   "source": "bitwarden-blog",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-11T00:00:00.000Z",
+   "updated": null,
+   "summary": "Now admins can generate an evergreen link that invites users to their organization! This secure and flexible invite method improves onboarding and opportunity for customizing the invite workflow.",
+   "first": "2026-12-12T03:40:00.675Z",
+   "score": 1,
+   "reasons": [
+    "-1 source bitwarden-blog",
+    "+2 user steps \"admins can\""
+   ],
+   "status": "below",
+   "hash": "92d37c38"
   }
  },
  "devices": {
