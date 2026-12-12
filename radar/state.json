@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-12T14:43:55.171Z",
+ "lastScan": "2026-12-12T15:41:45.493Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -5180,21 +5180,6 @@
    "hash": "db2cd244",
    "post": "google-gemini-agent-workspace-plan-admin-controls"
   },
-  "https://news.samsung.com/in/indian-creators-demonstrate-how-ai-can-go-beyond-technology-to-become-a-meaningful-part-of-everyday-life": {
-   "title": "Indian Creators Demonstrate How Bespoke AI is a Meaningful Part of their Everyday Life",
-   "link": "https://news.samsung.com/in/indian-creators-demonstrate-how-ai-can-go-beyond-technology-to-become-a-meaningful-part-of-everyday-life",
-   "source": "samsung-india",
-   "topic": "mobiles",
-   "category": "launch",
-   "date": "2026-12-09T17:38:11.000Z",
-   "updated": null,
-   "summary": "What do you think makes technology truly meaningful to consumers: the innovation itself, or how people experience it in their everyday lives? At Samsung, we believe it’s both. And with Samsung Bespoke AI, we’re bringing that belief to life. Our AI Living campaign showcased how AI-powered appliances ",
-   "first": "2026-12-09T14:43:59.603Z",
-   "score": 0,
-   "reasons": [],
-   "status": "below",
-   "hash": "67de52be"
-  },
   "https://salesforce.com/news/stories/geminiforce-announcement": {
    "title": "Google Cloud and Salesforce Launch Geminiforce so Sellers Can Prep, Pitch, and Follow Up Without Switching Apps",
    "link": "https://www.salesforce.com/news/stories/geminiforce-announcement/",
@@ -5267,24 +5252,6 @@
    "status": "below",
    "hash": "1da25cfc"
   },
-  "https://cloud.google.com/blog/products/ai-machine-learning/sharing-the-latest-updates-in-gemini-this-month": {
-   "title": "The latest governance, cost efficiency, and platform updates in Gemini",
-   "link": "https://cloud.google.com/blog/products/ai-machine-learning/sharing-the-latest-updates-in-gemini-this-month/",
-   "source": "gcloud-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-09T14:30:00.000Z",
-   "updated": null,
-   "summary": "Every enterprise adopts AI differently based on its organizational structure, specific use cases, and risk tolerance. For some, that looks like putting AI in the hands of every employee on day one and tailoring workflows as teams scale. For others, it means automating backend processes, embedding ag",
-   "first": "2026-12-09T14:43:59.603Z",
-   "score": 2,
-   "reasons": [
-    "-1 source gcloud-blog",
-    "+3 niche (gemini, agents)"
-   ],
-   "status": "below",
-   "hash": "acf4d534"
-  },
   "https://veeam.com/blog/microsoft-365-data-readiness.html": {
    "title": "What Microsoft 365 Backup Can’t Tell You About Your Data",
    "link": "https://www.veeam.com/blog/microsoft-365-data-readiness.html",
@@ -5306,24 +5273,6 @@
    "hash": "daffaae8",
    "backlog": "microsoft-365-to-google-workspace-migration",
    "post": "microsoft-365-backup-small-business-options"
-  },
-  "https://docker.com/blog/ito-ai-is-joining-docker": {
-   "title": "Ito.ai is Joining Docker",
-   "link": "https://www.docker.com/blog/ito-ai-is-joining-docker/",
-   "source": "docker-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-09T15:00:00.000Z",
-   "updated": null,
-   "summary": "Among the many reasons I was personally so excited to join Docker was it was clear to me that the company is determined to find and hire the best. Everywhere you look at Docker, you find innovative, fast-moving teams who know the developer space like the backs of their hands. They know what keeps de",
-   "first": "2026-12-09T15:29:57.682Z",
-   "score": 0,
-   "reasons": [
-    "-1 source docker-blog",
-    "+1 niche (agents)"
-   ],
-   "status": "below",
-   "hash": "e4091ac0"
   },
   "https://openai.com/index/mazda-openai-automotive-design-astra": {
    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
@@ -13536,6 +13485,29 @@
    ],
    "status": "below",
    "hash": "161e4023"
+  },
+  "https://bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout": {
+   "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+   "source": "bleepingcomputer",
+   "topic": "cloud",
+   "category": "outage",
+   "date": "2026-12-12T15:16:54.000Z",
+   "updated": null,
+   "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
+   "first": "2026-12-12T15:41:45.493Z",
+   "score": 5,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+4 outage \"disrupted\"",
+    "+3 major platform (aws)",
+    "-3 category (Security, Artificial Intelligence, Cloud)"
+   ],
+   "status": "below",
+   "hash": "f076642a",
+   "families": [
+    "aws"
+   ]
   }
  },
  "devices": {
