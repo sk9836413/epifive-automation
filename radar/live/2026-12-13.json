@@ -2,7 +2,7 @@
  "date": "2026-12-13",
  "title": "Tech news today, 13 December 2026",
  "published": "2026-12-12T18:42:19.048Z",
- "updated": "2026-12-12T18:42:19.048Z",
+ "updated": "2026-12-12T19:42:26.564Z",
  "items": [
   {
    "id": "bc2a53fb",
@@ -31,7 +31,69 @@
    "ai": null,
    "score": 6,
    "story": null
+  },
+  {
+   "id": "7edcac02",
+   "key": "https://bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout",
+   "time": "2026-12-12T15:16:54.000Z",
+   "seen": "2026-12-12T19:42:26.564Z",
+   "kind": "outage",
+   "tier": 2,
+   "headline": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+   "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
+   "lines": [
+    "Reported by BleepingComputer: AI agents running security assessments of an AWS environment were sidetracked by video games, spending significant time and resources on them. The headline names Tetris and Breakout.",
+    "The experiment tested whether such distractions could slow AI-driven cyberattacks, which is relevant to IT teams tracking how automated attacks behave."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [
+    "gnews-tech"
+   ],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "families": [
+    "aws"
+   ],
+   "score": 6,
+   "story": "outage:aws"
+  },
+  {
+   "id": "42bf170a",
+   "key": "https://gsmarena.com/the_samsung_galaxy_s26_is_down_to_705-news-75883.php",
+   "time": "2026-12-12T19:32:02.000Z",
+   "seen": "2026-12-12T19:42:26.564Z",
+   "kind": "outage",
+   "tier": 2,
+   "headline": "The Samsung Galaxy S26 is down to $705",
+   "summary": "At the start of the Black Friday sale, the Samsung Galaxy S26 12/256GB was selling for $850. That later dropped to $800 for Cyber Monday, but we can do even better. The vanilla S26 is currently $705 on Walmart. This is only for the 256GB model, however, as Walmart doesn’t have 512GB units in stock. Samsung Galaxy S26 $295 off Read our review 12/256GB - $705 at Walmart Amazon does have 512GB units, but it’s charging $950 for them ($250 off). Amazon’s price for...",
+   "lines": [
+    "Reported by GSMArena news: The Samsung Galaxy S26 12/256GB is listed at $705 at Walmart, down from $850 at the start of Black Friday.",
+    "Walmart has only the 256GB model in stock. Amazon has 512GB units listed at $950, which the text says is $250 off.",
+    "For business users weighing device purchases, the text compares retailer prices and stock levels at Walmart and Amazon."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "GSMArena news",
+    "url": "https://www.gsmarena.com/the_samsung_galaxy_s26_is_down_to_705-news-75883.php"
+   },
+   "sourceId": "gsmarena-news",
+   "sourceMax": 3,
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "families": [],
+   "score": 6,
+   "story": null
   }
  ],
- "description": "1 technology update from official sources, updated hourly: EVE Online data breach exposes players' real-world identities."
+ "description": "3 technology updates from official sources, updated hourly: EVE Online data breach exposes players' real-world identities; AI-powered cyberattacks can be disrupted by Tetris, Breakout; The Samsung Galaxy S26 is down to $705."
 }
