@@ -921,47 +921,6 @@
    "slug": "sap-github-incident-what-to-do",
    "resultAt": "2026-11-27T23:10:26.956Z"
   },
-  "https://bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records": {
-   "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
-   "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-11-29T15:16:42.000Z",
-   "updated": null,
-   "summary": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
-   "first": "2026-11-29T19:07:12.815Z",
-   "score": 8,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+3 incident \"breach\"",
-    "+2 large scale \"3.7 million\"",
-    "+1 user data or credentials exposed",
-    "+1 category (Security)"
-   ],
-   "status": "below",
-   "hash": "112320f6"
-  },
-  "https://bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits": {
-   "title": "Webz.io launches self-service dark web APIs with free monthly credits",
-   "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-11-29T14:20:29.000Z",
-   "updated": null,
-   "summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]",
-   "first": "2026-11-29T19:07:12.815Z",
-   "score": 6,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+3 incident \"dark web\"",
-    "+1 user data or credentials exposed",
-    "+1 category (Security)"
-   ],
-   "status": "below",
-   "hash": "87b9e1db"
-  },
   "https://bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach": {
    "title": "RuneScape dev discloses breach, warns players to change passwords",
    "link": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
@@ -10475,7 +10434,7 @@
    "category": "outage",
    "date": "2026-12-13T18:57:30.000Z",
    "updated": null,
-   "summary": "We're aware of reports of customers experiencing issues accessing the Azure Storage that we're actively investigating. More information will be provided as it is known.",
+   "summary": "Impact Statement : Starting at 18:00 UTC on 13 Dec 2026, multiple Azure services are currently experiencing issues due to an ongoing issue with underlying Storage services across multiple Azure regions. Customers may be experiencing timeouts, connectivity or resource availability issues across Azure",
    "first": "2026-12-13T19:01:18.317Z",
    "score": 11,
    "reasons": [
@@ -10485,13 +10444,19 @@
     "backlog teams-not-working-today-fix-windows-mac-us",
     "covered by /blog/outlook-com-cant-send-email-ndr-december-2026"
    ],
-   "status": "duplicate",
-   "hash": "414c79f3",
+   "status": "writing",
+   "hash": "e98af081",
    "families": [
     "microsoft"
    ],
    "backlog": "teams-not-working-today-fix-windows-mac-us",
-   "post": "outlook-com-cant-send-email-ndr-december-2026"
+   "post": "outlook-com-cant-send-email-ndr-december-2026",
+   "slug": "outlook-com-cant-send-email-ndr-december-2026",
+   "kind": "update",
+   "extra": false,
+   "taskAt": "2026-12-13T19:21:21.754Z",
+   "attempts": 1,
+   "update": "progress"
   }
  },
  "devices": {
@@ -10876,5 +10841,5 @@
   "covered": 0,
   "items": []
  },
- "lastLaneScan": "2026-12-13T19:01:18.317Z"
+ "lastLaneScan": "2026-12-13T19:21:21.754Z"
 }
