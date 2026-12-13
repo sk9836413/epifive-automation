@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-14",
+ "title": "Tech news today, 14 December 2026",
+ "published": "2026-12-13T19:43:57.515Z",
+ "updated": "2026-12-13T19:43:57.515Z",
+ "items": [
+  {
+   "id": "26edbee7",
+   "key": "https://azure.status.microsoft/en-us/status",
+   "time": "2026-12-13T18:00:00.000Z",
+   "seen": "2026-12-13T19:43:57.515Z",
+   "kind": "outage",
+   "tier": 2,
+   "headline": "Azure Storage experiencing issues across multiple regions",
+   "summary": "Impact Statement : Starting at 18:00 UTC on 13 Dec 2026, multiple Azure services are currently experiencing issues due to an ongoing issue with underlying Storage services across multiple Azure regions. The storage layer unavailability is impacting dependent services including Virtual Machines, Virtual Machines Scale Sets, Azure Key Vault, Azure SQL DB, App Services (Web Apps), Azure Container Registry, Azure Data Explorer. Customers may be experiencing timeouts, connectivity or resource availability issues across these Azure services. Current Status : We are aware of this issue and are actively investigating. Teams are investigating through multiple parallel workstreams. An update will be p",
+   "lines": [
+    "Starting at 18:00 UTC on 13 Dec 2026, an ongoing issue with Azure Storage across multiple Azure regions is affecting Virtual Machines, Virtual Machine Scale Sets, Azure Key Vault, Azure SQL DB, App Services (Web Apps), Azure Container Registry, and Azure Data Explorer.",
+    "Azure is aware of the issue and is actively investigating through multiple parallel workstreams.",
+    "Customers may see timeouts, connectivity problems, or resource availability issues, so IT teams running workloads on these services may want to check their dependent applications."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Azure status RSS",
+    "url": "https://azure.status.microsoft/en-us/status/"
+   },
+   "sourceId": "status-azure",
+   "reported": false,
+   "also": [],
+   "post": "outlook-com-cant-send-email-ndr-december-2026",
+   "device": null,
+   "ai": null,
+   "families": [
+    "microsoft"
+   ],
+   "score": 11,
+   "story": "outage:microsoft"
+  }
+ ],
+ "description": "1 technology update from official sources, updated hourly: Azure Storage experiencing issues across multiple regions."
+}
