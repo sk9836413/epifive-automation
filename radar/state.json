@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-13T08:43:57.038Z",
+ "lastScan": "2026-12-13T09:43:57.532Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -5925,112 +5925,6 @@
    "slug": "azure-apim-classic-pingidm-kev-what-to-do",
    "resultAt": "2026-12-10T09:34:30.705Z",
    "skipReason": "RADAR-SKIP: no material change (post covers Azure APIM Classic and PingIDM CISA KEV flaws; the Windows KB5135566 Bluetooth calling issue is a different incident, so the match is wrong)"
-  },
-  "https://blogs.vmware.com/cloud-foundation/2026/12/10/seeing-inside-the-vcf-virtual-network-the-datapath-troubleshooting-agent": {
-   "title": "Seeing Inside the VCF Virtual Network: The Datapath Troubleshooting Agent",
-   "link": "https://blogs.vmware.com/cloud-foundation/2026/12/10/seeing-inside-the-vcf-virtual-network-the-datapath-troubleshooting-agent/",
-   "source": "vmware-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-10T08:15:08.000Z",
-   "updated": null,
-   "summary": "Related VCF Networking Posts: Agentic AI for Enhanced Network Operations in VMware Cloud Foundation Why we built it In a private cloud built on VMware Cloud Foundation (VCF), VCF Networking (NSX) runs much of the network as software inside the ESX hosts: virtual switches, distributed routers, firewa",
-   "first": "2026-12-10T09:33:11.588Z",
-   "score": 0,
-   "reasons": [
-    "-1 source vmware-blog",
-    "+1 niche (agent)"
-   ],
-   "status": "below",
-   "hash": "fe7b89bc"
-  },
-  "https://cloud.google.com/blog/topics/developers-practitioners/decision-models-in-adk": {
-   "title": "Decision models in ADK",
-   "link": "https://cloud.google.com/blog/topics/developers-practitioners/decision-models-in-adk/",
-   "source": "gcloud-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-10T09:00:00.000Z",
-   "updated": null,
-   "summary": "The new classifier API in Agent Development Kit (ADK) offers specialized decision models to help you make fast, low-cost agent decisions without full LLM calls . In this post, we'll show you the model-agnostic API, two real-world code samples, and our benchmark results so that you can try a decision",
-   "first": "2026-12-10T09:33:11.588Z",
-   "score": 2,
-   "reasons": [
-    "-1 source gcloud-blog",
-    "+1 niche (agent)",
-    "+2 user steps \"you can\""
-   ],
-   "status": "below",
-   "hash": "73e11640"
-  },
-  "https://manageengine.com/dns-dhcp-ipam/blog/dhcp-shared-network-what-it-is-and-how-it-supports-network-scalability.html": {
-   "title": "DHCP Shared Network: What it is and how it supports network scalability",
-   "link": "https://www.manageengine.com/dns-dhcp-ipam/blog/dhcp-shared-network-what-it-is-and-how-it-supports-network-scalability.html",
-   "source": "manageengine-blog",
-   "topic": "security-identity",
-   "category": "launch",
-   "date": "2026-12-09T22:30:00.000Z",
-   "updated": null,
-   "summary": "Enterprise networks are constantly evolving as organizations add more employees and connect additional devices. As network demand grows, existing subnets can run out of available IP addresses. Expanding address ranges or migrating devices to larger subnets can require significant configuration chang",
-   "first": "2026-12-10T09:33:11.588Z",
-   "score": -2,
-   "reasons": [
-    "-2 source manageengine-blog"
-   ],
-   "status": "below",
-   "hash": "256273f8"
-  },
-  "https://manageengine.com/products/desktop-central/blog/what-100-protection-precision-looks-like-in-practice-manageengine-edrs-mitre-attck-evaluations-debut.html": {
-   "title": "What 100% Protection Precision looks like in practice: ManageEngine EDR's MITRE ATT&CK® Evaluations debut",
-   "link": "https://www.manageengine.com/products/desktop-central/blog/what-100-protection-precision-looks-like-in-practice-manageengine-edrs-mitre-attck-evaluations-debut.html",
-   "source": "manageengine-blog",
-   "topic": "security-identity",
-   "category": "launch",
-   "date": "2026-12-09T18:00:00.000Z",
-   "updated": null,
-   "summary": "Every time endpoint detection and response (EDR) software intervenes on an endpoint, it makes a decision on behalf of the business. It could be terminating a process, blocking an application, or preventing a script from executing. The challenge is that the same actions an adversary relies on to carr",
-   "first": "2026-12-10T09:33:11.588Z",
-   "score": -5,
-   "reasons": [
-    "-2 source manageengine-blog",
-    "-3 corporate/announcement \"Evaluations\""
-   ],
-   "status": "below",
-   "hash": "40c83fe0"
-  },
-  "https://manageengine.com/products/desktop-central/blog/control-thirdparty-access-to-ot-and-iot-management-applications-with-ztna.html": {
-   "title": "Control third-party access to OT and IoT management applications with ZTNA",
-   "link": "https://www.manageengine.com/products/desktop-central/blog/control-thirdparty-access-to-ot-and-iot-management-applications-with-ztna.html",
-   "source": "manageengine-blog",
-   "topic": "security-identity",
-   "category": "launch",
-   "date": "2026-12-09T17:30:00.000Z",
-   "updated": null,
-   "summary": "Operational technology (OT) and Internet of Things (IoT) systems support critical business operations, from industrial automation and warehouse equipment to commercial refrigeration systems in supermarkets. Maintaining these environments often requires external service providers and technicians to r",
-   "first": "2026-12-10T09:33:11.588Z",
-   "score": -2,
-   "reasons": [
-    "-2 source manageengine-blog"
-   ],
-   "status": "below",
-   "hash": "b38b1b01"
-  },
-  "https://manageengine.com/blog/general/privilege-creep-understanding-the-risks-of-excessive-user-access.html": {
-   "title": "Privilege creep: Understanding the risks of excessive user access",
-   "link": "https://www.manageengine.com/blog/general/privilege-creep-understanding-the-risks-of-excessive-user-access.html",
-   "source": "manageengine-blog",
-   "topic": "security-identity",
-   "category": "launch",
-   "date": "2026-12-09T15:00:00.000Z",
-   "updated": null,
-   "summary": "When employees join an organization, they are granted a specific set of permissions based on their roles and responsibilities. As they move into new positions, take on additional responsibilities, or work on different projects, the access privileges may continue to grow. Meanwhile, permissions that ",
-   "first": "2026-12-10T09:33:11.588Z",
-   "score": -2,
-   "reasons": [
-    "-2 source manageengine-blog"
-   ],
-   "status": "below",
-   "hash": "483a672"
   },
   "https://bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks": {
    "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
