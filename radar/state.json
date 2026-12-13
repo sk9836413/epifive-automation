@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-13T17:43:57.042Z",
+ "lastScan": "2026-12-13T18:43:56.261Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -6265,98 +6265,6 @@
    "trendDay": "2026-12-11",
    "parkedAt": "2026-12-10T21:35:16.651Z"
   },
-  "https://salesforce.com/news/stories/ai-shopping-brand-agents": {
-   "title": "As Shopping Goes AI, Brand Agents Step up as Stores’ Star Associates",
-   "link": "https://www.salesforce.com/news/stories/ai-shopping-brand-agents/",
-   "source": "salesforce-news",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-10T18:30:00.000Z",
-   "updated": null,
-   "summary": "Personal agents can automate the shopping list — but brands looking to provide a premium shopping experience need agents of their own.",
-   "first": "2026-12-10T18:34:41.740Z",
-   "score": 1,
-   "reasons": [
-    "+1 niche (agents)"
-   ],
-   "status": "below",
-   "hash": "3f53619"
-  },
-  "https://cloud.google.com/blog/topics/ai-infrastructure/choose-the-right-topology-for-ai-agents": {
-   "title": "How to choose the right architecture for your AI agents",
-   "link": "https://cloud.google.com/blog/topics/ai-infrastructure/choose-the-right-topology-for-ai-agents/",
-   "source": "gcloud-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-10T17:00:00.000Z",
-   "updated": null,
-   "summary": "For almost every team, moving AI agents from prototypes to production workloads exposes the same operational headaches: You need repeatable environments with the right repos and tools ready to go. You need a way to run untrusted code without putting sensitive API keys inside the sandbox, as well as ",
-   "first": "2026-12-10T18:34:41.740Z",
-   "score": 2,
-   "reasons": [
-    "-1 source gcloud-blog",
-    "+1 niche (agents)",
-    "+2 user steps \"How to\""
-   ],
-   "status": "below",
-   "hash": "fb77b897"
-  },
-  "https://dell.com/en-us/blog/computer-vision-for-safety-security-and-operations-with-fogsphere-and-dell-": {
-   "title": "Computer Vision for Safety, Security and Operations with Fogsphere and Dell",
-   "link": "https://www.dell.com/en-us/blog/computer-vision-for-safety-security-and-operations-with-fogsphere-and-dell-",
-   "source": "dell-blog",
-   "topic": "laptops-hardware",
-   "category": "launch",
-   "date": "2026-12-10T14:00:00.000Z",
-   "updated": null,
-   "summary": "Learn how Ipsotek VISuite on Dell AI Factory with NVIDIA supports enterprise, multi-site computer vision deployments with video analytics and automated rollout.",
-   "first": "2026-12-10T18:34:41.740Z",
-   "score": 0,
-   "reasons": [
-    "-1 source dell-blog",
-    "+1 plans/price/availability \"rollout\""
-   ],
-   "status": "below",
-   "hash": "5ebbd340"
-  },
-  "https://blog.github.com/changelog/2026-12-10-view-and-remove-organization-access-to-your-npm-packages": {
-   "title": "View and remove organization access to your npm packages",
-   "link": "https://blog.github.com/changelog/2026-12-10-view-and-remove-organization-access-to-your-npm-packages/",
-   "source": "github-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-10T17:57:14.000Z",
-   "updated": null,
-   "summary": "You can now view and remove organization access from a new Organizations section in your package settings on npmjs.com. This section is available if you maintain an npm package and have access grante… The post View and remove organization access to your npm packages appeared first on The GitHub Blog",
-   "first": "2026-12-10T18:34:41.740Z",
-   "score": 3,
-   "reasons": [
-    "-1 source github-changelog",
-    "+2 launch \"You can now\"",
-    "+2 user steps \"You can\""
-   ],
-   "status": "below",
-   "hash": "e64f7f17"
-  },
-  "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga": {
-   "title": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
-   "link": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
-   "source": "github-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-10T17:56:49.000Z",
-   "updated": null,
-   "summary": "GitHub Desktop 4.0 is here, with two big changes to how you commit: each account gets its own commit identity, and GitHub Copilot groups your changes into focused commits for you. The post GitHub Desktop 4.0: Copilot-assisted and per-account commits appeared first on The GitHub Blog .",
-   "first": "2026-12-10T18:34:41.740Z",
-   "score": 4,
-   "reasons": [
-    "-1 source github-changelog",
-    "+3 niche (copilot, github copilot)",
-    "+2 launch \"is here\""
-   ],
-   "status": "below",
-   "hash": "f9ea85ab"
-  },
   "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga": {
    "title": "Image generation in GitHub Copilot is generally available",
    "link": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/",
@@ -10574,7 +10482,6 @@
   }
  },
  "trendBudget": {
-  "2026-12-06": [],
   "2026-12-07": [
    "Sources: Anthropic, OpenAI, and Google told the NSA they could plausibly crack c"
   ],
@@ -10605,7 +10512,8 @@
    "Configure Windows quality update experience during OOBE",
    "Introducing the new DDM available app experience in Microsoft Intune"
   ],
-  "2026-12-13": []
+  "2026-12-13": [],
+  "2026-12-14": []
  },
  "trends": {
   "security:microsoft|60990237": {
