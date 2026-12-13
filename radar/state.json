@@ -10466,6 +10466,32 @@
    "status": "duplicate",
    "hash": "ab21ac69",
    "post": "copilot-claude-opus-4-8-fast-deprecated-switch-model"
+  },
+  "https://azure.status.microsoft/en-us/status": {
+   "title": "Azure Storage experiencing issues across multiple regions",
+   "link": "https://azure.status.microsoft/en-us/status/",
+   "source": "status-azure",
+   "topic": "cloud",
+   "category": "outage",
+   "date": "2026-12-13T18:57:30.000Z",
+   "updated": null,
+   "summary": "We're aware of reports of customers experiencing issues accessing the Azure Storage that we're actively investigating. More information will be provided as it is known.",
+   "first": "2026-12-13T19:01:18.317Z",
+   "score": 11,
+   "reasons": [
+    "+6 status-page incident \"investigating\"",
+    "+3 major platform (microsoft)",
+    "+2 large incident (impact minor, 0 service(s), multi-service/region)",
+    "backlog teams-not-working-today-fix-windows-mac-us",
+    "covered by /blog/outlook-com-cant-send-email-ndr-december-2026"
+   ],
+   "status": "duplicate",
+   "hash": "414c79f3",
+   "families": [
+    "microsoft"
+   ],
+   "backlog": "teams-not-working-today-fix-windows-mac-us",
+   "post": "outlook-com-cant-send-email-ndr-december-2026"
   }
  },
  "devices": {
@@ -10850,5 +10876,5 @@
   "covered": 0,
   "items": []
  },
- "lastLaneScan": "2026-12-09T21:06:14.087Z"
+ "lastLaneScan": "2026-12-13T19:01:18.317Z"
 }
