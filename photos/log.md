@@ -31,3 +31,4 @@
 - 2026-12-10 | iphone-storage-full-system-data-what-to-delete | slides 7 (planned) | fb: https://www.facebook.com/1428744796978054_122131787397497479 | ig: https://www.instagram.com/p/Dgwhc8CFyik/
 - 2026-12-11 | ai-hallucinations-verification-checklist-business | slides 7 (planned) | fb: https://www.facebook.com/1428744796978054_122132086071497479 | ig: https://www.instagram.com/p/DgzGrVxIVms/
 - 2026-12-12 | how-to-check-laptop-specs-windows-11-mac | slides 7 (planned) | fb: https://www.facebook.com/1428744796978054_122132449161497479 | ig: https://www.instagram.com/p/Dg1r6TNjF9K/
+- 2026-12-13 | chatgpt-team-vs-claude-team-vs-gemini-business-pricing | slides 8 (planned) | fb: https://www.facebook.com/1428744796978054_122132693469497479 | ig: https://www.instagram.com/p/Dg4RElbjCmG/
