@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-13T19:43:57.515Z",
+ "lastScan": "2026-12-13T20:43:57.471Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -6367,24 +6367,6 @@
    "status": "expired",
    "hash": "852d62ef"
   },
-  "https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview": {
-   "title": "Issue statuses and repository boards preview improvements",
-   "link": "https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview/",
-   "source": "github-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-10T19:43:04.000Z",
-   "updated": null,
-   "summary": "Since launching the public preview of issue statuses and repository boards, we've made several improvements based on your feedback. The post Issue statuses and repository boards preview improvements appeared first on The GitHub Blog .",
-   "first": "2026-12-10T20:35:05.338Z",
-   "score": 1,
-   "reasons": [
-    "-1 source github-changelog",
-    "+2 launch \"launching\""
-   ],
-   "status": "below",
-   "hash": "99aff96a"
-  },
   "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot": {
    "title": "Programmatic tool calling in GitHub Copilot",
    "link": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
@@ -6404,100 +6386,6 @@
    ],
    "status": "below",
    "hash": "428e1dd9"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-marketplace-colombia-tax-collection": {
-   "title": "AWS Marketplace now supports Tax collection and self-service tax management for sellers in Colombia",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-marketplace-colombia-tax-collection/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-10T08:00:00.000Z",
-   "updated": null,
-   "summary": "AWS Marketplace now collects Colombian value added tax (IVA) on professional services purchases between buyers and sellers in Colombia. When buyers and sellers transact through AWS Marketplace, applicable Colombia VAT is calculated at the time of purchase and included on the commercial invoice. To a",
-   "first": "2026-12-10T20:35:05.338Z",
-   "score": 0,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"now supports\"",
-    "+1 launch in the headline",
-    "-1 narrow audience \"Marketplace\""
-   ],
-   "status": "below",
-   "hash": "11c146e6"
-  },
-  "https://iru.com/blog/iru-context-graph": {
-   "title": "The Iru Context Graph: Your organization, understood",
-   "link": "https://www.iru.com/blog/iru-context-graph",
-   "source": "iru-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-10T19:46:31.000Z",
-   "updated": null,
-   "summary": "The Iru Context Graph is the layer that understands your people, devices, apps, AI agents and controls as one connected system, and today it has a new name and a new set of features. With AI that already knows how your organization works, you get more-accurate answers you can act on, not generic adv",
-   "first": "2026-12-10T20:35:05.338Z",
-   "score": 1,
-   "reasons": [
-    "-2 source iru-blog",
-    "+1 niche (agents)",
-    "+2 user steps \"you can\""
-   ],
-   "status": "below",
-   "hash": "7b33bbbf"
-  },
-  "https://machinelearning.apple.com/research/knack-sample-efficient-learning": {
-   "title": "Knack: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks",
-   "link": "https://machinelearning.apple.com/research/knack-sample-efficient-learning",
-   "source": "apple-ml",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-10T00:00:00.000Z",
-   "updated": null,
-   "summary": "Small language models rarely run production decisions because they trail large models without fine-tuning. Yet parameter count mainly limits knowledge and single-pass depth limits multi-step reasoning. For classification, tagging and reranking, a 0.8B model’s pretrained features already suffice and ",
-   "first": "2026-12-10T20:35:05.338Z",
-   "score": -2,
-   "reasons": [
-    "-2 source apple-ml"
-   ],
-   "status": "below",
-   "hash": "302bf6bc"
-  },
-  "https://machinelearning.apple.com/research/astra-bench": {
-   "title": "ASTRA-bench: Evaluating Tool-Use Agent Reasoning and Action Planning with Personal User Context",
-   "link": "https://machinelearning.apple.com/research/astra-bench",
-   "source": "apple-ml",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-10T00:00:00.000Z",
-   "updated": null,
-   "summary": "Next-generation AI must manage vast personal data, diverse tools, and multi-step reasoning, yet most benchmarks remain context-free and single-turn. We present ASTRA-bench (Assistant Skills in Tool-use, Reasoning & Action-planning), a benchmark that uniquely unifies time-evolving personal context wi",
-   "first": "2026-12-10T20:35:05.338Z",
-   "score": -3,
-   "reasons": [
-    "-2 source apple-ml",
-    "+1 niche (agent)",
-    "+1 plans/price/availability \"free\"",
-    "-3 corporate/announcement \"Evaluating\""
-   ],
-   "status": "below",
-   "hash": "5ee77f1d"
-  },
-  "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory": {
-   "title": "How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory",
-   "link": "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/",
-   "source": "aws-ml-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-10T20:12:17.000Z",
-   "updated": null,
-   "summary": "Databox gave Genie, its AI analyst, long-term memory with Amazon Bedrock AgentCore Memory, so it carries each user's context from one conversation to the next. See why a small team chose a managed memory service, how Genie loads memory before each turn, and the results after launching to every user.",
-   "first": "2026-12-10T20:35:05.338Z",
-   "score": -1,
-   "reasons": [
-    "-3 source aws-ml-blog",
-    "+2 launch \"launching\""
-   ],
-   "status": "below",
-   "hash": "9e12b586"
   },
   "https://openai.com/policies/au-privacy-information": {
    "title": "Additional privacy information for Australian users",
