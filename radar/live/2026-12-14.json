@@ -2,7 +2,7 @@
  "date": "2026-12-14",
  "title": "Tech news today, 14 December 2026",
  "published": "2026-12-13T19:43:57.515Z",
- "updated": "2026-12-14T07:43:56.513Z",
+ "updated": "2026-12-14T08:43:57.300Z",
  "items": [
   {
    "id": "26edbee7",
@@ -25,7 +25,9 @@
    },
    "sourceId": "status-azure",
    "reported": false,
-   "also": [],
+   "also": [
+    "NewsBytes"
+   ],
    "post": "outlook-com-cant-send-email-ndr-december-2026",
    "device": null,
    "ai": null,
@@ -108,7 +110,14 @@
     "Gujarat Samachar",
     "The Daily Jagran",
     "Goodreturns",
-    "Urban Acres"
+    "Urban Acres",
+    "Newsband",
+    "TradingView",
+    "bfsi.economictimes.indiatimes.com",
+    "شبكة تواصل الإخبارية",
+    "The Week",
+    "Zee Business",
+    "Outlook India"
    ],
    "post": null,
    "device": null,
@@ -302,7 +311,63 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "5a22c9f8",
+   "key": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+   "time": "2026-12-14T07:57:25.000Z",
+   "seen": "2026-12-14T08:43:57.300Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+   "summary": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude, OpenAI Codex, Google Antigravity, and Gemini CLI. The activity has been found to weaponize CVE-2026-140097 (CVSS score: 9.1), a critical improper escaping vulnerability that",
+   "lines": [
+    "Reported by The Hacker News: Threat actors are exploiting a recently patched Vite security flaw to deliver a new implant.",
+    "The implant is designed to steal credentials and tokens tied to AI coding tools, including Anthropic Claude, OpenAI Codex, Google Antigravity, and Gemini CLI.",
+    "The activity weaponizes CVE-2026-140097, a critical improper escaping vulnerability in Vite. Teams that use Vite and AI coding tools should review patch status and check for exposed credentials and tokens."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 12,
+   "story": null
+  },
+  {
+   "id": "6571e714",
+   "key": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+   "time": "2026-12-14T07:48:35.000Z",
+   "seen": "2026-12-14T08:43:57.300Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+   "summary": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited. \"Partners and customers with MiCollab and MiVB SVI systems, particularly for systems accessible from untrusted networks, should",
+   "lines": [
+    "Reported by The Hacker News: Mitel has released an updated hardening script to help customers reduce exposure to security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI).",
+    "Mitel said the flaws are being actively exploited. The text is cut off before it describes the patch timing.",
+    "Customers with MiCollab or MiVB SVI systems, especially those reachable from untrusted networks, should apply the revised script while waiting for patches."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 8,
+   "story": null
   }
  ],
- "description": "9 technology updates from official sources, updated hourly: Downdetector: thousands of US users report that Instagram, Facebook, Muse, and WhatsApp have been down since around 11:36pm ET; Azure Storage experiencing issues across multiple regions; IndiGo cancels 12% of flights due to Azure outage; Me"
+ "description": "11 technology updates from official sources, updated hourly: Downdetector: thousands of US users report that Instagram, Facebook, Muse, and WhatsApp have been down since around 11:36pm ET; Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex; Azure Storage experienci"
 }

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-14T07:43:56.513Z",
+ "lastScan": "2026-12-14T08:43:57.300Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -6645,24 +6645,6 @@
    "hash": "57d25fed",
    "post": "apache-submarine-cve-2026-129817-no-patch-what-to-do"
   },
-  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64178": {
-   "title": "Government Stock - Auction Results: Cut-off",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64178",
-   "source": "rbi-press",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-12-11T13:25:00.000Z",
-   "updated": null,
-   "summary": "New GS 2036 I. Notified Amount ₹34,000 crore II. Cut off Yield 7.21% III. Amount accepted in the auction ₹34,000 crore IV. Devolvement on Primary Dealers NIL Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1700",
-   "first": "2026-12-11T08:36:55.069Z",
-   "score": 0,
-   "reasons": [
-    "-1 source rbi-press",
-    "+1 plans/price/availability \"₹3\""
-   ],
-   "status": "below",
-   "hash": "2a04186a"
-  },
   "msrc:CVE-2026-139933:critical": {
    "title": "Microsoft Teams SDK Spoofing Vulnerability (CVE-2026-139933): Critical, CVSS 9.1, added to the December 2026 security release",
    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139933",
@@ -10418,6 +10400,328 @@
    ],
    "status": "duplicate",
    "hash": "d5282e3e",
+   "families": [
+    "upi",
+    "kotak"
+   ],
+   "post": "kotak-bank-outage-december-2026-what-to-do"
+  },
+  "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html": {
+   "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+   "link": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-14T07:57:25.000Z",
+   "updated": null,
+   "summary": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude, OpenAI Codex, Google Antigravity, and Gemini CLI. The activity has been foun",
+   "first": "2026-12-14T08:43:57.300Z",
+   "score": 12,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"Backdoor\"",
+    "+4 major platform (claude, openai, google)",
+    "+2 exploited \"Attackers Exploit\"",
+    "+2 user action \"patched\""
+   ],
+   "status": "queued",
+   "hash": "3d376c02"
+  },
+  "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html": {
+   "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+   "link": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-14T07:48:35.000Z",
+   "updated": null,
+   "summary": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited. \"Partners and customers with MiColl",
+   "first": "2026-12-14T08:43:57.300Z",
+   "score": 8,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"Actively Exploited\"",
+    "+2 exploited \"Exploited\"",
+    "+2 user action \"Patches\""
+   ],
+   "status": "below",
+   "hash": "453dfab8"
+  },
+  "https://elevenlabs.io/blog/elevenlabs-bengaluru-office-karnataka-mou": {
+   "title": "ElevenLabs opens office in Bengaluru, signs second MOU with Government of Karnataka",
+   "link": "https://elevenlabs.io/blog/elevenlabs-bengaluru-office-karnataka-mou",
+   "source": "elevenlabs-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-14T08:30:00.000Z",
+   "updated": null,
+   "summary": "ElevenLabs opens its first office in India, in Bengaluru, and signs a second MOU with the Government of Karnataka",
+   "first": "2026-12-14T08:43:57.300Z",
+   "score": -1,
+   "reasons": [
+    "-2 source elevenlabs-blog",
+    "+1 plans/price/availability \"India\""
+   ],
+   "status": "below",
+   "hash": "df3c08ae"
+  },
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONkNCeHJHUzNRY2JEeVpyWkoyN1I1YzZUT1lCMU5ZS0YxWVVKNThieEhhakFjMUp6Yl9JZzRFdXFsU1BmLXlJdTdpc0F5UTNLTTQ4NXpuOUFQRFZGZDNJSkJIYlR6TWZkalFadTFoajJ6VXVuMmxNWEVoLTA3UUcySExWMjYtV1hVSkVCemU1TzVsZzVGdVZxX2gxRVFSWlNfTVJsZDVCWlY?oc=5": {
+   "title": "Kotak Bank outage hits Net banking, UPI, apps & ATMs",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONkNCeHJHUzNRY2JEeVpyWkoyN1I1YzZUT1lCMU5ZS0YxWVVKNThieEhhakFjMUp6Yl9JZzRFdXFsU1BmLXlJdTdpc0F5UTNLTTQ4NXpuOUFQRFZGZDNJSkJIYlR6TWZkalFadTFoajJ6VXVuMmxNWEVoLTA3UUcySExWMjYtV1hVSkVCemU1TzVsZzVGdVZxX2gxRVFSWlNfTVJsZDVCWlY?oc=5",
+   "source": "gnews-infra",
+   "topic": "online-safety",
+   "category": "outage",
+   "date": "2026-12-14T07:41:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-14T08:43:57.300Z",
+   "score": 8,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"outage\"",
+    "+3 major platform (upi, kotak)",
+    "same outage as \"Kotak Bank faces major outage across India, UPI, net banking\"",
+    "covered by /blog/kotak-bank-outage-december-2026-what-to-do"
+   ],
+   "status": "duplicate",
+   "hash": "bd15b3d8",
+   "families": [
+    "upi",
+    "kotak"
+   ],
+   "post": "kotak-bank-outage-december-2026-what-to-do"
+  },
+  "https://news.google.com/rss/articles/CBMingJBVV95cUxPeXNuXzlSRjE4cDJRdjRSdDNCSTd1SmhpYUc3SnFFV3BtRVdoSXhUY3RuU1RhVWpyN3cyNWg3c00zY3ByS0ZzU29iSWN3Z0c0SUxPVWMxbnBBQ2d4aEVCYk9HMGxsc3RnSXF2WVNSOThRNzA5RU1rV214YUsxQnhOWHdnQnh6VjMxU1B3YmExY2FwNTFZczBDLV9Od01pd2Y3c3pZVXZqZ1lGS2VTY2xHZXNJa2NIQWRZNG5UUHcxbnYzam81WUZzNTYwenRuVzVpNzRwNmY1OWNNU3gxUzIxQ3RwLWxhSnNYUEpna0ZTR2JZb3JSUFRvZlJKcjVLanB5dFlYV0NpMUhQSEhyN3V1dkxOTEd0ZWRpT1prbkF30gHmAUFVX3lxTFA3QnN3Z2hJRW1sakVBZFJobzRYNHRaQXRoRU9yR1pPTmk4X1JOakN2eWg4Wkh2ZXI0Z2NMSVZJMW5CQndTVVBSRng0UjVZSkFFTmxzWlc2NzI4WHVOTDdldEd3bmp2LTFuX3djRnJOMTdTSzZRVWhYS3ZuNWk5Y1N3eC1xcXRPdFBwa1FkYnJ6X1RjSmxPNVlmandGUWhyMzZYWHBSdmlzcHM4SWtoWVBEZnE5MHBpQllhSkF3b2VkaFB4MEh2Rm9Ic0xoTFFOaGJEMzQtVDVyY2NpRnNEeDRiaENIVXFB?oc=5": {
+   "title": "Kotak Mahindra Bank outage hits UPI, net banking, mobile apps; ATM services also affected",
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPeXNuXzlSRjE4cDJRdjRSdDNCSTd1SmhpYUc3SnFFV3BtRVdoSXhUY3RuU1RhVWpyN3cyNWg3c00zY3ByS0ZzU29iSWN3Z0c0SUxPVWMxbnBBQ2d4aEVCYk9HMGxsc3RnSXF2WVNSOThRNzA5RU1rV214YUsxQnhOWHdnQnh6VjMxU1B3YmExY2FwNTFZczBDLV9Od01pd2Y3c3pZVXZqZ1lGS2VTY2xHZXNJa2NIQWRZNG5UUHcxbnYzam81WUZzNTYwenRuVzVpNzRwNmY1OWNNU3gxUzIxQ3RwLWxhSnNYUEpna0ZTR2JZb3JSUFRvZlJKcjVLanB5dFlYV0NpMUhQSEhyN3V1dkxOTEd0ZWRpT1prbkF30gHmAUFVX3lxTFA3QnN3Z2hJRW1sakVBZFJobzRYNHRaQXRoRU9yR1pPTmk4X1JOakN2eWg4Wkh2ZXI0Z2NMSVZJMW5CQndTVVBSRng0UjVZSkFFTmxzWlc2NzI4WHVOTDdldEd3bmp2LTFuX3djRnJOMTdTSzZRVWhYS3ZuNWk5Y1N3eC1xcXRPdFBwa1FkYnJ6X1RjSmxPNVlmandGUWhyMzZYWHBSdmlzcHM4SWtoWVBEZnE5MHBpQllhSkF3b2VkaFB4MEh2Rm9Ic0xoTFFOaGJEMzQtVDVyY2NpRnNEeDRiaENIVXFB?oc=5",
+   "source": "gnews-infra",
+   "topic": "online-safety",
+   "category": "outage",
+   "date": "2026-12-14T07:55:22.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-14T08:43:57.300Z",
+   "score": 8,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"outage\"",
+    "+3 major platform (upi, kotak)",
+    "same outage as \"Kotak Bank faces major outage across India, UPI, net banking\"",
+    "covered by /blog/kotak-bank-outage-december-2026-what-to-do"
+   ],
+   "status": "duplicate",
+   "hash": "45d6af63",
+   "families": [
+    "upi",
+    "kotak"
+   ],
+   "post": "kotak-bank-outage-december-2026-what-to-do"
+  },
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbmdnN3ljTkl6V2NDNTJKeDlYd2RmVGFkSlIxNzJyRmJldVhIbWYyd05yeml1LVV4bHpkSlk4b3NZejlGdnp5aHYyS1luM0txa3piVnlTNEM0dWFsdF96eXlZeGRRMmItdEFwNE1CQjkySHVISDlEbFJKUmFmUUdZb0ZkLUdsZlh4MzI1N3I3RzBZdXZYOHFkazNaVDVBUDBiR3RIUjZIN2dQbXJOVFhzclVOdm8?oc=5": {
+   "title": "Kotak Bank outage continues: UPI, Net Banking, Apps and ATMs down across India",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbmdnN3ljTkl6V2NDNTJKeDlYd2RmVGFkSlIxNzJyRmJldVhIbWYyd05yeml1LVV4bHpkSlk4b3NZejlGdnp5aHYyS1luM0txa3piVnlTNEM0dWFsdF96eXlZeGRRMmItdEFwNE1CQjkySHVISDlEbFJKUmFmUUdZb0ZkLUdsZlh4MzI1N3I3RzBZdXZYOHFkazNaVDVBUDBiR3RIUjZIN2dQbXJOVFhzclVOdm8?oc=5",
+   "source": "gnews-infra",
+   "topic": "online-safety",
+   "category": "outage",
+   "date": "2026-12-14T08:32:47.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-14T08:43:57.300Z",
+   "score": 9,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"outage\"",
+    "+3 major platform (upi, kotak)",
+    "+1 scale \"across India\"",
+    "same outage as \"Kotak Bank faces major outage across India, UPI, net banking\"",
+    "covered by /blog/kotak-bank-outage-december-2026-what-to-do"
+   ],
+   "status": "duplicate",
+   "hash": "5c702d51",
+   "families": [
+    "upi",
+    "kotak"
+   ],
+   "post": "kotak-bank-outage-december-2026-what-to-do"
+  },
+  "https://news.google.com/rss/articles/CBMiU0FVX3lxTE14VmpFekQtVmpNLUpob0RMZnY3UkhzdkFDY0xockRQQk4wSkp4YkxPNjRTVmMyX0VMcnVwTGl2WFJuVlA0SVZ5QjYwdzhKd1lhdW5R?oc=5": {
+   "title": "Kotak Mahindra Bank outage: UPI, net banking remain down for over 12 hours, customers left stranded",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE14VmpFekQtVmpNLUpob0RMZnY3UkhzdkFDY0xockRQQk4wSkp4YkxPNjRTVmMyX0VMcnVwTGl2WFJuVlA0SVZ5QjYwdzhKd1lhdW5R?oc=5",
+   "source": "gnews-infra",
+   "topic": "online-safety",
+   "category": "outage",
+   "date": "2026-12-14T07:59:52.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-14T08:43:57.300Z",
+   "score": 8,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"outage\"",
+    "+3 major platform (upi, kotak)",
+    "resolved or retrospective: may update an existing outage guide, never a new one",
+    "same outage as \"Kotak Bank faces major outage across India, UPI, net banking\"",
+    "covered by /blog/kotak-bank-outage-december-2026-what-to-do"
+   ],
+   "status": "duplicate",
+   "hash": "712d4e37",
+   "families": [
+    "upi",
+    "kotak"
+   ],
+   "post": "kotak-bank-outage-december-2026-what-to-do"
+  },
+  "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUGw0MHB0TzFtOW0yVkpCZGxaNzlUeFdNcG9yVmlYQnZQUjh3aGNiWjNZWkJ0RFJmSXpuS1R6WFc1eTl2bGZGVmZ2TWZJeDkxVjZ3TnZlX0hEd1pWWUplRERLVlk4QVNOYU42UncydXUzcGY1LUNQOFRvOTFpV29uYnhUUXBfay03Y1RNNGh0Ync2SllwMEJweGdVdEVNRHljZWtqSHVYWG9FTmY3czJsdUUxT2VRQl9EZWh6YzFoOVo4THltSUpj0gHMAUFVX3lxTE9zYTBGbGJyam1RTmdwazZNOWFRamJfOEt1SHdIbU5ZalNyN2R6c01GTlh2Q1dYWlU4dm1TVVlrRThwZXFaMkh3aGdNSDBNUkdERDVleWdsZHNiR3U5a1FFX0FCU2R1RkQtRFRMUmg2dDlyMXR1RWh3WjJPelRGZjlNZHpDM1lvYkZwZ3U2QTVuUXB5WUZjQXg5SDVnS1I3VXhldzZPWk1GdjNlSWlPaTFuUjB6ZnFzdU13MS1DdUgwQjhSLU5yakthLVVXaA?oc=5": {
+   "title": "Kotak Bank outage crosses 16 hours: When will UPI and mobile banking be back?",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUGw0MHB0TzFtOW0yVkpCZGxaNzlUeFdNcG9yVmlYQnZQUjh3aGNiWjNZWkJ0RFJmSXpuS1R6WFc1eTl2bGZGVmZ2TWZJeDkxVjZ3TnZlX0hEd1pWWUplRERLVlk4QVNOYU42UncydXUzcGY1LUNQOFRvOTFpV29uYnhUUXBfay03Y1RNNGh0Ync2SllwMEJweGdVdEVNRHljZWtqSHVYWG9FTmY3czJsdUUxT2VRQl9EZWh6YzFoOVo4THltSUpj0gHMAUFVX3lxTE9zYTBGbGJyam1RTmdwazZNOWFRamJfOEt1SHdIbU5ZalNyN2R6c01GTlh2Q1dYWlU4dm1TVVlrRThwZXFaMkh3aGdNSDBNUkdERDVleWdsZHNiR3U5a1FFX0FCU2R1RkQtRFRMUmg2dDlyMXR1RWh3WjJPelRGZjlNZHpDM1lvYkZwZ3U2QTVuUXB5WUZjQXg5SDVnS1I3VXhldzZPWk1GdjNlSWlPaTFuUjB6ZnFzdU13MS1DdUgwQjhSLU5yakthLVVXaA?oc=5",
+   "source": "gnews-infra",
+   "topic": "online-safety",
+   "category": "outage",
+   "date": "2026-12-14T08:37:52.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-14T08:43:57.300Z",
+   "score": 8,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"outage\"",
+    "+3 major platform (upi, kotak)",
+    "same outage as \"Kotak Bank faces major outage across India, UPI, net banking\"",
+    "covered by /blog/kotak-bank-outage-december-2026-what-to-do"
+   ],
+   "status": "duplicate",
+   "hash": "9c950d56",
+   "families": [
+    "upi",
+    "kotak"
+   ],
+   "post": "kotak-bank-outage-december-2026-what-to-do"
+  },
+  "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPeTBFU1pJcHpzWFJTRUhIejlKUll6cXlPcEJTWk5wUVp1VTlVNnh3T1lwaTFZdkNEcGJwMERWY3lWY21vS1A1Mlh2V0RHQ081R2hfQTZGWVRwaF9ZaktsUjhqX1lWVkFlNjBMU0JlOHVObG40cG1XMWJrdWp6cFZ4dks5bHdvb0FISWZGdTNjV3lBa1U1QWFXRkZZRE1WaldqY0tMTldZb051cWRYWEVpb3psSlhwQ1JuVUdjcjZEb0xPR0hpS2lDUVE4Tkc3TWh3Yk9hSzcwTXZRQ0VQSE9rbHNDak9aa2puaUFnYktrSTFFZEZHSWFlMw?oc=5": {
+   "title": "Kotak Bank outage: UPI payment failed but money debited? Here's what you should do",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPeTBFU1pJcHpzWFJTRUhIejlKUll6cXlPcEJTWk5wUVp1VTlVNnh3T1lwaTFZdkNEcGJwMERWY3lWY21vS1A1Mlh2V0RHQ081R2hfQTZGWVRwaF9ZaktsUjhqX1lWVkFlNjBMU0JlOHVObG40cG1XMWJrdWp6cFZ4dks5bHdvb0FISWZGdTNjV3lBa1U1QWFXRkZZRE1WaldqY0tMTldZb051cWRYWEVpb3psSlhwQ1JuVUdjcjZEb0xPR0hpS2lDUVE4Tkc3TWh3Yk9hSzcwTXZRQ0VQSE9rbHNDak9aa2puaUFnYktrSTFFZEZHSWFlMw?oc=5",
+   "source": "gnews-infra",
+   "topic": "online-safety",
+   "category": "outage",
+   "date": "2026-12-14T08:09:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-14T08:43:57.300Z",
+   "score": 8,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"outage\"",
+    "+3 major platform (upi, kotak)",
+    "same outage as \"Kotak Bank faces major outage across India, UPI, net banking\"",
+    "covered by /blog/kotak-bank-outage-december-2026-what-to-do"
+   ],
+   "status": "duplicate",
+   "hash": "a3c62a95",
+   "families": [
+    "upi",
+    "kotak"
+   ],
+   "post": "kotak-bank-outage-december-2026-what-to-do"
+  },
+  "https://news.google.com/rss/articles/CBMiU0FVX3lxTE83ZGpwR3FKajhiRHFNNUlyaEJwN29RT095a1RZdE1VZGphNzVnVVZEZG80Mk05V01qM2REUnFacXJrWFMxUGlIMUZSUGxvcnk3a3FN?oc=5": {
+   "title": "Kotak Mahindra Bank Outage Explained: Which Services Are Down And When Will They Be Restored?",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE83ZGpwR3FKajhiRHFNNUlyaEJwN29RT095a1RZdE1VZGphNzVnVVZEZG80Mk05V01qM2REUnFacXJrWFMxUGlIMUZSUGxvcnk3a3FN?oc=5",
+   "source": "gnews-infra",
+   "topic": "online-safety",
+   "category": "outage",
+   "date": "2026-12-14T08:14:10.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-14T08:43:57.300Z",
+   "score": 3,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"Outage\"",
+    "+3 major platform (kotak)",
+    "-5 not an outage report \"Explained\"",
+    "resolved or retrospective: may update an existing outage guide, never a new one",
+    "same outage as \"Kotak Bank faces major outage across India, UPI, net banking\"",
+    "covered by /blog/kotak-bank-outage-december-2026-what-to-do"
+   ],
+   "status": "duplicate",
+   "hash": "fecb41b6",
+   "families": [
+    "kotak"
+   ],
+   "post": "kotak-bank-outage-december-2026-what-to-do"
+  },
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZGlfbVhWek9EbEh2bGVWcnpqN2dmRjB1Sm1SRGM2UENTWTJmajQ3LU5wVDc5c0ZBTnBmcXFMRWpEUEN5eUFJdWhla0ZzQk0waWMyQXFNSGxaWm16b1VZM1Q3UHZXYmRBRGVVRGpiUGtmS2dDdk13eWhkUDBnNGxCV05DaElsSnZHRk9wcnZsSGtXMXFaNWxSU2x4bExYZTNyOHdfSHRUNkZCRXdZ?oc=5": {
+   "title": "IndiGo cancels 282 flights after Microsoft Azure systems outage",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZGlfbVhWek9EbEh2bGVWcnpqN2dmRjB1Sm1SRGM2UENTWTJmajQ3LU5wVDc5c0ZBTnBmcXFMRWpEUEN5eUFJdWhla0ZzQk0waWMyQXFNSGxaWm16b1VZM1Q3UHZXYmRBRGVVRGpiUGtmS2dDdk13eWhkUDBnNGxCV05DaElsSnZHRk9wcnZsSGtXMXFaNWxSU2x4bExYZTNyOHdfSHRUNkZCRXdZ?oc=5",
+   "source": "gnews-infra",
+   "topic": "microsoft-365",
+   "category": "outage",
+   "date": "2026-12-14T08:17:25.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-14T08:43:57.300Z",
+   "score": 8,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"outage\"",
+    "+3 major platform (microsoft)",
+    "backlog teams-not-working-today-fix-windows-mac-us",
+    "covered by /blog/outlook-com-cant-send-email-ndr-december-2026"
+   ],
+   "status": "duplicate",
+   "hash": "eea74bed",
+   "families": [
+    "microsoft"
+   ],
+   "backlog": "teams-not-working-today-fix-windows-mac-us",
+   "post": "outlook-com-cant-send-email-ndr-december-2026"
+  },
+  "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPc3doaC1ERng1SGJlaHJaenk4cTNBSERDWE5VR3ZqT1JLYi1FM1VKd1JzWW1tdUV6U01qNTZYSzdGaE5rdWJIbEZ2ejNXTkh1U2F0d2xlaTNTNHpNdy1vM1FVSG9xdW5JSnBTaXI5V01seVJkN0dqQ1JjcjFFX0VWcDAyVFlHcUtqdV9iVy01aFhOVE9PMEJCVi1hWkgzRGR2ZWx6ZmRteHo4Z3dmUlBwYTd0VURNTDIwUTdjaVBXaUwtS3I5R3BTVnJWRTkwVVdEdG13elhoSWVQeGxiYnF4a3NtZVQyZGZLVHpzbVZnUkppcFZhcE1IWQ?oc=5": {
+   "title": "Kotak Bank Outage: Customers face issues with UPI, mobile and net banking services; when will they resume?",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPc3doaC1ERng1SGJlaHJaenk4cTNBSERDWE5VR3ZqT1JLYi1FM1VKd1JzWW1tdUV6U01qNTZYSzdGaE5rdWJIbEZ2ejNXTkh1U2F0d2xlaTNTNHpNdy1vM1FVSG9xdW5JSnBTaXI5V01seVJkN0dqQ1JjcjFFX0VWcDAyVFlHcUtqdV9iVy01aFhOVE9PMEJCVi1hWkgzRGR2ZWx6ZmRteHo4Z3dmUlBwYTd0VURNTDIwUTdjaVBXaUwtS3I5R3BTVnJWRTkwVVdEdG13elhoSWVQeGxiYnF4a3NtZVQyZGZLVHpzbVZnUkppcFZhcE1IWQ?oc=5",
+   "source": "gnews-infra",
+   "topic": "online-safety",
+   "category": "outage",
+   "date": "2026-12-14T06:32:20.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-14T08:43:57.300Z",
+   "score": 8,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"Outage\"",
+    "+3 major platform (upi, kotak)",
+    "same outage as \"Kotak Bank faces major outage across India, UPI, net banking\"",
+    "covered by /blog/kotak-bank-outage-december-2026-what-to-do"
+   ],
+   "status": "duplicate",
+   "hash": "6ad930c5",
+   "families": [
+    "upi",
+    "kotak"
+   ],
+   "post": "kotak-bank-outage-december-2026-what-to-do"
+  },
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPemhLT0pPZ0dRMmdrRDJkREZLYU9HVENvMno0NXh3YXBtNFFKVWZpMDVLRzBpbDNJcHY2S3hvTTJyY3MtRmFfLU5yME9GYlJVbUYtYTJvU3NJRTh1VThBQmZ4VVdydHZFZ2YxN2JreU9BQkx0Z3hIUkt2eUY5S2NHaFdFTDBxdnRJZmg3S1lTWXpfNGhFYXZIanZSTXBYSEROUlhxLXVJQU_SAbYBQVVfeXFMT0w5UTNWTWhfeExJcWhhXzluTWhKQ3hoV0EyWUwwN09wU1p0OV9mVUZmRE5HUDFZcUhOMVdrTDcxcmY5RHNSS29GUDNWX0tnQ2RUV3IwbHRpNDU5M0lTbDEyc2traGdadGdHNGszUUJ3UngyT2wxcEpzT2VTMmxLc1JBSDhfMGtPMV9ha2s1RDBRNXh4TGZoaHF5TFgzTFRxWXo2YkVaTzV1ZTRXVUFqMk5HQUg5VVE?oc=5": {
+   "title": "Kotak Bank Outage: UPI, ATM, Net Banking Down; What Customers Should Know",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPemhLT0pPZ0dRMmdrRDJkREZLYU9HVENvMno0NXh3YXBtNFFKVWZpMDVLRzBpbDNJcHY2S3hvTTJyY3MtRmFfLU5yME9GYlJVbUYtYTJvU3NJRTh1VThBQmZ4VVdydHZFZ2YxN2JreU9BQkx0Z3hIUkt2eUY5S2NHaFdFTDBxdnRJZmg3S1lTWXpfNGhFYXZIanZSTXBYSEROUlhxLXVJQU_SAbYBQVVfeXFMT0w5UTNWTWhfeExJcWhhXzluTWhKQ3hoV0EyWUwwN09wU1p0OV9mVUZmRE5HUDFZcUhOMVdrTDcxcmY5RHNSS29GUDNWX0tnQ2RUV3IwbHRpNDU5M0lTbDEyc2traGdadGdHNGszUUJ3UngyT2wxcEpzT2VTMmxLc1JBSDhfMGtPMV9ha2s1RDBRNXh4TGZoaHF5TFgzTFRxWXo2YkVaTzV1ZTRXVUFqMk5HQUg5VVE?oc=5",
+   "source": "gnews-infra",
+   "topic": "online-safety",
+   "category": "outage",
+   "date": "2026-12-14T08:06:45.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-14T08:43:57.300Z",
+   "score": 8,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"Outage\"",
+    "+3 major platform (upi, kotak)",
+    "same outage as \"Kotak Bank faces major outage across India, UPI, net banking\"",
+    "covered by /blog/kotak-bank-outage-december-2026-what-to-do"
+   ],
+   "status": "duplicate",
+   "hash": "9d05f9e1",
    "families": [
     "upi",
     "kotak"
