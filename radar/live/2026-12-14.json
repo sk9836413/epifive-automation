@@ -2,7 +2,7 @@
  "date": "2026-12-14",
  "title": "Tech news today, 14 December 2026",
  "published": "2026-12-13T19:43:57.515Z",
- "updated": "2026-12-14T06:31:49.877Z",
+ "updated": "2026-12-14T07:43:56.513Z",
  "items": [
   {
    "id": "26edbee7",
@@ -95,7 +95,20 @@
     "Inc42",
     "News9live",
     "NDTV Profit",
-    "urbanacres.in"
+    "urbanacres.in",
+    "Mashable India",
+    "The Pioneer",
+    "Times Now",
+    "The Sunday Guardian",
+    "Free Press Journal",
+    "BusinessLine",
+    "NDTV",
+    "News18",
+    "SME Futures",
+    "Gujarat Samachar",
+    "The Daily Jagran",
+    "Goodreturns",
+    "Urban Acres"
    ],
    "post": null,
    "device": null,
@@ -186,7 +199,10 @@
    },
    "sourceId": "techmeme",
    "reported": true,
-   "also": [],
+   "also": [
+    "The Age",
+    "News Mobile"
+   ],
    "post": null,
    "device": null,
    "ai": null,
@@ -195,7 +211,98 @@
    ],
    "score": 10,
    "story": "outage:whatsapp"
+  },
+  {
+   "id": "092333a0",
+   "key": "https://medianama.com/2026/12/223-azure-outage-indigo-meta-kotak-hdfc-disruptions",
+   "time": "2026-12-14T07:36:23.000Z",
+   "seen": "2026-12-14T07:43:56.513Z",
+   "kind": "outage",
+   "tier": 2,
+   "headline": "IndiGo cancels 12% of flights due to Azure outage; Meta, Kotak and HDFC also report technical issues",
+   "summary": "What caused Microsoft's Azure outage, why did IndiGo have to cancel over 250 flights, and what do we know about the technical issues affecting Meta, Kotak and HDFC? The post IndiGo cancels 12% of flights due to Azure outage; Meta, Kotak and HDFC also report technical issues appeared first on MEDIANAMA .",
+   "lines": [
+    "Reported by MediaNama: IndiGo cancelled over 250 flights, which the headline puts at 12% of its flights, due to a Microsoft Azure outage.",
+    "Meta, Kotak and HDFC also reported technical issues.",
+    "The item shows how one cloud provider outage can affect airlines, banks and social media platforms at the same time, which is relevant to dependency planning for IT teams."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "MediaNama",
+    "url": "https://www.medianama.com/2026/12/223-azure-outage-indigo-meta-kotak-hdfc-disruptions/"
+   },
+   "sourceId": "medianama",
+   "reported": true,
+   "also": [],
+   "post": "outlook-com-cant-send-email-ndr-december-2026",
+   "device": null,
+   "ai": null,
+   "families": [
+    "microsoft",
+    "hdfc",
+    "kotak"
+   ],
+   "score": 11,
+   "story": "outage:hdfc+kotak+microsoft"
+  },
+  {
+   "id": "14ad56f8",
+   "key": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeHdLa3BTWFRrSDhjS2ljSUlYS2wwcFlJZVNUTWplVGJ2ZGpJZ1BJbTRLd2ZTZlNZTDZROVBNOFFNM2JEcllqZldNaWRwa2xENFZCWkkyQzE4MGZjS3JLRzZVOEVjNkJRLWZ6TDZNWHhQUHlNdnRVU2JkaXZpSmo5TXFlelFCcXBfZTI3ZTYzYWJzcHh5VzlTX2FudktLSi1VOEd5TmNvUEkyQXZCcGYyTUJPNmVtUUxpQUo4YnlZMDl0YjlYM09id3ZB0gHQAUFVX3lxTE9vU2tqNmxtVVpOeV9HV3N6dV9ndV9BclJrU3docVRBenpjQVZfQnpzSFN3emlBbmE5TVV4Z1RNRl9TX2ZNTE1yRHVLa0FkanNPc0ViQlhEcmxUZmlDekNLLVZULXRxN0hxdm5XWG85NUh2aXI5Ukp0RGVYQWtsY0FYQkplV2F5aFp6bmsydG1CVjVZbjhtWWpXQ19GNWNzbThDMVBEcXZiWmlvaXVxRDBJcjJ3TG1xdzA0R3VrM2FwYi1KNVlwVllxQnVMZnlNOGQ?oc=5",
+   "time": "2026-12-14T06:03:00.000Z",
+   "seen": "2026-12-14T07:43:56.513Z",
+   "kind": "outage",
+   "tier": 2,
+   "headline": "Kotak Bank Served Outage: Which Digital Services Are Affected And When Will They Resolve?",
+   "summary": "",
+   "lines": [
+    "Reported by The Daily Jagran: Kotak Bank reported a service outage affecting its digital services.",
+    "The source text was not available, so the affected services and the expected resolution time are not stated here."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Daily Jagran",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeHdLa3BTWFRrSDhjS2ljSUlYS2wwcFlJZVNUTWplVGJ2ZGpJZ1BJbTRLd2ZTZlNZTDZROVBNOFFNM2JEcllqZldNaWRwa2xENFZCWkkyQzE4MGZjS3JLRzZVOEVjNkJRLWZ6TDZNWHhQUHlNdnRVU2JkaXZpSmo5TXFlelFCcXBfZTI3ZTYzYWJzcHh5VzlTX2FudktLSi1VOEd5TmNvUEkyQXZCcGYyTUJPNmVtUUxpQUo4YnlZMDl0YjlYM09id3ZB0gHQAUFVX3lxTE9vU2tqNmxtVVpOeV9HV3N6dV9ndV9BclJrU3docVRBenpjQVZfQnpzSFN3emlBbmE5TVV4Z1RNRl9TX2ZNTE1yRHVLa0FkanNPc0ViQlhEcmxUZmlDekNLLVZULXRxN0hxdm5XWG85NUh2aXI5Ukp0RGVYQWtsY0FYQkplV2F5aFp6bmsydG1CVjVZbjhtWWpXQ19GNWNzbThDMVBEcXZiWmlvaXVxRDBJcjJ3TG1xdzA0R3VrM2FwYi1KNVlwVllxQnVMZnlNOGQ?oc=5"
+   },
+   "sourceId": "gnews-infra",
+   "reported": true,
+   "also": [],
+   "post": "kotak-bank-outage-december-2026-what-to-do",
+   "device": null,
+   "ai": null,
+   "families": [
+    "kotak"
+   ],
+   "score": 8,
+   "story": "outage:kotak"
+  },
+  {
+   "id": "db1a6b6a",
+   "key": "https://medianama.com/2026/12/223-pawan-kalyan-defamation-court-order",
+   "time": "2026-12-14T06:47:28.000Z",
+   "seen": "2026-12-14T07:43:56.513Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Bengaluru court orders takedown of ‘defamatory’ posts about Andhra Pradesh Deputy CM Pawan Kalyan",
+   "summary": "The court's dynamic injunction allows social media platforms to remove identical or similar content about Pawan Kalyan without requiring a fresh court order. The post Bengaluru court orders takedown of ‘defamatory’ posts about Andhra Pradesh Deputy CM Pawan Kalyan appeared first on MEDIANAMA .",
+   "lines": [
+    "Reported by MediaNama: A Bengaluru court ordered the takedown of posts about Andhra Pradesh Deputy CM Pawan Kalyan that are described as 'defamatory'.",
+    "The court's dynamic injunction lets social media platforms remove identical or similar content about Pawan Kalyan without a fresh court order.",
+    "For platform operators, the order is relevant to content moderation workflows, since matching content can be removed without waiting for a new order."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "MediaNama",
+    "url": "https://www.medianama.com/2026/12/223-pawan-kalyan-defamation-court-order/"
+   },
+   "sourceId": "medianama",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "6 technology updates from official sources, updated hourly: Downdetector: thousands of US users report that Instagram, Facebook, Muse, and WhatsApp have been down since around 11:36pm ET; Azure Storage experiencing issues across multiple regions; Kotak Bank outage enters second day, disrupts UPI pay"
+ "description": "9 technology updates from official sources, updated hourly: Downdetector: thousands of US users report that Instagram, Facebook, Muse, and WhatsApp have been down since around 11:36pm ET; Azure Storage experiencing issues across multiple regions; IndiGo cancels 12% of flights due to Azure outage; Me"
 }
