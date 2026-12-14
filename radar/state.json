@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-14T12:43:59.402Z",
+ "lastScan": "2026-12-14T13:16:57.691Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -985,50 +985,6 @@
    "attempts": 1,
    "slug": "aws-quick-docs-preview-regions-request-access",
    "resultAt": "2026-12-01T05:57:48.497Z"
-  },
-  "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html": {
-   "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
-   "link": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-11-30T12:23:02.000Z",
-   "updated": null,
-   "summary": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login. The maintainers disclosed the flaw late last week, and fixed releases 4.4.1 and 4",
-   "first": "2026-11-30T13:16:55.097Z",
-   "score": 5,
-   "reasons": [
-    "+1 source thn",
-    "+2 vulnerability \"Flaw\"",
-    "+2 user action \"fixed\"",
-    "covered by /blog/workload-identity-federation-github-actions-azure"
-   ],
-   "status": "duplicate",
-   "hash": "a946179",
-   "post": "workload-identity-federation-github-actions-azure"
-  },
-  "https://tallysolutions.com/business-guides/new-year-business-planning-checklist-for-small-business": {
-   "title": "New Year Business Planning Checklist for Small Businesses",
-   "link": "https://tallysolutions.com/business-guides/new-year-business-planning-checklist-for-small-business/",
-   "source": "tally-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-11-30T10:59:19.000Z",
-   "updated": null,
-   "summary": "A new year business planning checklist helps you turn last year’s results into clear plans for the next one. You review sales, costs, cash and stock. Then you set goals, make a budget and plan how to reach them. Good small-business planning does not require big reports or long meetings. It needs fac",
-   "first": "2026-11-30T13:16:55.097Z",
-   "score": 1,
-   "reasons": [
-    "-2 source tally-blog",
-    "+2 user steps \"how to\"",
-    "+1 plans/price/availability \"plans\"",
-    "backlog business-email-compromise-small-business-signs-response-checklist",
-    "covered by /blog/ftc-cybersecurity-basics-small-business"
-   ],
-   "status": "duplicate",
-   "hash": "defe15ee",
-   "backlog": "business-email-compromise-small-business-signs-response-checklist",
-   "post": "ftc-cybersecurity-basics-small-business"
   },
   "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud": {
    "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
@@ -6805,60 +6761,6 @@
    "resultAt": "2026-12-12T19:44:45.094Z",
    "skipReason": "RADAR-SKIP: covered by /blog/github-may-2026-incident-4300-repos-what-to-check"
   },
-  "https://news.lenovo.com/referee-view-powered-ai-defining-broadcast-innovations-fifa-world-cup-2026": {
-   "title": "Referee View, powered by Lenovo AI, became one of the defining broadcast innovations of FIFA World Cup 2026™",
-   "link": "https://news.lenovo.com/referee-view-powered-ai-defining-broadcast-innovations-fifa-world-cup-2026/",
-   "source": "lenovo-news",
-   "topic": "laptops-hardware",
-   "category": "launch",
-   "date": "2026-12-11T13:00:12.000Z",
-   "updated": null,
-   "summary": "The technology transformed fast-moving body camera footage into smooth, broadcast-quality video in real time.",
-   "first": "2026-12-11T13:16:56.579Z",
-   "score": -4,
-   "reasons": [
-    "-4 customer story"
-   ],
-   "status": "below",
-   "hash": "39145124"
-  },
-  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64188": {
-   "title": "Auction of State Government Securities",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64188",
-   "source": "rbi-press",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-12-11T18:40:00.000Z",
-   "updated": null,
-   "summary": "The following State Governments have offered to sell stock by way of auction, for an aggregate amount of ₹30,475 Crore (Face Value). Sr No State Amount to be raised (₹ Crore) Tenor (Year) Type of Auction 1. Andhra Pradesh 1000 Re-issue of 7.56% Andhra Pradesh SGS 2039, issued on July 01, 2026 Price ",
-   "first": "2026-12-11T13:16:56.579Z",
-   "score": 0,
-   "reasons": [
-    "-1 source rbi-press",
-    "+1 plans/price/availability \"₹3\"",
-    "re-scored (was -1)"
-   ],
-   "status": "below",
-   "hash": "15f3cff3"
-  },
-  "https://blog.scalefusion.com/step-up-authentication": {
-   "title": "Step-Up Authentication: How to Protect Sensitive Actions",
-   "link": "https://blog.scalefusion.com/step-up-authentication/",
-   "source": "scalefusion-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-11T13:08:19.000Z",
-   "updated": null,
-   "summary": "Step-up authentication is a policy-driven process that raises the authentication assurance of an existing session when a higher level is required. Applications may also require fresh authentication before sensitive actions, although reauthentication does not necessarily increase the session’s assura",
-   "first": "2026-12-11T13:16:56.579Z",
-   "score": 0,
-   "reasons": [
-    "-2 source scalefusion-blog",
-    "+2 user steps \"How to\""
-   ],
-   "status": "below",
-   "hash": "8b5e6bd9"
-  },
   "https://ai.google.dev/gemini-api/docs/changelog#2026-12-11-upcoming-gemini-4-prompt-caching-updates-and-prici": {
    "title": "Upcoming Gemini 4 prompt caching updates and pricing changes (effective January 12, 2027)",
    "link": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-11-upcoming-gemini-4-prompt-caching-updates-and-prici",
@@ -10759,6 +10661,41 @@
     "kotak"
    ],
    "post": "kotak-bank-outage-december-2026-what-to-do"
+  },
+  "https://blogs.vmware.com/cloud-foundation/2026/12/14/chained-upgrades-in-vmware-vsphere-kubernetes-service-3-8": {
+   "title": "Chained Upgrades in VMware vSphere Kubernetes Service 3.8",
+   "link": "https://blogs.vmware.com/cloud-foundation/2026/12/14/chained-upgrades-in-vmware-vsphere-kubernetes-service-3-8/",
+   "source": "vmware-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-14T12:38:25.000Z",
+   "updated": null,
+   "summary": "Kubernetes moves quickly, and keeping up is a constant job. A new minor release ships about three times a year, roughly every four months, and the project maintains release branches for only the three most recent minor releases. Each one receives about 14 months of upstream patch support. A cluster ",
+   "first": "2026-12-14T13:16:57.691Z",
+   "score": -1,
+   "reasons": [
+    "-1 source vmware-blog"
+   ],
+   "status": "below",
+   "hash": "ca6f79f"
+  },
+  "https://cloud.google.com/blog/products/media-entertainment/why-fast-wrong-answers-break-autonomous-ai-and-the-right-approach-to-fix-it": {
+   "title": "Why “fast wrong answers” break autonomous AI — and the right approach to fix it",
+   "link": "https://cloud.google.com/blog/products/media-entertainment/why-fast-wrong-answers-break-autonomous-ai-and-the-right-approach-to-fix-it/",
+   "source": "gcloud-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-14T13:00:00.000Z",
+   "updated": null,
+   "summary": "When a human analyst opens a dashboard that’s running with a 30-second cache and spots a stale number, it can be a minor annoyance. But experience or intuition usually clocks the mismatch, and they just hit refresh and move on with their work. When an autonomous enterprise agent queries the same kin",
+   "first": "2026-12-14T13:16:57.691Z",
+   "score": 0,
+   "reasons": [
+    "-1 source gcloud-blog",
+    "+1 niche (agent)"
+   ],
+   "status": "below",
+   "hash": "2ebbe43d"
   }
  },
  "devices": {
@@ -10840,6 +10777,7 @@
    ],
    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
    "outlets": [
+    "Reuters",
     "Ars Technica",
     "BleepingComputer",
     "The Hacker News"
@@ -10850,7 +10788,7 @@
    "parkOnly": false,
    "last": "2026-12-14T11:46:23.000Z",
    "date": "2026-12-14T11:46:23.000Z",
-   "score": 11,
+   "score": 12,
    "post": "exchange-server-cve-2026-145693-owa-xss-mitigation"
   },
   "milestone:google|5c92babd": {
@@ -11090,8 +11028,8 @@
   }
  },
  "missedCheck": {
-  "day": "2026-12-13",
-  "at": "2026-12-13T13:16:52.662Z",
+  "day": "2026-12-14",
+  "at": "2026-12-14T13:16:57.691Z",
   "checked": 0,
   "covered": 0,
   "items": []
