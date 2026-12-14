@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-14T21:43:56.702Z",
+ "lastScan": "2026-12-14T22:43:57.002Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -6908,43 +6908,6 @@
    "status": "below",
    "hash": "1a7d5aa8"
   },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-extends-no-cost-analyzer": {
-   "title": "AWS IAM extends the no-cost unused access analyzer to all accounts that disable role manager",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-extends-no-cost-analyzer/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-11T08:00:00.000Z",
-   "updated": null,
-   "summary": "Starting today, AWS Identity and Access Management (IAM) provides every account that disables role manager with a no-cost unused access analyzer in IAM Access Analyzer for 120 days, once per account. Previously, the no-cost period was 90 days, and only accounts created using the new AWS experience, ",
-   "first": "2026-12-11T22:39:16.022Z",
-   "score": 2,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"Starting today\"",
-    "+2 user steps \"disable\""
-   ],
-   "status": "below",
-   "hash": "69badd51"
-  },
-  "https://changelog.shopify.com/posts/metric-cards-have-a-new-look-and-a-new-way-to-open-reports": {
-   "title": "Metric cards have a new look and a new way to open reports",
-   "link": "https://changelog.shopify.com/posts/metric-cards-have-a-new-look-and-a-new-way-to-open-reports",
-   "source": "shopify-changelog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-11T22:00:00.000Z",
-   "updated": null,
-   "summary": "Metric cards in the Shopify admin now match the admin's new look , with larger numbers and lighter titles. You'll see them on the Analytics overview dashboard, in Live View, on the Finances summary, and on pages like Orders and Products. There's nothing to set up. Open reports from the View report i",
-   "first": "2026-12-11T22:39:16.022Z",
-   "score": 0,
-   "reasons": [
-    "-2 source shopify-changelog",
-    "+2 user steps \"set up\""
-   ],
-   "status": "below",
-   "hash": "1cd2a120"
-  },
   "https://salesforce.com/news/stories/rapid-innovation-squad-learnings": {
    "title": "212 Squads. Five Days. Here’s What We Learned.",
    "link": "https://www.salesforce.com/news/stories/rapid-innovation-squad-learnings/",
@@ -11485,6 +11448,184 @@
    ],
    "status": "below",
    "hash": "ba1cba32"
+  },
+  "https://openai.com/index/is-insurance-the-answer": {
+   "title": "Is insurance the answer?",
+   "link": "https://openai.com/index/is-insurance-the-answer",
+   "source": "openai-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-14T18:00:00.000Z",
+   "updated": null,
+   "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+   "first": "2026-12-14T22:43:57.002Z",
+   "score": 4,
+   "reasons": [
+    "+2 source openai-news",
+    "+1 niche (agents)",
+    "+1 plans/price/availability \"price\""
+   ],
+   "status": "below",
+   "hash": "2819294f"
+  },
+  "https://techcommunity.microsoft.com/t5/windows-it-pro-blog/enhanced-data-sanitization-in-windows/ba-p/4581495": {
+   "title": "Enhanced data sanitization in Windows",
+   "link": "https://techcommunity.microsoft.com/t5/windows-it-pro-blog/enhanced-data-sanitization-in-windows/ba-p/4581495",
+   "source": "tc-windows-itpro",
+   "topic": "how-to-tips",
+   "category": "launch",
+   "date": "2026-12-14T17:00:00.000Z",
+   "updated": null,
+   "summary": "When you retire, reassign, or prepare a Windows device for reuse, securely removing existing data is an important step in protecting personal and organizational information. As data security expectations and regulatory requirements continue to evolve worldwide, users and organizations need reliable ",
+   "first": "2026-12-14T22:43:57.002Z",
+   "score": 9,
+   "reasons": [
+    "+1 source tc-windows-itpro",
+    "+3 niche (windows 11, windows)",
+    "+2 launch \"generally available\"",
+    "+2 user steps \"you can\"",
+    "+1 retirement/migration"
+   ],
+   "status": "below",
+   "hash": "91aff50c"
+  },
+  "https://blogs.windows.com/windows-insider/2026/12/14/announcing-new-builds-for-11-december-2026": {
+   "title": "Announcing new builds for 14 December 2026",
+   "link": "https://blogs.windows.com/windows-insider/2026/12/14/announcing-new-builds-for-11-december-2026/",
+   "source": "windows-blog",
+   "topic": "how-to-tips",
+   "category": "launch",
+   "date": "2026-12-14T22:05:36.000Z",
+   "updated": null,
+   "summary": "Hey Windows Insiders, We have new Beta and Experimental (Future Platforms) builds today, and expect to share more this week on the other builds. Github Learn publishing is currently down so we will be posting all of today's builds release notes to t The post Announcing new builds for 14 December 202",
+   "first": "2026-12-14T22:43:57.002Z",
+   "score": 3,
+   "reasons": [
+    "+1 source windows-blog",
+    "+1 niche (windows)",
+    "+1 also on windows-insider",
+    "covered by /blog/azure-storage-outage-december-2026-what-to-do"
+   ],
+   "status": "duplicate",
+   "hash": "8bed8c7d",
+   "post": "azure-storage-outage-december-2026-what-to-do"
+  },
+  "https://techcommunity.microsoft.com/t5/exchange-team-blog/announcing-general-availability-of-customized-message-trace/ba-p/4581133": {
+   "title": "Announcing general availability of customized Message Trace retention in Exchange Online",
+   "link": "https://techcommunity.microsoft.com/t5/exchange-team-blog/announcing-general-availability-of-customized-message-trace/ba-p/4581133",
+   "source": "tc-exchange",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-14T17:00:00.000Z",
+   "updated": null,
+   "summary": "Customized Message Trace retention in Exchange Online will be generally available on December 30, 2026 . This feature allows organizations with specific regulatory or compliance obligations to shorten their Message trace data retention for their tenant. Who should use this feature Customized Message",
+   "first": "2026-12-14T22:43:57.002Z",
+   "score": 7,
+   "reasons": [
+    "+1 source tc-exchange",
+    "+1 niche (exchange)",
+    "+2 launch \"general availability\"",
+    "+2 user steps \"try it\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "f253fbad"
+  },
+  "https://zoom.com/en/blog/hidden-cost-multiple-collaboration-vendors": {
+   "title": "The hidden cost of juggling multiple collaboration vendors",
+   "link": "https://www.zoom.com/en/blog/hidden-cost-multiple-collaboration-vendors/",
+   "source": "zoom-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-14T21:32:24.000Z",
+   "updated": null,
+   "summary": "Fragmentation is getting expensive",
+   "first": "2026-12-14T22:43:57.002Z",
+   "score": -4,
+   "reasons": [
+    "-4 customer story"
+   ],
+   "status": "below",
+   "hash": "180ec955"
+  },
+  "https://sec.okta.com/articles/2026/12/hashicorp-ci-compromise-hcsec-2026-64": {
+   "title": "HashiCorp CI Compromise (HCSEC-2026-64)",
+   "link": "https://sec.okta.com/articles/2026/12/hashicorp-ci-compromise-hcsec-2026-64/",
+   "source": "okta-security",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-14T00:00:00.000Z",
+   "updated": null,
+   "summary": "On December 7, 2026, HashiCorp published a security advisory (HCSEC-2026-64) regarding unauthorized activity identified within its continuous integration (CI) systems. Read on for Okta's response.",
+   "first": "2026-12-14T22:43:57.002Z",
+   "score": 7,
+   "reasons": [
+    "-1 source okta-security",
+    "+3 incident \"Compromise\"",
+    "+3 major platform (okta)",
+    "+2 user action \"advisory\"",
+    "covered by /blog/microsoft-agent-framework-pypi-compromise-check-rotate"
+   ],
+   "status": "duplicate",
+   "hash": "55eae8c4",
+   "post": "microsoft-agent-framework-pypi-compromise-check-rotate"
+  },
+  "https://mc.merill.net/message/MC1387575": {
+   "title": "MC1387575: Microsoft Purview | Endpoint Data Loss Prevention: Scope Just-in-time audit by user or group",
+   "link": "https://mc.merill.net/message/MC1387575",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-14T22:12:37.000Z",
+   "updated": null,
+   "summary": "Microsoft Purview Endpoint Data Loss Prevention now requires admins to explicitly configure which users or groups have their activities audited under Just-in-time protection, enhancing control and reducing audit noise. Rollout begins late April 2027. Admins must update configurations and deploy anti",
+   "first": "2026-12-14T22:43:57.002Z",
+   "score": 1,
+   "reasons": [
+    "-2 source mc-merill",
+    "+2 user steps \"configure\"",
+    "+1 plans/price/availability \"Rollout\""
+   ],
+   "status": "below",
+   "hash": "6b635519"
+  },
+  "https://mc.merill.net/message/MC1592379": {
+   "title": "MC1592379: Out-of-band hotpatch update released to address potential issue during Windows startup",
+   "link": "https://mc.merill.net/message/MC1592379",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-14T22:10:47.000Z",
+   "updated": null,
+   "summary": "Microsoft has released a Windows out-of-band (OOB) non-security cumulative hotpatch update for enterprise devices enrolled in hotpatching to address an issue identified internally. After installing the December 2026 Windows hotpatch update, a limited number of enterprise devices failed to start and ",
+   "first": "2026-12-14T22:43:57.002Z",
+   "score": -1,
+   "reasons": [
+    "-2 source mc-merill",
+    "+1 niche (windows)"
+   ],
+   "status": "below",
+   "hash": "a2d011b7"
+  },
+  "https://mc.merill.net/message/MC1384415": {
+   "title": "MC1384415: Microsoft Purview | Endpoint Data Loss Prevention now supports a pre‑curated file extension list",
+   "link": "https://mc.merill.net/message/MC1384415",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-14T22:09:59.000Z",
+   "updated": null,
+   "summary": "Microsoft Purview Endpoint DLP will roll out in April 2027 a pre-curated list of supported file extensions for policy configuration, removing free-form entry to reduce misconfigurations. Existing policies remain unchanged unless edited; unsupported extensions must be removed when modifying policies.",
+   "first": "2026-12-14T22:43:57.002Z",
+   "score": 2,
+   "reasons": [
+    "-2 source mc-merill",
+    "+2 launch \"now supports\"",
+    "+1 plans/price/availability \"free\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "1ad33477"
   }
  },
  "devices": {
@@ -11614,12 +11755,14 @@
    "titles": [
     "Apple releases HomeView 27.3, adding support for third-party \"conversational apps\", which include AI chatbot apps like ChatGPT, Claude, and Gemini",
     "Apple releases iOS 27.3, featuring a redesigned Health app, expanded Siri AI capabilities, face unlock for iPhone Duo, Adaptive Dark Mode for Safari, and more",
-    "Apple releases macOS Golden Gate 27.3, adding Live Activities, AI privacy controls, including stronger Full Disk Access warnings, Safari vertical tabs, and more"
+    "Apple releases macOS Golden Gate 27.3, adding Live Activities, AI privacy controls, including stronger Full Disk Access warnings, Safari vertical tabs, and more",
+    "Apple Releases macOS Golden Gate 27.3 With Live Activities, Safari Vertical Tabs, AI Privacy Controls and More"
    ],
    "links": [
     "https://9to5mac.com/2026/12/10/homeview-adds-chatgpt-claude-gemini-more-with-new-update/",
     "https://9to5mac.com/2026/12/14/ios-27-3-new-iphone-features/",
-    "https://www.macrumors.com/2026/12/14/apple-releases-macos-27-3/"
+    "https://www.macrumors.com/2026/12/14/apple-releases-macos-27-3/",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WcURtYi1ON0ZRY3k1VTgwN0VndlZjWkxtRDNBeWsyTmctaF9MMXExamY5al9wRUNZdThCaDlpWVNiQTgyME5Qa3JkcUpMR3VLWmpvLUQxcEY5WXpBd0JRem9sbENGOE9OU3ZENmd6TlQ?oc=5"
    ],
    "link": "https://www.macrumors.com/2026/12/14/apple-releases-macos-27-3/",
    "outlets": [],

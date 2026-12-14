@@ -2,7 +2,7 @@
  "date": "2026-12-15",
  "title": "Tech news today, 15 December 2026",
  "published": "2026-12-14T18:44:09.217Z",
- "updated": "2026-12-14T21:43:56.702Z",
+ "updated": "2026-12-14T22:43:57.002Z",
  "items": [
   {
    "id": "4c814d63",
@@ -495,7 +495,9 @@
    "sourceId": "mc-merill",
    "sourceMax": 5,
    "reported": false,
-   "also": [],
+   "also": [
+    "Tech Community: Windows IT Pro Blog"
+   ],
    "post": null,
    "device": null,
    "ai": null,
@@ -741,7 +743,121 @@
    "ai": null,
    "score": 4,
    "story": null
+  },
+  {
+   "id": "494198cb",
+   "key": "https://blogs.windows.com/windows-insider/2026/12/14/announcing-new-builds-for-11-december-2026",
+   "time": "2026-12-14T22:05:36.000Z",
+   "seen": "2026-12-14T22:43:57.002Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Announcing new builds for 14 December 2026",
+   "summary": "Hey Windows Insiders, We have new Beta and Experimental (Future Platforms) builds today, and expect to share more this week on the other builds. Github Learn publishing is currently down so we will be posting all of today's builds release notes to t The post Announcing new builds for 14 December 2026 appeared first on Windows Blog .",
+   "lines": [
+    "Windows Insiders received new Beta and Experimental (Future Platforms) builds today, and more builds are expected to be shared this week.",
+    "GitHub Learn publishing is currently down, so today's build release notes are being posted separately.",
+    "Insiders testing these builds may need to check other channels for release notes while GitHub Learn is unavailable."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Windows Blog",
+    "url": "https://blogs.windows.com/windows-insider/2026/12/14/announcing-new-builds-for-11-december-2026/"
+   },
+   "sourceId": "windows-blog",
+   "reported": false,
+   "also": [
+    "windows-insider"
+   ],
+   "post": "azure-storage-outage-december-2026-what-to-do",
+   "device": null,
+   "ai": null,
+   "score": 7,
+   "story": null
+  },
+  {
+   "id": "0c2a152e",
+   "key": "https://techcommunity.microsoft.com/t5/exchange-team-blog/announcing-general-availability-of-customized-message-trace/ba-p/4581133",
+   "time": "2026-12-14T17:00:00.000Z",
+   "seen": "2026-12-14T22:43:57.002Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Announcing general availability of customized Message Trace retention in Exchange Online",
+   "summary": "Customized Message Trace retention in Exchange Online will be generally available on December 30, 2026 . This feature allows organizations with specific regulatory or compliance obligations to shorten their Message trace data retention for their tenant. Who should use this feature Customized Message Trace retention is intended only for organizations that have a clear regulatory, legal, or internal compliance requirement to retain Message Trace records for fewer than 90 days. Most organizations should stay on the 90-day default. If you do not need a shorter retention period, no action is required and nothing changes for your tenant. Do not change this setting just to try it out. Shortening Me",
+   "lines": [
+    "The Exchange Team announced general availability of customized Message Trace retention in Exchange Online.",
+    "The feature becomes generally available on December 30, 2026.",
+    "It lets organizations with a regulatory, legal, or internal compliance need shorten Message Trace retention for their tenant. Most organizations should keep the 90-day default, and no action is needed if a shorter period is not required."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Tech Community: Exchange Team Blog",
+    "url": "https://techcommunity.microsoft.com/t5/exchange-team-blog/announcing-general-availability-of-customized-message-trace/ba-p/4581133"
+   },
+   "sourceId": "tc-exchange",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 6,
+   "story": null
+  },
+  {
+   "id": "a6e3476f",
+   "key": "https://openai.com/index/is-insurance-the-answer",
+   "time": "2026-12-14T18:00:00.000Z",
+   "seen": "2026-12-14T22:43:57.002Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Is insurance the answer?",
+   "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+   "lines": [
+    "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+    "The piece considers insurance as a way to manage risks from advanced AI agents used in research settings.",
+    "Risk, security, and compliance teams may find this relevant when weighing how insurance and independent assessments apply to AI agent deployments."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "OpenAI News",
+    "url": "https://openai.com/index/is-insurance-the-answer"
+   },
+   "sourceId": "openai-news",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 5,
+   "story": null
+  },
+  {
+   "id": "feab247a",
+   "key": "https://bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites",
+   "time": "2026-12-14T21:56:54.000Z",
+   "seen": "2026-12-14T22:43:57.002Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+   "summary": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
+   "lines": [
+    "Reported by BleepingComputer: Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript.",
+    "Sites running the Popup Maker plugin could be affected by malicious JavaScript delivered through its notification feed.",
+    "Web and IT teams running WordPress with this plugin may want to check their installations for signs of compromise."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "25 technology updates from official sources, updated hourly: Perplexity CEO Aravind Srinivas says the AI search startup closed a round \"with substantial backing\" from Nvidia at a $35B valuation, up from $20B in August; OpenAI launches Skydive, a ChatGPT computer use tool driven by voice or text that"
+ "description": "29 technology updates from official sources, updated hourly: Perplexity CEO Aravind Srinivas says the AI search startup closed a round \"with substantial backing\" from Nvidia at a $35B valuation, up from $20B in August; OpenAI launches Skydive, a ChatGPT computer use tool driven by voice or text that"
 }
