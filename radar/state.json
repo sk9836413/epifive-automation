@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-14T09:31:49.989Z",
+ "lastScan": "2026-12-14T10:43:58.849Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -920,47 +920,6 @@
    "attempts": 1,
    "slug": "sap-github-incident-what-to-do",
    "resultAt": "2026-11-27T23:10:26.956Z"
-  },
-  "https://bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach": {
-   "title": "RuneScape dev discloses breach, warns players to change passwords",
-   "link": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-11-30T10:10:14.000Z",
-   "updated": null,
-   "summary": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]",
-   "first": "2026-11-30T10:30:06.688Z",
-   "score": 7,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+3 incident \"breach\"",
-    "+2 user action \"change passwords\"",
-    "+1 category (Security)"
-   ],
-   "status": "below",
-   "hash": "bfaf9429"
-  },
-  "https://bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys": {
-   "title": "easyDNS data breach exposes customer personal info, AWS keys",
-   "link": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-11-30T08:53:56.000Z",
-   "updated": null,
-   "summary": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]",
-   "first": "2026-11-30T10:30:06.688Z",
-   "score": 9,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+3 incident \"breach\"",
-    "+3 major platform (aws)",
-    "+1 user data or credentials exposed",
-    "+1 category (Security)"
-   ],
-   "status": "below",
-   "hash": "e86d21c3"
   },
   "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-legal-preview": {
    "title": "AWS Quick for legal teams (Preview)",
@@ -6743,24 +6702,6 @@
    "status": "below",
    "hash": "3af434bb"
   },
-  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64179": {
-   "title": "Government Stock - Full Auction Results",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64179",
-   "source": "rbi-press",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-12-11T14:20:00.000Z",
-   "updated": null,
-   "summary": "(Amount in ₹ Crore) Auction Results New GS 2036 I. Notified Amount 34,000 II. Competitive Bids Received (i) Number 414 (ii) Amount 1,07,060.000 III. Cut-off price (₹) / Yield 100.00 (YTM: 7.2100%) IV. Competitive Bids Accepted (i) Number 201 (ii) Amount 33,938.268 V. Partial Allotment Percentage of ",
-   "first": "2026-12-11T09:37:00.656Z",
-   "score": 0,
-   "reasons": [
-    "-1 source rbi-press",
-    "+1 plans/price/availability \"price\""
-   ],
-   "status": "below",
-   "hash": "b18ff96b"
-  },
   "https://manageengine.com/patch-management/blog/lessons-from-microsofts-december-2026-patch-tuesday.html": {
    "title": "Lessons from Microsoft's December 2026 Patch Tuesday",
    "link": "https://www.manageengine.com/patch-management/blog/lessons-from-microsofts-december-2026-patch-tuesday.html",
@@ -6780,44 +6721,6 @@
    "status": "duplicate",
    "hash": "e03c107f",
    "post": "patch-tuesday-december-2026"
-  },
-  "https://manageengine.com/sccm-third-party-patch-management/blog/wsus-configuration-manager-and-the-thirdparty-patching-gap-whats-actually-changing.html": {
-   "title": "WSUS, Configuration Manager, and the third-party patching gap: What's actually changing",
-   "link": "https://www.manageengine.com/sccm-third-party-patch-management/blog/wsus-configuration-manager-and-the-thirdparty-patching-gap-whats-actually-changing.html",
-   "source": "manageengine-blog",
-   "topic": "security-identity",
-   "category": "launch",
-   "date": "2026-12-10T22:30:00.000Z",
-   "updated": null,
-   "summary": "Summary• Each Microsoft Configuration Manager (formerly System Center Configuration Manager or SCCM) version is supported for 18 months. As of November 2026, versions older than 2509 are out of support, and 2503 dropped off on September 30, 2026.• Windows Server Update Services (WSUS) is deprecated ",
-   "first": "2026-12-11T09:37:00.656Z",
-   "score": 0,
-   "reasons": [
-    "-2 source manageengine-blog",
-    "+1 niche (windows)",
-    "+1 retirement/migration"
-   ],
-   "status": "below",
-   "hash": "198e6e95"
-  },
-  "https://manageengine.com/blog/general/top-tips-how-to-use-ai-to-get-more-out-of-your-doctors-appointment.html": {
-   "title": "Top Tips: How to use AI to get more out of your doctor’s appointment",
-   "link": "https://www.manageengine.com/blog/general/top-tips-how-to-use-ai-to-get-more-out-of-your-doctors-appointment.html",
-   "source": "manageengine-blog",
-   "topic": "security-identity",
-   "category": "launch",
-   "date": "2026-12-10T17:30:00.000Z",
-   "updated": null,
-   "summary": "Top Tips is a weekly column where we highlight what’s trending in the tech world and share ways to stay ahead. This week, we’re looking at ways to prepare for a doctor's appointment with the help of AI.If you're like me, you can be forgetful at times. You forget to take the reusable grocery bag into",
-   "first": "2026-12-11T09:37:00.656Z",
-   "score": -4,
-   "reasons": [
-    "-2 source manageengine-blog",
-    "+2 user steps \"How to\"",
-    "-4 customer story"
-   ],
-   "status": "below",
-   "hash": "e644700a"
   },
   "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html": {
    "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
@@ -10804,6 +10707,89 @@
    "status": "duplicate",
    "hash": "fecb41b6",
    "families": [
+    "kotak"
+   ],
+   "post": "kotak-bank-outage-december-2026-what-to-do"
+  },
+  "https://bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info": {
+   "title": "Deloitte discloses data breach affecting employee payroll info",
+   "link": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-14T10:40:07.000Z",
+   "updated": null,
+   "summary": "Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. [...]",
+   "first": "2026-12-14T10:43:58.849Z",
+   "score": 6,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+3 incident \"breach\"",
+    "+1 user data or credentials exposed",
+    "+1 category (Security)"
+   ],
+   "status": "below",
+   "hash": "7dfd09e0"
+  },
+  "https://manageengine.com/blog/general/how-to-reduce-thirdparty-risk-management.html": {
+   "title": "Third-party risk management: How to reduce vendor security risks",
+   "link": "https://www.manageengine.com/blog/general/how-to-reduce-thirdparty-risk-management.html",
+   "source": "manageengine-blog",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-14T09:00:00.000Z",
+   "updated": null,
+   "summary": "A payroll software vendor requests two hours of administrator access to fix an urgent issue. The request seems reasonable; payroll needs to run on time, and the vendor knows the system better than anyone.But before granting access, there are a few questions worth asking. Does the technician need ful",
+   "first": "2026-12-14T10:43:58.849Z",
+   "score": 0,
+   "reasons": [
+    "-2 source manageengine-blog",
+    "+2 user steps \"How to\""
+   ],
+   "status": "below",
+   "hash": "df06c578"
+  },
+  "https://tallysolutions.com/tally/tallyprime-dashboard-charts-graphs-visual-analysis": {
+   "title": "Charts, Graphs and Visual Analysis in TallyPrime: What’s Built In and What You Can Build",
+   "link": "https://tallysolutions.com/tally/tallyprime-dashboard-charts-graphs-visual-analysis/",
+   "source": "tally-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-14T10:16:32.000Z",
+   "updated": null,
+   "summary": "TallyPrime displays graphical reports and charts for business analysis. Its report dashboard shows business insights in tiles that can be set to graphs, numbers or both, and owners can create multiple dashboards, set user access and share them via email or WhatsApp. Across two decades of accounting ",
+   "first": "2026-12-14T10:43:58.849Z",
+   "score": 3,
+   "reasons": [
+    "-2 source tally-blog",
+    "+3 niche (whatsapp)",
+    "+2 user steps \"You Can\""
+   ],
+   "status": "below",
+   "hash": "ac5a39a7"
+  },
+  "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTDlRM1ZNaF94TElxaGFfOW5NaEpDeGhXQTJZTDA3T3BTWnQ5X2ZVRmZETkdQMVlxSE4xV2tMNzFyZjlEc1JLb0ZQM1ZfS2dDZFRXcjBsdGk0NTkzSVNsMTJza2toZ1p0Z0c0azNRQndSeDJPbDFwSnNPZVMybEtzUkFIOF8wa08xX2FrazVEMFE1eHhMZmhocXlMWDNMVHFZejZiRVpPNXVlNFdVQWoyTkdBSDlVUdIBtgFBVV95cUxPTDlRM1ZNaF94TElxaGFfOW5NaEpDeGhXQTJZTDA3T3BTWnQ5X2ZVRmZETkdQMVlxSE4xV2tMNzFyZjlEc1JLb0ZQM1ZfS2dDZFRXcjBsdGk0NTkzSVNsMTJza2toZ1p0Z0c0azNRQndSeDJPbDFwSnNPZVMybEtzUkFIOF8wa08xX2FrazVEMFE1eHhMZmhocXlMWDNMVHFZejZiRVpPNXVlNFdVQWoyTkdBSDlVUQ?oc=5": {
+   "title": "Kotak Bank Outage: UPI, ATM, Net Banking Down; What Customers Should Know",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTDlRM1ZNaF94TElxaGFfOW5NaEpDeGhXQTJZTDA3T3BTWnQ5X2ZVRmZETkdQMVlxSE4xV2tMNzFyZjlEc1JLb0ZQM1ZfS2dDZFRXcjBsdGk0NTkzSVNsMTJza2toZ1p0Z0c0azNRQndSeDJPbDFwSnNPZVMybEtzUkFIOF8wa08xX2FrazVEMFE1eHhMZmhocXlMWDNMVHFZejZiRVpPNXVlNFdVQWoyTkdBSDlVUdIBtgFBVV95cUxPTDlRM1ZNaF94TElxaGFfOW5NaEpDeGhXQTJZTDA3T3BTWnQ5X2ZVRmZETkdQMVlxSE4xV2tMNzFyZjlEc1JLb0ZQM1ZfS2dDZFRXcjBsdGk0NTkzSVNsMTJza2toZ1p0Z0c0azNRQndSeDJPbDFwSnNPZVMybEtzUkFIOF8wa08xX2FrazVEMFE1eHhMZmhocXlMWDNMVHFZejZiRVpPNXVlNFdVQWoyTkdBSDlVUQ?oc=5",
+   "source": "gnews-infra",
+   "topic": "online-safety",
+   "category": "outage",
+   "date": "2026-12-14T08:06:45.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-14T10:43:58.849Z",
+   "score": 8,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"Outage\"",
+    "+3 major platform (upi, kotak)",
+    "same outage as \"Kotak Bank faces major outage across India, UPI, net banking\"",
+    "covered by /blog/kotak-bank-outage-december-2026-what-to-do"
+   ],
+   "status": "duplicate",
+   "hash": "9d05f9e1",
+   "families": [
+    "upi",
     "kotak"
    ],
    "post": "kotak-bank-outage-december-2026-what-to-do"

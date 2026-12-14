@@ -2,7 +2,7 @@
  "date": "2026-12-14",
  "title": "Tech news today, 14 December 2026",
  "published": "2026-12-13T19:43:57.515Z",
- "updated": "2026-12-14T09:31:49.989Z",
+ "updated": "2026-12-14T10:43:58.849Z",
  "items": [
   {
    "id": "26edbee7",
@@ -368,7 +368,61 @@
    "ai": null,
    "score": 8,
    "story": null
+  },
+  {
+   "id": "0bec9e4d",
+   "key": "https://bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info",
+   "time": "2026-12-14T10:40:07.000Z",
+   "seen": "2026-12-14T10:43:58.849Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Deloitte discloses data breach affecting employee payroll info",
+   "summary": "Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. [...]",
+   "lines": [
+    "Reported by BleepingComputer: Deloitte is notifying employees that attackers accessed their payroll records and personal information in September.",
+    "IT teams may want to review how payroll and personal employee data is stored and who can access it."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 6,
+   "story": null
+  },
+  {
+   "id": "05691fb2",
+   "key": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+   "time": "2026-12-14T10:03:00.000Z",
+   "seen": "2026-12-14T10:43:58.849Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+   "summary": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Services (IIS), known as NemesIIS and IIS2Bleed, respectively. \"In light of the recently disclosed NemesIIS vulnerability (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705)",
+   "lines": [
+    "Reported by The Hacker News: Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed flaws in Microsoft ASP.NET and IIS, known as NemesIIS and IIS2Bleed.",
+    "IT teams running ASP.NET or IIS servers may want to check their own exposure to these recently disclosed flaws."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "11 technology updates from official sources, updated hourly: Downdetector: thousands of US users report that Instagram, Facebook, Muse, and WhatsApp have been down since around 11:36pm ET; Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex; Azure Storage experienci"
+ "description": "13 technology updates from official sources, updated hourly: Downdetector: thousands of US users report that Instagram, Facebook, Muse, and WhatsApp have been down since around 11:36pm ET; Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex; Azure Storage experienci"
 }
