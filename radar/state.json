@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-14T19:44:00.094Z",
+ "lastScan": "2026-12-14T20:44:00.416Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -6887,64 +6887,6 @@
    "slug": "gpt-6-3-astra-use-chatgpt-api-pricing",
    "resultAt": "2026-12-12T20:52:04.588Z"
   },
-  "https://microsoft.ai/news/microsoft-ignite-2026-mai-keynote": {
-   "title": "Microsoft ignite 2026 mai keynote",
-   "link": "https://microsoft.ai/news/microsoft-ignite-2026-mai-keynote/",
-   "source": "microsoft-ai",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-11T20:03:06.000Z",
-   "updated": null,
-   "summary": "",
-   "first": "2026-12-11T20:11:22.481Z",
-   "score": -3,
-   "reasons": [
-    "-3 corporate/announcement \"keynote\""
-   ],
-   "status": "below",
-   "hash": "13ce02cf"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-sign-in-vpc-govcloud-us": {
-   "title": "AWS Sign-In now supports interface VPC endpoints in AWS GovCloud (US) Regions",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-sign-in-vpc-govcloud-us/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-11T08:00:00.000Z",
-   "updated": null,
-   "summary": "AWS Sign-In now supports interface VPC endpoints in the AWS GovCloud (US-East) and AWS GovCloud (US-West) Regions. You can access AWS Sign-In endpoints from your Amazon VPC or connected on-premises network without sending sign-in traffic over the public internet. You can use VPC endpoint policies to",
-   "first": "2026-12-11T20:11:22.481Z",
-   "score": 4,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"now supports\"",
-    "+2 user steps \"You can\"",
-    "+1 plans/price/availability \"Regions\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "751822da"
-  },
-  "https://salesforce.com/blog/missionforce-foundry": {
-   "title": "Introducing Missionforce Foundry – The Sovereign AI Stack that secures your mission",
-   "link": "https://www.salesforce.com/blog/missionforce-foundry/",
-   "source": "salesforce-blog",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-11T20:17:11.000Z",
-   "updated": null,
-   "summary": "At NVIDIA GTC Washington, D.C., Salesforce announced Missionforce Foundry, a sovereign AI platform that lets government agencies and regulated enterprises build, own, and deploy AI inside their own boundary. Foundry turns your agency’s…",
-   "first": "2026-12-11T20:38:51.716Z",
-   "score": -1,
-   "reasons": [
-    "-1 source salesforce-blog",
-    "+2 launch \"Introducing\"",
-    "+1 launch in the headline",
-    "-3 corporate/announcement \"mission\""
-   ],
-   "status": "below",
-   "hash": "63f4501e"
-  },
   "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026": {
    "title": "14 of the top Nano Banana trends of 2026",
    "link": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/",
@@ -9311,12 +9253,14 @@
     "+2 exploited \"Attackers Exploit\"",
     "+2 user action \"patched\""
    ],
-   "status": "writing",
+   "status": "published",
    "hash": "3d376c02",
    "kind": "new",
    "extra": false,
    "taskAt": "2026-12-14T19:44:00.094Z",
-   "attempts": 1
+   "attempts": 1,
+   "slug": "vite-cve-2026-140097-sw-rpc-backdoor-what-to-do",
+   "resultAt": "2026-12-14T19:55:13.752Z"
   },
   "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html": {
    "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
@@ -10969,8 +10913,12 @@
     "+1 also on techmeme",
     "+1 autocomplete (9)"
    ],
-   "status": "queued",
-   "hash": "361348bf"
+   "status": "writing",
+   "hash": "361348bf",
+   "kind": "new",
+   "extra": false,
+   "taskAt": "2026-12-14T20:44:00.416Z",
+   "attempts": 1
   },
   "https://blog.xero.com/accountants-bookkeepers/payday-super-xero-payroll-updates": {
    "title": "Beyond Payday Super: the latest updates to Xero Payroll",
@@ -11417,7 +11365,176 @@
    },
    "trendDay": "2026-12-15",
    "hash": "7dc8a74b",
-   "status": "queued"
+   "status": "parked",
+   "parkedAt": "2026-12-14T20:44:00.416Z"
+  },
+  "https://commandline.microsoft.com/small-models-real-time-frames-bringing-streaming-super-resolution-to-windows-11-pcs": {
+   "title": "Small AI models sharpen video on Windows PCs, even with limited bandwidth",
+   "link": "https://commandline.microsoft.com/small-models-real-time-frames-bringing-streaming-super-resolution-to-windows-11-pcs/",
+   "source": "ms-source",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-14T20:35:04.000Z",
+   "updated": null,
+   "summary": "The post Small AI models sharpen video on Windows PCs, even with limited bandwidth appeared first on Source .",
+   "first": "2026-12-14T20:44:00.416Z",
+   "score": 0,
+   "reasons": [
+    "-1 source ms-source",
+    "+1 niche (windows)"
+   ],
+   "status": "below",
+   "hash": "ca46b99c"
+  },
+  "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga": {
+   "title": "npm to end direct publishing with bypass-2FA tokens",
+   "link": "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/",
+   "source": "github-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-14T20:10:38.000Z",
+   "updated": null,
+   "summary": "npm is targeting February 28, 2027, to end direct publishing with granular access tokens (GATs) that bypass two-factor authentication (2FA). When the change takes effect, npm will automatically expir… The post npm to end direct publishing with bypass-2FA tokens appeared first on The GitHub Blog .",
+   "first": "2026-12-14T20:44:00.416Z",
+   "score": -1,
+   "reasons": [
+    "-1 source github-changelog"
+   ],
+   "status": "below",
+   "hash": "4f402555"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assistant-without-iam-permissions": {
+   "title": "The AWS assistant now provides general guidance to AWS Management Console users without IAM permissions",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assistant-without-iam-permissions/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-14T08:00:00.000Z",
+   "updated": null,
+   "summary": "Starting today, the AWS assistant provides guidance based on public AWS knowledge to all AWS Management Console users, without requiring them to set up AWS Identity and Access Management (IAM) permissions. There's no additional cost, and administrators don't need to take any action. Users who alread",
+   "first": "2026-12-14T20:44:00.416Z",
+   "score": 2,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"Starting today\"",
+    "+2 user steps \"set up\""
+   ],
+   "status": "below",
+   "hash": "9dd106bf"
+  },
+  "https://ivanti.com/blog/evaluate-autonomous-endpoint-management": {
+   "title": "What Real Autonomous Endpoint Management Looks Like",
+   "link": "https://www.ivanti.com/blog/evaluate-autonomous-endpoint-management",
+   "source": "ivanti-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-14T20:33:48.000Z",
+   "updated": null,
+   "summary": "Part 5 of 5: Back to Basics - Autonomous Endpoint Management (AEM) Fundamentals Over four posts, this series builds a picture of autonomous endpoint management from the ground up. Part 1 established the system of record as the foundation, trusted data that every capability depends on. Part 2 examine",
+   "first": "2026-12-14T20:44:00.416Z",
+   "score": -2,
+   "reasons": [
+    "-2 source ivanti-blog"
+   ],
+   "status": "below",
+   "hash": "74f6c45c"
+  },
+  "https://elevenlabs.io/blog/qida": {
+   "title": "How Qida's agents run 60% of its caregiver selection interviews",
+   "link": "https://elevenlabs.io/blog/qida",
+   "source": "elevenlabs-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-13T12:00:00.000Z",
+   "updated": null,
+   "summary": "Qida uses ElevenAgents on voice and WhatsApp to run 60% of caregiver interviews and complete 77% of paperwork, gaining 24% more capacity.",
+   "first": "2026-12-14T20:44:00.416Z",
+   "score": 2,
+   "reasons": [
+    "-2 source elevenlabs-blog",
+    "+4 niche (whatsapp, agents)"
+   ],
+   "status": "below",
+   "hash": "807b834b"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale": {
+   "title": "From pilot to production: What it takes to deploy AWS Quick at enterprise scale",
+   "link": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/",
+   "source": "aws-ml-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-14T20:02:11.000Z",
+   "updated": null,
+   "summary": "After a successful AWS Quick pilot, taking it to production is a different challenge: more people, more data, and higher expectations for security and real results. This post organizes the lessons into four dimensions you revisit for every new team or use case: Govern, Integrate, Enable, and Measure",
+   "first": "2026-12-14T20:44:00.416Z",
+   "score": -1,
+   "reasons": [
+    "-3 source aws-ml-blog",
+    "+2 user steps \"Enable\""
+   ],
+   "status": "below",
+   "hash": "ff3e8332"
+  },
+  "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjalZubm5iXzk4WmZESUpBX3Z6SnZtTXBGd3BhSWU4bHVHY29SUzlVZ0l2YndfeUl4Q3hJSHEyWFpscUVWTnBhZEJQTTVOOGk3eEpQN0gtZlRfTmtuR0p2UQ?oc=5": {
+   "title": "Kotak Bank Server Down: UPI, Net Banking and App Outage – Latest Update and What to DoKotak Bank",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjalZubm5iXzk4WmZESUpBX3Z6SnZtTXBGd3BhSWU4bHVHY29SUzlVZ0l2YndfeUl4Q3hJSHEyWFpscUVWTnBhZEJQTTVOOGk3eEpQN0gtZlRfTmtuR0p2UQ?oc=5",
+   "source": "gnews-infra",
+   "topic": "online-safety",
+   "category": "outage",
+   "date": "2026-12-14T13:47:17.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-14T20:44:00.416Z",
+   "score": 8,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"Outage\"",
+    "+3 major platform (upi, kotak)",
+    "same outage as \"Kotak Bank faces major outage across India, UPI, net banking\"",
+    "covered by /blog/kotak-bank-outage-december-2026-what-to-do"
+   ],
+   "status": "duplicate",
+   "hash": "81ac79b0",
+   "families": [
+    "upi",
+    "kotak"
+   ],
+   "post": "kotak-bank-outage-december-2026-what-to-do"
+  },
+  "https://bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues": {
+   "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
+   "source": "bleepingcomputer",
+   "topic": "how-to-tips",
+   "category": "launch",
+   "date": "2026-12-14T08:44:29.000Z",
+   "summary": "Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update. [...]",
+   "first": "2026-12-14T20:44:00.416Z",
+   "score": 12,
+   "reasons": [
+    "+2 trending: Ars Technica, ZDNet, The Register, BleepingComputer"
+   ],
+   "trending": {
+    "key": "milestone:microsoft",
+    "titles": [
+     "Microsoft releases emergency fix for Windows Bluetooth issues"
+    ],
+    "links": [
+     "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
+     "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNHBRamxIZmYtMjZGU0xmT1dSZWx0RF96bHc2WG5LRmlnRHIxUDlEOVN3cXpFbHRDV0VFaGdFeUVSVElYdTZxQlMxSDBSaGhvcUNoOEdOTFo0bjR3eGFKeFYzS252S0psdko5cXlWWnYtNmdOblhDS2xydFI5UVNjZXlVbnhtTUJudkhwSEZrQ2RWZEQ1Y2RoeU1adTU3cXdYaFVZeE9mWmxaQlNoYjJr0gG0AUFVX3lxTE1VVVFjVlhJRnQ4RXc1MDNpZldPR2cyNDZyWmg5aklINElNd0lkeHd3T1FxNW94R0NBZTl1ejNpaHVhOE94LXhxUXRqZk0tMl9OdGR3QjhwcXRoV25ZTzdmWGphVm15Q1BRT1U3NTBiV2laTXh0RHM0Q3Bha0kwV0lrVFNOT1JaQ0M4OTVKeldnOTBkQ2swTUQ4bEcybUJQSGRxYmZ3M1pUY0lEaTVqNC1yeHpiZg?oc=5"
+    ],
+    "outlets": [
+     "Ars Technica",
+     "ZDNet",
+     "The Register",
+     "BleepingComputer"
+    ],
+    "techmeme": false
+   },
+   "trendDay": "2026-12-15",
+   "hash": "57254a37",
+   "status": "parked",
+   "parkedAt": "2026-12-14T20:44:00.416Z"
   }
  },
  "devices": {
@@ -11466,7 +11583,8 @@
    "Google announces the Gemini agent, a free and proactive assistant with a continu"
   ],
   "2026-12-15": [
-   "OpenAI launches Skydive, a ChatGPT computer use tool driven by voice or text tha"
+   "OpenAI launches Skydive, a ChatGPT computer use tool driven by voice or text tha",
+   "Microsoft releases emergency fix for Windows Bluetooth issues"
   ]
  },
  "trends": {
@@ -11643,7 +11761,7 @@
   },
   "milestone:openai|7dc8a74b": {
    "first": "2026-12-14T19:10:02.000Z",
-   "decision": "queued",
+   "decision": "parked",
    "key": "milestone:openai",
    "title": "OpenAI launches Skydive, a ChatGPT computer use tool driven by voice or text that it says responds 17x faster than before, for Pro and Business Premium on macOS",
    "titles": [
@@ -11664,6 +11782,34 @@
    "date": "2026-12-14T19:10:02.000Z",
    "score": 11,
    "ref": "https://axios.com/2026/12/14/openai-skydive-speech-computing"
+  },
+  "milestone:microsoft|57254a37": {
+   "first": "2026-12-14T08:44:29.000Z",
+   "decision": "parked",
+   "key": "milestone:microsoft",
+   "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
+   "titles": [
+    "Microsoft releases emergency fix for Windows Bluetooth issues"
+   ],
+   "links": [
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNHBRamxIZmYtMjZGU0xmT1dSZWx0RF96bHc2WG5LRmlnRHIxUDlEOVN3cXpFbHRDV0VFaGdFeUVSVElYdTZxQlMxSDBSaGhvcUNoOEdOTFo0bjR3eGFKeFYzS252S0psdko5cXlWWnYtNmdOblhDS2xydFI5UVNjZXlVbnhtTUJudkhwSEZrQ2RWZEQ1Y2RoeU1adTU3cXdYaFVZeE9mWmxaQlNoYjJr0gG0AUFVX3lxTE1VVVFjVlhJRnQ4RXc1MDNpZldPR2cyNDZyWmg5aklINElNd0lkeHd3T1FxNW94R0NBZTl1ejNpaHVhOE94LXhxUXRqZk0tMl9OdGR3QjhwcXRoV25ZTzdmWGphVm15Q1BRT1U3NTBiV2laTXh0RHM0Q3Bha0kwV0lrVFNOT1JaQ0M4OTVKeldnOTBkQ2swTUQ4bEcybUJQSGRxYmZ3M1pUY0lEaTVqNC1yeHpiZg?oc=5"
+   ],
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
+   "outlets": [
+    "Ars Technica",
+    "ZDNet",
+    "The Register",
+    "BleepingComputer"
+   ],
+   "techmeme": false,
+   "category": "launch",
+   "topic": "how-to-tips",
+   "parkOnly": false,
+   "last": "2026-12-14T08:44:29.000Z",
+   "date": "2026-12-14T08:44:29.000Z",
+   "score": 12,
+   "ref": "https://bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues"
   }
  },
  "missedCheck": {
