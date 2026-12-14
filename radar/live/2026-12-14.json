@@ -2,7 +2,7 @@
  "date": "2026-12-14",
  "title": "Tech news today, 14 December 2026",
  "published": "2026-12-13T19:43:57.515Z",
- "updated": "2026-12-14T15:43:58.105Z",
+ "updated": "2026-12-14T16:44:00.010Z",
  "items": [
   {
    "id": "26edbee7",
@@ -121,7 +121,8 @@
     "Outlook India",
     "Firstpost",
     "Rediff MoneyWiz",
-    "Mathrubhumi English"
+    "Mathrubhumi English",
+    "NewsBricks"
    ],
    "post": null,
    "device": null,
@@ -629,7 +630,121 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "de902238",
+   "key": "https://salesforce.com/blog/ai-building-tools-salesforce-admins-developers",
+   "time": "2026-12-14T15:59:00.000Z",
+   "seen": "2026-12-14T16:44:00.010Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "From Clicks to Code: AI-Powered Building for Salesforce Admins and Developers",
+   "summary": "Builder Central and Quick Pages are now generally available, bringing AI to every Salesforce builder, from clicks to code, with your org’s security built in.",
+   "lines": [
+    "Salesforce has made Builder Central and Quick Pages generally available.",
+    "The tools bring AI to Salesforce builders, from clicks to code, with the org's security built in.",
+    "Admins and developers get AI-assisted building that keeps org security in place, which matters for teams that must balance speed with governance."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Salesforce Blog",
+    "url": "https://www.salesforce.com/blog/ai-building-tools-salesforce-admins-developers/"
+   },
+   "sourceId": "salesforce-blog",
+   "sourceMax": 3,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "c5d40170",
+   "key": "https://fortiguard.fortinet.com/psirt/FG-IR-26-297",
+   "time": "2026-12-14T07:00:00.000Z",
+   "seen": "2026-12-14T16:44:00.010Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "SSHole password authentication bypass (CVE-2026-123158)",
+   "summary": "CVSSv3 Score: 8.1 CVE-2026-123158sshd in OpenSSH before 10.6p2 on Linux, when musl libc is used without PAM, lacks a workaround for a password authentication bypass (related to misinterpretation of whether a string is intended to be a password hash). For some configurations of accounts, any password between 256 and 1024 characters succeeds. An example of a platform using musl libc without PAM is Alpine Linux. Revised on 2026-12-14 00:00:00",
+   "lines": [
+    "A password authentication bypass, tracked as CVE-2026-123158, affects sshd in OpenSSH before 10.6p2 on Linux when musl libc is used without PAM.",
+    "For some account configurations, any password between 256 and 1024 characters succeeds. The CVSSv3 score is 8.1, and the advisory was revised on 2026-12-14.",
+    "Alpine Linux is given as an example of a platform that uses musl libc without PAM, so IT teams running OpenSSH on similar systems should check their exposure."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Fortinet PSIRT advisories (FortiGuard)",
+    "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-297"
+   },
+   "sourceId": "fortinet-psirt",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "0ab0a989",
+   "key": "https://zdnet.com/innovation/us-government-ai-attack-microsoft-iis-vulnerability-nasa",
+   "time": "2026-12-14T16:36:36.000Z",
+   "seen": "2026-12-14T16:44:00.010Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "81 US agencies hit by AI hack exploiting Microsoft vulnerability – what we know",
+   "summary": "Security firms suspect hackers used an open source AI tool to get credentials from several agencies including NASA in just 13 hours.",
+   "lines": [
+    "Reported by ZDNET: Security firms suspect hackers used an open source AI tool to get credentials from several agencies, including NASA, in just 13 hours.",
+    "The headline states that 81 US agencies were hit by an AI hack that exploited a Microsoft vulnerability.",
+    "The incident shows how quickly credentials can be taken once a vulnerability is exploited, which makes credential security a priority for IT teams."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "ZDNET",
+    "url": "https://www.zdnet.com/innovation/us-government-ai-attack-microsoft-iis-vulnerability-nasa/"
+   },
+   "sourceId": "zdnet",
+   "sourceMax": 3,
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "771bf47a",
+   "key": "https://bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains",
+   "time": "2026-12-14T16:36:17.000Z",
+   "seen": "2026-12-14T16:44:00.010Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+   "summary": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocurrency and fiat currency. [...]",
+   "lines": [
+    "Reported by BleepingComputer: An international law enforcement operation targeting the Akira ransomware gang led to the arrest of a suspected member in Romania.",
+    "The operation also seized or disrupted more than 300 servers and domains, and seized more than €3 million in cryptocurrency and fiat currency.",
+    "For IT teams and business users tracking ransomware risk, the disruption of Akira's servers and domains may affect the group's operations."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "20 technology updates from official sources, updated hourly: Downdetector: thousands of US users report that Instagram, Facebook, Muse, and WhatsApp have been down since around 11:36pm ET; Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex; Azure Storage experienci"
+ "description": "24 technology updates from official sources, updated hourly: Downdetector: thousands of US users report that Instagram, Facebook, Muse, and WhatsApp have been down since around 11:36pm ET; Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex; Azure Storage experienci"
 }
