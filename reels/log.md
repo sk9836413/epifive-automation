@@ -20,3 +20,4 @@
 - 2026-12-11 | best-ssd-upgrade-laptop-india-2026 | ig-en: https://www.instagram.com/reel/DgydX9dixUQ/
 - 2026-12-12 | microsoft-365-split-delivery-shared-domain-internal-relay | ig-en: https://www.instagram.com/reel/Dg1CleGCEIq/
 - 2026-12-13 | cpu-vs-gpu-vs-tpu-vs-npu-explained | ig-en: https://www.instagram.com/reel/Dg3nqbuBr31/
+- 2026-12-14 | windows-server-2028-preview-whats-new | ig-en: https://www.instagram.com/reel/Dg6MpQfv87A/
