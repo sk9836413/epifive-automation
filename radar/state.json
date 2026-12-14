@@ -10837,6 +10837,38 @@
     "kotak"
    ],
    "post": "kotak-bank-outage-december-2026-what-to-do"
+  },
+  "https://status.cloud.microsoft/#2026-12-14-some-users-may-be-unable-to-access-multiple-microsoft-365-se": {
+   "title": "Some users may be unable to access multiple Microsoft 365 services",
+   "link": "https://status.cloud.microsoft/#2026-12-14-some-users-may-be-unable-to-access-multiple-microsoft-365-se",
+   "source": "status-m365-admin",
+   "topic": "microsoft-365",
+   "category": "outage",
+   "date": "2026-12-14T14:58:26.000Z",
+   "updated": "2026-12-14T14:58:26.000Z",
+   "summary": "ID: MO1591835 User impact: Users may be unable to access multiple Microsoft 365 services More info: Users able to access Microsoft 365 services, may experience issues will various functionalities. Impacted services include, but are not limited to: - SharePoint Online - OneDrive for Business - Micros",
+   "first": "2026-12-14T14:59:50.047Z",
+   "score": 11,
+   "reasons": [
+    "+6 status-page incident \"service degradation\"",
+    "+3 major platform (microsoft)",
+    "+2 large incident (impact major, 1 service(s), multi-service/region)",
+    "backlog saas-outage-plan-small-business-microsoft-365-jira-slack-down-one-page-us",
+    "covered by /blog/outlook-com-cant-send-email-ndr-december-2026"
+   ],
+   "status": "writing",
+   "hash": "7da4bbd9",
+   "families": [
+    "microsoft"
+   ],
+   "backlog": "saas-outage-plan-small-business-microsoft-365-jira-slack-down-one-page-us",
+   "post": "outlook-com-cant-send-email-ndr-december-2026",
+   "slug": "outlook-com-cant-send-email-ndr-december-2026",
+   "kind": "update",
+   "extra": false,
+   "taskAt": "2026-12-14T14:59:50.047Z",
+   "attempts": 1,
+   "update": "progress"
   }
  },
  "devices": {
@@ -11174,5 +11206,5 @@
   "covered": 0,
   "items": []
  },
- "lastLaneScan": "2026-12-13T19:21:21.754Z"
+ "lastLaneScan": "2026-12-14T14:59:50.047Z"
 }
