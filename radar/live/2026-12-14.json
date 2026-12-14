@@ -2,7 +2,7 @@
  "date": "2026-12-14",
  "title": "Tech news today, 14 December 2026",
  "published": "2026-12-13T19:43:57.515Z",
- "updated": "2026-12-14T13:16:57.691Z",
+ "updated": "2026-12-14T14:16:40.304Z",
  "items": [
   {
    "id": "26edbee7",
@@ -483,7 +483,120 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "bfa928ca",
+   "key": "https://blog.cloudflare.com/programmable-flow-protection-ga",
+   "time": "2026-12-14T14:00:00.000Z",
+   "seen": "2026-12-14T14:16:40.304Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Programmable Flow Protection is now generally available",
+   "summary": "Programmable Flow Protection is now GA for Magic Transit, letting you filter custom UDP traffic with C programs verified via pfp-verifier. Test logic locally, replay PCAPs, and roll out rules safely for gaming, media, QUIC, and VPNs.",
+   "lines": [
+    "Cloudflare made Programmable Flow Protection generally available for Magic Transit, letting customers filter custom UDP traffic with C programs verified through pfp-verifier.",
+    "Customers can test logic locally, replay PCAPs, and roll out rules for gaming, media, QUIC, and VPN traffic.",
+    "The verification and testing steps give network teams a way to check filtering logic before deploying rules to custom UDP traffic."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Cloudflare Blog",
+    "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/"
+   },
+   "sourceId": "cloudflare-blog",
+   "sourceMax": 4,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "c502c7a7",
+   "key": "https://bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails",
+   "time": "2026-12-14T14:04:56.000Z",
+   "seen": "2026-12-14T14:16:40.304Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+   "summary": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
+   "lines": [
+    "Reported by BleepingComputer: Attackers sent more than 10 million phishing emails impersonating well-known brands, and the emails passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal.",
+    "The headline states the campaign spoofed more than 100 brands.",
+    "Emails that pass authentication checks can reach inboxes looking legitimate, so IT teams may want to review email security controls and user phishing awareness."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "b0014685",
+   "key": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+   "time": "2026-12-14T13:16:33.000Z",
+   "seen": "2026-12-14T14:16:40.304Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+   "summary": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported today. The company confirms it worked with Intellexa and says it stopped after learning of U.S. Treasury sanctions on Intellexa, the first of",
+   "lines": [
+    "Reported by The Hacker News: Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, according to Amnesty International's Security Lab and Lighthouse Reports.",
+    "The company confirms it worked with Intellexa and says it stopped after learning of U.S. Treasury sanctions on Intellexa.",
+    "Zero-day exploits sold to spyware makers underscore the risk of unpatched device vulnerabilities, so IT teams may want to keep managed phones and computers up to date."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "0cbdd9d6",
+   "key": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+   "time": "2026-12-14T13:16:08.000Z",
+   "seen": "2026-12-14T14:16:40.304Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+   "summary": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mcp-server\" is a Python package that allows AI assistants to directly interact with Zotero, a reference management application designed for collecting, organizing, and citing research",
+   "lines": [
+    "Reported by The Hacker News: Threat actors compromised the zotero-mcp-server Python package, which connects AI assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems.",
+    "The package is used to let AI assistants interact directly with Zotero, a reference management application.",
+    "IT teams may want to check whether this package is installed on Windows or macOS systems used for research or AI tools."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "15 technology updates from official sources, updated hourly: Downdetector: thousands of US users report that Instagram, Facebook, Muse, and WhatsApp have been down since around 11:36pm ET; Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex; Azure Storage experienci"
+ "description": "19 technology updates from official sources, updated hourly: Downdetector: thousands of US users report that Instagram, Facebook, Muse, and WhatsApp have been down since around 11:36pm ET; Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex; Azure Storage experienci"
 }
