@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-14T03:43:55.969Z",
+ "lastScan": "2026-12-14T04:43:47.071Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -6569,24 +6569,6 @@
    "status": "below",
    "hash": "905b218b"
   },
-  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64176": {
-   "title": "Result of Underwriting Auction conducted on December 11, 2026",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64176",
-   "source": "rbi-press",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-12-11T09:45:00.000Z",
-   "updated": null,
-   "summary": "In the underwriting auction conducted on December 11, 2026, for Additional Competitive Underwriting (ACU) of the undernoted Government security, the Reserve Bank of India has set the cut-off rate for underwriting commission payable to Primary Dealers as given below: Nomenclature of the Security Noti",
-   "first": "2026-12-11T04:36:18.791Z",
-   "score": 0,
-   "reasons": [
-    "-1 source rbi-press",
-    "+1 plans/price/availability \"India\""
-   ],
-   "status": "below",
-   "hash": "5e11b803"
-  },
   "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html": {
    "title": "Microsoft Releases Emergency Patch for Another Actively Exploited IIS Remote Code Execution Flaw",
    "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
@@ -9572,6 +9554,83 @@
     "upi",
     "kotak"
    ]
+  },
+  "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZ2pkVDJWMnI2dGhJN1lVMWFzRUY3UVByTldWR0pPM016S1NoQjl2QzdCOFgwbFRmSGIwUmJ0TkRWMFQtZ2FpZ0pQMXR1a2swVmM1ekZVeFlZRUJfTU83OTRobU5GUm1lRzhUeXk5ZGt1LUQ5ME9MVXhVc3pBdXdPZmdGODdyWVkyMWJnbWpiSERRZDVtcjN1aWQ4R0JSMWVZS1RkV0xHaXBSWnd3UDFQXzNqUE9KLTBZaDZTY3BuckJRcmFucnItTWF1ZGVJZ3JLLXBXX9IB1AFBVV95cUxNZ2pkVDJWMnI2dGhJN1lVMWFzRUY3UVByTldWR0pPM016S1NoQjl2QzdCOFgwbFRmSGIwUmJ0TkRWMFQtZ2FpZ0pQMXR1a2swVmM1ekZVeFlZRUJfTU83OTRobU5GUm1lRzhUeXk5ZGt1LUQ5ME9MVXhVc3pBdXdPZmdGODdyWVkyMWJnbWpiSERRZDVtcjN1aWQ4R0JSMWVZS1RkV0xHaXBSWnd3UDFQXzNqUE9KLTBZaDZTY3BuckJRcmFucnItTWF1ZGVJZ3JLLXBXXw?oc=5": {
+   "title": "Kotak Mahindra Bank outage: UPI, mobile app and net banking users report service disruptions",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZ2pkVDJWMnI2dGhJN1lVMWFzRUY3UVByTldWR0pPM016S1NoQjl2QzdCOFgwbFRmSGIwUmJ0TkRWMFQtZ2FpZ0pQMXR1a2swVmM1ekZVeFlZRUJfTU83OTRobU5GUm1lRzhUeXk5ZGt1LUQ5ME9MVXhVc3pBdXdPZmdGODdyWVkyMWJnbWpiSERRZDVtcjN1aWQ4R0JSMWVZS1RkV0xHaXBSWnd3UDFQXzNqUE9KLTBZaDZTY3BuckJRcmFucnItTWF1ZGVJZ3JLLXBXX9IB1AFBVV95cUxNZ2pkVDJWMnI2dGhJN1lVMWFzRUY3UVByTldWR0pPM016S1NoQjl2QzdCOFgwbFRmSGIwUmJ0TkRWMFQtZ2FpZ0pQMXR1a2swVmM1ekZVeFlZRUJfTU83OTRobU5GUm1lRzhUeXk5ZGt1LUQ5ME9MVXhVc3pBdXdPZmdGODdyWVkyMWJnbWpiSERRZDVtcjN1aWQ4R0JSMWVZS1RkV0xHaXBSWnd3UDFQXzNqUE9KLTBZaDZTY3BuckJRcmFucnItTWF1ZGVJZ3JLLXBXXw?oc=5",
+   "source": "gnews-infra",
+   "topic": "online-safety",
+   "category": "outage",
+   "date": "2026-12-14T03:04:55.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-14T04:43:47.071Z",
+   "score": 8,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"outage\"",
+    "+3 major platform (upi, kotak)",
+    "same outage as \"Kotak Bank faces major outage across India, UPI, net banking\""
+   ],
+   "status": "duplicate",
+   "hash": "20c1678a",
+   "families": [
+    "upi",
+    "kotak"
+   ]
+  },
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNY1pxQUp3WXM5VGdheTBIbmhTTjJoVTBiLXA3MVJIZjNLSGI1d3hEU2V6T0thUi0taFJWVFl6MGN2RmJkWF9VWDhXbVlTR3RzZlh2LTdrVHBMVUNMM3l1LWtPRDAyUU9qRXNaWGFVdW9kVEZCcThHWmtySjZzdUZMR1AwSmYyY3VxN19nSnZRWUQ2LWR2NENoOUpzMFVWR1RYSmVlOFhObmw?oc=5": {
+   "title": "Kotak Bank outage disrupts UPI, ATMs and banking services",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNY1pxQUp3WXM5VGdheTBIbmhTTjJoVTBiLXA3MVJIZjNLSGI1d3hEU2V6T0thUi0taFJWVFl6MGN2RmJkWF9VWDhXbVlTR3RzZlh2LTdrVHBMVUNMM3l1LWtPRDAyUU9qRXNaWGFVdW9kVEZCcThHWmtySjZzdUZMR1AwSmYyY3VxN19nSnZRWUQ2LWR2NENoOUpzMFVWR1RYSmVlOFhObmw?oc=5",
+   "source": "gnews-infra",
+   "topic": "online-safety",
+   "category": "outage",
+   "date": "2026-12-14T04:01:59.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-14T04:43:47.071Z",
+   "score": 8,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"outage\"",
+    "+3 major platform (upi, kotak)",
+    "same outage as \"Kotak Bank faces major outage across India, UPI, net banking\""
+   ],
+   "status": "duplicate",
+   "hash": "618dc27c",
+   "families": [
+    "upi",
+    "kotak"
+   ]
+  },
+  "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPQW5tUzd5dHEyaW80WHQ3NUFOTkp3ckNtbWlja3RBcXhJcnYtRGMzc3I4dVdNd2VCQ3VZU3pwUDFvMUs1bUdkYnFhazlpTEpvNHRXUjNIdFhhYlBvWTkwenpzVjh1cHZlSXM1TG5BU3hUTVNKNWVxR2FlTHNzSDItRWVEU2k0bFIzeVk1NmljSkdMWmFkUkJuOEkwcmJTZFFHdVMtZlRfejdQZDdINVBTOGFDWGphQ24yclFYaEZtcGxLMjFHOUp3TzljVy1sbjBmV3NkZllVWXg2OFR4VVktd1BHT2Z1VGtGMVFJOW5BUy1qdEJKS3ZISEhB0gH6AUFVX3lxTE9Bbm1TN3l0cTJpbzRYdDc1QU5OSndyQ21taWNrdEFxeElydi1EYzNzcjh1V013ZUJDdVlTenBQMW8xSzVtR2RicWFrOWlMSm80dFdSM0h0WGFiUG9ZOTB6enNWOHVwdmVJczVMbkFTeFRNU0o1ZXFHYWVMc3NIMi1FZURTaTRsUjN5WTU2aWNKR0xaYWRSQm44STByYlNkUUd1Uy1mVF96N1BkN0g1UFM4YUNYamFDbjJyUVhoRm1wbEsyMUc5SndPOWNXLWxuMGZXc2RmWVVZeDY4VHhVWS13UEdPZnVUa0YxUUk5bkFTLWp0QkpLdkhISEE?oc=5": {
+   "title": "Kotak Bank faces major outage across India, UPI, net banking, ATMs affected — What customers need to know",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPQW5tUzd5dHEyaW80WHQ3NUFOTkp3ckNtbWlja3RBcXhJcnYtRGMzc3I4dVdNd2VCQ3VZU3pwUDFvMUs1bUdkYnFhazlpTEpvNHRXUjNIdFhhYlBvWTkwenpzVjh1cHZlSXM1TG5BU3hUTVNKNWVxR2FlTHNzSDItRWVEU2k0bFIzeVk1NmljSkdMWmFkUkJuOEkwcmJTZFFHdVMtZlRfejdQZDdINVBTOGFDWGphQ24yclFYaEZtcGxLMjFHOUp3TzljVy1sbjBmV3NkZllVWXg2OFR4VVktd1BHT2Z1VGtGMVFJOW5BUy1qdEJKS3ZISEhB0gH6AUFVX3lxTE9Bbm1TN3l0cTJpbzRYdDc1QU5OSndyQ21taWNrdEFxeElydi1EYzNzcjh1V013ZUJDdVlTenBQMW8xSzVtR2RicWFrOWlMSm80dFdSM0h0WGFiUG9ZOTB6enNWOHVwdmVJczVMbkFTeFRNU0o1ZXFHYWVMc3NIMi1FZURTaTRsUjN5WTU2aWNKR0xaYWRSQm44STByYlNkUUd1Uy1mVF96N1BkN0g1UFM4YUNYamFDbjJyUVhoRm1wbEsyMUc5SndPOWNXLWxuMGZXc2RmWVVZeDY4VHhVWS13UEdPZnVUa0YxUUk5bkFTLWp0QkpLdkhISEE?oc=5",
+   "source": "gnews-infra",
+   "topic": "online-safety",
+   "category": "outage",
+   "date": "2026-12-14T04:07:17.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-14T04:43:47.071Z",
+   "score": 10,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"outage\"",
+    "+3 major platform (upi, kotak)",
+    "+1 scale \"major\"",
+    "+1 autocomplete (9)"
+   ],
+   "status": "writing",
+   "hash": "c00134f2",
+   "families": [
+    "upi",
+    "kotak"
+   ],
+   "kind": "new",
+   "extra": false,
+   "taskAt": "2026-12-14T04:43:47.071Z",
+   "attempts": 1
   }
  },
  "devices": {

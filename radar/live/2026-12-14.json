@@ -2,7 +2,7 @@
  "date": "2026-12-14",
  "title": "Tech news today, 14 December 2026",
  "published": "2026-12-13T19:43:57.515Z",
- "updated": "2026-12-14T03:43:55.969Z",
+ "updated": "2026-12-14T04:43:47.071Z",
  "items": [
   {
    "id": "26edbee7",
@@ -87,7 +87,9 @@
    "also": [
     "The Times of India",
     "CNBC TV18",
-    "Moneycontrol.com"
+    "Moneycontrol.com",
+    "Livemint",
+    "NewsBytes"
    ],
    "post": null,
    "device": null,
@@ -127,7 +129,36 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "7be4d320",
+   "key": "https://security.paloaltonetworks.com/CVE-2026-0342",
+   "time": "2026-12-14T04:43:47.071Z",
+   "seen": "2026-12-14T04:43:47.071Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
+   "summary": "Palo Alto Networks Security Advisory: CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS® software allows an unauthenticated user to cause a denial of service (DoS) by sending a specially crafted SAML response or to make unauthorized requests from the firewall to internal services. Repeated attempts to trigger this issue cause the firewall to reboot and enter maintenance mode. This issue is applicable to PAN-OS software on PA-Series and VM-Series firewalls and on Panorama (virtual and M-Series). The security risk posed by this issue is partially minimized if you secure access t",
+   "lines": [
+    "Palo Alto Networks published CVE-2026-0342, a HIGH-severity improper signature validation vulnerability in the SAML authentication feature of PAN-OS software.",
+    "An unauthenticated user can cause a denial of service by sending a specially crafted SAML response, or make unauthorized requests from the firewall to internal services.",
+    "Repeated attempts cause the firewall to reboot and enter maintenance mode. The issue applies to PA-Series and VM-Series firewalls and to Panorama (virtual and M-Series).",
+    "IT teams running affected PAN-OS devices or Panorama may face service disruption and unauthorized access paths to internal services. The advisory's mitigation text is cut off in the source."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Palo Alto Networks Security Advisories",
+    "url": "https://security.paloaltonetworks.com/CVE-2026-0342"
+   },
+   "sourceId": "paloalto-advisories",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "4 technology updates from official sources, updated hourly: Azure Storage experiencing issues across multiple regions; Kotak Bank outage enters second day, disrupts UPI payments; What's the difference between malware, spyware and ransomware?."
+ "description": "5 technology updates from official sources, updated hourly: Azure Storage experiencing issues across multiple regions; Kotak Bank outage enters second day, disrupts UPI payments; What's the difference between malware, spyware and ransomware?."
 }
