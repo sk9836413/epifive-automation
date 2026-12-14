@@ -2,7 +2,7 @@
  "date": "2026-12-15",
  "title": "Tech news today, 15 December 2026",
  "published": "2026-12-14T18:44:09.217Z",
- "updated": "2026-12-14T18:44:09.217Z",
+ "updated": "2026-12-14T19:44:00.094Z",
  "items": [
   {
    "id": "4c814d63",
@@ -266,7 +266,364 @@
    "ai": null,
    "score": 5,
    "story": null
+  },
+  {
+   "id": "4d321ba9",
+   "key": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+   "time": "2026-12-14T18:58:44.000Z",
+   "seen": "2026-12-14T19:44:00.094Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
+   "summary": "On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9.5 through 1.31.8 and is fixed in releases 1.31.9 (mainline) and 1.30.7 (stable). These vulnerabilities were identified by the following CVEs: CVE-2026-113425: NGINX ngx_mail_proxy_module vulnerability CVE-2026-121810: NGINX ngx_http_v3_module vulnerability CVE-2026-123007: NGINX ngx_http_v2_module vulnerability CVE-2026-123633: NGINX ngx_http_v2_module vulnerability CVE-2026-123634: NGINX resolver vulnerability For more information, see the nginx Security Advisories . This advisory will be upda",
+   "lines": [
+    "On November 18, 2026, nginx announced a fix for multiple critical vulnerabilities that could lead to remote code execution.",
+    "Affected releases 1.9.5 through 1.31.8 are fixed in 1.31.9 (mainline) and 1.30.7 (stable).",
+    "The flaws are tracked as CVE-2026-113425, CVE-2026-121810, CVE-2026-123007, CVE-2026-123633, and CVE-2026-123634, affecting the mail proxy, HTTP/3, HTTP/2, and resolver modules.",
+    "IT teams running nginx, including Cisco products named in the headline, may want to review the nginx Security Advisories and plan updates to the fixed releases."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Cisco Security Advisories (PSIRT)",
+    "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1"
+   },
+   "sourceId": "cisco-psirt",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 8,
+   "story": null
+  },
+  {
+   "id": "55570a84",
+   "key": "https://openai.com/index/meet-skydive",
+   "time": "2026-12-14T18:00:00.000Z",
+   "seen": "2026-12-14T19:44:00.094Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Meet Skydive",
+   "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+   "lines": [
+    "Skydive is a new tool from OpenAI that lets ChatGPT see and operate a Mac in real time.",
+    "Users can give typed or voice instructions and guide ChatGPT while it works.",
+    "IT teams may want to consider how an AI tool that acts directly on a Mac fits their device and access policies."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "OpenAI News",
+    "url": "https://openai.com/index/meet-skydive"
+   },
+   "sourceId": "openai-news",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 7,
+   "story": null
+  },
+  {
+   "id": "1f081841",
+   "key": "https://workspaceupdates.googleblog.com/2026/12/find-your-next-meeting-faster-customize-your-theme-with-dark-mode-and-connect-with-guests-from-the-Google-Meet-homepage.html",
+   "time": "2026-12-14T19:03:06.804Z",
+   "seen": "2026-12-14T19:44:00.094Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Find your next meeting faster, customize your theme with dark mode, and connect with guests from the Google Meet homepage",
+   "summary": "Earlier this year, we introduced a new Google Meet homepage to help you prepare for your day and access meeting attachments. Now, we’re making three updates for Google Meet on the web that make your homepage easier to scan, personalize, and act on: Dark mode and appearance preferences: You can now customize the appearance of Google Meet on the web—including the homepage, pre-meeting green room, and post-call screens—to match your preference or browser theme. In the Appearance section of Google Meet settings, you can choose from three options: Browser default: Automatically matches your browser's appearance setting. Dark: Keeps supported Google Meet web pages in dark mode regardless of your b",
+   "lines": [
+    "Google Workspace added dark mode and appearance preferences for Google Meet on the web.",
+    "The appearance settings apply to the homepage, the pre-meeting green room, and post-call screens, found in the Appearance section of Meet settings.",
+    "Users can choose Browser default or Dark, so Meet can match their browser theme.",
+    "The update also makes the Meet homepage easier to scan and lets users connect with guests from it."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Google Workspace Updates",
+    "url": "http://workspaceupdates.googleblog.com/2026/12/find-your-next-meeting-faster-customize-your-theme-with-dark-mode-and-connect-with-guests-from-the-Google-Meet-homepage.html"
+   },
+   "sourceId": "workspace-updates",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "00a29398",
+   "key": "https://aws.amazon.com/about-aws/whats-new/2026/12/codebuild-lambda-microvm-support",
+   "time": "2026-12-14T16:10:00.000Z",
+   "seen": "2026-12-14T19:44:00.094Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "AWS CodeBuild now supports Lambda MicroVM compute",
+   "summary": "AWS CodeBuild is a fully managed continuous integration service that compiles source code, runs tests, and produces software packages that are ready to deploy. AWS CodeBuild customers can now use Lambda MicroVMs to build and test their software packages. Builds on Lambda MicroVM offer customers fast startup times, Docker support, and build timeouts of up to 8 hours. Each build gets its own MicroVM, providing high isolation. CodeBuild on Lambda MicroVM compute configurations provide up to 32 GB memory, 16 vCPUs, and 128 GB of disk space. With the MicroVM pricing model, you pay per second for the base resources, and additionally only for the extra resources allocated on top. To learn more, see",
+   "lines": [
+    "AWS CodeBuild now supports Lambda MicroVM compute for building and testing software packages.",
+    "Builds on Lambda MicroVM offer fast startup, Docker support, build timeouts of up to 8 hours, and a separate MicroVM per build for high isolation.",
+    "Configurations provide up to 32 GB memory, 16 vCPUs, and 128 GB of disk, billed per second for base resources plus any extra resources allocated."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "AWS What's New",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/codebuild-lambda-microvm-support/"
+   },
+   "sourceId": "aws-whats-new",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "9d1b767f",
+   "key": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-transit-gateway-policy-based-routing",
+   "time": "2026-12-14T18:23:00.000Z",
+   "seen": "2026-12-14T19:44:00.094Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "AWS announces general availability of Policy-Based Routing on AWS Transit Gateway",
+   "summary": "AWS Transit Gateway now supports Policy-Based Routing (PBR), giving network administrators granular control over how traffic is forwarded across their AWS network. With PBR, forwarding decisions can be based on a combination of packet attributes including source and destination IP addresses, ports, and protocol rather than destination IP address alone. Previously, customers needing traffic steering or workload isolation had to build multi-VPC architectures with additional routing hops, adding complexity and operational overhead. PBR eliminates this by extending Transit Gateway's native routing capabilities, enabling security architects and enterprise network teams to classify and direct traf",
+   "lines": [
+    "AWS announced general availability of Policy-Based Routing (PBR) on AWS Transit Gateway.",
+    "PBR lets forwarding decisions use source and destination IP addresses, ports, and protocol, not destination IP address alone.",
+    "Previously, traffic steering or workload isolation required multi-VPC architectures with additional routing hops.",
+    "PBR can reduce the complexity and operational overhead of those designs for network and security teams."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "AWS What's New",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-transit-gateway-policy-based-routing/"
+   },
+   "sourceId": "aws-whats-new",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "0424570a",
+   "key": "https://mc.merill.net/message/MC1532248",
+   "time": "2026-12-14T19:05:12.000Z",
+   "seen": "2026-12-14T19:44:00.094Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "MC1532248: Activity in other accounts and orgs panel improvements",
+   "summary": "The updated \"Activity in Other Accounts and Orgs\" panel in Teams lets users preview and access chats and channels across multiple accounts without tenant switching. Rolling out from mid-November 2026 (preview) to February 2027 (general availability), it enhances external collaboration with no security or compliance changes.",
+   "lines": [
+    "Microsoft updated the Activity in Other Accounts and Orgs panel in Teams.",
+    "Users can preview and access chats and channels across multiple accounts without switching tenants.",
+    "Rollout runs from mid-November 2026 in preview to February 2027 general availability.",
+    "The update includes no security or compliance changes, so IT teams can review it with that in mind."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Microsoft 365 Message Center (community mirror mc.merill.net)",
+    "url": "https://mc.merill.net/message/MC1532248"
+   },
+   "sourceId": "mc-merill",
+   "sourceMax": 5,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "cefca9e7",
+   "key": "https://mc.merill.net/message/MC1473153",
+   "time": "2026-12-14T18:57:35.000Z",
+   "seen": "2026-12-14T19:44:00.094Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "MC1473153: Microsoft Teams: New centralized experience for organizing important resources in chats and channels",
+   "summary": "Microsoft Teams is introducing a centralized resource management experience in chats and channels, allowing users to pin and organize resources below headers and access them on mobile. The \"In this chat\" and \"In this channel\" panes will be removed. Rollout begins late September 2026; no admin action required.",
+   "lines": [
+    "Microsoft Teams is introducing a centralized resource experience for chats and channels.",
+    "Users can pin and organize resources below headers and access them on mobile.",
+    "The In this chat and In this channel panes will be removed.",
+    "Rollout begins late September 2026, and no admin action is required."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Microsoft 365 Message Center (community mirror mc.merill.net)",
+    "url": "https://mc.merill.net/message/MC1473153"
+   },
+   "sourceId": "mc-merill",
+   "sourceMax": 5,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "44afa8e0",
+   "key": "https://mc.merill.net/message/MC1592118",
+   "time": "2026-12-14T18:25:12.000Z",
+   "seen": "2026-12-14T19:44:00.094Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "MC1592118: Enhanced data sanitization in Windows",
+   "summary": "What and why:A new IT capability is now available on Windows 11 as part of Cloud rebuild: enhanced data sanitization. With this capability, you can securely remove existing data before retiring, reassigning, or reusing Windows devices. Enhanced data sanitization is a stronger option than standard file removal designed to protect personal and organizational information. Rollout schedule:Enhanced data sanitization is available on Windows 11 and Windows Server 2025 starting with the November 2026 W...",
+   "lines": [
+    "Windows 11 now includes enhanced data sanitization as part of Cloud rebuild.",
+    "It securely removes existing data before a device is retired, reassigned, or reused, and is stronger than standard file removal.",
+    "Availability on Windows 11 and Windows Server 2025 starts in November 2026.",
+    "IT teams managing device lifecycles can use it to help protect personal and organizational information."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Microsoft 365 Message Center (community mirror mc.merill.net)",
+    "url": "https://mc.merill.net/message/MC1592118"
+   },
+   "sourceId": "mc-merill",
+   "sourceMax": 5,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "93fd9e34",
+   "key": "https://azure.microsoft.com/updates?id=580100",
+   "time": "2026-12-14T18:39:50.000Z",
+   "seen": "2026-12-14T19:44:00.094Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "[Launched] Generally Available: Azure Database for PostgreSQL storage autogrow for Premium SSD v2",
+   "summary": "Azure Database for PostgreSQL now offers storage autogrow for Premium SSD v2, helping you accommodate growing data volumes without manually resizing storage or interrupting your workload. Unlike Premium SSD, which doubles storage capacity with each automa",
+   "lines": [
+    "Azure Database for PostgreSQL now offers generally available storage autogrow for Premium SSD v2.",
+    "Storage can grow to accommodate growing data volumes without manual resizing or interrupting the workload.",
+    "Cloud and database teams can use it to reduce manual storage management for PostgreSQL workloads."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Azure Updates",
+    "url": "https://azure.microsoft.com/updates?id=580100"
+   },
+   "sourceId": "azure-updates",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "6bfa4f10",
+   "key": "https://bloomberg.com/news/articles/2026-12-14/perplexity-valued-at-35-billion-in-new-funding-round-ceo-says",
+   "time": "2026-12-14T17:20:01.000Z",
+   "seen": "2026-12-14T19:44:00.094Z",
+   "kind": "trending",
+   "topic": "ipo",
+   "tier": 2,
+   "trending": true,
+   "trendKey": "ipo:nvidia",
+   "techmeme": true,
+   "headline": "Perplexity CEO Aravind Srinivas says the AI search startup closed a round \"with substantial backing\" from Nvidia at a $35B valuation, up from $20B in August",
+   "summary": "Perplexity, an artificial intelligence search startup, has raised a new round of funding at a $35 billion valuation …",
+   "lines": [
+    "Reported by Bloomberg: Perplexity, an AI search startup, has raised a new funding round at a $35 billion valuation.",
+    "Perplexity CEO Aravind Srinivas said the round closed with substantial backing from Nvidia, up from a $20 billion valuation in August."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-14/perplexity-valued-at-35-billion-in-new-funding-round-ceo-says"
+   },
+   "sourceId": "techmeme",
+   "sourceMax": 4,
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 11,
+   "story": "trend:ipo:nvidia"
+  },
+  {
+   "id": "9e48fb1d",
+   "key": "https://axios.com/2026/12/14/openai-skydive-speech-computing",
+   "time": "2026-12-14T19:10:02.000Z",
+   "seen": "2026-12-14T19:44:00.094Z",
+   "kind": "trending",
+   "topic": "milestone",
+   "tier": 2,
+   "trending": true,
+   "trendKey": "milestone:openai",
+   "techmeme": true,
+   "headline": "OpenAI launches Skydive, a ChatGPT computer use tool driven by voice or text that it says responds 17x faster than before, for Pro and Business Premium on macOS",
+   "summary": "Since personal computers took off nearly 50 years ago, using them has meant learning an array of commands, shortcuts and clicks to get them to do what we want.",
+   "lines": [
+    "Reported by Axios: OpenAI launched Skydive, a ChatGPT computer use tool that can be driven by voice or text.",
+    "OpenAI says Skydive responds 17x faster than before.",
+    "Skydive is available for Pro and Business Premium users on macOS."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Axios",
+    "url": "https://www.axios.com/2026/12/14/openai-skydive-speech-computing"
+   },
+   "sourceId": "techmeme",
+   "sourceMax": 4,
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 10,
+   "story": "trend:milestone:openai"
+  },
+  {
+   "id": "f5ce0e91",
+   "key": "https://bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure",
+   "time": "2026-12-14T19:32:22.000Z",
+   "seen": "2026-12-14T19:44:00.094Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+   "summary": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]",
+   "lines": [
+    "Reported by BleepingComputer: a critical vulnerability in the Python library fastcore remains unpatched.",
+    "The flaw was responsibly disclosed to the maintainer, and proof-of-concept exploit code became available.",
+    "The flaw has remained unpatched 5 months after disclosure, so teams using fastcore may want to review their exposure while they wait for a fix."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "9 technology updates from official sources, updated hourly: Introducing mai realtime 1; The redesigned Apple Health app is now available; Trolls exploit Xbox moderation to get players suspended over GTA VI achievement."
+ "description": "21 technology updates from official sources, updated hourly: Perplexity CEO Aravind Srinivas says the AI search startup closed a round \"with substantial backing\" from Nvidia at a $35B valuation, up from $20B in August; OpenAI launches Skydive, a ChatGPT computer use tool driven by voice or text that"
 }
