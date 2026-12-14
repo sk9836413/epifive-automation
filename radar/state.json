@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-14T13:16:57.691Z",
+ "lastScan": "2026-12-14T13:43:58.357Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -10696,6 +10696,49 @@
    ],
    "status": "below",
    "hash": "2ebbe43d"
+  },
+  "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/talking-digital-resilience-scaling-ai-and-the-power-of-one-cisco-with-oliver-tuszik.html": {
+   "title": "Talking digital resilience, scaling AI, and the power of One Cisco with Oliver Tuszik",
+   "link": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/talking-digital-resilience-scaling-ai-and-the-power-of-one-cisco-with-oliver-tuszik.html?source=rss",
+   "source": "cisco-newsroom",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-14T13:00:00.000Z",
+   "updated": null,
+   "summary": "Join AB and Chief Sales Officer Oliver Tuszik as they discuss enterprise tech trends, scaling AI, digital resilience, AgenticOps, and the One Cisco strategy. More RSS Feeds: https://newsroom.cisco.com/c/r/newsroom/en/us/rss-feeds.html",
+   "first": "2026-12-14T13:43:58.357Z",
+   "score": -1,
+   "reasons": [
+    "-1 source cisco-newsroom"
+   ],
+   "status": "below",
+   "hash": "84efc1bf"
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81TGpRdmMxWGR0VFJTYmE2WjZESEs1d0NkRVg5SWw5em1pYTMyb2xOMFE4MVNjeG5xWFhLdnp0R0RGOFBhVVF3ZUh2ZWdCYUJwa3ZmUE5qYngxaXB2bk1WbV96UW4yQQ?oc=5": {
+   "title": "After IndiGo chaos, Kotak Bank outage hits UPI, ATMs and net banking; what happened?",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81TGpRdmMxWGR0VFJTYmE2WjZESEs1d0NkRVg5SWw5em1pYTMyb2xOMFE4MVNjeG5xWFhLdnp0R0RGOFBhVVF3ZUh2ZWdCYUJwa3ZmUE5qYngxaXB2bk1WbV96UW4yQQ?oc=5",
+   "source": "gnews-infra",
+   "topic": "online-safety",
+   "category": "outage",
+   "date": "2026-12-14T10:34:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-14T13:43:58.357Z",
+   "score": 8,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"outage\"",
+    "+3 major platform (upi, kotak)",
+    "same outage as \"Kotak Bank faces major outage across India, UPI, net banking\"",
+    "covered by /blog/kotak-bank-outage-december-2026-what-to-do"
+   ],
+   "status": "duplicate",
+   "hash": "fee97c64",
+   "families": [
+    "upi",
+    "kotak"
+   ],
+   "post": "kotak-bank-outage-december-2026-what-to-do"
   }
  },
  "devices": {
