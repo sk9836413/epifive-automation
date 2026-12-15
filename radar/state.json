@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-15T10:44:06.048Z",
+ "lastScan": "2026-12-15T11:43:57.372Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -6700,25 +6700,6 @@
    "hash": "b10cbdbc",
    "post": "iis-cve-2026-105519-out-of-band-update-what-to-do"
   },
-  "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html": {
-   "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
-   "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-12T10:53:27.000Z",
-   "updated": null,
-   "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported una",
-   "first": "2026-12-12T11:41:13.618Z",
-   "score": 5,
-   "reasons": [
-    "+1 source thn",
-    "+3 incident \"Breach\"",
-    "+1 user data or credentials exposed"
-   ],
-   "status": "below",
-   "hash": "161e4023"
-  },
   "https://bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout": {
    "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
    "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
@@ -10411,11 +10392,13 @@
    "updated": null,
    "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
    "first": "2026-12-14T23:43:58.784Z",
-   "score": 4,
+   "score": 5,
    "reasons": [
     "+2 source openai-news",
     "+1 niche (openai)",
-    "+1 plans/price/availability \"plans\""
+    "+1 plans/price/availability \"plans\"",
+    "+1 also on techmeme",
+    "re-scored (was 4)"
    ],
    "status": "below",
    "hash": "45332c39"
@@ -11479,13 +11462,15 @@
     "+2 corroborated by crowdstrike-blog, bleepingcomputer (CVE-2026-142748)",
     "covered by /blog/iis2bleed-cve-2026-145705-http-sys-iis-what-to-do"
    ],
-   "status": "writing",
+   "status": "updated",
    "hash": "8c507b50",
    "post": "iis2bleed-cve-2026-145705-http-sys-iis-what-to-do",
    "kind": "update",
    "extra": false,
    "taskAt": "2026-12-15T10:44:06.048Z",
-   "attempts": 1
+   "attempts": 1,
+   "slug": "iis2bleed-cve-2026-145705-http-sys-iis-what-to-do",
+   "resultAt": "2026-12-15T10:56:45.558Z"
   },
   "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html": {
    "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
@@ -11542,6 +11527,40 @@
    ],
    "status": "below",
    "hash": "d71e1aec"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64198": {
+   "title": "State Government Securities - Full Auction Result",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64198",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-15T16:45:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-15T11:43:57.372Z",
+   "score": -1,
+   "reasons": [
+    "-1 source rbi-press"
+   ],
+   "status": "below",
+   "hash": "9f0a3e7d"
+  },
+  "https://news.sap.com/2026/12/meyer-turku-sets-course-for-sap-cloud-erp": {
+   "title": "Meyer Turku Sets Course for SAP Cloud ERP",
+   "link": "https://news.sap.com/2026/12/meyer-turku-sets-course-for-sap-cloud-erp/",
+   "source": "sap-news",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-15T11:15:00.000Z",
+   "updated": null,
+   "summary": "The move enables new growth opportunities and provides the ship builder with stronger capabilities to develop its business.",
+   "first": "2026-12-15T11:43:57.372Z",
+   "score": -1,
+   "reasons": [
+    "-1 source sap-news"
+   ],
+   "status": "below",
+   "hash": "5c103710"
   }
  },
  "devices": {
@@ -11632,13 +11651,13 @@
     "The Register",
     "BleepingComputer"
    ],
-   "techmeme": true,
+   "techmeme": false,
    "category": "incident",
    "topic": "security-identity",
    "parkOnly": false,
-   "last": "2026-12-15T02:45:01.000Z",
-   "date": "2026-12-15T02:45:01.000Z",
-   "score": 12,
+   "last": "2026-12-14T16:36:36.000Z",
+   "date": "2026-12-14T16:36:36.000Z",
+   "score": 11,
    "post": "exchange-server-cve-2026-145693-owa-xss-mitigation"
   },
   "milestone:google|7691bbfb": {
@@ -11907,14 +11926,15 @@
    ],
    "link": "https://www.bloomberg.com/news/articles/2026-12-15/openai-taps-chinese-ad-firms-to-boost-revenue-ahead-of-ipo",
    "outlets": [
-    "Bloomberg"
+    "Bloomberg",
+    "The Hindu"
    ],
    "techmeme": true,
    "category": "launch",
    "topic": "ai-engineering",
    "parkOnly": false,
-   "last": "2026-12-15T09:00:11.000Z",
-   "date": "2026-12-15T09:00:11.000Z",
+   "last": "2026-12-15T11:05:00.000Z",
+   "date": "2026-12-15T11:05:00.000Z",
    "score": 11
   }
  },
