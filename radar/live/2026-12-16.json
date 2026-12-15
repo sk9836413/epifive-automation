@@ -2,7 +2,7 @@
  "date": "2026-12-16",
  "title": "Tech news today, 16 December 2026",
  "published": "2026-12-15T18:43:57.812Z",
- "updated": "2026-12-15T22:44:02.947Z",
+ "updated": "2026-12-15T23:43:59.947Z",
  "items": [
   {
    "id": "2cc22eda",
@@ -753,7 +753,35 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "80d80f0c",
+   "key": "https://security.paloaltonetworks.com/CVE-2026-0337",
+   "time": "2026-12-15T22:45:00.000Z",
+   "seen": "2026-12-15T23:43:59.947Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "CVE-2026-0337 Idira PAM Self-Hosted - PSM: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)",
+   "summary": "Palo Alto Networks Security Advisory: CVE-2026-0337 Idira PAM Self-Hosted - PSM: Sensitive Information Disclosure in Deployment Logs A sensitive information disclosure vulnerability in the deployment automation for Idira PAM Self-Hosted Privileged Session Manager (PSM) enables a user with access to server logs to view sensitive information. CVE-2026-0337 Idira PAM Self-Hosted - PSM: Sensitive Information Disclosure in Deployment Logs Description A sensitive information disclosure vulnerability in the deployment automation for Idira PAM Self-Hosted Privileged Session Manager (PSM) enables a user with access to server logs to view sensitive information. Product Status Note: Upgrading prevents ",
+   "lines": [
+    "Palo Alto Networks published security advisory CVE-2026-0337, rated MEDIUM, for a sensitive information disclosure flaw in the deployment automation for Idira PAM Self-Hosted Privileged Session Manager (PSM).",
+    "The flaw lets a user with access to server logs view sensitive information.",
+    "IT teams running Idira PAM Self-Hosted PSM may want to review which users can read server logs. The advisory's product status note refers to upgrading."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Palo Alto Networks Security Advisories",
+    "url": "https://security.paloaltonetworks.com/CVE-2026-0337"
+   },
+   "sourceId": "paloalto-advisories",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "26 technology updates from official sources, updated hourly: Ex-Microsoft executive Joe Belfiore and his son launch a beta of Galileo, an AI chat app that organizes chats imported from ChatGPT, Claude, Gemini, and Copilot; MC1446796: Migrate Free/Busy, MailTips, and Calendar Sharing before EWS depre"
+ "description": "27 technology updates from official sources, updated hourly: Ex-Microsoft executive Joe Belfiore and his son launch a beta of Galileo, an AI chat app that organizes chats imported from ChatGPT, Claude, Gemini, and Copilot; MC1446796: Migrate Free/Busy, MailTips, and Calendar Sharing before EWS depre"
 }

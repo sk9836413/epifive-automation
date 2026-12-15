@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-15T22:44:02.947Z",
+ "lastScan": "2026-12-15T23:43:59.947Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -13889,6 +13889,77 @@
    "status": "below",
    "hash": "833995ce",
    "story": "ai:claude haiku 5.5:release"
+  },
+  "https://blogs.vmware.com/load-balancing/2026/12/15/deconstructing-nemesiis-cve-2026-142748-how-the-exploit-works-and-how-to-stop-it-with-avi-waf-and-vdefend": {
+   "title": "Deconstructing NemesIIS (CVE-2026-142748): How the Exploit Works and How to Stop It with Avi WAF and vDefend",
+   "link": "https://blogs.vmware.com/load-balancing/2026/12/15/deconstructing-nemesiis-cve-2026-142748-how-the-exploit-works-and-how-to-stop-it-with-avi-waf-and-vdefend/",
+   "source": "vmware-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-15T22:41:40.000Z",
+   "updated": null,
+   "summary": "Microsoft released the December 8 .NET Framework update, and a public proof of concept appeared the same day. Exploitation in the wild was seen on December 9, and CISA added CVE-2026-142748 (NemesIIS) to the KEV catalog that day with a federal deadline of December 12. The flaw was found by Adam Kues",
+   "first": "2026-12-15T23:43:59.947Z",
+   "score": 1,
+   "reasons": [
+    "-1 source vmware-blog",
+    "+2 user steps \"How to\""
+   ],
+   "status": "below",
+   "hash": "498ed5b4"
+  },
+  "https://salesforce.com/blog/commerce-ai-discovery-to-purchase": {
+   "title": "Does AI recommend your brand? Here’s how to show up and convert",
+   "link": "https://www.salesforce.com/blog/commerce-ai-discovery-to-purchase/",
+   "source": "salesforce-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-15T23:18:14.000Z",
+   "updated": null,
+   "summary": "Manual filtering, refinements, and keyword search are no longer the only way — or even the first way — to find products online. Whether they’re searching for a merino wool sweater or a…",
+   "first": "2026-12-15T23:43:59.947Z",
+   "score": 1,
+   "reasons": [
+    "-1 source salesforce-blog",
+    "+2 user steps \"how to\""
+   ],
+   "status": "below",
+   "hash": "5647a7c3"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/ses-mail-manager-smtp-relay-logs": {
+   "title": "Amazon SES Mail Manager now logs SMTP relay rejections",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ses-mail-manager-smtp-relay-logs/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-15T08:00:00.000Z",
+   "updated": null,
+   "summary": "Amazon Simple Email Service (SES) Mail Manager rule set logs now identify each recipient that a destination mail server rejects during an SMTP relay action, and include details about the resources each rule action used. SES Mail Manager provides a centralized gateway to manage inbound and outbound e",
+   "first": "2026-12-15T23:43:59.947Z",
+   "score": -2,
+   "reasons": [
+    "-2 source aws-whats-new"
+   ],
+   "status": "below",
+   "hash": "69c6d4b"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-lustre-cloudwatch-metrics": {
+   "title": "Amazon FSx for Lustre improves observability of automatic export and import with new Amazon CloudWatch metrics",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-lustre-cloudwatch-metrics/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-15T08:00:00.000Z",
+   "updated": null,
+   "summary": "Amazon FSx for Lustre now provides four additional Amazon CloudWatch metrics for automatic export and import on data repository associations (DRAs). With these metrics, you gain visibility into how many exports and imports have completed successfully, and how many failed. Amazon FSx for Lustre provi",
+   "first": "2026-12-15T23:43:59.947Z",
+   "score": 0,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 user steps \"You can\""
+   ],
+   "status": "below",
+   "hash": "d5ce08f"
   }
  },
  "devices": {
