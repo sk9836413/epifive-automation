@@ -33,3 +33,4 @@
 - 2026-12-12 | how-to-check-laptop-specs-windows-11-mac | slides 7 (planned) | fb: https://www.facebook.com/1428744796978054_122132449161497479 | ig: https://www.instagram.com/p/Dg1r6TNjF9K/
 - 2026-12-13 | chatgpt-team-vs-claude-team-vs-gemini-business-pricing | slides 8 (planned) | fb: https://www.facebook.com/1428744796978054_122132693469497479 | ig: https://www.instagram.com/p/Dg4RElbjCmG/
 - 2026-12-14 | laptop-plugged-in-not-charging-fix | slides 8 (planned) | fb: https://www.facebook.com/1428744796978054_122132948619497479 | ig: https://www.instagram.com/p/Dg60r0sjWaT/
+- 2026-12-15 | iphone-backup-icloud-vs-computer-restore | slides 8 (planned) | fb: https://www.facebook.com/1428744796978054_122133191943497479 | ig: https://www.instagram.com/p/Dg9asFcESKv/
