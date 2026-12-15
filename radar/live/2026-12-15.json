@@ -2,7 +2,7 @@
  "date": "2026-12-15",
  "title": "Tech news today, 15 December 2026",
  "published": "2026-12-14T18:44:09.217Z",
- "updated": "2026-12-15T12:43:58.516Z",
+ "updated": "2026-12-15T13:16:58.508Z",
  "items": [
   {
    "id": "4c814d63",
@@ -1088,7 +1088,63 @@
    "ai": null,
    "score": 4,
    "story": null
+  },
+  {
+   "id": "d0cc5e0a",
+   "key": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+   "time": "2026-12-15T12:35:00.000Z",
+   "seen": "2026-12-15T13:16:58.508Z",
+   "kind": "security",
+   "tier": 1,
+   "headline": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+   "summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication controls and access restricted resources on the appliance. Successful exploitation of the flaw",
+   "lines": [
+    "Reported by The Hacker News: a suspected AI agent is exploiting a newly patched critical flaw in Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber.",
+    "The flaw, CVE-2026-141110 (CVSS score: 9.4), allows an unauthenticated attacker to bypass authentication controls and access restricted resources on the appliance.",
+    "IT teams running Citrix NetScaler SVM should confirm they have the patch, since the flaw can be exploited without authentication."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 11,
+   "story": null
+  },
+  {
+   "id": "ad7296c5",
+   "key": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+   "time": "2026-12-15T12:40:00.000Z",
+   "seen": "2026-12-15T13:16:58.508Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+   "summary": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the first alert. Did someone grant an attacker access to a corporate account? Did the loader launch another payload? ANY.RUN’s 2026 Threat",
+   "lines": [
+    "Reported by The Hacker News: by Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN's data.",
+    "Loaders also overtook infostealers in the broader 2026 rankings.",
+    "For SOC teams, both shifts make it more important to establish what happened after the first alert, such as whether an attacker gained access to a corporate account or a loader launched another payload."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 5,
+   "story": null
   }
  ],
- "description": "37 technology updates from official sources, updated hourly: Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers; Perplexity CEO Aravind Srinivas says the AI search startup closed a round \"with substantial backing\" from Nvidia at a $35B valuation, up from $20B in A"
+ "description": "39 technology updates from official sources, updated hourly: Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack; Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers; Perplexity CEO Aravind Srinivas says the AI search start"
 }
