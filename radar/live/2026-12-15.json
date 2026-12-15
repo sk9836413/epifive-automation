@@ -2,7 +2,7 @@
  "date": "2026-12-15",
  "title": "Tech news today, 15 December 2026",
  "published": "2026-12-14T18:44:09.217Z",
- "updated": "2026-12-15T16:43:58.401Z",
+ "updated": "2026-12-15T17:43:57.583Z",
  "items": [
   {
    "id": "4c814d63",
@@ -1455,7 +1455,442 @@
    "ai": null,
    "score": 8,
    "story": null
+  },
+  {
+   "id": "e34f4483",
+   "key": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cost-categories-amazon-bedrock",
+   "time": "2026-12-15T14:37:00.000Z",
+   "seen": "2026-12-15T17:43:57.583Z",
+   "kind": "ai-model",
+   "tier": 2,
+   "headline": "AWS Cost Categories now supports Amazon Bedrock product attributes",
+   "summary": "AWS Cost Categories now supports Amazon Bedrock product attributes in cost category rules, so you can assign Bedrock costs by model, model provider, inference type, and feature. These are the same attributes available in AWS Cost Explorer, AWS Budgets, and AWS Cost Management Dashboards. Rules that use them map Bedrock spend to your business units, with results in Cost Explorer, Budgets, and the AWS Cost and Usage Report (CUR). With this launch, finance teams can allocate spend on each model or provider to the teams using it. The attributes include model (such as Claude Sonnet 5), model provider (such as Anthropic), inference type (such as input tokens), and feature (such as batch inference)",
+   "lines": [
+    "AWS Cost Categories now supports Amazon Bedrock product attributes in cost category rules, so you can assign Bedrock costs by model, model provider, inference type, and feature.",
+    "The attributes are the same ones available in AWS Cost Explorer, AWS Budgets, and AWS Cost Management Dashboards.",
+    "Rules that use these attributes map Bedrock spend to business units, with results in Cost Explorer, Budgets, and the AWS Cost and Usage Report (CUR).",
+    "Finance teams can allocate spend on each model or provider to the teams that use it."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "AWS What's New",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cost-categories-amazon-bedrock/"
+   },
+   "sourceId": "aws-whats-new",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": {
+    "model": "Claude Sonnet 5",
+    "kind": "release"
+   },
+   "score": 6,
+   "story": "ai:claude sonnet 5:release"
+  },
+  {
+   "id": "f3645ea2",
+   "key": "https://gemini.google/us/release-notes#2026-12-15-try-computer-use-in-the-gemini-app-for-mac-for-free",
+   "time": "2026-12-15T12:00:00.000Z",
+   "seen": "2026-12-15T17:43:57.583Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Try computer use in the Gemini app for Mac for free",
+   "summary": "What: Offload tedious, multi-step desktop chores without giving up your screen. Computer use in the Gemini app for Mac is expanding beyond paid plans so free users can have Gemini handle repetitive work across local files, desktop apps, and the web—like pulling specs from a PDF to fill out web forms and compare shipping quotes, batch-editing portraits in your photo editor, or checking prices and staging draft resale listings from a folder of photos. Everything runs in its own virtual display so",
+   "lines": [
+    "Computer use in the Gemini app for Mac is expanding beyond paid plans so free users can have Gemini handle repetitive work across local files, desktop apps, and the web.",
+    "Examples include pulling specs from a PDF to fill out web forms, batch-editing portraits in a photo editor, and staging draft resale listings from a folder of photos."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Gemini app release notes",
+    "url": "https://gemini.google/us/release-notes/#2026-12-15-try-computer-use-in-the-gemini-app-for-mac-for-free"
+   },
+   "sourceId": "gemini-release-notes",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 5,
+   "story": null
+  },
+  {
+   "id": "247c149d",
+   "key": "https://gemini.google/us/release-notes#2026-12-15-mini-chat-connected-local-folders-and-screen-sharing-come-to",
+   "time": "2026-12-15T12:00:00.000Z",
+   "seen": "2026-12-15T17:43:57.583Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Mini chat, connected local folders, and screen sharing come to the Gemini app for Windows",
+   "summary": "Explore the latest updates from Gemini Apps - including improvements in generative AI capabilities, expanded access, and more. 2026.12.15 Try computer use in the Gemini app for Mac for free What: Offload tedious, multi-step desktop chores without giving up your screen. Computer use in the Gemini app for Mac is expanding beyond paid plans so free users can have Gemini handle repetitive work across local files, desktop apps, and the web—like pulling specs from a PDF to fill out web forms and compare shipping quotes, batch-editing portraits in your photo editor, or checking prices and staging draft resale listings from a folder of photos. Everything runs in its own virtual display so your scree",
+   "lines": [
+    "Mini chat, connected local folders, and screen sharing come to the Gemini app for Windows.",
+    "The release notes entry is dated 2026.12.15.",
+    "IT teams supporting Windows users may want to review these features during rollout planning."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Gemini app release notes",
+    "url": "https://gemini.google/us/release-notes/#2026-12-15-mini-chat-connected-local-folders-and-screen-sharing-come-to"
+   },
+   "sourceId": "gemini-release-notes",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 5,
+   "story": null
+  },
+  {
+   "id": "09414b4b",
+   "key": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
+   "time": "2026-12-15T17:30:00.000Z",
+   "seen": "2026-12-15T17:43:57.583Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "How Gemini 4 is helping scientists accelerate their research",
+   "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+   "lines": [
+    "Google's Gemini app blog describes how Gemini 4 and Google Antigravity are accelerating discovery in science.",
+    "The examples cover quantum physics, protein biology, and scientific simulation."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Google: Gemini app blog",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+   },
+   "sourceId": "gemini-blog",
+   "reported": false,
+   "also": [
+    "google-keyword"
+   ],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 5,
+   "story": null
+  },
+  {
+   "id": "af00cd8f",
+   "key": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-15-lyria-4-lyria-4-generally-available-ga",
+   "time": "2026-12-15T12:00:00.000Z",
+   "seen": "2026-12-15T17:43:57.583Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Lyria 4 (lyria-4) generally available (GA)",
+   "summary": "Released Lyria 4 (lyria-4) on the paid tier (no free tier) at $0.10 per request, including each edit turn. Lyria 4 generates 48 kHz stereo full-length songs (roughly 45 seconds to 5 minutes) with default MP3 output and opt-in uncompressed 48 kHz WAV output, and adds: * Instrumental audio references: Condition new songs on a purely instrumental WAV or MP3 clip (3 seconds minimum, up to ~5 minutes uploaded, ~30-second style window), or edit an uploaded instrumental track directly. * Iterative song and stem editing: Extend tracks, inpaint specific time windows, restyle or cover songs, edit or translate lyrics, and isolate, add, remove, or swap single stems across turns by using previous_interac",
+   "lines": [
+    "Lyria 4 (lyria-4) is now generally available and was released on the paid tier, with no free tier.",
+    "Pricing is $0.10 per request, including each edit turn.",
+    "The model generates 48 kHz stereo full-length songs of roughly 45 seconds to 5 minutes, with default MP3 output and opt-in uncompressed 48 kHz WAV output.",
+    "It adds instrumental audio references and iterative song and stem editing, including extending tracks, inpainting time windows, and editing lyrics."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Gemini API release notes",
+    "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-15-lyria-4-lyria-4-generally-available-ga"
+   },
+   "sourceId": "gemini-api-changelog",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 5,
+   "story": null
+  },
+  {
+   "id": "c5ad4768",
+   "key": "https://gemini.google/us/release-notes#2026-12-15-connect-apple-mail-notes-reminders-calendar-and-messages-in-",
+   "time": "2026-12-15T12:00:00.000Z",
+   "seen": "2026-12-15T17:43:57.583Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Connect Apple Mail, Notes, Reminders, Calendar, and Messages in the Gemini app for Mac",
+   "summary": "What: Gemini now connects directly to Apple Mail, Notes, Reminders, Calendar, and Messages—helping you stay on top of buried threads, turn rough notes into plans, and draft replies before anything slips through the cracks. Pull promised follow-ups from recent texts and emails straight into Reminders, turn travel details in Notes into Calendar events, or cross-check tomorrow’s meetings with your Notes to draft quick prep emails.",
+   "lines": [
+    "Gemini now connects directly to Apple Mail, Notes, Reminders, Calendar, and Messages in the Gemini app for Mac.",
+    "Examples include pulling follow-ups from recent texts and emails into Reminders, turning travel details in Notes into Calendar events, and drafting prep emails from meeting notes.",
+    "Business users can use these connections to track follow-ups and draft replies from everyday mail, task, and calendar apps on Mac."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Gemini app release notes",
+    "url": "https://gemini.google/us/release-notes/#2026-12-15-connect-apple-mail-notes-reminders-calendar-and-messages-in-"
+   },
+   "sourceId": "gemini-release-notes",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "2067d420",
+   "key": "https://gemini.google/us/release-notes#2026-12-15-create-ready-to-use-files-across-formats-and-work-side-by-si",
+   "time": "2026-12-15T12:00:00.000Z",
+   "seen": "2026-12-15T17:43:57.583Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Create ready-to-use files across formats and work side by side in the Gemini app for Mac",
+   "summary": "What: Go straight from connected folders, CSVs, notes, and PDFs to finished docs, decks, spreadsheets, PDFs, and interactive web apps—whether you work in Google Workspace or downloadable formats (.docx, .pptx, .xlsx, .csv, .md, .pdf). Turn raw sales exports into a formatted PowerPoint deck, summarize contractor quotes into a comparison spreadsheet, or build a quick interactive calculator in chat. Gemini-generated files open in a tabbed workspace beside your chat—with native macOS previews for ge",
+   "lines": [
+    "The Gemini app for Mac can create finished docs, decks, spreadsheets, PDFs, and interactive web apps from connected folders, CSVs, notes, and PDFs.",
+    "Supported formats include .docx, .pptx, .xlsx, .csv, .md, and .pdf, for work in Google Workspace or downloadable formats.",
+    "Generated files open in a tabbed workspace beside the chat."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Gemini app release notes",
+    "url": "https://gemini.google/us/release-notes/#2026-12-15-create-ready-to-use-files-across-formats-and-work-side-by-si"
+   },
+   "sourceId": "gemini-release-notes",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "e52427ce",
+   "key": "https://anthropic.com/news/disrupting-deceptive-recruitment-russia",
+   "time": "2026-12-15T00:00:00.000Z",
+   "seen": "2026-12-15T17:43:57.583Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+   "summary": "How a Russia-based operation misused Claude to deceptively recruit foreign nationals for the war in Ukraine, and how we disrupted it.",
+   "lines": [
+    "Anthropic News describes how a Russia-based operation misused Claude to deceptively recruit foreign nationals for the war in Ukraine.",
+    "Anthropic also describes how it disrupted the operation.",
+    "IT and security teams may want to note that AI tools can be misused in deceptive recruitment campaigns."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Anthropic News",
+    "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+   },
+   "sourceId": "anthropic-news",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "9bb2f918",
+   "key": "https://claude.com/resources/articles/salesforce-in-claude",
+   "time": "2026-12-15T12:00:00.000Z",
+   "seen": "2026-12-15T17:43:57.583Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Bringing Salesforce into Claude",
+   "summary": "Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with our new Salesforce in Claude plugin.",
+   "lines": [
+    "Anthropic introduces a Salesforce in Claude plugin.",
+    "Sellers can use it to research companies, prep for calls, review pipeline, and draft CRM updates.",
+    "Sales teams may find it relevant for pipeline review and CRM update workflows."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Claude by Anthropic: articles (product updates)",
+    "url": "https://claude.com/resources/articles/salesforce-in-claude"
+   },
+   "sourceId": "claude-articles",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "0ccaf31f",
+   "key": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-15-lyria-realtime-shutdown",
+   "time": "2026-12-15T12:00:00.000Z",
+   "seen": "2026-12-15T17:43:57.583Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Lyria RealTime shutdown",
+   "summary": "As announced on December 8, 2026, lyria-realtime-exp and the Live Music API (BidiGenerateMusic endpoint) were shut down. The lyria-realtime-exp model is no longer available in the Gemini API or Google AI Studio, and the API doesn't automatically reroute requests. Live Music API sessions fail with WebSocket close errors, REST calls to lyria-realtime-exp return HTTP 4xx errors, and the Google GenAI SDK live.music.connect methods no longer work. Remove or disable calls to lyria-realtime-exp, the Live Music API, and live.music.connect. For non-real-time music generation, use lyria-4, lyria-3.5, or lyria-3-clip-preview. See Generate and edit music with Lyria.",
+   "lines": [
+    "As announced on December 8, 2026, lyria-realtime-exp and the Live Music API (BidiGenerateMusic endpoint) were shut down.",
+    "lyria-realtime-exp is no longer available in the Gemini API or Google AI Studio, and requests are not automatically rerouted.",
+    "Live Music API sessions fail with WebSocket close errors, REST calls return HTTP 4xx errors, and live.music.connect methods in the Google GenAI SDK no longer work.",
+    "Remove or disable calls to these endpoints; for non-real-time music generation, use lyria-4, lyria-3.5, or lyria-3-clip-preview."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Gemini API release notes",
+    "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-15-lyria-realtime-shutdown"
+   },
+   "sourceId": "gemini-api-changelog",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "1cb5cb35",
+   "key": "https://blogs.vmware.com/cloud-foundation/2026/12/15/secure-cloud-native-kubernetes-supply-chain-and-application-delivery-on-vcf",
+   "time": "2026-12-15T17:00:00.000Z",
+   "seen": "2026-12-15T17:43:57.583Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Secure Cloud-Native Kubernetes Supply Chain and Application Delivery on VCF",
+   "summary": "A Production-Ready Blueprint for Cloud-Native Application Delivery with VMware vSphere Kubernetes Service (VKS) Add-ons and Supervisor Services Resources: Broadcom TechDocs — Modern Applications | GitHub — vks-consumption-models/cncf-e2e/connected 10 minute demo by Skand Purohit of the Secure Cloud-Native Kubernetes Supply Chain and Application Delivery on VCF with VKS and CNCF Projects As enterprises standardize on VMware … Continued The post Secure Cloud-Native Kubernetes Supply Chain and Application Delivery on VCF appeared first on VMware Blogs .",
+   "lines": [
+    "VMware by Broadcom published a blueprint for cloud-native application delivery using VMware vSphere Kubernetes Service (VKS) add-ons and Supervisor Services.",
+    "The post includes Broadcom TechDocs and GitHub resources and a 10-minute demo of the approach with VKS and CNCF projects.",
+    "Platform teams standardizing on Kubernetes may use this as a reference for supply chain and application delivery design."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "VMware by Broadcom Blogs",
+    "url": "https://blogs.vmware.com/cloud-foundation/2026/12/15/secure-cloud-native-kubernetes-supply-chain-and-application-delivery-on-vcf/"
+   },
+   "sourceId": "vmware-blog",
+   "sourceMax": 4,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "5d34572b",
+   "key": "https://cloud.google.com/blog/products/networking/introducing-source-based-nat-rules",
+   "time": "2026-12-15T17:00:00.000Z",
+   "seen": "2026-12-15T17:43:57.583Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Introducing source-based NAT rules: Deterministic egress on one managed gateway",
+   "summary": "Inside a Virtual Private Cloud (VPC), enterprise architectures have grown increasingly modular, isolating microservices, multi-tenant platforms, and GPU/TPU workloads behind strict governance boundaries. Yet at the egress boundary, that internal context disappears. Cloud NAT can steer outbound traffic by destination, but historically, there’s been no native way to select an egress IP address by source, leaving audited payment services, developer sandboxes, AI workloads, and acquired subsidiaries behind a shared pool of IP addresses. Today, we’re announcing that source-based Cloud NAT rules are now generally available for public NAT and in preview for private NAT . You can now deterministical",
+   "lines": [
+    "Google Cloud has made source-based Cloud NAT rules generally available for public NAT and in preview for private NAT.",
+    "The rules let you select an egress IP address by source, which Cloud NAT did not previously support natively.",
+    "Teams with audited payment services, developer sandboxes, or acquired subsidiaries can give each source its own egress IP instead of a shared pool."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Google Cloud Blog",
+    "url": "https://cloud.google.com/blog/products/networking/introducing-source-based-nat-rules/"
+   },
+   "sourceId": "gcloud-blog",
+   "sourceMax": 5,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "02507b40",
+   "key": "https://cloud.google.com/blog/topics/developers-practitioners/run-langgraph-claude-agent-sdk-agents-with-agents-cli",
+   "time": "2026-12-15T17:00:00.000Z",
+   "seen": "2026-12-15T17:43:57.583Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Running LangGraph, Claude Agent SDK, and custom hooks with Agents CLI",
+   "summary": "Most engineering teams do not standardize every AI agent on one framework or language. One team builds with Agent Development Kit (ADK) , where Agents CLI now offers built-in templates across Python, Go, and experimental Java, Kotlin, and TypeScript support. Another brings an existing LangGraph workflow toward production, and a third builds with the Claude Agent SDK. Supporting them all usually pushes platform teams toward awkward workarounds: Maintaining separate evaluation and deployment pipelines for each framework Wrapping the CLI in custom shell scripts that coding agents forget to invoke Forking upstream tooling and absorbing merge overhead on every release Since v1.15.0, Agents CLI fo",
+   "lines": [
+    "The Google Cloud Blog describes running LangGraph, Claude Agent SDK, and custom hooks with Agents CLI.",
+    "Agents CLI now offers built-in templates across Python, Go, and experimental Java, Kotlin, and TypeScript support for Agent Development Kit (ADK).",
+    "Platform teams supporting several agent frameworks can avoid separate pipelines and custom wrappers for each one."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Google Cloud Blog",
+    "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-langgraph-claude-agent-sdk-agents-with-agents-cli/"
+   },
+   "sourceId": "gcloud-blog",
+   "sourceMax": 5,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "e9d4e90c",
+   "key": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+   "time": "2026-12-15T16:22:43.000Z",
+   "seen": "2026-12-15T17:43:57.583Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+   "summary": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository \"plant credential-harvesting hooks in four continuous integration (CI) scripts and patch the repository's own log redactor to let the stolen data through — converting its public GitHub",
+   "lines": [
+    "Reported by The Hacker News: Cybersecurity researchers identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs.",
+    "The malicious commits plant credential-harvesting hooks in four continuous integration (CI) scripts and patch the repository's log redactor to let stolen data through.",
+    "Teams that run GitHub Actions workflows may want to check build logs and CI scripts for exposed credentials."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 9,
+   "story": null
+  },
+  {
+   "id": "b33deab6",
+   "key": "https://engadget.com/2340276/mac-new-purpose-as-home-server",
+   "time": "2026-12-15T17:15:00.000Z",
+   "seen": "2026-12-15T17:43:57.583Z",
+   "kind": "device",
+   "tier": 2,
+   "headline": "Here's how you can give your old Mac mini a new purpose as a home server",
+   "summary": "A retired Mac mini doesn't have to sit in a drawer. With the right setup it can become a low-power home server that earns its keep every day.",
+   "lines": [
+    "Reported by Engadget: a retired Mac mini can be set up as a low-power home server.",
+    "Users with retired Mac hardware may find it useful to repurpose the machine rather than leave it unused."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Engadget",
+    "url": "https://www.engadget.com/2340276/mac-new-purpose-as-home-server/"
+   },
+   "sourceId": "engadget",
+   "sourceMax": 3,
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": {
+    "model": "Apple Mac mini",
+    "brand": "Apple",
+    "category": "desktop",
+    "key": "apple mac mini"
+   },
+   "ai": null,
+   "score": 5,
+   "story": "device:apple mac mini"
   }
  ],
- "description": "50 technology updates from official sources, updated hourly: Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack; Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers; Perplexity CEO Aravind Srinivas says the AI search start"
+ "description": "65 technology updates from official sources, updated hourly: Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack; Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers; Perplexity CEO Aravind Srinivas says the AI search start"
 }

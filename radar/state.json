@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-15T16:43:58.401Z",
+ "lastScan": "2026-12-15T17:43:57.583Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -12260,6 +12260,497 @@
    ],
    "status": "below",
    "hash": "7ae279"
+  },
+  "https://openai.com/business/customer-stories/meesho-code-review-codex": {
+   "title": "How Meesho lets AI clear low-risk pull requests",
+   "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+   "source": "openai-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-15T08:00:00.000Z",
+   "updated": null,
+   "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+   "first": "2026-12-15T17:43:57.583Z",
+   "score": 1,
+   "reasons": [
+    "+2 source openai-news",
+    "+1 niche (codex)",
+    "-2 category (none)"
+   ],
+   "status": "below",
+   "hash": "392f27f6"
+  },
+  "https://gemini.google/us/release-notes#2026-12-15-try-computer-use-in-the-gemini-app-for-mac-for-free": {
+   "title": "Try computer use in the Gemini app for Mac for free",
+   "link": "https://gemini.google/us/release-notes/#2026-12-15-try-computer-use-in-the-gemini-app-for-mac-for-free",
+   "source": "gemini-release-notes",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-15T12:00:00.000Z",
+   "updated": null,
+   "summary": "What: Offload tedious, multi-step desktop chores without giving up your screen. Computer use in the Gemini app for Mac is expanding beyond paid plans so free users can have Gemini handle repetitive work across local files, desktop apps, and the web—like pulling specs from a PDF to fill out web forms",
+   "first": "2026-12-15T17:43:57.583Z",
+   "score": 7,
+   "reasons": [
+    "+1 source gemini-release-notes",
+    "+3 niche (gemini, mac)",
+    "+2 user steps \"users can\"",
+    "+1 plans/price/availability \"free\"",
+    "covered by /blog/gemini-agent-personal-accounts-set-up-availability"
+   ],
+   "status": "duplicate",
+   "hash": "f4a0bc1c",
+   "post": "gemini-agent-personal-accounts-set-up-availability"
+  },
+  "https://gemini.google/us/release-notes#2026-12-15-connect-apple-mail-notes-reminders-calendar-and-messages-in-": {
+   "title": "Connect Apple Mail, Notes, Reminders, Calendar, and Messages in the Gemini app for Mac",
+   "link": "https://gemini.google/us/release-notes/#2026-12-15-connect-apple-mail-notes-reminders-calendar-and-messages-in-",
+   "source": "gemini-release-notes",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-15T12:00:00.000Z",
+   "updated": null,
+   "summary": "What: Gemini now connects directly to Apple Mail, Notes, Reminders, Calendar, and Messages—helping you stay on top of buried threads, turn rough notes into plans, and draft replies before anything slips through the cracks. Pull promised follow-ups from recent texts and emails straight into Reminders",
+   "first": "2026-12-15T17:43:57.583Z",
+   "score": 5,
+   "reasons": [
+    "+1 source gemini-release-notes",
+    "+3 niche (gemini, mac)",
+    "+1 plans/price/availability \"plans\"",
+    "covered by /blog/gemini-agent-personal-accounts-set-up-availability"
+   ],
+   "status": "duplicate",
+   "hash": "87a10044",
+   "post": "gemini-agent-personal-accounts-set-up-availability"
+  },
+  "https://gemini.google/us/release-notes#2026-12-15-create-ready-to-use-files-across-formats-and-work-side-by-si": {
+   "title": "Create ready-to-use files across formats and work side by side in the Gemini app for Mac",
+   "link": "https://gemini.google/us/release-notes/#2026-12-15-create-ready-to-use-files-across-formats-and-work-side-by-si",
+   "source": "gemini-release-notes",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-15T12:00:00.000Z",
+   "updated": null,
+   "summary": "What: Go straight from connected folders, CSVs, notes, and PDFs to finished docs, decks, spreadsheets, PDFs, and interactive web apps—whether you work in Google Workspace or downloadable formats (.docx, .pptx, .xlsx, .csv, .md, .pdf). Turn raw sales exports into a formatted PowerPoint deck, summariz",
+   "first": "2026-12-15T17:43:57.583Z",
+   "score": 5,
+   "reasons": [
+    "+1 source gemini-release-notes",
+    "+4 niche (gemini, google workspace, powerpoint, mac)",
+    "covered by /blog/gemini-agent-personal-accounts-set-up-availability"
+   ],
+   "status": "duplicate",
+   "hash": "c683a2ec",
+   "post": "gemini-agent-personal-accounts-set-up-availability"
+  },
+  "https://gemini.google/us/release-notes#2026-12-15-mini-chat-connected-local-folders-and-screen-sharing-come-to": {
+   "title": "Mini chat, connected local folders, and screen sharing come to the Gemini app for Windows",
+   "link": "https://gemini.google/us/release-notes/#2026-12-15-mini-chat-connected-local-folders-and-screen-sharing-come-to",
+   "source": "gemini-release-notes",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-15T12:00:00.000Z",
+   "updated": null,
+   "summary": "What: Three new desktop features are rolling out on the Gemini app for Windows:",
+   "first": "2026-12-15T17:43:57.583Z",
+   "score": 6,
+   "reasons": [
+    "+1 source gemini-release-notes",
+    "+3 niche (gemini, windows)",
+    "+2 launch \"rolling out\"",
+    "covered by /blog/gemini-agent-personal-accounts-set-up-availability"
+   ],
+   "status": "duplicate",
+   "hash": "f9838676",
+   "post": "gemini-agent-personal-accounts-set-up-availability"
+  },
+  "https://anthropic.com/news/disrupting-deceptive-recruitment-russia": {
+   "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+   "link": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+   "source": "anthropic-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-15T00:00:00.000Z",
+   "updated": null,
+   "summary": "How a Russia-based operation misused Claude to deceptively recruit foreign nationals for the war in Ukraine, and how we disrupted it.",
+   "first": "2026-12-15T17:43:57.583Z",
+   "score": 6,
+   "reasons": [
+    "+1 source anthropic-news",
+    "+4 niche (whatsapp, claude, openai, facebook)",
+    "+1 plans/price/availability \"countries\""
+   ],
+   "status": "below",
+   "hash": "d3fb5516"
+  },
+  "https://claude.com/resources/articles/salesforce-in-claude": {
+   "title": "Bringing Salesforce into Claude",
+   "link": "https://claude.com/resources/articles/salesforce-in-claude",
+   "source": "claude-articles",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-15T12:00:00.000Z",
+   "updated": null,
+   "summary": "Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with our new Salesforce in Claude plugin.",
+   "first": "2026-12-15T17:43:57.583Z",
+   "score": 6,
+   "reasons": [
+    "+1 source claude-articles",
+    "+2 niche (claude)",
+    "+2 user steps \"enable\"",
+    "+1 plans/price/availability \"plan\""
+   ],
+   "status": "below",
+   "hash": "e75f6960"
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science": {
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+   "source": "gemini-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-15T17:30:00.000Z",
+   "updated": null,
+   "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+   "first": "2026-12-15T17:43:57.583Z",
+   "score": 1,
+   "reasons": [
+    "+1 source gemini-blog",
+    "+2 niche (gemini)",
+    "+1 also on google-keyword",
+    "-3 corporate/announcement \"research\""
+   ],
+   "status": "below",
+   "hash": "9432fd88"
+  },
+  "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html": {
+   "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+   "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-15T16:22:43.000Z",
+   "updated": null,
+   "summary": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository \"plant credential-harvesting hooks in four continuous integration (CI) scripts and patc",
+   "first": "2026-12-15T17:43:57.583Z",
+   "score": 9,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"Supply Chain Attack\"",
+    "+3 major platform (github)",
+    "+2 user action \"patch\""
+   ],
+   "status": "below",
+   "hash": "1cd462c1"
+  },
+  "https://ai.google.dev/gemini-api/docs/changelog#2026-12-15-lyria-4-lyria-4-generally-available-ga": {
+   "title": "Lyria 4 (lyria-4) generally available (GA)",
+   "link": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-15-lyria-4-lyria-4-generally-available-ga",
+   "source": "gemini-api-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-15T12:00:00.000Z",
+   "updated": null,
+   "summary": "Released Lyria 4 (lyria-4) on the paid tier (no free tier) at $0.10 per request, including each edit turn. Lyria 4 generates 48 kHz stereo full-length songs (roughly 45 seconds to 5 minutes) with default MP3 output and opt-in uncompressed 48 kHz WAV output, and adds: * Instrumental audio references:",
+   "first": "2026-12-15T17:43:57.583Z",
+   "score": 6,
+   "reasons": [
+    "+1 niche (windows)",
+    "+2 launch \"generally available\"",
+    "+2 user steps \"opt-in\"",
+    "+1 plans/price/availability \"paid\"",
+    "+1 launch in the headline",
+    "-1 in /news 2026-12-04-nginx-windows-boot-autopatch-finesse",
+    "covered by /blog/gemini-api-tool-retrieval-set-up"
+   ],
+   "status": "duplicate",
+   "hash": "f219c21c",
+   "news": "2026-12-04-nginx-windows-boot-autopatch-finesse",
+   "post": "gemini-api-tool-retrieval-set-up"
+  },
+  "https://ai.google.dev/gemini-api/docs/changelog#2026-12-15-lyria-realtime-shutdown": {
+   "title": "Lyria RealTime shutdown",
+   "link": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-15-lyria-realtime-shutdown",
+   "source": "gemini-api-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-15T12:00:00.000Z",
+   "updated": null,
+   "summary": "As announced on December 8, 2026, lyria-realtime-exp and the Live Music API (BidiGenerateMusic endpoint) were shut down. The lyria-realtime-exp model is no longer available in the Gemini API or Google AI Studio, and the API doesn't automatically reroute requests. Live Music API sessions fail with We",
+   "first": "2026-12-15T17:43:57.583Z",
+   "score": 5,
+   "reasons": [
+    "+2 niche (gemini)",
+    "+2 launch \"available in\"",
+    "+2 user steps \"disable\"",
+    "-1 in /news 2026-12-04-nginx-windows-boot-autopatch-finesse",
+    "covered by /blog/gemini-api-tool-retrieval-set-up"
+   ],
+   "status": "duplicate",
+   "hash": "16d2ee54",
+   "news": "2026-12-04-nginx-windows-boot-autopatch-finesse",
+   "post": "gemini-api-tool-retrieval-set-up"
+  },
+  "https://blog.google/company-news/outreach-and-initiatives/google-org/cultureseeds": {
+   "title": "Helping AI understand people in their own languages and cultures",
+   "link": "https://blog.google/company-news/outreach-and-initiatives/google-org/cultureseeds/",
+   "source": "google-keyword",
+   "topic": "how-to-tips",
+   "category": "launch",
+   "date": "2026-12-15T17:00:00.000Z",
+   "updated": null,
+   "summary": "Google.org is providing $1 million to CultureSEEDS, a cohort developing AI evaluations grounded in different languages and cultures.",
+   "first": "2026-12-15T17:43:57.583Z",
+   "score": 1,
+   "reasons": [
+    "+1 plans/price/availability \"$1\""
+   ],
+   "status": "below",
+   "hash": "2cb647ab"
+  },
+  "https://blogs.vmware.com/cloud-foundation/2026/12/15/secure-cloud-native-kubernetes-supply-chain-and-application-delivery-on-vcf": {
+   "title": "Secure Cloud-Native Kubernetes Supply Chain and Application Delivery on VCF",
+   "link": "https://blogs.vmware.com/cloud-foundation/2026/12/15/secure-cloud-native-kubernetes-supply-chain-and-application-delivery-on-vcf/",
+   "source": "vmware-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-15T17:00:00.000Z",
+   "updated": null,
+   "summary": "A Production-Ready Blueprint for Cloud-Native Application Delivery with VMware vSphere Kubernetes Service (VKS) Add-ons and Supervisor Services Resources: Broadcom TechDocs — Modern Applications | GitHub — vks-consumption-models/cncf-e2e/connected 10 minute demo by Skand Purohit of the Secure Cloud-",
+   "first": "2026-12-15T17:43:57.583Z",
+   "score": -1,
+   "reasons": [
+    "-1 source vmware-blog"
+   ],
+   "status": "below",
+   "hash": "4c65654"
+  },
+  "https://blogs.vmware.com/explore/save-the-registration-date": {
+   "title": "Save the Registration Date for Las Vegas",
+   "link": "https://blogs.vmware.com/explore/save-the-registration-date/",
+   "source": "vmware-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-15T12:00:00.000Z",
+   "updated": null,
+   "summary": "If your calendar rhythm usually involves heading to the desert in the late summer, it is time for a quick update. The VMware Explore 2027 flagship event is moving to the spring. Join us at VMware Explore Las Vegas | Resorts WorldMay 10 – 13, 2027 While the season and the venue are brand new, … Conti",
+   "first": "2026-12-15T17:43:57.583Z",
+   "score": -1,
+   "reasons": [
+    "-1 source vmware-blog"
+   ],
+   "status": "below",
+   "hash": "22914d"
+  },
+  "https://digitalocean.com/blog/agent-swarms-tool-call-latency": {
+   "title": "Agent swarm tool call latency adds up: How we cut overhead",
+   "link": "https://www.digitalocean.com/blog/agent-swarms-tool-call-latency",
+   "source": "digitalocean-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-15T16:48:10.880Z",
+   "updated": "2026-12-15T16:48:10.880Z",
+   "summary": "In our December 2026 tests of one GitHub operation, DigitalOcean Action Gateway added 58% less tail (p95) latency overhead than Composio and 70% less than Nango. Pricing starts at $0.10 per 1,000 tool calls. As agentic systems move from a single agent operated by a human to swarms of agents working ",
+   "first": "2026-12-15T17:43:57.583Z",
+   "score": 2,
+   "reasons": [
+    "-1 source digitalocean-blog",
+    "+2 niche (openai, agent)",
+    "+1 plans/price/availability \"Pricing\""
+   ],
+   "status": "below",
+   "hash": "6eec75b4"
+  },
+  "https://cloud.google.com/blog/products/networking/introducing-source-based-nat-rules": {
+   "title": "Introducing source-based NAT rules: Deterministic egress on one managed gateway",
+   "link": "https://cloud.google.com/blog/products/networking/introducing-source-based-nat-rules/",
+   "source": "gcloud-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-15T17:00:00.000Z",
+   "updated": null,
+   "summary": "Inside a Virtual Private Cloud (VPC), enterprise architectures have grown increasingly modular, isolating microservices, multi-tenant platforms, and GPU/TPU workloads behind strict governance boundaries. Yet at the egress boundary, that internal context disappears. Cloud NAT can steer outbound traff",
+   "first": "2026-12-15T17:43:57.583Z",
+   "score": 4,
+   "reasons": [
+    "-1 source gcloud-blog",
+    "+2 launch \"Introducing\"",
+    "+2 user steps \"You can\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "a3255fde"
+  },
+  "https://cloud.google.com/blog/products/databases/semantic-caching-with-memorystore-for-valkey-on-google-cloud": {
+   "title": "Optimizing token usage with semantic caching",
+   "link": "https://cloud.google.com/blog/products/databases/semantic-caching-with-memorystore-for-valkey-on-google-cloud/",
+   "source": "gcloud-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-15T17:00:00.000Z",
+   "updated": null,
+   "summary": "As AI applications move from development to production, companies need a more reliable infrastructure to support them. Users expect faster performance, and leadership needs to control costs. Semantic caching lets systems handle high-volume queries efficiently, delivering consistent results without c",
+   "first": "2026-12-15T17:43:57.583Z",
+   "score": -1,
+   "reasons": [
+    "-1 source gcloud-blog"
+   ],
+   "status": "below",
+   "hash": "b960e726"
+  },
+  "https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn": {
+   "title": "Is your website AI-crawler ready? How to optimize content so bots can read it",
+   "link": "https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn/",
+   "source": "gcloud-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-15T17:00:00.000Z",
+   "updated": null,
+   "summary": "For twenty-five years, the contract between websites and crawlers was simple: a bot indexes your HTML, ranks it against competitors, and hands a human ten blue links to click. That was SEO. That contract is breaking. AI answer engines, the LLM-powered assistants and search experiences now mediating ",
+   "first": "2026-12-15T17:43:57.583Z",
+   "score": 1,
+   "reasons": [
+    "-1 source gcloud-blog",
+    "+2 user steps \"How to\""
+   ],
+   "status": "below",
+   "hash": "c3fe1e29"
+  },
+  "https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud": {
+   "title": "Query Google Maps Platform Geospatial Analytics in BigQuery with AI agents and skills",
+   "link": "https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud/",
+   "source": "gcloud-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-15T17:00:00.000Z",
+   "updated": null,
+   "summary": "BigQuery allows LLMs to query massive spatial datasets with ease. And with Google Maps Platform Geospatial Analytics datasets, you can unlock the full value of geospatial insights that involve workflows that go beyond generating a single SQL query. Geospatial Analytics brings three datasets into Big",
+   "first": "2026-12-15T17:43:57.583Z",
+   "score": 3,
+   "reasons": [
+    "-1 source gcloud-blog",
+    "+2 niche (google maps, agents)",
+    "+2 user steps \"you can\""
+   ],
+   "status": "below",
+   "hash": "238493f3"
+  },
+  "https://cloud.google.com/blog/topics/developers-practitioners/run-langgraph-claude-agent-sdk-agents-with-agents-cli": {
+   "title": "Running LangGraph, Claude Agent SDK, and custom hooks with Agents CLI",
+   "link": "https://cloud.google.com/blog/topics/developers-practitioners/run-langgraph-claude-agent-sdk-agents-with-agents-cli/",
+   "source": "gcloud-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-15T17:00:00.000Z",
+   "updated": null,
+   "summary": "Most engineering teams do not standardize every AI agent on one framework or language. One team builds with Agent Development Kit (ADK) , where Agents CLI now offers built-in templates across Python, Go, and experimental Java, Kotlin, and TypeScript support. Another brings an existing LangGraph work",
+   "first": "2026-12-15T17:43:57.583Z",
+   "score": 1,
+   "reasons": [
+    "-1 source gcloud-blog",
+    "+3 niche (claude, agent)",
+    "-1 narrow audience \"SDK\""
+   ],
+   "status": "below",
+   "hash": "b962f4c7"
+  },
+  "https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke": {
+   "title": "How Snap cut reinforcement learning time 2.7x on GKE — with the same GPUs",
+   "link": "https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/",
+   "source": "gcloud-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-15T17:00:00.000Z",
+   "updated": null,
+   "summary": "Snap aims to help people discover relevant content and connect with friends on Snapchat. This case study focuses on improving the computational efficiency of a video recommendation model used in the recommendation workflow. Generative retrieval is one component of the video recommendation workflow, ",
+   "first": "2026-12-15T17:43:57.583Z",
+   "score": -1,
+   "reasons": [
+    "-1 source gcloud-blog"
+   ],
+   "status": "below",
+   "hash": "e14acf13"
+  },
+  "https://mc.merill.net/message/MC1574658": {
+   "title": "MC1574658: Reactions support for 100,000 person Events",
+   "link": "https://mc.merill.net/message/MC1574658",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-15T17:11:16.000Z",
+   "updated": null,
+   "summary": "Users in Microsoft 365 events with up to 100,000 participants can now send and see reactions. This feature will roll out worldwide from mid to late January 2027. No action is required, but updating internal documentation is recommended. No compliance issues identified.",
+   "first": "2026-12-15T17:43:57.583Z",
+   "score": -1,
+   "reasons": [
+    "-2 source mc-merill",
+    "+2 niche (microsoft 365)",
+    "+2 launch \"roll out\"",
+    "-3 corporate/announcement \"Events\""
+   ],
+   "status": "below",
+   "hash": "7fac3ffd"
+  },
+  "https://mc.merill.net/message/MC1464926": {
+   "title": "MC1464926: Upcoming changes to classic publishing sites, classic user-created pages and custom scripting in SharePoint Online",
+   "link": "https://mc.merill.net/message/MC1464926",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-15T17:08:37.000Z",
+   "updated": null,
+   "summary": "Microsoft will disable creation of classic publishing sites and pages in SharePoint Online starting March 1, 2027, and make existing classic user-created pages read-only by October 1, 2028. Custom scripting will be disabled. Organizations should assess usage and plan phased modernization to modern S",
+   "first": "2026-12-15T17:43:57.583Z",
+   "score": 2,
+   "reasons": [
+    "-2 source mc-merill",
+    "+1 niche (sharepoint)",
+    "+2 user steps \"disable\"",
+    "+1 plans/price/availability \"plan\""
+   ],
+   "status": "below",
+   "hash": "df976aa8"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cost-categories-amazon-bedrock": {
+   "title": "AWS Cost Categories now supports Amazon Bedrock product attributes",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cost-categories-amazon-bedrock/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-15T14:37:00.000Z",
+   "updated": null,
+   "summary": "AWS Cost Categories now supports Amazon Bedrock product attributes in cost category rules, so you can assign Bedrock costs by model, model provider, inference type, and feature. These are the same attributes available in AWS Cost Explorer, AWS Budgets, and AWS Cost Management Dashboards. Rules that ",
+   "first": "2026-12-15T17:43:57.583Z",
+   "score": 5,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 niche (claude)",
+    "+2 launch \"now supports\"",
+    "+2 user steps \"you can\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "71842834",
+   "story": "ai:claude sonnet 5:release"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/quick-bi-migration-skill": {
+   "title": "AWS Quick adds BI migration skill for Tableau and Power BI dashboards",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/quick-bi-migration-skill/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-14T08:00:00.000Z",
+   "updated": null,
+   "summary": "AWS Quick now includes BI migration, a built-in skill that rebuilds your Tableau and Power BI dashboards as analyses using datasets you already have in Quick. This helps reduce the manual work of rebuilding each dashboard by hand. To migrate a dashboard, upload an exported Tableau workbook or Power ",
+   "first": "2026-12-15T17:43:57.583Z",
+   "score": 1,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 user steps \"migration\"",
+    "+1 plans/price/availability \"plan\""
+   ],
+   "status": "below",
+   "hash": "a6bf23f4"
   }
  },
  "devices": {
@@ -12349,16 +12840,15 @@
     "Reuters",
     "Ars Technica",
     "ZDNet",
-    "BleepingComputer",
-    "The Hacker News"
+    "BleepingComputer"
    ],
    "techmeme": false,
    "category": "incident",
    "topic": "security-identity",
    "parkOnly": false,
-   "last": "2026-12-15T09:27:00.000Z",
-   "date": "2026-12-15T09:27:00.000Z",
-   "score": 13,
+   "last": "2026-12-14T17:53:23.000Z",
+   "date": "2026-12-14T17:53:23.000Z",
+   "score": 12,
    "post": "exchange-server-cve-2026-145693-owa-xss-mitigation"
   },
   "milestone:google|7691bbfb": {
@@ -12644,6 +13134,28 @@
    "last": "2026-12-15T11:05:00.000Z",
    "date": "2026-12-15T11:05:00.000Z",
    "score": 11
+  },
+  "milestone:nvidia|18e8e95e": {
+   "first": "2026-12-15T17:25:00.000Z",
+   "decision": "covered",
+   "key": "milestone:nvidia",
+   "title": "Nvidia releases Nemotron 3.5 Decision, an open 8.5B-parameter decision model built on Mistral with a 128K context window and fast and accurate modes",
+   "titles": [
+    "Nvidia releases Nemotron 3.5 Decision, an open 8.5B-parameter decision model built on Mistral with a 128K context window and fast and accurate modes"
+   ],
+   "links": [
+    "https://thenewstack.io/nvidia-nemotron-decision-model/"
+   ],
+   "link": "https://thenewstack.io/nvidia-nemotron-decision-model/",
+   "outlets": [],
+   "techmeme": true,
+   "category": "launch",
+   "topic": "ai-automation",
+   "parkOnly": false,
+   "last": "2026-12-15T17:25:00.000Z",
+   "date": "2026-12-15T17:25:00.000Z",
+   "score": 11,
+   "post": "nvidia-open-models-nemotron-4-enterprise-guide"
   }
  },
  "missedCheck": {
