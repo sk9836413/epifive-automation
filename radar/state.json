@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-15T14:43:57.475Z",
+ "lastScan": "2026-12-15T15:43:58.989Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -11883,6 +11883,80 @@
    ],
    "status": "below",
    "hash": "dfd86952"
+  },
+  "https://apple.com/newsroom/2026/12/apple-music-introduces-selfie-sing": {
+   "title": "Apple Music introduces Selfie Sing",
+   "link": "https://www.apple.com/newsroom/2026/12/apple-music-introduces-selfie-sing/",
+   "source": "apple-newsroom",
+   "topic": "mobiles",
+   "category": "launch",
+   "date": "2026-12-15T14:59:07.243Z",
+   "updated": "2026-12-15T14:59:07.243Z",
+   "summary": "Apple Music released its highly anticipated Selfie Sing feature, which lets users perform select tracks, capture the moment, and share it with friends.",
+   "first": "2026-12-15T15:43:58.989Z",
+   "score": 4,
+   "reasons": [
+    "+1 source apple-newsroom",
+    "+2 launch \"introduces\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "dea8302"
+  },
+  "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026": {
+   "title": "How scientists really use AI, according to new data",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+   "source": "gemini-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-15T15:00:00.000Z",
+   "updated": null,
+   "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+   "first": "2026-12-15T15:43:58.989Z",
+   "score": -2,
+   "reasons": [
+    "+1 source gemini-blog",
+    "+1 also on google-keyword",
+    "-4 customer story"
+   ],
+   "status": "below",
+   "hash": "9e4c15e7"
+  },
+  "https://news.samsung.com/global/beyond-the-global-goals-app-young-leaders-turn-galaxy-users-support-into-real-world-change": {
+   "title": "Beyond the Global Goals App: Young Leaders Turn Galaxy Users’ Support Into Real-World Change",
+   "link": "https://news.samsung.com/global/beyond-the-global-goals-app-young-leaders-turn-galaxy-users-support-into-real-world-change",
+   "source": "samsung-global",
+   "topic": "mobiles",
+   "category": "launch",
+   "date": "2026-12-15T21:00:00.000Z",
+   "updated": null,
+   "summary": "Every day, Galaxy users turn a few spare moments into support for causes that matter. Through the Samsung Global Goals app, launched in partnership with the United Nations Development Programme (UNDP), users can contribute by making direct donations or by watching in-app ads, with Samsung Electronic",
+   "first": "2026-12-15T15:43:58.989Z",
+   "score": 5,
+   "reasons": [
+    "+1 niche (galaxy)",
+    "+2 launch \"launched\"",
+    "+2 user steps \"users can\""
+   ],
+   "status": "below",
+   "hash": "70991e31"
+  },
+  "https://dell.com/en-us/blog/built-from-the-factory-floor-engineering-innovation-in-d-": {
+   "title": "Built From the Factory Floor: Engineering Innovation in Łódź",
+   "link": "https://www.dell.com/en-us/blog/built-from-the-factory-floor-engineering-innovation-in-d-",
+   "source": "dell-blog",
+   "topic": "laptops-hardware",
+   "category": "launch",
+   "date": "2026-12-15T15:00:00.000Z",
+   "updated": null,
+   "summary": "Read how a test engineering team in Łódź is embedding AI, building digital tools, and developing the next generation of tech talent.",
+   "first": "2026-12-15T15:43:58.989Z",
+   "score": -1,
+   "reasons": [
+    "-1 source dell-blog"
+   ],
+   "status": "below",
+   "hash": "ca98a8de"
   }
  },
  "devices": {
@@ -11970,7 +12044,6 @@
    "link": "https://www.zdnet.com/innovation/us-government-ai-attack-microsoft-iis-vulnerability-nasa/",
    "outlets": [
     "Reuters",
-    "AP",
     "Ars Technica",
     "ZDNet",
     "BleepingComputer",
@@ -11982,7 +12055,7 @@
    "parkOnly": false,
    "last": "2026-12-15T09:27:00.000Z",
    "date": "2026-12-15T09:27:00.000Z",
-   "score": 14,
+   "score": 13,
    "post": "exchange-server-cve-2026-145693-owa-xss-mitigation"
   },
   "milestone:google|7691bbfb": {
