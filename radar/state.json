@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-15T20:43:57.832Z",
+ "lastScan": "2026-12-15T21:44:00.000Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -11809,12 +11809,14 @@
     "contains claims: label them as claims",
     "+1 autocomplete (10)"
    ],
-   "status": "writing",
+   "status": "published",
    "hash": "66ef000",
    "kind": "new",
    "extra": false,
    "taskAt": "2026-12-15T20:43:57.832Z",
-   "attempts": 1
+   "attempts": 1,
+   "slug": "ios-27-3-private-relay-ip-leak-what-to-do",
+   "resultAt": "2026-12-15T20:54:23.831Z"
   },
   "https://veeam.com/blog/veeam-service-provider-console-v9-4.html": {
    "title": "Self-service, more platforms, one console: what’s new for service providers in Veeam Data Platform v13.2 and Veeam Service Provider Console v9.4",
@@ -11973,8 +11975,12 @@
     "+1 category (Security)",
     "re-scored (was 9)"
    ],
-   "status": "queued",
-   "hash": "238b7bb4"
+   "status": "writing",
+   "hash": "238b7bb4",
+   "kind": "new",
+   "extra": true,
+   "taskAt": "2026-12-15T21:44:00.000Z",
+   "attempts": 1
   },
   "https://bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks": {
    "title": "Trend Micro discloses data breach after NemesIIS attacks",
@@ -13446,6 +13452,243 @@
    ],
    "status": "below",
    "hash": "9e29e234"
+  },
+  "https://anthropic.com/news/policy-principles-embedded-evaluators": {
+   "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+   "link": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+   "source": "anthropic-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-15T00:00:00.000Z",
+   "updated": null,
+   "summary": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.",
+   "first": "2026-12-15T21:44:00.000Z",
+   "score": 0,
+   "reasons": [
+    "+1 source anthropic-news",
+    "+2 user steps \"how to\"",
+    "-3 corporate/announcement \"principles\""
+   ],
+   "status": "below",
+   "hash": "c87b9664"
+  },
+  "https://ai.google.dev/gemini-api/docs/changelog#2026-12-15-gemini-decision-2-gemini-decision-2": {
+   "title": "Gemini Decision 2 (gemini-decision-2)",
+   "link": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-15-gemini-decision-2-gemini-decision-2",
+   "source": "gemini-api-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-15T12:00:00.000Z",
+   "updated": null,
+   "summary": "Released Gemini Decision 2 alongside Gemini Decision 1 on the Decisions API (v1beta). Gemini Decision 2 evaluates text, images, video, audio, and PDFs with zero output tokens, returning yes/no (noul) probabilities across [0, 1] and score confidence that reflects how tightly predictions cluster aroun",
+   "first": "2026-12-15T21:44:00.000Z",
+   "score": 4,
+   "reasons": [
+    "+2 niche (gemini)",
+    "+2 user steps \"migration\"",
+    "+1 plans/price/availability \"Pricing\"",
+    "-1 in /news 2026-12-04-nginx-windows-boot-autopatch-finesse",
+    "covered by /blog/gemini-api-tool-retrieval-set-up"
+   ],
+   "status": "duplicate",
+   "hash": "d36778f6",
+   "news": "2026-12-04-nginx-windows-boot-autopatch-finesse",
+   "post": "gemini-api-tool-retrieval-set-up"
+  },
+  "https://blogs.vmware.com/cloud-foundation/2026/12/15/event-driven-security-automation-enhancing-workload-security-in-the-ai-era": {
+   "title": "Event-Driven Security Automation: Enhancing Workload Security in the AI Era",
+   "link": "https://blogs.vmware.com/cloud-foundation/2026/12/15/event-driven-security-automation-enhancing-workload-security-in-the-ai-era/",
+   "source": "vmware-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-15T20:59:55.000Z",
+   "updated": null,
+   "summary": "Attackers now run reconnaissance in seconds, exploit in minutes, and move laterally before anyone detects them. Meanwhile, a security configuration on your workload slips out of place. SSH gets switched on, a sudoers file is edited, or an endpoint detection and response (EDR) agent stops running. Mo",
+   "first": "2026-12-15T21:44:00.000Z",
+   "score": -3,
+   "reasons": [
+    "-1 source vmware-blog",
+    "+1 niche (agent)",
+    "-3 corporate/announcement \"Event\""
+   ],
+   "status": "below",
+   "hash": "eda6a114"
+  },
+  "https://crowdstrike.com/en-us/blog/crowdstrike-cisa-logging-reference-architecture": {
+   "title": "CrowdStrike Capabilities Aligned to the CISA Logging Reference Architecture",
+   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-cisa-logging-reference-architecture/",
+   "source": "crowdstrike-blog",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-15T06:00:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-15T21:44:00.000Z",
+   "score": -1,
+   "reasons": [
+    "-1 source crowdstrike-blog"
+   ],
+   "status": "below",
+   "hash": "8bf8b1cd"
+  },
+  "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot": {
+   "title": "Kimi K3.1 Pro is now available in GitHub Copilot",
+   "link": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+   "source": "github-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-15T21:31:11.000Z",
+   "updated": null,
+   "summary": "Kimi K3.1 Pro, Moonshot AI's open-weight model for multi-step coding tasks, is now generally available in GitHub Copilot. The post Kimi K3.1 Pro is now available in GitHub Copilot appeared first on The GitHub Blog .",
+   "first": "2026-12-15T21:44:00.000Z",
+   "score": 5,
+   "reasons": [
+    "-1 source github-changelog",
+    "+3 niche (copilot, github copilot)",
+    "+2 launch \"now available\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "92bd9139"
+  },
+  "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available": {
+   "title": "GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
+   "link": "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available/",
+   "source": "github-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-15T21:10:27.000Z",
+   "updated": null,
+   "summary": "GitHub Enterprise Cloud with data residency in Brazil and India is now generally available, allowing GitHub Enterprise Cloud customers greater flexibility in choosing where their code and repository… The post GitHub Enterprise Cloud with data residency in India and Brazil is generally available appe",
+   "first": "2026-12-15T21:44:00.000Z",
+   "score": 3,
+   "reasons": [
+    "-1 source github-changelog",
+    "+2 launch \"generally available\"",
+    "+1 plans/price/availability \"India\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "d0f7a6f7"
+  },
+  "https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga": {
+   "title": "GitHub Enterprise Server 3.23 is now generally available",
+   "link": "https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga/",
+   "source": "github-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-15T20:55:08.000Z",
+   "updated": null,
+   "summary": "GitHub Enterprise Server (GHES) 3.23 is now available and introduces new capabilities across the platform. Here are a few highlights in the 3.23 release: The post GitHub Enterprise Server 3.23 is now generally available appeared first on The GitHub Blog .",
+   "first": "2026-12-15T21:44:00.000Z",
+   "score": 2,
+   "reasons": [
+    "-1 source github-changelog",
+    "+2 launch \"generally available\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "a2607e9e"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-synchronous-issuance": {
+   "title": "AWS Private CA now supports synchronous issuance and higher request rates",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-synchronous-issuance/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-15T20:00:00.000Z",
+   "updated": null,
+   "summary": "AWS Private Certificate Authority (AWS Private CA) now supports synchronous certificate issuance and higher request rates for issuing certificates. Applications, workloads, and devices can get certificates when they need them, including during demand spikes from employee sign-ins, workload scale-out",
+   "first": "2026-12-15T21:44:00.000Z",
+   "score": 1,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now supports\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "88a7d4f4"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-time-off-api": {
+   "title": "Amazon Connect Customer now provides APIs to manage agent time-off requests and balances",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-time-off-api/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-15T19:16:00.000Z",
+   "updated": null,
+   "summary": "Amazon Connect Customer now provides APIs to manage agent time-off requests and balances, enabling you to build integrations between Connect Customer and your existing human resources (HR) systems. Using these APIs, you can programmatically create, view, approve, reject, and cancel agent time-off re",
+   "first": "2026-12-15T21:44:00.000Z",
+   "score": 3,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+1 niche (agent)",
+    "+2 launch \"available in\"",
+    "+2 user steps \"you can\""
+   ],
+   "status": "below",
+   "hash": "597bdfe0"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/opensearch-multi-region-failover-us": {
+   "title": "Amazon OpenSearch Service multi-region failover expands to the AWS GovCloud (US) Regions",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/opensearch-multi-region-failover-us/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-15T08:00:00.000Z",
+   "updated": null,
+   "summary": "Amazon OpenSearch Service multi-region failover is now available in AWS GovCloud (US-East) and AWS GovCloud (US-West), enabling disaster recovery between those two Regions. Commercial deployments use supported commercial AWS Region pairs, while AWS GovCloud (US) deployments use the AWS GovCloud (US-",
+   "first": "2026-12-15T21:44:00.000Z",
+   "score": 4,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"expands to\"",
+    "+2 user steps \"you can\"",
+    "+1 plans/price/availability \"region\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "2aa39aa6"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-eks-event-notifications-eventbridge": {
+   "title": "Amazon EKS now publishes cluster lifecycle events to Amazon EventBridge",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-eks-event-notifications-eventbridge/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-14T22:30:00.000Z",
+   "updated": null,
+   "summary": "Amazon Elastic Kubernetes Service (Amazon EKS) now publishes events to Amazon EventBridge when you create, update, or delete a cluster, and when Amazon EKS updates your cluster’s platform version or automatically upgrades its Kubernetes version. These events help cluster administrators and platform ",
+   "first": "2026-12-15T21:44:00.000Z",
+   "score": -1,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"rolls out\"",
+    "+2 user steps \"you can\"",
+    "-3 corporate/announcement \"events\""
+   ],
+   "status": "below",
+   "hash": "51b6c1fd"
+  },
+  "https://changelog.shopify.com/posts/buy-again-in-customer-accounts-now-supports-subscriptions-customizations-and-add-ons": {
+   "title": "Buy again in customer accounts now supports subscriptions, customizations, and add-ons",
+   "link": "https://changelog.shopify.com/posts/buy-again-in-customer-accounts-now-supports-subscriptions-customizations-and-add-ons",
+   "source": "shopify-changelog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-15T21:00:00.000Z",
+   "updated": null,
+   "summary": "When a customer clicks Buy again in their customer account, their cart now carries over more of the original order and clearly explains when something can't be reordered. What's improved: * Subscriptions: Subscription items retain their selling plan and subscription pricing. If a selling plan is no ",
+   "first": "2026-12-15T21:44:00.000Z",
+   "score": 2,
+   "reasons": [
+    "-2 source shopify-changelog",
+    "+2 launch \"now supports\"",
+    "+1 plans/price/availability \"subscriptions\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "4918ba05"
   }
  },
  "devices": {
@@ -13603,31 +13846,6 @@
    "date": "2026-12-15T14:27:48.000Z",
    "score": 11,
    "ref": "https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html"
-  },
-  "milestone:openai|6e703809": {
-   "first": "2026-12-11T19:11:20.000Z",
-   "decision": "parked",
-   "key": "milestone:openai",
-   "title": "OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI Self-Improvement",
-   "titles": [
-    "GPT-6.3 Astra introduces a persistent mode in Codex and the Responses API, which OpenAI says lets it work independently for hours, sometimes more than a day",
-    "OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI Self-Improvement"
-   ],
-   "links": [
-    "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
-    "https://deploymentsafety.openai.com/gpt-6-3-astra",
-    "https://openai.com/index/introducing-gpt-6-3-astra/"
-   ],
-   "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
-   "outlets": [],
-   "techmeme": true,
-   "category": "launch",
-   "topic": "ai-automation",
-   "parkOnly": false,
-   "last": "2026-12-11T20:55:02.000Z",
-   "date": "2026-12-11T20:55:02.000Z",
-   "score": 11,
-   "ref": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement"
   },
   "milestone:google|c74370c2": {
    "first": "2026-12-14T17:10:00.000Z",
@@ -13842,7 +14060,6 @@
    ],
    "link": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
    "outlets": [
-    "The Verge",
     "Ars Technica"
    ],
    "techmeme": true,
@@ -13875,6 +14092,30 @@
    "date": "2026-12-15T19:20:04.000Z",
    "score": 11,
    "ref": "https://cyberinsider.com/hotd0g-ios-sandbox-escape-zero-day-exploit"
+  },
+  "milestone:microsoft|3aba4839": {
+   "first": "2026-12-15T21:40:00.000Z",
+   "decision": "radar duplicate",
+   "key": "milestone:microsoft",
+   "title": "Ex-Microsoft executive Joe Belfiore and his son launch a beta of Galileo, an AI chat app that organizes chats imported from ChatGPT, Claude, Gemini, and Copilot",
+   "titles": [
+    "Ex-Microsoft executive Joe Belfiore and his son launch a beta of Galileo, an AI chat app that organizes chats imported from ChatGPT, Claude, Gemini, and Copilot"
+   ],
+   "links": [
+    "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch"
+   ],
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+   "outlets": [
+    "The Verge"
+   ],
+   "techmeme": true,
+   "category": "launch",
+   "topic": "ai-automation",
+   "parkOnly": false,
+   "last": "2026-12-15T21:40:00.000Z",
+   "date": "2026-12-15T21:40:00.000Z",
+   "score": 11,
+   "ref": "https://microsoft.com/microsoft-365/roadmap?id=583088"
   }
  },
  "missedCheck": {

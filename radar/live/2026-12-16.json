@@ -2,7 +2,7 @@
  "date": "2026-12-16",
  "title": "Tech news today, 16 December 2026",
  "published": "2026-12-15T18:43:57.812Z",
- "updated": "2026-12-15T20:43:57.832Z",
+ "updated": "2026-12-15T21:44:00.000Z",
  "items": [
   {
    "id": "2cc22eda",
@@ -457,7 +457,184 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "c0d69a0e",
+   "key": "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available",
+   "time": "2026-12-15T21:10:27.000Z",
+   "seen": "2026-12-15T21:44:00.000Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
+   "summary": "GitHub Enterprise Cloud with data residency in Brazil and India is now generally available, allowing GitHub Enterprise Cloud customers greater flexibility in choosing where their code and repository… The post GitHub Enterprise Cloud with data residency in India and Brazil is generally available appeared first on The GitHub Blog .",
+   "lines": [
+    "GitHub made GitHub Enterprise Cloud with data residency in Brazil and India generally available.",
+    "The change gives GitHub Enterprise Cloud customers more flexibility in choosing where their code and repositories are stored.",
+    "IT teams with data residency requirements in Brazil or India get more options for where GitHub Enterprise Cloud data is kept."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "GitHub Changelog",
+    "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available/"
+   },
+   "sourceId": "github-changelog",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 5,
+   "story": null
+  },
+  {
+   "id": "2ebce1c8",
+   "key": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot",
+   "time": "2026-12-15T21:31:11.000Z",
+   "seen": "2026-12-15T21:44:00.000Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Kimi K3.1 Pro is now available in GitHub Copilot",
+   "summary": "Kimi K3.1 Pro, Moonshot AI's open-weight model for multi-step coding tasks, is now generally available in GitHub Copilot. The post Kimi K3.1 Pro is now available in GitHub Copilot appeared first on The GitHub Blog .",
+   "lines": [
+    "Moonshot AI's open-weight model Kimi K3.1 Pro, built for multi-step coding tasks, is now generally available in GitHub Copilot.",
+    "Teams that use GitHub Copilot can select this model for multi-step coding work."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "GitHub Changelog",
+    "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/"
+   },
+   "sourceId": "github-changelog",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "3c1b29b3",
+   "key": "https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-synchronous-issuance",
+   "time": "2026-12-15T20:00:00.000Z",
+   "seen": "2026-12-15T21:44:00.000Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "AWS Private CA now supports synchronous issuance and higher request rates",
+   "summary": "AWS Private Certificate Authority (AWS Private CA) now supports synchronous certificate issuance and higher request rates for issuing certificates. Applications, workloads, and devices can get certificates when they need them, including during demand spikes from employee sign-ins, workload scale-outs, and device rollouts. With synchronous issuance, IssueCertificate returns the issued certificate and its certificate chain in the same response, so you request and receive a certificate in one API call. To use it, set ReturnValues to CERTIFICATE in your IssueCertificate request. Previously, IssueCertificate returned a certificate ARN, so you had to build polling and retry logic around GetCertifi",
+   "lines": [
+    "AWS Private CA now supports synchronous certificate issuance and higher request rates for issuing certificates.",
+    "With synchronous issuance, IssueCertificate returns the issued certificate and its chain in one API call when ReturnValues is set to CERTIFICATE.",
+    "Previously, IssueCertificate returned only a certificate ARN, which required polling and retry logic.",
+    "Teams can get certificates on demand during spikes from employee sign-ins, workload scale-outs, and device rollouts."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "AWS What's New",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-synchronous-issuance/"
+   },
+   "sourceId": "aws-whats-new",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "f17c4e14",
+   "key": "https://changelog.shopify.com/posts/buy-again-in-customer-accounts-now-supports-subscriptions-customizations-and-add-ons",
+   "time": "2026-12-15T21:00:00.000Z",
+   "seen": "2026-12-15T21:44:00.000Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Buy again in customer accounts now supports subscriptions, customizations, and add-ons",
+   "summary": "When a customer clicks Buy again in their customer account, their cart now carries over more of the original order and clearly explains when something can't be reordered. What's improved: * Subscriptions: Subscription items retain their selling plan and subscription pricing. If a selling plan is no longer available, the item is left out instead of being added as a one-time purchase. * Line item properties: Custom details like engravings, monograms, or gift messages carry over into the new cart. * Add-on items: Add-ons (such as gift wrapping or warranties) stay attached to their parent item, and are omitted if the parent item is out of stock. * Clearer stock and availability notices: If an it",
+   "lines": [
+    "Shopify's Buy again in customer accounts now carries over subscriptions, line item properties, and add-ons when a customer reorders.",
+    "Subscription items keep their selling plan and subscription pricing, and items whose selling plan is no longer available are left out instead of added as one-time purchases.",
+    "Custom details such as engravings, monograms, or gift messages carry over, and add-ons stay attached to their parent item.",
+    "Shoppers see clearer notices when an item cannot be reordered."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Shopify Changelog",
+    "url": "https://changelog.shopify.com/posts/buy-again-in-customer-accounts-now-supports-subscriptions-customizations-and-add-ons"
+   },
+   "sourceId": "shopify-changelog",
+   "sourceMax": 3,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "61d69d47",
+   "key": "https://theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+   "time": "2026-12-15T21:40:00.000Z",
+   "seen": "2026-12-15T21:44:00.000Z",
+   "kind": "trending",
+   "topic": "milestone",
+   "tier": 2,
+   "trending": true,
+   "trendKey": "milestone:microsoft",
+   "techmeme": true,
+   "headline": "Ex-Microsoft executive Joe Belfiore and his son launch a beta of Galileo, an AI chat app that organizes chats imported from ChatGPT, Claude, Gemini, and Copilot",
+   "summary": "There's a new AI chat app on the scene but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini.",
+   "lines": [
+    "Reported by The Verge: Ex-Microsoft executive Joe Belfiore launched a beta of Galileo, an AI chat app that organizes chats imported from ChatGPT, Claude, Gemini, and Copilot.",
+    "The app is not trying to fully replace ChatGPT, Claude, Copilot, or Gemini."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch"
+   },
+   "sourceId": "techmeme",
+   "sourceMax": 4,
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 10,
+   "story": "trend:milestone:microsoft"
+  },
+  {
+   "id": "e53b4d84",
+   "key": "https://bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed",
+   "time": "2026-12-15T20:53:52.000Z",
+   "seen": "2026-12-15T21:44:00.000Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+   "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
+   "lines": [
+    "Reported by BleepingComputer: Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway.",
+    "The breach reportedly exposed data for 500,000 payment cards.",
+    "Businesses that use the Redsys gateway may need to assess whether their customers' card data was affected."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "16 technology updates from official sources, updated hourly: MC1446796: Migrate Free/Busy, MailTips, and Calendar Sharing before EWS deprecation; Make and receive 1:1 calls across Google Meet in Gmail; Expanded nested filtering across Google Workspace log events in the Admin console."
+ "description": "22 technology updates from official sources, updated hourly: Ex-Microsoft executive Joe Belfiore and his son launch a beta of Galileo, an AI chat app that organizes chats imported from ChatGPT, Claude, Gemini, and Copilot; MC1446796: Migrate Free/Busy, MailTips, and Calendar Sharing before EWS depre"
 }
