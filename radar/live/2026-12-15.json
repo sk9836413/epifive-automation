@@ -2,7 +2,7 @@
  "date": "2026-12-15",
  "title": "Tech news today, 15 December 2026",
  "published": "2026-12-14T18:44:09.217Z",
- "updated": "2026-12-15T15:43:58.989Z",
+ "updated": "2026-12-15T16:43:58.401Z",
  "items": [
   {
    "id": "4c814d63",
@@ -1312,7 +1312,150 @@
    "ai": null,
    "score": 4,
    "story": null
+  },
+  {
+   "id": "538e794e",
+   "key": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
+   "time": "2026-12-15T15:42:40.000Z",
+   "seen": "2026-12-15T16:43:58.401Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "GitHub Copilot now supports computer use in cloud sessions",
+   "summary": "You can now ask GitHub Copilot to run, test, and debug applications in the cloud without setting them up on your machine. The post GitHub Copilot now supports computer use in cloud sessions appeared first on The GitHub Blog .",
+   "lines": [
+    "GitHub Copilot now supports computer use in cloud sessions.",
+    "Users can ask Copilot to run, test, and debug applications in the cloud without setting them up on their own machine.",
+    "IT teams can have Copilot work with applications in the cloud without local setup."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "GitHub Changelog",
+    "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/"
+   },
+   "sourceId": "github-changelog",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "bc136204",
+   "key": "https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview",
+   "time": "2026-12-15T15:42:40.000Z",
+   "seen": "2026-12-15T16:43:58.401Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Pull request artifacts are now in public preview",
+   "summary": "Pull requests now have an Artifacts tab, a dedicated place for people, apps, and agents to attach analysis, demos, and other kinds of interactive evidence about a change. Pull request artifacts are n… The post Pull request artifacts are now in public preview appeared first on The GitHub Blog .",
+   "lines": [
+    "Pull requests now have an Artifacts tab for attaching analysis, demos, and other interactive evidence about a change.",
+    "Pull request artifacts are now in public preview.",
+    "Teams can keep review evidence attached to the pull request itself, where people, apps, and agents can all add it."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "GitHub Changelog",
+    "url": "https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/"
+   },
+   "sourceId": "github-changelog",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "966bf275",
+   "key": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale",
+   "time": "2026-12-15T15:42:40.000Z",
+   "seen": "2026-12-15T16:43:58.401Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Agent Merge in the cloud adds review fixes and easier rollout",
+   "summary": "With Agent Merge, Copilot watches your pull request and automatically fixes blockers that stand in the way of merging, so pull requests merge more quickly. Agent Merge is available in the cloud, and… The post Agent Merge in the cloud adds review fixes and easier rollout appeared first on The GitHub Blog .",
+   "lines": [
+    "Agent Merge in the cloud has Copilot watch a pull request and automatically fix blockers that stand in the way of merging.",
+    "Agent Merge is available in the cloud.",
+    "Development teams may see pull requests merge more quickly with fewer manual fixes to review blockers."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "GitHub Changelog",
+    "url": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/"
+   },
+   "sourceId": "github-changelog",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "f9f4536c",
+   "key": "https://bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds",
+   "time": "2026-12-15T16:18:25.000Z",
+   "seen": "2026-12-15T16:43:58.401Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+   "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
+   "lines": [
+    "Reported by BleepingComputer: A phishing kit called Hostile Harbor was used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations.",
+    "The kit established persistent access in just 18 seconds.",
+    "IT teams may want to review Microsoft 365 account security, since automated takeovers can establish persistent access quickly."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 9,
+   "story": null
+  },
+  {
+   "id": "10ee21a8",
+   "key": "https://bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks",
+   "time": "2026-12-15T16:00:30.000Z",
+   "seen": "2026-12-15T16:43:58.401Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Trend Micro discloses data breach after NemesIIS attacks",
+   "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
+   "lines": [
+    "Reported by BleepingComputer: Trend Micro warns it suffered a data breach after threat actors exploited the Microsoft IIS NemesIIS vulnerability to steal customer information.",
+    "The stolen information included partner portal credentials.",
+    "Partners and business users with Trend Micro partner portal access may need to review their credentials."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 8,
+   "story": null
   }
  ],
- "description": "45 technology updates from official sources, updated hourly: Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack; Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers; Perplexity CEO Aravind Srinivas says the AI search start"
+ "description": "50 technology updates from official sources, updated hourly: Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack; Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers; Perplexity CEO Aravind Srinivas says the AI search start"
 }

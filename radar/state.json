@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-15T15:43:58.989Z",
+ "lastScan": "2026-12-15T16:43:58.401Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1109,27 +1109,6 @@
    "attempts": 1,
    "slug": "veeam-data-platform-v13-2-upgrade-steps",
    "resultAt": "2026-12-02T03:55:52.119Z"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available": {
-   "title": "AWS Context is now generally available",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-01T08:00:00.000Z",
-   "updated": null,
-   "summary": "Today, AWS announces the general availability of AWS Context, a new service that gives your agents a shared understanding of how your business works, so they provide answers and actions you can validate and rely on. AWS Context connects to your data and knowledge where they already live, including A",
-   "first": "2026-12-01T16:03:16.142Z",
-   "score": 6,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+3 niche (sharepoint, google drive, agents)",
-    "+2 launch \"generally available\"",
-    "+2 user steps \"you can\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "1a288d91"
   },
   "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html": {
    "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
@@ -11957,6 +11936,330 @@
    ],
    "status": "below",
    "hash": "ca98a8de"
+  },
+  "https://bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds": {
+   "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-15T16:18:25.000Z",
+   "updated": null,
+   "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
+   "first": "2026-12-15T16:43:58.401Z",
+   "score": 9,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+3 incident \"Phishing\"",
+    "+3 major platform (microsoft 365)",
+    "+1 user data or credentials exposed",
+    "+1 category (Security)"
+   ],
+   "status": "below",
+   "hash": "238b7bb4"
+  },
+  "https://bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks": {
+   "title": "Trend Micro discloses data breach after NemesIIS attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-15T16:00:30.000Z",
+   "updated": null,
+   "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
+   "first": "2026-12-15T16:43:58.401Z",
+   "score": 8,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+3 incident \"breach\"",
+    "+2 exploited \"exploited\"",
+    "+1 user data or credentials exposed",
+    "+1 category (Security)"
+   ],
+   "status": "below",
+   "hash": "52cadd13"
+  },
+  "https://salesforce.com/news/stories/video/prebuilt-ai-agents": {
+   "title": "What if the Agents You Need Were Already Built?",
+   "link": "https://www.salesforce.com/news/stories/video/prebuilt-ai-agents/",
+   "source": "salesforce-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-15T16:00:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-15T16:43:58.401Z",
+   "score": 1,
+   "reasons": [
+    "+1 niche (agents)"
+   ],
+   "status": "below",
+   "hash": "f80c3fc0"
+  },
+  "https://dell.com/en-us/blog/from-data-to-discovery-the-ai-foundation-for-healthcare-research": {
+   "title": "From Data to Discovery: The AI Foundation for Healthcare Research",
+   "link": "https://www.dell.com/en-us/blog/from-data-to-discovery-the-ai-foundation-for-healthcare-research",
+   "source": "dell-blog",
+   "topic": "laptops-hardware",
+   "category": "launch",
+   "date": "2026-12-15T16:00:00.000Z",
+   "updated": null,
+   "summary": "Learn why healthcare AI research starts with data readiness, and how storage, data engines, and a control plane work together with governance.",
+   "first": "2026-12-15T16:43:58.401Z",
+   "score": -4,
+   "reasons": [
+    "-1 source dell-blog",
+    "-3 corporate/announcement \"Research\""
+   ],
+   "status": "below",
+   "hash": "64afed71"
+  },
+  "https://dell.com/en-us/blog/the-hands-ai-can-t-replace": {
+   "title": "The Hands AI Can't Replace",
+   "link": "https://www.dell.com/en-us/blog/the-hands-ai-can-t-replace",
+   "source": "dell-blog",
+   "topic": "laptops-hardware",
+   "category": "launch",
+   "date": "2026-12-15T16:00:00.000Z",
+   "updated": null,
+   "summary": "Learn how the Royal College of Art uses AI and computer vision to document master embroidery techniques and preserve cultural skills for the future.",
+   "first": "2026-12-15T16:43:58.401Z",
+   "score": -1,
+   "reasons": [
+    "-1 source dell-blog"
+   ],
+   "status": "below",
+   "hash": "63bad281"
+  },
+  "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option": {
+   "title": "GitHub Copilot now supports computer use in cloud sessions",
+   "link": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
+   "source": "github-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-15T15:42:40.000Z",
+   "updated": null,
+   "summary": "You can now ask GitHub Copilot to run, test, and debug applications in the cloud without setting them up on your machine. The post GitHub Copilot now supports computer use in cloud sessions appeared first on The GitHub Blog .",
+   "first": "2026-12-15T16:43:58.401Z",
+   "score": 7,
+   "reasons": [
+    "-1 source github-changelog",
+    "+3 niche (copilot, github copilot)",
+    "+2 launch \"now supports\"",
+    "+2 user steps \"You can\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "43a67b0"
+  },
+  "https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview": {
+   "title": "Pull request artifacts are now in public preview",
+   "link": "https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/",
+   "source": "github-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-15T15:42:40.000Z",
+   "updated": null,
+   "summary": "Pull requests now have an Artifacts tab, a dedicated place for people, apps, and agents to attach analysis, demos, and other kinds of interactive evidence about a change. Pull request artifacts are n… The post Pull request artifacts are now in public preview appeared first on The GitHub Blog .",
+   "first": "2026-12-15T16:43:58.401Z",
+   "score": 0,
+   "reasons": [
+    "-1 source github-changelog",
+    "+1 niche (agents)"
+   ],
+   "status": "below",
+   "hash": "3d2aae16"
+  },
+  "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale": {
+   "title": "Agent Merge in the cloud adds review fixes and easier rollout",
+   "link": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/",
+   "source": "github-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-15T15:42:40.000Z",
+   "updated": null,
+   "summary": "With Agent Merge, Copilot watches your pull request and automatically fixes blockers that stand in the way of merging, so pull requests merge more quickly. Agent Merge is available in the cloud, and… The post Agent Merge in the cloud adds review fixes and easier rollout appeared first on The GitHub ",
+   "first": "2026-12-15T16:43:58.401Z",
+   "score": 5,
+   "reasons": [
+    "-1 source github-changelog",
+    "+3 niche (copilot, agent)",
+    "+2 launch \"available in\"",
+    "+1 plans/price/availability \"rollout\""
+   ],
+   "status": "below",
+   "hash": "83747c90"
+  },
+  "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools": {
+   "title": "Copilot Automations: easier sharing and new tools",
+   "link": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/",
+   "source": "github-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-15T15:42:40.000Z",
+   "updated": null,
+   "summary": "You can now copy automations between repositories and share them with others using a link. Automations can also work with issue and pull request artifacts and switch between branches. The post Copilot Automations: easier sharing and new tools appeared first on The GitHub Blog .",
+   "first": "2026-12-15T16:43:58.401Z",
+   "score": 5,
+   "reasons": [
+    "-1 source github-changelog",
+    "+2 niche (copilot)",
+    "+2 launch \"You can now\"",
+    "+2 user steps \"You can\""
+   ],
+   "status": "below",
+   "hash": "b3335351"
+  },
+  "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount": {
+   "title": "Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount",
+   "link": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/",
+   "source": "github-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-15T15:42:40.000Z",
+   "updated": null,
+   "summary": "In this changelog, five features in Copilot Code Review including Adaptive review effort, Max review effort, and Secret Protection AI Scan, are now generally available. A new 30% off discount for aut… The post Copilot code review: Max, Adaptive, security scans generally available, new 30% off discou",
+   "first": "2026-12-15T16:43:58.401Z",
+   "score": 4,
+   "reasons": [
+    "-1 source github-changelog",
+    "+2 niche (copilot)",
+    "+2 launch \"generally available\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "94472813"
+  },
+  "https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview": {
+   "title": "GitHub Noodles is in technical preview",
+   "link": "https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview/",
+   "source": "github-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-15T15:42:40.000Z",
+   "updated": null,
+   "summary": "GitHub became the system of record for code through commits, pull requests, reviews, and checks. Those primitives gave teams a shared way to trust software together. The post GitHub Noodles is in technical preview appeared first on The GitHub Blog .",
+   "first": "2026-12-15T16:43:58.401Z",
+   "score": -1,
+   "reasons": [
+    "-1 source github-changelog"
+   ],
+   "status": "below",
+   "hash": "ba6177f3"
+  },
+  "https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud": {
+   "title": "New ways to build and test with Copilot in the cloud",
+   "link": "https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud/",
+   "source": "github-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-15T15:42:40.000Z",
+   "updated": null,
+   "summary": "You can now work more directly with GitHub Copilot agent sessions running in cloud sandboxes. With filesystem access, a terminal, port forwarding, and Tailscale connectivity, you can inspect Copilot'… The post New ways to build and test with Copilot in the cloud appeared first on The GitHub Blog .",
+   "first": "2026-12-15T16:43:58.401Z",
+   "score": 3,
+   "reasons": [
+    "-1 source github-changelog",
+    "+4 niche (copilot, github copilot, agent)",
+    "+2 launch \"You can now\"",
+    "+2 user steps \"You can\"",
+    "-4 customer story",
+    "covered by /blog/power-automate-copilot-build-flow-prompt"
+   ],
+   "status": "duplicate",
+   "hash": "e3a0398b",
+   "post": "power-automate-copilot-build-flow-prompt"
+  },
+  "https://mc.merill.net/message/MC1594320": {
+   "title": "MC1594320: Content Editor web part removes script from linked files",
+   "link": "https://mc.merill.net/message/MC1594320",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-15T15:35:52.000Z",
+   "updated": null,
+   "summary": "Note! This Message Center communication may be updated as more details are confirmed. As mentioned in the Service Health Dashboard communication published under SP1585383, we're providing guidance on how admins can take action to restore the affected rendering functionality on any impacted SharePoin",
+   "first": "2026-12-15T16:43:58.401Z",
+   "score": 1,
+   "reasons": [
+    "-2 source mc-merill",
+    "+1 niche (sharepoint)",
+    "+2 user steps \"admins can\""
+   ],
+   "status": "below",
+   "hash": "dd20e8b8"
+  },
+  "https://iru.com/blog/update-your-familys-iphones": {
+   "title": "'Tis the season to update your family's iPhones",
+   "link": "https://www.iru.com/blog/update-your-familys-iphones",
+   "source": "iru-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-15T15:52:24.000Z",
+   "updated": null,
+   "summary": "The night the Optimizely breach hit The night the Optimizely breach hit the news, my first move wasn't to check my own patch level. It was to think about when my mom had last updated hers. I spend my working day reading malware and exploit writeups, and one more doesn't usually change my evening. Th",
+   "first": "2026-12-15T16:43:58.401Z",
+   "score": -2,
+   "reasons": [
+    "-2 source iru-blog"
+   ],
+   "status": "below",
+   "hash": "fce0c5da"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick": {
+   "title": "When answering isn’t enough: Moving from Q&A to chat agents in AWS Quick",
+   "link": "https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/",
+   "source": "aws-ml-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-15T16:39:10.000Z",
+   "updated": null,
+   "summary": "Most teams start with a Q&A box wired to a knowledge base, until users stop asking and start demanding action. This post is an honest look at moving from knowledge-base Q&A to AWS Quick chat agents: what changes, what carries over, where the engineering effort goes, and how the economics shift.",
+   "first": "2026-12-15T16:43:58.401Z",
+   "score": -2,
+   "reasons": [
+    "-3 source aws-ml-blog",
+    "+1 niche (agents)"
+   ],
+   "status": "below",
+   "hash": "5e0ff6c6"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production": {
+   "title": "Harness engineering in practice: moving Deep Insight from development to production",
+   "link": "https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/",
+   "source": "aws-ml-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-15T16:34:45.000Z",
+   "updated": null,
+   "summary": "Moving an AI agent from prototype to production raises hard questions: where to run the code it generates, how to keep session state across components, and how to keep sensitive data off the internet. This post shares how Deep Insight answers them with code execution on AWS Fargate, Amazon S3 as a s",
+   "first": "2026-12-15T16:43:58.401Z",
+   "score": 0,
+   "reasons": [
+    "-3 source aws-ml-blog",
+    "+1 niche (agent)",
+    "+2 user steps \"how to\""
+   ],
+   "status": "below",
+   "hash": "930fabfe"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore": {
+   "title": "Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore",
+   "link": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/",
+   "source": "aws-ml-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-15T16:32:34.000Z",
+   "updated": null,
+   "summary": "Amazon Finance Technology built a human-in-the-loop, multi-agent workflow on Amazon Bedrock AgentCore to manage the lifecycle of Amazon's corporate bank accounts. This post covers the architecture, the event-driven reconciliation loop that coordinates five specialized agents, and the design decision",
+   "first": "2026-12-15T16:43:58.401Z",
+   "score": -2,
+   "reasons": [
+    "-3 source aws-ml-blog",
+    "+1 niche (agent)"
+   ],
+   "status": "below",
+   "hash": "7ae279"
   }
  },
  "devices": {
