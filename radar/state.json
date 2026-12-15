@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-15T14:16:38.945Z",
+ "lastScan": "2026-12-15T14:43:57.475Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -11785,6 +11785,104 @@
    ],
    "backlog": "saas-outage-plan-small-business-microsoft-365-jira-slack-down-one-page-us",
    "post": "outlook-com-cant-send-email-ndr-december-2026"
+  },
+  "https://openai.com/index/enterprise-ai-in-2027": {
+   "title": "AI use is accelerating. So is the gap between companies.",
+   "link": "https://openai.com/index/enterprise-ai-in-2027",
+   "source": "openai-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-15T06:00:00.000Z",
+   "updated": null,
+   "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+   "first": "2026-12-15T14:43:57.475Z",
+   "score": 5,
+   "reasons": [
+    "+2 source openai-news",
+    "+1 niche (agents)",
+    "+2 user steps \"how to\""
+   ],
+   "status": "below",
+   "hash": "54655676"
+  },
+  "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html": {
+   "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+   "link": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-15T14:27:17.000Z",
+   "updated": null,
+   "summary": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari, including an Adaptive Dark Mode and a new",
+   "first": "2026-12-15T14:43:57.475Z",
+   "score": 11,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"leak\"",
+    "+4 major platform (apple, ios, iphone)",
+    "+2 user action \"fixes\"",
+    "contains claims: label them as claims",
+    "+1 autocomplete (10)"
+   ],
+   "status": "queued",
+   "hash": "66ef000"
+  },
+  "https://veeam.com/blog/veeam-service-provider-console-v9-4.html": {
+   "title": "Self-service, more platforms, one console: what’s new for service providers in Veeam Data Platform v13.2 and Veeam Service Provider Console v9.4",
+   "link": "https://www.veeam.com/blog/veeam-service-provider-console-v9-4.html",
+   "source": "veeam-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-15T14:29:41.000Z",
+   "updated": null,
+   "summary": "Veeam Data Platform v13.2 and Veeam Service Provider Console (VSPC) v9.4 work as a pair. V13.2 protects the platforms your customers run. VSPC v9.4 lets those customers run their own backup jobs and restores, while you keep control of monitoring and billing. That means more to offer, less admin per ",
+   "first": "2026-12-15T14:43:57.475Z",
+   "score": 12,
+   "reasons": [
+    "-1 source veeam-blog",
+    "+2 launch \"generally available\"",
+    "+10 product release \"Veeam Data Platform v13.2\"",
+    "+1 autocomplete (9)"
+   ],
+   "status": "queued",
+   "hash": "bd3fb559"
+  },
+  "https://qualcomm.com/news/releases/2026/12/-qualcomm-completes-aimotive-acquisition--building-on-snapdragon": {
+   "title": " qualcomm completes aimotive acquisition  building on snapdragon",
+   "link": "https://www.qualcomm.com/news/releases/2026/12/-qualcomm-completes-aimotive-acquisition--building-on-snapdragon",
+   "source": "qualcomm-releases",
+   "topic": "mobiles",
+   "category": "launch",
+   "date": "2026-12-15T00:00:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-15T14:43:57.475Z",
+   "score": -1,
+   "reasons": [
+    "-1 source qualcomm-releases"
+   ],
+   "status": "below",
+   "hash": "b233fae5"
+  },
+  "https://blog.github.com/changelog/2026-12-15-trigger-version-updates-from-the-dependabot-api-ga": {
+   "title": "Trigger Dependabot version updates with the REST API",
+   "link": "https://blog.github.com/changelog/2026-12-15-trigger-version-updates-from-the-dependabot-api-ga/",
+   "source": "github-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-15T14:31:48.000Z",
+   "updated": null,
+   "summary": "You can now trigger Dependabot version updates using the REST API, including: The post Trigger Dependabot version updates with the REST API appeared first on The GitHub Blog .",
+   "first": "2026-12-15T14:43:57.475Z",
+   "score": 2,
+   "reasons": [
+    "-1 source github-changelog",
+    "+2 launch \"You can now\"",
+    "+2 user steps \"You can\"",
+    "-1 narrow audience \"API\""
+   ],
+   "status": "below",
+   "hash": "dfd86952"
   }
  },
  "devices": {
@@ -11921,25 +12019,28 @@
     "Apple releases iOS 27.3, featuring a redesigned Health app, expanded Siri AI capabilities, face unlock for iPhone Duo, Adaptive Dark Mode for Safari, and more",
     "Apple releases macOS Golden Gate 27.3, adding Live Activities, AI privacy controls, including stronger Full Disk Access warnings, Safari vertical tabs, and more",
     "Apple Releases macOS Golden Gate 27.3 With Live Activities, Safari Vertical Tabs, AI Privacy Controls and More",
-    "Apple begins shipping its first US-assembled Mac minis from Houston, set to reach US customers next week; the site, which also makes AI servers, doubled in size"
+    "Apple begins shipping its first US-assembled Mac minis from Houston, set to reach US customers next week; the site, which also makes AI servers, doubled in size",
+    "Apple begins shipping Mac Minis assembled in Houston"
    ],
    "links": [
     "https://9to5mac.com/2026/12/10/homeview-adds-chatgpt-claude-gemini-more-with-new-update/",
     "https://9to5mac.com/2026/12/14/ios-27-3-new-iphone-features/",
     "https://www.macrumors.com/2026/12/14/apple-releases-macos-27-3/",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WcURtYi1ON0ZRY3k1VTgwN0VndlZjWkxtRDNBeWsyTmctaF9MMXExamY5al9wRUNZdThCaDlpWVNiQTgyME5Qa3JkcUpMR3VLWmpvLUQxcEY5WXpBd0JRem9sbENGOE9OU3ZENmd6TlQ?oc=5",
-    "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html"
+    "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html",
+    "https://www.theverge.com/tech/1056353/apple-mac-mini-assembly-houston"
    ],
    "link": "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html",
    "outlets": [
-    "CNBC"
+    "CNBC",
+    "The Verge"
    ],
    "techmeme": true,
    "category": "launch",
    "topic": "ai-automation",
    "parkOnly": false,
-   "last": "2026-12-15T12:50:03.000Z",
-   "date": "2026-12-15T12:50:03.000Z",
+   "last": "2026-12-15T14:27:48.000Z",
+   "date": "2026-12-15T14:27:48.000Z",
    "score": 11,
    "ref": "https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html"
   },

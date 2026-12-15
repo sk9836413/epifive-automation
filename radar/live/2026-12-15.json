@@ -2,7 +2,7 @@
  "date": "2026-12-15",
  "title": "Tech news today, 15 December 2026",
  "published": "2026-12-14T18:44:09.217Z",
- "updated": "2026-12-15T13:43:58.048Z",
+ "updated": "2026-12-15T14:43:57.475Z",
  "items": [
   {
    "id": "4c814d63",
@@ -1144,7 +1144,119 @@
    "ai": null,
    "score": 5,
    "story": null
+  },
+  {
+   "id": "9d914005",
+   "key": "https://openai.com/index/enterprise-ai-in-2027",
+   "time": "2026-12-15T06:00:00.000Z",
+   "seen": "2026-12-15T14:43:57.475Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "AI use is accelerating. So is the gap between companies",
+   "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+   "lines": [
+    "OpenAI News says enterprise AI use more than doubled in 2026, and agents spread across industries.",
+    "The article covers how frontier firms work with AI and how to prepare for agentic enterprises in 2027, which is relevant to IT and business planning."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "OpenAI News",
+    "url": "https://openai.com/index/enterprise-ai-in-2027"
+   },
+   "sourceId": "openai-news",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "3f1aadcc",
+   "key": "https://blog.github.com/changelog/2026-12-15-trigger-version-updates-from-the-dependabot-api-ga",
+   "time": "2026-12-15T14:31:48.000Z",
+   "seen": "2026-12-15T14:43:57.475Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Trigger Dependabot version updates with the REST API",
+   "summary": "You can now trigger Dependabot version updates using the REST API, including: The post Trigger Dependabot version updates with the REST API appeared first on The GitHub Blog .",
+   "lines": [
+    "GitHub now lets users trigger Dependabot version updates using the REST API.",
+    "IT teams can start these updates through the REST API, which allows scripted or automated control."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "GitHub Changelog",
+    "url": "https://blog.github.com/changelog/2026-12-15-trigger-version-updates-from-the-dependabot-api-ga/"
+   },
+   "sourceId": "github-changelog",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "fb234b02",
+   "key": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+   "time": "2026-12-15T14:27:17.000Z",
+   "seen": "2026-12-15T14:43:57.475Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+   "summary": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari, including an Adaptive Dark Mode and a new Global Privacy Control option that allows the browser to ask websites users visit not to sell or",
+   "lines": [
+    "Reported by The Hacker News: Apple has reintroduced an iCloud Private Relay bug that exposes real IP addresses in its latest iOS release.",
+    "Apple shipped iOS 27.3 on Monday with numerous security fixes, an improved Siri AI, a revamped Health app, and new Safari features, including Adaptive Dark Mode and a Global Privacy Control option.",
+    "IT teams that rely on iCloud Private Relay for privacy may need to account for the IP address exposure."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 10,
+   "story": null
+  },
+  {
+   "id": "f37a621e",
+   "key": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack",
+   "time": "2026-12-15T14:28:43.000Z",
+   "seen": "2026-12-15T14:43:57.475Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "MetLife confirms data breach after November cyberattack",
+   "summary": "The benefits giant, which has over 100 million customers worldwide, is the latest financial services company to be hacked.",
+   "lines": [
+    "Reported by TechCrunch: MetLife confirmed a data breach following a November cyberattack.",
+    "MetLife, which has over 100 million customers worldwide, is described as the latest financial services company to be hacked.",
+    "The incident is relevant for IT teams at financial services firms reviewing their security controls."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/"
+   },
+   "sourceId": "techcrunch",
+   "sourceMax": 3,
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
   }
  ],
- "description": "39 technology updates from official sources, updated hourly: Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack; Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers; Perplexity CEO Aravind Srinivas says the AI search start"
+ "description": "43 technology updates from official sources, updated hourly: Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack; Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers; Perplexity CEO Aravind Srinivas says the AI search start"
 }
