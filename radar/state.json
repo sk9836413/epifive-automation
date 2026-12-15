@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-15T08:43:56.896Z",
+ "lastScan": "2026-12-15T09:43:57.729Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -6657,23 +6657,6 @@
    "hash": "c66d5178",
    "post": "iis-cve-2026-105519-out-of-band-update-what-to-do"
   },
-  "https://manageengine.com/products/applications_manager/blog/a-brief-guide-to-selecting-the-right-cloud-monitoring-tools-for-your-business.html": {
-   "title": "A brief guide to selecting the right cloud monitoring tool for your business",
-   "link": "https://www.manageengine.com/products/applications_manager/blog/a-brief-guide-to-selecting-the-right-cloud-monitoring-tools-for-your-business.html",
-   "source": "manageengine-blog",
-   "topic": "security-identity",
-   "category": "launch",
-   "date": "2026-12-11T16:30:00.000Z",
-   "updated": null,
-   "summary": "Today almost every enterprise depends on the cloud, so organizations maintaining business continuity is more vital than ever. Few enterprises are fully in the cloud, though. Most run a mix of cloud hosting and on-premises systems, so a hybrid infrastructure is the norm.Cloud monitoring tools help te",
-   "first": "2026-12-12T09:41:00.318Z",
-   "score": -2,
-   "reasons": [
-    "-2 source manageengine-blog"
-   ],
-   "status": "below",
-   "hash": "d2337654"
-  },
   "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html": {
    "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
    "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
@@ -11451,6 +11434,31 @@
    ],
    "status": "below",
    "hash": "8ad40e03"
+  },
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZUFIby1yeloxN0szd3ozVVg5R1ZaVElzV3BOWGd5YXBOdjk1RWxIQzZ2SWk5bW1HeURla0VtR1JHbUs3aDZrNUg4MTlaSlhxV0pZSzI0WHktVHdlM1VOTlo2WGYxVWF4N2Z5VDYzY1M3THlfS2JKSmwzQ1V3QUZodWtBZV9keWZsOGNnTm04UFYtNHJxNEFjOTVZZnBxZWNWZkFDdWFId3NqMEXSAbABQVVfeXFMTV9vR3VyNmtpRkdnS28zMnNNdS1OQkl6blhtZW9UbTk3czBtUGtxQTF0ZWNxbEdHLTFCeFBxTmhLaFYtX0UyNjNHejh5N2NxM281Q1FDU2kyRG5pbDVDOENPbkVsd0VOaS0yQ3NGQnZkbjNOZTNXbXVDbG41czZEQlhkT3QxT2tId1NwdUhIcHp4Q2s3NmxwRWpFSG5ma2JqRG14dnNNQVJ6Ny1iblVZVXY?oc=5": {
+   "title": "Kotak Mahindra Bank outage hits services after cloud alert",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZUFIby1yeloxN0szd3ozVVg5R1ZaVElzV3BOWGd5YXBOdjk1RWxIQzZ2SWk5bW1HeURla0VtR1JHbUs3aDZrNUg4MTlaSlhxV0pZSzI0WHktVHdlM1VOTlo2WGYxVWF4N2Z5VDYzY1M3THlfS2JKSmwzQ1V3QUZodWtBZV9keWZsOGNnTm04UFYtNHJxNEFjOTVZZnBxZWNWZkFDdWFId3NqMEXSAbABQVVfeXFMTV9vR3VyNmtpRkdnS28zMnNNdS1OQkl6blhtZW9UbTk3czBtUGtxQTF0ZWNxbEdHLTFCeFBxTmhLaFYtX0UyNjNHejh5N2NxM281Q1FDU2kyRG5pbDVDOENPbkVsd0VOaS0yQ3NGQnZkbjNOZTNXbXVDbG41czZEQlhkT3QxT2tId1NwdUhIcHp4Q2s3NmxwRWpFSG5ma2JqRG14dnNNQVJ6Ny1iblVZVXY?oc=5",
+   "source": "gnews-infra",
+   "topic": "online-safety",
+   "category": "outage",
+   "date": "2026-12-14T15:42:01.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-15T09:43:57.729Z",
+   "score": 8,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"outage\"",
+    "+3 major platform (kotak)",
+    "same outage as \"Kotak Bank faces major outage across India, UPI, net banking\"",
+    "covered by /blog/kotak-bank-outage-december-2026-what-to-do"
+   ],
+   "status": "duplicate",
+   "hash": "b8750aad",
+   "families": [
+    "kotak"
+   ],
+   "post": "kotak-bank-outage-december-2026-what-to-do"
   }
  },
  "devices": {
@@ -11822,8 +11830,8 @@
    "category": "launch",
    "topic": "ai-engineering",
    "parkOnly": false,
-   "last": "2026-12-15T08:04:42.000Z",
-   "date": "2026-12-15T08:04:42.000Z",
+   "last": "2026-12-15T09:00:11.000Z",
+   "date": "2026-12-15T09:00:11.000Z",
    "score": 11
   }
  },
