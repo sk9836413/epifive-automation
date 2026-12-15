@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-15T21:44:00.000Z",
+ "lastScan": "2026-12-15T22:44:02.947Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -11975,12 +11975,14 @@
     "+1 category (Security)",
     "re-scored (was 9)"
    ],
-   "status": "writing",
+   "status": "published",
    "hash": "238b7bb4",
    "kind": "new",
    "extra": true,
    "taskAt": "2026-12-15T21:44:00.000Z",
-   "attempts": 1
+   "attempts": 1,
+   "slug": "hostile-harbor-microsoft-365-rogue-authenticator-check",
+   "resultAt": "2026-12-15T21:54:37.270Z"
   },
   "https://bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks": {
    "title": "Trend Micro discloses data breach after NemesIIS attacks",
@@ -13689,6 +13691,204 @@
    ],
    "status": "below",
    "hash": "4918ba05"
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2": {
+   "title": "Gemini Decision 2: A frontier decision model",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+   "source": "gemini-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-15T21:00:00.000Z",
+   "updated": null,
+   "summary": "Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.",
+   "first": "2026-12-15T22:44:02.947Z",
+   "score": 6,
+   "reasons": [
+    "+1 source gemini-blog",
+    "+2 niche (gemini)",
+    "+2 user steps \"upgrade\"",
+    "+1 also on deepmind-blog, google-keyword"
+   ],
+   "status": "below",
+   "hash": "eccbc75e"
+  },
+  "https://salesforce.com/news/stories/salesforce-in-claude-ga-announcement": {
+   "title": "Salesforce in Claude Expands to Marketing, Revenue, and Commerce Teams, Now Generally Available",
+   "link": "https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement/",
+   "source": "salesforce-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-15T22:02:01.000Z",
+   "updated": null,
+   "summary": "Run campaigns, manage quotes, and serve B2B buyers directly in Claude, grounded in live Salesforce data and governed by the permissions you already use.",
+   "first": "2026-12-15T22:44:02.947Z",
+   "score": 5,
+   "reasons": [
+    "+2 niche (claude)",
+    "+2 launch \"Expands to\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "c9de2715"
+  },
+  "https://zoom.com/en/blog/ccaas-buyers-guide": {
+   "title": "CCaaS buyer's guide: how to choose the right contact center platform",
+   "link": "https://www.zoom.com/en/blog/ccaas-buyers-guide/",
+   "source": "zoom-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-15T20:29:09.000Z",
+   "updated": null,
+   "summary": "A practical guide to evaluating CCaaS platforms covering features, AI, pricing, security, integrations, and questions to ask vendors before you sign.",
+   "first": "2026-12-15T22:44:02.947Z",
+   "score": 3,
+   "reasons": [
+    "+2 user steps \"how to\"",
+    "+1 plans/price/availability \"pricing\""
+   ],
+   "status": "below",
+   "hash": "2e8bf013"
+  },
+  "https://blog.xero.com/product-updates/introducing-books-health": {
+   "title": "Introducing Books Health: See which clients need you first",
+   "link": "https://blog.xero.com/product-updates/introducing-books-health/",
+   "source": "xero-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-15T22:20:35.000Z",
+   "updated": null,
+   "summary": "Which Xero client needs you first? Across a practice, several clients can need attention at once. Some may have documents waiting for review, others may be missing source documents for existing transactions. Keeping track... The post Introducing Books Health: See which clients need you first appeare",
+   "first": "2026-12-15T22:44:02.947Z",
+   "score": 2,
+   "reasons": [
+    "-1 source xero-blog",
+    "+2 launch \"Introducing\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "ec9f726f"
+  },
+  "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026": {
+   "title": "GitHub Copilot models deprecated on December 14, 2026",
+   "link": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
+   "source": "github-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-15T21:59:30.000Z",
+   "updated": null,
+   "summary": "As of December 14, 2026, we have deprecated the following models across most GitHub Copilot experiences, including Copilot Chat, inline edits, ask and agent modes, and code completions. Claude Haiku… The post GitHub Copilot models deprecated on December 14, 2026 appeared first on The GitHub Blog .",
+   "first": "2026-12-15T22:44:02.947Z",
+   "score": 11,
+   "reasons": [
+    "-1 source github-changelog",
+    "+4 niche (copilot, claude, github copilot, agent)",
+    "+1 retirement/migration",
+    "+7 M365 retirement due in 0 days",
+    "covered by /blog/github-copilot-model-deprecation-december-2026"
+   ],
+   "status": "duplicate",
+   "hash": "3e3035f2",
+   "post": "github-copilot-model-deprecation-december-2026"
+  },
+  "https://mc.merill.net/message/MC1594821": {
+   "title": "MC1594821: Ask Microsoft Security: Defending against ARTEX and AI-powered attacks",
+   "link": "https://mc.merill.net/message/MC1594821",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-15T21:55:05.000Z",
+   "updated": null,
+   "summary": "Threat actors are using agentic AI frameworks like ARTEX to accelerate real-world attacks, including the active exploitation of vulnerabilities in ASP.NET and IIS. While applying security updates is critical, organizations also need to assess their exposure, investigate potential compromise, and add",
+   "first": "2026-12-15T22:44:02.947Z",
+   "score": -1,
+   "reasons": [
+    "-2 source mc-merill",
+    "+1 niche (defender)"
+   ],
+   "status": "below",
+   "hash": "7f53173e"
+  },
+  "https://mc.merill.net/message/MC1449182": {
+   "title": "MC1449182: Microsoft 365 Copilot: Copilot Pages and Notebooks Creation in OneDrive",
+   "link": "https://mc.merill.net/message/MC1449182",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-15T21:22:19.000Z",
+   "updated": null,
+   "summary": "Starting mid-October 2026, newly created Microsoft 365 Copilot Pages and Notebooks will be stored in OneDrive for Business, enabling existing governance, compliance, data protection, retention, and lifecycle management capabilities to apply. Existing Copilot content remains unchanged; no user action",
+   "first": "2026-12-15T22:44:02.947Z",
+   "score": 2,
+   "reasons": [
+    "-2 source mc-merill",
+    "+4 niche (copilot, microsoft 365, onedrive)"
+   ],
+   "status": "below",
+   "hash": "85a6c272"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-automated-evaluations-new-aws-regions": {
+   "title": "Amazon Connect Customer now supports automated evaluations in two new AWS Regions",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-automated-evaluations-new-aws-regions/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-15T18:00:00.000Z",
+   "updated": null,
+   "summary": "Amazon Connect Customer now supports automated performance evaluations of human and AI agents in the Africa (Cape Town) and Asia Pacific (Seoul) Regions. Managers can describe evaluation criteria in natural language, use AI to evaluate up to 100% of customer contacts, and get aggregated performance ",
+   "first": "2026-12-15T22:44:02.947Z",
+   "score": 0,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+1 niche (agents)",
+    "+2 launch \"now supports\"",
+    "+1 plans/price/availability \"Regions\"",
+    "+1 launch in the headline",
+    "-3 corporate/announcement \"evaluations\""
+   ],
+   "status": "below",
+   "hash": "4ff3b17f"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-santiago-scala": {
+   "title": "AWS Direct Connect announces new location near Santiago, Chile",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-santiago-scala/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-15T17:00:00.000Z",
+   "updated": null,
+   "summary": "Today, AWS announced a new AWS Direct Connect location at the Scala Data Centers Huechuraba campus near Santiago, Chile. This is the second Direct Connect location in Chile. From this location, you can establish private, direct network access to all public AWS Regions (except those in China), AWS Go",
+   "first": "2026-12-15T22:44:02.947Z",
+   "score": 1,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 user steps \"you can\"",
+    "+1 plans/price/availability \"Regions\""
+   ],
+   "status": "below",
+   "hash": "84892446"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-haiku-india-cris": {
+   "title": "Amazon Bedrock now supports Claude Haiku 5.5 through India geographic cross-Region inference",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-haiku-india-cris/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-15T08:00:00.000Z",
+   "updated": null,
+   "summary": "Amazon Bedrock now offers Claude Haiku 5.5 through India geographic cross-Region inference in the Asia Pacific (Mumbai) and Asia Pacific (Hyderabad) Regions. With India geographic cross-Region inference, inference requests are processed within India, helping customers in regulated industries and the",
+   "first": "2026-12-15T22:44:02.947Z",
+   "score": 7,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+3 niche (claude, agent)",
+    "+2 launch \"now supports\"",
+    "+2 user steps \"get started\"",
+    "+1 plans/price/availability \"India\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "833995ce",
+   "story": "ai:claude haiku 5.5:release"
   }
  },
  "devices": {
@@ -14024,10 +14224,11 @@
    "first": "2026-12-15T17:25:00.000Z",
    "decision": "covered",
    "key": "milestone:nvidia",
-   "title": "Nvidia releases Nemotron 3.5 Decision, an open ~8.5B-parameter decision model built on Mistral with a 128K-token context window and fast and accurate modes",
+   "title": "Nvidia releases Nemotron 3.5 Decision, an open ~8.5B-parameter decision model with a 128K-token context window and fast and accurate modes",
    "titles": [
     "Nvidia releases Nemotron 3.5 Decision, an open 8.5B-parameter decision model built on Mistral with a 128K context window and fast and accurate modes",
-    "Nvidia releases Nemotron 3.5 Decision, an open ~8.5B-parameter decision model built on Mistral with a 128K-token context window and fast and accurate modes"
+    "Nvidia releases Nemotron 3.5 Decision, an open ~8.5B-parameter decision model built on Mistral with a 128K-token context window and fast and accurate modes",
+    "Nvidia releases Nemotron 3.5 Decision, an open ~8.5B-parameter decision model with a 128K-token context window and fast and accurate modes"
    ],
    "links": [
     "https://thenewstack.io/nvidia-nemotron-decision-model/"
