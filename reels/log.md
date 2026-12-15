@@ -21,3 +21,4 @@
 - 2026-12-12 | microsoft-365-split-delivery-shared-domain-internal-relay | ig-en: https://www.instagram.com/reel/Dg1CleGCEIq/
 - 2026-12-13 | cpu-vs-gpu-vs-tpu-vs-npu-explained | ig-en: https://www.instagram.com/reel/Dg3nqbuBr31/
 - 2026-12-14 | windows-server-2028-preview-whats-new | ig-en: https://www.instagram.com/reel/Dg6MpQfv87A/
+- 2026-12-15 | windows-server-2028-preview-download-install-lab | ig-en: https://www.instagram.com/reel/Dg8xWKehqHB/
