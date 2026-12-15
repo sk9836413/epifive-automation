@@ -2,7 +2,7 @@
  "date": "2026-12-16",
  "title": "Tech news today, 16 December 2026",
  "published": "2026-12-15T18:43:57.812Z",
- "updated": "2026-12-15T18:43:57.812Z",
+ "updated": "2026-12-15T19:44:07.159Z",
  "items": [
   {
    "id": "2cc22eda",
@@ -287,7 +287,92 @@
    "families": [],
    "score": 4,
    "story": null
+  },
+  {
+   "id": "0bd3bbd5",
+   "key": "https://workspaceupdates.googleblog.com/2026/12/make-and-receive-1-1-calls-across-google-meet-in-gmail.html",
+   "time": "2026-12-15T18:01:41.486Z",
+   "seen": "2026-12-15T19:44:07.159Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Make and receive 1:1 calls across Google Meet in Gmail",
+   "summary": "Users can now make and answer 1:1 calls in the Google Meet tab inside the Gmail iOS mobile app. This capability is coming to Android devices and to Web soon. Note: This launch only applies to Workspace users, it is not impacting personal Google accounts. With this update, Google Workspace users can: Start and manage 1:1 calls from the Meet tab in the Gmail iOS app. Previously, Gmail's Meet tab on iOS only showed scheduled Google Calendar meetings. It now includes contact search, a New call button, and 1:1 call history. Users can also verify and manage their phone number so contacts can reach them by phone number or email. Soon, the changes will come to Android devices and Web too. Recommenda",
+   "lines": [
+    "Google Workspace users can now make and answer 1:1 calls in the Google Meet tab inside the Gmail iOS app.",
+    "Android and Web support is coming soon. This applies only to Workspace users, not personal Google accounts.",
+    "The Meet tab now includes contact search, a New call button, and 1:1 call history, and users can verify and manage a phone number so contacts can reach them by phone or email."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Google Workspace Updates",
+    "url": "http://workspaceupdates.googleblog.com/2026/12/make-and-receive-1-1-calls-across-google-meet-in-gmail.html"
+   },
+   "sourceId": "workspace-updates",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 5,
+   "story": null
+  },
+  {
+   "id": "c098c30b",
+   "key": "https://workspaceupdates.googleblog.com/2026/12/expanded-nested-filtering-across-google-Workspace-log-events-in-the-Admin-console.html",
+   "time": "2026-12-15T16:01:40.340Z",
+   "seen": "2026-12-15T19:44:07.159Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Expanded nested filtering across Google Workspace log events in the Admin console",
+   "summary": "Earlier this year, we introduced expanded event fields in Workspace audit logs and nested log filtering for Gmail and Google Drive . We are now expanding nested filtering across all applicable log event data sources in the security investigation tool and the audit and investigation tool, using both the linear filter and the condition builder. Administrators can now filter investigations across supported data sources using four nested attribute groups: Network info (new filter): Filter by IP ASN, Region code, and Subdivision code across applicable log event data sources (such as Admin, Drive, Gmail, Chat, Chrome, Calendar, Meet, Groups, SAML, OAuth, Gemini App, Gemini for Workspace, Gemini No",
+   "lines": [
+    "Google is expanding nested filtering across Workspace log events in the security investigation tool and the audit and investigation tool, using the linear filter and condition builder.",
+    "Administrators can filter investigations using four nested attribute groups, including a new Network info filter for IP ASN, Region code, and Subdivision code across supported log sources such as Admin, Drive, Gmail, and Chat.",
+    "This lets admins narrow security and audit investigations by network attributes across more Workspace data sources."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Google Workspace Updates",
+    "url": "http://workspaceupdates.googleblog.com/2026/12/expanded-nested-filtering-across-google-Workspace-log-events-in-the-Admin-console.html"
+   },
+   "sourceId": "workspace-updates",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 5,
+   "story": null
+  },
+  {
+   "id": "176aa33a",
+   "key": "https://mc.merill.net/message/MC1594482",
+   "time": "2026-12-15T19:00:49.000Z",
+   "seen": "2026-12-15T19:44:07.159Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "MC1594482: Updates available for Microsoft 365 Apps for Semi-Annual Enterprise Channel",
+   "summary": "We've released updates to the following update channel for Microsoft 365 Apps: Semi-Annual Enterprise Channel When this will happen: We'll be gradually rolling out this update of Microsoft 365 Apps to users on that update channel starting December 15th, 2026 (PST). How this will affect your organization: If your Microsoft 365 Apps clients are configured to automatically update from the Office Content Delivery Network (CDN), then no action is required. If you manage updates directly you can now d...",
+   "lines": [
+    "Microsoft released updates for Microsoft 365 Apps on the Semi-Annual Enterprise Channel.",
+    "Gradual rollout to users on that channel starts December 15th, 2026 (PST).",
+    "Organizations whose Microsoft 365 Apps update automatically from the Office Content Delivery Network need no action. Organizations that manage updates directly are affected differently, and the source text is cut off before those steps."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Microsoft 365 Message Center (community mirror mc.merill.net)",
+    "url": "https://mc.merill.net/message/MC1594482"
+   },
+   "sourceId": "mc-merill",
+   "sourceMax": 5,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
   }
  ],
- "description": "10 technology updates from official sources, updated hourly: MC1446796: Migrate Free/Busy, MailTips, and Calendar Sharing before EWS deprecation; The judgement bubble; A more helpful creative agent in Google Flow."
+ "description": "13 technology updates from official sources, updated hourly: MC1446796: Migrate Free/Busy, MailTips, and Calendar Sharing before EWS deprecation; Make and receive 1:1 calls across Google Meet in Gmail; Expanded nested filtering across Google Workspace log events in the Admin console."
 }

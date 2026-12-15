@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-15T18:43:57.812Z",
+ "lastScan": "2026-12-15T19:44:07.159Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -9526,8 +9526,12 @@
     "+2 category (Product)",
     "+3 trending \"skydive\", autocomplete (2)"
    ],
-   "status": "queued",
-   "hash": "dd233b"
+   "status": "writing",
+   "hash": "dd233b",
+   "kind": "new",
+   "extra": false,
+   "taskAt": "2026-12-15T19:44:07.159Z",
+   "attempts": 1
   },
   "https://techcommunity.microsoft.com/t5/microsoft-365-blog/defined-terms-in-microsoft-word/ba-p/4581514": {
    "title": "Defined Terms in Microsoft Word",
@@ -11823,12 +11827,14 @@
     "+10 product release \"Veeam Data Platform v13.2\"",
     "+1 autocomplete (9)"
    ],
-   "status": "writing",
+   "status": "published",
    "hash": "bd3fb559",
    "kind": "new",
    "extra": false,
    "taskAt": "2026-12-15T18:43:57.812Z",
-   "attempts": 1
+   "attempts": 1,
+   "slug": "veeam-service-provider-console-v9-4-upgrade-self-service",
+   "resultAt": "2026-12-15T18:55:47.094Z"
   },
   "https://qualcomm.com/news/releases/2026/12/-qualcomm-completes-aimotive-acquisition--building-on-snapdragon": {
    "title": " qualcomm completes aimotive acquisition  building on snapdragon",
@@ -12847,7 +12853,7 @@
     "+1 launch in the headline",
     "+1 trending: Techmeme top headline, Ars Technica"
    ],
-   "status": "queued",
+   "status": "parked",
    "hash": "5a68de20",
    "trending": {
     "key": "milestone:google",
@@ -12864,7 +12870,8 @@
     ],
     "techmeme": true
    },
-   "trendDay": "2026-12-16"
+   "trendDay": "2026-12-16",
+   "parkedAt": "2026-12-15T19:44:07.159Z"
   },
   "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa": {
    "title": "Announcing the first research projects selected for REPLIQA",
@@ -12978,6 +12985,274 @@
    ],
    "status": "below",
    "hash": "81f0dfbd"
+  },
+  "https://claude.com/resources/articles/claude-science-easier-to-use-and-share": {
+   "title": "Making Claude Science easier to use and share",
+   "link": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share",
+   "source": "claude-articles",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-15T12:00:00.000Z",
+   "updated": null,
+   "summary": "Researchers can now use Claude Science alongside their other projects and tools in Claude.",
+   "first": "2026-12-15T19:44:07.159Z",
+   "score": 8,
+   "reasons": [
+    "+1 source claude-articles",
+    "+4 niche (iphone, android, claude)",
+    "+2 user steps \"you can\"",
+    "+1 plans/price/availability \"plans\""
+   ],
+   "status": "below",
+   "hash": "b294e388"
+  },
+  "https://workspaceupdates.googleblog.com/2026/12/make-and-receive-1-1-calls-across-google-meet-in-gmail.html": {
+   "title": "Make and receive 1:1 calls across Google Meet in Gmail",
+   "link": "http://workspaceupdates.googleblog.com/2026/12/make-and-receive-1-1-calls-across-google-meet-in-gmail.html",
+   "source": "workspace-updates",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-15T18:01:41.486Z",
+   "updated": "2026-12-15T18:01:41.486Z",
+   "summary": "Users can now make and answer 1:1 calls in the Google Meet tab inside the Gmail iOS mobile app. This capability is coming to Android devices and to Web soon. Note: This launch only applies to Workspace users, it is not impacting personal Google accounts. With this update, Google Workspace users can:",
+   "first": "2026-12-15T19:44:07.159Z",
+   "score": 10,
+   "reasons": [
+    "+1 source workspace-updates",
+    "+4 niche (google workspace, gmail, android, google meet)",
+    "+2 launch \"launch\"",
+    "+2 user steps \"Users can\"",
+    "+1 autocomplete (10)"
+   ],
+   "status": "queued",
+   "hash": "29c3471a"
+  },
+  "https://workspaceupdates.googleblog.com/2026/12/expanded-nested-filtering-across-google-Workspace-log-events-in-the-Admin-console.html": {
+   "title": "Expanded nested filtering across Google Workspace log events in the Admin console",
+   "link": "http://workspaceupdates.googleblog.com/2026/12/expanded-nested-filtering-across-google-Workspace-log-events-in-the-Admin-console.html",
+   "source": "workspace-updates",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-15T16:01:40.340Z",
+   "updated": "2026-12-15T16:01:40.340Z",
+   "summary": "Earlier this year, we introduced expanded event fields in Workspace audit logs and nested log filtering for Gmail and Google Drive . We are now expanding nested filtering across all applicable log event data sources in the security investigation tool and the audit and investigation tool, using both ",
+   "first": "2026-12-15T19:44:07.159Z",
+   "score": 5,
+   "reasons": [
+    "+1 source workspace-updates",
+    "+4 niche (gemini, google workspace, gmail, google drive)",
+    "+2 launch \"introduced\"",
+    "+1 plans/price/availability \"Region\"",
+    "-3 corporate/announcement \"events\""
+   ],
+   "status": "below",
+   "hash": "ad1e6951"
+  },
+  "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/cisco-acquires-startup-crimson-ray.html": {
+   "title": "Cisco acquires startup Crimson Ray",
+   "link": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/cisco-acquires-startup-crimson-ray.html?source=rss",
+   "source": "cisco-newsroom",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-14T14:00:00.000Z",
+   "updated": null,
+   "summary": "Crimson Ray, founded six months ago by engineering veterans from companies including Google and Microsoft, developed an AI harness designed to unify disconnected security systems. More RSS Feeds: https://newsroom.cisco.com/c/r/newsroom/en/us/rss-feeds.html",
+   "first": "2026-12-15T19:44:07.159Z",
+   "score": -4,
+   "reasons": [
+    "-1 source cisco-newsroom",
+    "-3 corporate/announcement \"acquires\""
+   ],
+   "status": "below",
+   "hash": "c5d6d048"
+  },
+  "https://blogs.vmware.com/cloud-foundation/2026/12/15/double-host-memory-without-buying-dimm": {
+   "title": "Double Your Host Memory Without Buying Another DIMM",
+   "link": "https://blogs.vmware.com/cloud-foundation/2026/12/15/double-host-memory-without-buying-dimm/",
+   "source": "vmware-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-15T18:36:25.000Z",
+   "updated": null,
+   "summary": "Cut Hardware Costs with VMware Cloud Foundation 9.1 Memory Tiering (and the Lab to Prove It) At a Glance 2X Host Memory Capacity: Pair traditional DRAM (Tier 0) with lower-cost PCIe NVMe SSDs (Tier 1) at the recommended 1:1 ratio to double usable memory and boost VM density on existing hardware. Eli",
+   "first": "2026-12-15T19:44:07.159Z",
+   "score": 0,
+   "reasons": [
+    "-1 source vmware-blog",
+    "+1 plans/price/availability \"Tier\""
+   ],
+   "status": "below",
+   "hash": "1304860d"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-service-availability-updates": {
+   "title": "AWS Service Availability Updates",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-service-availability-updates/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-15T08:00:00.000Z",
+   "updated": null,
+   "summary": "We're announcing availability changes to the following AWS services and features. Services and features entering Sunset The following services and features are entering sunset, and we are announcing the date upon which we will end operations and support of these services and features. Customers usin",
+   "first": "2026-12-15T19:44:07.159Z",
+   "score": 11,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 user steps \"migration\"",
+    "+1 retirement/migration",
+    "+10 M365 retirement due in 30 days"
+   ],
+   "status": "queued",
+   "hash": "a5fceca9"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/14/cost-data-delivery-preference": {
+   "title": "AWS Billing and Cost Management now delivers your cost and usage data sooner",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/14/cost-data-delivery-preference/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-14T20:39:00.000Z",
+   "updated": null,
+   "summary": "AWS Billing and Cost Management now offers Prioritize timeliness, a new option on the Cost Management Preferences page that delivers your cost and usage data sooner. When you select Prioritize timeliness, 95% of a typical customer's costs arrive in your AWS Cost and Usage Report and FOCUS exports wi",
+   "first": "2026-12-15T19:44:07.159Z",
+   "score": 2,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"arrive\"",
+    "+2 user steps \"you can\""
+   ],
+   "status": "below",
+   "hash": "e16ecadb"
+  },
+  "https://mc.merill.net/message/MC1594482": {
+   "title": "MC1594482: Updates available for Microsoft 365 Apps for Semi-Annual Enterprise Channel",
+   "link": "https://mc.merill.net/message/MC1594482",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-15T19:00:49.000Z",
+   "updated": null,
+   "summary": "We've released updates to the following update channel for Microsoft 365 Apps: Semi-Annual Enterprise Channel When this will happen: We'll be gradually rolling out this update of Microsoft 365 Apps to users on that update channel starting December 15th, 2026 (PST). How this will affect your organiza",
+   "first": "2026-12-15T19:44:07.159Z",
+   "score": 4,
+   "reasons": [
+    "-2 source mc-merill",
+    "+2 niche (microsoft 365)",
+    "+2 launch \"rolling out\"",
+    "+2 user steps \"you can\"",
+    "backlog microsoft-365-apps-update-channels"
+   ],
+   "status": "below",
+   "hash": "3a7945b7",
+   "backlog": "microsoft-365-apps-update-channels"
+  },
+  "https://kubernetes.io/blog/2026/12/15/sorona-statement": {
+   "title": "Joint Statement on sorona.xyz and Vulnerability Disclosures",
+   "link": "https://kubernetes.io/blog/2026/12/15/sorona-statement/",
+   "source": "kubernetes-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-15T00:00:00.000Z",
+   "updated": null,
+   "summary": "What Happened On December 10, we learned that a website called sorona.xyz was presenting itself as a channel for the disclosure of Kubernetes and etcd vulnerabilities and providing a bug bounty for those vulnerabilities. They were subsequently contacted and asked to delist both. The only authorized ",
+   "first": "2026-12-15T19:44:07.159Z",
+   "score": -2,
+   "reasons": [
+    "-2 source kubernetes-blog"
+   ],
+   "status": "below",
+   "hash": "49f7dc72"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring": {
+   "title": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
+   "link": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/",
+   "source": "aws-ml-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-15T19:38:01.000Z",
+   "updated": null,
+   "summary": "Amazon Bedrock Guardrails now supports four new effects in AgentCore Policy: redactInput, redactOutput, suppressOutput, and interruptOutput. Learn how to express these controls in natural language and translate them into Dogwood policies that act on tool outputs and model inputs and outputs.",
+   "first": "2026-12-15T19:44:07.159Z",
+   "score": 2,
+   "reasons": [
+    "-3 source aws-ml-blog",
+    "+2 launch \"Introducing\"",
+    "+2 user steps \"how to\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "ba8b0cd8"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer": {
+   "title": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer",
+   "link": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/",
+   "source": "aws-ml-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-15T19:22:56.000Z",
+   "updated": null,
+   "summary": "Amazon SageMaker AI online model monitoring scores your model's live answers against a quality bar every few minutes, with no ground-truth labels. We set it up end to end through SageMaker AI optimizer to catch a retrieval regression, shadow-test a cheaper model, and fine-tune it to match production",
+   "first": "2026-12-15T19:44:07.159Z",
+   "score": -3,
+   "reasons": [
+    "-3 source aws-ml-blog"
+   ],
+   "status": "below",
+   "hash": "7da3e78f"
+  },
+  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUWtRVWFGZ2pEM2xyelhVOGdYMlRRNER1ZmhpN0VRMzBYUFktX1lpMmJ6Rlh3dWNjVzFjS1NFQkpUTHhBblZTQ0Y1dzFaTGxmVHJSR1FyMmFHeklBVVRUYURiSkM5bzRkSjdrRUltajdURVAxMHBnTklkM24zYk5JYmM1TXhfaFpjMk5RRHJnQ0E3UVVwd1FkNUdzbS1rdVRVSnJMb3N3WmgyalNPVGlQU0hEMTZ5cHNIRTFHV0hvOTI?oc=5": {
+   "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUWtRVWFGZ2pEM2xyelhVOGdYMlRRNER1ZmhpN0VRMzBYUFktX1lpMmJ6Rlh3dWNjVzFjS1NFQkpUTHhBblZTQ0Y1dzFaTGxmVHJSR1FyMmFHeklBVVRUYURiSkM5bzRkSjdrRUltajdURVAxMHBnTklkM24zYk5JYmM1TXhfaFpjMk5RRHJnQ0E3UVVwd1FkNUdzbS1rdVRVSnJMb3N3WmgyalNPVGlQU0hEMTZ5cHNIRTFHV0hvOTI?oc=5",
+   "source": "gnews-tech",
+   "topic": "microsoft-365",
+   "category": "outage",
+   "date": "2026-12-14T17:49:03.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-15T19:44:07.159Z",
+   "score": 8,
+   "reasons": [
+    "-1 source gnews-tech",
+    "+6 outage \"outage\"",
+    "+3 major platform (microsoft)",
+    "backlog saas-outage-plan-small-business-microsoft-365-jira-slack-down-one-page-us",
+    "covered by /blog/outlook-com-cant-send-email-ndr-december-2026"
+   ],
+   "status": "duplicate",
+   "hash": "2c068957",
+   "families": [
+    "microsoft"
+   ],
+   "backlog": "saas-outage-plan-small-business-microsoft-365-jira-slack-down-one-page-us",
+   "post": "outlook-com-cant-send-email-ndr-december-2026"
+  },
+  "https://cyberinsider.com/hotd0g-ios-sandbox-escape-zero-day-exploit": {
+   "title": "A researcher posts hotd0g, an iOS zero-day that lets malicious apps read and modify other apps' data, saying it works on 27.3 RC and Apple was notified in July",
+   "link": "https://cyberinsider.com/hotd0g-ios-sandbox-escape-zero-day-exploit/",
+   "source": "techmeme",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-15T19:20:04.000Z",
+   "summary": "A new zero-day exploit dubbed “hotd0g” allows applications on iPhones and iPads to bypass operating system restrictions and gain read …",
+   "first": "2026-12-15T19:44:07.159Z",
+   "score": 11,
+   "reasons": [
+    "+1 trending: Techmeme top headline, no reputable outlet named"
+   ],
+   "trending": {
+    "key": "security:ios",
+    "titles": [
+     "A researcher posts hotd0g, an iOS zero-day that lets malicious apps read and modify other apps' data, saying it works on 27.3 RC and Apple was notified in July"
+    ],
+    "links": [
+     "https://cyberinsider.com/hotd0g-ios-sandbox-escape-zero-day-exploit/"
+    ],
+    "outlets": [],
+    "techmeme": true
+   },
+   "trendDay": "2026-12-16",
+   "hash": "2e19ef54",
+   "status": "parked",
+   "parkedAt": "2026-12-15T19:44:07.159Z"
   }
  },
  "devices": {
@@ -13027,7 +13302,8 @@
    "OpenAI pledges to help Australia fight cyberattacks, offering its most advanced "
   ],
   "2026-12-16": [
-   "Google announces Lyria 4 music AI with more \"creative control\""
+   "Google announces Lyria 4 music AI with more \"creative control\"",
+   "A researcher posts hotd0g, an iOS zero-day that lets malicious apps read and mod"
   ]
  },
  "trends": {
@@ -13364,9 +13640,10 @@
    "first": "2026-12-15T17:25:00.000Z",
    "decision": "covered",
    "key": "milestone:nvidia",
-   "title": "Nvidia releases Nemotron 3.5 Decision, an open 8.5B-parameter decision model built on Mistral with a 128K context window and fast and accurate modes",
+   "title": "Nvidia releases Nemotron 3.5 Decision, an open ~8.5B-parameter decision model built on Mistral with a 128K-token context window and fast and accurate modes",
    "titles": [
-    "Nvidia releases Nemotron 3.5 Decision, an open 8.5B-parameter decision model built on Mistral with a 128K context window and fast and accurate modes"
+    "Nvidia releases Nemotron 3.5 Decision, an open 8.5B-parameter decision model built on Mistral with a 128K context window and fast and accurate modes",
+    "Nvidia releases Nemotron 3.5 Decision, an open ~8.5B-parameter decision model built on Mistral with a 128K-token context window and fast and accurate modes"
    ],
    "links": [
     "https://thenewstack.io/nvidia-nemotron-decision-model/"
@@ -13384,7 +13661,7 @@
   },
   "milestone:google|9085a1ad": {
    "first": "2026-12-15T18:00:31.000Z",
-   "decision": "queued",
+   "decision": "parked",
    "key": "milestone:google",
    "title": "Google announces Lyria 4 music AI with more \"creative control\"",
    "titles": [
@@ -13393,10 +13670,12 @@
    ],
    "links": [
     "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
-    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxONmZ0WGVNaFphQWpGZGpvY1A4aThyV0NmOW5WNGRrZ2JzeEczbTBPOEVGM3VJdmxDOUY2VjdIUVdNVnhYNnZrT1ByQkM5TEY3TFp1OHpTNnhwUDlxTUVjYkxkcHhEZURuWi1lQUY3SG5PNnlLa0M0cUgyZDB1R3NiYUNud1M2a0VuMHItZHlXb1p2NWdXSnhqeU5rRWZ4QU5RbVE?oc=5"
    ],
    "link": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
    "outlets": [
+    "The Verge",
     "Ars Technica"
    ],
    "techmeme": true,
@@ -13407,6 +13686,28 @@
    "date": "2026-12-15T18:20:05.000Z",
    "score": 11,
    "ref": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4"
+  },
+  "security:ios|2e19ef54": {
+   "first": "2026-12-15T19:20:04.000Z",
+   "decision": "parked",
+   "key": "security:ios",
+   "title": "A researcher posts hotd0g, an iOS zero-day that lets malicious apps read and modify other apps' data, saying it works on 27.3 RC and Apple was notified in July",
+   "titles": [
+    "A researcher posts hotd0g, an iOS zero-day that lets malicious apps read and modify other apps' data, saying it works on 27.3 RC and Apple was notified in July"
+   ],
+   "links": [
+    "https://cyberinsider.com/hotd0g-ios-sandbox-escape-zero-day-exploit/"
+   ],
+   "link": "https://cyberinsider.com/hotd0g-ios-sandbox-escape-zero-day-exploit/",
+   "outlets": [],
+   "techmeme": true,
+   "category": "incident",
+   "topic": "security-identity",
+   "parkOnly": false,
+   "last": "2026-12-15T19:20:04.000Z",
+   "date": "2026-12-15T19:20:04.000Z",
+   "score": 11,
+   "ref": "https://cyberinsider.com/hotd0g-ios-sandbox-escape-zero-day-exploit"
   }
  },
  "missedCheck": {
