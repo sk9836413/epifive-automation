@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-15T02:32:21.104Z",
+ "lastScan": "2026-12-15T03:43:55.200Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1013,54 +1013,6 @@
    "attempts": 1,
    "slug": "copilot-claude-opus-4-8-fast-deprecated-switch-model",
    "resultAt": "2026-11-30T23:47:17.896Z"
-  },
-  "https://status.cloud.microsoft/#2026-12-01-some-users-in-the-united-states-may-see-delays-of-up-to-an-h": {
-   "title": "Some users in the United States may see delays of up to an hour in mail flow when using Microsoft Outlook",
-   "link": "https://status.cloud.microsoft/#2026-12-01-some-users-in-the-united-states-may-see-delays-of-up-to-an-h",
-   "source": "status-m365-consumer",
-   "topic": "microsoft-365",
-   "category": "outage",
-   "date": "2026-12-01T02:12:05.587Z",
-   "updated": "2026-12-01T02:12:05.587Z",
-   "summary": "User impact: Users may have seen delays up to an hour in mail flow when using Microsoft Outlook. Final status: We've confirmed through service-side telemetry that after performing our optimization actions as well as halting the update, the service is back to a healthy state and this issue is remedia",
-   "first": "2026-12-01T03:43:47.184Z",
-   "score": 11,
-   "reasons": [
-    "+6 status-page incident \"service restored\"",
-    "+3 major platform (microsoft)",
-    "+2 large incident (impact minor, 0 service(s))",
-    "resolved or retrospective: may update an existing outage guide, never a new one",
-    "backlog teams-not-working-today-fix-windows-mac-us"
-   ],
-   "status": "resolved",
-   "hash": "98870c2",
-   "families": [
-    "microsoft"
-   ],
-   "backlog": "teams-not-working-today-fix-windows-mac-us"
-  },
-  "https://microsoft.com/microsoft-365/roadmap?id=581736": {
-   "title": "Microsoft Copilot (Microsoft 365): Enhanced prompt categories for Microsoft 365 Copilot",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581736",
-   "source": "m365-roadmap",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-11-30T23:56:15.000Z",
-   "updated": "2026-11-30T23:56:15.000Z",
-   "summary": "Enhanced prompt categories provide a detailed view of Copilot Chat usage by users with a Microsoft 365 Copilot license. Copilot Chat prompts are classified into 13 categories and 41 subcategories, which show how users apply Copilot Chat in their work. The enhanced categories replace the four legacy ",
-   "first": "2026-12-01T03:43:47.184Z",
-   "score": -1,
-   "reasons": [
-    "-1 source m365-roadmap",
-    "+4 niche (copilot, microsoft 365)",
-    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))",
-    "backlog purview-dlp-copilot-prompts-sensitive-info",
-    "covered by /blog/copilot-interactions-audit-retention-ediscovery"
-   ],
-   "status": "duplicate",
-   "hash": "2d1dee6a",
-   "backlog": "purview-dlp-copilot-prompts-sensitive-info",
-   "post": "copilot-interactions-audit-retention-ediscovery"
   },
   "https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-cfvg-5q96-8mhm": {
    "title": "https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-cfvg-5q96-8mhm",
@@ -6750,42 +6702,6 @@
    "hash": "c66d5178",
    "post": "iis-cve-2026-105519-out-of-band-update-what-to-do"
   },
-  "https://mc.merill.net/message/MC1587455": {
-   "title": "MC1587455: An updated version of the December 2026 Scan Cab is available",
-   "link": "https://mc.merill.net/message/MC1587455",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-11T02:16:44.000Z",
-   "updated": null,
-   "summary": "IMPORTANT: This notice applies only to environments where:Scan Cab is used to assess update compliance.The December 2026 Scan Cab was deployed before 6:00 PM PDT on December 10, 2026. What and why:An updated version of the December 2026 Scan Cab was made available at 6:00 PM PT on December 10, 2026.",
-   "first": "2026-12-12T02:39:54.190Z",
-   "score": -1,
-   "reasons": [
-    "-2 source mc-merill",
-    "+1 niche (windows)"
-   ],
-   "status": "below",
-   "hash": "34740d83"
-  },
-  "https://bitwarden.com/blog/accelerate-and-customize-onboarding-with-new-invitation-links": {
-   "title": "Accelerate and customize onboarding with new invitation links!",
-   "link": "https://bitwarden.com/blog/accelerate-and-customize-onboarding-with-new-invitation-links/",
-   "source": "bitwarden-blog",
-   "topic": "security-identity",
-   "category": "launch",
-   "date": "2026-12-11T00:00:00.000Z",
-   "updated": null,
-   "summary": "Now admins can generate an evergreen link that invites users to their organization! This secure and flexible invite method improves onboarding and opportunity for customizing the invite workflow.",
-   "first": "2026-12-12T03:40:00.675Z",
-   "score": 1,
-   "reasons": [
-    "-1 source bitwarden-blog",
-    "+2 user steps \"admins can\""
-   ],
-   "status": "below",
-   "hash": "92d37c38"
-  },
   "https://blogs.vmware.com/cloud-foundation/2026/12/11/vcf-breakroom-chats-episode-101-day-2-kubernetes-protection-without-the-guesswork-veeam-kasten-on-vks": {
    "title": "VCF Breakroom Chats | Episode 101 – Day 2 Kubernetes Protection Without the Guesswork: Veeam Kasten on VMware vSphere Kubernetes Service (VKS)",
    "link": "https://blogs.vmware.com/cloud-foundation/2026/12/11/vcf-breakroom-chats-episode-101-day-2-kubernetes-protection-without-the-guesswork-veeam-kasten-on-vks/",
@@ -11556,6 +11472,23 @@
    "hash": "8e1c6bfc",
    "status": "parked",
    "parkedAt": "2026-12-15T02:32:21.104Z"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64195": {
+   "title": "Money Market Operations as on December 14, 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64195",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-15T09:00:00.000Z",
+   "updated": null,
+   "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 7,35,260.34 5.78 4.80-6.30 I. Call Money 11,992.83 5.84 4.80-6.00 II. Triparty Repo 5,22,739.55 5.75 5.30-5.88 III. Market Repo 1,91,759.41 5.83 5",
+   "first": "2026-12-15T03:43:55.200Z",
+   "score": -1,
+   "reasons": [
+    "-1 source rbi-press"
+   ],
+   "status": "below",
+   "hash": "d7c6e84b"
   }
  },
  "devices": {
@@ -11641,18 +11574,17 @@
    ],
    "link": "https://www.zdnet.com/innovation/us-government-ai-attack-microsoft-iis-vulnerability-nasa/",
    "outlets": [
-    "Reuters",
     "Ars Technica",
     "ZDNet",
     "The Register",
     "BleepingComputer"
    ],
-   "techmeme": false,
+   "techmeme": true,
    "category": "incident",
    "topic": "security-identity",
    "parkOnly": false,
-   "last": "2026-12-14T21:23:00.000Z",
-   "date": "2026-12-14T21:23:00.000Z",
+   "last": "2026-12-15T02:45:01.000Z",
+   "date": "2026-12-15T02:45:01.000Z",
    "score": 13,
    "post": "exchange-server-cve-2026-145693-owa-xss-mitigation"
   },
