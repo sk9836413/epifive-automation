@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-15T01:44:06.889Z",
+ "lastScan": "2026-12-15T02:32:21.104Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -11426,6 +11426,136 @@
    ],
    "status": "below",
    "hash": "b216a6e8"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/managed-flink-reduces-downtime": {
+   "title": "Amazon Managed Service for Apache Flink reduces downtime during application updates, maintenance, and scaling by 70%",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/managed-flink-reduces-downtime/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-14T22:31:00.000Z",
+   "updated": null,
+   "summary": "Applications running Apache Flink 2.2 and later on Amazon Managed Service for Apache Flink now have at least 70% less downtime during updates, maintenance, and scaling, compared with open-source Apache Flink. As a result, downstream systems see less processing lag. Each of these operations now runs ",
+   "first": "2026-12-15T02:32:21.104Z",
+   "score": -2,
+   "reasons": [
+    "-2 source aws-whats-new"
+   ],
+   "status": "below",
+   "hash": "58c38973"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-msk-express-streaming-tables-for-apache-iceberg-additional-regions": {
+   "title": "Amazon MSK Express brokers, including data delivery to streaming tables for Apache Iceberg, are now available in the AWS European Sovereign Cloud (Germany) region",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-msk-express-streaming-tables-for-apache-iceberg-additional-regions",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-14T16:00:00.000Z",
+   "updated": null,
+   "summary": "You can now create provisioned Amazon Managed Streaming for Apache Kafka (Amazon MSK) clusters with Express brokers in the AWS European Sovereign Cloud (Germany) region, on both M7g and AWS Graviton4-based M8g instances. You can also use Express brokers to deliver data to streaming tables for Apache",
+   "first": "2026-12-15T02:32:21.104Z",
+   "score": 4,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now available\"",
+    "+2 user steps \"You can\"",
+    "+1 plans/price/availability \"region\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "ce1e7115"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/network-firewall-logical-operators": {
+   "title": "AWS Network Firewall adds logical operators for container attribute filters",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/network-firewall-logical-operators/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-14T08:00:00.000Z",
+   "updated": null,
+   "summary": "AWS Network Firewall now supports logical operators (OR and NOT) in container attribute-based inspection filters for Amazon Elastic Kubernetes Service (Amazon EKS) and Amazon Elastic Container Service (Amazon ECS). Until now, filters treated every condition as a strict AND, so you needed a separate ",
+   "first": "2026-12-15T02:32:21.104Z",
+   "score": 2,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now supports\"",
+    "+2 user steps \"you can\""
+   ],
+   "status": "below",
+   "hash": "1f0a86eb"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-express-one-zone-6-additional-regions": {
+   "title": "Amazon S3 Express One Zone is now available in 6 additional AWS Regions",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-express-one-zone-6-additional-regions/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-14T08:00:00.000Z",
+   "updated": null,
+   "summary": "The Amazon S3 Express One Zone storage class is now available in 6 additional AWS Regions: Asia Pacific (Osaka), Europe (Milan), Israel (Tel Aviv), Asia Pacific (Hyderabad), Asia Pacific (Melbourne), and Asia Pacific (Thailand). Amazon S3 Express One Zone is a high-performance, single-Availability Z",
+   "first": "2026-12-15T02:32:21.104Z",
+   "score": 2,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now available\"",
+    "+1 plans/price/availability \"Regions\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "3dedb85"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-expands-to-three-regions": {
+   "title": "Amazon Aurora DSQL now supports multi-Region clusters in three additional regions",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-expands-to-three-regions/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-14T08:00:00.000Z",
+   "updated": null,
+   "summary": "Amazon Aurora DSQL now supports Multi-Region peering between Melbourne and Sydney. Aurora DSQL is a serverless, distributed relational database optimized for transactional workloads with an active-active, highly available architecture. Customers building distributed applications can now choose these",
+   "first": "2026-12-15T02:32:21.104Z",
+   "score": 2,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now supports\"",
+    "+1 plans/price/availability \"Region\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "6e533ff2"
+  },
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQXQ3M3J1TDNkNkZoeUhJelpSTkt6TVlGTUNUOVF0NWdPYlhSdVNMU2JxVnRDMGMzLTYzZ1F6T3lwcXFnRGl6aEQtYUZIdnVBZkQ0enJ2a0laUVFrX0o2MVg4VWJWS2ZtMGZlZHRaeU16T2QxU1RPQVBfNWZ5bEtQektGQlZnWFNu?oc=5": {
+   "title": "Apple indefinitely delays launch of some AI-powered smartwatch features, Bloomberg News reports",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQXQ3M3J1TDNkNkZoeUhJelpSTkt6TVlGTUNUOVF0NWdPYlhSdVNMU2JxVnRDMGMzLTYzZ1F6T3lwcXFnRGl6aEQtYUZIdnVBZkQ0enJ2a0laUVFrX0o2MVg4VWJWS2ZtMGZlZHRaeU16T2QxU1RPQVBfNWZ5bEtQektGQlZnWFNu?oc=5",
+   "source": "gnews-tech",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-14T21:08:38.000Z",
+   "summary": "",
+   "first": "2026-12-15T02:32:21.104Z",
+   "score": 11,
+   "reasons": [
+    "+1 trending: Reuters, Bloomberg, WSJ"
+   ],
+   "trending": {
+    "key": "milestone:apple",
+    "titles": [
+     "Apple indefinitely delays launch of some AI-powered smartwatch features, Bloomberg News reports"
+    ],
+    "links": [
+     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQXQ3M3J1TDNkNkZoeUhJelpSTkt6TVlGTUNUOVF0NWdPYlhSdVNMU2JxVnRDMGMzLTYzZ1F6T3lwcXFnRGl6aEQtYUZIdnVBZkQ0enJ2a0laUVFrX0o2MVg4VWJWS2ZtMGZlZHRaeU16T2QxU1RPQVBfNWZ5bEtQektGQlZnWFNu?oc=5"
+    ],
+    "outlets": [
+     "Reuters",
+     "Bloomberg",
+     "WSJ"
+    ],
+    "techmeme": false
+   },
+   "trendDay": "2026-12-15",
+   "hash": "8e1c6bfc",
+   "status": "parked",
+   "parkedAt": "2026-12-15T02:32:21.104Z"
   }
  },
  "devices": {
@@ -11475,7 +11605,8 @@
   ],
   "2026-12-15": [
    "OpenAI launches Skydive, a ChatGPT computer use tool driven by voice or text tha",
-   "Microsoft releases emergency fix for Windows Bluetooth issues"
+   "Microsoft releases emergency fix for Windows Bluetooth issues",
+   "Apple indefinitely delays launch of some AI-powered smartwatch features, Bloombe"
   ]
  },
  "trends": {
@@ -11704,6 +11835,32 @@
    "date": "2026-12-14T08:44:29.000Z",
    "score": 12,
    "ref": "https://bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues"
+  },
+  "milestone:apple|8e1c6bfc": {
+   "first": "2026-12-14T21:08:38.000Z",
+   "decision": "parked",
+   "key": "milestone:apple",
+   "title": "Apple indefinitely delays launch of some AI-powered smartwatch features, Bloomberg News reports",
+   "titles": [
+    "Apple indefinitely delays launch of some AI-powered smartwatch features, Bloomberg News reports"
+   ],
+   "links": [
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQXQ3M3J1TDNkNkZoeUhJelpSTkt6TVlGTUNUOVF0NWdPYlhSdVNMU2JxVnRDMGMzLTYzZ1F6T3lwcXFnRGl6aEQtYUZIdnVBZkQ0enJ2a0laUVFrX0o2MVg4VWJWS2ZtMGZlZHRaeU16T2QxU1RPQVBfNWZ5bEtQektGQlZnWFNu?oc=5"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQXQ3M3J1TDNkNkZoeUhJelpSTkt6TVlGTUNUOVF0NWdPYlhSdVNMU2JxVnRDMGMzLTYzZ1F6T3lwcXFnRGl6aEQtYUZIdnVBZkQ0enJ2a0laUVFrX0o2MVg4VWJWS2ZtMGZlZHRaeU16T2QxU1RPQVBfNWZ5bEtQektGQlZnWFNu?oc=5",
+   "outlets": [
+    "Reuters",
+    "Bloomberg",
+    "WSJ"
+   ],
+   "techmeme": false,
+   "category": "launch",
+   "topic": "ai-automation",
+   "parkOnly": false,
+   "last": "2026-12-14T21:08:38.000Z",
+   "date": "2026-12-14T21:08:38.000Z",
+   "score": 11,
+   "ref": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQXQ3M3J1TDNkNkZoeUhJelpSTkt6TVlGTUNUOVF0NWdPYlhSdVNMU2JxVnRDMGMzLTYzZ1F6T3lwcXFnRGl6aEQtYUZIdnVBZkQ0enJ2a0laUVFrX0o2MVg4VWJWS2ZtMGZlZHRaeU16T2QxU1RPQVBfNWZ5bEtQektGQlZnWFNu?oc=5"
   }
  },
  "missedCheck": {
