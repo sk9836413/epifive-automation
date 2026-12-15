@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-15T03:43:55.200Z",
+ "lastScan": "2026-12-15T04:43:54.917Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -11489,6 +11489,147 @@
    ],
    "status": "below",
    "hash": "d7c6e84b"
+  },
+  "https://mc.merill.net/message/MC1593033": {
+   "title": "MC1593033: Microsoft Excel: Review and undo Copilot edits with the new Review edits feature",
+   "link": "https://mc.merill.net/message/MC1593033",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-15T04:21:25.000Z",
+   "updated": null,
+   "summary": "Microsoft Excel's Copilot introduces a Review edits feature, allowing users to see, navigate, and undo individual or all changes made by Copilot. Rolling out globally from mid-December 2026 to late January 2027, it requires no admin action but users should be informed to verify edits before sharing ",
+   "first": "2026-12-15T04:43:54.917Z",
+   "score": 3,
+   "reasons": [
+    "-2 source mc-merill",
+    "+3 niche (copilot, excel)",
+    "+2 launch \"introduces\""
+   ],
+   "status": "below",
+   "hash": "776e05b2"
+  },
+  "https://mc.merill.net/message/MC1593030": {
+   "title": "MC1593030: Microsoft Purview | Security Copilot contextual summarization turned off in Communication Compliance",
+   "link": "https://mc.merill.net/message/MC1593030",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-15T04:19:26.000Z",
+   "updated": null,
+   "summary": "Security Copilot contextual summarization in Microsoft Purview Communication Compliance is turned off to address content provenance requirements. Reviewers cannot generate these summaries but can continue using existing review workflows. No admin action is needed; inform reviewers and update related",
+   "first": "2026-12-15T04:43:54.917Z",
+   "score": 0,
+   "reasons": [
+    "-2 source mc-merill",
+    "+2 niche (copilot)"
+   ],
+   "status": "below",
+   "hash": "4d19540"
+  },
+  "https://mc.merill.net/message/MC1593027": {
+   "title": "MC1593027: Microsoft Teams: Explicit consent for Copilot for PSTN participants in meetings and 1:1 calls",
+   "link": "https://mc.merill.net/message/MC1593027",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-15T04:18:10.000Z",
+   "updated": null,
+   "summary": "Microsoft Teams will extend Explicit Consent for Copilot to PSTN participants in meetings and 1:1 calls, combining consent for recording, transcription, and Copilot into a single prompt. Rollout begins mid-January 2027. Participants press 1 to consent or 2 to decline and remain muted until consentin",
+   "first": "2026-12-15T04:43:54.917Z",
+   "score": 3,
+   "reasons": [
+    "-2 source mc-merill",
+    "+4 niche (copilot, microsoft teams)",
+    "+1 plans/price/availability \"Rollout\""
+   ],
+   "status": "below",
+   "hash": "edba139e"
+  },
+  "https://mc.merill.net/message/MC1593018": {
+   "title": "MC1593018: Microsoft 365 Copilot: Copilot Chat and usage report updates in M365 admin center and Viva Insights Copilot Dashboard",
+   "link": "https://mc.merill.net/message/MC1593018",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-15T04:15:19.000Z",
+   "updated": null,
+   "summary": "Microsoft 365 Copilot usage reports will now count users as licensed only if the \"Microsoft Copilot with Graph-grounded chat\" service plan is enabled. This update, rolling out by January 2027, affects reporting but not licenses or user experience. Admins should review and adjust service plans as nee",
+   "first": "2026-12-15T04:43:54.917Z",
+   "score": 5,
+   "reasons": [
+    "-2 source mc-merill",
+    "+4 niche (copilot, microsoft 365)",
+    "+2 launch \"rolling out\"",
+    "+1 plans/price/availability \"plan\""
+   ],
+   "status": "below",
+   "hash": "3f7f73e1"
+  },
+  "https://mc.merill.net/message/MC1592986": {
+   "title": "MC1592986: Updates available for Microsoft 365 Apps for Current Channel",
+   "link": "https://mc.merill.net/message/MC1592986",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-15T04:00:10.000Z",
+   "updated": null,
+   "summary": "We've released updates to the following update channel for Microsoft 365 Apps: Current Channel When this will happen: We'll be gradually rolling out this update of Microsoft 365 Apps to users on that update channel starting December 14th, 2026 (PST). How this will affect your organization: If your M",
+   "first": "2026-12-15T04:43:54.917Z",
+   "score": 4,
+   "reasons": [
+    "-2 source mc-merill",
+    "+2 niche (microsoft 365)",
+    "+2 launch \"rolling out\"",
+    "+2 user steps \"you can\"",
+    "backlog microsoft-365-apps-update-channels"
+   ],
+   "status": "below",
+   "hash": "e82b37cc",
+   "backlog": "microsoft-365-apps-update-channels"
+  },
+  "https://mc.merill.net/message/MC1592943": {
+   "title": "MC1592943: An updated version of the December 2026 Scan Cab is available",
+   "link": "https://mc.merill.net/message/MC1592943",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-15T03:28:15.000Z",
+   "updated": null,
+   "summary": "IMPORTANT: This notice applies only to environments where:At least one of the following is installed or deployed: Visual Studio 2026, Visual Studio 2022, Visual Studio 2019, and Visual Studio 2017.Scan Cab is used to assess update compliance.The December 2026 Scan Cab was deployed before 7:30 PM PST",
+   "first": "2026-12-15T04:43:54.917Z",
+   "score": -2,
+   "reasons": [
+    "-2 source mc-merill"
+   ],
+   "status": "below",
+   "hash": "45e67527"
+  },
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUEhHVmdOVkQ4WkdjMHo1QzZDMGNQM3U4WF8wUlpJd0FCblJ6bFN2UEw0amlYQkNCVFhlcmhvb3pycEw1RHAtcHJlY19SLVVGZnM1X2FxQzc2a1o4MWRlVVp2STJKSmd5U1hsYTdwcndxOXotNk9pWWJlTmxZTy1OQ2MyamxyaG9ZZkVaZGMtZFNtLTRPaFNPMG82NUdmalFYaUE?oc=5": {
+   "title": "Microsoft 365 Hit by Network Outage, Users Unable to Access Multiple Services",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUEhHVmdOVkQ4WkdjMHo1QzZDMGNQM3U4WF8wUlpJd0FCblJ6bFN2UEw0amlYQkNCVFhlcmhvb3pycEw1RHAtcHJlY19SLVVGZnM1X2FxQzc2a1o4MWRlVVp2STJKSmd5U1hsYTdwcndxOXotNk9pWWJlTmxZTy1OQ2MyamxyaG9ZZkVaZGMtZFNtLTRPaFNPMG82NUdmalFYaUE?oc=5",
+   "source": "gnews-infra",
+   "topic": "microsoft-365",
+   "category": "outage",
+   "date": "2026-12-15T01:36:55.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-15T04:43:54.917Z",
+   "score": 8,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"Outage\"",
+    "+3 major platform (microsoft)",
+    "backlog saas-outage-plan-small-business-microsoft-365-jira-slack-down-one-page-us",
+    "covered by /blog/outlook-com-cant-send-email-ndr-december-2026"
+   ],
+   "status": "duplicate",
+   "hash": "2b0c3b4a",
+   "families": [
+    "microsoft"
+   ],
+   "backlog": "saas-outage-plan-small-business-microsoft-365-jira-slack-down-one-page-us",
+   "post": "outlook-com-cant-send-email-ndr-december-2026"
   }
  },
  "devices": {
@@ -11722,22 +11863,26 @@
    "key": "milestone:openai",
    "title": "OpenAI launches Skydive, a ChatGPT computer use tool driven by voice or text that it says responds 17x faster than before, for Pro and Business Premium on macOS",
    "titles": [
-    "OpenAI launches Skydive, a ChatGPT computer use tool driven by voice or text that it says responds 17x faster than before, for Pro and Business Premium on macOS"
+    "OpenAI launches Skydive, a ChatGPT computer use tool driven by voice or text that it says responds 17x faster than before, for Pro and Business Premium on macOS",
+    "OpenAI launches AI interface for controlling computer by voice"
    ],
    "links": [
-    "https://www.axios.com/2026/12/14/openai-skydive-speech-computing"
+    "https://www.axios.com/2026/12/14/openai-skydive-speech-computing",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOXBtdklyNjFBMkdiU3l4NzBmUFhidVdJd244QlBPcHhWb2xBcWRLcDI3QjNCZC1GYVZFMG85UHJ2SzFLWkk2V0g3R2VnV2NfNlZmTWQzQ2p6cDhQb3VaWm1qS19FMmRxM3o3Q29jYnV6TktRSDJDQXBrcFltbmROanVadkowRk9jLWRqc1RSNkhxWTNNS19WbkZQT20wWk5ZQTFMYkhHZ3dCSVXSAbABQVVfeXFMUDZ6Rkt0SThVVmFyVHpKMkdnRlVXZk04MmJGZ1EteW9sUzdmTkZrdHM3ek9oMVRJSDM5TjBQZDY4ZUhlNVlqWGkzb01XQWtGbHdKa2dBVjFNTXgzZlZQNDQtQ3pjMFBTWXFtY0YtMVZIZHVBT1JaS0o0eDJBdkVUTmNuN3hmbE9GQ2dBT09xZlp4LTZNM0NkdlNxb0hqV2pKd2d5dS1XbFk5NVZ2cG15UFc?oc=5"
    ],
    "link": "https://www.axios.com/2026/12/14/openai-skydive-speech-computing",
    "outlets": [
+    "Bloomberg",
+    "CNBC",
     "Axios"
    ],
    "techmeme": true,
    "category": "launch",
    "topic": "ai-automation",
    "parkOnly": false,
-   "last": "2026-12-14T19:10:02.000Z",
-   "date": "2026-12-14T19:10:02.000Z",
-   "score": 11,
+   "last": "2026-12-15T03:00:55.000Z",
+   "date": "2026-12-15T03:00:55.000Z",
+   "score": 12,
    "ref": "https://axios.com/2026/12/14/openai-skydive-speech-computing"
   },
   "milestone:microsoft|57254a37": {
