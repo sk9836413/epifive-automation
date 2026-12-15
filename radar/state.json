@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-15T19:44:07.159Z",
+ "lastScan": "2026-12-15T20:43:57.832Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -9526,12 +9526,14 @@
     "+2 category (Product)",
     "+3 trending \"skydive\", autocomplete (2)"
    ],
-   "status": "writing",
+   "status": "skipped",
    "hash": "dd233b",
    "kind": "new",
    "extra": false,
    "taskAt": "2026-12-15T19:44:07.159Z",
-   "attempts": 1
+   "attempts": 1,
+   "resultAt": "2026-12-15T19:46:36.183Z",
+   "skipReason": "RADAR-SKIP: covered by /blog/openai-skydive-chatgpt-mac-voice-computer-use-setup"
   },
   "https://techcommunity.microsoft.com/t5/microsoft-365-blog/defined-terms-in-microsoft-word/ba-p/4581514": {
    "title": "Defined Terms in Microsoft Word",
@@ -11807,8 +11809,12 @@
     "contains claims: label them as claims",
     "+1 autocomplete (10)"
    ],
-   "status": "queued",
-   "hash": "66ef000"
+   "status": "writing",
+   "hash": "66ef000",
+   "kind": "new",
+   "extra": false,
+   "taskAt": "2026-12-15T20:43:57.832Z",
+   "attempts": 1
   },
   "https://veeam.com/blog/veeam-service-provider-console-v9-4.html": {
    "title": "Self-service, more platforms, one console: what’s new for service providers in Veeam Data Platform v13.2 and Veeam Service Provider Console v9.4",
@@ -13253,6 +13259,193 @@
    "hash": "2e19ef54",
    "status": "parked",
    "parkedAt": "2026-12-15T19:44:07.159Z"
+  },
+  "https://quantum.microsoft.com/en-us/insights/blogs/new-mexico-chooses-microsoft-as-quantum-software-provider": {
+   "title": "Microsoft joins New Mexico’s push to become a quantum computing hub",
+   "link": "https://quantum.microsoft.com/en-us/insights/blogs/new-mexico-chooses-microsoft-as-quantum-software-provider",
+   "source": "ms-source",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-15T20:38:50.000Z",
+   "updated": null,
+   "summary": "The post Microsoft joins New Mexico’s push to become a quantum computing hub appeared first on Source .",
+   "first": "2026-12-15T20:43:57.832Z",
+   "score": -1,
+   "reasons": [
+    "-1 source ms-source"
+   ],
+   "status": "below",
+   "hash": "7086e412"
+  },
+  "https://salesforce.com/blog/enterprise-ai-inference": {
+   "title": "1.83 Trillion Tokens Later: 5 Lessons from Scaling Enterprise AI at Salesforce",
+   "link": "https://www.salesforce.com/blog/enterprise-ai-inference/",
+   "source": "salesforce-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-15T20:41:45.000Z",
+   "updated": null,
+   "summary": "What Cyber Week and more than three years of building AI infrastructure taught us about agentic workloads, specialized models, and delivering intelligence at enterprise scale.",
+   "first": "2026-12-15T20:43:57.832Z",
+   "score": -1,
+   "reasons": [
+    "-1 source salesforce-blog"
+   ],
+   "status": "below",
+   "hash": "7eb125d9"
+  },
+  "https://digitalocean.com/blog/digitalocean-stripe-projects-announcement": {
+   "title": "Host apps and agents on DigitalOcean from the Stripe CLI",
+   "link": "https://www.digitalocean.com/blog/digitalocean-stripe-projects-announcement",
+   "source": "digitalocean-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-15T20:19:37.625Z",
+   "updated": "2026-12-15T20:19:37.625Z",
+   "summary": "Agents are building production-ready apps fast. But deploying an app to a new cloud is where they can get stuck, because someone still has to create the account, add a card, and paste an API token back into the terminal. That’s a wall for agents; they can’t sign up or click verification links. Start",
+   "first": "2026-12-15T20:43:57.832Z",
+   "score": 4,
+   "reasons": [
+    "-1 source digitalocean-blog",
+    "+1 niche (agents)",
+    "+2 launch \"Starting today\"",
+    "+2 user steps \"sign up\""
+   ],
+   "status": "below",
+   "hash": "cbb7a9d3"
+  },
+  "https://dell.com/en-us/blog/protect-server-to-storage-data-with-efficient-post-quantum-encryption": {
+   "title": "Protect Server-to-Storage Data With Efficient Post-Quantum Encryption",
+   "link": "https://www.dell.com/en-us/blog/protect-server-to-storage-data-with-efficient-post-quantum-encryption",
+   "source": "dell-blog",
+   "topic": "laptops-hardware",
+   "category": "launch",
+   "date": "2026-12-15T08:00:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-15T20:43:57.832Z",
+   "score": -1,
+   "reasons": [
+    "-1 source dell-blog"
+   ],
+   "status": "below",
+   "hash": "1caa329d"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-time-off-event-stream": {
+   "title": "Amazon Connect Customer now provides an event stream for agent time-off events",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-time-off-event-stream/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-15T19:04:00.000Z",
+   "updated": null,
+   "summary": "Amazon Connect Customer now provides an event stream for agent time-off events, enabling you to keep your human resource (HR) systems in sync with time-off request activity in Connect Customer. Time-off request events including creation, approval, rejection, and cancellation, are published to Amazon",
+   "first": "2026-12-15T20:43:57.832Z",
+   "score": 1,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+1 niche (agent)",
+    "+2 launch \"available in\"",
+    "+2 user steps \"You can\"",
+    "+1 plans/price/availability \"Regions\"",
+    "-3 corporate/announcement \"event\""
+   ],
+   "status": "below",
+   "hash": "7da0a6c1"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-multi-region-fleets": {
+   "title": "AWS Deadline Cloud now supports multi-region fleets",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-multi-region-fleets/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-15T17:00:00.000Z",
+   "updated": null,
+   "summary": "AWS Deadline Cloud now supports multi-region Service-Managed Fleets, allowing one fleet to run workers across multiple AWS Regions. Deadline Cloud is a fully managed service that helps teams run compute-intensive workloads for visual effects, animation, product design, simulation, and gaming. When a",
+   "first": "2026-12-15T20:43:57.832Z",
+   "score": 2,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now supports\"",
+    "+1 plans/price/availability \"region\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "7a1460c0"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/11/marketplace-tax-mgmt-partner-central": {
+   "title": "AWS Marketplace now supports seller tax management in AWS Partner Central",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/marketplace-tax-mgmt-partner-central/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-15T08:00:00.000Z",
+   "updated": null,
+   "summary": "On November 20, AWS Marketplace launched the ability for sellers to manage tax settings, tax documents, and invoices in AWS Partner Central. These items have moved from the AWS Marketplace Management Portal to Settings > Tax and invoices. Sellers can now manage their tax summary, tax interview, tax ",
+   "first": "2026-12-15T20:43:57.832Z",
+   "score": 0,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now supports\"",
+    "+1 launch in the headline",
+    "-1 narrow audience \"Marketplace\""
+   ],
+   "status": "below",
+   "hash": "644023b"
+  },
+  "https://azure.microsoft.com/updates?id=583252": {
+   "title": "[Launched] Generally Available: Measure Synchronization Lag for Azure SQL Database Geo Replicas in the Azure Portal",
+   "link": "https://azure.microsoft.com/updates?id=583252",
+   "source": "azure-updates",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-15T19:03:39.000Z",
+   "updated": "2026-12-15T19:03:39.000Z",
+   "summary": "Use the *replication_lag_seconds* metric in Azure Monitor to determine the length of time a secondary lags behind the primary database.Learn more.",
+   "first": "2026-12-15T20:43:57.832Z",
+   "score": 1,
+   "reasons": [
+    "-2 source azure-updates",
+    "+2 launch \"Launched\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "dab295aa"
+  },
+  "https://miradore.com/blog/compliant-with-gdpr": {
+   "title": "How to Stay GDPR-Compliant with Mobile Device Management",
+   "link": "https://www.miradore.com/blog/compliant-with-gdpr/",
+   "source": "miradore-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-14T18:11:52.000Z",
+   "updated": null,
+   "summary": "A lost or unmanaged phone that holds customer data can quickly become a compliance problem, with regulatory fines and lost customer trust as the consequence....",
+   "first": "2026-12-15T20:43:57.832Z",
+   "score": 0,
+   "reasons": [
+    "-2 source miradore-blog",
+    "+2 user steps \"How to\""
+   ],
+   "status": "below",
+   "hash": "4399981a"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock": {
+   "title": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
+   "link": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
+   "source": "aws-ml-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-15T20:43:18.000Z",
+   "updated": null,
+   "summary": "Churchill Downs prepared Paddock PRO, its agentic AI wagering assistant on Amazon Bedrock, for Kentucky Derby scale. With the AWS Generative AI Innovation Center, the team optimized throttling, prompts, caching, and tool calling, then designed the next version on Amazon Bedrock AgentCore with evalua",
+   "first": "2026-12-15T20:43:57.832Z",
+   "score": -3,
+   "reasons": [
+    "-3 source aws-ml-blog"
+   ],
+   "status": "below",
+   "hash": "9e29e234"
   }
  },
  "devices": {
@@ -13435,33 +13628,6 @@
    "date": "2026-12-11T20:55:02.000Z",
    "score": 11,
    "ref": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement"
-  },
-  "security:github|bf06d6de": {
-   "first": "2026-12-11T10:58:58.000Z",
-   "decision": "radar queued",
-   "key": "security:github",
-   "title": "GitHub says hackers breached 4,300 internal repos in May incident",
-   "titles": [
-    "GitHub says hackers breached 4,300 internal repos in May incident",
-    "GitHub confirms hackers took limited enterprise customer data in a May breach and says they copied ~4,300 internal repos, ~500 more than first reported"
-   ],
-   "links": [
-    "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
-    "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/"
-   ],
-   "link": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
-   "outlets": [
-    "BleepingComputer",
-    "SecurityWeek"
-   ],
-   "techmeme": true,
-   "category": "incident",
-   "topic": "security-identity",
-   "parkOnly": false,
-   "last": "2026-12-11T19:55:02.000Z",
-   "date": "2026-12-11T19:55:02.000Z",
-   "score": 11,
-   "ref": "https://bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident"
   },
   "milestone:google|c74370c2": {
    "first": "2026-12-14T17:10:00.000Z",
@@ -13666,7 +13832,8 @@
    "title": "Google announces Lyria 4 music AI with more \"creative control\"",
    "titles": [
     "Google announces Lyria 4 music AI with more \"creative control\"",
-    "Google launches Lyria 4, a music generation model that plans a timestamped song outline before rendering audio and lets users edit one section or instrument"
+    "Google launches Lyria 4, a music generation model that plans a timestamped song outline before rendering audio and lets users edit one section or instrument",
+    "Google debuts Lyria 4, a music generation model that maps a timestamped song outline before rendering 48kHz audio and lets users edit one section or instrument"
    ],
    "links": [
     "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
