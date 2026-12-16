@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-16T05:13:17.967Z",
+ "lastScan": "2026-12-16T05:43:58.317Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -14466,6 +14466,84 @@
    ],
    "status": "below",
    "hash": "cd798066"
+  },
+  "https://bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks": {
+   "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-15T16:18:25.000Z",
+   "updated": null,
+   "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
+   "first": "2026-12-16T05:43:58.317Z",
+   "score": 10,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+3 incident \"Phishing\"",
+    "+3 major platform (microsoft 365)",
+    "+1 user data or credentials exposed",
+    "+1 also on gnews-tech",
+    "+1 category (Security)",
+    "same incident as \"Phishing kit hijacks 2,800 Microsoft 365 accounts in automat\""
+   ],
+   "status": "duplicate",
+   "hash": "238b7bb4",
+   "post": "hostile-harbor-microsoft-365-rogue-authenticator-check"
+  },
+  "https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily": {
+   "title": "Muse is Now in India and Connects People with the Brands they Love and Use Daily",
+   "link": "https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily/",
+   "source": "meta-newsroom",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-16T05:24:13.000Z",
+   "updated": null,
+   "summary": "Connectors and Website Experiences Available At Launch. The post Muse is Now in India and Connects People with the Brands they Love and Use Daily appeared first on Meta Newsroom .",
+   "first": "2026-12-16T05:43:58.317Z",
+   "score": 3,
+   "reasons": [
+    "+2 launch \"Launch\"",
+    "+1 plans/price/availability \"India\""
+   ],
+   "status": "below",
+   "hash": "129bb2f2"
+  },
+  "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone": {
+   "title": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
+   "link": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
+   "source": "meta-newsroom",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-16T05:16:27.000Z",
+   "updated": null,
+   "summary": "Muse, Meta’s personal AI agent is now available in India. The post Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone appeared first on Meta Newsroom .",
+   "first": "2026-12-16T05:43:58.317Z",
+   "score": 11,
+   "reasons": [
+    "+1 niche (agent)",
+    "+2 launch \"Now Available\"",
+    "+1 plans/price/availability \"India\"",
+    "+1 launch in the headline",
+    "+1 trending: Techmeme top headline, TechCrunch"
+   ],
+   "status": "parked",
+   "hash": "841f349b",
+   "trending": {
+    "key": "milestone:meta",
+    "titles": [
+     "Meta launches its AI agent Muse on iOS in India, with an Android rollout to follow; Muse will be available on WhatsApp, which has more than 500M users in India"
+    ],
+    "links": [
+     "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
+    ],
+    "outlets": [
+     "TechCrunch"
+    ],
+    "techmeme": true
+   },
+   "trendDay": "2026-12-16",
+   "parkedAt": "2026-12-16T05:43:58.317Z"
   }
  },
  "devices": {
@@ -14516,7 +14594,8 @@
   ],
   "2026-12-16": [
    "Google announces Lyria 4 music AI with more \"creative control\"",
-   "A researcher posts hotd0g, an iOS zero-day that lets malicious apps read and mod"
+   "A researcher posts hotd0g, an iOS zero-day that lets malicious apps read and mod",
+   "Meta launches its AI agent Muse on iOS in India, with an Android rollout to foll"
   ]
  },
  "trends": {
@@ -14894,6 +14973,30 @@
    "date": "2026-12-15T21:40:00.000Z",
    "score": 11,
    "ref": "https://microsoft.com/microsoft-365/roadmap?id=583088"
+  },
+  "milestone:meta|35c505e": {
+   "first": "2026-12-16T05:20:35.000Z",
+   "decision": "parked",
+   "key": "milestone:meta",
+   "title": "Meta launches its AI agent Muse on iOS in India, with an Android rollout to follow; Muse will be available on WhatsApp, which has more than 500M users in India",
+   "titles": [
+    "Meta launches its AI agent Muse on iOS in India, with an Android rollout to follow; Muse will be available on WhatsApp, which has more than 500M users in India"
+   ],
+   "links": [
+    "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
+   ],
+   "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+   "outlets": [
+    "TechCrunch"
+   ],
+   "techmeme": true,
+   "category": "launch",
+   "topic": "ai-automation",
+   "parkOnly": false,
+   "last": "2026-12-16T05:20:35.000Z",
+   "date": "2026-12-16T05:20:35.000Z",
+   "score": 11,
+   "ref": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone"
   }
  },
  "missedCheck": {
