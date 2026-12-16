@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-16T20:09:07.155Z",
+ "lastScan": "2026-12-16T20:44:24.018Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -16628,6 +16628,83 @@
    ],
    "status": "below",
    "hash": "40a4fd25"
+  },
+  "https://bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts": {
+   "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-16T20:42:34.000Z",
+   "updated": null,
+   "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
+   "first": "2026-12-16T20:44:24.018Z",
+   "score": 13,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+3 incident \"Hackers\"",
+    "+2 exploited \"Hackers exploit\"",
+    "+5 critical flaw in widely used software \"Fortinet\" / \"critical\"",
+    "+1 user data or credentials exposed",
+    "+1 category (Security)"
+   ],
+   "status": "queued",
+   "hash": "3cdce78d"
+  },
+  "https://veeam.com/blog/shadow-ai-data-leaks-and-how-to-prevent-them.html": {
+   "title": "Shadow AI is a data leakage problem",
+   "link": "https://www.veeam.com/blog/shadow-ai-data-leaks-and-how-to-prevent-them.html",
+   "source": "veeam-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-16T20:26:18.000Z",
+   "updated": null,
+   "summary": "Open by naming the behavior directly: employees are already pasting notes, uploading files, and asking questions of consumer AI tools using company data, often with no malicious intent and no awareness that IT or security ever needs to know. State plainly that this isn't a policy failure or a rogue ",
+   "first": "2026-12-16T20:44:24.018Z",
+   "score": -1,
+   "reasons": [
+    "-1 source veeam-blog"
+   ],
+   "status": "below",
+   "hash": "bedeed7b"
+  },
+  "https://iru.com/blog/audit-engagements": {
+   "title": "Bring the auditor to the evidence: introducing Audit Engagements in Iru",
+   "link": "https://www.iru.com/blog/audit-engagements",
+   "source": "iru-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-16T20:25:52.000Z",
+   "updated": null,
+   "summary": "Your compliance evidence already lives in Iru. Your controls are mapped, your artifacts are attached, and your status is current. Then audit season starts, and suddenly none of that matters if the audit itself happens somewhere else.",
+   "first": "2026-12-16T20:44:24.018Z",
+   "score": 1,
+   "reasons": [
+    "-2 source iru-blog",
+    "+2 launch \"introducing\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "375a6dab"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs": {
+   "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+   "link": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
+   "source": "aws-ml-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-16T20:36:31.000Z",
+   "updated": null,
+   "summary": "Connect the Listen Labs MCP server to AWS Quick to run customer research from goal to findings in one conversation. This post walks through designing and launching an AI-moderated concept test with a human approval step, turning finished interviews into a findings brief, and saving the process as a ",
+   "first": "2026-12-16T20:44:24.018Z",
+   "score": -4,
+   "reasons": [
+    "-3 source aws-ml-blog",
+    "+2 launch \"launching\"",
+    "-3 corporate/announcement \"research\""
+   ],
+   "status": "below",
+   "hash": "e130bba7"
   }
  },
  "devices": {
@@ -17117,7 +17194,7 @@
    "first": "2026-12-16T05:46:00.000Z",
    "decision": "parked",
    "key": "security:vmware",
-   "title": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets",
+   "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
    "titles": [
     "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
     "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
@@ -17131,7 +17208,7 @@
     "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZTF0SlhJTGNJOUFXVXlzRDhqREhEWEExRVhwUjZFQm1GbXQ4NjBsS1BJS19PczY4bDZKaEpSRUUwNWQtYUFnN2ZYNU40eDRLdkFQSjRqUEtLblo4cnNHbGhGNmZqQy1uMi0xTl9rQkU4OWZ6eTg3Z0dHdkRIeWlpT2RHcWRiQktZY1hVUndTWWZqSTNUOUtVSlFIVC1IeF9EcnRlQUdjWmUzXzlzd0xkeUFn0gG3AUFVX3lxTE9PeUlSbnMwR2FFRGl4TDlJcEVhSnVJZ0xIZ01Sb0JzLUx5OVBNTjU1SkVTMXJvXzdvMXN3a1d2V0xXRDVfWkc3MHQ5WHdwODVuUGhEMmtzLUszYUZOT1FqbHhvaFdBUmFXSndIcE1TbDUwMmQ1QncyTGRuR3NlR2doSTdWMUtodUxod1EwczdKOG4yc1dIaFlaek5hejB5cmVydHkwd191eFk5bXVQMzB3U0hRMXR1UQ?oc=5",
     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMDQ3SjVuNGhNaElTTWM1WnJhR19paTQ2bUo1TWxuaVJEWmw4RHByM29BQ2VlWVdwZE1TamtPNHNkNm4taDNtOFhjSWtRTHg2SWFIVXlOeTc3NktFU0RmU0xmVXB6R0dXY3ZwQUpqNkpIODN4Z09pQXZISUFDM19lSVYxaVRPR0tWMkI5d2x5Z2lKUzZLQVktXy1LOHNVWlNKMmJMUl95bG91aDM2T2t5VW91V3d1bEpxcktRUXpDa1RRcXJha0pPVVZmWnU5bjg2djZPY1dSTXZQSkhHSDJwSQ?oc=5"
    ],
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMDQ3SjVuNGhNaElTTWM1WnJhR19paTQ2bUo1TWxuaVJEWmw4RHByM29BQ2VlWVdwZE1TamtPNHNkNm4taDNtOFhjSWtRTHg2SWFIVXlOeTc3NktFU0RmU0xmVXB6R0dXY3ZwQUpqNkpIODN4Z09pQXZISUFDM19lSVYxaVRPR0tWMkI5d2x5Z2lKUzZLQVktXy1LOHNVWlNKMmJMUl95bG91aDM2T2t5VW91V3d1bEpxcktRUXpDa1RRcXJha0pPVVZmWnU5bjg2djZPY1dSTXZQSkhHSDJwSQ?oc=5",
+   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
    "outlets": [
     "The Register",
     "BleepingComputer",
@@ -17161,9 +17238,7 @@
     "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSGFKV0ZYTFFrbzFjWHFHSEExbTRncVpQaHFpTU53d2pwQ0ZYRlpoczE5X3k3Z0hldV9hOVgwd3JnSXkzU3g5MXNZYUVzTVBHVUxieVRRb1FxMTlvTl9femNIUkd6VUtJRElBOXByRlVONTVJdmRIb1doaGlBSW1aNFNfQjdkMlQzdHFEYnhMY0pNaXJMNVUwOW81M0pPUmNzVVVjWTRDUGN1Xzdqbm9DM1dwdGhDZnNiRE5leWpIRXJxN0M5YUZ2b1dNbU0yX0JjbE9EUlc5VHljUnF2c25mcFJtXzI?oc=5"
    ],
    "link": "https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours",
-   "outlets": [
-    "CNBC"
-   ],
+   "outlets": [],
    "techmeme": true,
    "category": "incident",
    "topic": "security-identity",
