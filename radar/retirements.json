@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-15T21:04:23.912Z",
+ "generated": "2026-12-16T03:05:21.139Z",
  "about": "Microsoft 365 / Azure / GitHub retirements for https://www.epifive.com/microsoft-365-retirements. Built by radar/retirements.mjs from official notices; see that file for sources and date rules.",
  "sources": {
-  "message-center": 110,
+  "message-center": 112,
   "azure": 80,
   "github": 3
  },
@@ -1866,6 +1866,22 @@
    "firstSeen": "2026-11-19T04:58:43.152Z"
   },
   {
+   "id": "MC1509780",
+   "source": "message-center",
+   "product": "intune",
+   "title": "Intune ending support for Windows MDM-only enrollment CNAME auto-discovery",
+   "date": "2026-12-15",
+   "precision": "day",
+   "dateBasis": "act-by",
+   "affected": "This change only affects organizations that use Windows MDM-only enrollment and rely on DNS CNAME auto-discovery to locate the enrollment service.",
+   "action": "If your organization uses Windows MDM-only enrollment with CNAME auto-discovery, review and update your enrollment guidance, documentation, provisioning instructions, or help desk procedures before this change.",
+   "url": "https://admin.microsoft.com/#/MessageCenter/:/messages/MC1509780",
+   "mirror": "https://mc.merill.net/message/MC1509780",
+   "published": "2026-10-15T22:53:41Z",
+   "guide": null,
+   "firstSeen": "2026-11-19T04:58:43.152Z"
+  },
+  {
    "id": "MC1474111",
    "source": "message-center",
    "product": "microsoft-365",
@@ -2125,22 +2141,6 @@
    "firstSeen": "2026-11-19T04:58:43.152Z"
   },
   {
-   "id": "MC1509780",
-   "source": "message-center",
-   "product": "intune",
-   "title": "Intune ending support for Windows MDM-only enrollment CNAME auto-discovery",
-   "date": "2027-01-15",
-   "precision": "day",
-   "dateBasis": "act-by",
-   "affected": "This change only affects organizations that use Windows MDM-only enrollment and rely on DNS CNAME auto-discovery to locate the enrollment service.",
-   "action": "If your organization uses Windows MDM-only enrollment with CNAME auto-discovery, review and update your enrollment guidance, documentation, provisioning instructions, or help desk procedures before this change.",
-   "url": "https://admin.microsoft.com/#/MessageCenter/:/messages/MC1509780",
-   "mirror": "https://mc.merill.net/message/MC1509780",
-   "published": "2026-10-15T22:53:41Z",
-   "guide": null,
-   "firstSeen": "2026-11-19T04:58:43.152Z"
-  },
-  {
    "id": "AZ564806",
    "source": "azure-updates",
    "product": "azure",
@@ -2345,6 +2345,39 @@
    "published": "2026-04-02T16:30:09.210Z",
    "guide": null,
    "firstSeen": "2026-11-19T04:58:43.152Z"
+  },
+  {
+   "id": "MC1592704",
+   "source": "message-center",
+   "product": "power-platform",
+   "title": "Power Platform - Information about degraded functionality following removal of support for XSLT in web browsers",
+   "date": "2027-03-01",
+   "precision": "month",
+   "dateText": "Dynamics 365 Customer Engagement (on-premises): We will provide a patch by March 2027.",
+   "dateBasis": "stated",
+   "affected": "With the removal of XSLT support, the following legacy features will no longer function as designed and may render incorrectly in your web browser: Advanced Find in Power Apps; Form Editor in Dynamics 365 Customer…",
+   "action": "Power Apps and Dynamics 365 apps: We advise that you transition to modern experiences, including modern Advanced Find , Form Designer , and Power Platform Environment Settings .",
+   "url": "https://admin.microsoft.com/#/MessageCenter/:/messages/MC1592704",
+   "mirror": "https://mc.merill.net/message/MC1592704",
+   "published": "2026-12-15T00:50:53Z",
+   "guide": null,
+   "firstSeen": "2026-12-16T03:05:21.139Z"
+  },
+  {
+   "id": "MC1594987",
+   "source": "message-center",
+   "product": "microsoft-365",
+   "title": "Microsoft Excel for Windows and Microsoft 365 Apps: 3D Maps retirement",
+   "date": "2027-03-11",
+   "precision": "day",
+   "dateBasis": "act-by",
+   "affected": "Users who rely on 3D Maps in Excel for Windows to create, edit, view, play back, refresh, or export 3D map tours.",
+   "action": "We recommend that you: Identify users who rely on 3D Maps and notify them of this change.",
+   "url": "https://admin.microsoft.com/#/MessageCenter/:/messages/MC1594987",
+   "mirror": "https://mc.merill.net/message/MC1594987",
+   "published": "2026-12-16T00:23:29Z",
+   "guide": null,
+   "firstSeen": "2026-12-16T03:05:21.139Z"
   },
   {
    "id": "MC1536049",
