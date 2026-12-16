@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-16T18:33:38.335Z",
+ "lastScan": "2026-12-16T19:08:52.656Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -14348,7 +14348,7 @@
     "+1 launch in the headline",
     "+1 trending: Techmeme top headline, TechCrunch"
    ],
-   "status": "writing",
+   "status": "published",
    "hash": "841f349b",
    "trending": {
     "key": "milestone:meta",
@@ -14368,7 +14368,9 @@
    "kind": "new",
    "extra": false,
    "taskAt": "2026-12-16T18:33:38.335Z",
-   "attempts": 1
+   "attempts": 1,
+   "slug": "meta-muse-india-launch-whatsapp-ios-price-set-up",
+   "resultAt": "2026-12-16T18:43:23.006Z"
   },
   "https://zoho.com/blog/people/introducing-the-alumni-service-add-on-in-zoho-people.html": {
    "title": "Introducing the alumni service add-on in Zoho People",
@@ -14715,8 +14717,12 @@
     "+2 user action \"Patches\"",
     "+1 autocomplete (2)"
    ],
-   "status": "queued",
-   "hash": "39e7535e"
+   "status": "writing",
+   "hash": "39e7535e",
+   "kind": "new",
+   "extra": false,
+   "taskAt": "2026-12-16T19:08:52.656Z",
+   "attempts": 1
   },
   "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html": {
    "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
@@ -15506,15 +15512,19 @@
    "updated": null,
    "summary": "On December 16, 2026, the Cisco Product Security Incident Response Team (PSIRT) published the following advisories: Cisco Security Advisory CVE ID Security Impact Rating CVSS Base Score Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software VPN Web Server Remot",
    "first": "2026-12-16T16:44:04.604Z",
-   "score": 8,
+   "score": 10,
    "reasons": [
     "-1 source cisco-psirt",
     "+2 vulnerability \"Vulnerability\"",
     "+5 critical flaw in widely used software \"Cisco\" / \"Remote Code Execution\"",
-    "+2 user action \"Advisory\""
+    "+2 user action \"Advisory\"",
+    "+2 corroborated by bleepingcomputer (cisco)",
+    "re-scored (was 8)",
+    "covered by /blog/java4shell-cve-2026-114938-openjdk-check-patch-workaround"
    ],
-   "status": "below",
-   "hash": "d3b65a66"
+   "status": "duplicate",
+   "hash": "d3b65a66",
+   "post": "java4shell-cve-2026-114938-openjdk-check-patch-workaround"
   },
   "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Firewall%20Adaptive%20Security%20Appliance%20and%20Secure%20Firewall%20Threat%20Defense%20Software%20SSL%20VPN%20Vulnerabilities%26vs_k=1": {
    "title": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software SSL VPN Vulnerabilities",
@@ -15526,15 +15536,17 @@
    "updated": null,
    "summary": "Multiple vulnerabilities in the remote access SSL VPN feature of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to bypass authentication and obtain a valid VPN connection. For mo",
    "first": "2026-12-16T16:44:04.604Z",
-   "score": 9,
+   "score": 11,
    "reasons": [
     "-1 source cisco-psirt",
     "+2 vulnerability \"Vulnerabilities\"",
     "+5 critical flaw in widely used software \"Cisco\" / \"unauthenticated\"",
     "+2 user action \"advisory\"",
+    "+2 corroborated by bleepingcomputer (cisco)",
+    "re-scored (was 9)",
     "+1 autocomplete (9)"
    ],
-   "status": "below",
+   "status": "queued",
    "hash": "a468d4bc"
   },
   "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": {
@@ -16312,7 +16324,63 @@
    },
    "trendDay": "2026-12-17",
    "hash": "28303382",
-   "status": "queued"
+   "status": "parked",
+   "parkedAt": "2026-12-16T19:08:52.656Z"
+  },
+  "https://news.xbox.com/en-us/2026/12/15/xbox-family-settings-holiday-2026": {
+   "title": "Giving an XBOX this holiday? Here’s how to set up a safer experience for your kids",
+   "link": "https://news.xbox.com/en-us/2026/12/15/xbox-family-settings-holiday-2026/",
+   "source": "ms-source",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-15T21:45:00.000Z",
+   "updated": null,
+   "summary": "The post Giving an XBOX this holiday? Here’s how to set up a safer experience for your kids appeared first on Source .",
+   "first": "2026-12-16T19:08:52.656Z",
+   "score": 1,
+   "reasons": [
+    "-1 source ms-source",
+    "+2 user steps \"how to\""
+   ],
+   "status": "below",
+   "hash": "c3619e42"
+  },
+  "https://dell.com/en-us/blog/not-every-vault-is-a-cyber-recovery-vault": {
+   "title": "Not Every Vault Is a Cyber Recovery Vault",
+   "link": "https://www.dell.com/en-us/blog/not-every-vault-is-a-cyber-recovery-vault",
+   "source": "dell-blog",
+   "topic": "laptops-hardware",
+   "category": "launch",
+   "date": "2026-12-16T18:00:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-16T19:08:52.656Z",
+   "score": -1,
+   "reasons": [
+    "-1 source dell-blog"
+   ],
+   "status": "below",
+   "hash": "2e69b7d8"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-stockholm": {
+   "title": "Amazon EC2 M8a instances now available in the Europe (Stockholm) Region",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-stockholm/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-16T17:58:00.000Z",
+   "updated": null,
+   "summary": "Starting today, general-purpose Amazon EC2 M8a instances are available in the AWS Europe (Stockholm) Region. M8a instances are powered by 5th Gen AMD EPYC processors (formerly code named Turin) with a maximum frequency of 4.5 GHz, deliver up to 30% higher performance, and up to 19% better price-perf",
+   "first": "2026-12-16T19:08:52.656Z",
+   "score": 2,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now available\"",
+    "+1 plans/price/availability \"Region\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "1c3628ab"
   }
  },
  "devices": {
@@ -16412,7 +16480,7 @@
    "first": "2026-12-10T18:25:01.000Z",
    "decision": "radar duplicate",
    "key": "milestone:google",
-   "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
+   "title": "Google launches new Gemini Titanium cyber model – and a ‘stricter’ tier for access",
    "titles": [
     "Google launches Gemini Transcribe 1 and Transcribe Live 1, using a new naming system for Gemini Audio, with higher accuracy and support for ~1,000 custom terms",
     "Google announces new agentic capabilities for Gemini Live on Android and iOS, powered by its new Gemini 4 Live model, rolling out globally in 70+ languages",
@@ -16427,9 +16495,8 @@
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
     "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbzFXM0RiSGFQZ21KUXBfSm9mZGVmTlZ4MGtrdGVSNl8wd2h1Y195dHJWZDF4RkxFbUFTdEtJNGI3WWQzZDZ1ek9TajBFNTljYXdwTWJXcV9KdklleUtydWEtZFlQdzFuT2p6WlpJQW85VmpNQUlsMWhDMDRBcndHYVEtNEtZQXfSAYwBQVVfeXFMT0FiVjlFYmx0V2pBdkRfU1NIN2RXcTF0VnFjWGdoU3otb2VLV1Y4dVVpVGFkTEZRR05WY1JrNUdVNXB2NHZIOXJ6Z3pEUHNoY2RmR0V2ejF4NDdFOWpwSWp0UEx0bDZyMEd2cGtFTnQ0dUlDX0FWd3paTTJJSlZHZjlqU3ZUSzlHY3N0cEw?oc=5"
    ],
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbzFXM0RiSGFQZ21KUXBfSm9mZGVmTlZ4MGtrdGVSNl8wd2h1Y195dHJWZDF4RkxFbUFTdEtJNGI3WWQzZDZ1ek9TajBFNTljYXdwTWJXcV9KdklleUtydWEtZFlQdzFuT2p6WlpJQW85VmpNQUlsMWhDMDRBcndHYVEtNEtZQXfSAYwBQVVfeXFMT0FiVjlFYmx0V2pBdkRfU1NIN2RXcTF0VnFjWGdoU3otb2VLV1Y4dVVpVGFkTEZRR05WY1JrNUdVNXB2NHZIOXJ6Z3pEUHNoY2RmR0V2ejF4NDdFOWpwSWp0UEx0bDZyMEd2cGtFTnQ0dUlDX0FWd3paTTJJSlZHZjlqU3ZUSzlHY3N0cEw?oc=5",
+   "link": "https://www.zdnet.com/innovation/google-gemini-titanium-model-cybersecurity/",
    "outlets": [
-    "CNBC",
     "ZDNet"
    ],
    "techmeme": true,
@@ -16800,21 +16867,23 @@
   },
   "security:vmware|28303382": {
    "first": "2026-12-16T05:46:00.000Z",
-   "decision": "queued",
+   "decision": "parked",
    "key": "security:vmware",
-   "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+   "title": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets",
    "titles": [
     "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
     "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-    "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks"
+    "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+    "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets"
    ],
    "links": [
     "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
     "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
     "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOTNuNHdZeV9aYmlrTG9IcGJhUlpsTUZacjJxclp0Qlh4TFhzWERvV3FtN2w5T3Mtc2t2ZmVhTzdSdGRZMWFtbWhrdVBnWGRRXzhwM2RXVWZUNTZLTDNTa2JyUkFhdzd5bFZzU1ROaGVGVE9RN29jdFNhd2x4Q1VHVmNEUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZTF0SlhJTGNJOUFXVXlzRDhqREhEWEExRVhwUjZFQm1GbXQ4NjBsS1BJS19PczY4bDZKaEpSRUUwNWQtYUFnN2ZYNU40eDRLdkFQSjRqUEtLblo4cnNHbGhGNmZqQy1uMi0xTl9rQkU4OWZ6eTg3Z0dHdkRIeWlpT2RHcWRiQktZY1hVUndTWWZqSTNUOUtVSlFIVC1IeF9EcnRlQUdjWmUzXzlzd0xkeUFn0gG3AUFVX3lxTE9PeUlSbnMwR2FFRGl4TDlJcEVhSnVJZ0xIZ01Sb0JzLUx5OVBNTjU1SkVTMXJvXzdvMXN3a1d2V0xXRDVfWkc3MHQ5WHdwODVuUGhEMmtzLUszYUZOT1FqbHhvaFdBUmFXSndIcE1TbDUwMmQ1QncyTGRuR3NlR2doSTdWMUtodUxod1EwczdKOG4yc1dIaFlaek5hejB5cmVydHkwd191eFk5bXVQMzB3U0hRMXR1UQ?oc=5"
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZTF0SlhJTGNJOUFXVXlzRDhqREhEWEExRVhwUjZFQm1GbXQ4NjBsS1BJS19PczY4bDZKaEpSRUUwNWQtYUFnN2ZYNU40eDRLdkFQSjRqUEtLblo4cnNHbGhGNmZqQy1uMi0xTl9rQkU4OWZ6eTg3Z0dHdkRIeWlpT2RHcWRiQktZY1hVUndTWWZqSTNUOUtVSlFIVC1IeF9EcnRlQUdjWmUzXzlzd0xkeUFn0gG3AUFVX3lxTE9PeUlSbnMwR2FFRGl4TDlJcEVhSnVJZ0xIZ01Sb0JzLUx5OVBNTjU1SkVTMXJvXzdvMXN3a1d2V0xXRDVfWkc3MHQ5WHdwODVuUGhEMmtzLUszYUZOT1FqbHhvaFdBUmFXSndIcE1TbDUwMmQ1QncyTGRuR3NlR2doSTdWMUtodUxod1EwczdKOG4yc1dIaFlaek5hejB5cmVydHkwd191eFk5bXVQMzB3U0hRMXR1UQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMDQ3SjVuNGhNaElTTWM1WnJhR19paTQ2bUo1TWxuaVJEWmw4RHByM29BQ2VlWVdwZE1TamtPNHNkNm4taDNtOFhjSWtRTHg2SWFIVXlOeTc3NktFU0RmU0xmVXB6R0dXY3ZwQUpqNkpIODN4Z09pQXZISUFDM19lSVYxaVRPR0tWMkI5d2x5Z2lKUzZLQVktXy1LOHNVWlNKMmJMUl95bG91aDM2T2t5VW91V3d1bEpxcktRUXpDa1RRcXJha0pPVVZmWnU5bjg2djZPY1dSTXZQSkhHSDJwSQ?oc=5"
    ],
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMDQ3SjVuNGhNaElTTWM1WnJhR19paTQ2bUo1TWxuaVJEWmw4RHByM29BQ2VlWVdwZE1TamtPNHNkNm4taDNtOFhjSWtRTHg2SWFIVXlOeTc3NktFU0RmU0xmVXB6R0dXY3ZwQUpqNkpIODN4Z09pQXZISUFDM19lSVYxaVRPR0tWMkI5d2x5Z2lKUzZLQVktXy1LOHNVWlNKMmJMUl95bG91aDM2T2t5VW91V3d1bEpxcktRUXpDa1RRcXJha0pPVVZmWnU5bjg2djZPY1dSTXZQSkhHSDJwSQ?oc=5",
    "outlets": [
     "The Register",
     "BleepingComputer",
@@ -16844,7 +16913,9 @@
     "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSGFKV0ZYTFFrbzFjWHFHSEExbTRncVpQaHFpTU53d2pwQ0ZYRlpoczE5X3k3Z0hldV9hOVgwd3JnSXkzU3g5MXNZYUVzTVBHVUxieVRRb1FxMTlvTl9femNIUkd6VUtJRElBOXByRlVONTVJdmRIb1doaGlBSW1aNFNfQjdkMlQzdHFEYnhMY0pNaXJMNVUwOW81M0pPUmNzVVVjWTRDUGN1Xzdqbm9DM1dwdGhDZnNiRE5leWpIRXJxN0M5YUZ2b1dNbU0yX0JjbE9EUlc5VHljUnF2c25mcFJtXzI?oc=5"
    ],
    "link": "https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours",
-   "outlets": [],
+   "outlets": [
+    "CNBC"
+   ],
    "techmeme": true,
    "category": "incident",
    "topic": "security-identity",

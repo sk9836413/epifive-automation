@@ -2,7 +2,7 @@
  "date": "2026-12-17",
  "title": "Tech news today, 17 December 2026",
  "published": "2026-12-16T18:33:38.335Z",
- "updated": "2026-12-16T18:33:38.335Z",
+ "updated": "2026-12-16T19:08:52.656Z",
  "items": [
   {
    "id": "389d2a72",
@@ -122,7 +122,64 @@
    "ai": null,
    "score": 11,
    "story": "trend:milestone:google"
+  },
+  {
+   "id": "2bac80f7",
+   "key": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-stockholm",
+   "time": "2026-12-16T17:58:00.000Z",
+   "seen": "2026-12-16T19:08:52.656Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Amazon EC2 M8a instances now available in the Europe (Stockholm) Region",
+   "summary": "Starting today, general-purpose Amazon EC2 M8a instances are available in the AWS Europe (Stockholm) Region. M8a instances are powered by 5th Gen AMD EPYC processors (formerly code named Turin) with a maximum frequency of 4.5 GHz, deliver up to 30% higher performance, and up to 19% better price-performance compared to M7a instances. M8a instances deliver 45% more memory bandwidth compared to M7a instances, making these instances ideal for even latency sensitive workloads. M8a instances deliver even higher performance gains for specific workloads. M8a instances are up to 60% faster for GroovyJVM benchmark, and up to 39% faster for Cassandra benchmark compared to Amazon EC2 M7a instances. M8a",
+   "lines": [
+    "Amazon EC2 M8a instances are now available in the AWS Europe (Stockholm) Region.",
+    "M8a instances use 5th Gen AMD EPYC processors with a maximum frequency of 4.5 GHz and deliver up to 30% higher performance and up to 19% better price-performance than M7a instances.",
+    "IT teams running latency-sensitive or memory-intensive workloads in this Region can compare M8a instances with M7a instances."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "AWS What's New",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-stockholm/"
+   },
+   "sourceId": "aws-whats-new",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "36a172b0",
+   "key": "https://bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks",
+   "time": "2026-12-16T19:04:36.000Z",
+   "seen": "2026-12-16T19:08:52.656Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+   "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
+   "lines": [
+    "Reported by BleepingComputer: Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software.",
+    "The flaw is being actively exploited and could allow attackers to take complete control of affected devices.",
+    "IT teams that run Cisco Secure Firewall ASA or FTD devices should assess their exposure to this vulnerability."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "4 technology updates from official sources, updated hourly: Google launches new Gemini Titanium cyber model – and a ‘stricter’ tier for access; Bringing the Gemini agent and new admin controls to Google Workspace Business plans; MCP Apps in the GitHub Copilot app."
+ "description": "6 technology updates from official sources, updated hourly: Google launches new Gemini Titanium cyber model – and a ‘stricter’ tier for access; Bringing the Gemini agent and new admin controls to Google Workspace Business plans; Amazon EC2 M8a instances now available in the Europe (Stockholm) Region"
 }
