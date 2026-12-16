@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-16T23:09:35.121Z",
+ "lastScan": "2026-12-16T23:43:57.076Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -17147,6 +17147,27 @@
    ],
    "status": "below",
    "hash": "4db6a2c1"
+  },
+  "https://mc.merill.net/message/MC1539004": {
+   "title": "MC1539004: Work IQ expands memory capabilities to agents",
+   "link": "https://mc.merill.net/message/MC1539004",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-16T22:36:31.000Z",
+   "updated": null,
+   "summary": "Work IQ introduces a new memory profile path, /memory/me/coreMemories, giving authorized agents read-only access to personalized user memory data, including Custom Instructions, Saved Memories, and chat history insights. Rollout is mid-Dec 2026 to late Jan 2027. Admins can manage access via a defaul",
+   "first": "2026-12-16T23:43:57.076Z",
+   "score": 6,
+   "reasons": [
+    "-2 source mc-merill",
+    "+3 niche (microsoft 365, agents)",
+    "+2 launch \"introduces\"",
+    "+2 user steps \"Admins can\"",
+    "+1 plans/price/availability \"Rollout\""
+   ],
+   "status": "below",
+   "hash": "bed4509f"
   }
  },
  "devices": {
@@ -17478,16 +17499,15 @@
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaS1fOWJCLUFNU1BfQUZmQ0JYU0VRMnhjZEc1all3RGM3VElKLWZISm5PUlZVS2JTb0hVRlV6ZlMtN2haT2h2alJOZW5GSW9ZQlVxazRCYU1IYmFjblJOaEJNM3pMQUI1MHlFQ2l5RXJtYUE2NWZBZVdHeWxOY21rVXhySzA3bUZqeVF4VGZ5aVdGeXVnQVE2VVJ6aUQ5eGpWYW9MQ2RMVHVpTmp1NVJUdXBpcXJBMHlQbGRYZ3ZIX0JEX2hERnNCRkk5STF1RnUyc1J5Ug?oc=5",
    "outlets": [
     "CNBC",
-    "The Information",
-    "TechCrunch"
+    "The Information"
    ],
    "techmeme": true,
    "category": "launch",
    "topic": "ai-engineering",
    "parkOnly": false,
-   "last": "2026-12-16T21:26:00.000Z",
-   "date": "2026-12-16T21:26:00.000Z",
-   "score": 12,
+   "last": "2026-12-16T23:05:21.000Z",
+   "date": "2026-12-16T23:05:21.000Z",
+   "score": 11,
    "ref": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaS1fOWJCLUFNU1BfQUZmQ0JYU0VRMnhjZEc1all3RGM3VElKLWZISm5PUlZVS2JTb0hVRlV6ZlMtN2haT2h2alJOZW5GSW9ZQlVxazRCYU1IYmFjblJOaEJNM3pMQUI1MHlFQ2l5RXJtYUE2NWZBZVdHeWxOY21rVXhySzA3bUZqeVF4VGZ5aVdGeXVnQVE2VVJ6aUQ5eGpWYW9MQ2RMVHVpTmp1NVJUdXBpcXJBMHlQbGRYZ3ZIX0JEX2hERnNCRkk5STF1RnUyc1J5Ug?oc=5"
   },
   "milestone:nvidia|18e8e95e": {
