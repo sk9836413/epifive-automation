@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-16T02:43:59.186Z",
+ "lastScan": "2026-12-16T03:44:01.809Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1163,268 +1163,6 @@
    "attempts": 1,
    "slug": "docker-sandboxes-cve-2026-136998-api-key-check",
    "resultAt": "2026-12-02T04:55:28.111Z"
-  },
-  "https://bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates": {
-   "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
-   "link": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-01T21:59:05.000Z",
-   "updated": null,
-   "summary": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]",
-   "first": "2026-12-02T03:43:43.778Z",
-   "score": 7,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+2 vulnerability \"flaw\"",
-    "+1 user data or credentials exposed",
-    "contains claims: label them as claims",
-    "+1 category (Security, Artificial Intelligence)",
-    "+2 corroborated by thn (docker)",
-    "same incident as \"Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates St\""
-   ],
-   "status": "duplicate",
-   "hash": "839ec70a"
-  },
-  "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github": {
-   "title": "Private vulnerability reporting is reshaping open source security on GitHub",
-   "link": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
-   "source": "github-security-blog",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-11-30T16:00:00.000Z",
-   "updated": null,
-   "summary": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private vulnerability reporting is reshaping open source security on G",
-   "first": "2026-12-02T03:43:43.778Z",
-   "score": 12,
-   "reasons": [
-    "+1 source github-security-blog",
-    "+2 vulnerability \"vulnerability\"",
-    "+3 major platform (github)",
-    "+2 user action \"advisory\"",
-    "+1 also on github-startups",
-    "+2 corroborated by github-changelog (github)",
-    "backlog open-source-ai-agent-repos-github-2026",
-    "+1 autocomplete (7)"
-   ],
-   "status": "skipped",
-   "hash": "d23383fb",
-   "backlog": "open-source-ai-agent-repos-github-2026",
-   "kind": "new",
-   "extra": true,
-   "taskAt": "2026-12-02T05:13:18.194Z",
-   "attempts": 1,
-   "resultAt": "2026-12-02T05:14:39.273Z",
-   "skipReason": "RADAR-SKIP: news only (GitHub data analysis of private vulnerability reporting trends, not a security incident; listed on /news/live)"
-  },
-  "https://ai.google.dev/gemini-api/docs/changelog#2026-12-01-gemini-2-5-pro-deprecation-and-automatic-routing": {
-   "title": "Gemini 2.5 Pro deprecation and automatic routing",
-   "link": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-01-gemini-2-5-pro-deprecation-and-automatic-routing",
-   "source": "gemini-api-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-01T12:00:00.000Z",
-   "updated": null,
-   "summary": "gemini-2.5-pro is deprecated. Effective December 1, 2026, API requests to gemini-2.5-pro automatically route to gemini-3.8-flash at Gemini 3.8 Flash rates. Update your model string to gemini-3.8-flash and review the Gemini 3.8 Flash migration guide for breaking API changes.",
-   "first": "2026-12-02T03:43:43.778Z",
-   "score": 11,
-   "reasons": [
-    "+2 niche (gemini)",
-    "+2 user steps \"migration\"",
-    "+1 retirement/migration",
-    "+6 AI model retirement due in 0 days (Gemini 2.5 Pro)",
-    "covered by /blog/gemini-api-tool-retrieval-set-up"
-   ],
-   "status": "duplicate",
-   "hash": "99745b6e",
-   "story": "ai:gemini 2.5 pro:retire",
-   "post": "gemini-api-tool-retrieval-set-up"
-  },
-  "https://ai.google.dev/gemini-api/docs/changelog#2026-12-01-gemini-2-5-flash-deprecation-and-automatic-routing": {
-   "title": "Gemini 2.5 Flash deprecation and automatic routing",
-   "link": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-01-gemini-2-5-flash-deprecation-and-automatic-routing",
-   "source": "gemini-api-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-01T12:00:00.000Z",
-   "updated": null,
-   "summary": "gemini-2.5-flash is deprecated. Effective December 1, 2026, API requests to gemini-2.5-flash automatically route to gemini-3.5-flash-lite at Gemini 3.5 Flash-Lite rates. Update your model string to gemini-3.5-flash-lite and review the Gemini 3.5 Flash-Lite migration guide for breaking API changes. g",
-   "first": "2026-12-02T03:43:43.778Z",
-   "score": 11,
-   "reasons": [
-    "+2 niche (gemini)",
-    "+2 user steps \"migration\"",
-    "+1 retirement/migration",
-    "+6 AI model retirement due in 0 days (Gemini 2.5 Flash)",
-    "covered by /blog/gemini-api-tool-retrieval-set-up"
-   ],
-   "status": "duplicate",
-   "hash": "86bc6395",
-   "story": "ai:gemini 2.5 flash:retire",
-   "post": "gemini-api-tool-retrieval-set-up"
-  },
-  "https://ai.google.dev/gemini-api/docs/changelog#2026-12-01-gemini-4-carbon-and-gemini-4-argon-standard-pricin": {
-   "title": "Gemini 4 Carbon and Gemini 4 Argon standard pricing",
-   "link": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-01-gemini-4-carbon-and-gemini-4-argon-standard-pricin",
-   "source": "gemini-api-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-01T12:00:00.000Z",
-   "updated": null,
-   "summary": "The introductory pricing period for Gemini 4 Carbon (gemini-4-carbon) and Gemini 4 Argon (gemini-4-argon) ended on November 30, 2026. Standard paid-tier rates are now $4.00 per 1M input tokens, $20.00 per 1M output tokens (including thinking tokens), and $0.20 per 1M cached input tokens, with corres",
-   "first": "2026-12-02T03:43:43.778Z",
-   "score": 3,
-   "reasons": [
-    "+2 niche (gemini)",
-    "+1 plans/price/availability \"pricing\"",
-    "covered by /blog/gemini-api-tool-retrieval-set-up"
-   ],
-   "status": "duplicate",
-   "hash": "f95f4107",
-   "post": "gemini-api-tool-retrieval-set-up"
-  },
-  "https://cloud.google.com/blog/products/data-analytics/extract-structured-insights-from-across-entire-tables-of-unstructured-data-with-bigquery-ai": {
-   "title": "Turn unstructured data into structured SQL insights with BigQuery AI.AGG (now GA)",
-   "link": "https://cloud.google.com/blog/products/data-analytics/extract-structured-insights-from-across-entire-tables-of-unstructured-data-with-bigquery-ai/",
-   "source": "gcloud-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-01T17:00:00.000Z",
-   "updated": null,
-   "summary": "Since we first introduced AI.AGG() in Preview , data teams have used it to synthesize millions of rows of unstructured text and multimodal data directly in SQL, from distilling product feedback to investigating application logs. The AI.AGG() function in BigQuery recently reached general availability",
-   "first": "2026-12-02T03:43:43.778Z",
-   "score": 6,
-   "reasons": [
-    "-1 source gcloud-blog",
-    "+2 niche (gemini)",
-    "+2 launch \"introduced\"",
-    "+2 user steps \"you can\"",
-    "+1 plans/price/availability \"free\""
-   ],
-   "status": "below",
-   "hash": "35948d4e"
-  },
-  "https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026": {
-   "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
-   "link": "https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/",
-   "source": "github-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-11-30T21:12:27.000Z",
-   "updated": null,
-   "summary": "As of today, November 30, 2026, we have deprecated Claude Opus 4.8 (fast) across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions). The post Claude Opus 4.8 (fast) deprecated on November 30, 2026 appeared first on The GitHub Blog .",
-   "first": "2026-12-02T03:43:43.778Z",
-   "score": 4,
-   "reasons": [
-    "-1 source github-changelog",
-    "+4 niche (copilot, claude, github copilot, agent)",
-    "+1 retirement/migration",
-    "same story as \"Claude Opus 4.8 (fast) deprecated on November 30, 2026\""
-   ],
-   "status": "duplicate",
-   "hash": "db28b889",
-   "story": "ai:claude opus 4.8:retire"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview": {
-   "title": "Claude Managed Agents for Amazon Bedrock is now available in preview",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-01T16:00:00.000Z",
-   "updated": null,
-   "summary": "Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for Claude, so tool calls, context handling, and retries match how the model behaves. You c",
-   "first": "2026-12-02T03:43:43.778Z",
-   "score": 7,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+3 niche (claude, agents)",
-    "+2 launch \"now available\"",
-    "+2 user steps \"You can\"",
-    "+1 plans/price/availability \"plan\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "9435f6a0"
-  },
-  "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up": {
-   "title": "Google unveils Favorites, combining Preferred Sources in Search and Follows in Discover, and starts showing clicks from Search AI features in Search Console",
-   "link": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
-   "source": "techmeme",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-01T22:35:01.000Z",
-   "summary": "Earlier this summer, Google gave online publishers what it hoped would be a new way to fight AI-driven traffic losses …",
-   "first": "2026-12-02T03:43:43.778Z",
-   "score": 11,
-   "reasons": [
-    "+1 trending: Techmeme top headline, TechCrunch"
-   ],
-   "trending": {
-    "key": "milestone:google",
-    "titles": [
-     "Google unveils Favorites, combining Preferred Sources in Search and Follows in Discover, and starts showing clicks from Search AI features in Search Console"
-    ],
-    "links": [
-     "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/"
-    ],
-    "outlets": [
-     "TechCrunch"
-    ],
-    "techmeme": true
-   },
-   "trendDay": "2026-12-02",
-   "hash": "e21ff2ff",
-   "status": "parked",
-   "parkedAt": "2026-12-02T04:43:49.688Z"
-  },
-  "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTzhBOUdfbTNUTWdNWW9hanpQRXZrVjk5TEh4LTdaSXRmMTRjRWY0MFpDUkhWV0JhQnhlS2tPdHFOMzVPajNQSEU5QTJ3SWhmbkIzc3h3eF9IUFpLcnlSLXVCenh5YmlrWEQ4TmNiUGoyNndob3NMbEpsVFBqSVQyRTBWdkNGbFV1MXpZTU5UM3FjRlhzdkx6b1JobFZ4WV8xcm1EX1VseUpKNm90TUVZc0dzNklBRnRYYmJPQ0Y3dTlLamd1aFE?oc=5": {
-   "title": "Anthropic shakes off post-IPO slump to surpass debut opening price",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTzhBOUdfbTNUTWdNWW9hanpQRXZrVjk5TEh4LTdaSXRmMTRjRWY0MFpDUkhWV0JhQnhlS2tPdHFOMzVPajNQSEU5QTJ3SWhmbkIzc3h3eF9IUFpLcnlSLXVCenh5YmlrWEQ4TmNiUGoyNndob3NMbEpsVFBqSVQyRTBWdkNGbFV1MXpZTU5UM3FjRlhzdkx6b1JobFZ4WV8xcm1EX1VseUpKNm90TUVZc0dzNklBRnRYYmJPQ0Y3dTlLamd1aFE?oc=5",
-   "source": "gnews-ipo",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-02T03:09:50.000Z",
-   "summary": "",
-   "first": "2026-12-02T03:43:43.778Z",
-   "score": 11,
-   "reasons": [
-    "+1 trending: Reuters, CNBC, Moneycontrol"
-   ],
-   "trending": {
-    "key": "ipo:anthropic",
-    "titles": [
-     "Anthropic shakes off post-IPO slump to surpass debut opening price",
-     "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI",
-     "Anthropic shares are returning to their IPO highs. Traders are betting on even bigger gains",
-     "OpenAI cuts funding target and delays IPO after Anthropic’s debut",
-     "Q4 2026 The Post-Anthropic IPO Pipeline: 339 Companies, an Estimated $826 Billion in Value",
-     "Anthropic Highlighted in Global AI Talent and Market Valuation Briefing Following $1.8 Trillion Public Debut",
-     "Anthropic Set Records With Its IPO, but Ant Stock Has Been Selling for Less Than the Price of GTA VI",
-     "Anthropic’s $83 IPO Leaves AI Bubble Fears Unsettled"
-    ],
-    "links": [
-     "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTzhBOUdfbTNUTWdNWW9hanpQRXZrVjk5TEh4LTdaSXRmMTRjRWY0MFpDUkhWV0JhQnhlS2tPdHFOMzVPajNQSEU5QTJ3SWhmbkIzc3h3eF9IUFpLcnlSLXVCenh5YmlrWEQ4TmNiUGoyNndob3NMbEpsVFBqSVQyRTBWdkNGbFV1MXpZTU5UM3FjRlhzdkx6b1JobFZ4WV8xcm1EX1VseUpKNm90TUVZc0dzNklBRnRYYmJPQ0Y3dTlLamd1aFE?oc=5",
-     "https://news.google.com/rss/articles/CBMid0FVX3lxTE9zbFg1R2tWTmlUZ2tSZUM5YmtMQ3FESHY3ZkZWVGR2akhxa0ZXUUtxNHpVaV9XbjB6ZWdnZDBBZnVfSDJ3Y1Q0UFFfUjV3UU9sRmJvV1BJY0RtM1MwcHF1RXdFRGVDOC1xRHJTMXJTRFl0Wmlyclhr0gF8QVVfeXFMT2Z6MHpjVzVfYUl4dzVEVGJ6YzZJR09HRWNIb0ZyUlRsUlQzWV9vVE96VFVKcUJtVzVfX2JlOFdQMHdtS1FnNjlrS2RONnE2aVp2UGZrN2xPT2JmY1pHbUpOWVR4UFZCVDN6WlJmT2lQdjJESW1hcWNsVVNaTQ?oc=5",
-     "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNdDNMRHRuVXlMZXJBdEV3dTNZVWpSZzhtZ2JjNzVOR2VTNExjWnpDdFVzMkw3QUgtbC14c0tTVDJVaHRxdjA5WHlPOFhvWng2TUdTaDhNandYOEtHWHZuZGY2d2ZHVXRxTjB0MWNBNzhqX0xfck5KUnZyaW9mUmVIUUNvMHVEWG5RS25VNEM4RmhoWmtiQ2ZYVUo1X0lkdmFQZXU3X2lsZDg1eVpuNjFfbzBrTF9YWEhBd1ZJa0Y5dUpKaldjQjdSdVRjMXVKSjRxTVNhQk5KdFEtTmwxamVJRFJXcGppTHR1V3fSAe8BQVVfeXFMTkpJVC1BU1BLQXZFSS1jdFVucTdyNmxqNVJfcTZXUTZLdF9wRU5yNVZiWjRXNHQ4QmFXcE92VE9raWZtc2sydEE2RTFzQnROSEw2R2V5Q1RKMGxKQTBmU2w5dEhHWVliTDFhcEt1VjhnbUdXa2hLVXNFcFhKU1d6WGJFQmZjX3Rjay1aZEYzUjU3WDdsZVZxZmEwNXdZZG4wRnBhT2dVdF9hNm1RS29EX1FVS3A1eXZiaS10bkFTSzVqWFpkcFVOTWJXV0V4dFVUc0V5WGlFM1ZVQTYyZDNlOGZhM2tDVEM0Y2tRWllkRGc?oc=5",
-     "https://news.google.com/rss/articles/CBMirwFBVV95cUxPS3V3SmxES3pMMkhDS3JXQ1Yxc3QtUGpOejJPUXdJZERXdl9ic1RELW1VU3ZnYmdRa0pRbXQwQUhSdlpqNVFySExacUl5MmlzQXBGY1RTRWZjNDZvdFBFdUl2dW51VUtXaFlFcDlQdmYxbHFiYVRGUUNQbVh5a1lEUnZHbV9jSG5Pakt5VUtPWG5WVkJTcjlGMFFzWDhvSDF0bWQ4TXJwaWR2VmRYT18w?oc=5",
-     "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTk4tVm5uOUhXbUsyRDM5SkJvWXpqMFlfWTRkWXNGSnN6dEdmMURjVk5KSW1naTMtZktkd05hUkFqakhuTG9SRFUyVjdGV1E5S0ZwS2d1bDRoTnFfV244VVdfdUZKMVVMdEpMM1ZPMEFKeEhPV09IT25MM09EQVQzMldrLU8tblY4eXhwbVE2Qk5HWHNWc2lrQ1JOMGhhUGVOQUJ2SjZYWGJkajZTMUE?oc=5",
-     "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPS09OV29WcDhMMGdiVlg5VDAxaWRWV19GTU1rek1lOFpBc0ltcmJncGtFdFdnQUlOWXdFQnJpRU10YTZLcFlsTzJmejM1RkotRG5EZFFKLTNxSkRKc0xPbjlVbVpjNElBWEJCT2UwQjlyWjRJQmdRZ3QxVDlnLWtKSkFiVTN0bkdxUURsVEF2QVVZd2xVVmk3YWtibUE4UTlMTFV2TUJzbzN5M0dOS3lnRjJvQ2JDVjFRZlVUNlZaM2d1NUJsODhfc1BuandQa2FrSExtalRzN1RuY2xxb3VEcXBJeXpnWC1XaEN2SWtJUFI?oc=5",
-     "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaG1kOWluZmM5VGtvR1dfYTUzWWZkVUdQRjRBWkQzaHBfZHI1OWJ3bEE2VEFPZklSWG5wdlhwNzZOWDZ4Ml82SFowSDMyN3NlRGVwc21lTUdSX2d3TVhhaFdjM3dvSjl0MC02djZIMHdlQ3NmaXhlTkczY04yU2VOaDNhTEZkaG5Wb0Q2bm12Rmg0VXFnU1ZKdWljaVBfOVAxRUozNllsOGdnNGFQSDFBdzdheks2Q1FzZm1BVGhzZUxCNGFPbkhYYUZxeno?oc=5",
-     "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMHVaSlFsSjJmS1RSQmt1alZ6Nkw5bDc2QmViVUtXck5IaDd6QkxnY2t5WGxRaEdXdVJRR0tfV0xjcUE2cElBOWdFSE5PeXhxLV9FV1RtaTgyMlFuWUs5LWE0aG9HMXJSQkg1ZHhjZVI2elFWMFVtTVVCMU5NWS1uZTNtQklEVTNWSkJtTjR6YWdkYXZOckE3VldWdWZTWEZ4dTdoTHNsbG13MHY4UU5yLQ?oc=5"
-    ],
-    "outlets": [
-     "Reuters",
-     "CNBC",
-     "Moneycontrol"
-    ],
-    "techmeme": false
-   },
-   "trendDay": "2026-12-02",
-   "hash": "3550a7b0",
-   "status": "parked",
-   "parkedAt": "2026-12-02T04:43:49.688Z"
   },
   "https://techcommunity.microsoft.com/t5/excel-blog/a-more-powerful-excel-new-functions-and-copilot-capabilities/ba-p/4573868": {
    "title": "A more powerful Excel: New functions and Copilot capabilities",
@@ -12805,11 +12543,13 @@
    "updated": null,
    "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
    "first": "2026-12-15T18:43:57.812Z",
-   "score": 1,
+   "score": 2,
    "reasons": [
     "+2 source openai-news",
     "+1 niche (openai)",
-    "-2 category (Research)"
+    "+1 also on techmeme",
+    "-2 category (Research)",
+    "re-scored (was 1)"
    ],
    "status": "below",
    "hash": "236332a4"
@@ -14655,6 +14395,60 @@
    ],
    "status": "below",
    "hash": "dc73c38a"
+  },
+  "https://techcommunity.microsoft.com/t5/exchange-team-blog/resetting-asp-net-keys-on-exchange-servers/ba-p/4581608": {
+   "title": "Resetting ASP.NET keys on Exchange servers",
+   "link": "https://techcommunity.microsoft.com/t5/exchange-team-blog/resetting-asp-net-keys-on-exchange-servers/ba-p/4581608",
+   "source": "tc-exchange",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-15T19:39:37.000Z",
+   "updated": null,
+   "summary": "Introducing the Reset-ExchangeAspNetKeys script for Exchange Server We are pleased to announce the availability of Reset-ExchangeAspNetKeys.ps1 , a new script designed to help Exchange Server administrators rotate the ASP.NET keys used by Exchange web applications . ASP.NET keys help protect data us",
+   "first": "2026-12-16T03:44:01.809Z",
+   "score": 4,
+   "reasons": [
+    "+1 source tc-exchange",
+    "+1 niche (exchange)",
+    "+2 launch \"Introducing\""
+   ],
+   "status": "below",
+   "hash": "faa6c1b6"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64202": {
+   "title": "Money Market Operations as on December 15, 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64202",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-16T09:00:00.000Z",
+   "updated": null,
+   "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 7,42,939.55 6.07 4.75-6.75 I. Call Money 15,626.87 6.04 4.80-6.35 II. Triparty Repo 5,19,705.00 6.08 5.86-6.70 III. Market Repo 1,97,952.08 6.03 4",
+   "first": "2026-12-16T03:44:01.809Z",
+   "score": -1,
+   "reasons": [
+    "-1 source rbi-press"
+   ],
+   "status": "below",
+   "hash": "90849b3a"
+  },
+  "https://salesforce.com/blog/accessibility-by-design-curb-cut-effect": {
+   "title": "Accessible by Design: Capitalizing on the Curb-Cut Effect",
+   "link": "https://www.salesforce.com/blog/accessibility-by-design-curb-cut-effect/",
+   "source": "salesforce-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-16T03:33:55.000Z",
+   "updated": null,
+   "summary": "Learn why accessibility starts with the architect and how to apply it to what you design.",
+   "first": "2026-12-16T03:44:01.809Z",
+   "score": 1,
+   "reasons": [
+    "-1 source salesforce-blog",
+    "+2 user steps \"how to\""
+   ],
+   "status": "below",
+   "hash": "c931c4e7"
   }
  },
  "devices": {
@@ -14924,23 +14718,23 @@
    "first": "2026-12-15T06:35:05.000Z",
    "decision": "parked",
    "key": "security:openai",
-   "title": "OpenAI pledges to help Australia fight cyberattacks, offering its most advanced security models, and reviewing hackers' use of models from OpenAI and other labs",
+   "title": "OpenAI details \"dynamic weird machine programming\" where a model adapts the exploits for a live target, and says GPT-6 Cyber got code execution in every trial",
    "titles": [
-    "OpenAI pledges to help Australia fight cyberattacks, offering its most advanced security models, and reviewing hackers' use of models from OpenAI and other labs"
+    "OpenAI pledges to help Australia fight cyberattacks, offering its most advanced security models, and reviewing hackers' use of models from OpenAI and other labs",
+    "OpenAI details \"dynamic weird machine programming\" where a model adapts the exploits for a live target, and says GPT-6 Cyber got code execution in every trial"
    ],
    "links": [
-    "https://www.bloomberg.com/news/articles/2026-12-15/openai-vows-to-help-australia-s-defenses-as-cyberattacks-drag-on"
+    "https://www.bloomberg.com/news/articles/2026-12-15/openai-vows-to-help-australia-s-defenses-as-cyberattacks-drag-on",
+    "https://openai.com/index/dynamic-weird-machine-programming"
    ],
-   "link": "https://www.bloomberg.com/news/articles/2026-12-15/openai-vows-to-help-australia-s-defenses-as-cyberattacks-drag-on",
-   "outlets": [
-    "Bloomberg"
-   ],
+   "link": "https://openai.com/index/dynamic-weird-machine-programming",
+   "outlets": [],
    "techmeme": true,
    "category": "incident",
    "topic": "security-identity",
    "parkOnly": false,
-   "last": "2026-12-15T06:35:05.000Z",
-   "date": "2026-12-15T06:35:05.000Z",
+   "last": "2026-12-16T02:55:01.000Z",
+   "date": "2026-12-16T02:55:01.000Z",
    "score": 11,
    "ref": "https://bloomberg.com/news/articles/2026-12-15/openai-vows-to-help-australia-s-defenses-as-cyberattacks-drag-on"
   },
