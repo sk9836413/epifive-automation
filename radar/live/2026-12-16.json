@@ -2,7 +2,7 @@
  "date": "2026-12-16",
  "title": "Tech news today, 16 December 2026",
  "published": "2026-12-15T18:43:57.812Z",
- "updated": "2026-12-16T13:16:55.990Z",
+ "updated": "2026-12-16T14:16:39.262Z",
  "items": [
   {
    "id": "2cc22eda",
@@ -1445,7 +1445,62 @@
    "ai": null,
    "score": 4,
    "story": null
+  },
+  {
+   "id": "46744666",
+   "key": "https://apple.com/newsroom/2026/12/apple-home-collection-available-starting-today",
+   "time": "2026-12-16T13:59:05.309Z",
+   "seen": "2026-12-16T14:16:39.262Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Apple Home Collection available starting today",
+   "summary": "Select Apple Home Collection accessories designed in collaboration with LG Electronics and Schneider Electric are now available for purchase.",
+   "lines": [
+    "Apple made select Apple Home Collection accessories available for purchase starting today. The accessories were designed in collaboration with LG Electronics and Schneider Electric.",
+    "Relevant for teams tracking Apple's smart home accessory lineup and its partner-designed products."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Apple Newsroom",
+    "url": "https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/"
+   },
+   "sourceId": "apple-newsroom",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 5,
+   "story": null
+  },
+  {
+   "id": "d3dcfd4e",
+   "key": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+   "time": "2026-12-16T12:54:08.000Z",
+   "seen": "2026-12-16T14:16:39.262Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+   "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Two of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages. Whether the attacker obtained any secret is unresolved. No tampered software release has turned",
+   "lines": [
+    "Reported by The Hacker News: an attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine Redis code repositories, according to two security firms.",
+    "Two of those workflows reached the part of Redis's build system that holds the key used to sign its Linux software packages. Whether the attacker obtained any secret is unresolved.",
+    "Relevant for IT teams that depend on Redis software or GitHub account security, since signing keys and repository access are involved."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 8,
+   "story": null
   }
  ],
- "description": "50 technology updates from official sources, updated hourly: GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images; Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts; Microsoft fixes Windows Hello issues caused by December updates."
+ "description": "52 technology updates from official sources, updated hourly: GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images; Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts; Microsoft fixes Windows Hello issues caused by December updates."
 }
