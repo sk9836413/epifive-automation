@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-16T14:44:00.555Z",
+ "lastScan": "2026-12-16T15:43:59.244Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -15210,6 +15210,115 @@
    "reasons": [],
    "status": "below",
    "hash": "a926addc"
+  },
+  "https://techcommunity.microsoft.com/t5/intune-customer-success/preparing-for-end-of-support-for-cname-auto-discovery-in-windows/ba-p/4564973": {
+   "title": "Preparing for end of support for CNAME auto-discovery in Windows MDM-only enrollment",
+   "link": "https://techcommunity.microsoft.com/t5/intune-customer-success/preparing-for-end-of-support-for-cname-auto-discovery-in-windows/ba-p/4564973",
+   "source": "tc-intune",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-16T00:21:42.000Z",
+   "updated": null,
+   "summary": "Today, some organizations use an EnterpriseEnrollment DNS CNAME record to automatically direct devices to the Microsoft enrollment service during Windows MDM-only enrollment. Starting December 15, 2026, as part of our ongoing efforts to simplify and modernize enrollment experiences, Microsoft Intune",
+   "first": "2026-12-16T15:43:59.244Z",
+   "score": 12,
+   "reasons": [
+    "+2 niche (intune, windows)",
+    "+1 retirement/migration",
+    "+8 M365 retirement due in 0 days",
+    "+1 autocomplete (4)"
+   ],
+   "status": "queued",
+   "hash": "eba1094a"
+  },
+  "https://salesforce.com/blog/blip-live-jev": {
+   "title": "BLIP-Live-Jev: A Small Model That Knows When to Call On a Bigger One",
+   "link": "https://www.salesforce.com/blog/blip-live-jev/",
+   "source": "salesforce-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-16T15:38:19.000Z",
+   "updated": null,
+   "summary": "Imagine asking a video assistant to let you know when someone begins pouring juice into a bottle. For several seconds, nothing relevant happens. Then pouring starts, and the assistant responds. As the same…",
+   "first": "2026-12-16T15:43:59.244Z",
+   "score": -1,
+   "reasons": [
+    "-1 source salesforce-blog"
+   ],
+   "status": "below",
+   "hash": "cc9bc852"
+  },
+  "https://cloud.google.com/blog/topics/public-sector/accelerating-research-and-scientific-discovery-in-the-agentic-era": {
+   "title": "Accelerating research and scientific discovery in the agentic era",
+   "link": "https://cloud.google.com/blog/topics/public-sector/accelerating-research-and-scientific-discovery-in-the-agentic-era/",
+   "source": "gcloud-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-16T15:00:00.000Z",
+   "updated": null,
+   "summary": "In the high-stakes world of research, the most precious resource isn't funding or lab space – it’s time. For decades, the public sector and higher education institutions have operated as the primary engine for global innovation. Yet today, researchers confront a troubling reality: despite having acc",
+   "first": "2026-12-16T15:43:59.244Z",
+   "score": -4,
+   "reasons": [
+    "-1 source gcloud-blog",
+    "-3 corporate/announcement \"research\""
+   ],
+   "status": "below",
+   "hash": "f11de39a"
+  },
+  "https://dell.com/en-us/blog/dell-pro-rugged-durability-explained": {
+   "title": "Dell Pro Rugged Durability Explained",
+   "link": "https://www.dell.com/en-us/blog/dell-pro-rugged-durability-explained",
+   "source": "dell-blog",
+   "topic": "laptops-hardware",
+   "category": "launch",
+   "date": "2026-12-16T15:00:00.000Z",
+   "updated": null,
+   "summary": "Learn how Dell Pro Rugged systems are tested and certified, and how to choose the right rugged level for field work environments.",
+   "first": "2026-12-16T15:43:59.244Z",
+   "score": 1,
+   "reasons": [
+    "-1 source dell-blog",
+    "+2 user steps \"how to\""
+   ],
+   "status": "below",
+   "hash": "a8adf147"
+  },
+  "https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga": {
+   "title": "Download GitHub Enterprise Server licenses with the REST API",
+   "link": "https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga/",
+   "source": "github-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-16T14:49:35.000Z",
+   "updated": null,
+   "summary": "GitHub Enterprise owners can now download the latest metered GitHub Enterprise Server license through the REST API. This lets you automate license retrieval without visiting the website or supplying… The post Download GitHub Enterprise Server licenses with the REST API appeared first on The GitHub B",
+   "first": "2026-12-16T15:43:59.244Z",
+   "score": 0,
+   "reasons": [
+    "-1 source github-changelog",
+    "+2 user steps \"Download\"",
+    "-1 narrow audience \"API\""
+   ],
+   "status": "below",
+   "hash": "913f7d62"
+  },
+  "https://elevenlabs.io/blog/iheartmedia": {
+   "title": "iHeartMedia localizes English podcasts into Arabic with ElevenLabs",
+   "link": "https://elevenlabs.io/blog/iheartmedia",
+   "source": "elevenlabs-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-16T12:00:00.000Z",
+   "updated": null,
+   "summary": "iHeartMedia grows its global brand footprint by localizing their leading content for new audiences with ElevenLabs.",
+   "first": "2026-12-16T15:43:59.244Z",
+   "score": -2,
+   "reasons": [
+    "-2 source elevenlabs-blog"
+   ],
+   "status": "below",
+   "hash": "8a791537"
   }
  },
  "devices": {
