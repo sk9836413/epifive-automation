@@ -2,7 +2,7 @@
  "date": "2026-12-16",
  "title": "Tech news today, 16 December 2026",
  "published": "2026-12-15T18:43:57.812Z",
- "updated": "2026-12-15T23:43:59.947Z",
+ "updated": "2026-12-16T00:43:55.777Z",
  "items": [
   {
    "id": "2cc22eda",
@@ -781,7 +781,95 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "b44d5bca",
+   "key": "https://mc.merill.net/message/MC1594987",
+   "time": "2026-12-16T00:23:51.000Z",
+   "seen": "2026-12-16T00:43:55.777Z",
+   "kind": "retirement",
+   "tier": 2,
+   "headline": "MC1594987: Microsoft Excel for Windows and Microsoft 365 Apps: 3D Maps retirement",
+   "summary": "Microsoft is retiring 3D Maps in Excel for Windows and Microsoft 365 Apps due to the retirement of Bing Maps REST Services. From December 8, 2026, 3D Maps will be disabled by default, and fully retired by mid-March 2027, preventing users from creating or editing 3D map tours. Users should export tours before then.",
+   "lines": [
+    "Microsoft is retiring 3D Maps in Excel for Windows and Microsoft 365 Apps due to the retirement of Bing Maps REST Services.",
+    "From December 8, 2026, 3D Maps will be disabled by default and fully retired by mid-March 2027, preventing users from creating or editing 3D map tours. Users should export tours before then.",
+    "Admins and users who rely on 3D map tours in Excel should plan to export or migrate them before the retirement date."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Microsoft 365 Message Center (community mirror mc.merill.net)",
+    "url": "https://mc.merill.net/message/MC1594987"
+   },
+   "sourceId": "mc-merill",
+   "sourceMax": 5,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 5,
+   "story": null
+  },
+  {
+   "id": "cbb0be54",
+   "key": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays",
+   "time": "2026-12-15T22:56:00.000Z",
+   "seen": "2026-12-16T00:43:55.777Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "AWS HealthOmics private workflows now support Requester Pays for Amazon S3 buckets",
+   "summary": "AWS HealthOmics now supports reading run inputs from Amazon S3 buckets that use a Requester Pays configuration, removing the need to copy shared genomics datasets into your own S3 buckets prior to your runs. AWS HealthOmics is a HIPAA-eligible service that helps healthcare and life sciences customers accelerate scientific breakthroughs with fully managed bioinformatics workflows. Data providers, research consortia, and sequencing partners often share large datasets in Requester Pays buckets, where the account that reads the data pays the request and data transfer charges. With this launch, HealthOmics now reads inputs directly from Requester Pays buckets, and you can now optionally enable Re",
+   "lines": [
+    "AWS HealthOmics private workflows now support reading run inputs from Amazon S3 buckets that use a Requester Pays configuration.",
+    "Teams no longer need to copy shared genomics datasets into their own S3 buckets before running workflows.",
+    "Healthcare and life sciences teams that work with shared datasets in Requester Pays buckets have one fewer data copy step to manage."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "AWS What's New",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays/"
+   },
+   "sourceId": "aws-whats-new",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "5bf5bf37",
+   "key": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks",
+   "time": "2026-12-15T23:48:41.000Z",
+   "seen": "2026-12-16T00:43:55.777Z",
+   "kind": "outage",
+   "tier": 2,
+   "headline": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+   "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+   "lines": [
+    "Reported by TechCrunch: Allstate says a massive tech outage was caused by AI-driven cyberattacks.",
+    "Allstate says it is still investigating the scope and impact of the incident and does not expect a material financial impact.",
+    "The report shows how a cyberattack can cause a large-scale outage, a risk IT teams may want to account for in their incident planning."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
+   },
+   "sourceId": "techcrunch",
+   "sourceMax": 3,
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "families": [],
+   "score": 4,
+   "story": null
   }
  ],
- "description": "27 technology updates from official sources, updated hourly: Ex-Microsoft executive Joe Belfiore and his son launch a beta of Galileo, an AI chat app that organizes chats imported from ChatGPT, Claude, Gemini, and Copilot; MC1446796: Migrate Free/Busy, MailTips, and Calendar Sharing before EWS depre"
+ "description": "30 technology updates from official sources, updated hourly: Ex-Microsoft executive Joe Belfiore and his son launch a beta of Galileo, an AI chat app that organizes chats imported from ChatGPT, Claude, Gemini, and Copilot; MC1446796: Migrate Free/Busy, MailTips, and Calendar Sharing before EWS depre"
 }

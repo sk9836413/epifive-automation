@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-15T23:43:59.947Z",
+ "lastScan": "2026-12-16T00:43:55.777Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -13960,6 +13960,315 @@
    ],
    "status": "below",
    "hash": "d5ce08f"
+  },
+  "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/what-s-new-in-microsoft-entra-pim-just-in-time-access-for-the/ba-p/4582060": {
+   "title": "What's new in Microsoft Entra PIM: just-in-time access for the teams around you",
+   "link": "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/what-s-new-in-microsoft-entra-pim-just-in-time-access-for-the/ba-p/4582060",
+   "source": "tc-entra",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-15T17:19:58.000Z",
+   "updated": null,
+   "summary": "As organizations accelerate cloud and AI adoption, controlling privileged access securely, without slowing work, is a top priority. Microsoft Entra Privileged Identity Management (PIM) helps teams do both, providing time-bound, just-in-time permissions so elevated access is available only when the j",
+   "first": "2026-12-16T00:43:55.777Z",
+   "score": 9,
+   "reasons": [
+    "+4 niche (microsoft 365, entra, agents)",
+    "+2 launch \"general availability\"",
+    "+2 launch works with Microsoft 365 \"Microsoft 365\"",
+    "+1 autocomplete (9)"
+   ],
+   "status": "below",
+   "hash": "aef54939"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=580463": {
+   "title": "Microsoft Dataverse: Support Customer Managed Key (CMK) in Sovereign Clouds",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=580463",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-16T00:09:07.000Z",
+   "updated": "2026-12-16T00:09:07.000Z",
+   "summary": "Customer-managed key (CMK) for Microsoft Dataverse and Power Platform environments will be supported in sovereign clouds. Admins in these clouds can encrypt environment data with their own key, stored in Azure Key Vault, and keep control of key lifecycle operations, including rotation and revocation",
+   "first": "2026-12-16T00:43:55.777Z",
+   "score": -6,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "-5 category (In development, General Availability, Preview)"
+   ],
+   "status": "below",
+   "hash": "45a30df8"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=580467": {
+   "title": "Dynamics 365 Customer Insights: Enhanced security controls for Customer Insights - Data administrators",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=580467",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-16T00:08:57.000Z",
+   "updated": "2026-12-16T00:08:57.000Z",
+   "summary": "Customer Insights - Data introduces additional administrative controls that allow super administrators to disable selected product features at the environment level. These controls help organizations tailor the capabilities available to users based on their security policies and organizational requi",
+   "first": "2026-12-16T00:43:55.777Z",
+   "score": 0,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+2 launch \"introduces\"",
+    "+2 user steps \"disable\"",
+    "+1 plans/price/availability \"available to\"",
+    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
+   ],
+   "status": "below",
+   "hash": "e29600b6"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=580469": {
+   "title": "Dynamics 365 Customer Insights: Make a copy of a Customer Insights - Data environment",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=580469",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-16T00:05:39.000Z",
+   "updated": "2026-12-16T00:05:39.000Z",
+   "summary": "Dynamics 365 Customer Insights - Data introduces application lifecycle management capabilities that enable administrators to copy an existing Customer Insights - Data environment, and edit data sources to keep development, pre-production and production environment configurations aligned while allowi",
+   "first": "2026-12-16T00:43:55.777Z",
+   "score": -1,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+2 launch \"introduces\"",
+    "+2 user steps \"enable\"",
+    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
+   ],
+   "status": "below",
+   "hash": "b769595f"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=580471": {
+   "title": "Dynamics 365 Customer Insights: Compare configurations across Customer Insights - Data environments",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=580471",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-16T00:05:28.000Z",
+   "updated": "2026-12-16T00:05:28.000Z",
+   "summary": "Dynamics 365 Customer Insights - Data introduces a configuration comparison report that enables administrators to identify differences between two Customer Insights - Data instances. The report provides a clear view of configuration differences, helping organizations understand and manage consistenc",
+   "first": "2026-12-16T00:43:55.777Z",
+   "score": -3,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+2 launch \"introduces\"",
+    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
+   ],
+   "status": "below",
+   "hash": "d86c02b8"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=581738": {
+   "title": "Planner: Manual task dependencies for unified plans",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581738",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-16T00:03:58.000Z",
+   "updated": "2026-12-16T00:03:58.000Z",
+   "summary": "Microsoft Planner is adding manual task dependencies to unified plans, enabling users to define relationships between tasks and understand how work is connected across a plan. Users can create the four standard dependency types: Finish-to-Start, Start-to-Start, Start-to-Finish, and Finish-to-Finish,",
+   "first": "2026-12-16T00:43:55.777Z",
+   "score": -2,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+2 user steps \"Users can\"",
+    "+1 plans/price/availability \"plans\"",
+    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
+   ],
+   "status": "below",
+   "hash": "38398478"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=581894": {
+   "title": "Microsoft Dataverse: Create Dataverse agent users with Microsoft Entra agent 's user account",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581894",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-16T00:03:35.000Z",
+   "updated": "2026-12-16T00:03:35.000Z",
+   "summary": "Organizations can securely deploy AI agents to access and interact with Dataverse data by using enterprise‑managed Microsoft Entra agent identities. This feature enables Entra agent applications to be provisioned as Dataverse agent application users with dedicated, least‑privileged security roles ba",
+   "first": "2026-12-16T00:43:55.777Z",
+   "score": 1,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+2 niche (entra, agent)"
+   ],
+   "status": "below",
+   "hash": "3380dd25"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=582055": {
+   "title": "Dynamics 365 Contact Center: Orchestrate conversation distribution with natural language playbooks",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582055",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-16T00:03:16.000Z",
+   "updated": "2026-12-16T00:03:16.000Z",
+   "summary": "Conversation orchestration in Dynamics 365 Contact Center keeps every conversation actively managed throughout its lifecycle, from initiation through resolution. Instead of applying fixed rules at different stages of a conversation journey, conversation orchestration monitors each conversation as co",
+   "first": "2026-12-16T00:43:55.777Z",
+   "score": -4,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+1 niche (agents)",
+    "-4 category (In development, General Availability, GCC)"
+   ],
+   "status": "below",
+   "hash": "54eea5b9"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=583068": {
+   "title": "Outlook: Status bar in Outlook for Windows and web",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583068",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-16T00:02:55.000Z",
+   "updated": "2026-12-16T00:02:55.000Z",
+   "summary": "Get key information at a glance with the new status bar at the bottom of Outlook. View item and unread counts for the current folder, see your reminder count, and quickly adjust your zoom level—all without leaving your inbox. GA date: January CY2027",
+   "first": "2026-12-16T00:43:55.777Z",
+   "score": -2,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+3 niche (outlook, windows)",
+    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
+   ],
+   "status": "below",
+   "hash": "68360b"
+  },
+  "https://cloud.google.com/blog/topics/developers-practitioners/from-lean-to-everyday-qa-formal-methods-for-technical-docs": {
+   "title": "From Lean to everyday QA: Formal methods for technical docs",
+   "link": "https://cloud.google.com/blog/topics/developers-practitioners/from-lean-to-everyday-qa-formal-methods-for-technical-docs/",
+   "source": "gcloud-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-15T14:00:00.000Z",
+   "updated": null,
+   "summary": "You've probably seen Lean in headlines about AI models solving hard math proofs, or recent research using proof assistants to verify library code. The same family of formal methods also works for everyday quality assurance on documentation. In this post, we show how you can pair a constraint solver ",
+   "first": "2026-12-16T00:43:55.777Z",
+   "score": 3,
+   "reasons": [
+    "-1 source gcloud-blog",
+    "+2 niche (gemini)",
+    "+2 user steps \"you can\""
+   ],
+   "status": "below",
+   "hash": "dcab604"
+  },
+  "https://mc.merill.net/message/MC1594989": {
+   "title": "MC1594989: Microsoft Outlook for Windows: Extended support timeline and migration updates",
+   "link": "https://mc.merill.net/message/MC1594989",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-16T00:24:29.000Z",
+   "updated": null,
+   "summary": "Support for classic Outlook for Windows is extended from 2029 to at least 2035, aligning with Exchange Server on-premises. Starting January 2027, a new button will allow running new Outlook alongside classic Outlook. Migration remains admin-controlled with no automatic switch planned in March 2027.",
+   "first": "2026-12-16T00:43:55.777Z",
+   "score": 4,
+   "reasons": [
+    "-2 source mc-merill",
+    "+4 niche (outlook, exchange, windows)",
+    "+2 user steps \"migration\""
+   ],
+   "status": "below",
+   "hash": "295313be"
+  },
+  "https://mc.merill.net/message/MC1594987": {
+   "title": "MC1594987: Microsoft Excel for Windows and Microsoft 365 Apps: 3D Maps retirement",
+   "link": "https://mc.merill.net/message/MC1594987",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-16T00:23:51.000Z",
+   "updated": null,
+   "summary": "Microsoft is retiring 3D Maps in Excel for Windows and Microsoft 365 Apps due to the retirement of Bing Maps REST Services. From December 8, 2026, 3D Maps will be disabled by default, and fully retired by mid-March 2027, preventing users from creating or editing 3D map tours. Users should export tou",
+   "first": "2026-12-16T00:43:55.777Z",
+   "score": 11,
+   "reasons": [
+    "-2 source mc-merill",
+    "+4 niche (microsoft 365, excel, windows)",
+    "+1 retirement/migration",
+    "+8 M365 retirement due in 89 days"
+   ],
+   "status": "queued",
+   "hash": "425f9b29"
+  },
+  "https://mc.merill.net/message/MC1530610": {
+   "title": "MC1530610: SharePoint Lists: Refreshed user experience",
+   "link": "https://mc.merill.net/message/MC1530610",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-16T00:14:09.000Z",
+   "updated": null,
+   "summary": "Microsoft is refreshing the SharePoint Lists user experience to improve navigation, visibility of views and filters, and ease of common actions. The update includes a reorganized command bar and clearer breadcrumb navigation. Rollout begins mid-December 2026, completing by January 2027. No action is",
+   "first": "2026-12-16T00:43:55.777Z",
+   "score": 0,
+   "reasons": [
+    "-2 source mc-merill",
+    "+1 niche (sharepoint)",
+    "+1 plans/price/availability \"Rollout\""
+   ],
+   "status": "below",
+   "hash": "4ff9285c"
+  },
+  "https://mc.merill.net/message/MC1584660": {
+   "title": "MC1584660: Sales Development Agent and Service Agent in Microsoft 365: Copilot Credits billing",
+   "link": "https://mc.merill.net/message/MC1584660",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-15T23:51:24.000Z",
+   "updated": null,
+   "summary": "Starting December 7, 2026, Sales Development and Service Agents in Microsoft 365 Frontier program enter paid preview, consuming Copilot Credits. Both require admin activation, spending policies, and enrollment in Frontier with necessary licenses. Usage billing and governance are managed via Agent 36",
+   "first": "2026-12-16T00:43:55.777Z",
+   "score": 3,
+   "reasons": [
+    "-2 source mc-merill",
+    "+4 niche (copilot, microsoft 365, agent)",
+    "+1 plans/price/availability \"paid\""
+   ],
+   "status": "below",
+   "hash": "9bd0e970"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays": {
+   "title": "AWS HealthOmics private workflows now support Requester Pays for Amazon S3 buckets",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-15T22:56:00.000Z",
+   "updated": null,
+   "summary": "AWS HealthOmics now supports reading run inputs from Amazon S3 buckets that use a Requester Pays configuration, removing the need to copy shared genomics datasets into your own S3 buckets prior to your runs. AWS HealthOmics is a HIPAA-eligible service that helps healthcare and life sciences customer",
+   "first": "2026-12-16T00:43:55.777Z",
+   "score": 4,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now support\"",
+    "+2 user steps \"you can\"",
+    "+1 plans/price/availability \"eligible\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "c52927a5"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-flow-logs-tgw-nat-routing-firewall": {
+   "title": "Amazon VPC Flow Logs adds support for AWS Transit Gateway NAT, routing policy, and firewall context",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-flow-logs-tgw-nat-routing-firewall/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-15T08:00:00.000Z",
+   "updated": null,
+   "summary": "Amazon VPC Flow Logs now makes it easier to operate and troubleshoot AWS Transit Gateway networks. To give you visibility into Transit Gateway's newest capabilities: 1:1 NAT , policy-based routing , and context sharing with firewalls , VPC Flow Logs adds four new fields. Two show NAT-translated addr",
+   "first": "2026-12-16T00:43:55.777Z",
+   "score": 0,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 user steps \"you can\""
+   ],
+   "status": "below",
+   "hash": "1cbe0165"
   }
  },
  "devices": {
