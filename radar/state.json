@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-16T20:44:24.018Z",
+ "lastScan": "2026-12-16T21:43:57.089Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -16705,6 +16705,192 @@
    ],
    "status": "below",
    "hash": "e130bba7"
+  },
+  "https://bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details": {
+   "title": "Hostelworld data breach exposes guest bookings, contact details",
+   "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-16T21:37:40.000Z",
+   "updated": null,
+   "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+   "first": "2026-12-16T21:43:57.089Z",
+   "score": 9,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+3 incident \"breach\"",
+    "+2 exploited \"exploited\"",
+    "+1 user data or credentials exposed",
+    "+1 category (Security)",
+    "+1 autocomplete (4)"
+   ],
+   "status": "below",
+   "hash": "cfcfc79a"
+  },
+  "https://blog.google/products/marketingplatform/360/google-marketing-platform-drop-december-2026": {
+   "title": "Drive more ROI in 2027 with December’s Google Marketing Platform Drop",
+   "link": "https://blog.google/products/marketingplatform/360/google-marketing-platform-drop-december-2026/",
+   "source": "google-keyword",
+   "topic": "how-to-tips",
+   "category": "launch",
+   "date": "2026-12-16T14:00:00.000Z",
+   "updated": null,
+   "summary": "Boost campaign ROI with 2026 Google Marketing Platform launches, including Commerce Media Suite and Gemini tools. See what's new.",
+   "first": "2026-12-16T21:43:57.089Z",
+   "score": 4,
+   "reasons": [
+    "+2 niche (gemini)",
+    "+2 launch \"launches\""
+   ],
+   "status": "below",
+   "hash": "34f98a3a"
+  },
+  "https://dell.com/en-us/blog/dell-powerstore-post-quantum-cryptography-roadmap-protect-data-now-upgrade-in-place": {
+   "title": "Dell PowerStore Post-Quantum Cryptography Roadmap: Protect Data Now, Upgrade in Place",
+   "link": "https://www.dell.com/en-us/blog/dell-powerstore-post-quantum-cryptography-roadmap-protect-data-now-upgrade-in-place",
+   "source": "dell-blog",
+   "topic": "laptops-hardware",
+   "category": "launch",
+   "date": "2026-12-16T20:00:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-16T21:43:57.089Z",
+   "score": 1,
+   "reasons": [
+    "-1 source dell-blog",
+    "+2 user steps \"Upgrade\""
+   ],
+   "status": "below",
+   "hash": "8e1087d"
+  },
+  "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members": {
+   "title": "Enterprise teams now support up to 15,000 members",
+   "link": "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members/",
+   "source": "github-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-16T21:24:56.000Z",
+   "updated": null,
+   "summary": "You can now manage access and assign GitHub Copilot seats to larger groups without splitting them across multiple enterprise teams. On GitHub Enterprise Cloud, the default limit has tripled from 5,00… The post Enterprise teams now support up to 15,000 members appeared first on The GitHub Blog .",
+   "first": "2026-12-16T21:43:57.089Z",
+   "score": 7,
+   "reasons": [
+    "-1 source github-changelog",
+    "+3 niche (copilot, github copilot)",
+    "+2 launch \"now support\"",
+    "+2 user steps \"You can\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "d7613966"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mariadb-community-versions": {
+   "title": "Amazon RDS for MariaDB supports MariaDB minor version 10.11.20, 11.4.14, 11.8.10, and 12.3.4",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mariadb-community-versions/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-16T17:00:00.000Z",
+   "updated": null,
+   "summary": "Starting today, Amazon Relational Database Service (Amazon RDS) for MariaDB supports MariaDB minor version 10.11.20, 11.4.14, 11.8.10, and 12.3.4, the latest minor released by community MariaDB. We recommend upgrading to the newer minor versions to accept fixes for Common Vulnerabilities and Exposur",
+   "first": "2026-12-16T21:43:57.089Z",
+   "score": 3,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+1 niche (windows)",
+    "+2 launch \"Starting today\"",
+    "+2 user steps \"You can\""
+   ],
+   "status": "below",
+   "hash": "f8a61357"
+  },
+  "https://machinelearning.apple.com/research/photopeel-layer-decomposition": {
+   "title": "PhotoPeel: Decomposing Photos into Multiple Layers",
+   "link": "https://machinelearning.apple.com/research/photopeel-layer-decomposition",
+   "source": "apple-ml",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-16T00:00:00.000Z",
+   "updated": null,
+   "summary": "Image layer decomposition converts an image into editable RGBA foreground layers and a background image. However, pretrained diffusion models typically use VAEs that encode only RGB images. Most decomposition methods therefore train a specialized RGBA-VAE or an additional alpha decoder, which adds a",
+   "first": "2026-12-16T21:43:57.089Z",
+   "score": -2,
+   "reasons": [
+    "-2 source apple-ml"
+   ],
+   "status": "below",
+   "hash": "7462e71c"
+  },
+  "https://elevenlabs.io/blog/elevenapi-wrapped": {
+   "title": "Introducing ElevenAPI Wrapped",
+   "link": "https://elevenlabs.io/blog/elevenapi-wrapped",
+   "source": "elevenlabs-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-16T17:00:00.000Z",
+   "updated": null,
+   "summary": "See what your products said, heard and did with ElevenLabs in 2026, and where you rank among active ElevenAPI workspaces.",
+   "first": "2026-12-16T21:43:57.089Z",
+   "score": 1,
+   "reasons": [
+    "-2 source elevenlabs-blog",
+    "+2 launch \"Introducing\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "5366ccb0"
+  },
+  "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaS1fOWJCLUFNU1BfQUZmQ0JYU0VRMnhjZEc1all3RGM3VElKLWZISm5PUlZVS2JTb0hVRlV6ZlMtN2haT2h2alJOZW5GSW9ZQlVxazRCYU1IYmFjblJOaEJNM3pMQUI1MHlFQ2l5RXJtYUE2NWZBZVdHeWxOY21rVXhySzA3bUZqeVF4VGZ5aVdGeXVnQVE2VVJ6aUQ5eGpWYW9MQ2RMVHVpTmp1NVJUdXBpcXJBMHlQbGRYZ3ZIX0JEX2hERnNCRkk5STF1RnUyc1J5Ug?oc=5": {
+   "title": "OpenAI executives have discussed public IPO filing as early as February, The Information reports",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaS1fOWJCLUFNU1BfQUZmQ0JYU0VRMnhjZEc1all3RGM3VElKLWZISm5PUlZVS2JTb0hVRlV6ZlMtN2haT2h2alJOZW5GSW9ZQlVxazRCYU1IYmFjblJOaEJNM3pMQUI1MHlFQ2l5RXJtYUE2NWZBZVdHeWxOY21rVXhySzA3bUZqeVF4VGZ5aVdGeXVnQVE2VVJ6aUQ5eGpWYW9MQ2RMVHVpTmp1NVJUdXBpcXJBMHlQbGRYZ3ZIX0JEX2hERnNCRkk5STF1RnUyc1J5Ug?oc=5",
+   "source": "gnews-ipo",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-16T21:26:00.000Z",
+   "summary": "",
+   "first": "2026-12-16T21:43:57.089Z",
+   "score": 12,
+   "reasons": [
+    "+2 trending: Techmeme top headline, CNBC, The Information, TechCrunch"
+   ],
+   "trending": {
+    "key": "ipo:openai",
+    "titles": [
+     "OpenAI taps Chinese ad agencies like BlueMedia, Meetsocial, and Tec-Do, which place ads for Chinese companies abroad, to boost revenue ahead of its 2027 IPO",
+     "OpenAI Chinese Ad Firms: 3 Named Ahead of IPO",
+     "ProShares Eyes Pre-IPO ETFs Tied to OpenAI, Other Hot Startups",
+     "OpenAI turns to Chinese ad firms to lift ChatGPT revenue before its IPO",
+     "OpenAI Taps Chinese Ad Firms to Expand Revenue Ahead of IPO",
+     "OpenAI IPO Tops Wall Street’s Wish List After Blockbuster Year",
+     "OpenAI pre-IPO valuation jumps 12% to $1.4T after GPT-6.3 Astra release",
+     "OpenAI taps Chinese ad firms to boost revenue ahead of IPO",
+     "OpenAI Synthetic ETP | CHAT | 21shares | OpenAI Pre-IPO ETF",
+     "21shares debuts OpenAI ETP ahead of expected 2027 IPO"
+    ],
+    "links": [
+     "https://www.bloomberg.com/news/articles/2026-12-15/openai-taps-chinese-ad-firms-to-boost-revenue-ahead-of-ipo",
+     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNclVjWmxVaFJWU1lHYlRSTlJYaTRDSVRSeklERUlTZDBBaDJlTFJGamJ2Y2VjMUh0YWw1LTRxa3NPQVo5UlZtSnFfRm90RHJWMnBOMkF2bHdJd1FWLWZ4Ty1hOFRHR2ZlTml5R05WeW5iYlRZUmpPb3lneTkyQmxMc0hEWHhiNkZDQnUxVWtIV1l0RWRpVzBUellUaHhYUWwzMFRpdmVuZDhncVdPYWZFQmsza3FwdWlCcWdv?oc=5",
+     "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPazBYYWZiSy05S2d4NnpQNi1YV3dlaWkzZUZ6c1RFYklaRzdpUXVFNU1OLUItZnRqaUZId0JGUEJMaDdEYjR5QkxrcWRzRm9fMm5aYmlOWmFxbjNQMFFMWFhjbFJseERwZFpMaU13a1hxSW9QTmE2U3k2Smw0ZFZwdXo5c3RYbEN4UC1yYzVISGphblZrTDdOeFFjcWd3WUlNRjFnV2dJOXNjWl9OaTZUaTUyX3I4Y29fX2tuWGZWR3RVN2RrNkl1THY3U0M2UVd2VVRRUzYtUkZBdw?oc=5",
+     "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUHM4Q21zUHl1Mm1GQmhFbURfaTZxYnJoTkg3WldLVTUydG00U2E4amtMdmhDaFRhaGUzU3lZb2Q4TFQ4NHhMYjNTT0g0NnZ3UjZDclZYb1NxdVlCSWM4c25EbHc4YnNkRTNqN0F4SWJsQVphZm5IdUp5UjA2ZGxMU0VHUmo4UU5qT2hFZ0IyX0tPWDJkMVFoLVlSdk5DRmdya3BRemlSRC13UWVVQmw3OQ?oc=5",
+     "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMEMzb0xWV2trRmVZdEoxVzB1SktxVFhOcWVSdEl4SDBVWEFNZm9jMHpDazRtSmxTR0lWOXRaUDlIeGstUERaeWlBVGJDdjEtVDRnbG1iQ08wbWxVUVRaYWY3ODU1UGxObm1mbkxtTDdVdFdlMTF0Rjh6TWQzWUQyRVBKeTk5dlZHRnZVelFZWFlhazR4Q0RJ?oc=5",
+     "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTDZMWi03QnFzaUkwc2JmaWxfSDNHV21yZ0tjOTl4YUdtNHl2eWtaemo3dmNNdjlNS1hsY095c19MRkZpNVFkUjIyWFpPclF6OF9vZUZwS3ZNUmJIMTZKaTBiTHh2R2pRNFpHcWZEU0x5ai1WZm9YZVh5aWc1OHVmTVAyMWxkMjlTd2lMOXd5ZFVPZnNzSnBuQ2ptc0picTB0cXlXaUZaZ0FmUHdzUGE5YkJR?oc=5",
+     "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdDBKcUtJSEt5T0NGUmRNSElZRkh4eGZncjI3eHN4dE5NS2F2N3pnVDl0OE9FRWY1Tm9SSHA0a2lXck1BZFllYmhlNExuc0NLNHkyZmdpWGNEVzh2S09MQzVYbW0ya1pxSGZxN3hscDNtRjZfWkVfTjBUcFl4RXZVQVFSMkdxZ0RFcHR4LXV4ZHRHNEZaSE5HLXJMd3dFWUVL?oc=5",
+     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5LMHl2cmV5Zk9MUGVQQ2lKalpQZEo5ZGwwc2RJWHdsdlRDaUhHakh0dmo2d3hrT0ZLcjltRmxxNUloVnIycFVfbHptV3FFTDhn?oc=5",
+     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLVRvV01UcFJpcFFhamthSUVtYWtsbUNzbVFfWHlZWVE1eHM0VmlLZndsNDlCRFFyU1g4cjBkMEVlT1BpUUJmakJjRklVU0t1V2pyUU1Rejl0cEh3RVJtbTBpZk1ia3JRNF85c2Zpdm95TzItZHRTamc3Q0E1ODYySXdjbG9EY0N5TXdxZ2FhWWFhMjBocV9MdjVQQ09DcmVBNVZUR3c3dTM2ekk?oc=5",
+     "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaXpPVWdKZGQ2SmlFcFduUTl2WFJjOGpmN2N5U0k1cEZPTVRCU0FLQkFGazhyeXJlN2FtbUJmYUh3OEJRbDNsd1V2WVoyWXlxNW1GQnhuMzNLRTgwNFd6UXhkYWl4SXQwSGlPelRCdU9lTU9qMWJQaVN3cVVXeGZscDFfaDNaUmQzcGtXVkl2czdKUQ?oc=5"
+    ],
+    "outlets": [
+     "CNBC",
+     "The Information",
+     "TechCrunch"
+    ],
+    "techmeme": true
+   },
+   "trendDay": "2026-12-17",
+   "hash": "f46e4582",
+   "status": "parked",
+   "parkedAt": "2026-12-16T21:43:57.089Z"
   }
  },
  "devices": {
@@ -16757,7 +16943,8 @@
   ],
   "2026-12-17": [
    "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-   "Anthropic launches a beta letting developers add Claude as a sign-in option for "
+   "Anthropic launches a beta letting developers add Claude as a sign-in option for ",
+   "OpenAI executives have discussed public IPO filing as early as February, The Inf"
   ]
  },
  "trends": {
@@ -17001,9 +17188,9 @@
   },
   "ipo:openai|695c8027": {
    "first": "2026-12-14T08:14:04.000Z",
-   "decision": "cap",
+   "decision": "parked",
    "key": "ipo:openai",
-   "title": "OpenAI taps Chinese ad agencies like BlueMedia, Meetsocial, and Tec-Do, which place ads for Chinese companies abroad, to boost revenue ahead of its 2027 IPO",
+   "title": "OpenAI executives have discussed public IPO filing as early as February, The Information reports",
    "titles": [
     "OpenAI taps Chinese ad agencies like BlueMedia, Meetsocial, and Tec-Do, which place ads for Chinese companies abroad, to boost revenue ahead of its 2027 IPO",
     "OpenAI Chinese Ad Firms: 3 Named Ahead of IPO",
@@ -17028,18 +17215,20 @@
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLVRvV01UcFJpcFFhamthSUVtYWtsbUNzbVFfWHlZWVE1eHM0VmlLZndsNDlCRFFyU1g4cjBkMEVlT1BpUUJmakJjRklVU0t1V2pyUU1Rejl0cEh3RVJtbTBpZk1ia3JRNF85c2Zpdm95TzItZHRTamc3Q0E1ODYySXdjbG9EY0N5TXdxZ2FhWWFhMjBocV9MdjVQQ09DcmVBNVZUR3c3dTM2ekk?oc=5",
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaXpPVWdKZGQ2SmlFcFduUTl2WFJjOGpmN2N5U0k1cEZPTVRCU0FLQkFGazhyeXJlN2FtbUJmYUh3OEJRbDNsd1V2WVoyWXlxNW1GQnhuMzNLRTgwNFd6UXhkYWl4SXQwSGlPelRCdU9lTU9qMWJQaVN3cVVXeGZscDFfaDNaUmQzcGtXVkl2czdKUQ?oc=5"
    ],
-   "link": "https://www.bloomberg.com/news/articles/2026-12-15/openai-taps-chinese-ad-firms-to-boost-revenue-ahead-of-ipo",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaS1fOWJCLUFNU1BfQUZmQ0JYU0VRMnhjZEc1all3RGM3VElKLWZISm5PUlZVS2JTb0hVRlV6ZlMtN2haT2h2alJOZW5GSW9ZQlVxazRCYU1IYmFjblJOaEJNM3pMQUI1MHlFQ2l5RXJtYUE2NWZBZVdHeWxOY21rVXhySzA3bUZqeVF4VGZ5aVdGeXVnQVE2VVJ6aUQ5eGpWYW9MQ2RMVHVpTmp1NVJUdXBpcXJBMHlQbGRYZ3ZIX0JEX2hERnNCRkk5STF1RnUyc1J5Ug?oc=5",
    "outlets": [
-    "Bloomberg",
-    "The Hindu"
+    "CNBC",
+    "The Information",
+    "TechCrunch"
    ],
    "techmeme": true,
    "category": "launch",
    "topic": "ai-engineering",
    "parkOnly": false,
-   "last": "2026-12-15T11:05:00.000Z",
-   "date": "2026-12-15T11:05:00.000Z",
-   "score": 11
+   "last": "2026-12-16T21:26:00.000Z",
+   "date": "2026-12-16T21:26:00.000Z",
+   "score": 12,
+   "ref": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaS1fOWJCLUFNU1BfQUZmQ0JYU0VRMnhjZEc1all3RGM3VElKLWZISm5PUlZVS2JTb0hVRlV6ZlMtN2haT2h2alJOZW5GSW9ZQlVxazRCYU1IYmFjblJOaEJNM3pMQUI1MHlFQ2l5RXJtYUE2NWZBZVdHeWxOY21rVXhySzA3bUZqeVF4VGZ5aVdGeXVnQVE2VVJ6aUQ5eGpWYW9MQ2RMVHVpTmp1NVJUdXBpcXJBMHlQbGRYZ3ZIX0JEX2hERnNCRkk5STF1RnUyc1J5Ug?oc=5"
   },
   "milestone:nvidia|18e8e95e": {
    "first": "2026-12-15T17:25:00.000Z",
@@ -17143,24 +17332,29 @@
    "first": "2026-12-16T05:20:35.000Z",
    "decision": "parked",
    "key": "milestone:meta",
-   "title": "Meta launches its AI agent Muse on iOS in India, with an Android rollout to follow; Muse will be available on WhatsApp, which has 500M+ users in India",
+   "title": "Meta rolls out Muse in beta on its AI glasses in the US; a few Meta AI features, including some calling, live AI, and navigation, aren't supported yet",
    "titles": [
     "Meta launches its AI agent Muse on iOS in India, with an Android rollout to follow; Muse will be available on WhatsApp, which has more than 500M users in India",
-    "Meta launches its AI agent Muse on iOS in India, with an Android rollout to follow; Muse will be available on WhatsApp, which has 500M+ users in India"
+    "Meta launches its AI agent Muse on iOS in India, with an Android rollout to follow; Muse will be available on WhatsApp, which has 500M+ users in India",
+    "Muse is starting to roll out to Meta's smart glasses but it can't do everything Meta AI can",
+    "Meta rolls out Muse in beta on its AI glasses in the US; a few Meta AI features, including some calling, live AI, and navigation, aren't supported yet",
+    "Meta rolls out 'first phase' of new safety features following its multibillion-dollar legal settlement"
    ],
    "links": [
-    "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
+    "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+    "https://www.engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses/",
+    "https://www.engadget.com/2347433/meta-rolls-out-first-phase-of-new-safety-features-following-its-multibillion-dollar-legal-settlement/"
    ],
-   "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+   "link": "https://www.engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses/",
    "outlets": [
-    "TechCrunch"
+    "Engadget"
    ],
    "techmeme": true,
    "category": "launch",
    "topic": "ai-automation",
    "parkOnly": false,
-   "last": "2026-12-16T05:20:35.000Z",
-   "date": "2026-12-16T05:20:35.000Z",
+   "last": "2026-12-16T21:15:03.000Z",
+   "date": "2026-12-16T21:15:03.000Z",
    "score": 11,
    "ref": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone"
   },
