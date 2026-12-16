@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-16T08:43:57.776Z",
+ "lastScan": "2026-12-16T09:44:02.229Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -14689,6 +14689,68 @@
    ],
    "status": "below",
    "hash": "ad3d6c2"
+  },
+  "https://news.samsung.com/in/start-your-new-year-well-rested-with-galaxy-watch-and-samsung-health": {
+   "title": "Start your New Year Well-Rested with Galaxy Watch and Samsung Health",
+   "link": "https://news.samsung.com/in/start-your-new-year-well-rested-with-galaxy-watch-and-samsung-health",
+   "source": "samsung-india",
+   "topic": "mobiles",
+   "category": "launch",
+   "date": "2026-12-16T15:09:36.000Z",
+   "updated": null,
+   "summary": "The New Year often begins with ambitious resolutions: We make plans to exercise more, eat better and find time for meditation and mindfulness. But when work, family and daily commitments fill the calendar, it becomes hard to tick all the boxes on our New Year lists. Luckily, a healthier routine can ",
+   "first": "2026-12-16T09:44:02.229Z",
+   "score": 2,
+   "reasons": [
+    "+1 niche (galaxy)",
+    "+1 plans/price/availability \"plans\""
+   ],
+   "status": "below",
+   "hash": "6b4188fe"
+  },
+  "https://ai.google.dev/gemini-api/docs/changelog#2026-12-15-gemini-4-argon-deprecation": {
+   "title": "Gemini 4 Argon deprecation",
+   "link": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-15-gemini-4-argon-deprecation",
+   "source": "gemini-api-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-15T12:00:00.000Z",
+   "updated": null,
+   "summary": "gemini-4-argon is deprecated and is no longer available to select in Google AI Studio. Effective December 15, 2026, API requests to gemini-4-argon from existing projects automatically route to gemini-4-carbon at Gemini 4 Carbon rates. New projects cannot call gemini-4-argon. Update your model string",
+   "first": "2026-12-16T09:44:02.229Z",
+   "score": 10,
+   "reasons": [
+    "+2 niche (gemini)",
+    "+2 user steps \"migration\"",
+    "+1 plans/price/availability \"available to\"",
+    "+1 retirement/migration",
+    "+5 AI model retirement due in 0 days (Gemini 4 Argon)",
+    "-1 in /news 2026-12-04-nginx-windows-boot-autopatch-finesse",
+    "covered by /blog/gemini-api-tool-retrieval-set-up"
+   ],
+   "status": "duplicate",
+   "hash": "deeb9df0",
+   "story": "ai:gemini 4 argon:retire",
+   "news": "2026-12-04-nginx-windows-boot-autopatch-finesse",
+   "post": "gemini-api-tool-retrieval-set-up"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64205": {
+   "title": "Treasury Bills: Full Auction Result",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64205",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-16T14:35:00.000Z",
+   "updated": null,
+   "summary": "(Amount in ₹ crore) Auction Results 91-Day 182-Day 364-Day I. Notified Amount 8,000 8,000 7,000 II. Competitive Bids Received (i) Number 160 89 122 (ii) Amount 44,598.600 22,083.000 23,003.000 III. Cut-off price (₹) / Yield 98.4937 96.7952 93.7106 (YTM: 6.1342%) (YTM: 6.6400%) (YTM: 6.7300%) IV. Com",
+   "first": "2026-12-16T09:44:02.229Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"price\""
+   ],
+   "status": "below",
+   "hash": "e531dd8c"
   }
  },
  "devices": {
@@ -15123,9 +15185,10 @@
    "first": "2026-12-16T05:20:35.000Z",
    "decision": "parked",
    "key": "milestone:meta",
-   "title": "Meta launches its AI agent Muse on iOS in India, with an Android rollout to follow; Muse will be available on WhatsApp, which has more than 500M users in India",
+   "title": "Meta launches its AI agent Muse on iOS in India, with an Android rollout to follow; Muse will be available on WhatsApp, which has 500M+ users in India",
    "titles": [
-    "Meta launches its AI agent Muse on iOS in India, with an Android rollout to follow; Muse will be available on WhatsApp, which has more than 500M users in India"
+    "Meta launches its AI agent Muse on iOS in India, with an Android rollout to follow; Muse will be available on WhatsApp, which has more than 500M users in India",
+    "Meta launches its AI agent Muse on iOS in India, with an Android rollout to follow; Muse will be available on WhatsApp, which has 500M+ users in India"
    ],
    "links": [
     "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
