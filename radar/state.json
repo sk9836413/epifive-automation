@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-16T16:44:04.604Z",
+ "lastScan": "2026-12-16T17:44:00.513Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -15532,6 +15532,536 @@
    ],
    "status": "below",
    "hash": "a468d4bc"
+  },
+  "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": {
+   "title": "How Brex is testing Daybreak to speed up security reviews",
+   "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+   "source": "openai-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-16T00:00:00.000Z",
+   "updated": null,
+   "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+   "first": "2026-12-16T17:44:00.513Z",
+   "score": 0,
+   "reasons": [
+    "+2 source openai-news",
+    "-2 category (none)"
+   ],
+   "status": "below",
+   "hash": "c582f7c5"
+  },
+  "https://blogs.windows.com/msedgedev/2026/12/16/edge-makes-the-most-of-your-memory-with-improved-sleeping-tabs": {
+   "title": "Edge makes the most of your memory with improved sleeping tabs",
+   "link": "https://blogs.windows.com/msedgedev/2026/12/16/edge-makes-the-most-of-your-memory-with-improved-sleeping-tabs/",
+   "source": "windows-blog",
+   "topic": "how-to-tips",
+   "category": "launch",
+   "date": "2026-12-16T17:05:51.000Z",
+   "updated": null,
+   "summary": "Sleeping tabs have been quietly saving memory in Microsoft Edge since their debut in 2020 . With new improvements, we're now able to return even more memory b The post Edge makes the most of your memory with improved sleeping tabs appeared first on Windows Blog .",
+   "first": "2026-12-16T17:44:00.513Z",
+   "score": 2,
+   "reasons": [
+    "+1 source windows-blog",
+    "+1 niche (windows)"
+   ],
+   "status": "below",
+   "hash": "bab0b038"
+  },
+  "https://blogs.windows.com/windowsdeveloper/2026/12/16/announcing-the-microsoft-store-awards-2026-winners": {
+   "title": "Announcing the Microsoft Store Awards 2026 winners",
+   "link": "https://blogs.windows.com/windowsdeveloper/2026/12/16/announcing-the-microsoft-store-awards-2026-winners/",
+   "source": "windows-blog",
+   "topic": "how-to-tips",
+   "category": "launch",
+   "date": "2026-12-16T17:00:50.000Z",
+   "updated": null,
+   "summary": "The Microsoft Store Awards celebrate the apps and games that set a high bar for experiences on Windows. This year’s winners show that great Windows experiences can take many forms, from tools that help people create and l The post Announcing the Microsoft Store Awards 2026 winners appeared first on ",
+   "first": "2026-12-16T17:44:00.513Z",
+   "score": -1,
+   "reasons": [
+    "+1 source windows-blog",
+    "+1 niche (windows)",
+    "-3 corporate/announcement \"Awards\""
+   ],
+   "status": "below",
+   "hash": "c0e08a7b"
+  },
+  "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts": {
+   "title": "How the Claude Code team uses Artifacts",
+   "link": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
+   "source": "claude-articles",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-16T12:00:00.000Z",
+   "updated": null,
+   "summary": "Some artifacts serve a purpose for a short period of time, others become lasting tools a team comes back to. This is how the Claude Code team tells them apart and keeps the lasting ones up to date.",
+   "first": "2026-12-16T17:44:00.513Z",
+   "score": 1,
+   "reasons": [
+    "+1 source claude-articles",
+    "+2 niche (claude)",
+    "+2 user steps \"you can\"",
+    "-4 customer story",
+    "covered by /blog/claude-explore-page-shared-artifacts-team-setup"
+   ],
+   "status": "duplicate",
+   "hash": "87aa5073",
+   "post": "claude-explore-page-shared-artifacts-team-setup"
+  },
+  "https://claude.com/resources/articles/connect-plugins-with-claude-account": {
+   "title": "Let users sign up and connect to your plugin with their Claude account",
+   "link": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+   "source": "claude-articles",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-16T12:00:00.000Z",
+   "updated": null,
+   "summary": "Developers can now add Claude as a sign in option for their plugin. Available today in beta.",
+   "first": "2026-12-16T17:44:00.513Z",
+   "score": 12,
+   "reasons": [
+    "+1 source claude-articles",
+    "+4 niche (microsoft 365, claude)",
+    "+2 launch \"Available today\"",
+    "+2 user steps \"sign up\"",
+    "+1 plans/price/availability \"eligible\"",
+    "+2 launch works with Microsoft 365 \"Microsoft 365\""
+   ],
+   "status": "queued",
+   "hash": "14819ed8"
+  },
+  "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise": {
+   "title": "Advancing Claude for Microsoft 365",
+   "link": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+   "source": "claude-articles",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-16T12:00:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-16T17:44:00.513Z",
+   "score": 8,
+   "reasons": [
+    "+1 source claude-articles",
+    "+4 niche (microsoft 365, outlook, claude, excel)",
+    "+2 user steps \"you can\"",
+    "+1 plans/price/availability \"paid\"",
+    "covered by /blog/claude-for-manufacturing-microsoft-365-setup"
+   ],
+   "status": "duplicate",
+   "hash": "58aad0e9",
+   "post": "claude-for-manufacturing-microsoft-365-setup"
+  },
+  "https://techcommunity.microsoft.com/t5/microsoft-365-blog/how-to-build-the-enterprise-learning-loop/ba-p/4582543": {
+   "title": "How to Build the Enterprise Learning Loop",
+   "link": "https://techcommunity.microsoft.com/t5/microsoft-365-blog/how-to-build-the-enterprise-learning-loop/ba-p/4582543",
+   "source": "tc-m365",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-16T17:00:00.000Z",
+   "updated": null,
+   "summary": "Executive summary: the learning loop is the advantage Most enterprises still build agents as isolated applications. They choose a model, write instructions, connect data and tools, launch, and then patch the visible failures. The feedback stays trapped in transcripts, support tickets, and personal w",
+   "first": "2026-12-16T17:44:00.513Z",
+   "score": 6,
+   "reasons": [
+    "+1 source tc-m365",
+    "+1 niche (agents)",
+    "+2 launch \"launch\"",
+    "+2 user steps \"How to\""
+   ],
+   "status": "below",
+   "hash": "a637d058"
+  },
+  "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html": {
+   "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+   "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-16T16:56:17.000Z",
+   "updated": null,
+   "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the maintainers do not belie",
+   "first": "2026-12-16T17:44:00.513Z",
+   "score": 10,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"Hackers\"",
+    "+4 major platform (aws, pypi)",
+    "+2 user action \"mitigated\""
+   ],
+   "status": "queued",
+   "hash": "8dd66f2e"
+  },
+  "https://workspaceupdates.googleblog.com/2026/12/ai-agents-in-google-chat-now-support-message-streaming-and-sessions-for-an-improved-experience.html": {
+   "title": "AI agents in Google Chat now support message streaming and sessions for an improved experience",
+   "link": "http://workspaceupdates.googleblog.com/2026/12/ai-agents-in-google-chat-now-support-message-streaming-and-sessions-for-an-improved-experience.html",
+   "source": "workspace-updates",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-16T16:23:16.155Z",
+   "updated": "2026-12-16T16:23:16.155Z",
+   "summary": "With enhancements to the Google Chat API, developers can now build AI agents in Google Chat using real-time message streaming and conversation sessions to provide responsive, multi-turn agent experiences across web, Android, and iOS. Organize conversations into sessions Turning on Agentic features i",
+   "first": "2026-12-16T17:44:00.513Z",
+   "score": 10,
+   "reasons": [
+    "+1 source workspace-updates",
+    "+3 niche (android, agents)",
+    "+2 launch \"now support\"",
+    "+2 user steps \"You can\"",
+    "+1 launch in the headline",
+    "+1 autocomplete (9)"
+   ],
+   "status": "queued",
+   "hash": "47029a1e"
+  },
+  "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer": {
+   "title": "Generate more AI videos in Google Vids through January 31",
+   "link": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/",
+   "source": "google-keyword",
+   "topic": "how-to-tips",
+   "category": "launch",
+   "date": "2026-12-16T17:00:00.000Z",
+   "updated": null,
+   "summary": "Generate up to 25 free AI videos in Google Vids through January 31 using Omni and Lyria models. See what's new and start creating.",
+   "first": "2026-12-16T17:44:00.513Z",
+   "score": 1,
+   "reasons": [
+    "+1 plans/price/availability \"free\""
+   ],
+   "status": "below",
+   "hash": "9065f2cd"
+  },
+  "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook": {
+   "title": "Make learning more engaging with Immersive Audio Overviews in Gemini Notebook.",
+   "link": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/",
+   "source": "google-keyword",
+   "topic": "how-to-tips",
+   "category": "launch",
+   "date": "2026-12-16T17:00:00.000Z",
+   "updated": null,
+   "summary": "Google introduces Immersive Audio Overviews in Gemini Notebook. Customize your audio with music, sound effects, and voices. Try it out today.",
+   "first": "2026-12-16T17:44:00.513Z",
+   "score": 6,
+   "reasons": [
+    "+2 niche (gemini)",
+    "+2 launch \"introduces\"",
+    "+2 user steps \"Try it\""
+   ],
+   "status": "below",
+   "hash": "6c7fe992"
+  },
+  "https://blog.webex.com/collaboration/cisco-named-leader-2026-2027-idc-marketscape-worldwide-unified-communications-collaboration-platforms-vendor-assessment": {
+   "title": "Cisco Named a Leader in the 2026-2027 IDC MarketScape for ...",
+   "link": "https://blog.webex.com/collaboration/cisco-named-leader-2026-2027-idc-marketscape-worldwide-unified-communications-collaboration-platforms-vendor-assessment/",
+   "source": "webex-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-16T16:59:34.000Z",
+   "updated": null,
+   "summary": "Webex is Recognized as a Leader in the IDC UCC MarketScape for its unified AI Assistant across the Cisco stack, a single pane of glass management with Collaboration Control Hub, and the expanded AI ecosystem & MCP connectors. The post Cisco Named a Leader in the 2026-2027 IDC MarketScape for ... app",
+   "first": "2026-12-16T17:44:00.513Z",
+   "score": 0,
+   "reasons": [
+    "-1 source webex-blog",
+    "+1 niche (ai assistant)"
+   ],
+   "status": "below",
+   "hash": "db6cbd41"
+  },
+  "https://blogs.vmware.com/cloud-foundation/2026/12/16/ai-infrastructure-quickstart-getting-started": {
+   "title": "Getting Started with AI infrastructure quickstart in VCF",
+   "link": "https://blogs.vmware.com/cloud-foundation/2026/12/16/ai-infrastructure-quickstart-getting-started/",
+   "source": "vmware-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-16T17:02:42.000Z",
+   "updated": null,
+   "summary": "Part 1 of the AI infrastructure quickstart series: what is AI infrastructure quickstart and how to deploy its VMware vCenter plug-in. Every enterprise AI project eventually reaches the same practical question: how do we turn a collection of GPU servers, networks, storage, and software into infrastru",
+   "first": "2026-12-16T17:44:00.513Z",
+   "score": 1,
+   "reasons": [
+    "-1 source vmware-blog",
+    "+2 user steps \"how to\""
+   ],
+   "status": "below",
+   "hash": "a3860b13"
+  },
+  "https://cloud.google.com/blog/products/data-analytics/schedule-based-autoscaling-and-latency-tiers-in-dataflow": {
+   "title": "Introducing Schedule-Based Autoscaling and Latency Tiers in Dataflow Streaming",
+   "link": "https://cloud.google.com/blog/products/data-analytics/schedule-based-autoscaling-and-latency-tiers-in-dataflow/",
+   "source": "gcloud-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-16T17:00:00.000Z",
+   "updated": null,
+   "summary": "Black Friday and Cyber Monday just wrapped up. If your streaming pipelines hit scaling lag during the surge (or stayed over-provisioned all week to play it safe), there is a better way to handle your next major traffic peak. Running real-time streaming pipelines at scale often forces data engineerin",
+   "first": "2026-12-16T17:44:00.513Z",
+   "score": 2,
+   "reasons": [
+    "-1 source gcloud-blog",
+    "+2 launch \"Introducing\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "56eaa9b3"
+  },
+  "https://cloud.google.com/blog/topics/developers-practitioners/which-adk-runtime-control-to-choose-and-when": {
+   "title": "Which ADK runtime control to choose and when",
+   "link": "https://cloud.google.com/blog/topics/developers-practitioners/which-adk-runtime-control-to-choose-and-when/",
+   "source": "gcloud-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-16T17:00:00.000Z",
+   "updated": null,
+   "summary": "Agents rarely fail in production because of an issue with the model. For businesses moving agents from pilot projects every day, retries can create real financial and operational problems. A single malformed tool call can generate unexpected inference bills, delayed responses for other users, or sta",
+   "first": "2026-12-16T17:44:00.513Z",
+   "score": 4,
+   "reasons": [
+    "-1 source gcloud-blog",
+    "+3 niche (gemini, agents)",
+    "+2 launch \"launch\""
+   ],
+   "status": "below",
+   "hash": "f559d4f8"
+  },
+  "https://cloud.google.com/blog/products/identity-security/the-best-of-cyber-defense-summit-2026-now-on-demand": {
+   "title": "The best of Cyber Defense Summit 2026, now on demand",
+   "link": "https://cloud.google.com/blog/products/identity-security/the-best-of-cyber-defense-summit-2026-now-on-demand/",
+   "source": "gcloud-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-16T17:00:00.000Z",
+   "updated": null,
+   "summary": "Threat actors in 2026 built networks of agents that can automate scans and accelerate operations — and in some cases, even compromise systems in under six hours. To help defenders stay ahead of today’s threats, Google Cloud gathered security experts, practitioners, and government leaders at our annu",
+   "first": "2026-12-16T17:44:00.513Z",
+   "score": -3,
+   "reasons": [
+    "-1 source gcloud-blog",
+    "+1 niche (agents)",
+    "-3 corporate/announcement \"Summit\""
+   ],
+   "status": "below",
+   "hash": "596120f3"
+  },
+  "https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse": {
+   "title": "How Moloco processes 1 trillion bid requests with Google Cloud’s borderless Lakehouse",
+   "link": "https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/",
+   "source": "gcloud-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-16T17:00:00.000Z",
+   "updated": null,
+   "summary": "Processing more than one trillion programmatic ad bid requests and six billion events every day forces hard engineering trade-offs between query speed, pipeline stability, and storage bills. When your data platform ingests tens of terabytes of telemetry an hour, storing every raw event in native dat",
+   "first": "2026-12-16T17:44:00.513Z",
+   "score": -1,
+   "reasons": [
+    "-1 source gcloud-blog"
+   ],
+   "status": "below",
+   "hash": "2fbe9320"
+  },
+  "https://cloud.google.com/blog/topics/developers-practitioners/connect-agents-to-any-oracle-database-with-adk-mcp-and-a2ui": {
+   "title": "Connect Gemini agents to any Oracle database with ADK, MCP, and A2UI",
+   "link": "https://cloud.google.com/blog/topics/developers-practitioners/connect-agents-to-any-oracle-database-with-adk-mcp-and-a2ui/",
+   "source": "gcloud-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-16T17:00:00.000Z",
+   "updated": null,
+   "summary": "Most AI demos assume your data sits neatly in one modern database behind one modern API. Anyone running production systems knows better. Enterprise records often span Oracle Autonomous AI Database , Exadata, Exascale, and Base Database Service on Oracle AI Database@Google Cloud . Many teams also run",
+   "first": "2026-12-16T17:44:00.513Z",
+   "score": 4,
+   "reasons": [
+    "-1 source gcloud-blog",
+    "+3 niche (gemini, agents)",
+    "+2 user steps \"you can\""
+   ],
+   "status": "below",
+   "hash": "1f6bfbd1"
+  },
+  "https://cloud.google.com/blog/topics/developers-practitioners/run-swarm-and-orchestrator-in-antigravity-as-a-team": {
+   "title": "Run Swarm and Orchestrator in Google Antigravity as a team",
+   "link": "https://cloud.google.com/blog/topics/developers-practitioners/run-swarm-and-orchestrator-in-antigravity-as-a-team/",
+   "source": "gcloud-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-16T17:00:00.000Z",
+   "updated": null,
+   "summary": "When you catch wind of a new multi-agentic workflow to try, or a new frontier model like Gemini 4 Neon launches, there’s real pressure (and excitement) to test it on your own work. These models and workflows might light up new avenues for your work, but applying those avenues to your enterprise work",
+   "first": "2026-12-16T17:44:00.513Z",
+   "score": 3,
+   "reasons": [
+    "-1 source gcloud-blog",
+    "+2 niche (gemini)",
+    "+2 launch \"launches\""
+   ],
+   "status": "below",
+   "hash": "d302460d",
+   "story": "ai:gemini 4 neon:release"
+  },
+  "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview": {
+   "title": "MCP Apps in the GitHub Copilot app",
+   "link": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+   "source": "github-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-16T16:50:08.000Z",
+   "updated": null,
+   "summary": "You can now use interactive Model Context Protocol (MCP) Apps in the GitHub Copilot app in public preview. The post MCP Apps in the GitHub Copilot app appeared first on The GitHub Blog .",
+   "first": "2026-12-16T17:44:00.513Z",
+   "score": 6,
+   "reasons": [
+    "-1 source github-changelog",
+    "+3 niche (copilot, github copilot)",
+    "+2 launch \"You can now\"",
+    "+2 user steps \"You can\"",
+    "covered by /blog/work-word-excel-powerpoint-file-github-copilot"
+   ],
+   "status": "duplicate",
+   "hash": "9efba894",
+   "post": "work-word-excel-powerpoint-file-github-copilot"
+  },
+  "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerability%20in%20Oracle%20OpenJDK%20(Java4Shell)%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1": {
+   "title": "Vulnerability in Oracle OpenJDK (Java4Shell) Affecting Cisco Products: November 2026",
+   "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerability%20in%20Oracle%20OpenJDK%20(Java4Shell)%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+   "source": "cisco-psirt",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-16T16:44:54.000Z",
+   "updated": null,
+   "summary": "On November 17, 2026, Oracle announced the availability of fixes for a vulnerability in OpenJDK that could lead to remote code execution identified by CVE-2026-114938. The vulnerability affects OpenJDK Java 17.0.6 and later on x86-64 platforms when processing Base64 encoded content. For more informa",
+   "first": "2026-12-16T17:44:00.513Z",
+   "score": 8,
+   "reasons": [
+    "-1 source cisco-psirt",
+    "+2 vulnerability \"Vulnerability\"",
+    "+5 critical flaw in widely used software \"OpenJDK\" / \"Java4Shell\"",
+    "+2 user action \"fixes\"",
+    "covered by /blog/java4shell-cve-2026-114938-openjdk-check-patch-workaround"
+   ],
+   "status": "writing",
+   "hash": "bb539ec8",
+   "post": "java4shell-cve-2026-114938-openjdk-check-patch-workaround",
+   "kind": "update",
+   "extra": false,
+   "taskAt": "2026-12-16T17:44:00.513Z",
+   "attempts": 1
+  },
+  "https://salesforce.com/blog/salesforce-platform-2026-product-recap": {
+   "title": "The Year Salesforce Went Headless: 2026’s Biggest Platform Innovations",
+   "link": "https://www.salesforce.com/blog/salesforce-platform-2026-product-recap/",
+   "source": "salesforce-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-16T16:47:54.000Z",
+   "updated": null,
+   "summary": "In 2026, the Salesforce Platform became the trusted foundation where humans and AI agents work side by side. Replay the year's biggest innovations in headless development, AI-powered building, and agentic security.",
+   "first": "2026-12-16T17:44:00.513Z",
+   "score": 0,
+   "reasons": [
+    "-1 source salesforce-blog",
+    "+1 niche (agents)"
+   ],
+   "status": "below",
+   "hash": "84aa8a33"
+  },
+  "https://changelog.shopify.com/posts/flow-new-updated-triggers-for-companies-pages-inventory-transfers-and-shipments-and-more": {
+   "title": "Flow: New \"updated\" triggers for companies, pages, inventory transfers and shipments, and more",
+   "link": "https://changelog.shopify.com/posts/flow-new-updated-triggers-for-companies-pages-inventory-transfers-and-shipments-and-more",
+   "source": "shopify-changelog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-16T17:00:00.000Z",
+   "updated": null,
+   "summary": "You can now build workflows that respond when a company, inventory transfer, inventory shipment, page, blog, or blog article is updated on your shop. Six new triggers are available in Shopify Flow: Company updated Inventory transfer updated Inventory shipment updated Page updated Blog updated Articl",
+   "first": "2026-12-16T17:44:00.513Z",
+   "score": 2,
+   "reasons": [
+    "-2 source shopify-changelog",
+    "+2 launch \"You can now\"",
+    "+2 user steps \"You can\""
+   ],
+   "status": "below",
+   "hash": "ce125d8f"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/security-hub-core-capabilities-no-cost": {
+   "title": "AWS Security Hub now includes core capabilities at no additional charge",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/security-hub-core-capabilities-no-cost/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-16T14:00:00.000Z",
+   "updated": null,
+   "summary": "AWS Security Hub now offers a core set of capabilities at no additional charge. You no longer need the Security Hub Essentials plan to use Security Hub. Enable Security Hub to view, triage and respond to findings from the AWS security services you use in one place. Add the Essentials plan when you n",
+   "first": "2026-12-16T17:44:00.513Z",
+   "score": 1,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 user steps \"Enable\"",
+    "+1 plans/price/availability \"plan\""
+   ],
+   "status": "below",
+   "hash": "3cd44b97"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-caching-eusc": {
+   "title": "Amazon DynamoDB caching is now available in the AWS European Sovereign Cloud",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-caching-eusc/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-16T05:01:00.000Z",
+   "updated": null,
+   "summary": "DynamoDB caching with Amazon ElastiCache Serverless for Valkey is now available in the AWS European Sovereign Cloud (Germany) Region. DynamoDB caching is a serverless alternative to Amazon DynamoDB Accelerator (DAX) that delivers sub-millisecond read latency for frequently accessed DynamoDB data. Pr",
+   "first": "2026-12-16T17:44:00.513Z",
+   "score": 4,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now available\"",
+    "+2 user steps \"you can\"",
+    "+1 plans/price/availability \"Region\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "2bd4204"
+  },
+  "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release": {
+   "title": "Kubernetes v1.38: The Lotus of the Heart",
+   "link": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/",
+   "source": "kubernetes-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-16T00:00:00.000Z",
+   "updated": null,
+   "summary": "Editors: Aaron Braundmeier, Arsh Sharma, Kirti Goyal, Omar Nasser, Sayan Chowdhury, Urvashi Choubey Similar to previous releases, the release of Kubernetes v1.38 introduces new Stable, Beta, and Alpha features. The consistent delivery of high-quality releases underscores the strength of our developm",
+   "first": "2026-12-16T17:44:00.513Z",
+   "score": 0,
+   "reasons": [
+    "-2 source kubernetes-blog",
+    "+2 launch \"introduces\""
+   ],
+   "status": "below",
+   "hash": "589bcf54"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms": {
+   "title": "Trust in Depth at work: Let agents do more, on your terms",
+   "link": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/",
+   "source": "aws-ml-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-16T16:43:51.000Z",
+   "updated": null,
+   "summary": "AI agents can now act on a company's behalf, and their value grows with the responsibility you can safely give them. Following one airline-rebooking rule through the four questions of Trust in Depth, this post shows how AWS Greenlight, AWS IAM for agents, and enforcement outside the agent let you de",
+   "first": "2026-12-16T17:44:00.513Z",
+   "score": 0,
+   "reasons": [
+    "-3 source aws-ml-blog",
+    "+1 niche (agents)",
+    "+2 user steps \"you can\""
+   ],
+   "status": "below",
+   "hash": "c2103c7b"
   }
  },
  "devices": {
@@ -15592,7 +16122,7 @@
    "first": "2026-12-07T06:16:00.000Z",
    "decision": "covered",
    "key": "security:microsoft",
-   "title": "81 US agencies hit by AI hack exploiting Microsoft vulnerability – what we know",
+   "title": "Gambit: hackers hit the DOJ as part of AI cyberattacks exploiting vulnerable Microsoft IIS servers; source: hackers stole data on law enforcement personnel",
    "titles": [
     "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
     "Microsoft Warns of Exploited Exchange Zero-Day",
@@ -15617,20 +16147,15 @@
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS05lZTh0UHZjTlk5RXZWbm9LVGpPTFRwb0FNcWFGS1lpdXhQZVRXSW1kazRLaThMTUxjNnNDMUN1dlh1NGJhTHJCcDR3NnNQY3NVU1V4eG15Z29SV3dXejBQOG5VUEExemVZRTg3NWozYVFlNGlYZU9xREZvU2piNmJyOVBjWVR4Wl90akhlclUtWm4tUGZFWnhIZENTRlQ5YkV5NkpsaGVQOFc4QnRLRGw2UQ?oc=5",
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRmJjM0JKS09HZFo2aDBsbEI4bnVxSkxTNWdqa012SWo4bTFiSHlMNVRlTzJnUzJNUDY4aXNTa21GUmdvNGhlMWpHdk1oQ2ZIcGk2SkZBcWR1WDY1NTYtUWpJbWRIS3hoenVxSTVEVExjcmdJVkZrRERab09UTk5xQm5kbWNWUzRlV1dNeTZJcmxGRUNGQkE2NFFOZFZVeGMz0gGmAUFVX3lxTE54R2FqNmd1TXlvakZZNHNIaXV2NWxFcFdnSllkTVdYTlJfaVRhcFYxTEFDVGU1U3BINmZ6Njd5ZzY0ekh1UjdQQXluWW16T3phYkhNN21yNlpMdFZRQm9rX3E3QnlJQlJOZ0ZubS1rbkFMODh2aXNMbWNJRjZjU2hlZDlkU2R1bmVwamg2UjBsdEJxTnBqQUNxZmlwV0ZWaGxVR240cmc?oc=5"
    ],
-   "link": "https://www.zdnet.com/innovation/us-government-ai-attack-microsoft-iis-vulnerability-nasa/",
-   "outlets": [
-    "Reuters",
-    "Ars Technica",
-    "ZDNet",
-    "BleepingComputer"
-   ],
-   "techmeme": false,
+   "link": "http://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/",
+   "outlets": [],
+   "techmeme": true,
    "category": "incident",
    "topic": "security-identity",
    "parkOnly": false,
-   "last": "2026-12-14T17:53:23.000Z",
-   "date": "2026-12-14T17:53:23.000Z",
-   "score": 12,
+   "last": "2026-12-16T17:15:00.000Z",
+   "date": "2026-12-16T17:15:00.000Z",
+   "score": 11,
    "post": "exchange-server-cve-2026-145693-owa-xss-mitigation"
   },
   "milestone:google|7691bbfb": {
@@ -16064,9 +16589,7 @@
     "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSGFKV0ZYTFFrbzFjWHFHSEExbTRncVpQaHFpTU53d2pwQ0ZYRlpoczE5X3k3Z0hldV9hOVgwd3JnSXkzU3g5MXNZYUVzTVBHVUxieVRRb1FxMTlvTl9femNIUkd6VUtJRElBOXByRlVONTVJdmRIb1doaGlBSW1aNFNfQjdkMlQzdHFEYnhMY0pNaXJMNVUwOW81M0pPUmNzVVVjWTRDUGN1Xzdqbm9DM1dwdGhDZnNiRE5leWpIRXJxN0M5YUZ2b1dNbU0yX0JjbE9EUlc5VHljUnF2c25mcFJtXzI?oc=5"
    ],
    "link": "https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours",
-   "outlets": [
-    "CNBC"
-   ],
+   "outlets": [],
    "techmeme": true,
    "category": "incident",
    "topic": "security-identity",

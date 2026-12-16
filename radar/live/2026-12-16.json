@@ -2,7 +2,7 @@
  "date": "2026-12-16",
  "title": "Tech news today, 16 December 2026",
  "published": "2026-12-15T18:43:57.812Z",
- "updated": "2026-12-16T16:44:04.604Z",
+ "updated": "2026-12-16T17:44:00.513Z",
  "items": [
   {
    "id": "2cc22eda",
@@ -1761,7 +1761,296 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "248b0e5e",
+   "key": "https://workspaceupdates.googleblog.com/2026/12/ai-agents-in-google-chat-now-support-message-streaming-and-sessions-for-an-improved-experience.html",
+   "time": "2026-12-16T16:23:16.155Z",
+   "seen": "2026-12-16T17:44:00.513Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "AI agents in Google Chat now support message streaming and sessions for an improved experience",
+   "summary": "With enhancements to the Google Chat API, developers can now build AI agents in Google Chat using real-time message streaming and conversation sessions to provide responsive, multi-turn agent experiences across web, Android, and iOS. Organize conversations into sessions Turning on Agentic features in the Google Cloud console adds an Agent label to your Chat app and moves your app to the Agents Section. It will also organize 1:1 direct messages into separate sessions. Multi-turn task threads: You can start a fresh session for a new topic and revisit past threads from the Recent list Session management APIs: Agents can start sessions, list threads, and update session titles and icons through t",
+   "lines": [
+    "Google added real-time message streaming and conversation sessions to the Google Chat API, so developers can build AI agents in Google Chat.",
+    "The agents work across web, Android, and iOS.",
+    "Turning on Agentic features in the Google Cloud console adds an Agent label and moves the app to the Agents Section, and agents can manage sessions through the API."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Google Workspace Updates",
+    "url": "http://workspaceupdates.googleblog.com/2026/12/ai-agents-in-google-chat-now-support-message-streaming-and-sessions-for-an-improved-experience.html"
+   },
+   "sourceId": "workspace-updates",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 6,
+   "story": null
+  },
+  {
+   "id": "477103b5",
+   "key": "https://cloud.google.com/blog/topics/developers-practitioners/run-swarm-and-orchestrator-in-antigravity-as-a-team",
+   "time": "2026-12-16T17:00:00.000Z",
+   "seen": "2026-12-16T17:44:00.513Z",
+   "kind": "ai-model",
+   "tier": 2,
+   "headline": "Run Swarm and Orchestrator in Google Antigravity as a team",
+   "summary": "When you catch wind of a new multi-agentic workflow to try, or a new frontier model like Gemini 4 Neon launches, there’s real pressure (and excitement) to test it on your own work. These models and workflows might light up new avenues for your work, but applying those avenues to your enterprise work is another challenge entirely. How, and where, can you run these new models or workflows without using up your team’s quota or triggering a security review? At Google Cloud, we believe developer teams shouldn't have to trade frontier coding tools for governance and billing constraints. Swarm ( /swarm ) and Orchestrator are now live for Google Cloud customers in Google Antigravity, alongside Gemin",
+   "lines": [
+    "Swarm and Orchestrator are now live for Google Cloud customers in Google Antigravity.",
+    "The post says teams can run new models and workflows without using up team quota or triggering a security review.",
+    "The stated goal is to avoid trading frontier coding tools for governance and billing constraints."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Google Cloud Blog",
+    "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-swarm-and-orchestrator-in-antigravity-as-a-team/"
+   },
+   "sourceId": "gcloud-blog",
+   "sourceMax": 5,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": {
+    "model": "Gemini 4 Neon",
+    "kind": "release"
+   },
+   "score": 6,
+   "story": "ai:gemini 4 neon:release"
+  },
+  {
+   "id": "97a41c83",
+   "key": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+   "time": "2026-12-16T12:00:00.000Z",
+   "seen": "2026-12-16T17:44:00.513Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Let users sign up and connect to your plugin with their Claude account",
+   "summary": "Developers can now add Claude as a sign in option for their plugin. Available today in beta.",
+   "lines": [
+    "Developers can now add Claude as a sign-in option for their plugin.",
+    "This is available today in beta.",
+    "Users can sign up and connect to the plugin with their Claude account."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Claude by Anthropic: articles (product updates)",
+    "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account"
+   },
+   "sourceId": "claude-articles",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 5,
+   "story": null
+  },
+  {
+   "id": "57edcdde",
+   "key": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+   "time": "2026-12-16T12:00:00.000Z",
+   "seen": "2026-12-16T17:44:00.513Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Advancing Claude for Microsoft 365",
+   "summary": "Claude for Outlook is now generally available on all paid plans, joining Claude for Excel, PowerPoint, and Word. Category Product updates Product Claude Enterprise Date December 16, 2026 Reading time 3 min Share Copy link Claude for Outlook (opens in new tab) is now generally available on all paid plans, joining Claude for Excel, PowerPoint, and Word (opens in new tab) . We've also redesigned redlining in Word and improved how Claude builds decks in PowerPoint. New in Outlook, Word, and PowerPoint Email and meetings in Outlook. Claude helps you catch up on unread email and draft replies. With this update, you can tell it when a draft doesn't match your writing style, for example, if it's too",
+   "lines": [
+    "Claude for Outlook is now generally available on all paid plans, joining Claude for Excel, PowerPoint, and Word.",
+    "The update redesigns redlining in Word and improves how Claude builds decks in PowerPoint.",
+    "The post is dated December 16, 2026."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Claude by Anthropic: articles (product updates)",
+    "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise"
+   },
+   "sourceId": "claude-articles",
+   "reported": false,
+   "also": [],
+   "post": "claude-for-manufacturing-microsoft-365-setup",
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "446b5509",
+   "key": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook",
+   "time": "2026-12-16T17:00:00.000Z",
+   "seen": "2026-12-16T17:44:00.513Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Make learning more engaging with Immersive Audio Overviews in Gemini Notebook",
+   "summary": "Google introduces Immersive Audio Overviews in Gemini Notebook. Customize your audio with music, sound effects, and voices. Try it out today.",
+   "lines": [
+    "Google introduced Immersive Audio Overviews in Gemini Notebook.",
+    "Users can customize audio overviews with music, sound effects, and voices.",
+    "Google says to try it today."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Google: The Keyword",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/"
+   },
+   "sourceId": "google-keyword",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "7bf0265a",
+   "key": "https://cloud.google.com/blog/products/data-analytics/schedule-based-autoscaling-and-latency-tiers-in-dataflow",
+   "time": "2026-12-16T17:00:00.000Z",
+   "seen": "2026-12-16T17:44:00.513Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Introducing Schedule-Based Autoscaling and Latency Tiers in Dataflow Streaming",
+   "summary": "Black Friday and Cyber Monday just wrapped up. If your streaming pipelines hit scaling lag during the surge (or stayed over-provisioned all week to play it safe), there is a better way to handle your next major traffic peak. Running real-time streaming pipelines at scale often forces data engineering teams into a difficult tradeoff: laggy reactive scaling or expensive idle capacity. Traditionally, reactive autoscalers adjust worker capacity based on current CPU utilization, throughput, and backlog signals. Because backlog only accumulates after a traffic spike hits, reactive scaling is inherently lagging. Teams using self-managed or DIY streaming platforms often resort to complex custom auto",
+   "lines": [
+    "Google Cloud introduced schedule-based autoscaling and latency tiers in Dataflow Streaming.",
+    "The post says reactive autoscaling relies on current CPU, throughput, and backlog signals, so it lags behind traffic spikes.",
+    "Data engineering teams face a tradeoff between laggy reactive scaling and expensive idle capacity, which these features aim to address."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Google Cloud Blog",
+    "url": "https://cloud.google.com/blog/products/data-analytics/schedule-based-autoscaling-and-latency-tiers-in-dataflow/"
+   },
+   "sourceId": "gcloud-blog",
+   "sourceMax": 5,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "2dbed3f4",
+   "key": "https://cloud.google.com/blog/topics/developers-practitioners/which-adk-runtime-control-to-choose-and-when",
+   "time": "2026-12-16T17:00:00.000Z",
+   "seen": "2026-12-16T17:44:00.513Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Which ADK runtime control to choose and when",
+   "summary": "Agents rarely fail in production because of an issue with the model. For businesses moving agents from pilot projects every day, retries can create real financial and operational problems. A single malformed tool call can generate unexpected inference bills, delayed responses for other users, or stall a production launch. Teams building with Gemini and Agent Development Kit (ADK) on Google Cloud can enforce those limits directly in application code instead. In this blog, we’ll share a cheat sheet to match each production failure mode to the right ADK runtime control. Why prompt guardrails might break down in production The first time an agent gets stuck in a loop or impacts your context wind",
+   "lines": [
+    "Google Cloud published a cheat sheet that matches production agent failure modes to Agent Development Kit (ADK) runtime controls.",
+    "The post says prompt guardrails may break down in production and that limits can be enforced in application code instead.",
+    "Unchecked retries can cause unexpected inference bills, delayed responses for other users, or stalled production launches."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Google Cloud Blog",
+    "url": "https://cloud.google.com/blog/topics/developers-practitioners/which-adk-runtime-control-to-choose-and-when/"
+   },
+   "sourceId": "gcloud-blog",
+   "sourceMax": 5,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "b979ecea",
+   "key": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-caching-eusc",
+   "time": "2026-12-16T05:01:00.000Z",
+   "seen": "2026-12-16T17:44:00.513Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Amazon DynamoDB caching is now available in the AWS European Sovereign Cloud",
+   "summary": "DynamoDB caching with Amazon ElastiCache Serverless for Valkey is now available in the AWS European Sovereign Cloud (Germany) Region. DynamoDB caching is a serverless alternative to Amazon DynamoDB Accelerator (DAX) that delivers sub-millisecond read latency for frequently accessed DynamoDB data. Previously, if you needed faster reads than the single-digit millisecond latency of DynamoDB, you had to provision and scale DAX nodes or run your own cache and keep it in sync with DynamoDB. Now you can access DynamoDB table data from a write-through cache that updates as data changes and scales automatically to meet changing workload demands, with no clusters or nodes to manage. DynamoDB caching r",
+   "lines": [
+    "AWS made DynamoDB caching with ElastiCache Serverless for Valkey available in the AWS European Sovereign Cloud (Germany) Region.",
+    "DynamoDB caching is a serverless alternative to DAX that delivers sub-millisecond read latency.",
+    "The cache updates as data changes and scales automatically, with no clusters or nodes to manage."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "AWS What's New",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-caching-eusc/"
+   },
+   "sourceId": "aws-whats-new",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "8325404d",
+   "key": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+   "time": "2026-12-16T16:56:17.000Z",
+   "seen": "2026-12-16T17:44:00.513Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+   "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the maintainers do not believe users need to take any action. The project's own checks have turned up no tampered artifacts",
+   "lines": [
+    "Reported by The Hacker News: Attackers stole live secrets from CI systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, according to the project's maintainers.",
+    "The maintainers said the access issue has been mitigated and that users do not need to take any action.",
+    "The project's own checks found no tampered artifacts.",
+    "The incident shows that CI systems holding live secrets are a target for attackers."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 10,
+   "story": null
+  },
+  {
+   "id": "af7857de",
+   "key": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+   "time": "2026-12-16T17:00:55.000Z",
+   "seen": "2026-12-16T17:44:00.513Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+   "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The agency said it sends commands to the malware itself, over connections it has rerouted to its own servers, and the malware draws the warning on the",
+   "lines": [
+    "Reported by The Hacker News: Germany's Federal Office for Information Security (BSI) has begun displaying a warning on screens of Android devices infected with Keenadu.",
+    "Keenadu is a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets.",
+    "The agency sends commands to the malware over connections it rerouted to its own servers, and the malware draws the warning.",
+    "The case shows that backdoors can ship in factory firmware and preinstalled apps on low-cost Android devices."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "61 technology updates from official sources, updated hourly: GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images; Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts; Microsoft fixes Windows Hello issues caused by December updates."
+ "description": "71 technology updates from official sources, updated hourly: GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images; Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts; Microsoft fixes Windows Hello issues caused by December updates."
 }
