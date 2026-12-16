@@ -2,7 +2,7 @@
  "date": "2026-12-16",
  "title": "Tech news today, 16 December 2026",
  "published": "2026-12-15T18:43:57.812Z",
- "updated": "2026-12-16T05:43:58.317Z",
+ "updated": "2026-12-16T07:44:05.403Z",
  "items": [
   {
    "id": "2cc22eda",
@@ -1133,7 +1133,90 @@
    "ai": null,
    "score": 5,
    "story": "device:xiaomi redmi note 18"
+  },
+  {
+   "id": "2a42059e",
+   "key": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+   "time": "2026-12-16T06:26:32.000Z",
+   "seen": "2026-12-16T07:44:05.403Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+   "summary": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthly security update, and Xint, the security firm that discovered it, calls it \"Oracle24Shell\". It lives in XML DB, a built-in part of the database that handles web requests and",
+   "lines": [
+    "Reported by The Hacker News: A 24-year-old flaw in Oracle Database lets an attacker run operating-system commands on the server hosting the database, with network access to the database but no database account.",
+    "Oracle fixed the flaw in its monthly security update. Xint, the security firm that discovered it, calls it \"Oracle24Shell\"; the flaw lives in XML DB, a built-in part of the database.",
+    "Because no database login is required, IT teams running Oracle Database have reason to prioritize applying the vendor's monthly security update."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 10,
+   "story": null
+  },
+  {
+   "id": "d74baed7",
+   "key": "https://bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals",
+   "time": "2026-12-16T07:19:18.000Z",
+   "seen": "2026-12-16T07:44:05.403Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Insurance giant MetLife discloses breach of groups benefits portals",
+   "summary": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
+   "lines": [
+    "Reported by BleepingComputer: MetLife, one of the world's largest financial services companies, confirmed Tuesday that it took some of its systems offline after a breach of its US group benefits portals.",
+    "IT teams that depend on third-party benefits platforms may want to note this incident for vendor risk reviews."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "eb57670f",
+   "key": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+   "time": "2026-12-16T05:46:48.000Z",
+   "seen": "2026-12-16T07:44:05.403Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-123903 (CVSS score: 9.8) - An improper authentication vulnerability in vCenter Server's",
+   "lines": [
+    "Reported by The Hacker News: The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws affecting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.",
+    "The vCenter flaw is CVE-2026-123903, with a CVSS score of 9.8; it is an improper authentication vulnerability in vCenter Server.",
+    "IT teams running VMware vCenter or ONLYOFFICE Workspace should check whether these flaws apply to their environments, since they are reported as actively exploited."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "39 technology updates from official sources, updated hourly: Ex-Microsoft executive Joe Belfiore and his son launch a beta of Galileo, an AI chat app that organizes chats imported from ChatGPT, Claude, Gemini, and Copilot; Meta launches its AI agent Muse on iOS in India, with an Android rollout to f"
+ "description": "42 technology updates from official sources, updated hourly: Ex-Microsoft executive Joe Belfiore and his son launch a beta of Galileo, an AI chat app that organizes chats imported from ChatGPT, Claude, Gemini, and Copilot; Meta launches its AI agent Muse on iOS in India, with an Android rollout to f"
 }

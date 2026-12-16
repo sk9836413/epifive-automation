@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-16T06:44:01.032Z",
+ "lastScan": "2026-12-16T07:44:05.403Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -14634,6 +14634,26 @@
    ],
    "status": "below",
    "hash": "3f62ed7d"
+  },
+  "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html": {
+   "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+   "link": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-16T06:26:32.000Z",
+   "updated": null,
+   "summary": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthly security update, and Xint, the security firm that discovered it, calls it \"Ora",
+   "first": "2026-12-16T07:44:05.403Z",
+   "score": 10,
+   "reasons": [
+    "+1 source thn",
+    "+2 vulnerability \"Flaw\"",
+    "+5 critical flaw in widely used software \"Oracle24Shell\" / \"Oracle24Shell\"",
+    "+2 user action \"fixed\""
+   ],
+   "status": "queued",
+   "hash": "3086fb88"
   }
  },
  "devices": {
