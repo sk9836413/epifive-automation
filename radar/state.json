@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-16T19:08:52.656Z",
+ "lastScan": "2026-12-16T19:40:24.834Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -14717,12 +14717,14 @@
     "+2 user action \"Patches\"",
     "+1 autocomplete (2)"
    ],
-   "status": "writing",
+   "status": "published",
    "hash": "39e7535e",
    "kind": "new",
    "extra": false,
    "taskAt": "2026-12-16T19:08:52.656Z",
-   "attempts": 1
+   "attempts": 1,
+   "slug": "gitlab-exiftool-cve-2026-151084-patch-check",
+   "resultAt": "2026-12-16T19:25:58.984Z"
   },
   "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html": {
    "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
@@ -14742,8 +14744,12 @@
     "+5 critical flaw in widely used software \"SAP\" / \"CVSS 10.0\"",
     "+2 user action \"patched\""
    ],
-   "status": "queued",
-   "hash": "d8807b6a"
+   "status": "writing",
+   "hash": "d8807b6a",
+   "kind": "new",
+   "extra": true,
+   "taskAt": "2026-12-16T19:40:24.834Z",
+   "attempts": 1
   },
   "https://about.fb.com/news/2026/12/disrupting-the-connectivity-behind-myanmar-based-scam-center": {
    "title": "Disrupting the Connectivity Behind Myanmar-Based Scam Centers",
@@ -15645,8 +15651,9 @@
     "+1 plans/price/availability \"eligible\"",
     "+2 launch works with Microsoft 365 \"Microsoft 365\""
    ],
-   "status": "queued",
-   "hash": "14819ed8"
+   "status": "parked",
+   "hash": "14819ed8",
+   "parkedAt": "2026-12-16T19:40:24.834Z"
   },
   "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise": {
    "title": "Advancing Claude for Microsoft 365",
@@ -16381,6 +16388,45 @@
    ],
    "status": "below",
    "hash": "1c3628ab"
+  },
+  "https://salesforce.com/blog/how-customer-controlled-ai-will-reshape-service": {
+   "title": "How Customer-Controlled AI Will Reshape Service",
+   "link": "https://www.salesforce.com/blog/how-customer-controlled-ai-will-reshape-service/",
+   "source": "salesforce-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-16T19:36:11.000Z",
+   "updated": null,
+   "summary": "To keep pace with customer-controlled AI agents, service and IT leaders must move beyond managing contact queues to delivering governed, verified outcomes.",
+   "first": "2026-12-16T19:40:24.834Z",
+   "score": 0,
+   "reasons": [
+    "-1 source salesforce-blog",
+    "+1 niche (agents)"
+   ],
+   "status": "below",
+   "hash": "2190b978"
+  },
+  "https://mc.merill.net/message/MC1562278": {
+   "title": "MC1562278: Microsoft Teams: Expanded Markdown support in the compose box",
+   "link": "https://mc.merill.net/message/MC1562278",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-16T19:03:51.000Z",
+   "updated": null,
+   "summary": "Microsoft Teams will expand Markdown support in the compose box, allowing users to write with visible syntax, use a Markdown toolbar, preview messages, and switch between Markdown and rich text. Public preview starts early January 2027; general availability begins early February 2027. No admin actio",
+   "first": "2026-12-16T19:40:24.834Z",
+   "score": 1,
+   "reasons": [
+    "-2 source mc-merill",
+    "+2 niche (microsoft teams)",
+    "+2 launch \"general availability\"",
+    "-1 in /news 2026-12-01-erlang-tls-cisco-java4shell-github-oauth"
+   ],
+   "status": "below",
+   "hash": "c252e0c4",
+   "news": "2026-12-01-erlang-tls-cisco-java4shell-github-oauth"
   }
  },
  "devices": {
@@ -16432,7 +16478,8 @@
    "US state AGs sue OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba, DeepSeek, and"
   ],
   "2026-12-17": [
-   "CISA warns of critical VMware vCenter Server flaw exploited in attacks"
+   "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+   "Anthropic launches a beta letting developers add Claude as a sign-in option for "
   ]
  },
  "trends": {
@@ -16924,6 +16971,28 @@
    "date": "2026-12-16T16:15:02.000Z",
    "score": 11,
    "post": "gemini-history-setting-two-months-turn-off"
+  },
+  "milestone:anthropic|71bf1ba2": {
+   "first": "2026-12-16T19:35:00.000Z",
+   "decision": "parked",
+   "key": "milestone:anthropic",
+   "title": "Anthropic launches a beta letting developers add Claude as a sign-in option for plugins, apps, and websites; Airtable, Zapier, and other plugins support it",
+   "titles": [
+    "Anthropic launches a beta letting developers add Claude as a sign-in option for plugins, apps, and websites; Airtable, Zapier, and other plugins support it"
+   ],
+   "links": [
+    "https://claude.com/resources/articles/connect-plugins-with-claude-account"
+   ],
+   "link": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+   "outlets": [],
+   "techmeme": true,
+   "category": "launch",
+   "topic": "ai-automation",
+   "parkOnly": false,
+   "last": "2026-12-16T19:35:00.000Z",
+   "date": "2026-12-16T19:35:00.000Z",
+   "score": 11,
+   "ref": "https://claude.com/resources/articles/connect-plugins-with-claude-account"
   }
  },
  "missedCheck": {
