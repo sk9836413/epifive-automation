@@ -34,3 +34,4 @@
 - 2026-12-13 | chatgpt-team-vs-claude-team-vs-gemini-business-pricing | slides 8 (planned) | fb: https://www.facebook.com/1428744796978054_122132693469497479 | ig: https://www.instagram.com/p/Dg4RElbjCmG/
 - 2026-12-14 | laptop-plugged-in-not-charging-fix | slides 8 (planned) | fb: https://www.facebook.com/1428744796978054_122132948619497479 | ig: https://www.instagram.com/p/Dg60r0sjWaT/
 - 2026-12-15 | iphone-backup-icloud-vs-computer-restore | slides 8 (planned) | fb: https://www.facebook.com/1428744796978054_122133191943497479 | ig: https://www.instagram.com/p/Dg9asFcESKv/
+- 2026-12-16 | transfer-photos-iphone-to-windows-pc | slides 8 (planned) | fb: https://www.facebook.com/1428744796978054_122133540537497479 | ig: https://www.instagram.com/p/Dg_7Fl9oEIf/
