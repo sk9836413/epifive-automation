@@ -2,7 +2,7 @@
  "date": "2026-12-16",
  "title": "Tech news today, 16 December 2026",
  "published": "2026-12-15T18:43:57.812Z",
- "updated": "2026-12-16T15:43:59.244Z",
+ "updated": "2026-12-16T16:44:04.604Z",
  "items": [
   {
    "id": "2cc22eda",
@@ -1588,7 +1588,180 @@
    "ai": null,
    "score": 5,
    "story": null
+  },
+  {
+   "id": "fc7c3886",
+   "key": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-notice-j8koP0jH?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Advance%20Notification%20for%20Publication%20of%20December%2016,%202026,%20Security%20Advisories%26vs_k=1",
+   "time": "2026-12-16T16:00:53.000Z",
+   "seen": "2026-12-16T16:44:04.604Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Cisco Advance Notification for Publication of December 16, 2026, Security Advisories",
+   "summary": "On December 16, 2026, the Cisco Product Security Incident Response Team (PSIRT) published the following advisories: Cisco Security Advisory CVE ID Security Impact Rating CVSS Base Score Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software VPN Web Server Remote Code Execution Vulnerability CVE-2026-131524 Critical 10.0 Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software SSL VPN Vulnerabilities CVE-2026-131525 CVE-2026-131526 CVE-2026-131527 CVE-2026-131529 High 7.4 To remediate the vulnerabilities that were disclosed on December 16, 2026, Cisco strongly recommends that customers upgrade to the fixed software th",
+   "lines": [
+    "Cisco PSIRT published security advisories on December 16, 2026, covering Cisco Secure Firewall ASA and Threat Defense software.",
+    "CVE-2026-131524, a VPN web server remote code execution flaw, is rated Critical with a CVSS base score of 10.0.",
+    "Four SSL VPN flaws (CVE-2026-131525, CVE-2026-131526, CVE-2026-131527, CVE-2026-131529) are rated High with a CVSS base score of 7.4. Cisco strongly recommends upgrading to fixed software.",
+    "Admins running affected firewalls should prioritize these upgrades because the flaws involve remote code execution and VPN access."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Cisco Security Advisories (PSIRT)",
+    "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-notice-j8koP0jH?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Advance%20Notification%20for%20Publication%20of%20December%2016,%202026,%20Security%20Advisories%26vs_k=1"
+   },
+   "sourceId": "cisco-psirt",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 8,
+   "story": null
+  },
+  {
+   "id": "c1386778",
+   "key": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Firewall%20Adaptive%20Security%20Appliance%20and%20Secure%20Firewall%20Threat%20Defense%20Software%20SSL%20VPN%20Vulnerabilities%26vs_k=1",
+   "time": "2026-12-16T16:00:00.000Z",
+   "seen": "2026-12-16T16:44:04.604Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software SSL VPN Vulnerabilities",
+   "summary": "Multiple vulnerabilities in the remote access SSL VPN feature of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to bypass authentication and obtain a valid VPN connection. For more information about these vulnerabilities, see the Details section of this advisory. Cisco has released software updates that address these vulnerabilities. There are no workarounds that address these vulnerabilities. This advisory is available at the following link: https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x This advisory is",
+   "lines": [
+    "Multiple vulnerabilities in the remote access SSL VPN feature of Cisco Secure Firewall ASA and FTD software could let an unauthenticated remote attacker bypass authentication and obtain a valid VPN connection.",
+    "Cisco has released software updates that address these vulnerabilities, and no workarounds are available.",
+    "IT teams using the SSL VPN feature on affected firewalls need to apply the updates, since no workaround exists."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Cisco Security Advisories (PSIRT)",
+    "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Firewall%20Adaptive%20Security%20Appliance%20and%20Secure%20Firewall%20Threat%20Defense%20Software%20SSL%20VPN%20Vulnerabilities%26vs_k=1"
+   },
+   "sourceId": "cisco-psirt",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 8,
+   "story": null
+  },
+  {
+   "id": "c311f81d",
+   "key": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+   "time": "2026-12-16T16:00:00.000Z",
+   "seen": "2026-12-16T16:44:04.604Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Advancing frontier cyber defense with Gemini Titanium",
+   "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+   "lines": [
+    "Google introduced Gemini Titanium, its frontier cybersecurity model for cyber defense.",
+    "Google describes the model as having state-of-the-art performance for cyber defense."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Google: Gemini app blog",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+   },
+   "sourceId": "gemini-blog",
+   "reported": false,
+   "also": [
+    "deepmind-blog",
+    "google-keyword",
+    "techmeme"
+   ],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 5,
+   "story": null
+  },
+  {
+   "id": "9df889ef",
+   "key": "https://blog.github.com/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic",
+   "time": "2026-12-16T16:11:41.000Z",
+   "seen": "2026-12-16T16:44:04.604Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "New IP ranges for GitHub Enterprise Importer",
+   "summary": "If you've configured an allowlist for migrations to GitHub Enterprise Cloud, you'll need to add six new outbound IP ranges as part of an infrastructure transition: The post New IP ranges for GitHub Enterprise Importer appeared first on The GitHub Blog .",
+   "lines": [
+    "GitHub is adding six new outbound IP ranges for GitHub Enterprise Importer as part of an infrastructure transition.",
+    "Teams that use an allowlist for migrations to GitHub Enterprise Cloud need to add the new ranges.",
+    "IT admins should update firewall and allowlist rules so migrations to GitHub Enterprise Cloud are not blocked."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "GitHub Changelog",
+    "url": "https://blog.github.com/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic/"
+   },
+   "sourceId": "github-changelog",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "71459a97",
+   "key": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026",
+   "time": "2026-12-16T16:03:47.000Z",
+   "seen": "2026-12-16T16:44:04.604Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "North Korean hackers stole a record $7.4 billion in cryptocurrency in 2026",
+   "summary": "That can fund a lot of nuclear weapons.",
+   "lines": [
+    "Reported by TechCrunch: North Korean hackers stole a record $7.4 billion in cryptocurrency in 2026.",
+    "The scale of this theft highlights the security risk that cryptocurrency holdings pose to organizations that manage digital assets."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/"
+   },
+   "sourceId": "techcrunch",
+   "sourceMax": 3,
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 5,
+   "story": null
+  },
+  {
+   "id": "dca4cba6",
+   "key": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+   "time": "2026-12-16T15:16:11.000Z",
+   "seen": "2026-12-16T16:44:04.604Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+   "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in October 2026. \"The stager fingerprints the host and waits as the server holds it in 'pending,' and",
+   "lines": [
+    "Reported by The Hacker News: Researchers disclosed Pendlock, a new Rust backdoor that executes only on machines the operator has approved.",
+    "Bitdefender detected Pendlock in two intrusions, one at a U.K. organization and one at an Italian organization, and it was first detected in October 2026.",
+    "Because the backdoor runs only on approved hosts, IT teams should review endpoints for unexpected Rust binaries and unusual outbound connections."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "55 technology updates from official sources, updated hourly: GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images; Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts; Microsoft fixes Windows Hello issues caused by December updates."
+ "description": "61 technology updates from official sources, updated hourly: GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images; Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts; Microsoft fixes Windows Hello issues caused by December updates."
 }
