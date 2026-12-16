@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-16T17:44:00.513Z",
+ "lastScan": "2026-12-16T18:33:38.335Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -14348,7 +14348,7 @@
     "+1 launch in the headline",
     "+1 trending: Techmeme top headline, TechCrunch"
    ],
-   "status": "parked",
+   "status": "writing",
    "hash": "841f349b",
    "trending": {
     "key": "milestone:meta",
@@ -14364,7 +14364,11 @@
     "techmeme": true
    },
    "trendDay": "2026-12-16",
-   "parkedAt": "2026-12-16T05:43:58.317Z"
+   "parkedAt": "2026-12-16T05:43:58.317Z",
+   "kind": "new",
+   "extra": false,
+   "taskAt": "2026-12-16T18:33:38.335Z",
+   "attempts": 1
   },
   "https://zoho.com/blog/people/introducing-the-alumni-service-add-on-in-zoho-people.html": {
    "title": "Introducing the alumni service add-on in Zoho People",
@@ -15941,13 +15945,15 @@
     "+2 user action \"fixes\"",
     "covered by /blog/java4shell-cve-2026-114938-openjdk-check-patch-workaround"
    ],
-   "status": "writing",
+   "status": "updated",
    "hash": "bb539ec8",
    "post": "java4shell-cve-2026-114938-openjdk-check-patch-workaround",
    "kind": "update",
    "extra": false,
    "taskAt": "2026-12-16T17:44:00.513Z",
-   "attempts": 1
+   "attempts": 1,
+   "slug": "java4shell-cve-2026-114938-openjdk-check-patch-workaround",
+   "resultAt": "2026-12-16T17:54:33.345Z"
   },
   "https://salesforce.com/blog/salesforce-platform-2026-product-recap": {
    "title": "The Year Salesforce Went Headless: 2026’s Biggest Platform Innovations",
@@ -16062,6 +16068,251 @@
    ],
    "status": "below",
    "hash": "c2103c7b"
+  },
+  "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html": {
+   "title": "Bringing the Gemini agent and new admin controls to Google Workspace Business plans",
+   "link": "http://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html",
+   "source": "workspace-updates",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-16T17:36:05.685Z",
+   "updated": "2026-12-16T18:00:57.534Z",
+   "summary": "We’re now including Gemini for business, Google’s AI assistant and agent for multi-step work with business privacy and admin controls, in eligible Google Workspace Business plans. Using the Gemini agent across web, mobile, and Workspace apps, teams can turn Gmail threads and Drive files into reports",
+   "first": "2026-12-16T18:33:38.335Z",
+   "score": 6,
+   "reasons": [
+    "+1 source workspace-updates",
+    "+4 niche (gemini, google workspace, gmail, agent)",
+    "+1 plans/price/availability \"plans\"",
+    "covered by /blog/google-gemini-agent-workspace-plan-admin-controls"
+   ],
+   "status": "duplicate",
+   "hash": "5f29805f",
+   "post": "google-gemini-agent-workspace-plan-admin-controls"
+  },
+  "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen": {
+   "title": "Balance lead volume and lead quality in your Google Ads campaigns.",
+   "link": "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/",
+   "source": "google-keyword",
+   "topic": "how-to-tips",
+   "category": "launch",
+   "date": "2026-12-16T20:00:00.000Z",
+   "updated": null,
+   "summary": "In this Ads Decoded episode, we talk lead generation, including how to balance lead quality and lead volume.",
+   "first": "2026-12-16T18:33:38.335Z",
+   "score": 2,
+   "reasons": [
+    "+2 user steps \"how to\""
+   ],
+   "status": "below",
+   "hash": "964900a5"
+  },
+  "https://blog.webex.com/customer-experience/webex-customer-experience-in-2026-ai-people-and-connected-context": {
+   "title": "Webex Customer Experience in 2026: AI, people, and connected context",
+   "link": "https://blog.webex.com/customer-experience/webex-customer-experience-in-2026-ai-people-and-connected-context/",
+   "source": "webex-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-16T18:00:00.000Z",
+   "updated": null,
+   "summary": "See how Webex advanced AI agents, hybrid workforce management, and Dialog in 2026 to create more connected customer experiences. The post Webex Customer Experience in 2026: AI, people, and connected context appeared first on Webex Blog .",
+   "first": "2026-12-16T18:33:38.335Z",
+   "score": 0,
+   "reasons": [
+    "-1 source webex-blog",
+    "+1 niche (agents)"
+   ],
+   "status": "below",
+   "hash": "d9e3c61f"
+  },
+  "https://cloud.google.com/blog/products/data-analytics/one-semantic-model-for-insights-and-actions": {
+   "title": "Closing the loop from AI insights to action with one semantic model",
+   "link": "https://cloud.google.com/blog/products/data-analytics/one-semantic-model-for-insights-and-actions/",
+   "source": "gcloud-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-16T18:30:00.000Z",
+   "updated": null,
+   "summary": "Many enterprises are ready to move beyond having AI answer questions to actually helping run the business. Yet the hardest part is still unsolved: taking an insight from an AI agent and using it to safely change live business systems. If you ask an AI agent today why deliveries slipped in the Midwes",
+   "first": "2026-12-16T18:33:38.335Z",
+   "score": 3,
+   "reasons": [
+    "-1 source gcloud-blog",
+    "+1 niche (agent)",
+    "+2 user steps \"how to\"",
+    "+1 plans/price/availability \"pricing\""
+   ],
+   "status": "below",
+   "hash": "10dd64d1"
+  },
+  "https://docs.cohere.com/changelog/parse-v5-1": {
+   "title": "Announcing Cohere Parse 5.1",
+   "link": "https://docs.cohere.com/changelog/parse-v5-1",
+   "source": "cohere-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-16T00:00:00.000Z",
+   "updated": null,
+   "summary": "Announcement for Parse 5.1, an upgrade to Cohere's document parsing model with higher accuracy, 80 languages, and higher throughput.",
+   "first": "2026-12-16T18:33:38.335Z",
+   "score": 1,
+   "reasons": [
+    "-1 source cohere-changelog",
+    "+2 user steps \"upgrade\""
+   ],
+   "status": "below",
+   "hash": "9b10842e"
+  },
+  "https://dell.com/en-us/blog/make-your-ciso-your-ai-growth-partner": {
+   "title": "Make Your CISO Your AI Growth Partner",
+   "link": "https://www.dell.com/en-us/blog/make-your-ciso-your-ai-growth-partner",
+   "source": "dell-blog",
+   "topic": "laptops-hardware",
+   "category": "launch",
+   "date": "2026-12-16T16:00:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-16T18:33:38.335Z",
+   "score": -1,
+   "reasons": [
+    "-1 source dell-blog"
+   ],
+   "status": "below",
+   "hash": "4f49181c"
+  },
+  "https://salesforce.com/blog/agentic-incentive-compensation-management-vs-diy-ai-icm": {
+   "title": "Don’t DIY Build Your Comp Management Tool with AI. There’s a Better Way.",
+   "link": "https://www.salesforce.com/blog/agentic-incentive-compensation-management-vs-diy-ai-icm/",
+   "source": "salesforce-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-16T18:12:06.000Z",
+   "updated": null,
+   "summary": "The DIY compensation planning trap is real — and costly. Here's what secure, AI-native comp management actually looks like.",
+   "first": "2026-12-16T18:33:38.335Z",
+   "score": -5,
+   "reasons": [
+    "-1 source salesforce-blog",
+    "-4 customer story"
+   ],
+   "status": "below",
+   "hash": "5eb15fcd"
+  },
+  "https://mc.merill.net/message/MC1584670": {
+   "title": "MC1584670: Microsoft Teams: AI-based Voice Phishing Detection for external calls can alert you to potential scams",
+   "link": "https://mc.merill.net/message/MC1584670",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-16T17:22:51.000Z",
+   "updated": null,
+   "summary": "Microsoft Teams will roll out AI-based Voice Phishing Detection for external one-to-one VoIP calls starting January 2027 (public preview) and February 2027 (general availability). When enabled by admins, AI scans call transcripts for social-engineering attempts and warns users with visual/audio aler",
+   "first": "2026-12-16T18:33:38.335Z",
+   "score": 1,
+   "reasons": [
+    "-2 source mc-merill",
+    "+2 niche (microsoft teams)",
+    "+2 launch \"roll out\"",
+    "-1 in /news 2026-12-09-patch-tuesday-clickfix-teams-github"
+   ],
+   "status": "below",
+   "hash": "2ff825ca",
+   "news": "2026-12-09-patch-tuesday-clickfix-teams-github"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-agentic-cx-oauth": {
+   "title": "Amazon Connect Customer makes it easier to authenticate data requests in agentic CX designer",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-agentic-cx-oauth/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-16T17:13:00.000Z",
+   "updated": null,
+   "summary": "Amazon Connect Customer now makes it easier to use OAuth 2.0 with data requests in agentic CX designer, so you can securely connect your customer experiences to business systems. Data requests in agentic CX designer allow you to retrieve information such as order status, account details, or claim in",
+   "first": "2026-12-16T18:33:38.335Z",
+   "score": 3,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"launch\"",
+    "+2 user steps \"you can\"",
+    "+1 plans/price/availability \"Regions\""
+   ],
+   "status": "below",
+   "hash": "f40957bc"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-extends-trusted-identity-propagation-iam-federated-users": {
+   "title": "AWS Quick extends trusted identity propagation to IAM-federated users",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-extends-trusted-identity-propagation-iam-federated-users/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-15T18:52:00.000Z",
+   "updated": null,
+   "summary": "AWS Quick now supports trusted identity propagation for IAM-federated users. When users query data through the Amazon Redshift and Amazon Athena connectors, or retrieve content from Amazon Bedrock managed knowledge bases, Quick passes each user's identity with the request, and AWS CloudTrail records",
+   "first": "2026-12-16T18:33:38.335Z",
+   "score": 2,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now supports\"",
+    "+2 user steps \"setup\""
+   ],
+   "status": "below",
+   "hash": "7f7ea5e0"
+  },
+  "https://elevenlabs.io/blog/after-hours-answering-guide": {
+   "title": "After-hours answering guide: How to provide 24/7 customer support",
+   "link": "https://elevenlabs.io/blog/after-hours-answering-guide",
+   "source": "elevenlabs-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-16T12:00:00.000Z",
+   "updated": null,
+   "summary": "Read the ElevenLabs after-hours answering guide to see how to take calls when your team is offline. Learn how AI receptionists keep customers covered 24/7",
+   "first": "2026-12-16T18:33:38.335Z",
+   "score": 0,
+   "reasons": [
+    "-2 source elevenlabs-blog",
+    "+2 user steps \"How to\""
+   ],
+   "status": "below",
+   "hash": "a82e7a90"
+  },
+  "https://bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks": {
+   "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-16T15:28:51.000Z",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
+   "first": "2026-12-16T18:33:38.335Z",
+   "score": 12,
+   "reasons": [
+    "+2 trending: The Register, BleepingComputer, The Hacker News, SecurityWeek"
+   ],
+   "trending": {
+    "key": "security:vmware",
+    "titles": [
+     "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+     "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+     "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks"
+    ],
+    "links": [
+     "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+     "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+     "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOTNuNHdZeV9aYmlrTG9IcGJhUlpsTUZacjJxclp0Qlh4TFhzWERvV3FtN2w5T3Mtc2t2ZmVhTzdSdGRZMWFtbWhrdVBnWGRRXzhwM2RXVWZUNTZLTDNTa2JyUkFhdzd5bFZzU1ROaGVGVE9RN29jdFNhd2x4Q1VHVmNEUQ?oc=5",
+     "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZTF0SlhJTGNJOUFXVXlzRDhqREhEWEExRVhwUjZFQm1GbXQ4NjBsS1BJS19PczY4bDZKaEpSRUUwNWQtYUFnN2ZYNU40eDRLdkFQSjRqUEtLblo4cnNHbGhGNmZqQy1uMi0xTl9rQkU4OWZ6eTg3Z0dHdkRIeWlpT2RHcWRiQktZY1hVUndTWWZqSTNUOUtVSlFIVC1IeF9EcnRlQUdjWmUzXzlzd0xkeUFn0gG3AUFVX3lxTE9PeUlSbnMwR2FFRGl4TDlJcEVhSnVJZ0xIZ01Sb0JzLUx5OVBNTjU1SkVTMXJvXzdvMXN3a1d2V0xXRDVfWkc3MHQ5WHdwODVuUGhEMmtzLUszYUZOT1FqbHhvaFdBUmFXSndIcE1TbDUwMmQ1QncyTGRuR3NlR2doSTdWMUtodUxod1EwczdKOG4yc1dIaFlaek5hejB5cmVydHkwd191eFk5bXVQMzB3U0hRMXR1UQ?oc=5"
+    ],
+    "outlets": [
+     "The Register",
+     "BleepingComputer",
+     "The Hacker News",
+     "SecurityWeek"
+    ],
+    "techmeme": false
+   },
+   "trendDay": "2026-12-17",
+   "hash": "28303382",
+   "status": "queued"
   }
  },
  "devices": {
@@ -16078,10 +16329,6 @@
   }
  },
  "trendBudget": {
-  "2026-12-09": [
-   "Rapidus announces Rapidus Dream, an initiative backed by Nvidia to use AI and di",
-   "Claude Tag is now generally available in Slack"
-  ],
   "2026-12-10": [
    "Amazon’s $100 AI Notetaker Snaps Onto Your Phone But Has a Big Flaw",
    "Anthropic launches Explore, a Claude page for finding and adapting shared artifa",
@@ -16115,6 +16362,9 @@
    "A researcher posts hotd0g, an iOS zero-day that lets malicious apps read and mod",
    "Meta launches its AI agent Muse on iOS in India, with an Android rollout to foll",
    "US state AGs sue OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba, DeepSeek, and"
+  ],
+  "2026-12-17": [
+   "CISA warns of critical VMware vCenter Server flaw exploited in attacks"
   ]
  },
  "trends": {
@@ -16162,21 +16412,24 @@
    "first": "2026-12-10T18:25:01.000Z",
    "decision": "radar duplicate",
    "key": "milestone:google",
-   "title": "Google launches new Gemini Titanium cyber model – and a ‘stricter’ tier for access",
+   "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
    "titles": [
     "Google launches Gemini Transcribe 1 and Transcribe Live 1, using a new naming system for Gemini Audio, with higher accuracy and support for ~1,000 custom terms",
     "Google announces new agentic capabilities for Gemini Live on Android and iOS, powered by its new Gemini 4 Live model, rolling out globally in 70+ languages",
     "Google unveils Gemini Titanium, its new frontier cybersecurity model, available to approved partners through Fairwind Beacon, a new tier of its Fairwind Program",
-    "Google launches new Gemini Titanium cyber model – and a ‘stricter’ tier for access"
+    "Google launches new Gemini Titanium cyber model – and a ‘stricter’ tier for access",
+    "Google launches its most powerful cyber AI model as rival labs weigh hacking risks"
    ],
    "links": [
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
     "https://9to5google.com/2026/12/14/gemini-live-agentic-google-messages/",
     "https://www.zdnet.com/innovation/google-gemini-titanium-model-cybersecurity/",
-    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbzFXM0RiSGFQZ21KUXBfSm9mZGVmTlZ4MGtrdGVSNl8wd2h1Y195dHJWZDF4RkxFbUFTdEtJNGI3WWQzZDZ1ek9TajBFNTljYXdwTWJXcV9KdklleUtydWEtZFlQdzFuT2p6WlpJQW85VmpNQUlsMWhDMDRBcndHYVEtNEtZQXfSAYwBQVVfeXFMT0FiVjlFYmx0V2pBdkRfU1NIN2RXcTF0VnFjWGdoU3otb2VLV1Y4dVVpVGFkTEZRR05WY1JrNUdVNXB2NHZIOXJ6Z3pEUHNoY2RmR0V2ejF4NDdFOWpwSWp0UEx0bDZyMEd2cGtFTnQ0dUlDX0FWd3paTTJJSlZHZjlqU3ZUSzlHY3N0cEw?oc=5"
    ],
-   "link": "https://www.zdnet.com/innovation/google-gemini-titanium-model-cybersecurity/",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbzFXM0RiSGFQZ21KUXBfSm9mZGVmTlZ4MGtrdGVSNl8wd2h1Y195dHJWZDF4RkxFbUFTdEtJNGI3WWQzZDZ1ek9TajBFNTljYXdwTWJXcV9KdklleUtydWEtZFlQdzFuT2p6WlpJQW85VmpNQUlsMWhDMDRBcndHYVEtNEtZQXfSAYwBQVVfeXFMT0FiVjlFYmx0V2pBdkRfU1NIN2RXcTF0VnFjWGdoU3otb2VLV1Y4dVVpVGFkTEZRR05WY1JrNUdVNXB2NHZIOXJ6Z3pEUHNoY2RmR0V2ejF4NDdFOWpwSWp0UEx0bDZyMEd2cGtFTnQ0dUlDX0FWd3paTTJJSlZHZjlqU3ZUSzlHY3N0cEw?oc=5",
    "outlets": [
+    "CNBC",
     "ZDNet"
    ],
    "techmeme": true,
@@ -16547,7 +16800,7 @@
   },
   "security:vmware|28303382": {
    "first": "2026-12-16T05:46:00.000Z",
-   "decision": "cap",
+   "decision": "queued",
    "key": "security:vmware",
    "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
    "titles": [
@@ -16558,7 +16811,8 @@
    "links": [
     "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
     "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOTNuNHdZeV9aYmlrTG9IcGJhUlpsTUZacjJxclp0Qlh4TFhzWERvV3FtN2w5T3Mtc2t2ZmVhTzdSdGRZMWFtbWhrdVBnWGRRXzhwM2RXVWZUNTZLTDNTa2JyUkFhdzd5bFZzU1ROaGVGVE9RN29jdFNhd2x4Q1VHVmNEUQ?oc=5"
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOTNuNHdZeV9aYmlrTG9IcGJhUlpsTUZacjJxclp0Qlh4TFhzWERvV3FtN2w5T3Mtc2t2ZmVhTzdSdGRZMWFtbWhrdVBnWGRRXzhwM2RXVWZUNTZLTDNTa2JyUkFhdzd5bFZzU1ROaGVGVE9RN29jdFNhd2x4Q1VHVmNEUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZTF0SlhJTGNJOUFXVXlzRDhqREhEWEExRVhwUjZFQm1GbXQ4NjBsS1BJS19PczY4bDZKaEpSRUUwNWQtYUFnN2ZYNU40eDRLdkFQSjRqUEtLblo4cnNHbGhGNmZqQy1uMi0xTl9rQkU4OWZ6eTg3Z0dHdkRIeWlpT2RHcWRiQktZY1hVUndTWWZqSTNUOUtVSlFIVC1IeF9EcnRlQUdjWmUzXzlzd0xkeUFn0gG3AUFVX3lxTE9PeUlSbnMwR2FFRGl4TDlJcEVhSnVJZ0xIZ01Sb0JzLUx5OVBNTjU1SkVTMXJvXzdvMXN3a1d2V0xXRDVfWkc3MHQ5WHdwODVuUGhEMmtzLUszYUZOT1FqbHhvaFdBUmFXSndIcE1TbDUwMmQ1QncyTGRuR3NlR2doSTdWMUtodUxod1EwczdKOG4yc1dIaFlaek5hejB5cmVydHkwd191eFk5bXVQMzB3U0hRMXR1UQ?oc=5"
    ],
    "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
    "outlets": [
@@ -16573,7 +16827,8 @@
    "parkOnly": false,
    "last": "2026-12-16T15:28:51.000Z",
    "date": "2026-12-16T15:28:51.000Z",
-   "score": 12
+   "score": 12,
+   "ref": "https://bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks"
   },
   "security:google|16a4d99f": {
    "first": "2026-12-16T16:00:00.000Z",
