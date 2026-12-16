@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-16T00:43:55.777Z",
+ "lastScan": "2026-12-16T01:43:57.338Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -14269,6 +14269,304 @@
    ],
    "status": "below",
    "hash": "1cbe0165"
+  },
+  "https://workspaceupdates.googleblog.com/2026/12/simplify-and-manage-google-antigravity-usage-for-Google-Workspace-accounts-and-explore-Google-AI-in-the-new-AI-discovery-hub.html": {
+   "title": "Simplify and manage Google Antigravity usage for Google Workspace accounts and explore Google AI in the new AI discovery hub",
+   "link": "http://workspaceupdates.googleblog.com/2026/12/simplify-and-manage-google-antigravity-usage-for-Google-Workspace-accounts-and-explore-Google-AI-in-the-new-AI-discovery-hub.html",
+   "source": "workspace-updates",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-15T23:22:40.628Z",
+   "updated": "2026-12-15T23:22:40.628Z",
+   "summary": "Eligible Google Workspace customers can now enable their teams to use Google Antigravity with their existing Workspace accounts with no separate Google Cloud project required. Antigravity, Google's agentic development platform, is built to help your technical teams code with AI agents. With this upd",
+   "first": "2026-12-16T01:43:57.338Z",
+   "score": 9,
+   "reasons": [
+    "+1 source workspace-updates",
+    "+3 niche (google workspace, agents)",
+    "+2 launch \"launch\"",
+    "+2 user steps \"enable\"",
+    "+1 plans/price/availability \"Eligible\""
+   ],
+   "status": "below",
+   "hash": "5d7e176e"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=583100": {
+   "title": "Microsoft Agent 365: FinOps - Agent value metrics",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583100",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-16T00:25:33.000Z",
+   "updated": "2026-12-16T00:25:33.000Z",
+   "summary": "Admins can view AI value and task completion rate metrics for agents in the Microsoft 365 admin center. The metrics appear in the agent registry and in a new Cost tab in agent details, allowing admins to compare what an agent costs with the work it completes. GA date: April CY2027 Preview date: Febr",
+   "first": "2026-12-16T01:43:57.338Z",
+   "score": -1,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+3 niche (microsoft 365, agent)",
+    "+2 user steps \"Admins can\"",
+    "-5 category (In development, General Availability, Preview)"
+   ],
+   "status": "below",
+   "hash": "8789ef95"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=583101": {
+   "title": "SharePoint: Prompt Gallery in Copilot",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583101",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-16T00:15:09.000Z",
+   "updated": "2026-12-16T00:15:09.000Z",
+   "summary": "The Prompt Gallery in Copilot in SharePoint offers ready-to-use prompts for common SharePoint tasks. It helps users get started quickly, discover what Copilot can do across sites, pages, lists, and libraries, and customize prompts to fit their needs. Users can open the Prompt Gallery from the Copilo",
+   "first": "2026-12-16T01:43:57.338Z",
+   "score": 0,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+3 niche (copilot, sharepoint)",
+    "+2 user steps \"get started\"",
+    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
+   ],
+   "status": "below",
+   "hash": "d2018af9"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=576304": {
+   "title": "Dynamics 365 Contact Center: Human assist",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=576304",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-16T00:12:24.000Z",
+   "updated": "2026-12-16T00:12:24.000Z",
+   "summary": "Empower contact center representatives with AI-powered assistance during customer conversations. Human assist analyzes the ongoing interaction and uses your configured knowledge, instructions, and tools to provide contextual suggested responses, resolution guidance, and recommended actions directly ",
+   "first": "2026-12-16T01:43:57.338Z",
+   "score": -6,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "-5 category (In development, General Availability, Preview)"
+   ],
+   "status": "below",
+   "hash": "a7697d03"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=579904": {
+   "title": "Microsoft Copilot (Microsoft 365): Learning Agent personalization updates",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=579904",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-16T00:11:17.000Z",
+   "updated": "2026-12-16T00:11:17.000Z",
+   "summary": "Learning Agent now personalizes learning for each user. Based on the memory across Teams, chats, emails, meeting transcripts, it provides a personalized homepage and learning experience in the agent. GA date: December CY2026 Preview date: November CY2026",
+   "first": "2026-12-16T01:43:57.338Z",
+   "score": -2,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+4 niche (copilot, microsoft 365, agent)",
+    "-5 category (In development, General Availability, Preview)",
+    "backlog mc1505609-microsoft-365-copilot-power-app-retirement"
+   ],
+   "status": "below",
+   "hash": "723edfb8",
+   "backlog": "mc1505609-microsoft-365-copilot-power-app-retirement"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=579908": {
+   "title": "Power Automate: Built-in Power Automate credential vault",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=579908",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-16T00:11:06.000Z",
+   "updated": "2026-12-16T00:11:06.000Z",
+   "summary": "Power Automate will introduce a secure, built-in credential store for desktop flows, providing a first-party option for storing and using credentials directly within Power Automate. Makers can securely manage credentials without setting up or maintaining an external credential store, while organizat",
+   "first": "2026-12-16T01:43:57.338Z",
+   "score": -6,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "-5 category (In development, General Availability, Preview)"
+   ],
+   "status": "below",
+   "hash": "dc544bbd"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=579909": {
+   "title": "Power Automate: Remote monitoring and controlling of unattended machine runs",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=579909",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-16T00:10:56.000Z",
+   "updated": "2026-12-16T00:10:56.000Z",
+   "summary": "Power Automate will enable users to remotely monitor and control unattended desktop flow runs directly from Power Automate. Users can view the live execution of a desktop flow and remotely interact with the machine when needed, making it easier to troubleshoot issues and manage unattended automation",
+   "first": "2026-12-16T01:43:57.338Z",
+   "score": -4,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+2 user steps \"enable\"",
+    "-5 category (In development, General Availability, Preview)"
+   ],
+   "status": "below",
+   "hash": "c4af222b"
+  },
+  "https://mc.merill.net/message/MC1595013": {
+   "title": "MC1595013: Updates available for Microsoft 365 Apps for Monthly Enterprise Channel",
+   "link": "https://mc.merill.net/message/MC1595013",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-16T01:00:58.000Z",
+   "updated": null,
+   "summary": "We've released updates to the following update channel for Microsoft 365 Apps: Monthly Enterprise Channel When this will happen: We'll be gradually rolling out this update of Microsoft 365 Apps to users on that update channel starting December 15th, 2026 (PST). How this will affect your organization",
+   "first": "2026-12-16T01:43:57.338Z",
+   "score": 4,
+   "reasons": [
+    "-2 source mc-merill",
+    "+2 niche (microsoft 365)",
+    "+2 launch \"rolling out\"",
+    "+2 user steps \"you can\"",
+    "backlog microsoft-365-apps-update-channels"
+   ],
+   "status": "below",
+   "hash": "70896e2e",
+   "backlog": "microsoft-365-apps-update-channels"
+  },
+  "https://mc.merill.net/message/MC1584666": {
+   "title": "MC1584666: Microsoft Teams: Interpreter Agent for events",
+   "link": "https://mc.merill.net/message/MC1584666",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-16T00:48:52.000Z",
+   "updated": null,
+   "summary": "Microsoft Teams introduces Interpreter Agent for Events, providing real-time AI audio interpretation in up to 10 languages for town halls and webinars. Rolling out from February to April 2027, it allows organizers to enable interpretation pre-event, with attendees selecting languages and audio balan",
+   "first": "2026-12-16T01:43:57.338Z",
+   "score": 1,
+   "reasons": [
+    "-2 source mc-merill",
+    "+3 niche (microsoft teams, agent)",
+    "+2 launch \"introduces\"",
+    "+2 user steps \"enable\"",
+    "-3 corporate/announcement \"events\"",
+    "-1 in /news 2026-12-10-nemesiis-iis-hashicorp-hcp-terraform"
+   ],
+   "status": "below",
+   "hash": "795862c7",
+   "news": "2026-12-10-nemesiis-iis-hashicorp-hcp-terraform"
+  },
+  "https://mc.merill.net/message/MC1583195": {
+   "title": "MC1583195: Restrict External Email sharing for Copilot",
+   "link": "https://mc.merill.net/message/MC1583195",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-16T00:48:26.000Z",
+   "updated": null,
+   "summary": "Copilot Cowork can send external emails with user approval. New admin settings let organizations require approval for every external send, restrict external sends entirely, or allow exceptions for specific domains. Scheduled tasks may pause for approval, and blocked emails save as drafts. Rollout be",
+   "first": "2026-12-16T01:43:57.338Z",
+   "score": 1,
+   "reasons": [
+    "-2 source mc-merill",
+    "+2 niche (copilot)",
+    "+1 plans/price/availability \"Rollout\""
+   ],
+   "status": "below",
+   "hash": "6c81ed2b"
+  },
+  "https://mc.merill.net/message/MC1578590": {
+   "title": "MC1578590: Microsoft Plugin Registry in Office",
+   "link": "https://mc.merill.net/message/MC1578590",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-16T00:48:02.000Z",
+   "updated": null,
+   "summary": "The Microsoft Plugin Registry is rolling out to Copilot in Word and Excel from November to December 2026, allowing users to access plugins directly within these apps. Organizations should review plugin access, update guidance, and prepare users, with no identified compliance concerns.",
+   "first": "2026-12-16T01:43:57.338Z",
+   "score": 3,
+   "reasons": [
+    "-2 source mc-merill",
+    "+3 niche (copilot, excel)",
+    "+2 launch \"rolling out\""
+   ],
+   "status": "below",
+   "hash": "67cee62a"
+  },
+  "https://mc.merill.net/message/MC1577158": {
+   "title": "MC1577158: Microsoft Teams mobile: Take notes with Facilitator for in-person conversations, now with speaker attribution",
+   "link": "https://mc.merill.net/message/MC1577158",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-16T00:47:39.000Z",
+   "updated": null,
+   "summary": "Microsoft Teams mobile now includes Facilitator for in-person note-taking with speaker attribution, capturing discussions into notes, summaries, and follow-ups. Rolling out worldwide in mid-December 2026, it requires no admin action and is available to Microsoft 365 Copilot users, enhancing meeting ",
+   "first": "2026-12-16T01:43:57.338Z",
+   "score": 5,
+   "reasons": [
+    "-2 source mc-merill",
+    "+4 niche (copilot, microsoft 365, microsoft teams)",
+    "+2 launch \"Rolling out\"",
+    "+1 plans/price/availability \"available to\""
+   ],
+   "status": "below",
+   "hash": "6e0a9019"
+  },
+  "https://mc.merill.net/message/MC1595002": {
+   "title": "MC1595002: Microsoft Copilot: Expanded availability of Grok models through SpaceXSI as a Microsoft subprocessor",
+   "link": "https://mc.merill.net/message/MC1595002",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-16T00:43:46.000Z",
+   "updated": null,
+   "summary": "Microsoft is expanding Grok model availability in Copilot via SpaceXSI as a subprocessor, with a new admin setting rolling out December 15, 2026, enabled by default January 21, 2027. Access requires usage-based billing configuration; US Gov Cloud and EU/EFTA customers have restrictions. Administrato",
+   "first": "2026-12-16T01:43:57.338Z",
+   "score": 2,
+   "reasons": [
+    "-2 source mc-merill",
+    "+2 niche (copilot)",
+    "+2 launch \"rolling out\""
+   ],
+   "status": "below",
+   "hash": "7c24529c"
+  },
+  "https://mc.merill.net/message/MC1595000": {
+   "title": "MC1595000: Microsoft Copilot: Mistral Large rolling out through Copilot Cowork (Frontier)",
+   "link": "https://mc.merill.net/message/MC1595000",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-16T00:42:38.000Z",
+   "updated": null,
+   "summary": "Microsoft Copilot is adding the Mistral Large 4 AI model via Copilot Cowork for Frontier program customers. It is disabled by default and requires admin enablement with acceptance of Mistral's terms. Mistral processes data independently under specific terms and is available in supported commercial r",
+   "first": "2026-12-16T01:43:57.338Z",
+   "score": 4,
+   "reasons": [
+    "-2 source mc-merill",
+    "+2 niche (copilot)",
+    "+2 launch \"rolling out\"",
+    "+1 plans/price/availability \"regions\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "43c6926f"
+  },
+  "https://mc.merill.net/message/MC1509780": {
+   "title": "MC1509780: Intune ending support for Windows MDM-only enrollment CNAME auto-discovery",
+   "link": "https://mc.merill.net/message/MC1509780",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-16T00:42:17.000Z",
+   "updated": null,
+   "summary": "Starting December 15, 2026, Intune will end support for DNS CNAME-based auto-discovery in Windows MDM-only enrollment. Affected organizations must have users manually enter the Microsoft enrollment server URL during enrollment. Existing devices and other enrollment methods remain unaffected. Update ",
+   "first": "2026-12-16T01:43:57.338Z",
+   "score": 0,
+   "reasons": [
+    "-2 source mc-merill",
+    "+2 niche (intune, windows)"
+   ],
+   "status": "below",
+   "hash": "cf39596e"
   }
  },
  "devices": {
