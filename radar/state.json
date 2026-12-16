@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-16T19:40:24.834Z",
+ "lastScan": "2026-12-16T20:09:07.155Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -14744,12 +14744,14 @@
     "+5 critical flaw in widely used software \"SAP\" / \"CVSS 10.0\"",
     "+2 user action \"patched\""
    ],
-   "status": "writing",
+   "status": "published",
    "hash": "d8807b6a",
    "kind": "new",
    "extra": true,
    "taskAt": "2026-12-16T19:40:24.834Z",
-   "attempts": 1
+   "attempts": 1,
+   "slug": "sap-netweaver-cve-2026-120017-saml-bypass-patch-check",
+   "resultAt": "2026-12-16T19:54:03.495Z"
   },
   "https://about.fb.com/news/2026/12/disrupting-the-connectivity-behind-myanmar-based-scam-center": {
    "title": "Disrupting the Connectivity Behind Myanmar-Based Scam Centers",
@@ -16427,6 +16429,205 @@
    "status": "below",
    "hash": "c252e0c4",
    "news": "2026-12-01-erlang-tls-cisco-java4shell-github-oauth"
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1": {
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+   "source": "gemini-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-16T20:00:00.000Z",
+   "updated": null,
+   "summary": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
+   "first": "2026-12-16T20:09:07.155Z",
+   "score": 4,
+   "reasons": [
+    "+1 source gemini-blog",
+    "+2 niche (gemini)",
+    "+1 also on deepmind-blog, google-keyword"
+   ],
+   "status": "below",
+   "hash": "ef59855f"
+  },
+  "https://ai.google.dev/gemini-api/docs/changelog#2026-12-16-gemini-live-1-gemini-live-1-generally-available-ga": {
+   "title": "Gemini Live 1 (gemini-live-1) generally available (GA)",
+   "link": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-16-gemini-live-1-gemini-live-1-generally-available-ga",
+   "source": "gemini-api-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-16T12:00:00.000Z",
+   "updated": null,
+   "summary": "Released Gemini Live 1, our production real-time conversational audio and video model on both the Free and Paid tiers. Serves on both the Live Interactions API (WebRTC and WebSocket) and BidiGenerateContent (WebSocket). Delivers stronger multi-step tool completion, smoother spoken narration during b",
+   "first": "2026-12-16T20:09:07.155Z",
+   "score": 5,
+   "reasons": [
+    "+2 niche (gemini)",
+    "+2 launch \"generally available\"",
+    "+1 plans/price/availability \"Free\"",
+    "+1 launch in the headline",
+    "-1 in /news 2026-12-04-nginx-windows-boot-autopatch-finesse",
+    "covered by /blog/gemini-api-tool-retrieval-set-up"
+   ],
+   "status": "duplicate",
+   "hash": "d371265f",
+   "news": "2026-12-04-nginx-windows-boot-autopatch-finesse",
+   "post": "gemini-api-tool-retrieval-set-up"
+  },
+  "https://ai.google.dev/gemini-api/docs/changelog#2026-12-16-gemini-live-duplex-1-gemini-live-duplex-1": {
+   "title": "Gemini Live Duplex 1 (gemini-live-duplex-1)",
+   "link": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-16-gemini-live-duplex-1-gemini-live-duplex-1",
+   "source": "gemini-api-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-16T12:00:00.000Z",
+   "updated": null,
+   "summary": "Released Gemini Live Duplex 1 on v1beta via the Live Interactions API (WebRTC and WebSocket only; limited Free Tier trial quotas on the Gemini API, paid API key required in Google AI Studio, tiered concurrent-session caps, not for always-on applications). Listens, sees live 1 FPS camera or screen vi",
+   "first": "2026-12-16T20:09:07.155Z",
+   "score": 2,
+   "reasons": [
+    "+2 niche (gemini)",
+    "+1 plans/price/availability \"Free\"",
+    "-1 in /news 2026-12-04-nginx-windows-boot-autopatch-finesse",
+    "covered by /blog/gemini-api-tool-retrieval-set-up"
+   ],
+   "status": "duplicate",
+   "hash": "e146b67b",
+   "news": "2026-12-04-nginx-windows-boot-autopatch-finesse",
+   "post": "gemini-api-tool-retrieval-set-up"
+  },
+  "https://ai.google.dev/gemini-api/docs/changelog#2026-12-16-live-interactions-api-webrtc-and-websocket": {
+   "title": "Live Interactions API (WebRTC and WebSocket)",
+   "link": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-16-live-interactions-api-webrtc-and-websocket",
+   "source": "gemini-api-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-16T12:00:00.000Z",
+   "updated": null,
+   "summary": "Added real-time WebRTC (/v1beta/interactions/{id}:webrtc) and WebSocket (wss://generativelanguage.googleapis.com/v1beta/interactions/live) streaming with interaction-scoped ephemeral auth_tokens and InteractionWebRTCTransport in @google/genai. See the Live Interactions API guide.",
+   "first": "2026-12-16T20:09:07.155Z",
+   "score": -2,
+   "reasons": [
+    "-1 narrow audience \"API\"",
+    "-1 in /news 2026-12-04-nginx-windows-boot-autopatch-finesse",
+    "covered by /blog/gemini-api-tool-retrieval-set-up"
+   ],
+   "status": "duplicate",
+   "hash": "aa4b805b",
+   "news": "2026-12-04-nginx-windows-boot-autopatch-finesse",
+   "post": "gemini-api-tool-retrieval-set-up"
+  },
+  "https://news.xbox.com/en-us/2026/12/16/xbox-design-lab-how-to-build-controller-2026": {
+   "title": "How to customize an XBOX controller, from colors to engraving‌",
+   "link": "https://news.xbox.com/en-us/2026/12/16/xbox-design-lab-how-to-build-controller-2026/",
+   "source": "ms-source",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-16T19:48:39.000Z",
+   "updated": null,
+   "summary": "The post How to customize an XBOX controller, from colors to engraving‌ appeared first on Source .",
+   "first": "2026-12-16T20:09:07.155Z",
+   "score": 1,
+   "reasons": [
+    "-1 source ms-source",
+    "+2 user steps \"How to\""
+   ],
+   "status": "below",
+   "hash": "1f6fff66"
+  },
+  "https://ninjaone.com/blog/how-make-money-ai": {
+   "title": "How to Make Money With AI: Sell to the Spread, Not the Average",
+   "link": "https://www.ninjaone.com/blog/how-make-money-ai/",
+   "source": "ninjaone-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-16T18:55:47.000Z",
+   "updated": null,
+   "summary": "John Harden is the co-founder and CEO of Lemhi. He has worked in the managed service provider (MSP) industry for more than 17 years. Starting as a tier 1 help desk technician, he has built SaaS businesses in the telecom, cybersecurity, and now AI eras of the industry. At the MSP NXT conference in Au",
+   "first": "2026-12-16T20:09:07.155Z",
+   "score": 2,
+   "reasons": [
+    "-1 source ninjaone-blog",
+    "+2 user steps \"How to\"",
+    "+1 plans/price/availability \"tier\""
+   ],
+   "status": "below",
+   "hash": "abb4070c"
+  },
+  "https://dell.com/en-us/blog/would-you-bet-a-customer-on-ai-s-first-answer-": {
+   "title": "Would You Bet a Customer on AI's First Answer?",
+   "link": "https://www.dell.com/en-us/blog/would-you-bet-a-customer-on-ai-s-first-answer-",
+   "source": "dell-blog",
+   "topic": "laptops-hardware",
+   "category": "launch",
+   "date": "2026-12-16T20:00:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-16T20:09:07.155Z",
+   "score": -1,
+   "reasons": [
+    "-1 source dell-blog"
+   ],
+   "status": "below",
+   "hash": "1216886f"
+  },
+  "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api": {
+   "title": "Assign code scanning alerts to agentic autofix via REST API",
+   "link": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/",
+   "source": "github-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-16T19:42:21.000Z",
+   "updated": null,
+   "summary": "You can now use the GitHub REST API to assign up to 25 GitHub code scanning alerts from the same repository to a single agentic autofix session. This lets you automate the same workflow as selecting… The post Assign code scanning alerts to agentic autofix via REST API appeared first on The GitHub Bl",
+   "first": "2026-12-16T20:09:07.155Z",
+   "score": 2,
+   "reasons": [
+    "-1 source github-changelog",
+    "+2 launch \"You can now\"",
+    "+2 user steps \"You can\"",
+    "-1 narrow audience \"API\""
+   ],
+   "status": "below",
+   "hash": "69a9b413"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-center-multiple-idps": {
+   "title": "AWS IAM Identity Center now supports multiple external identity providers",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-center-multiple-idps/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-16T08:00:00.000Z",
+   "updated": null,
+   "summary": "AWS IAM Identity Center now lets you connect up to three external identity providers (IdPs) to a single IAM Identity Center instance. You can connect SAML 2.0 IdPs, such as Okta, Microsoft Entra ID, or Ping Identity, and each IdP provisions its own users and groups. Your users sign in with their exi",
+   "first": "2026-12-16T20:09:07.155Z",
+   "score": 4,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+1 niche (entra)",
+    "+2 launch \"now supports\"",
+    "+2 user steps \"You can\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "efa0347f"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock": {
+   "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+   "link": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/",
+   "source": "aws-ml-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-16T19:53:32.000Z",
+   "updated": null,
+   "summary": "Sevii built an Autonomous Defense and Remediation (ADR) platform on AWS, using Amazon Bedrock to power autonomous Cyber Warrior agents that hunt, investigate, and remediate threats at machine speed. This post explores Sevii's AWS architecture, a customer deployment, and the security controls to cons",
+   "first": "2026-12-16T20:09:07.155Z",
+   "score": -2,
+   "reasons": [
+    "-3 source aws-ml-blog",
+    "+1 niche (agents)"
+   ],
+   "status": "below",
+   "hash": "40a4fd25"
   }
  },
  "devices": {
@@ -16976,9 +17177,10 @@
    "first": "2026-12-16T19:35:00.000Z",
    "decision": "parked",
    "key": "milestone:anthropic",
-   "title": "Anthropic launches a beta letting developers add Claude as a sign-in option for plugins, apps, and websites; Airtable, Zapier, and other plugins support it",
+   "title": "Anthropic launches a beta letting developers add Claude as a sign-in option for plugins, apps, and websites; Airtable, Vercel, Zapier, and others support it",
    "titles": [
-    "Anthropic launches a beta letting developers add Claude as a sign-in option for plugins, apps, and websites; Airtable, Zapier, and other plugins support it"
+    "Anthropic launches a beta letting developers add Claude as a sign-in option for plugins, apps, and websites; Airtable, Zapier, and other plugins support it",
+    "Anthropic launches a beta letting developers add Claude as a sign-in option for plugins, apps, and websites; Airtable, Vercel, Zapier, and others support it"
    ],
    "links": [
     "https://claude.com/resources/articles/connect-plugins-with-claude-account"
