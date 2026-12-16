@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-16T22:43:58.716Z",
+ "lastScan": "2026-12-16T23:09:35.121Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -17072,6 +17072,81 @@
    ],
    "status": "below",
    "hash": "dbd8ba52"
+  },
+  "https://news.samsung.com/global/samsung-to-showcase-new-kitchen-lineup-aimed-at-easing-everyday-tasks-at-ces-2027": {
+   "title": "Samsung To Showcase New Kitchen Lineup Aimed at Easing Everyday Tasks at CES 2027",
+   "link": "https://news.samsung.com/global/samsung-to-showcase-new-kitchen-lineup-aimed-at-easing-everyday-tasks-at-ces-2027",
+   "source": "samsung-global",
+   "topic": "mobiles",
+   "category": "launch",
+   "date": "2026-12-17T08:00:00.000Z",
+   "updated": null,
+   "summary": "Samsung Electronics today announced that it will showcase its latest kitchen appliance lineup for the North American market at the Exhibition Zone of its dedicated CES® 2027 space, “The First Look,” at Wynn Las Vegas from Jan. 5-7. The lineup is designed to make everyday meal preparation easier by r",
+   "first": "2026-12-16T23:09:35.121Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "2cf56d0f"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-savepoints": {
+   "title": "Amazon Aurora DSQL now supports savepoints",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-savepoints/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-16T21:55:00.000Z",
+   "updated": null,
+   "summary": "Amazon Aurora DSQL now supports savepoints with the PostgreSQL SAVEPOINT, RELEASE SAVEPOINT, and ROLLBACK TO SAVEPOINT commands. You can undo part of a transaction, or recover from an error, without restarting the whole transaction. A savepoint marks a point inside a transaction. If a later statemen",
+   "first": "2026-12-16T23:09:35.121Z",
+   "score": 4,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now supports\"",
+    "+2 user steps \"You can\"",
+    "+1 plans/price/availability \"Regions\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "39dd8f2e"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-elasticache-valkey-9-2": {
+   "title": "Amazon ElastiCache now supports Valkey 9.2",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-elasticache-valkey-9-2/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-16T17:00:00.000Z",
+   "updated": null,
+   "summary": "Amazon ElastiCache now supports Valkey 9.2, bringing the latest community-driven innovations from the Valkey open source project. Customers use ElastiCache to cache in front of databases and AI applications, and to run latency-sensitive, read-heavy workloads like gaming leaderboards, ad-tech bidding",
+   "first": "2026-12-16T23:09:35.121Z",
+   "score": 1,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now supports\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "c2a5fab8"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-managed-instance-ebs-configuration": {
+   "title": "Amazon ECS Managed Instances now supports configuring Amazon EBS volume type, IOPS, and throughput",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-managed-instance-ebs-configuration/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-16T15:00:00.000Z",
+   "updated": null,
+   "summary": "Amazon Elastic Container Service (Amazon ECS) Managed Instances now lets you configure the volume type, IOPS, and throughput of the Amazon Elastic Block Store (Amazon EBS) data volume attached to each instance. You can give I/O-intensive workloads, such as those that pull large container images or w",
+   "first": "2026-12-16T23:09:35.121Z",
+   "score": 3,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now supports\"",
+    "+2 user steps \"configure\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "4db6a2c1"
   }
  },
  "devices": {
@@ -17410,8 +17485,8 @@
    "category": "launch",
    "topic": "ai-engineering",
    "parkOnly": false,
-   "last": "2026-12-16T21:26:59.000Z",
-   "date": "2026-12-16T21:26:59.000Z",
+   "last": "2026-12-16T21:26:00.000Z",
+   "date": "2026-12-16T21:26:00.000Z",
    "score": 12,
    "ref": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaS1fOWJCLUFNU1BfQUZmQ0JYU0VRMnhjZEc1all3RGM3VElKLWZISm5PUlZVS2JTb0hVRlV6ZlMtN2haT2h2alJOZW5GSW9ZQlVxazRCYU1IYmFjblJOaEJNM3pMQUI1MHlFQ2l5RXJtYUE2NWZBZVdHeWxOY21rVXhySzA3bUZqeVF4VGZ5aVdGeXVnQVE2VVJ6aUQ5eGpWYW9MQ2RMVHVpTmp1NVJUdXBpcXJBMHlQbGRYZ3ZIX0JEX2hERnNCRkk5STF1RnUyc1J5Ug?oc=5"
   },
@@ -17517,29 +17592,32 @@
    "first": "2026-12-16T05:20:35.000Z",
    "decision": "parked",
    "key": "milestone:meta",
-   "title": "Meta rolls out Muse in beta on its AI glasses in the US; a few Meta AI features, including some calling, live AI, and navigation, aren't supported yet",
+   "title": "Internal memo: Meta plans to roll out monthly AI token budgets for full-time employees starting in January as it moves to rein in its internal AI costs",
    "titles": [
     "Meta launches its AI agent Muse on iOS in India, with an Android rollout to follow; Muse will be available on WhatsApp, which has more than 500M users in India",
     "Meta launches its AI agent Muse on iOS in India, with an Android rollout to follow; Muse will be available on WhatsApp, which has 500M+ users in India",
     "Muse is starting to roll out to Meta's smart glasses but it can't do everything Meta AI can",
     "Meta rolls out Muse in beta on its AI glasses in the US; a few Meta AI features, including some calling, live AI, and navigation, aren't supported yet",
-    "Meta rolls out 'first phase' of new safety features following its multibillion-dollar legal settlement"
+    "Meta rolls out 'first phase' of new safety features following its multibillion-dollar legal settlement",
+    "Internal memo: Meta plans to roll out monthly AI token budgets for full-time employees starting in January as it moves to rein in its internal AI costs"
    ],
    "links": [
     "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
     "https://www.engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses/",
-    "https://www.engadget.com/2347433/meta-rolls-out-first-phase-of-new-safety-features-following-its-multibillion-dollar-legal-settlement/"
+    "https://www.engadget.com/2347433/meta-rolls-out-first-phase-of-new-safety-features-following-its-multibillion-dollar-legal-settlement/",
+    "https://www.theinformation.com/articles/meta-roll-ai-token-budgets-january-rein-costs"
    ],
-   "link": "https://www.engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses/",
+   "link": "https://www.theinformation.com/articles/meta-roll-ai-token-budgets-january-rein-costs",
    "outlets": [
+    "The Information",
     "Engadget"
    ],
    "techmeme": true,
    "category": "launch",
    "topic": "ai-automation",
    "parkOnly": false,
-   "last": "2026-12-16T21:15:03.000Z",
-   "date": "2026-12-16T21:15:03.000Z",
+   "last": "2026-12-16T23:05:01.000Z",
+   "date": "2026-12-16T23:05:01.000Z",
    "score": 11,
    "ref": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone"
   },

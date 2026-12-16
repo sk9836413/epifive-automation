@@ -2,7 +2,7 @@
  "date": "2026-12-17",
  "title": "Tech news today, 17 December 2026",
  "published": "2026-12-16T18:33:38.335Z",
- "updated": "2026-12-16T22:43:58.716Z",
+ "updated": "2026-12-16T23:09:35.121Z",
  "items": [
   {
    "id": "389d2a72",
@@ -465,7 +465,65 @@
    "ai": null,
    "score": 8,
    "story": null
+  },
+  {
+   "id": "1f73224b",
+   "key": "https://news.samsung.com/global/samsung-to-showcase-new-kitchen-lineup-aimed-at-easing-everyday-tasks-at-ces-2027",
+   "time": "2026-12-16T23:09:35.121Z",
+   "seen": "2026-12-16T23:09:35.121Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Samsung To Showcase New Kitchen Lineup Aimed at Easing Everyday Tasks at CES 2027",
+   "summary": "Samsung Electronics today announced that it will showcase its latest kitchen appliance lineup for the North American market at the Exhibition Zone of its dedicated CES® 2027 space, “The First Look,” at Wynn Las Vegas from Jan. 5-7. The lineup is designed to make everyday meal preparation easier by reducing the effort involved in keeping […]",
+   "lines": [
+    "Samsung Electronics announced it will showcase its latest kitchen appliance lineup for the North American market at CES 2027.",
+    "The lineup will be shown in the Exhibition Zone of Samsung's dedicated CES 2027 space, \"The First Look,\" at Wynn Las Vegas from Jan. 5-7.",
+    "The lineup is designed to reduce the effort of everyday meal preparation, a focus relevant to business users tracking consumer kitchen technology at CES 2027."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Samsung Newsroom (global)",
+    "url": "https://news.samsung.com/global/samsung-to-showcase-new-kitchen-lineup-aimed-at-easing-everyday-tasks-at-ces-2027"
+   },
+   "sourceId": "samsung-global",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "61a512f7",
+   "key": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-savepoints",
+   "time": "2026-12-16T21:55:00.000Z",
+   "seen": "2026-12-16T23:09:35.121Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Amazon Aurora DSQL now supports savepoints",
+   "summary": "Amazon Aurora DSQL now supports savepoints with the PostgreSQL SAVEPOINT, RELEASE SAVEPOINT, and ROLLBACK TO SAVEPOINT commands. You can undo part of a transaction, or recover from an error, without restarting the whole transaction. A savepoint marks a point inside a transaction. If a later statement fails, for example with a unique key violation, ROLLBACK TO SAVEPOINT undoes the statements that ran after the savepoint, and the transaction continues from there. You can define multiple savepoints in one transaction, release a savepoint to keep its changes, and roll back to the same savepoint more than once. Savepoints are available in all AWS Regions where Aurora DSQL is available, at no addi",
+   "lines": [
+    "Amazon Aurora DSQL now supports savepoints using the PostgreSQL SAVEPOINT, RELEASE SAVEPOINT, and ROLLBACK TO SAVEPOINT commands.",
+    "Savepoints are available in all AWS Regions where Aurora DSQL is available.",
+    "Developers can undo part of a transaction or recover from an error, such as a unique key violation, without restarting the whole transaction."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "AWS What's New",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-savepoints/"
+   },
+   "sourceId": "aws-whats-new",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "16 technology updates from official sources, updated hourly: Hackers exploit critical FortiWeb flaw to create rogue admin accounts; Google launches new Gemini Titanium cyber model – and a ‘stricter’ tier for access; Hostelworld data breach exposes guest bookings, contact details."
+ "description": "18 technology updates from official sources, updated hourly: Hackers exploit critical FortiWeb flaw to create rogue admin accounts; Google launches new Gemini Titanium cyber model – and a ‘stricter’ tier for access; Hostelworld data breach exposes guest bookings, contact details."
 }
