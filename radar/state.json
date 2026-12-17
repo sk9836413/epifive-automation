@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-17T14:43:58.933Z",
+ "lastScan": "2026-12-17T15:12:29.553Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -7381,40 +7381,6 @@
    ],
    "status": "below",
    "hash": "26880dff"
-  },
-  "https://intel.com/content/www/us/en/newsroom/news/client-computing/the-best-employee-experiences-start-with-technology-that-works-together.html": {
-   "title": "Best Experiences Start with Technology That Works",
-   "link": "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/the-best-employee-experiences-start-with-technology-that-works-together.html",
-   "source": "intel-newsroom",
-   "topic": "laptops-hardware",
-   "category": "launch",
-   "date": null,
-   "updated": null,
-   "summary": "Client Computing",
-   "first": "2026-12-14T14:44:00.737Z",
-   "score": -1,
-   "reasons": [
-    "-1 source intel-newsroom"
-   ],
-   "status": "below",
-   "hash": "81a9c14c"
-  },
-  "https://mc.merill.net/message/MC1591872": {
-   "title": "MC1591872: Power Pages - Power Pages version 9.8.10 Security Update",
-   "link": "https://mc.merill.net/message/MC1591872",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-14T13:51:56.000Z",
-   "updated": null,
-   "summary": "Maintenance window for non-production start:: January 4, 2027, at 6:00 PM UTC Maintenance window for non-production end:: January 5, 2027, at 3:00 AM UTC Maintenance window for production start:: January 7, 2027, at 6:00 PM UTC Maintenance window for production end:: January 8, 2027, at 3:00 AM UTC ",
-   "first": "2026-12-14T14:44:00.737Z",
-   "score": -2,
-   "reasons": [
-    "-2 source mc-merill"
-   ],
-   "status": "below",
-   "hash": "b74bb5e5"
   },
   "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbjhiMnk3MkVxUXRjTDFIMGFVd0xJR0NZQmg5SWU2bUs2R2xCS205SGxHX0hDMFVveGZqYXdXRG9UOHZBOHRHT0dGejZWa1FyS2RWZ2N4a1pEQ2thWHpPOTY2WWtEaVJFU3BYSDRPSEJWdlZJLTlmSjNTM2oxNEc5VzY1SllLMmJ3d2JPM1U4N1gzVWVFT25uRGM0TkxTNkgtWDNJ0gGoAUFVX3lxTE50SDlBckxsUEpWekNqc3FoTzhDWGlVTmgwaDhBVFFGdlJvTGVGcTEtWkRVUUNiaUxxUUtpY2w3LTZHS1doLWlPMmxycS1RUnVSeWdpRVJoUDl5UlZXdXoyOVlOaE45dUMzZFVJd19XNDZVSmY2WjZuMU9RVjZqR0lPUFBzLWV0Z0dkbC1ZalUzeHZOTjhQNmYtbm9aaXRweXRsX1UzeHNpSA?oc=5": {
    "title": "Kotak Mahindra Bank outage hits UPI and net banking services",
@@ -17589,6 +17555,175 @@
    ],
    "status": "below",
    "hash": "ff3aa5e1"
+  },
+  "https://apple.com/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv": {
+   "title": "Watch the 2026 MLS Cup live on Apple TV",
+   "link": "https://www.apple.com/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv/",
+   "source": "apple-newsroom",
+   "topic": "mobiles",
+   "category": "launch",
+   "date": "2026-12-17T14:59:13.771Z",
+   "updated": "2026-12-17T14:59:13.771Z",
+   "summary": "On December 18, fans in more than 100 countries and regions can watch the 2026 MLS Cup championship live on Apple TV.",
+   "first": "2026-12-17T15:12:29.553Z",
+   "score": 2,
+   "reasons": [
+    "+1 source apple-newsroom",
+    "+1 plans/price/availability \"countries\""
+   ],
+   "status": "below",
+   "hash": "2f7e4863"
+  },
+  "https://bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware": {
+   "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+   "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-17T15:01:11.000Z",
+   "updated": null,
+   "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]",
+   "first": "2026-12-17T15:12:29.553Z",
+   "score": 7,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+3 incident \"ransomware\"",
+    "+2 user action \"patches\"",
+    "+1 category (Security)"
+   ],
+   "status": "below",
+   "hash": "eb91d2ed"
+  },
+  "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html": {
+   "title": "PHP Patches Five Critical Flaws, Including Two Decades-Old Apache Command Execution Bugs",
+   "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-17T14:55:00.000Z",
+   "updated": null,
+   "summary": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today. Where a server's setup allows it, each of the two l",
+   "first": "2026-12-17T15:12:29.553Z",
+   "score": 10,
+   "reasons": [
+    "+1 source thn",
+    "+2 vulnerability \"Flaws\"",
+    "+5 critical flaw in widely used software \"PHP\" / \"Critical\"",
+    "+2 user action \"Patches\""
+   ],
+   "status": "queued",
+   "hash": "9c71efea"
+  },
+  "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html": {
+   "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+   "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-17T14:49:19.000Z",
+   "updated": null,
+   "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying age",
+   "first": "2026-12-17T15:12:29.553Z",
+   "score": 5,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"supply chain attack\"",
+    "+1 user data or credentials exposed"
+   ],
+   "status": "below",
+   "hash": "f02f2205"
+  },
+  "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html": {
+   "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+   "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-17T13:51:19.000Z",
+   "updated": null,
+   "summary": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru, ",
+   "first": "2026-12-17T15:12:29.553Z",
+   "score": 11,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"spyware\"",
+    "+3 major platform (android)",
+    "+2 user action \"fixed\"",
+    "+2 corroborated by bleepingcomputer (android)"
+   ],
+   "status": "queued",
+   "hash": "e9d94be2"
+  },
+  "https://googlecloudpresscorner.com/2026-12-17-THRUWAY-AUTHORITY-PARTNERS-WITH-GOOGLE-PUBLIC-SECTOR-TO-ADVANCE-WORK-ZONE-SAFETY-WITH-AI-POWERED-EDGE-TECHNOLOGY": {
+   "title": "THRUWAY AUTHORITY PARTNERS WITH GOOGLE PUBLIC SECTOR TO ADVANCE WORK ZONE SAFETY WITH AI-POWERED EDGE TECHNOLOGY",
+   "link": "https://www.googlecloudpresscorner.com/2026-12-17-THRUWAY-AUTHORITY-PARTNERS-WITH-GOOGLE-PUBLIC-SECTOR-TO-ADVANCE-WORK-ZONE-SAFETY-WITH-AI-POWERED-EDGE-TECHNOLOGY",
+   "source": "gcloud-press",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-17T15:04:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-17T15:12:29.553Z",
+   "score": -4,
+   "reasons": [
+    "-4 customer story"
+   ],
+   "status": "below",
+   "hash": "1390bc97"
+  },
+  "https://dell.com/en-us/blog/how-long-should-a-laptop-last-before-replacing-it": {
+   "title": "How Long Should A Laptop Last Before Replacing It",
+   "link": "https://www.dell.com/en-us/blog/how-long-should-a-laptop-last-before-replacing-it",
+   "source": "dell-blog",
+   "topic": "laptops-hardware",
+   "category": "launch",
+   "date": "2026-12-17T15:00:00.000Z",
+   "updated": null,
+   "summary": "Learn the average laptop lifespan, what affects longevity, warning signs it’s time to replace it, and tips to extend its useful life.",
+   "first": "2026-12-17T15:12:29.553Z",
+   "score": -1,
+   "reasons": [
+    "-1 source dell-blog"
+   ],
+   "status": "below",
+   "hash": "27408e71"
+  },
+  "https://dell.com/en-us/blog/feature-lists-don-t-predict-operational-risk-architectures-do-": {
+   "title": "Feature Lists Don’t Predict Operational Risk. Architectures Do.",
+   "link": "https://www.dell.com/en-us/blog/feature-lists-don-t-predict-operational-risk-architectures-do-",
+   "source": "dell-blog",
+   "topic": "laptops-hardware",
+   "category": "launch",
+   "date": "2026-12-17T15:00:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-17T15:12:29.553Z",
+   "score": -1,
+   "reasons": [
+    "-1 source dell-blog"
+   ],
+   "status": "below",
+   "hash": "e823d951"
+  },
+  "https://changelog.shopify.com/posts/preview-your-store-on-a-future-date-with-rollouts": {
+   "title": "Preview and share a rollout in your online store",
+   "link": "https://changelog.shopify.com/posts/preview-your-store-on-a-future-date-with-rollouts",
+   "source": "shopify-changelog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-16T17:00:00.000Z",
+   "updated": null,
+   "summary": "You can now switch between rollouts while previewing your online store, one at a time. Open your online store preview from Shopify admin. In the preview bar at the bottom of your store, click Add rollout , select an active, scheduled, draft, or paused rollout, and click Apply . To share the preview,",
+   "first": "2026-12-17T15:12:29.553Z",
+   "score": 3,
+   "reasons": [
+    "-2 source shopify-changelog",
+    "+2 launch \"You can now\"",
+    "+2 user steps \"You can\"",
+    "+1 plans/price/availability \"rollout\""
+   ],
+   "status": "below",
+   "hash": "9367daff"
   }
  },
  "devices": {
