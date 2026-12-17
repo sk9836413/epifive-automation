@@ -2,7 +2,7 @@
  "date": "2026-12-17",
  "title": "Tech news today, 17 December 2026",
  "published": "2026-12-16T18:33:38.335Z",
- "updated": "2026-12-16T23:43:57.076Z",
+ "updated": "2026-12-17T00:09:44.733Z",
  "items": [
   {
    "id": "389d2a72",
@@ -552,7 +552,36 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "30faa769",
+   "key": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess",
+   "time": "2026-12-16T23:00:00.000Z",
+   "seen": "2026-12-17T00:09:44.733Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "AWS Identity and Access Management launches Cross Organization Delegation and Access",
+   "summary": "AWS Partners, Managed Service Providers (MSPs), and central IT teams can now use Cross Organization Delegation and Access (CODA), a new feature of AWS Identity and Access Management, to securely manage multiple customer AWS accounts at scale. Previously, providers had to manually set up IAM roles in each account. With CODA, they request access once, and customers approve what they share and for how long. CODA enables the day-to-day work after setup, like monitoring, security, patching and incident response, across every account a provider manages. A service provider requests access to an account, an organizational unit, or a whole organization, and the customer reviews every permission and t",
+   "lines": [
+    "AWS launched Cross Organization Delegation and Access (CODA), a new feature of AWS Identity and Access Management, so AWS Partners, Managed Service Providers (MSPs), and central IT teams can manage multiple customer AWS accounts at scale.",
+    "Previously, providers had to manually set up IAM roles in each account. With CODA, they request access once, and customers approve what they share and for how long.",
+    "For IT teams, CODA is meant to support ongoing work such as monitoring, security, patching and incident response across every account a provider manages."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "AWS What's New",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess/"
+   },
+   "sourceId": "aws-whats-new",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "19 technology updates from official sources, updated hourly: Hackers exploit critical FortiWeb flaw to create rogue admin accounts; Google launches new Gemini Titanium cyber model – and a ‘stricter’ tier for access; Hostelworld data breach exposes guest bookings, contact details."
+ "description": "20 technology updates from official sources, updated hourly: Hackers exploit critical FortiWeb flaw to create rogue admin accounts; Google launches new Gemini Titanium cyber model – and a ‘stricter’ tier for access; Hostelworld data breach exposes guest bookings, contact details."
 }
