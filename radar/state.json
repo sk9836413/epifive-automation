@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-17T19:43:57.658Z",
+ "lastScan": "2026-12-17T20:13:19.070Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -7696,25 +7696,6 @@
    "resultAt": "2026-12-15T19:46:36.183Z",
    "skipReason": "RADAR-SKIP: covered by /blog/openai-skydive-chatgpt-mac-voice-computer-use-setup"
   },
-  "https://techcommunity.microsoft.com/t5/microsoft-365-blog/defined-terms-in-microsoft-word/ba-p/4581514": {
-   "title": "Defined Terms in Microsoft Word",
-   "link": "https://techcommunity.microsoft.com/t5/microsoft-365-blog/defined-terms-in-microsoft-word/ba-p/4581514",
-   "source": "tc-m365",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-14T18:45:30.000Z",
-   "updated": null,
-   "summary": "Defined Terms in Word shows you the definition of a term alongside the text you are reading so you can check exactly what a term means without losing your place, making it easier to navigate long and complex documents. The problem Defined terms and acronyms allow complex documents to be precise with",
-   "first": "2026-12-14T19:44:00.094Z",
-   "score": 4,
-   "reasons": [
-    "+1 source tc-m365",
-    "+1 niche (microsoft word)",
-    "+2 user steps \"you can\""
-   ],
-   "status": "below",
-   "hash": "1dc27e60"
-  },
   "https://workspaceupdates.googleblog.com/2026/12/find-your-next-meeting-faster-customize-your-theme-with-dark-mode-and-connect-with-guests-from-the-Google-Meet-homepage.html": {
    "title": "Find your next meeting faster, customize your theme with dark mode, and connect with guests from the Google Meet homepage",
    "link": "http://workspaceupdates.googleblog.com/2026/12/find-your-next-meeting-faster-customize-your-theme-with-dark-mode-and-connect-with-guests-from-the-Google-Meet-homepage.html",
@@ -7734,100 +7715,6 @@
    ],
    "status": "below",
    "hash": "3866729c"
-  },
-  "https://salesforce.com/news/linked-content/darl-training-forecasting-models-to-cut-operational-costs-not-just-error": {
-   "title": "DARL: Training Forecasting Models to Cut Operational Costs, Not Just Error",
-   "link": "https://www.salesforce.com/news/linked-content/darl-training-forecasting-models-to-cut-operational-costs-not-just-error/",
-   "source": "salesforce-news",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-14T19:29:04.000Z",
-   "updated": null,
-   "summary": "",
-   "first": "2026-12-14T19:44:00.094Z",
-   "score": 1,
-   "reasons": [
-    "+1 also on salesforce-blog"
-   ],
-   "status": "below",
-   "hash": "dd6366f7"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-transit-gateway-policy-based-routing": {
-   "title": "AWS announces general availability of Policy-Based Routing on AWS Transit Gateway",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-transit-gateway-policy-based-routing/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-14T18:23:00.000Z",
-   "updated": null,
-   "summary": "AWS Transit Gateway now supports Policy-Based Routing (PBR), giving network administrators granular control over how traffic is forwarded across their AWS network. With PBR, forwarding decisions can be based on a combination of packet attributes including source and destination IP addresses, ports, ",
-   "first": "2026-12-14T19:44:00.094Z",
-   "score": 1,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"general availability\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "22a6b424"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/codebuild-lambda-microvm-support": {
-   "title": "AWS CodeBuild now supports Lambda MicroVM compute",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/codebuild-lambda-microvm-support/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-14T16:10:00.000Z",
-   "updated": null,
-   "summary": "AWS CodeBuild is a fully managed continuous integration service that compiles source code, runs tests, and produces software packages that are ready to deploy. AWS CodeBuild customers can now use Lambda MicroVMs to build and test their software packages. Builds on Lambda MicroVM offer customers fast",
-   "first": "2026-12-14T19:44:00.094Z",
-   "score": 2,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"now supports\"",
-    "+1 plans/price/availability \"pricing\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "a4fc3598"
-  },
-  "https://mc.merill.net/message/MC1532248": {
-   "title": "MC1532248: Activity in other accounts and orgs panel improvements",
-   "link": "https://mc.merill.net/message/MC1532248",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-14T19:05:12.000Z",
-   "updated": null,
-   "summary": "The updated \"Activity in Other Accounts and Orgs\" panel in Teams lets users preview and access chats and channels across multiple accounts without tenant switching. Rolling out from mid-November 2026 (preview) to February 2027 (general availability), it enhances external collaboration with no securi",
-   "first": "2026-12-14T19:44:00.094Z",
-   "score": 0,
-   "reasons": [
-    "-2 source mc-merill",
-    "+2 launch \"Rolling out\""
-   ],
-   "status": "below",
-   "hash": "c565a42f"
-  },
-  "https://mc.merill.net/message/MC1473153": {
-   "title": "MC1473153: Microsoft Teams: New centralized experience for organizing important resources in chats and channels",
-   "link": "https://mc.merill.net/message/MC1473153",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-14T18:57:35.000Z",
-   "updated": null,
-   "summary": "Microsoft Teams is introducing a centralized resource management experience in chats and channels, allowing users to pin and organize resources below headers and access them on mobile. The \"In this chat\" and \"In this channel\" panes will be removed. Rollout begins late September 2026; no admin action",
-   "first": "2026-12-14T19:44:00.094Z",
-   "score": 3,
-   "reasons": [
-    "-2 source mc-merill",
-    "+2 niche (microsoft teams)",
-    "+2 launch \"introducing\"",
-    "+1 plans/price/availability \"Rollout\""
-   ],
-   "status": "below",
-   "hash": "c627745f"
   },
   "https://mc.merill.net/message/MC1592118": {
    "title": "MC1592118: Enhanced data sanitization in Windows",
@@ -7850,81 +7737,6 @@
    ],
    "status": "below",
    "hash": "a99d2006"
-  },
-  "https://mc.merill.net/message/MC1592117": {
-   "title": "MC1592117: Windows Office Hours: December 17, 2026",
-   "link": "https://mc.merill.net/message/MC1592117",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-14T18:25:08.000Z",
-   "updated": null,
-   "summary": "If you are an IT admin with questions about managing and updating Windows, we want to help. Every third Thursday of the month, we host a live chat-based event on the Tech Community called Windows Office Hours. Members of the Windows, Microsoft Intune, Windows Autopilot, Windows Autopatch, and Window",
-   "first": "2026-12-14T19:44:00.094Z",
-   "score": 0,
-   "reasons": [
-    "-2 source mc-merill",
-    "+2 niche (intune, windows)"
-   ],
-   "status": "below",
-   "hash": "e8acb9ba"
-  },
-  "https://azure.microsoft.com/updates?id=580100": {
-   "title": "[Launched] Generally Available: Azure Database for PostgreSQL storage autogrow for Premium SSD v2",
-   "link": "https://azure.microsoft.com/updates?id=580100",
-   "source": "azure-updates",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-14T18:39:50.000Z",
-   "updated": "2026-12-14T18:39:50.000Z",
-   "summary": "Azure Database for PostgreSQL now offers storage autogrow for Premium SSD v2, helping you accommodate growing data volumes without manually resizing storage or interrupting your workload. Unlike Premium SSD, which doubles storage capacity with each automa",
-   "first": "2026-12-14T19:44:00.094Z",
-   "score": 1,
-   "reasons": [
-    "-2 source azure-updates",
-    "+2 launch \"Launched\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "25dc3f31"
-  },
-  "https://elevenlabs.io/blog/call-center-metrics": {
-   "title": "Call center metrics that improve customer experience",
-   "link": "https://elevenlabs.io/blog/call-center-metrics",
-   "source": "elevenlabs-blog",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-14T12:00:00.000Z",
-   "updated": null,
-   "summary": "Learn which key call center metrics to track for human and AI agents, from service level and customer satisfaction to automated resolution and escalations.",
-   "first": "2026-12-14T19:44:00.094Z",
-   "score": -1,
-   "reasons": [
-    "-2 source elevenlabs-blog",
-    "+1 niche (agents)"
-   ],
-   "status": "below",
-   "hash": "aac92bb9"
-  },
-  "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands": {
-   "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
-   "link": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
-   "source": "aws-ml-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-14T18:44:07.000Z",
-   "updated": null,
-   "summary": "At re:Invent 2026, agents were at the center of the conversation. Learn how new launches across Amazon Bedrock, Amazon Bedrock AgentCore and Strands Agents help you control AI costs, govern agent fleets, let agents act in your business systems, and choose where to build and run agents.",
-   "first": "2026-12-14T19:44:00.094Z",
-   "score": -3,
-   "reasons": [
-    "-3 source aws-ml-blog",
-    "+1 niche (agent)",
-    "+2 launch \"launches\"",
-    "-3 corporate/announcement \"recap\""
-   ],
-   "status": "below",
-   "hash": "f2df0ad0"
   },
   "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OVEpZVDE1bnJEc3RNOFk5ZUFBMjh3T3M4RllPVV96aEVzaFFjU1NUcDd3LUdqMDhXSWNmYTJ0OVdwWFN3ZFJ4X09JcWNvOFNTdXJMYV91Q09oZlkyRzl3RQ?oc=5": {
    "title": "Microsoft Confirms New Microsoft 365 Network Outage",
@@ -13868,12 +13680,14 @@
     "+8 M365 retirement due in 0 days",
     "+1 autocomplete (4)"
    ],
-   "status": "writing",
+   "status": "published",
    "hash": "eba1094a",
    "kind": "new",
    "extra": false,
    "taskAt": "2026-12-17T19:43:57.658Z",
-   "attempts": 1
+   "attempts": 1,
+   "slug": "intune-cname-autodiscovery-windows-mdm-enrollment-ends",
+   "resultAt": "2026-12-17T19:55:54.110Z"
   },
   "https://salesforce.com/blog/blip-live-jev": {
    "title": "BLIP-Live-Jev: A Small Model That Knows When to Call On a Bigger One",
@@ -16739,8 +16553,12 @@
     "+2 user action \"patched\"",
     "+1 category (Microsoft, Security)"
    ],
-   "status": "queued",
-   "hash": "5c02424f"
+   "status": "writing",
+   "hash": "5c02424f",
+   "kind": "new",
+   "extra": true,
+   "taskAt": "2026-12-17T20:13:19.070Z",
+   "attempts": 1
   },
   "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64212": {
    "title": "Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 – The Gauhati Co-operative Urban Bank Ltd., Guwahati – Extension of period",
@@ -18607,6 +18425,152 @@
    ],
    "status": "below",
    "hash": "d8b41b50"
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-ask-a-scientist-video": {
+   "title": "Here’s how we help cities time traffic lights to cut emissions.",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-ask-a-scientist-video/",
+   "source": "google-keyword",
+   "topic": "how-to-tips",
+   "category": "launch",
+   "date": "2026-12-17T17:00:00.000Z",
+   "updated": null,
+   "summary": "In a new episode of our “Ask a Scientist” video series, Google Research software engineer Shai Ferster explains how our Green Light initiative helps cities time their tr…",
+   "first": "2026-12-17T20:13:19.070Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "1b1b60bd"
+  },
+  "https://blogs.microsoft.com/on-the-issues/2026/12/17/when-propaganda-becomes-entertainment-how-ai-is-changing-foreign-influence-operations": {
+   "title": "When propaganda becomes entertainment: How AI is changing foreign influence operations",
+   "link": "https://blogs.microsoft.com/on-the-issues/2026/12/17/when-propaganda-becomes-entertainment-how-ai-is-changing-foreign-influence-operations/",
+   "source": "ms-source",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-17T20:02:21.000Z",
+   "updated": null,
+   "summary": "The post When propaganda becomes entertainment: How AI is changing foreign influence operations appeared first on Source .",
+   "first": "2026-12-17T20:13:19.070Z",
+   "score": -1,
+   "reasons": [
+    "-1 source ms-source"
+   ],
+   "status": "below",
+   "hash": "f1926d0a"
+  },
+  "https://dell.com/en-us/blog/how-dell-supports-post-quantum-cryptography-for-file-object-storage": {
+   "title": "How Dell Supports Post-Quantum Cryptography for File & Object Storage",
+   "link": "https://www.dell.com/en-us/blog/how-dell-supports-post-quantum-cryptography-for-file-object-storage",
+   "source": "dell-blog",
+   "topic": "laptops-hardware",
+   "category": "launch",
+   "date": "2026-12-17T20:00:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-17T20:13:19.070Z",
+   "score": -1,
+   "reasons": [
+    "-1 source dell-blog"
+   ],
+   "status": "below",
+   "hash": "fdc18f7"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-uxc-aws-regions-aws-govcloud-us": {
+   "title": "AWS User Experience Customization is now available in the AWS GovCloud (US) Regions",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-uxc-aws-regions-aws-govcloud-us",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-17T17:00:00.000Z",
+   "updated": null,
+   "summary": "AWS User Experience Customization (UXC) is now available in the AWS GovCloud (US-East) and AWS GovCloud (US-West) Regions. With UXC, account administrators can set a custom account color and control which services and Regions appear in the AWS Management Console for authorized users in their account",
+   "first": "2026-12-17T20:13:19.070Z",
+   "score": 4,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now available\"",
+    "+2 user steps \"You can\"",
+    "+1 plans/price/availability \"Regions\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "6428a4ce"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/polly-adds-six-languages-voices": {
+   "title": "Amazon Polly adds 6 new languages and eleven new voices to the Generative engine",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/polly-adds-six-languages-voices/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-17T08:00:00.000Z",
+   "updated": null,
+   "summary": "Today, we are announcing the general availability of 6 new languages and eleven new voices on the Amazon Polly Generative engine. Each new language comes with one voice: Slovak (Lubomír), Galician (Tereixa), Hungarian (Gergely), Basque (Maitane), Turkish (Burcu), and Catalan (Arlet). While Turkish (",
+   "first": "2026-12-17T20:13:19.070Z",
+   "score": 2,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"general availability\"",
+    "+2 user steps \"you can\""
+   ],
+   "status": "below",
+   "hash": "b156492c"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-persist-flow-attributes": {
+   "title": "Amazon Connect Customer now supports persisted flow attributes",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-persist-flow-attributes/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-17T08:00:00.000Z",
+   "updated": null,
+   "summary": "Amazon Connect Customer now supports persisted flow attributes, enabling you to capture information such as a customer verification result once and reuse it across your customer experience flows and modules during the same interaction. To learn more about this feature, see the Connect Customer Admin",
+   "first": "2026-12-17T20:13:19.070Z",
+   "score": 2,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now supports\"",
+    "+1 plans/price/availability \"Regions\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "41095566"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-lambda-layers-resource-tags-abac": {
+   "title": "AWS Lambda now supports layers with tag-based access control for all layer versions",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-lambda-layers-resource-tags-abac/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-17T08:00:00.000Z",
+   "updated": null,
+   "summary": "AWS Lambda now supports layers as an AWS resource. A layer is the parent of its layer versions. Platform and security teams can create, view, update, and delete a layer, tag the layer, and use IAM policies, including attribute-based access control (ABAC), to manage permissions for the layer and its ",
+   "first": "2026-12-17T20:13:19.070Z",
+   "score": 3,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now supports\"",
+    "+2 user steps \"you can\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "cfe87763"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-detects-agentic-frameworks": {
+   "title": "AWS WAF now detects Agentic Offensive Framework infrastructure",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-detects-agentic-frameworks/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-17T08:00:00.000Z",
+   "updated": null,
+   "summary": "Today AWS WAF updated the IP reputation list managed rule group to help customers detect IP addresses associated with Agentic Offensive Frameworks (AOFs), including ARTEX, Cairn, CyberStrike, CyberStrike AI, HexStrike, PentAGI, RedAmon, RedCell, ScopeWeaver, Strix, and Xalgorix. This rule group is b",
+   "first": "2026-12-17T20:13:19.070Z",
+   "score": -2,
+   "reasons": [
+    "-2 source aws-whats-new"
+   ],
+   "status": "below",
+   "hash": "2df7517e"
   }
  },
  "devices": {
@@ -19225,9 +19189,10 @@
    "first": "2026-12-17T17:35:01.000Z",
    "decision": "parked",
    "key": "milestone:anthropic",
-   "title": "Anthropic launches Claude Conjectures, an open catalog of hundreds of biological candidates discovered using Claude agents, and offers $100M in research grants",
+   "title": "Anthropic launches Claude Conjectures, an open catalog of hundreds of candidate biology discoveries made using Claude agents, and offers up to $100M in grants",
    "titles": [
-    "Anthropic launches Claude Conjectures, an open catalog of hundreds of biological candidates discovered using Claude agents, and offers $100M in research grants"
+    "Anthropic launches Claude Conjectures, an open catalog of hundreds of biological candidates discovered using Claude agents, and offers $100M in research grants",
+    "Anthropic launches Claude Conjectures, an open catalog of hundreds of candidate biology discoveries made using Claude agents, and offers up to $100M in grants"
    ],
    "links": [
     "https://www.anthropic.com/conjectures"
