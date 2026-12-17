@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-17T07:10:54.465Z",
+ "lastScan": "2026-12-17T07:43:57.580Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -6418,43 +6418,6 @@
    ],
    "backlog": "teams-not-working-today-fix-windows-mac-us",
    "post": "outlook-com-cant-send-email-ndr-december-2026"
-  },
-  "https://news.samsung.com/in/samsung-india-and-intel-india-collaborate-to-empower-indian-youth-with-ai-skills-through-galaxy-book": {
-   "title": "Samsung India and Intel India Collaborate to Empower Indian Youth with AI Skills through Galaxy Book",
-   "link": "https://news.samsung.com/in/samsung-india-and-intel-india-collaborate-to-empower-indian-youth-with-ai-skills-through-galaxy-book",
-   "source": "samsung-india",
-   "topic": "mobiles",
-   "category": "launch",
-   "date": "2026-12-14T12:06:36.000Z",
-   "updated": null,
-   "summary": "Samsung India and Intel India today announced a strategic collaboration to enhance AI-readiness skills among Indian youth through the integration of Intel’s Digital Readiness Micro-Learning Programs with Samsung’s Galaxy Book AI PC portfolio. This initiative provides accessible learning opportunitie",
-   "first": "2026-12-14T07:43:56.513Z",
-   "score": 0,
-   "reasons": [
-    "+1 niche (galaxy)",
-    "+2 launch \"launched\"",
-    "+1 plans/price/availability \"India\"",
-    "-4 customer story"
-   ],
-   "status": "below",
-   "hash": "778dfcf4"
-  },
-  "https://veeam.com/blog/veeam-vanguard-2027-applications.html": {
-   "title": "It’s that time of year again! Nominations for the Vanguard program are now open",
-   "link": "https://www.veeam.com/blog/veeam-vanguard-2027-applications.html",
-   "source": "veeam-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-14T07:00:00.000Z",
-   "updated": null,
-   "summary": "The end of the year marks one of the major Vanguard program milestones — the opening of nominations and applications! This includes a link to the application form for all active Veeam users who do something exceptional in addition to their daily Veeam usage. What's crucial for all successful applica",
-   "first": "2026-12-14T07:43:56.513Z",
-   "score": -1,
-   "reasons": [
-    "-1 source veeam-blog"
-   ],
-   "status": "below",
-   "hash": "b6494a87"
   },
   "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQelZBTXZZQjQ3MTJaZDFIM0VOWEdHMHB3MlVfYzhVUndYT3hSN0dpc2JuemNmV3N5bUg4T1YzOEpsREFNRFlEQzAzbUlQR3Q0LVZDWERoRDNOY3Ixa2hrOUUzZ3dGSEp2T09rYk43NzNDQldvTUwzZWMtN0tmbDA0THdFdGdLeFJXUEJNMWhmQTlqRDhfQ2hQdF9ySEdfTnh1Y2RjX01TREZiaGY4VEk1bjlwNndlQ2NQekMxNENVOEV1UQ?oc=5": {
    "title": "Kotak Mahindra Bank Outage Disrupts UPI, Net Banking, ATMs and Other Services Across India",
@@ -17413,6 +17376,46 @@
    "status": "below",
    "hash": "af7d358c",
    "story": "ai:stable audio 3:release"
+  },
+  "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html": {
+   "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+   "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-17T07:14:15.000Z",
+   "updated": null,
+   "summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were released",
+   "first": "2026-12-17T07:43:57.580Z",
+   "score": 13,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"Actively Exploited\"",
+    "+2 exploited \"Exploited\"",
+    "+5 critical flaw in widely used software \"Drupal\" / \"Critical\"",
+    "+2 user action \"Fixed\"",
+    "covered by /blog/orjson-unpatched-vulnerabilities-what-to-do"
+   ],
+   "status": "duplicate",
+   "hash": "d4680ae0",
+   "post": "orjson-unpatched-vulnerabilities-what-to-do"
+  },
+  "https://blogs.vmware.com/vmware-japan/2026/12/navigating-the-urgency-of-post-quantum-cryptography-pqc-with-vdefend-and-avi.html": {
+   "title": "vDefendとAviで耐量子計算機暗号（PQC）の緊急性に対応する",
+   "link": "https://blogs.vmware.com/vmware-japan/2026/12/navigating-the-urgency-of-post-quantum-cryptography-pqc-with-vdefend-and-avi.html",
+   "source": "vmware-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-17T05:45:55.000Z",
+   "updated": null,
+   "summary": "本ブログ記事は、2026年12月4日にVMware Cloud Foundation（VCF）公式ブログで公開された「Navigating the Urgency of Post-Quantum Cryptography (PQC) with vDefend and Avi」の翻訳版です。 フロンティアAIによって加速したPQCの導入スケジュール またしてもフロンティアAIが状況を一変させました。2026年12月2日、米国国家安全保障局（NSA）は緊急のサイバーセキュリティ勧告「耐量子暗号への移行を推進するための即時措置（PP-26-4956）」を発表し、米国国立標準技術研究所（NIST）の耐",
+   "first": "2026-12-17T07:43:57.580Z",
+   "score": -1,
+   "reasons": [
+    "-1 source vmware-blog"
+   ],
+   "status": "below",
+   "hash": "bc41f375"
   }
  },
  "devices": {
@@ -17514,14 +17517,15 @@
    "first": "2026-12-10T18:25:01.000Z",
    "decision": "radar duplicate",
    "key": "milestone:google",
-   "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
+   "title": "Google Rolls Out New Gemini Cybersecurity Model to Select Cyber Partners",
    "titles": [
     "Google launches Gemini Transcribe 1 and Transcribe Live 1, using a new naming system for Gemini Audio, with higher accuracy and support for ~1,000 custom terms",
     "Google announces new agentic capabilities for Gemini Live on Android and iOS, powered by its new Gemini 4 Live model, rolling out globally in 70+ languages",
     "Google unveils Gemini Titanium, its new frontier cybersecurity model, available to approved partners through Fairwind Beacon, a new tier of its Fairwind Program",
     "Google launches new Gemini Titanium cyber model – and a ‘stricter’ tier for access",
     "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
-    "Google launches Titanium, its first dedicated frontier cyber model"
+    "Google launches Titanium, its first dedicated frontier cyber model",
+    "Google Rolls Out New Gemini Cybersecurity Model to Select Cyber Partners"
    ],
    "links": [
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
@@ -17529,11 +17533,13 @@
     "https://www.zdnet.com/innovation/google-gemini-titanium-model-cybersecurity/",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
     "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbzFXM0RiSGFQZ21KUXBfSm9mZGVmTlZ4MGtrdGVSNl8wd2h1Y195dHJWZDF4RkxFbUFTdEtJNGI3WWQzZDZ1ek9TajBFNTljYXdwTWJXcV9KdklleUtydWEtZFlQdzFuT2p6WlpJQW85VmpNQUlsMWhDMDRBcndHYVEtNEtZQXfSAYwBQVVfeXFMT0FiVjlFYmx0V2pBdkRfU1NIN2RXcTF0VnFjWGdoU3otb2VLV1Y4dVVpVGFkTEZRR05WY1JrNUdVNXB2NHZIOXJ6Z3pEUHNoY2RmR0V2ejF4NDdFOWpwSWp0UEx0bDZyMEd2cGtFTnQ0dUlDX0FWd3paTTJJSlZHZjlqU3ZUSzlHY3N0cEw?oc=5",
-    "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+    "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZVBDQy1RbWZUSG41dlhaNFQ3QnRJMTBhOWYyRVRoWGZsX1l2dW5rT0pyc2FOM1pONXNMaVpzVWl6SWxoZ2c5cnNkLWx1S1ZFY2k2N2EzUmZIanRra3dLSXpIR2ZMWHh5cnRPMUlIbGJQVmVMNDhwU0lGZFQ3YlA1d3RJQ0o0RW5TeThRMV9vNjZGTWFOWV9EaUlIeloyYzlET2hGc2o4ZWNYX0FVT0E?oc=5"
    ],
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbzFXM0RiSGFQZ21KUXBfSm9mZGVmTlZ4MGtrdGVSNl8wd2h1Y195dHJWZDF4RkxFbUFTdEtJNGI3WWQzZDZ1ek9TajBFNTljYXdwTWJXcV9KdklleUtydWEtZFlQdzFuT2p6WlpJQW85VmpNQUlsMWhDMDRBcndHYVEtNEtZQXfSAYwBQVVfeXFMT0FiVjlFYmx0V2pBdkRfU1NIN2RXcTF0VnFjWGdoU3otb2VLV1Y4dVVpVGFkTEZRR05WY1JrNUdVNXB2NHZIOXJ6Z3pEUHNoY2RmR0V2ejF4NDdFOWpwSWp0UEx0bDZyMEd2cGtFTnQ0dUlDX0FWd3paTTJJSlZHZjlqU3ZUSzlHY3N0cEw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZVBDQy1RbWZUSG41dlhaNFQ3QnRJMTBhOWYyRVRoWGZsX1l2dW5rT0pyc2FOM1pONXNMaVpzVWl6SWxoZ2c5cnNkLWx1S1ZFY2k2N2EzUmZIanRra3dLSXpIR2ZMWHh5cnRPMUlIbGJQVmVMNDhwU0lGZFQ3YlA1d3RJQ0o0RW5TeThRMV9vNjZGTWFOWV9EaUlIeloyYzlET2hGc2o4ZWNYX0FVT0E?oc=5",
    "outlets": [
     "CNBC",
+    "WSJ",
     "TechCrunch",
     "ZDNet"
    ],
@@ -17543,7 +17549,7 @@
    "parkOnly": false,
    "last": "2026-12-16T22:01:11.000Z",
    "date": "2026-12-16T22:01:11.000Z",
-   "score": 11,
+   "score": 12,
    "ref": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-10-gemini-transcribe-1-gemini-transcribe-1"
   },
   "milestone:apple|48748da": {

@@ -2,7 +2,7 @@
  "date": "2026-12-17",
  "title": "Tech news today, 17 December 2026",
  "published": "2026-12-16T18:33:38.335Z",
- "updated": "2026-12-17T07:10:54.465Z",
+ "updated": "2026-12-17T07:43:57.580Z",
  "items": [
   {
    "id": "389d2a72",
@@ -851,7 +851,35 @@
    "ai": null,
    "score": 12,
    "story": "trend:leadership:amazon"
+  },
+  {
+   "id": "e1bdc05f",
+   "key": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+   "time": "2026-12-17T07:14:15.000Z",
+   "seen": "2026-12-17T07:43:57.580Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+   "summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were released yesterday for the three supported branches and, as an exception, for Drupal 10, which reached",
+   "lines": [
+    "Reported by The Hacker News: Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said.",
+    "Fixed versions were released for the three supported branches and, as an exception, for Drupal 10.",
+    "Only sites with the JSON:API module installed are affected, so IT teams running Drupal should check whether it is enabled and apply the fixed versions."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 13,
+   "story": null
   }
  ],
- "description": "29 technology updates from official sources, updated hourly: Hackers exploit critical FortiWeb flaw to create rogue admin accounts; Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching; Vikas Bansal resigns as Amazon Pay CEO to pursue opportunity outside."
+ "description": "30 technology updates from official sources, updated hourly: Hackers exploit critical FortiWeb flaw to create rogue admin accounts; Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching; Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restric"
 }
