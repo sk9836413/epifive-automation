@@ -2,7 +2,7 @@
  "date": "2026-12-17",
  "title": "Tech news today, 17 December 2026",
  "published": "2026-12-16T18:33:38.335Z",
- "updated": "2026-12-17T18:44:07.402Z",
+ "updated": "2026-12-17T19:13:04.913Z",
  "items": [
   {
    "id": "389d2a72",
@@ -319,7 +319,7 @@
    "sourceId": "bleepingcomputer",
    "reported": true,
    "also": [],
-   "post": null,
+   "post": "fortiweb-cve-2026-142383-admin-bypass-patch",
    "device": null,
    "ai": null,
    "score": 13,
@@ -762,7 +762,7 @@
    "time": "2026-12-17T05:16:22.000Z",
    "seen": "2026-12-17T06:10:36.317Z",
    "kind": "security",
-   "tier": 2,
+   "tier": 1,
    "headline": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
    "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to bypass authentication and execute any requests as an administrator. Patches for the vulnerability",
    "lines": [

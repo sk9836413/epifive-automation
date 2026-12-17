@@ -2,7 +2,7 @@
  "date": "2026-12-18",
  "title": "Tech news today, 18 December 2026",
  "published": "2026-12-17T18:44:07.402Z",
- "updated": "2026-12-17T18:44:07.402Z",
+ "updated": "2026-12-17T19:13:04.913Z",
  "items": [
   {
    "id": "a61c9b10",
@@ -202,7 +202,183 @@
    "ai": null,
    "score": 5,
    "story": null
+  },
+  {
+   "id": "fe11e192",
+   "key": "https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql",
+   "time": "2026-12-17T17:00:00.000Z",
+   "seen": "2026-12-17T19:13:04.913Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "From 24 hours to 6 seconds: Support agents with ADK and Cloud SQL",
+   "summary": "You can eliminate knowledge latency during critical incident response by using event-driven Markdown ingestion, transactional PostgreSQL vector indexing, and the Agent Development Kit (ADK) for Python. Try out the step-by-step guide and explore the GitHub sample . During major service disruptions or critical product launches, information velocity is everything. Yet, traditional enterprise retrieval-augmented generation (RAG) architectures suffer from a fundamental limitation: knowledge latency. Traditional enterprise support bots often crawl rich-text wikis full of nested pages and rendering macros, then re-chunk and rebuild search indexes on an hourly or nightly batch schedule. This approac",
+   "lines": [
+    "The Google Cloud Blog describes an approach for support agents that uses event-driven Markdown ingestion, transactional PostgreSQL vector indexing and the Agent Development Kit (ADK) for Python.",
+    "The post points to a step-by-step guide and a GitHub sample.",
+    "For IT teams, the approach targets knowledge latency, the delay between new information and what support bots can retrieve during major incidents and product launches."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Google Cloud Blog",
+    "url": "https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql/"
+   },
+   "sourceId": "gcloud-blog",
+   "sourceMax": 5,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "d2c3cbd6",
+   "key": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-evs-i7ie-metal-24xl-sizer",
+   "time": "2026-12-17T18:00:00.000Z",
+   "seen": "2026-12-17T19:13:04.913Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Amazon EVS now supports i7ie.metal-24xl instances and introduces the Amazon EVS Sizer",
+   "summary": "Today, we're announcing that Amazon Elastic VMware Service (Amazon EVS) now supports the i7ie.metal-24xl Amazon Elastic Compute Cloud (Amazon EC2) bare metal instance type. We're also launching the Amazon EVS Sizer, a new tool that helps you plan your Amazon EVS host and storage needs based on your existing VMware footprint. Amazon EC2 i7ie instances are powered by 5th generation Intel Xeon Scalable processors. Each i7ie.metal-24xl host offers 96 vCPUs, 768 GiB of memory and 60 TB of local NVMe storage for vSAN, giving you a new VMware Cloud Foundation (VCF) 9.x cluster option for storage-heavy environments that need more capacity per host. Compared with i7i instances, i7ie can lower your co",
+   "lines": [
+    "Amazon EVS now supports the i7ie.metal-24xl Amazon EC2 bare metal instance type, and AWS is launching the Amazon EVS Sizer.",
+    "Each i7ie.metal-24xl host offers 96 vCPUs, 768 GiB of memory and 60 TB of local NVMe storage for vSAN.",
+    "The Sizer helps plan Amazon EVS host and storage needs from an existing VMware footprint, and the new host option suits VMware Cloud Foundation 9.x clusters in storage-heavy environments."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "AWS What's New",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-evs-i7ie-metal-24xl-sizer/"
+   },
+   "sourceId": "aws-whats-new",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "2bbb45ef",
+   "key": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-mwaa-provisioned-aws-govcloud",
+   "time": "2026-12-17T18:00:00.000Z",
+   "seen": "2026-12-17T19:13:04.913Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Amazon MWAA Provisioned environments now available in AWS GovCloud (US)",
+   "summary": "Amazon Managed Workflows for Apache Airflow (Amazon MWAA) Provisioned environments are now available in AWS GovCloud (US-East) and AWS GovCloud (US-West), joining Amazon MWAA Serverless, which is already available in both Regions. This expansion helps government agencies and regulated industries orchestrate workflows at scale in AWS GovCloud (US) using Apache Airflow. You can create Amazon MWAA Provisioned environments in AWS GovCloud (US) using the AWS Management Console, AWS CLI, AWS SDKs, and AWS CloudFormation. To learn more, see the Regions FAQ , the Amazon MWAA in AWS GovCloud (US) , and the Amazon MWAA documentation .",
+   "lines": [
+    "Amazon MWAA Provisioned environments are now available in AWS GovCloud (US-East) and AWS GovCloud (US-West), joining Amazon MWAA Serverless.",
+    "Provisioned environments can be created in AWS GovCloud (US) with the AWS Management Console, AWS CLI, AWS SDKs and AWS CloudFormation.",
+    "Government agencies and regulated industries can orchestrate Apache Airflow workflows at scale in AWS GovCloud (US)."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "AWS What's New",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-mwaa-provisioned-aws-govcloud/"
+   },
+   "sourceId": "aws-whats-new",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "ff44ba14",
+   "key": "https://azure.microsoft.com/updates?id=583435",
+   "time": "2026-12-17T18:17:28.000Z",
+   "seen": "2026-12-17T19:13:04.913Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "[Launched] Generally Available: SqlClient | AI Skill for SDS to MDS migration and MDS to latest MDS",
+   "summary": "A new agent skill for GitHub Copilot, Claude Code, Codex, and Cursor migrates .NET applications from System.Data.SqlClient to Microsoft.Data.SqlClient, or upgrades older Microsoft.Data.SqlClient versions. It builds a baseline, maps release-note changes to",
+   "lines": [
+    "A generally available agent skill for GitHub Copilot, Claude Code, Codex and Cursor migrates .NET applications from System.Data.SqlClient to Microsoft.Data.SqlClient.",
+    "The skill can also upgrade older Microsoft.Data.SqlClient versions and starts by building a baseline.",
+    "For .NET teams, the skill offers a guided path to move off the older SqlClient package and onto newer Microsoft.Data.SqlClient releases."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Azure Updates",
+    "url": "https://azure.microsoft.com/updates?id=583435"
+   },
+   "sourceId": "azure-updates",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "23fe318a",
+   "key": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+   "time": "2026-12-17T18:55:47.000Z",
+   "seen": "2026-12-17T19:13:04.913Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+   "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What's interesting this week is how little some of these attacks depend on new technology. Old bugs are still paying off.",
+   "lines": [
+    "Reported by The Hacker News: this week's ThreatsDay roundup says account takeovers can take seconds, and that finding vulnerable servers has become a numbers game.",
+    "The roundup also says AI is getting good at handling the tedious parts of intrusions, and that old bugs still pay off for attackers.",
+    "For IT teams, the takeaway is that patching known flaws and protecting accounts remain important, since many attacks rely on older bugs rather than new technology."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 5,
+   "story": null
+  },
+  {
+   "id": "9e7321de",
+   "key": "https://theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+   "time": "2026-12-17T18:53:08.000Z",
+   "seen": "2026-12-17T19:13:04.913Z",
+   "kind": "ai-model",
+   "tier": 2,
+   "headline": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+   "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release […]",
+   "lines": [
+    "Reported by The Verge: viral clips show people using OpenAI's GPT-6.3 Astra for tasks such as guessing PINs, reading lips and reconstructing shredded documents.",
+    "The clips suggest the flagship model can uncover information many people would prefer to keep private.",
+    "For IT and business users, the reports highlight that AI tools may expose sensitive information, which bears on privacy and data protection policies."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"
+   },
+   "sourceId": "the-verge",
+   "sourceMax": 3,
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": {
+    "model": "GPT-6.3",
+    "kind": "release"
+   },
+   "score": 4,
+   "story": "ai:gpt-6.3:release"
   }
  ],
- "description": "7 technology updates from official sources, updated hourly: PHP fixes two critical RCE flaws in Apache mod_php; PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module; Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Reque"
+ "description": "13 technology updates from official sources, updated hourly: PHP fixes two critical RCE flaws in Apache mod_php; PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module; Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requ"
 }
