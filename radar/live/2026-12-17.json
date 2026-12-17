@@ -2,7 +2,7 @@
  "date": "2026-12-17",
  "title": "Tech news today, 17 December 2026",
  "published": "2026-12-16T18:33:38.335Z",
- "updated": "2026-12-17T01:44:01.393Z",
+ "updated": "2026-12-17T02:10:02.113Z",
  "items": [
   {
    "id": "389d2a72",
@@ -697,7 +697,36 @@
    "ai": null,
    "score": 4,
    "story": null
+  },
+  {
+   "id": "32f6e157",
+   "key": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-workspaces-applications-network-optimization",
+   "time": "2026-12-16T19:00:00.000Z",
+   "seen": "2026-12-17T02:10:02.113Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Amazon WorkSpaces Applications introduces WorkSpaces network optimization",
+   "summary": "Today, Amazon WorkSpaces Applications announced WorkSpaces network optimization, which will help in improving streaming responsiveness and stability for users who are far from the AWS Region where their fleets are hosted. When WorkSpaces network optimization is enabled, users' streaming traffic enters the AWS global network at a location close to them and travels across it to the fleet's Region, instead of crossing the public internet the whole way. This will help in reducing lag and stuttering for users connecting across long distances. Along the way, traffic may be routed through other AWS Regions closer to users, including commercial and opt-in Regions that the customer hasn't affirmative",
+   "lines": [
+    "Amazon WorkSpaces Applications announced WorkSpaces network optimization, which aims to improve streaming responsiveness and stability for users far from the AWS Region where their fleets are hosted.",
+    "When enabled, users' streaming traffic enters the AWS global network at a location close to them and travels across it to the fleet's Region, instead of crossing the public internet the whole way.",
+    "Traffic may also be routed through other AWS Regions closer to users, including commercial and opt-in Regions. IT teams supporting remote WorkSpaces Applications users may see less lag and stuttering over long distances."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "AWS What's New",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-workspaces-applications-network-optimization/"
+   },
+   "sourceId": "aws-whats-new",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "24 technology updates from official sources, updated hourly: Hackers exploit critical FortiWeb flaw to create rogue admin accounts; Google launches new Gemini Titanium cyber model – and a ‘stricter’ tier for access; Hostelworld data breach exposes guest bookings, contact details."
+ "description": "25 technology updates from official sources, updated hourly: Hackers exploit critical FortiWeb flaw to create rogue admin accounts; Google launches new Gemini Titanium cyber model – and a ‘stricter’ tier for access; Hostelworld data breach exposes guest bookings, contact details."
 }
