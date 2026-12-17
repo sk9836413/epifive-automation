@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-17T22:13:44.226Z",
+ "lastScan": "2026-12-17T22:43:56.565Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -18781,6 +18781,57 @@
    ],
    "status": "below",
    "hash": "a8474b8d"
+  },
+  "https://techcommunity.microsoft.com/t5/microsoft-defender-blog/protect-against-agentic-offensive-frameworks-with-microsoft/ba-p/4583399": {
+   "title": "Protect against Agentic Offensive Frameworks with Microsoft Defender and Microsoft Perception",
+   "link": "https://techcommunity.microsoft.com/t5/microsoft-defender-blog/protect-against-agentic-offensive-frameworks-with-microsoft/ba-p/4583399",
+   "source": "tc-defender-xdr",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-17T19:02:01.000Z",
+   "updated": null,
+   "summary": "Agentic offensive frameworks (AOFs) are changing the speed and scale at which cyberattacks unfold. These frameworks use AI agents to autonomously identify vulnerabilities, exploit systems, steal credentials, and move laterally across environments, executing attack stages in minutes and operating aro",
+   "first": "2026-12-17T22:43:56.565Z",
+   "score": 2,
+   "reasons": [
+    "+2 niche (defender, agents)"
+   ],
+   "status": "below",
+   "hash": "efbf4fef"
+  },
+  "https://salesforce.com/blog/investigating-after-a-salesforce-connected-app-or-external-client-app-suspension": {
+   "title": "Investigating After a Salesforce Connected App or External Client App Suspension",
+   "link": "https://www.salesforce.com/blog/investigating-after-a-salesforce-connected-app-or-external-client-app-suspension/",
+   "source": "salesforce-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-17T22:31:30.000Z",
+   "updated": null,
+   "summary": "If a third-party app you have integrated with your Salesforce instance has been suspended, you may have questions about what happened and whether you need to take further action. Reviewing the app’s activity…",
+   "first": "2026-12-17T22:43:56.565Z",
+   "score": -1,
+   "reasons": [
+    "-1 source salesforce-blog"
+   ],
+   "status": "below",
+   "hash": "dc9a04a0"
+  },
+  "https://intel.com/content/www/us/en/newsroom/news/data-center/xeon-hpl-mxp-performance-amx.html": {
+   "title": "Xeon CPUs deliver strong HPL-MxP performance",
+   "link": "https://www.intel.com/content/www/us/en/newsroom/news/data-center/xeon-hpl-mxp-performance-amx.html",
+   "source": "intel-newsroom",
+   "topic": "laptops-hardware",
+   "category": "launch",
+   "date": "2026-12-17T12:00:00.000Z",
+   "updated": null,
+   "summary": "Data Center",
+   "first": "2026-12-17T22:43:56.565Z",
+   "score": -1,
+   "reasons": [
+    "-1 source intel-newsroom"
+   ],
+   "status": "below",
+   "hash": "64e4b7af"
   }
  },
  "devices": {
