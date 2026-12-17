@@ -1,0 +1,62 @@
+# Referral note (owner, 17 Dec 2026): one-off, dispatch-only. Adds a labelled referral line to given YouTube videos
+# (description), Facebook videos (description) and Instagram media (comment). Code: scripts/social/referral-note.mjs
+# in the private repo. No schedule.
+name: Referral note
+
+on:
+  workflow_dispatch:
+    inputs:
+      note:
+        description: The note (starts with "Referral:")
+        type: string
+        required: true
+      yt:
+        description: YouTube video ids, comma separated
+        type: string
+        default: ''
+      fb:
+        description: Facebook video ids, comma separated
+        type: string
+        default: ''
+      ig:
+        description: Instagram media ids, comma separated
+        type: string
+        default: ''
+      dry_run:
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+jobs:
+  note:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: sk9836413/EPIVIFE
+          token: ${{ secrets.SITE_REPO_TOKEN }}
+          sparse-checkout: scripts/social
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Add the note
+        env:
+          NOTE: ${{ inputs.note }}
+          YT: ${{ inputs.yt }}
+          FB: ${{ inputs.fb }}
+          IG: ${{ inputs.ig }}
+          DRY: ${{ inputs.dry_run }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: |
+          printf '%s\n' "$NOTE" > "$RUNNER_TEMP/note.txt"
+          args=(--note-file "$RUNNER_TEMP/note.txt" --yt "$YT" --fb "$FB" --ig "$IG")
+          [ "$DRY" = true ] && args+=(--dry-run)
+          node scripts/social/referral-note.mjs "${args[@]}" | tee -a "$GITHUB_STEP_SUMMARY"
