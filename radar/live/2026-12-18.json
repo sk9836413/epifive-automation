@@ -2,7 +2,7 @@
  "date": "2026-12-18",
  "title": "Tech news today, 18 December 2026",
  "published": "2026-12-17T18:44:07.402Z",
- "updated": "2026-12-17T19:13:04.913Z",
+ "updated": "2026-12-17T19:43:57.658Z",
  "items": [
   {
    "id": "a61c9b10",
@@ -378,7 +378,90 @@
    },
    "score": 4,
    "story": "ai:gpt-6.3:release"
+  },
+  {
+   "id": "964e1747",
+   "key": "https://workspaceupdates.googleblog.com/2026/12/filter-data-to-single-value-in-one-click-in-Google-Sheets.html",
+   "time": "2026-12-17T18:32:44.381Z",
+   "seen": "2026-12-17T19:43:57.658Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Filter data to a single value in one click in Google Sheets",
+   "summary": "Google Sheets now lets you narrow a filter to a single value in one click with the new Only button. In the Filter by values menu , simply hover over any item and click the Only button to show just that value, saving you precious clicks. Note that this feature is only available in Sheets using a web browser. Whether you are checking sales region by region or reviewing tasks owner by owner, you can step from one view to the next without manually unchecking past selections each time, allowing you to explore your data faster. Hovering over an item in the “Filter by values” menu and clicking “Only” to isolate a single value in Google Sheets. Getting started Admins: There is no admin control for t",
+   "lines": [
+    "Google Sheets now lets users narrow a filter to a single value in one click with a new Only button in the Filter by values menu.",
+    "Available only in Sheets used in a web browser.",
+    "Users can move between views, such as sales regions or task owners, without manually unchecking earlier selections."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Google Workspace Updates",
+    "url": "http://workspaceupdates.googleblog.com/2026/12/filter-data-to-single-value-in-one-click-in-Google-Sheets.html"
+   },
+   "sourceId": "workspace-updates",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "95c6a60a",
+   "key": "https://workspaceupdates.googleblog.com/2026/12/stream-google-workspace-audit-log-events-directly-to-Google-Cloud-Logging.html",
+   "time": "2026-12-17T17:28:43.698Z",
+   "seen": "2026-12-17T19:43:57.658Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Stream Google Workspace audit log events directly to Google Cloud Logging",
+   "summary": "To help security and IT teams centralize observability and streamline threat investigations, Google Workspace administrators can now stream Google Workspace audit log events in near real time directly to a Google Cloud project in Google Cloud Logging. By exporting logs from selected Google Workspace applications—such as Gmail, Google Drive, and Google Chat—to Cloud Logging, organizations gain flexible, scalable control over how they analyze, retain, and route Workspace activity data. Once enabled, streaming Workspace audit logs to Google Cloud Logging lets admins: Unify security investigations: Query and correlate Google Workspace activity logs alongside Google Cloud audit logs in Logs Explo",
+   "lines": [
+    "Google Workspace administrators can now stream audit log events from selected apps, including Gmail, Google Drive, and Google Chat, in near real time to a Google Cloud project in Cloud Logging.",
+    "Admins can query and correlate Workspace activity logs with Google Cloud audit logs in Logs Explorer.",
+    "Organizations gain more control over how they analyze, retain, and route Workspace activity data, which supports centralized security monitoring."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Google Workspace Updates",
+    "url": "http://workspaceupdates.googleblog.com/2026/12/stream-google-workspace-audit-log-events-directly-to-Google-Cloud-Logging.html"
+   },
+   "sourceId": "workspace-updates",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "ae4a5b42",
+   "key": "https://bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups",
+   "time": "2026-12-17T19:24:00.000Z",
+   "seen": "2026-12-17T19:43:57.658Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Redis suffers security breach exposing customer database backups",
+   "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+   "lines": [
+    "Reported by BleepingComputer: Redis disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure.",
+    "IT teams that rely on Redis may need to track vendor security notices for updates on the incident."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 6,
+   "story": null
   }
  ],
- "description": "13 technology updates from official sources, updated hourly: PHP fixes two critical RCE flaws in Apache mod_php; PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module; Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requ"
+ "description": "16 technology updates from official sources, updated hourly: PHP fixes two critical RCE flaws in Apache mod_php; PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module; Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requ"
 }

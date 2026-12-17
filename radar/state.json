@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-17T19:13:04.913Z",
+ "lastScan": "2026-12-17T19:43:57.658Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -13868,8 +13868,12 @@
     "+8 M365 retirement due in 0 days",
     "+1 autocomplete (4)"
    ],
-   "status": "queued",
-   "hash": "eba1094a"
+   "status": "writing",
+   "hash": "eba1094a",
+   "kind": "new",
+   "extra": false,
+   "taskAt": "2026-12-17T19:43:57.658Z",
+   "attempts": 1
   },
   "https://salesforce.com/blog/blip-live-jev": {
    "title": "BLIP-Live-Jev: A Small Model That Knows When to Call On a Bigger One",
@@ -16332,12 +16336,14 @@
     "+5 critical flaw in widely used software \"Fortinet\" / \"Critical\"",
     "+2 user action \"Patching\""
    ],
-   "status": "writing",
+   "status": "skipped",
    "hash": "2215791d",
    "kind": "new",
    "extra": false,
    "taskAt": "2026-12-17T19:13:04.913Z",
-   "attempts": 1
+   "attempts": 1,
+   "resultAt": "2026-12-17T19:15:45.543Z",
+   "skipReason": "RADAR-SKIP: covered by /blog/fortiweb-cve-2026-142383-admin-bypass-patch"
   },
   "https://zoho.com/blog/recruit/year-in-review-2026-zoho-recruit.html": {
    "title": "The interview: Zoho Recruit in 2026",
@@ -18503,6 +18509,104 @@
    ],
    "status": "below",
    "hash": "6d9df63c"
+  },
+  "https://bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups": {
+   "title": "Redis suffers security breach exposing customer database backups",
+   "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-17T19:24:00.000Z",
+   "updated": null,
+   "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+   "first": "2026-12-17T19:43:57.658Z",
+   "score": 6,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+3 incident \"breach\"",
+    "+1 user data or credentials exposed",
+    "+1 category (Security)"
+   ],
+   "status": "below",
+   "hash": "8424192a"
+  },
+  "https://workspaceupdates.googleblog.com/2026/12/filter-data-to-single-value-in-one-click-in-Google-Sheets.html": {
+   "title": "Filter data to a single value in one click in Google Sheets",
+   "link": "http://workspaceupdates.googleblog.com/2026/12/filter-data-to-single-value-in-one-click-in-Google-Sheets.html",
+   "source": "workspace-updates",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-17T18:32:44.381Z",
+   "updated": "2026-12-17T18:32:44.381Z",
+   "summary": "Google Sheets now lets you narrow a filter to a single value in one click with the new Only button. In the Filter by values menu , simply hover over any item and click the Only button to show just that value, saving you precious clicks. Note that this feature is only available in Sheets using a web ",
+   "first": "2026-12-17T19:43:57.658Z",
+   "score": 7,
+   "reasons": [
+    "+1 source workspace-updates",
+    "+1 niche (google sheets)",
+    "+2 launch \"now lets you\"",
+    "+2 user steps \"you can\"",
+    "+1 plans/price/availability \"region\""
+   ],
+   "status": "below",
+   "hash": "e599ebb4"
+  },
+  "https://workspaceupdates.googleblog.com/2026/12/stream-google-workspace-audit-log-events-directly-to-Google-Cloud-Logging.html": {
+   "title": "Stream Google Workspace audit log events directly to Google Cloud Logging",
+   "link": "http://workspaceupdates.googleblog.com/2026/12/stream-google-workspace-audit-log-events-directly-to-Google-Cloud-Logging.html",
+   "source": "workspace-updates",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-17T17:28:43.698Z",
+   "updated": "2026-12-17T17:28:43.698Z",
+   "summary": "To help security and IT teams centralize observability and streamline threat investigations, Google Workspace administrators can now stream Google Workspace audit log events in near real time directly to a Google Cloud project in Google Cloud Logging. By exporting logs from selected Google Workspace",
+   "first": "2026-12-17T19:43:57.658Z",
+   "score": 2,
+   "reasons": [
+    "+1 source workspace-updates",
+    "+4 niche (google workspace, gmail, google drive)",
+    "-3 corporate/announcement \"events\""
+   ],
+   "status": "below",
+   "hash": "2e6e595f"
+  },
+  "https://workspaceupdates.googleblog.com/2026/12/turn-google-docs-and-pdfs-into-higher-quality-customizable-videos-with-Google-Vids.html": {
+   "title": "Turn Google Docs and PDFs into higher-quality, customizable videos with Google Vids",
+   "link": "http://workspaceupdates.googleblog.com/2026/12/turn-google-docs-and-pdfs-into-higher-quality-customizable-videos-with-Google-Vids.html",
+   "source": "workspace-updates",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-17T16:51:58.638Z",
+   "updated": "2026-12-17T16:51:58.638Z",
+   "summary": "We're upgrading how you turn a Google Doc or PDF into a video with Google Vids . You now have more control over the type of video you create, its duration, and how it looks. Vids also pulls images from your document straight into the video, so the result looks more like your source content. Key capa",
+   "first": "2026-12-17T19:43:57.658Z",
+   "score": 4,
+   "reasons": [
+    "+1 source workspace-updates",
+    "+1 niche (google docs)",
+    "+2 user steps \"step-by-step\""
+   ],
+   "status": "below",
+   "hash": "89c576df"
+  },
+  "https://docker.com/blog/docker-sandboxes-cline": {
+   "title": "How to Use Docker Sandboxes with Cline",
+   "link": "https://www.docker.com/blog/docker-sandboxes-cline/",
+   "source": "docker-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-17T19:30:00.000Z",
+   "updated": null,
+   "summary": "Run Cline in a sandbox with auto-approve on. Docker Sandboxes keeps its edits in a private Git clone so you can review each commit before it reaches your files.",
+   "first": "2026-12-17T19:43:57.658Z",
+   "score": -3,
+   "reasons": [
+    "-1 source docker-blog",
+    "+2 user steps \"How to\"",
+    "-4 customer story"
+   ],
+   "status": "below",
+   "hash": "d8b41b50"
   }
  },
  "devices": {
@@ -18624,7 +18728,7 @@
     "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTFNSalBoSUc3Nl9xSjF0UzVCT1BNWHVsN3E2Y213Q0tDam0yTExoaXVtSEhrX3UtM2gxbUxKcmhPcGFiWHZqREt4TUdYSDVsZ044VnMySjdDb0hqZGNNdTlrUkhvX3VaeTAzdkp3Y0dYc1NFc1h5eXR0V0FicnEtdlJFdEJySGRHZXp6Q1N1RURVanpyaC1SZ2VtRlE4YzR1WkE?oc=5",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1a2lTR2g4YTAwTnQybkRxeHJNSlpzMTI2YVRhWllRNjBKTHBIeW5QXzBuclF6R1hMcWhVNkd4ZFhwbmVVUEttQmFyeERfYzQ3S3pFOXduZTNHd2R3TVExNEtqMmQ4UQ?oc=5"
    ],
-   "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTFNSalBoSUc3Nl9xSjF0UzVCT1BNWHVsN3E2Y213Q0tDam0yTExoaXVtSEhrX3UtM2gxbUxKcmhPcGFiWHZqREt4TUdYSDVsZ044VnMySjdDb0hqZGNNdTlrUkhvX3VaeTAzdkp3Y0dYc1NFc1h5eXR0V0FicnEtdlJFdEJySGRHZXp6Q1N1RURVanpyaC1SZ2VtRlE4YzR1WkE?oc=5",
    "outlets": [
     "CNBC",
     "TechCrunch",
@@ -19069,22 +19173,24 @@
    "first": "2026-12-16T19:35:00.000Z",
    "decision": "parked",
    "key": "milestone:anthropic",
-   "title": "Anthropic launches a beta letting developers add Claude as a sign-in option for plugins, apps, and websites; Airtable, Vercel, Zapier, and others support it",
+   "title": "Anthropic launches quick write in beta in the Claude desktop app, letting users talk instead of type in almost any app, and adds live translation on mobile",
    "titles": [
     "Anthropic launches a beta letting developers add Claude as a sign-in option for plugins, apps, and websites; Airtable, Zapier, and other plugins support it",
-    "Anthropic launches a beta letting developers add Claude as a sign-in option for plugins, apps, and websites; Airtable, Vercel, Zapier, and others support it"
+    "Anthropic launches a beta letting developers add Claude as a sign-in option for plugins, apps, and websites; Airtable, Vercel, Zapier, and others support it",
+    "Anthropic launches quick write in beta in the Claude desktop app, letting users talk instead of type in almost any app, and adds live translation on mobile"
    ],
    "links": [
-    "https://claude.com/resources/articles/connect-plugins-with-claude-account"
+    "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+    "https://claude.com/resources/articles/talk-instead-of-type"
    ],
-   "link": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+   "link": "https://claude.com/resources/articles/talk-instead-of-type",
    "outlets": [],
    "techmeme": true,
    "category": "launch",
    "topic": "ai-automation",
    "parkOnly": false,
-   "last": "2026-12-16T19:35:00.000Z",
-   "date": "2026-12-16T19:35:00.000Z",
+   "last": "2026-12-17T19:25:02.000Z",
+   "date": "2026-12-17T19:25:02.000Z",
    "score": 11,
    "ref": "https://claude.com/resources/articles/connect-plugins-with-claude-account"
   },
