@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-17T03:44:19.235Z",
+ "lastScan": "2026-12-17T04:10:29.783Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -17330,6 +17330,27 @@
    ],
    "status": "below",
    "hash": "c0de4830"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-logs-otlp-delivery": {
+   "title": "Amazon CloudWatch Logs subscription filters now support OpenTelemetry Protocol delivery",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-logs-otlp-delivery/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-16T08:00:00.000Z",
+   "updated": null,
+   "summary": "Amazon CloudWatch Logs subscription filters can now deliver logs and traces directly to OpenTelemetry Protocol (OTLP) endpoints over HTTP. Subscription filters give you near real-time delivery of log and trace events from CloudWatch to destinations such as Amazon Kinesis Data Streams, Amazon Data Fi",
+   "first": "2026-12-17T04:10:29.783Z",
+   "score": 4,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now support\"",
+    "+2 user steps \"you can\"",
+    "+1 plans/price/availability \"subscription\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "691c8eea"
   }
  },
  "devices": {
