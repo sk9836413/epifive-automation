@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-17T00:09:44.733Z",
+ "lastScan": "2026-12-17T00:43:59.289Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -6189,24 +6189,6 @@
    "update": "progress",
    "resultAt": "2026-12-13T19:22:24.473Z",
    "skipReason": "RADAR-SKIP: different incident (Azure Storage multi-region outage is not the Outlook.com sending problem covered by /blog/outlook-com-cant-send-email-ndr-december-2026; no Azure outage guide exists to"
-  },
-  "https://elevenlabs.io/blog/motorway": {
-   "title": "Motorway handles 30% of seller conversations autonomously with ElevenAgents",
-   "link": "https://elevenlabs.io/blog/motorway",
-   "source": "elevenlabs-blog",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-14T12:00:00.000Z",
-   "updated": null,
-   "summary": "How Motorway built Hattie, a conversational agent on ElevenAgents that routes seller conversations and hands over to specialists, resolving up to 30% autonomously.",
-   "first": "2026-12-14T00:43:55.711Z",
-   "score": -1,
-   "reasons": [
-    "-2 source elevenlabs-blog",
-    "+1 niche (agent)"
-   ],
-   "status": "below",
-   "hash": "34fc47ef"
   },
   "https://news.google.com/rss/articles/CBMiekFVX3lxTFA2UElVU3pGd0xNckYtZkItbDZXTVF6Q1lHak5QTFROczE3a2JuNUVxQUIzS29mdU9DNEd1TlVlWlZ1R2gxZDJ5cVFFX2taVDg2MHA5eTI5VURWZDZ0ZXlZdXlBZXFVdE1PT2Rtbm5PVHB3andiRjdlZ3Vn?oc=5": {
    "title": "Kotak Bank outage enters second day, disrupts UPI payments",
@@ -17205,6 +17187,141 @@
    ],
    "status": "below",
    "hash": "a4aae4d4"
+  },
+  "https://mc.merill.net/message/MC1566260": {
+   "title": "MC1566260: Video creation from a prompt in Microsoft Clipchamp: now in Video Hub, with an upgraded experience coming",
+   "link": "https://mc.merill.net/message/MC1566260",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-16T23:56:01.000Z",
+   "updated": null,
+   "summary": "Video creation from a prompt in Microsoft Clipchamp has moved to Clipchamp Home with an upgraded experience coming by February 2027. Users access it via the Microsoft 365 app launcher. Existing projects remain unchanged. Admin control updates and user communication are recommended; no new compliance",
+   "first": "2026-12-17T00:43:59.289Z",
+   "score": 0,
+   "reasons": [
+    "-2 source mc-merill",
+    "+2 niche (microsoft 365)"
+   ],
+   "status": "below",
+   "hash": "d31823b0"
+  },
+  "https://mc.merill.net/message/MC1596389": {
+   "title": "MC1596389: Microsoft 365 Copilot Workspaces: Skills and plugins",
+   "link": "https://mc.merill.net/message/MC1596389",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-16T23:52:38.000Z",
+   "updated": null,
+   "summary": "Microsoft 365 Copilot Workspaces will support skills and plugins, allowing users to run, create, and manage reusable tasks and approved plugins in workspace chats. Rollout starts late 2026, with general availability in January 2027. No admin action is needed; existing plugin and skill settings apply",
+   "first": "2026-12-17T00:43:59.289Z",
+   "score": 5,
+   "reasons": [
+    "-2 source mc-merill",
+    "+4 niche (copilot, microsoft 365)",
+    "+2 launch \"general availability\"",
+    "+1 plans/price/availability \"Rollout\""
+   ],
+   "status": "below",
+   "hash": "dfb60dc8"
+  },
+  "https://mc.merill.net/message/MC1596388": {
+   "title": "MC1596388: Microsoft Outlook for mobile and Mac: Prepare for meetings with Copilot from invitations",
+   "link": "https://mc.merill.net/message/MC1596388",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-16T23:50:46.000Z",
+   "updated": null,
+   "summary": "Outlook for iOS, Android, and Mac will add a Copilot card to meeting invitations, enabling users with a Microsoft 365 Copilot license to generate brief meeting summaries from related content. Rollout starts mid-January 2027, requiring no admin action. Users can also continue conversations in Copilot",
+   "first": "2026-12-17T00:43:59.289Z",
+   "score": 5,
+   "reasons": [
+    "-2 source mc-merill",
+    "+4 niche (copilot, microsoft 365, outlook, android)",
+    "+2 user steps \"Users can\"",
+    "+1 plans/price/availability \"Rollout\""
+   ],
+   "status": "below",
+   "hash": "cc89335b"
+  },
+  "https://mc.merill.net/message/MC1596385": {
+   "title": "MC1596385: Microsoft Outlook for iOS and iPadOS: View meeting details with the new calendar lock screen widget",
+   "link": "https://mc.merill.net/message/MC1596385",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-16T23:48:06.000Z",
+   "updated": null,
+   "summary": "Microsoft Outlook for iOS and iPadOS will introduce a lock screen calendar widget showing upcoming meeting details. Available from mid-January 2027, users must add it manually. Organizations can control widget visibility via Intune policies. No compliance issues identified; communication and documen",
+   "first": "2026-12-17T00:43:59.289Z",
+   "score": 2,
+   "reasons": [
+    "-2 source mc-merill",
+    "+4 niche (outlook, ipados, intune)"
+   ],
+   "status": "below",
+   "hash": "25c2c98e"
+  },
+  "https://mc.merill.net/message/MC1596381": {
+   "title": "MC1596381: Microsoft 365: Retirement of Highlights, Messages, and Files in profile cards",
+   "link": "https://mc.merill.net/message/MC1596381",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-16T23:44:59.000Z",
+   "updated": null,
+   "summary": "Microsoft 365 will retire the Files, Messages, and Highlights sections from profile cards in April 2027 to simplify the experience. These sections will be removed across apps, but files and messages remain accessible via search, and highlights via LinkedIn. No data or permissions will be affected.",
+   "first": "2026-12-17T00:43:59.289Z",
+   "score": 1,
+   "reasons": [
+    "-2 source mc-merill",
+    "+2 niche (microsoft 365)",
+    "+1 retirement/migration"
+   ],
+   "status": "below",
+   "hash": "4fc75a3f"
+  },
+  "https://mc.merill.net/message/MC1596378": {
+   "title": "MC1596378: Microsoft Edge: Apply pending updates when users are idle or away",
+   "link": "https://mc.merill.net/message/MC1596378",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-16T23:40:05.000Z",
+   "updated": null,
+   "summary": "Microsoft Edge will apply pending updates during user idle or away times when the RelaunchNotification policy is set to Smart, starting January 2027. This allows managed idle restarts with configurable notification periods. No action is needed from administrators before rollout.",
+   "first": "2026-12-17T00:43:59.289Z",
+   "score": -1,
+   "reasons": [
+    "-2 source mc-merill",
+    "+1 plans/price/availability \"rollout\""
+   ],
+   "status": "below",
+   "hash": "79c97c8"
+  },
+  "https://mc.merill.net/message/MC1596377": {
+   "title": "MC1596377: Microsoft Edge for macOS: Introducing Extended Stable channel support",
+   "link": "https://mc.merill.net/message/MC1596377",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-16T23:39:16.000Z",
+   "updated": null,
+   "summary": "Microsoft Edge for macOS will support an Extended Stable channel with an eight-week release cycle starting version 160, rolling out globally in January 2027. Administrators can opt in via the TargetChannel policy; no action is needed before rollout. Security updates continue even if feature updates ",
+   "first": "2026-12-17T00:43:59.289Z",
+   "score": 5,
+   "reasons": [
+    "-2 source mc-merill",
+    "+1 niche (macos)",
+    "+2 launch \"Introducing\"",
+    "+2 user steps \"opt in\"",
+    "+1 plans/price/availability \"rollout\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "3420315a"
   }
  },
  "devices": {
