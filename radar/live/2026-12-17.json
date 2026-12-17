@@ -2,7 +2,7 @@
  "date": "2026-12-17",
  "title": "Tech news today, 17 December 2026",
  "published": "2026-12-16T18:33:38.335Z",
- "updated": "2026-12-17T03:44:19.235Z",
+ "updated": "2026-12-17T06:10:36.317Z",
  "items": [
   {
    "id": "389d2a72",
@@ -755,7 +755,35 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "b32283e1",
+   "key": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+   "time": "2026-12-17T05:16:22.000Z",
+   "seen": "2026-12-17T06:10:36.317Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+   "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to bypass authentication and execute any requests as an administrator. Patches for the vulnerability",
+   "lines": [
+    "Reported by The Hacker News: A newly patched critical flaw in Fortinet FortiWeb is under active exploitation in the wild.",
+    "The flaw, tracked as CVE-2026-142383 with a CVSS score of 9.8, is a path traversal issue in the FortiWeb GUI component that could let a remote unauthenticated attacker bypass authentication and run requests as an administrator.",
+    "The flaw has been patched, so IT teams running FortiWeb should prioritize applying the fix. The headline reports that attackers planted admin backdoors that survive patching, so reviewing systems for signs of compromise is also worthwhile."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 13,
+   "story": null
   }
  ],
- "description": "26 technology updates from official sources, updated hourly: Hackers exploit critical FortiWeb flaw to create rogue admin accounts; Google launches new Gemini Titanium cyber model – and a ‘stricter’ tier for access; Hostelworld data breach exposes guest bookings, contact details."
+ "description": "27 technology updates from official sources, updated hourly: Hackers exploit critical FortiWeb flaw to create rogue admin accounts; Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching; Google launches new Gemini Titanium cyber model – and a ‘stricter’ tier for acces"
 }

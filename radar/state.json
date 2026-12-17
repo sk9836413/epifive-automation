@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-17T05:43:58.759Z",
+ "lastScan": "2026-12-17T06:10:36.317Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -17370,6 +17370,61 @@
    ],
    "status": "below",
    "hash": "5711a805"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html": {
+   "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-17T05:16:22.000Z",
+   "updated": null,
+   "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to b",
+   "first": "2026-12-17T06:10:36.317Z",
+   "score": 13,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"Hackers\"",
+    "+2 exploited \"Hackers Exploit\"",
+    "+5 critical flaw in widely used software \"Fortinet\" / \"Critical\"",
+    "+2 user action \"Patching\""
+   ],
+   "status": "queued",
+   "hash": "2215791d"
+  },
+  "https://zoho.com/blog/recruit/year-in-review-2026-zoho-recruit.html": {
+   "title": "The interview: Zoho Recruit in 2026",
+   "link": "https://www.zoho.com/blog/recruit/year-in-review-2026-zoho-recruit.html",
+   "source": "zoho-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-15T20:51:48.000Z",
+   "updated": null,
+   "summary": "Last December, Zoho Recruit applied for a job: Your ATS. We sent you our resume with everything we learned in 2025, and closed it with a promise of deeper intelligence, smoother connections, and sharper insights in 2026. A year later, it's time for the interview, and you're on the hiring panel. Belo",
+   "first": "2026-12-17T06:10:36.317Z",
+   "score": -3,
+   "reasons": [
+    "-3 corporate/announcement \"interview\""
+   ],
+   "status": "below",
+   "hash": "7ee919c0"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64209": {
+   "title": "Result of the 14-day Variable Rate Repo (VRR) auction held on December 17, 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64209",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-17T11:20:00.000Z",
+   "updated": null,
+   "summary": "Tenor 14-day Notified Amount (in ₹ crore) 75,000 Total amount of bids received (in ₹ crore) 76,777 Amount allotted (in ₹ crore) 75,004 Cut off Rate (%) 6.01 Weighted Average Rate (%) 6.02 Partial Allotment Percentage of bids received at cut off rate (%) 94.84 Ajit Prasad Deputy General Manager (Comm",
+   "first": "2026-12-17T06:10:36.317Z",
+   "score": -1,
+   "reasons": [
+    "-1 source rbi-press"
+   ],
+   "status": "below",
+   "hash": "73dc6f1e"
   }
  },
  "devices": {
