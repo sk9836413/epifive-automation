@@ -2,7 +2,7 @@
  "date": "2026-12-17",
  "title": "Tech news today, 17 December 2026",
  "published": "2026-12-16T18:33:38.335Z",
- "updated": "2026-12-17T13:44:02.653Z",
+ "updated": "2026-12-17T14:12:19.947Z",
  "items": [
   {
    "id": "389d2a72",
@@ -1287,7 +1287,35 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "0f926b89",
+   "key": "https://feeds.fortinet.com/~/977269583/0/fortinet/blog/threat-research~From-Edge-Device-to-Backdoor-Inside-a-MultiArchitecture-VShell-Campaign",
+   "time": "2026-12-17T14:00:00.000Z",
+   "seen": "2026-12-17T14:12:19.947Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign",
+   "summary": "FortiGuard Labs analyzes a campaign exploiting Tenda routers and DCN gateways to deploy VShell and m12-agent backdoors to gain file access, remote execution, and screen capture",
+   "lines": [
+    "FortiGuard Labs analyzed a multi-architecture campaign that exploits Tenda routers and DCN gateways to deploy VShell and m12-agent backdoors.",
+    "The backdoors give attackers file access, remote execution, and screen capture on compromised devices.",
+    "Because the campaign targets edge devices, IT teams that manage routers and gateways should note this threat."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Fortinet Threat Research",
+    "url": "https://feeds.fortinet.com/~/977269583/0/fortinet/blog/threat-research~From-Edge-Device-to-Backdoor-Inside-a-MultiArchitecture-VShell-Campaign"
+   },
+   "sourceId": "fortinet-threat",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "44 technology updates from official sources, updated hourly: Hackers exploit critical FortiWeb flaw to create rogue admin accounts; Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching; Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restric"
+ "description": "45 technology updates from official sources, updated hourly: Hackers exploit critical FortiWeb flaw to create rogue admin accounts; Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching; Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restric"
 }
