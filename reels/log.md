@@ -24,3 +24,4 @@
 - 2026-12-15 | windows-server-2028-preview-download-install-lab | ig-en: https://www.instagram.com/reel/Dg8xWKehqHB/
 - 2026-12-16 | windows-server-2028-vs-2025-should-you-upgrade | ig-en: https://www.instagram.com/reel/Dg_WSOehsBK/
 - 2026-12-17 | azure-budgets-cost-alerts-setup | ig-en: https://www.instagram.com/reel/DhB7DNLBCwN/
+- 2026-12-17 | meta-muse-india-launch-whatsapp-ios-price-set-up | ig-en: https://www.instagram.com/reel/DhB9oP4s6U8/
