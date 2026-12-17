@@ -2,7 +2,7 @@
  "date": "2026-12-18",
  "title": "Tech news today, 18 December 2026",
  "published": "2026-12-17T18:44:07.402Z",
- "updated": "2026-12-17T20:44:16.886Z",
+ "updated": "2026-12-17T21:13:37.645Z",
  "items": [
   {
    "id": "a61c9b10",
@@ -601,7 +601,65 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "4d321ba9",
+   "key": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+   "time": "2026-12-17T20:53:21.000Z",
+   "seen": "2026-12-17T21:13:37.645Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
+   "summary": "On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9.5 through 1.31.8 and is fixed in releases 1.31.9 (mainline) and 1.30.7 (stable). These vulnerabilities were identified by the following CVEs: CVE-2026-113425: NGINX ngx_mail_proxy_module vulnerability CVE-2026-121810: NGINX ngx_http_v3_module vulnerability CVE-2026-123007: NGINX ngx_http_v2_module vulnerability CVE-2026-123633: NGINX ngx_http_v2_module vulnerability CVE-2026-123634: NGINX resolver vulnerability For more information, see the nginx Security Advisories . This advisory will be upda",
+   "lines": [
+    "On November 18, 2026, nginx announced fixes for multiple critical vulnerabilities that could lead to remote code execution.",
+    "Fixes are in nginx releases 1.31.9 (mainline) and 1.30.7 (stable). Affected releases are 1.9.5 through 1.31.8.",
+    "The advisory lists CVE-2026-113425, CVE-2026-121810, CVE-2026-123007, CVE-2026-123633 and CVE-2026-123634, covering the mail proxy, HTTP/3, HTTP/2 and resolver modules.",
+    "Admins running nginx, or the Cisco products named in the advisory headline, should check their versions and plan upgrades."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Cisco Security Advisories (PSIRT)",
+    "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1"
+   },
+   "sourceId": "cisco-psirt",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 8,
+   "story": null
+  },
+  {
+   "id": "1f1a18eb",
+   "key": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+   "time": "2026-12-17T19:48:21.000Z",
+   "seen": "2026-12-17T21:13:37.645Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+   "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart",
+   "lines": [
+    "Reported by The Hacker News: A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker crash an application by sending it JSON, without logging in.",
+    "A privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server.",
+    "The Node.js project urges users on the 26 line to upgrade to version 26.15.1 and restart.",
+    "Teams running Node.js 26 applications that accept JSON input should prioritize this patch."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "21 technology updates from official sources, updated hourly: PHP fixes two critical RCE flaws in Apache mod_php; PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module; Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requ"
+ "description": "23 technology updates from official sources, updated hourly: PHP fixes two critical RCE flaws in Apache mod_php; PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module; Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requ"
 }

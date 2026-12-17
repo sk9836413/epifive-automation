@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-17T15:12:51.520Z",
+ "generated": "2026-12-17T21:14:04.191Z",
  "about": "Microsoft 365 / Azure / GitHub retirements for https://www.epifive.com/microsoft-365-retirements. Built by radar/retirements.mjs from official notices; see that file for sources and date rules.",
  "sources": {
-  "message-center": 112,
+  "message-center": 113,
   "azure": 80,
   "github": 3
  },
@@ -534,22 +534,6 @@
    "url": "https://admin.microsoft.com/#/MessageCenter/:/messages/MC1466302",
    "mirror": "https://mc.merill.net/message/MC1466302",
    "published": "2026-09-02T23:15:52Z",
-   "guide": null,
-   "firstSeen": "2026-11-19T04:58:43.152Z"
-  },
-  {
-   "id": "MC1469551",
-   "source": "message-center",
-   "product": "teams",
-   "title": "Teams admin center device state rules and health alerts retire; use Teams Rooms Pro Management portal",
-   "date": "2026-10-01",
-   "precision": "month",
-   "dateText": "General Availability (Worldwide, GCC): We will begin rolling out late October 2026 (previously late September) and expect to complete by late October 2026 (previously late September).",
-   "dateBasis": "stated",
-   "affected": "Admins who currently use the Device state rule in the Teams admin center to monitor Teams device health, and anyone who receives the resulting offline-device alerts in Teams or via webhook.",
-   "url": "https://admin.microsoft.com/#/MessageCenter/:/messages/MC1469551",
-   "mirror": "https://mc.merill.net/message/MC1469551",
-   "published": "2026-09-09T00:41:05Z",
    "guide": null,
    "firstSeen": "2026-11-19T04:58:43.152Z"
   },
@@ -1878,7 +1862,7 @@
    "url": "https://admin.microsoft.com/#/MessageCenter/:/messages/MC1509780",
    "mirror": "https://mc.merill.net/message/MC1509780",
    "published": "2026-10-15T22:53:41Z",
-   "guide": null,
+   "guide": "intune-cname-autodiscovery-windows-mdm-enrollment-ends",
    "firstSeen": "2026-11-19T04:58:43.152Z"
   },
   {
@@ -1976,6 +1960,22 @@
    "mirror": "https://mc.merill.net/message/MC1467356",
    "published": "2026-09-04T22:41:09Z",
    "guide": "edge-manifest-v2-extensions-retirement-2027-admin-guide",
+   "firstSeen": "2026-11-19T04:58:43.152Z"
+  },
+  {
+   "id": "MC1469551",
+   "source": "message-center",
+   "product": "teams",
+   "title": "Teams admin center device state rules and health alerts retire; use Teams Rooms Pro Management portal",
+   "date": "2027-01-01",
+   "precision": "month",
+   "dateText": "Worldwide and GCC: The device state rule in the Teams admin center (TAC) is getting deprecated for certain customers and will be completely deprecated for all as early as January 2027.",
+   "dateBasis": "stated",
+   "affected": "Admins who currently use the Device state rule in the Teams admin center to monitor Teams device health, and anyone who receives the resulting offline-device alerts in Teams or via webhook.",
+   "url": "https://admin.microsoft.com/#/MessageCenter/:/messages/MC1469551",
+   "mirror": "https://mc.merill.net/message/MC1469551",
+   "published": "2026-09-09T00:41:05Z",
+   "guide": null,
    "firstSeen": "2026-11-19T04:58:43.152Z"
   },
   {
