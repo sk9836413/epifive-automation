@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-17T16:12:58.797Z",
+ "lastScan": "2026-12-17T16:43:57.481Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -17959,6 +17959,65 @@
    ],
    "status": "below",
    "hash": "f1447b17"
+  },
+  "https://bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php": {
+   "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+   "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-17T16:38:25.000Z",
+   "updated": null,
+   "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
+   "first": "2026-12-17T16:43:57.481Z",
+   "score": 13,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+2 vulnerability \"flaws\"",
+    "+5 critical flaw in widely used software \"PHP\" / \"critical\"",
+    "+2 user action \"fixes\"",
+    "+1 category (Security)",
+    "+2 corroborated by thn (php)",
+    "same incident as \"PHP Patches Five Critical Flaws, Including Two Decades-Old A\""
+   ],
+   "status": "duplicate",
+   "hash": "6bfa5ed4"
+  },
+  "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga": {
+   "title": "GitHub Code Quality checks billing before you enable it",
+   "link": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga/",
+   "source": "github-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-17T16:20:31.000Z",
+   "updated": null,
+   "summary": "On GitHub Team and GitHub Enterprise Cloud, you now need billing set up for your organization or enterprise to enable GitHub Code Quality on private or internal repositories. This check leaves existi… The post GitHub Code Quality checks billing before you enable it appeared first on The GitHub Blog ",
+   "first": "2026-12-17T16:43:57.481Z",
+   "score": 1,
+   "reasons": [
+    "-1 source github-changelog",
+    "+2 user steps \"enable\""
+   ],
+   "status": "below",
+   "hash": "54b5f00b"
+  },
+  "https://docker.com/blog/docker-sandboxes-built-in-inference": {
+   "title": "Docker Sandboxes Now Come with Built-in Inference",
+   "link": "https://www.docker.com/blog/docker-sandboxes-built-in-inference/",
+   "source": "docker-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-17T16:30:00.000Z",
+   "updated": null,
+   "summary": "Docker Sandboxes now offer built-in inference: open-weight models, no API keys, and a new sbx+ plan that bundles isolation, compute, and inference.",
+   "first": "2026-12-17T16:43:57.481Z",
+   "score": 0,
+   "reasons": [
+    "-1 source docker-blog",
+    "+1 plans/price/availability \"plan\""
+   ],
+   "status": "below",
+   "hash": "3bb64bad"
   }
  },
  "devices": {
@@ -18085,9 +18144,9 @@
    ],
    "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
    "outlets": [
+    "CNBC",
     "TechCrunch",
-    "ZDNet",
-    "NDTV"
+    "ZDNet"
    ],
    "techmeme": false,
    "category": "launch",
