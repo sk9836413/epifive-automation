@@ -2,7 +2,7 @@
  "date": "2026-12-17",
  "title": "Tech news today, 17 December 2026",
  "published": "2026-12-16T18:33:38.335Z",
- "updated": "2026-12-17T00:43:59.289Z",
+ "updated": "2026-12-17T01:09:51.140Z",
  "items": [
   {
    "id": "389d2a72",
@@ -640,7 +640,35 @@
    "ai": null,
    "score": 4,
    "story": null
+  },
+  {
+   "id": "d45b020d",
+   "key": "https://techcommunity.microsoft.com/t5/exchange-team-blog/reminder-smtp-auth-basic-authentication-will-be-disabled-by/ba-p/4583078",
+   "time": "2026-12-16T20:56:26.000Z",
+   "seen": "2026-12-17T01:09:51.140Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Reminder: SMTP AUTH Basic Authentication Will Be Disabled by Default Soon",
+   "summary": "Earlier this year, we announced the upcoming change to Basic authentication for SMTP AUTH in Exchange Online: Updated Exchange Online SMTP AUTH Basic Authentication Deprecation Timeline . We are sharing this reminder to help customers prepare before enforcement begins. The change will begin rolling out toward the end of January 2027. This will be a slow, gradual rollout rather than a change applied to all tenants and traffic at once. Check whether you are still using Basic authentication Use the SMTP AUTH Clients Submission report in the Exchange Admin Center (EAC) to identify accounts that are still using Basic authentication for SMTPAUTH client submission. Review the report now if you have",
+   "lines": [
+    "The Exchange Team reminded customers that Basic authentication for SMTP AUTH in Exchange Online will be disabled by default soon.",
+    "The change will begin rolling out toward the end of January 2027, as a slow, gradual rollout rather than one applied to all tenants and traffic at once.",
+    "IT admins can use the SMTP AUTH Clients Submission report in the Exchange Admin Center to find accounts still using Basic authentication for SMTP AUTH client submission and review them before enforcement begins."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Tech Community: Exchange Team Blog",
+    "url": "https://techcommunity.microsoft.com/t5/exchange-team-blog/reminder-smtp-auth-basic-authentication-will-be-disabled-by/ba-p/4583078"
+   },
+   "sourceId": "tc-exchange",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 5,
+   "story": null
   }
  ],
- "description": "22 technology updates from official sources, updated hourly: Hackers exploit critical FortiWeb flaw to create rogue admin accounts; Google launches new Gemini Titanium cyber model – and a ‘stricter’ tier for access; Hostelworld data breach exposes guest bookings, contact details."
+ "description": "23 technology updates from official sources, updated hourly: Hackers exploit critical FortiWeb flaw to create rogue admin accounts; Google launches new Gemini Titanium cyber model – and a ‘stricter’ tier for access; Hostelworld data breach exposes guest bookings, contact details."
 }
