@@ -23,3 +23,4 @@
 - 2026-12-14 | windows-server-2028-preview-whats-new | ig-en: https://www.instagram.com/reel/Dg6MpQfv87A/
 - 2026-12-15 | windows-server-2028-preview-download-install-lab | ig-en: https://www.instagram.com/reel/Dg8xWKehqHB/
 - 2026-12-16 | windows-server-2028-vs-2025-should-you-upgrade | ig-en: https://www.instagram.com/reel/Dg_WSOehsBK/
+- 2026-12-17 | azure-budgets-cost-alerts-setup | ig-en: https://www.instagram.com/reel/DhB7DNLBCwN/
