@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-17T03:10:10.781Z",
+ "lastScan": "2026-12-17T03:44:19.235Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1217,27 +1217,6 @@
    "slug": "connector-analytics-retirement-m365-admin-center",
    "resultAt": "2026-12-03T04:54:03.767Z"
   },
-  "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt": {
-   "title": "Bringing dots to more people in ChatGPT",
-   "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-   "source": "openai-news",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-02T00:00:00.000Z",
-   "updated": null,
-   "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-   "first": "2026-12-03T03:43:44.046Z",
-   "score": 9,
-   "reasons": [
-    "+2 source openai-news",
-    "+3 niche (chatgpt)",
-    "+2 launch \"now available\"",
-    "+2 category (Product)"
-   ],
-   "status": "parked",
-   "hash": "847691d4",
-   "parkedAt": "2026-12-03T13:15:01.503Z"
-  },
   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate": {
    "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
@@ -1267,214 +1246,6 @@
    "attempts": 1,
    "slug": "gemini-4-live-translate-set-up-pricing",
    "resultAt": "2026-12-03T03:53:53.239Z"
-  },
-  "https://bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people": {
-   "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
-   "link": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-02T22:32:39.000Z",
-   "updated": null,
-   "summary": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]",
-   "first": "2026-12-03T03:43:44.046Z",
-   "score": 8,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+3 incident \"breach\"",
-    "+2 large scale \"3.3 million\"",
-    "+1 user data or credentials exposed",
-    "+1 category (Security)"
-   ],
-   "status": "below",
-   "hash": "8334e932"
-  },
-  "https://bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data": {
-   "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
-   "link": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-02T19:30:57.000Z",
-   "updated": null,
-   "summary": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]",
-   "first": "2026-12-03T03:43:44.046Z",
-   "score": 6,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+3 incident \"breach\"",
-    "+1 user data or credentials exposed",
-    "+1 category (Security, Artificial Intelligence)"
-   ],
-   "status": "below",
-   "hash": "b9d89a4a"
-  },
-  "https://bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults": {
-   "title": "pCloud confirms hackers accessed encrypted password vaults",
-   "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-02T16:06:23.000Z",
-   "updated": null,
-   "summary": "pCloud Pass has notified users that encrypted copies of their vault data were exposed during the recently disclosed cyberattack. [...]",
-   "first": "2026-12-03T03:43:44.046Z",
-   "score": 6,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+3 incident \"hackers\"",
-    "+1 user data or credentials exposed",
-    "+1 category (Security)"
-   ],
-   "status": "below",
-   "hash": "d1610086"
-  },
-  "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html": {
-   "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
-   "link": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-02T15:30:43.000Z",
-   "updated": null,
-   "summary": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85 flaws the company disclosed yesterday in the quarterly release's security notes, and a device is prote",
-   "first": "2026-12-03T03:43:44.046Z",
-   "score": 10,
-   "reasons": [
-    "+1 source thn",
-    "+2 vulnerability \"Flaws\"",
-    "+4 major platform (google, android)",
-    "+2 user action \"Fixes\"",
-    "+1 autocomplete (3)"
-   ],
-   "status": "expired",
-   "hash": "a0c5df2d"
-  },
-  "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html": {
-   "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
-   "link": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-02T14:57:04.000Z",
-   "updated": null,
-   "summary": "Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker to seize control of affected devices and access sensitive information. The vulnerabilities are listed",
-   "first": "2026-12-03T03:43:44.046Z",
-   "score": 8,
-   "reasons": [
-    "+1 source thn",
-    "+3 incident \"Flaws\"",
-    "+2 exploited \"exploited\"",
-    "+2 user action \"Patches\""
-   ],
-   "status": "below",
-   "hash": "ba04883f"
-  },
-  "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html": {
-   "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
-   "link": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-02T13:30:23.000Z",
-   "updated": null,
-   "summary": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution. The vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0), has been codenamed Django4she",
-   "first": "2026-12-03T03:43:44.046Z",
-   "score": 10,
-   "reasons": [
-    "+1 source thn",
-    "+2 vulnerability \"Vulnerability\"",
-    "+5 critical flaw in widely used software \"Django4Shell\" / \"Django4Shell\"",
-    "+2 user action \"fix\""
-   ],
-   "status": "expired",
-   "hash": "f3fcb2d4"
-  },
-  "https://githubstatus.com/incidents/121bhnw0ptrb": {
-   "title": "Incident with Webhooks and Actions",
-   "link": "https://www.githubstatus.com/incidents/121bhnw0ptrb",
-   "source": "status-github",
-   "topic": "ai-engineering",
-   "category": "outage",
-   "date": "2026-12-02T16:26:01.671Z",
-   "updated": "2026-12-02T20:51:24.555Z",
-   "summary": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
-   "first": "2026-12-03T03:43:44.046Z",
-   "score": 11,
-   "reasons": [
-    "+6 status-page incident \"resolved\"",
-    "+3 major platform (github)",
-    "+2 large incident (impact critical, 4 service(s))",
-    "resolved or retrospective: may update an existing outage guide, never a new one"
-   ],
-   "status": "resolved",
-   "hash": "b6fe0c1",
-   "families": [
-    "github"
-   ]
-  },
-  "https://ai.google.dev/gemini-api/docs/changelog#2026-12-02-gemini-4-live-gemini-4-live": {
-   "title": "Gemini 4 Live (gemini-4-live)",
-   "link": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-02-gemini-4-live-gemini-4-live",
-   "source": "gemini-api-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-02T12:00:00.000Z",
-   "updated": null,
-   "summary": "Released Gemini 4 Live (gemini-4-live) on the Gemini Live API. It unifies fast default dialogue and deeper background reasoning on one endpoint. Omit thinking_level (or set MINIMAL) for over 3x faster Time to First Audio than Gemini 3.8 Live. Set thinking_level to LOW, MEDIUM, or HIGH for multi-step",
-   "first": "2026-12-03T03:43:44.046Z",
-   "score": 3,
-   "reasons": [
-    "+2 niche (gemini)",
-    "+1 plans/price/availability \"Tier\"",
-    "same story as \"Introducing Gemini 4 Live and Gemini 4 Live Translate\""
-   ],
-   "status": "duplicate",
-   "hash": "981fc3d4",
-   "story": "ai:gemini 4 live:release",
-   "post": "gemini-api-tool-retrieval-set-up"
-  },
-  "https://ai.google.dev/gemini-api/docs/changelog#2026-12-02-gemini-4-live-translate-gemini-4-live-translate": {
-   "title": "Gemini 4 Live Translate (gemini-4-live-translate)",
-   "link": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-02-gemini-4-live-translate-gemini-4-live-translate",
-   "source": "gemini-api-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-02T12:00:00.000Z",
-   "updated": null,
-   "summary": "Released Gemini 4 Live Translate (gemini-4-live-translate) on the Gemini Live API for real-time speech-to-speech translation across more than 70 languages (4,900+ language pairs). Initial wait time drops roughly in half compared to Gemini 3.5 Live Translate, starting in under two seconds. This relea",
-   "first": "2026-12-03T03:43:44.046Z",
-   "score": 3,
-   "reasons": [
-    "+2 niche (gemini)",
-    "+1 plans/price/availability \"pricing\"",
-    "same story as \"Introducing Gemini 4 Live and Gemini 4 Live Translate\""
-   ],
-   "status": "duplicate",
-   "hash": "32ce7f96",
-   "story": "ai:gemini 4 live:release",
-   "post": "gemini-api-tool-retrieval-set-up"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery": {
-   "title": "Amazon SES introduces Global Shared Delivery for improved deliverability across AWS Regions",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-02T08:00:00.000Z",
-   "updated": null,
-   "summary": "Amazon Simple Email Service (SES) today announces Global Shared Delivery, a new capability that lets your email benefit from warmed shared IP addresses that SES operates across AWS Regions. This gives your email better inbox placement and deliverability that scales with your sending, automatically a",
-   "first": "2026-12-03T03:43:44.046Z",
-   "score": 6,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+4 niche (outlook, gmail)",
-    "+2 launch \"introduces\"",
-    "+1 plans/price/availability \"Regions\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "e7262c55"
   },
   "https://bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync": {
    "title": "Microsoft: November Windows updates break Autodesk cloud sync",
@@ -6213,23 +5984,6 @@
     "upi",
     "kotak"
    ]
-  },
-  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64190": {
-   "title": "Money Market Operations as on December 11, 2026",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64190",
-   "source": "rbi-press",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-12-14T09:00:00.000Z",
-   "updated": null,
-   "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 7,40,457.44 5.83 4.50-7.75 I. Call Money 12,124.17 5.89 4.80-5.95 II. Triparty Repo 5,26,065.15 5.82 5.43-6.00 III. Market Repo 1,92,683.62 5.83 4",
-   "first": "2026-12-14T03:43:55.969Z",
-   "score": -1,
-   "reasons": [
-    "-1 source rbi-press"
-   ],
-   "status": "below",
-   "hash": "4f91c56f"
   },
   "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNVlpBdmRES0pzYndzNGNUM0tPM0NiSmFaSS1wZTBuTkhOYlQzeVR4OGZyaUNjeHVBNXc5ckQtUVFnOVdYRmdpYVFsTU9oQ19RaHVZR0laX09ITzliVm03eTFfUDhCUnRlalMxVlcyOURTNlBFcjNZb3FiTlFiMmZtQWsydE80Y2RtR25VT0RCTnZEMUViVWpTcG1VUHVwNkpZZ2xQWGQwcFV6QkRqU1RhRVhKYkZmYnJwZ2d5YkREazR0MWtfUG1kaDM0WlJQUmV0cVdfeVV3Z0FnYUtxb0pvRXdBWTlwZmtDc3ZaTzlmT2hZUTRjcG5sMTBvQdIBgAJBVV95cUxNM0lkSGQ0N0NrNWxndFlhRzJYd3RXQkZOUGtiQVlPTGd1YmxkZHVhSWppS0xaTjYyb2pDT19FeHdFRnN4RFlWMmxzNXl6ZEEzU21TWC1xYkw1ZVl6SmpYNTl2VWtwanZoU3RZTlkxbHJyN3ltZU5tczgxaXh2cy1DckQyT3NtTG5MT3h0SUVTZ0duZjB1Q3FpYWhCdTlRTVRPNHVMV2V6RFRMaVJjcDRPM2tSblNHUHprbGg1NmIwemYwazJyeUZ6QThJa200aTVjQ1dvb0MzU0lQVFFfU3NZVlQ5cVN1cUd1a0dlLWxhUy1sVVlOaWJJaUlzVVR1QVVt?oc=5": {
    "title": "Kotak Bank outage: Net banking, UPI and mobile apps hit; what customers need to know",
@@ -17521,6 +17275,61 @@
    ],
    "status": "below",
    "hash": "fe19f021"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64207": {
+   "title": "Money Market Operations as on December 16, 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64207",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-17T09:00:00.000Z",
+   "updated": null,
+   "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 7,22,002.23 6.02 4.80-6.50 I. Call Money 16,684.68 6.02 4.80-6.15 II. Triparty Repo 5,12,299.35 6.01 5.76-6.50 III. Market Repo 1,83,366.40 6.03 5",
+   "first": "2026-12-17T03:44:19.235Z",
+   "score": -1,
+   "reasons": [
+    "-1 source rbi-press"
+   ],
+   "status": "below",
+   "hash": "4df7185b"
+  },
+  "https://salesforce.com/blog/design-hierarchical-agent-networks": {
+   "title": "Design Hierarchical Agent Networks That Scale",
+   "link": "https://www.salesforce.com/blog/design-hierarchical-agent-networks/",
+   "source": "salesforce-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-17T03:41:39.000Z",
+   "updated": null,
+   "summary": "Learn how to eliminate context bloat, align multi-tier AI agents to business capabilities and govern with Agent Fabric.",
+   "first": "2026-12-17T03:44:19.235Z",
+   "score": 3,
+   "reasons": [
+    "-1 source salesforce-blog",
+    "+1 niche (agent)",
+    "+2 user steps \"how to\"",
+    "+1 plans/price/availability \"tier\""
+   ],
+   "status": "below",
+   "hash": "16d65943"
+  },
+  "https://salesforce.com/blog/personal-agent-protocol-gateway": {
+   "title": "Connect Customers’ Personal Agents to Salesforce With a Gateway",
+   "link": "https://www.salesforce.com/blog/personal-agent-protocol-gateway/",
+   "source": "salesforce-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-17T03:20:03.000Z",
+   "updated": null,
+   "summary": "Learn how the Personal Agent Protocol works, why to add a gateway, and what your org sees when a customer's personal agent acts.",
+   "first": "2026-12-17T03:44:19.235Z",
+   "score": 0,
+   "reasons": [
+    "-1 source salesforce-blog",
+    "+1 niche (agents)"
+   ],
+   "status": "below",
+   "hash": "c0de4830"
   }
  },
  "devices": {
