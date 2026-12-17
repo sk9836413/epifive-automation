@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-17T08:44:12.047Z",
+ "lastScan": "2026-12-17T09:11:03.240Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -17468,6 +17468,31 @@
    ],
    "status": "below",
    "hash": "df697d50"
+  },
+  "https://geekwire.com/2026/microsoft-says-its-own-security-scan-set-off-sundays-azure-storage-outage": {
+   "title": "Microsoft says an internal security scan triggered a dormant bug that caused Sunday's Azure outage, disrupting flights, school software, and business apps",
+   "link": "https://www.geekwire.com/2026/microsoft-says-its-own-security-scan-set-off-sundays-azure-storage-outage/",
+   "source": "techmeme",
+   "topic": "microsoft-365",
+   "category": "outage",
+   "date": "2026-12-17T08:50:02.000Z",
+   "updated": null,
+   "summary": "An internal Microsoft security scan led to the Azure outage that disrupted flights, school software and business apps on Sunday …",
+   "first": "2026-12-17T09:11:03.240Z",
+   "score": 9,
+   "reasons": [
+    "+6 outage \"outage\"",
+    "+3 major platform (microsoft)",
+    "backlog saas-outage-plan-small-business-microsoft-365-jira-slack-down-one-page-us",
+    "covered by /blog/azure-storage-outage-december-2026-what-to-do"
+   ],
+   "status": "duplicate",
+   "hash": "e0bcf6ca",
+   "families": [
+    "microsoft"
+   ],
+   "backlog": "saas-outage-plan-small-business-microsoft-365-jira-slack-down-one-page-us",
+   "post": "azure-storage-outage-december-2026-what-to-do"
   }
  },
  "devices": {
