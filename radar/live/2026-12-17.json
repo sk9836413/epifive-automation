@@ -2,7 +2,7 @@
  "date": "2026-12-17",
  "title": "Tech news today, 17 December 2026",
  "published": "2026-12-16T18:33:38.335Z",
- "updated": "2026-12-17T10:44:03.112Z",
+ "updated": "2026-12-17T11:43:58.269Z",
  "items": [
   {
    "id": "389d2a72",
@@ -1108,7 +1108,70 @@
    ],
    "score": 8,
    "story": "outage:bank-in"
+  },
+  {
+   "id": "d6110fa9",
+   "key": "https://bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited",
+   "time": "2026-12-17T11:19:46.000Z",
+   "seen": "2026-12-17T11:43:58.269Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+   "summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
+   "lines": [
+    "Reported by BleepingComputer: Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver.",
+    "The flaw, referred to as IIS2Bleed, was recently patched.",
+    "IT teams running affected Windows systems may want to confirm the patch is installed, since the flaw is now being exploited."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 12,
+   "story": null
+  },
+  {
+   "id": "0916023e",
+   "key": "https://gsmarena.com/vivo_v80_india_price_sale_date-news-75946.php",
+   "time": "2026-12-17T11:19:02.000Z",
+   "seen": "2026-12-17T11:43:58.269Z",
+   "kind": "device",
+   "tier": 2,
+   "headline": "vivo V80 FE launched in India",
+   "summary": "The vivo V80 FE, unveiled earlier this month, debuted in India today. It comes in Canyon Red, Mist Green, and Space Black, with two memory configurations - 8GB/128GB and 8GB/256GB - priced at INR52,999 and INR59,999, respectively. vivo V80 FE's color options The vivo V80 FE will go on sale in India starting December 23 through vivo's Indian website, Flipkart, Amazon.in, and partner retail stores. It is also available for pre-booking. The vivo V80 FE is powered by the Dimensity 7400-Turbo SoC, runs Android 17-based OriginOS 7, and features a 6.59\" 120Hz AMOLED display with a...",
+   "lines": [
+    "Reported by GSMArena news: vivo launched the V80 FE in India. It comes in Canyon Red, Mist Green, and Space Black, with 8GB/128GB and 8GB/256GB memory configurations.",
+    "Priced at INR52,999 for 8GB/128GB and INR59,999 for 8GB/256GB. Sales start December 23 through vivo's Indian website, Flipkart, Amazon.in, and partner retail stores, and pre-booking is open.",
+    "The phone is powered by the Dimensity 7400-Turbo SoC, runs Android 17-based OriginOS 7, and has a 6.59-inch 120Hz AMOLED display.",
+    "Business users buying devices for staff in India may compare these configurations and prices."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "GSMArena news",
+    "url": "https://www.gsmarena.com/vivo_v80_india_price_sale_date-news-75946.php"
+   },
+   "sourceId": "gsmarena-news",
+   "sourceMax": 3,
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": {
+    "model": "vivo V80 FE",
+    "brand": "vivo",
+    "category": "phone",
+    "key": "vivo v80 fe"
+   },
+   "ai": null,
+   "score": 8,
+   "story": "device:vivo v80 fe"
   }
  ],
- "description": "38 technology updates from official sources, updated hourly: Hackers exploit critical FortiWeb flaw to create rogue admin accounts; Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching; Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restric"
+ "description": "40 technology updates from official sources, updated hourly: Hackers exploit critical FortiWeb flaw to create rogue admin accounts; Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching; Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restric"
 }

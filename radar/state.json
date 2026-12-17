@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-17T11:11:21.655Z",
+ "lastScan": "2026-12-17T11:43:58.269Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -7280,23 +7280,6 @@
     "kotak"
    ],
    "post": "kotak-bank-outage-december-2026-what-to-do"
-  },
-  "https://news.sap.com/2026/12/ceec-moves-to-sap-cloud-erp-sap-grow-fast": {
-   "title": "CEEC Moves to SAP Cloud ERP and Becomes Brazil’s First SAP GROW Fast Customer",
-   "link": "https://news.sap.com/2026/12/ceec-moves-to-sap-cloud-erp-sap-grow-fast/",
-   "source": "sap-news",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-14T11:15:00.000Z",
-   "updated": null,
-   "summary": "CEEC joined forces with SAP AppHaus Network partner Exed Consulting for the project.",
-   "first": "2026-12-14T11:43:57.935Z",
-   "score": -1,
-   "reasons": [
-    "-1 source sap-news"
-   ],
-   "status": "below",
-   "hash": "f05bf2d4"
   },
   "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMDZZWXFIcUN5MDBSU0tLTG1Gd3AxT21TcEhIRHJGb0pyblRIajJ1V3l6VTFPRDAyMFVNY2ZjdEY2d2JKMnF4WU14aTNNSXJGTVRQRXdiYWVYYzJKRXZzeXY2M1pmX1lyMFBmVWxwVG9YYW56RFdnWnJJaGkxOVZuMHh5OGwzdFVjYWREQ1lxdmR1YV9hTWZLa0hsMm1NcTJId2NaQzRB0gGrAUFVX3lxTE5IUjZmcXV5cUh2eTRyZUNTQWxRWGQ4c0tQd1lERVJYLXFWc0JBT0xJZTZ5UXlXRG9vWXhDaW1LNXotMGhCX3VmMm9LN2l3SzcyNlM5a1E2RWFUVVNxclNjUEpsWl81RURLRlhvWF9mZHFuRlhTWXpONGt1M3VPNndKeHUzQzBERGNJSEptRVI1UXVRV1Q0Mm9xMEl2VnZjM2UwLS15WHFyM2RiRQ?oc=5": {
    "title": "Kotak Mahindra Bank Outage: UPI, Net Banking Impacted",
@@ -17623,6 +17606,64 @@
     "bank-in"
    ],
    "post": "kotak-bank-outage-december-2026-what-to-do"
+  },
+  "https://bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited": {
+   "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-17T11:19:46.000Z",
+   "updated": null,
+   "summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
+   "first": "2026-12-17T11:43:58.269Z",
+   "score": 12,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+3 incident \"flaw\"",
+    "+3 major platform (windows)",
+    "+2 exploited \"exploited\"",
+    "+2 user action \"patched\"",
+    "+1 category (Microsoft, Security)"
+   ],
+   "status": "queued",
+   "hash": "5c02424f"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64212": {
+   "title": "Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 – The Gauhati Co-operative Urban Bank Ltd., Guwahati – Extension of period",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64212",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-17T17:00:00.000Z",
+   "updated": null,
+   "summary": "The Reserve Bank of India issued Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 to The Gauhati Co-operative Urban Bank Ltd., Guwahati vide Directive No.GWH.DOS.ADM.No.S233/01-10-101/2025-2026 dated December 17, 2025 for a period of six months up to close of bus",
+   "first": "2026-12-17T11:43:58.269Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"India\""
+   ],
+   "status": "below",
+   "hash": "74027f6c"
+  },
+  "https://news.sap.com/2026/12/sap-expands-success-plan-ai-portfolio": {
+   "title": "From AI Adoption to Autonomous Operations: SAP Expands Its Success Plan AI Portfolio",
+   "link": "https://news.sap.com/2026/12/sap-expands-success-plan-ai-portfolio/",
+   "source": "sap-news",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-17T11:15:00.000Z",
+   "updated": null,
+   "summary": "Advanced Success Plan customers now have access to 17 AI services spanning the full life cycle.",
+   "first": "2026-12-17T11:43:58.269Z",
+   "score": 0,
+   "reasons": [
+    "-1 source sap-news",
+    "+1 plans/price/availability \"Plan\""
+   ],
+   "status": "below",
+   "hash": "7f4ba86f"
   }
  },
  "devices": {
