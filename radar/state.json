@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-17T17:44:07.302Z",
+ "lastScan": "2026-12-17T18:12:57.426Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1301,87 +1301,6 @@
    "attempts": 1,
    "slug": "windows-11-pxhlpa64-sys-boot-failure-fix",
    "resultAt": "2026-12-03T19:54:00.732Z"
-  },
-  "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code": {
-   "title": "Understanding the business value of Claude Code",
-   "link": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
-   "source": "claude-articles",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-03T12:00:00.000Z",
-   "updated": null,
-   "summary": "We share findings from the IDC study, sponsored by Anthropic, of how four enterprises use Claude Code across the software development life cycle and the value they have realized.",
-   "first": "2026-12-03T17:44:10.267Z",
-   "score": 7,
-   "reasons": [
-    "+1 source claude-articles",
-    "+3 niche (claude, agents)",
-    "+2 user steps \"how to\"",
-    "+1 plans/price/availability \"$4\""
-   ],
-   "status": "below",
-   "hash": "3a879afc"
-  },
-  "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html": {
-   "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
-   "link": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-03T17:43:10.000Z",
-   "updated": null,
-   "summary": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action. The one requirement is network access to the controller's online services, the in",
-   "first": "2026-12-03T17:44:10.267Z",
-   "score": 6,
-   "reasons": [
-    "+1 source thn",
-    "+3 incident \"Hackers\"",
-    "+2 user action \"fixed\""
-   ],
-   "status": "below",
-   "hash": "cba954fb"
-  },
-  "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html": {
-   "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
-   "link": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-03T17:04:49.000Z",
-   "updated": null,
-   "summary": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and poin",
-   "first": "2026-12-03T17:44:10.267Z",
-   "score": 9,
-   "reasons": [
-    "+1 source thn",
-    "+3 incident \"Stealing\"",
-    "+4 major platform (github, claude, windows)",
-    "+1 user data or credentials exposed"
-   ],
-   "status": "below",
-   "hash": "4e9d06e9"
-  },
-  "https://ai.google.dev/gemini-api/docs/changelog#2026-12-03-mid-conversation-system-instructions-public-previe": {
-   "title": "Mid-conversation system instructions (Public Preview)",
-   "link": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-03-mid-conversation-system-instructions-public-previe",
-   "source": "gemini-api-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-03T12:00:00.000Z",
-   "updated": null,
-   "summary": "The Interactions API now supports system_input steps (v1beta). Send new system instructions or update function tools (added_tools and removed_tools) mid-conversation without invalidating the prompt cache. Mid-conversation system instructions work with Gemini 4 models (gemini-4-carbon, gemini-4-neon,",
-   "first": "2026-12-03T17:44:10.267Z",
-   "score": 11,
-   "reasons": [
-    "+2 niche (gemini)",
-    "+2 launch \"now supports\"",
-    "+7 flagship AI model (Gemini 4)",
-    "covered by /blog/gemini-api-tool-retrieval-set-up"
-   ],
-   "status": "duplicate",
-   "hash": "2038d275",
-   "story": "ai:gemini 4:release",
-   "post": "gemini-api-tool-retrieval-set-up"
   },
   "https://blog.google/innovation-and-ai/technology/health/medgemma-2": {
    "title": "Introducing MedGemma 2: our most advanced open model for healthcare",
@@ -11485,7 +11404,7 @@
     "+2 user steps \"Users can\"",
     "+1 autocomplete (10)"
    ],
-   "status": "queued",
+   "status": "expired",
    "hash": "29c3471a"
   },
   "https://workspaceupdates.googleblog.com/2026/12/expanded-nested-filtering-across-google-Workspace-log-events-in-the-Admin-console.html": {
@@ -18081,6 +18000,250 @@
    ],
    "status": "below",
    "hash": "2ad6dd14"
+  },
+  "https://claude.com/resources/articles/talk-instead-of-type": {
+   "title": "Talk instead of type with Claude in more apps and languages",
+   "link": "https://claude.com/resources/articles/talk-instead-of-type",
+   "source": "claude-articles",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-17T12:00:00.000Z",
+   "updated": null,
+   "summary": "Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.",
+   "first": "2026-12-17T18:12:57.426Z",
+   "score": 9,
+   "reasons": [
+    "+1 source claude-articles",
+    "+4 niche (iphone, android, claude, windows)",
+    "+2 user steps \"You can\"",
+    "+1 plans/price/availability \"Free\"",
+    "+1 autocomplete (3)"
+   ],
+   "status": "below",
+   "hash": "b57c2dbb"
+  },
+  "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start": {
+   "title": "The path to an AI-native SDLC: where and how to start",
+   "link": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+   "source": "claude-articles",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-17T12:00:00.000Z",
+   "updated": null,
+   "summary": "The prerequisites and three steps for getting started: agree on targets, find your biggest bottleneck, and fix it with one team.",
+   "first": "2026-12-17T18:12:57.426Z",
+   "score": 7,
+   "reasons": [
+    "+1 source claude-articles",
+    "+3 niche (claude, agents)",
+    "+2 user steps \"how to\"",
+    "+1 plans/price/availability \"plan\""
+   ],
+   "status": "below",
+   "hash": "522924e3"
+  },
+  "https://claude.com/resources/articles/how-t-mobile-uses-claude": {
+   "title": "How T-Mobile uses Claude to reimagine the customer experience",
+   "link": "https://claude.com/resources/articles/how-t-mobile-uses-claude",
+   "source": "claude-articles",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-17T12:00:00.000Z",
+   "updated": null,
+   "summary": "From launching new wireless experiences to tackling complex engineering challenges in minutes, T-Mobile is using Claude to improve how it builds technology and delivers better customer experiences.",
+   "first": "2026-12-17T18:12:57.426Z",
+   "score": 2,
+   "reasons": [
+    "+1 source claude-articles",
+    "+2 niche (claude)",
+    "+2 launch \"launching\"",
+    "+1 plans/price/availability \"plans\"",
+    "-4 customer story"
+   ],
+   "status": "below",
+   "hash": "6936aaf2"
+  },
+  "https://blog.google/company-news/outreach-and-initiatives/google-org/wellstar-small-talk-georgia-literacy": {
+   "title": "Google.org supports pediatric literacy in Georgia.",
+   "link": "https://blog.google/company-news/outreach-and-initiatives/google-org/wellstar-small-talk-georgia-literacy/",
+   "source": "google-keyword",
+   "topic": "how-to-tips",
+   "category": "launch",
+   "date": "2026-12-17T17:00:00.000Z",
+   "updated": null,
+   "summary": "Google.org is granting $2M to expand Wellstar's Small TALK pediatric literacy program across Georgia. See how this funding helps families.",
+   "first": "2026-12-17T18:12:57.426Z",
+   "score": 1,
+   "reasons": [
+    "+1 plans/price/availability \"$2\""
+   ],
+   "status": "below",
+   "hash": "3042f7ee"
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-traffic-reduction": {
+   "title": "Inside our project to curb stop-and-go traffic",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-traffic-reduction/",
+   "source": "google-keyword",
+   "topic": "how-to-tips",
+   "category": "launch",
+   "date": "2026-12-17T17:00:00.000Z",
+   "updated": null,
+   "summary": "Google’s Green Light research project helps more than 100 cities reduce stop-and-go traffic and the emissions that come with it.",
+   "first": "2026-12-17T18:12:57.426Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "cf84951d"
+  },
+  "https://dell.com/en-us/blog/a-unified-plane-for-agentic-ai": {
+   "title": "A Unified Plane for Agentic AI",
+   "link": "https://www.dell.com/en-us/blog/a-unified-plane-for-agentic-ai",
+   "source": "dell-blog",
+   "topic": "laptops-hardware",
+   "category": "launch",
+   "date": "2026-12-17T18:00:00.000Z",
+   "updated": null,
+   "summary": "The Agentic Data Gateway in the Dell AI Data Platform gives enterprise AI agents one governed entry point to approved models, data and tools as agent use grows.",
+   "first": "2026-12-17T18:12:57.426Z",
+   "score": 0,
+   "reasons": [
+    "-1 source dell-blog",
+    "+1 niche (agents)"
+   ],
+   "status": "below",
+   "hash": "56d3345d"
+  },
+  "https://dell.com/en-us/blog/why-post-quantum-protection-should-start-with-your-backups": {
+   "title": "Why Post-Quantum Protection Should Start With Your Backups",
+   "link": "https://www.dell.com/en-us/blog/why-post-quantum-protection-should-start-with-your-backups",
+   "source": "dell-blog",
+   "topic": "laptops-hardware",
+   "category": "launch",
+   "date": "2026-12-17T18:00:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-17T18:12:57.426Z",
+   "score": -1,
+   "reasons": [
+    "-1 source dell-blog"
+   ],
+   "status": "below",
+   "hash": "a3350db1"
+  },
+  "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles": {
+   "title": "Customize GitHub Copilot in the cloud with dotfiles",
+   "link": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
+   "source": "github-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-17T17:45:23.000Z",
+   "updated": null,
+   "summary": "You can now bring your personal skills, custom agents, and custom instructions into Copilot in the cloud by pushing them to your dotfiles repository. Your customizations follow you across cloud sessi… The post Customize GitHub Copilot in the cloud with dotfiles appeared first on The GitHub Blog .",
+   "first": "2026-12-17T18:12:57.426Z",
+   "score": 7,
+   "reasons": [
+    "-1 source github-changelog",
+    "+4 niche (copilot, github copilot, agents)",
+    "+2 launch \"You can now\"",
+    "+2 user steps \"You can\""
+   ],
+   "status": "below",
+   "hash": "31b53f45"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-payment-threshold": {
+   "title": "AWS announces Payment Threshold to help customers anticipate unexpected charges",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-payment-threshold/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-17T17:00:00.000Z",
+   "updated": null,
+   "summary": "Starting today, eligible customers paying by credit or debit card can view their Payment Threshold on the Payments page of the AWS Billing and Cost Management console. Your Payment Threshold is the amount of usage AWS lets you accrue in a billing month before it verifies your card. AWS sets it based",
+   "first": "2026-12-17T18:12:57.426Z",
+   "score": 3,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"Starting today\"",
+    "+2 user steps \"You can\"",
+    "+1 plans/price/availability \"eligible\""
+   ],
+   "status": "below",
+   "hash": "d84929cc"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/appstream-2-0-storage-re-authentication": {
+   "title": "Amazon WorkSpaces Applications adds storage connector re-authentication",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/appstream-2-0-storage-re-authentication/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-17T16:00:00.000Z",
+   "updated": null,
+   "summary": "Amazon WorkSpaces Applications now supports re-authentication for external storage connectors, allowing customers to require users to re-authenticate their Google Drive and Microsoft OneDrive credentials at the start of each streaming session. Previously, users who connected via the same streaming U",
+   "first": "2026-12-17T18:12:57.426Z",
+   "score": 2,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 niche (onedrive, google drive)",
+    "+2 launch \"now supports\""
+   ],
+   "status": "below",
+   "hash": "5380bb1f"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-u7i-instances-thailand": {
+   "title": "Amazon EC2 High Memory U7i instances now available in AWS Asia Pacific (Thailand) region",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-u7i-instances-thailand/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-16T22:00:00.000Z",
+   "updated": null,
+   "summary": "Amazon EC2 High Memory U7i-8TB instances (u7i-8tb.112xlarge) are now available in the AWS Asia Pacific (Thailand) region. U7i instances are part of the AWS 7th generation and are powered by custom fourth generation Intel Xeon Scalable processors (Sapphire Rapids). U7i-8TB instances offer 8 TiB of DD",
+   "first": "2026-12-17T18:12:57.426Z",
+   "score": 2,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now available\"",
+    "+1 plans/price/availability \"region\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "d6989c27"
+  },
+  "https://changelog.shopify.com/posts/keep-translations-when-duplicating-a-theme-template": {
+   "title": "Keep translations when duplicating a theme template",
+   "link": "https://changelog.shopify.com/posts/keep-translations-when-duplicating-a-theme-template",
+   "source": "shopify-changelog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-17T18:00:00.000Z",
+   "updated": null,
+   "summary": "When you create a new template based on an existing one in the theme editor, Shopify now copies the source template's translations to the new template in every language added to your store, including market-specific translations. With this update, you can: Keep both manual and auto-translated conten",
+   "first": "2026-12-17T18:12:57.426Z",
+   "score": 0,
+   "reasons": [
+    "-2 source shopify-changelog",
+    "+2 user steps \"you can\""
+   ],
+   "status": "below",
+   "hash": "38be5bb"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence": {
+   "title": "How operations teams use AWS Quick to achieve operational excellence",
+   "link": "https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence/",
+   "source": "aws-ml-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-17T18:12:48.000Z",
+   "updated": null,
+   "summary": "Operations teams manage data across disconnected systems, so simple questions from leadership take days to answer. Learn how AWS Quick helps operations teams achieve operational excellence by automating cross-system workflows, delivering scheduled reports, and answering questions from your team's co",
+   "first": "2026-12-17T18:12:57.426Z",
+   "score": -7,
+   "reasons": [
+    "-3 source aws-ml-blog",
+    "-4 customer story"
+   ],
+   "status": "below",
+   "hash": "5bb96684"
   }
  },
  "devices": {
