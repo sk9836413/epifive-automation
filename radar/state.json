@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-17T12:11:56.110Z",
+ "lastScan": "2026-12-17T12:44:04.877Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1301,56 +1301,6 @@
    "attempts": 1,
    "slug": "windows-11-pxhlpa64-sys-boot-failure-fix",
    "resultAt": "2026-12-03T19:54:00.732Z"
-  },
-  "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html": {
-   "title": "Patches Take Weeks, Here's What to Do Until Then",
-   "link": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-03T12:03:32.000Z",
-   "updated": null,
-   "summary": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then. Today, that waiting time matters more and more, because attackers are increasingly breaking in through vulnerabilities. Verizon's 2026 Data Breach ",
-   "first": "2026-12-03T12:43:57.766Z",
-   "score": 6,
-   "reasons": [
-    "+1 source thn",
-    "+3 incident \"Breach\"",
-    "+2 user action \"Patches\"",
-    "covered by /blog/yubikey-security-key-setup-microsoft-google-accounts"
-   ],
-   "status": "duplicate",
-   "hash": "e6aed533",
-   "post": "yubikey-security-key-setup-microsoft-google-accounts"
-  },
-  "https://anthropic.com/research/finding-logic-bugs": {
-   "title": "Anthropic details methods for using LLMs to identify logic bugs, saying agentic code reviews work best and LLMs can find bugs without human guidance or tools",
-   "link": "https://www.anthropic.com/research/finding-logic-bugs",
-   "source": "techmeme",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-03T09:35:58.000Z",
-   "summary": "Logic bugs occur when software behaves in conflict with the implicit rules that govern how it should work (i.e., its invariants).",
-   "first": "2026-12-03T12:43:57.766Z",
-   "score": 11,
-   "reasons": [
-    "+1 trending: Techmeme top headline, no reputable outlet named"
-   ],
-   "trending": {
-    "key": "security:anthropic",
-    "titles": [
-     "Anthropic details methods for using LLMs to identify logic bugs, saying agentic code reviews work best and LLMs can find bugs without human guidance or tools"
-    ],
-    "links": [
-     "https://www.anthropic.com/research/finding-logic-bugs"
-    ],
-    "outlets": [],
-    "techmeme": true
-   },
-   "trendDay": "2026-12-03",
-   "hash": "92bdd51",
-   "status": "parked",
-   "parkedAt": "2026-12-03T12:43:57.766Z"
   },
   "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-finesse-ssrf-mmSuyugS?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Finesse%20Server-Side%20Request%20Forgery%20Vulnerability%26vs_k=1": {
    "title": "Cisco Finesse Server-Side Request Forgery Vulnerability",
@@ -7358,23 +7308,6 @@
     "kotak"
    ],
    "post": "kotak-bank-outage-december-2026-what-to-do"
-  },
-  "https://odoo.com/blog/odoo-news-5/odoo-hosts-first-accountants-dinner-opening-a-new-path-to-clients-for-kenyan-firms-2564": {
-   "title": "Odoo hosts first accountants’ dinner, opening a new path to clients for Kenyan firms",
-   "link": "https://www.odoo.com/blog/odoo-news-5/odoo-hosts-first-accountants-dinner-opening-a-new-path-to-clients-for-kenyan-firms-2564",
-   "source": "odoo-news",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-14T11:45:46.000Z",
-   "updated": "2026-12-14T11:45:46.000Z",
-   "summary": "Odoo hosted an accounting firms’ dinner in Nairobi for the very first time in the fourth year history of its Kenyan office. The event aimed to show accountants why they should adopt Odoo by using the ...",
-   "first": "2026-12-14T12:43:59.402Z",
-   "score": -1,
-   "reasons": [
-    "-1 source odoo-news"
-   ],
-   "status": "below",
-   "hash": "56b48b10"
   },
   "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSW1oQkxmU2d6Sm5Fbkw1WkJEQVNSbU5xUmRCeEVNa0F0MnB3XzktZWdUOTVUVHBpZE1OMjlXaU9FNzk5dWI1M29yc2FLbm9hSlh1NnBYdVlaMzlsTXYybDF0Sk4zVjVZLUZqN3JzM0w2MVI1VUJPOExNT1NDVmVPdlVDXzAwVTRoaVJqSEdnN1M4Z3ZDMGZMbU9WSnNmMGUybFhB?oc=5": {
    "title": "After IndiGo, Kotak Mahindra Bank suffers service outage",
@@ -18284,6 +18217,33 @@
    "date": "2026-12-16T19:35:00.000Z",
    "score": 11,
    "ref": "https://claude.com/resources/articles/connect-plugins-with-claude-account"
+  },
+  "security:android|b9d9bfe4": {
+   "first": "2026-12-17T10:00:00.000Z",
+   "decision": "covered",
+   "key": "security:android",
+   "title": "Citizen Lab says a now-patched zero-click exploit targeted WeChat and Weixin's Android apps via friend requests, linking it to Israeli spyware company Candiru",
+   "titles": [
+    "Citizen Lab says a now-patched zero-click exploit targeted WeChat and Weixin's Android apps via friend requests, linking it to Israeli spyware company Candiru",
+    "New GhostBroker Android malware uses 133 exploits to root devices"
+   ],
+   "links": [
+    "https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/",
+    "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/"
+   ],
+   "link": "https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/",
+   "outlets": [
+    "Wired",
+    "BleepingComputer"
+   ],
+   "techmeme": true,
+   "category": "incident",
+   "topic": "security-identity",
+   "parkOnly": false,
+   "last": "2026-12-17T12:30:00.000Z",
+   "date": "2026-12-17T12:30:00.000Z",
+   "score": 11,
+   "post": "tzrat-android-malware-check-phone-remove"
   }
  },
  "missedCheck": {
