@@ -2,7 +2,7 @@
  "date": "2026-12-17",
  "title": "Tech news today, 17 December 2026",
  "published": "2026-12-16T18:33:38.335Z",
- "updated": "2026-12-17T17:12:52.778Z",
+ "updated": "2026-12-17T17:44:07.302Z",
  "items": [
   {
    "id": "389d2a72",
@@ -1514,7 +1514,63 @@
    "ai": null,
    "score": 5,
    "story": null
+  },
+  {
+   "id": "6045df5c",
+   "key": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+   "time": "2026-12-17T17:00:00.000Z",
+   "seen": "2026-12-17T17:44:07.302Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Introducing EmbeddingGemma for Biomedicine",
+   "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+   "lines": [
+    "Google introduced EmbeddingGemma for Biomedicine, which lets users build private, multimodal search and classification across text, images, and single-cell data.",
+    "Teams working with biomedical text, images, or single-cell data can use it to search and classify that content privately."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Google: The Keyword",
+    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+   },
+   "sourceId": "google-keyword",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "9523e003",
+   "key": "https://azure.microsoft.com/updates?id=571509",
+   "time": "2026-12-17T16:34:18.000Z",
+   "seen": "2026-12-17T17:44:07.302Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "[In preview] Public Preview: Change Data Capture (CDC) for Azure Database for PostgreSQL elastic clusters",
+   "summary": "CDC is now available in public preview for elastic clusters in Azure Database for PostgreSQL. You can capture and stream inserts, updates, and deletes from distributed PostgreSQL tables, enabling downstream systems to process incremental changes without r",
+   "lines": [
+    "Change Data Capture (CDC) is now available in public preview for elastic clusters in Azure Database for PostgreSQL.",
+    "CDC captures and streams inserts, updates, and deletes from distributed PostgreSQL tables.",
+    "Downstream systems can process incremental changes, which may help data teams that rely on near-real-time table updates."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Azure Updates",
+    "url": "https://azure.microsoft.com/updates?id=571509"
+   },
+   "sourceId": "azure-updates",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "52 technology updates from official sources, updated hourly: Hackers exploit critical FortiWeb flaw to create rogue admin accounts; Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching; Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restric"
+ "description": "54 technology updates from official sources, updated hourly: Hackers exploit critical FortiWeb flaw to create rogue admin accounts; Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching; Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restric"
 }
