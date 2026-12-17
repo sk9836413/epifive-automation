@@ -2,7 +2,7 @@
  "date": "2026-12-17",
  "title": "Tech news today, 17 December 2026",
  "published": "2026-12-16T18:33:38.335Z",
- "updated": "2026-12-17T09:11:03.240Z",
+ "updated": "2026-12-17T09:44:01.845Z",
  "items": [
   {
    "id": "389d2a72",
@@ -938,7 +938,91 @@
    ],
    "score": 9,
    "story": "outage:microsoft"
+  },
+  {
+   "id": "e999c796",
+   "key": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+   "time": "2026-12-17T08:47:35.000Z",
+   "seen": "2026-12-17T09:44:01.845Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+   "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC. \"These releases are part of PHP's regular four-week release cycle and will address security vulnerabilities affecting all supported PHP versions,\" the",
+   "lines": [
+    "Reported by The Hacker News: The PHP maintainer issued an advisory on Wednesday announcing an upcoming critical security release.",
+    "The release is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC, per the PHP Foundation.",
+    "The release is part of PHP's regular four-week release cycle and will address security vulnerabilities affecting all supported PHP versions. IT teams running supported PHP versions should plan to apply it."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 10,
+   "story": null
+  },
+  {
+   "id": "9cdbafb2",
+   "key": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+   "time": "2026-12-17T08:36:28.000Z",
+   "seen": "2026-12-17T09:44:01.845Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+   "summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filter an organization's email. The company has released a patch and said it has \"identified exploitation activity affecting a limited number of ESG appliances.\" The flaw, tracked",
+   "lines": [
+    "Reported by The Hacker News: Attackers exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries.",
+    "Barracuda released a patch and said it identified exploitation activity affecting a limited number of ESG appliances.",
+    "The ESG appliances filter an organization's email, so IT teams running them should check patch status and review logs for signs of tampering."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 8,
+   "story": null
+  },
+  {
+   "id": "52205c46",
+   "key": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+   "time": "2026-12-17T08:30:11.000Z",
+   "seen": "2026-12-17T09:44:01.845Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+   "summary": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory institutions that work with them. The activity, observed by Proofpoint between November 2025 and September 2026, revolves",
+   "lines": [
+    "Reported by The Hacker News: Researchers disclosed details of an espionage-motivated threat cluster called TA393, which the headline describes as a suspected hack-for-hire group.",
+    "TA393 mainly targets government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory institutions that work with them.",
+    "Proofpoint observed the activity between November 2025 and September 2026. Business users at organizations in these sectors and their advisers should be alert to targeted credential phishing."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 6,
+   "story": null
   }
  ],
- "description": "32 technology updates from official sources, updated hourly: Hackers exploit critical FortiWeb flaw to create rogue admin accounts; Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching; Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restric"
+ "description": "35 technology updates from official sources, updated hourly: Hackers exploit critical FortiWeb flaw to create rogue admin accounts; Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching; Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restric"
 }
