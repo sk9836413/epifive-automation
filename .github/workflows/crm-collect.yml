@@ -64,6 +64,9 @@ jobs:
           SHYAM_YT_CLIENT_ID: ${{ secrets.SHYAM_YT_CLIENT_ID }}
           SHYAM_YT_CLIENT_SECRET: ${{ secrets.SHYAM_YT_CLIENT_SECRET }}
           SHYAM_YT_REFRESH_TOKEN: ${{ secrets.SHYAM_YT_REFRESH_TOKEN }}
+          AGARWALS_YT_CLIENT_ID: ${{ secrets.AGARWALS_YT_CLIENT_ID }}
+          AGARWALS_YT_CLIENT_SECRET: ${{ secrets.AGARWALS_YT_CLIENT_SECRET }}
+          AGARWALS_YT_REFRESH_TOKEN: ${{ secrets.AGARWALS_YT_REFRESH_TOKEN }}
           MAKE_WEBHOOK_URL: ${{ secrets.MAKE_WEBHOOK_URL }}
           MAKE_API_KEY: ${{ secrets.MAKE_API_KEY }}
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
