@@ -1,0 +1,208 @@
+{
+ "date": "2026-12-18",
+ "title": "Tech news today, 18 December 2026",
+ "published": "2026-12-17T18:44:07.402Z",
+ "updated": "2026-12-17T18:44:07.402Z",
+ "items": [
+  {
+   "id": "a61c9b10",
+   "key": "https://mc.merill.net/message/MC1469551",
+   "time": "2026-12-17T17:39:06.000Z",
+   "seen": "2026-12-17T18:44:07.402Z",
+   "kind": "retirement",
+   "tier": 2,
+   "headline": "MC1469551: Teams admin center device state rules and health alerts retire; use Teams Rooms Pro Management portal",
+   "summary": "Teams admin center's device state rules and health alerts will retire by January 2027, transitioning device health monitoring to the Teams Rooms Pro Management portal. Admins must reconfigure alerts and integrations in the new portal, as existing configurations and alerts in TAC won't migrate. End-user experience remains unchanged.",
+   "lines": [
+    "The Teams admin center's device state rules and health alerts are retiring, and device health monitoring is moving to the Teams Rooms Pro Management portal.",
+    "The retirement takes effect by January 2027.",
+    "Admins must reconfigure alerts and integrations in the new portal because existing Teams admin center configurations and alerts will not migrate. End-user experience is unchanged."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Microsoft 365 Message Center (community mirror mc.merill.net)",
+    "url": "https://mc.merill.net/message/MC1469551"
+   },
+   "sourceId": "mc-merill",
+   "sourceMax": 5,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 5,
+   "story": null
+  },
+  {
+   "id": "3e0b0286",
+   "key": "https://mc.merill.net/message/MC1597155",
+   "time": "2026-12-17T16:51:47.000Z",
+   "seen": "2026-12-17T18:44:07.402Z",
+   "kind": "retirement",
+   "tier": 2,
+   "headline": "MC1597155: Retiring the LinkedIn sections from the Microsoft 365 profile card",
+   "summary": "Summary: We have retired a component of the Microsoft 365 profile card, due to an issue identified within an underlying service. This change means the LinkedIn sections of the profile card will no longer be shown. Other profile card functionality will remain available. When this will happen? The deprecation of the feature will be completed on Thursday, December 17, 2026. How this will affect your organization? The LinkedIn sections, including the LinkedIn tab will be removed from Microsoft 365 p...",
+   "lines": [
+    "The LinkedIn sections, including the LinkedIn tab, are being removed from the Microsoft 365 profile card because of an issue in an underlying service. Other profile card functions remain available.",
+    "The deprecation is completed on Thursday, December 17, 2026.",
+    "Users will no longer see LinkedIn sections on the profile card, so IT teams may need to update any guidance that references them."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Microsoft 365 Message Center (community mirror mc.merill.net)",
+    "url": "https://mc.merill.net/message/MC1597155"
+   },
+   "sourceId": "mc-merill",
+   "sourceMax": 5,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 5,
+   "story": null
+  },
+  {
+   "id": "6b7d1f4d",
+   "key": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+   "time": "2026-12-17T17:45:23.000Z",
+   "seen": "2026-12-17T18:44:07.402Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Customize GitHub Copilot in the cloud with dotfiles",
+   "summary": "You can now bring your personal skills, custom agents, and custom instructions into Copilot in the cloud by pushing them to your dotfiles repository. Your customizations follow you across cloud sessi… The post Customize GitHub Copilot in the cloud with dotfiles appeared first on The GitHub Blog .",
+   "lines": [
+    "GitHub Copilot in the cloud now supports personal skills, custom agents, and custom instructions when they are pushed to a dotfiles repository.",
+    "Customizations follow users across cloud sessions, according to the GitHub Changelog post."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "GitHub Changelog",
+    "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/"
+   },
+   "sourceId": "github-changelog",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "db1d76cf",
+   "key": "https://bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php",
+   "time": "2026-12-17T16:38:25.000Z",
+   "seen": "2026-12-17T18:44:07.402Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "PHP fixes two critical RCE flaws in Apache mod_php",
+   "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
+   "lines": [
+    "Reported by BleepingComputer: The PHP development team released security updates for multiple vulnerabilities, including two critical flaws that could let unauthenticated attackers remotely execute code on Apache web servers.",
+    "IT teams running PHP on Apache should apply the security updates to reduce exposure to remote code execution."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 11,
+   "story": null
+  },
+  {
+   "id": "adfbd268",
+   "key": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+   "time": "2026-12-17T14:55:00.000Z",
+   "seen": "2026-12-17T18:44:07.402Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+   "summary": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today. Where a server's setup allows it, each of the two lets an attacker without an account crash a worker process, and command execution has been",
+   "lines": [
+    "Reported by The Hacker News: The PHP development team fixed 15 security flaws across all supported PHP versions, five of them rated critical.",
+    "Two of the critical flaws have been part of PHP's Apache module since 2003 and 2005, according to the published advisories.",
+    "Where a server's setup allows it, each of the two flaws lets an attacker without an account crash a worker process.",
+    "IT teams running PHP with the Apache module should review the advisories and apply the updates."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 10,
+   "story": null
+  },
+  {
+   "id": "06fdfdd9",
+   "key": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+   "time": "2026-12-17T13:51:19.000Z",
+   "seen": "2026-12-17T18:44:07.402Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+   "summary": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru, and say Tencent fixed the underlying flaws in October. Candiru is an Israeli company that sells",
+   "lines": [
+    "Reported by The Hacker News: A WeChat for Android flaw allowed code execution after an attacker sent a friend request that the recipient never accepted.",
+    "Code ran once the target later opened or switched back to the app.",
+    "Researchers at the University of Toronto's Citizen Lab linked the attack to the spyware maker Candiru, and say Tencent fixed the underlying flaws in October.",
+    "IT and mobile device teams should confirm WeChat on Android devices is updated, since the attack needed no action beyond the friend request."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 9,
+   "story": null
+  },
+  {
+   "id": "b624a98e",
+   "key": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+   "time": "2026-12-17T14:49:19.000Z",
+   "seen": "2026-12-17T18:44:07.402Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+   "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction. At the heart of the attack lie AI agent skills,",
+   "lines": [
+    "Reported by The Hacker News: Cybersecurity researchers disclosed a software supply chain attack vector that could deliver malicious code into Fortune 500 companies through their AI agents.",
+    "The attack centers on AI agent skills and, according to the report, needs no compromised repository, no modified agent instructions, and no human interaction.",
+    "IT and security teams deploying AI agents should review how agent skills and packages are sourced and approved."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 5,
+   "story": null
+  }
+ ],
+ "description": "7 technology updates from official sources, updated hourly: PHP fixes two critical RCE flaws in Apache mod_php; PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module; Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Reque"
+}

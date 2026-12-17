@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-17T18:12:57.426Z",
+ "lastScan": "2026-12-17T18:44:07.402Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1301,40 +1301,6 @@
    "attempts": 1,
    "slug": "windows-11-pxhlpa64-sys-boot-failure-fix",
    "resultAt": "2026-12-03T19:54:00.732Z"
-  },
-  "https://blog.google/innovation-and-ai/technology/health/medgemma-2": {
-   "title": "Introducing MedGemma 2: our most advanced open model for healthcare",
-   "link": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
-   "source": "google-keyword",
-   "topic": "how-to-tips",
-   "category": "launch",
-   "date": "2026-12-03T17:00:00.000Z",
-   "updated": null,
-   "summary": "Developers can use MedGemma 2, our most advanced open model for health AI, to build clinical tools for servers or offline devices.",
-   "first": "2026-12-03T18:43:57.878Z",
-   "score": 11,
-   "reasons": [
-    "+2 launch \"Introducing\"",
-    "+1 launch in the headline",
-    "+1 also on techmeme",
-    "re-scored (was 3)",
-    "+1 trending: Techmeme top headline, no reputable outlet named"
-   ],
-   "status": "parked",
-   "hash": "12a53459",
-   "trending": {
-    "key": "milestone:google",
-    "titles": [
-     "Google releases MedGemma 2, an open model for health AI developers, built on Gemma 4 with native medical tool calling and grounding, in 26B MoE and E4B sizes"
-    ],
-    "links": [
-     "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
-    ],
-    "outlets": [],
-    "techmeme": true
-   },
-   "trendDay": "2026-12-04",
-   "parkedAt": "2026-12-03T19:43:58.741Z"
   },
   "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot": {
    "title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
@@ -15473,8 +15439,12 @@
     "+1 user data or credentials exposed",
     "+1 category (Security)"
    ],
-   "status": "queued",
-   "hash": "3cdce78d"
+   "status": "writing",
+   "hash": "3cdce78d",
+   "kind": "new",
+   "extra": false,
+   "taskAt": "2026-12-17T18:44:07.402Z",
+   "attempts": 1
   },
   "https://veeam.com/blog/shadow-ai-data-leaks-and-how-to-prevent-them.html": {
    "title": "Shadow AI is a data leakage problem",
@@ -18244,6 +18214,238 @@
    ],
    "status": "below",
    "hash": "5bb96684"
+  },
+  "https://claude.com/resources/articles/how-teams-evaluate-new-models": {
+   "title": "How to evaluate new models: four best practices from six teams",
+   "link": "https://claude.com/resources/articles/how-teams-evaluate-new-models",
+   "source": "claude-articles",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-17T12:00:00.000Z",
+   "updated": null,
+   "summary": "Optiver, Rogo, Deloitte, Walleye Capital, Factory, and Box on building evals from real work and finding the right balance between quality and cost.",
+   "first": "2026-12-17T18:44:07.402Z",
+   "score": 3,
+   "reasons": [
+    "+1 source claude-articles",
+    "+3 niche (claude, agents)",
+    "+2 user steps \"How to\"",
+    "-3 corporate/announcement \"evaluate\""
+   ],
+   "status": "below",
+   "hash": "e8d6ff53"
+  },
+  "https://mistral.ai/news/mistral-5": {
+   "title": "Mistral 5. Nano and Flash",
+   "link": "https://mistral.ai/news/mistral-5/",
+   "source": "mistral-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-17T12:00:06.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-17T18:44:07.402Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "10114e1"
+  },
+  "https://microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/16/business-central-expense-agent": {
+   "title": "The Expense Agent in Dynamics 365 Business Central is now generally available",
+   "link": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/16/business-central-expense-agent/",
+   "source": "dynamics-365-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-16T17:09:31.000Z",
+   "updated": null,
+   "summary": "The Expense Agent in Microsoft Dynamics 365 Business Central is now generally available, bringing AI-powered automation to expense reporting. It helps businesses simplify expense management, reduce manual work, and streamline everyday financial processes. The post The Expense Agent in Dynamics 365 B",
+   "first": "2026-12-17T18:44:07.402Z",
+   "score": 3,
+   "reasons": [
+    "-1 source dynamics-365-blog",
+    "+1 niche (agent)",
+    "+2 launch \"generally available\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "c4718870"
+  },
+  "https://sec.okta.com/articles/2026/12/linux-kernel-dirty%20wrap-security-update-cve-2026-145930": {
+   "title": "Linux Kernel (“Dirty Wrap”) Security Update CVE-2026-145930",
+   "link": "https://sec.okta.com/articles/2026/12/linux-kernel-dirty wrap-security-update-cve-2026-145930/",
+   "source": "okta-security",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-17T00:00:00.000Z",
+   "updated": null,
+   "summary": "On December 16, 2026, the Linux kernel project published CVE-2026-145930 (coined “Dirty Wrap”), alongside stable kernel security updates (Linux 6.1.195, 6.6.165, 6.12.122, 6.18.68, and 7.3.9). Read on for Okta's response.",
+   "first": "2026-12-17T18:44:07.402Z",
+   "score": 11,
+   "reasons": [
+    "-1 source okta-security",
+    "+2 vulnerability \"CVE-2026-145930\"",
+    "+3 major platform (okta)",
+    "+2 user action \"Security Update\"",
+    "+2 corroborated by thn (CVE-2026-145930)",
+    "+3 trending \"connected vehicle security act 2026\", autocomplete (9)"
+   ],
+   "status": "queued",
+   "hash": "c7a5c927"
+  },
+  "https://sec.okta.com/articles/2026/12/december-2026-php-critical-security-updates": {
+   "title": "December 2026 PHP Critical Security Updates (PHP 8.2 - 8.6)",
+   "link": "https://sec.okta.com/articles/2026/12/december-2026-php-critical-security-updates/",
+   "source": "okta-security",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-17T00:00:00.000Z",
+   "updated": null,
+   "summary": "On December 17, 2026, the PHP development team released security updates (PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14, and 8.6.1) addressing 15 industry-wide third-party vulnerabilities, including critical flaws. Read on for Okta's response.",
+   "first": "2026-12-17T18:44:07.402Z",
+   "score": 13,
+   "reasons": [
+    "-1 source okta-security",
+    "+2 vulnerability \"vulnerabilities\"",
+    "+3 major platform (okta)",
+    "+5 critical flaw in widely used software \"PHP\" / \"Critical\"",
+    "+2 user action \"Security Updates\"",
+    "+2 corroborated by thn, bleepingcomputer (php)",
+    "covered by /blog/php-security-release-november-2026-update"
+   ],
+   "status": "duplicate",
+   "hash": "3a507f40",
+   "post": "php-security-release-november-2026-update"
+  },
+  "https://mc.merill.net/message/MC1448373": {
+   "title": "MC1448373: Teams device management transition from Teams admin center to Teams Rooms Pro management portal",
+   "link": "https://mc.merill.net/message/MC1448373",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-17T17:51:32.000Z",
+   "updated": null,
+   "summary": "Teams device management in the Teams admin center (TAC) is being deprecated by January 2027, transitioning to the Teams Rooms Pro Management portal (PMP). Admins must complete migration steps, update devices, and ensure PMP connectivity to maintain full device management capabilities and avoid disru",
+   "first": "2026-12-17T18:44:07.402Z",
+   "score": 11,
+   "reasons": [
+    "-2 source mc-merill",
+    "+2 niche (teams admin)",
+    "+2 user steps \"migration\"",
+    "+1 retirement/migration",
+    "+8 M365 retirement due in 45 days",
+    "backlog mc1448373-team-device-management-transition-admin-center"
+   ],
+   "status": "queued",
+   "hash": "67cb0233",
+   "backlog": "mc1448373-team-device-management-transition-admin-center"
+  },
+  "https://mc.merill.net/message/MC1227622": {
+   "title": "MC1227622: Transitioning Teams Android Device Management from Teams admin Center to the Teams Rooms Pro Management portal",
+   "link": "https://mc.merill.net/message/MC1227622",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-17T17:49:48.000Z",
+   "updated": null,
+   "summary": "Teams Android device management is transitioning from the Teams admin center to the Teams Rooms Pro Management portal by July 2026 (public cloud) and late 2026–early 2027 (GCC, GCC High, DoD). PMP will unify management of all Teams devices with enhanced features; TAC device management will be deprec",
+   "first": "2026-12-17T18:44:07.402Z",
+   "score": 3,
+   "reasons": [
+    "-2 source mc-merill",
+    "+4 niche (teams admin, android)",
+    "+1 retirement/migration",
+    "backlog mc1448373-team-device-management-transition-admin-center"
+   ],
+   "status": "below",
+   "hash": "b31fceeb",
+   "backlog": "mc1448373-team-device-management-transition-admin-center"
+  },
+  "https://mc.merill.net/message/MC1469551": {
+   "title": "MC1469551: Teams admin center device state rules and health alerts retire; use Teams Rooms Pro Management portal",
+   "link": "https://mc.merill.net/message/MC1469551",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-17T17:39:06.000Z",
+   "updated": null,
+   "summary": "Teams admin center's device state rules and health alerts will retire by January 2027, transitioning device health monitoring to the Teams Rooms Pro Management portal. Admins must reconfigure alerts and integrations in the new portal, as existing configurations and alerts in TAC won't migrate. End-u",
+   "first": "2026-12-17T18:44:07.402Z",
+   "score": 11,
+   "reasons": [
+    "-2 source mc-merill",
+    "+2 niche (teams admin)",
+    "+2 user steps \"migrate\"",
+    "+1 retirement/migration",
+    "+8 M365 retirement due in 45 days"
+   ],
+   "status": "queued",
+   "hash": "b88f7c12"
+  },
+  "https://mc.merill.net/message/MC1583201": {
+   "title": "MC1583201: (Update)Microsoft Teams: Mixed multi-tenant organization (MTO) group chats will support messaging on desktop and the web",
+   "link": "https://mc.merill.net/message/MC1583201",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-17T17:30:26.000Z",
+   "updated": null,
+   "summary": "Microsoft Teams will enable messaging in mixed multi-tenant organization (MTO) group chats on desktop and web, aligning with mobile behavior. Rollout starts December 2026, completing by February 2027 for all environments. Chats with only MTO users remain blocked. No admin action required; inform use",
+   "first": "2026-12-17T18:44:07.402Z",
+   "score": 3,
+   "reasons": [
+    "-2 source mc-merill",
+    "+2 niche (microsoft teams)",
+    "+2 user steps \"enable\"",
+    "+1 plans/price/availability \"Rollout\""
+   ],
+   "status": "below",
+   "hash": "594cbf5c"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2": {
+   "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
+   "link": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
+   "source": "aws-ml-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-17T18:31:34.000Z",
+   "updated": null,
+   "summary": "GS Caltex and GS Neotek moved their existing machine learning models onto one standard template and a single Jenkins pipeline, and built an agent on Claude Code and Amazon Bedrock to run many ML projects at once. Onboarding a new model dropped from a week of work to a median of 4.3 hours.",
+   "first": "2026-12-17T18:44:07.402Z",
+   "score": 0,
+   "reasons": [
+    "-3 source aws-ml-blog",
+    "+3 niche (claude, agent)"
+   ],
+   "status": "below",
+   "hash": "741bfdc0"
+  },
+  "https://anthropic.com/conjectures": {
+   "title": "Anthropic launches Claude Conjectures, an open catalog of hundreds of biological candidates discovered using Claude agents, and offers $100M in research grants",
+   "link": "https://www.anthropic.com/conjectures",
+   "source": "techmeme",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-17T17:35:01.000Z",
+   "summary": "Our scientists have been working with Claude to search public scientific data for noteworthy patterns.",
+   "first": "2026-12-17T18:44:07.402Z",
+   "score": 11,
+   "reasons": [
+    "+1 trending: Techmeme top headline, no reputable outlet named"
+   ],
+   "trending": {
+    "key": "milestone:anthropic",
+    "titles": [
+     "Anthropic launches Claude Conjectures, an open catalog of hundreds of biological candidates discovered using Claude agents, and offers $100M in research grants"
+    ],
+    "links": [
+     "https://www.anthropic.com/conjectures"
+    ],
+    "outlets": [],
+    "techmeme": true
+   },
+   "trendDay": "2026-12-18",
+   "hash": "2c6c2ede",
+   "status": "queued"
   }
  },
  "devices": {
@@ -18260,12 +18462,6 @@
   }
  },
  "trendBudget": {
-  "2026-12-10": [
-   "Amazon’s $100 AI Notetaker Snaps Onto Your Phone But Has a Big Flaw",
-   "Anthropic launches Explore, a Claude page for finding and adapting shared artifa",
-   "Mattel says it has no AI toys in development, amid safety concerns; Mattel annou",
-   "Cloudflare CEO Matthew Prince sparks crypto industry backlash over his \"vaguepos"
-  ],
   "2026-12-11": [
    "Apple rolls out iPhone purchases with Managed Financing, starting with South Afr",
    "YouTube debuts a books landing page with free audiobooks, \"BookTube\" content, an",
@@ -18299,6 +18495,9 @@
    "Anthropic launches a beta letting developers add Claude as a sign-in option for ",
    "OpenAI executives have discussed public IPO filing as early as February, The Inf",
    "What's new in Microsoft Entra PIM: just-in-time access for the teams around you"
+  ],
+  "2026-12-18": [
+   "Anthropic launches Claude Conjectures, an open catalog of hundreds of biological"
   ]
  },
  "trends": {
@@ -18859,7 +19058,7 @@
   },
   "milestone:anthropic|2c6c2ede": {
    "first": "2026-12-17T17:35:01.000Z",
-   "decision": "cap",
+   "decision": "queued",
    "key": "milestone:anthropic",
    "title": "Anthropic launches Claude Conjectures, an open catalog of hundreds of biological candidates discovered using Claude agents, and offers $100M in research grants",
    "titles": [
@@ -18876,7 +19075,8 @@
    "parkOnly": false,
    "last": "2026-12-17T17:35:01.000Z",
    "date": "2026-12-17T17:35:01.000Z",
-   "score": 11
+   "score": 11,
+   "ref": "https://anthropic.com/conjectures"
   }
  },
  "missedCheck": {
