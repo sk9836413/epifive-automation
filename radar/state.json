@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-17T09:44:01.845Z",
+ "lastScan": "2026-12-17T10:11:15.493Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -17531,13 +17531,16 @@
     "+2 user action \"advisory\"",
     "covered by /blog/php-security-release-november-2026-update"
    ],
-   "status": "writing",
+   "status": "skipped",
    "hash": "4d482e4e",
    "post": "php-security-release-november-2026-update",
    "kind": "update",
    "extra": false,
    "taskAt": "2026-12-17T09:44:01.845Z",
-   "attempts": 1
+   "attempts": 1,
+   "slug": "php-security-release-november-2026-update",
+   "resultAt": "2026-12-17T09:45:37.790Z",
+   "skipReason": "RADAR-SKIP: no material change (php.net still shows only the 16 Dec pre-announcement, no version numbers; article already carries the 17 Dec note)"
   },
   "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html": {
    "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
@@ -17577,6 +17580,41 @@
    ],
    "status": "below",
    "hash": "68087c56"
+  },
+  "https://manageengine.com/dns-dhcp-ipam/blog/supernet-what-it-is-and-how-they-help-handle-larger-ip-space-networks.html": {
+   "title": "Supernet: What it is and how they help handle larger IP space networks?",
+   "link": "https://www.manageengine.com/dns-dhcp-ipam/blog/supernet-what-it-is-and-how-they-help-handle-larger-ip-space-networks.html",
+   "source": "manageengine-blog",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-16T22:30:00.000Z",
+   "updated": null,
+   "summary": "Every network begins with a manageable address plan. Then the organization grows: a new branch opens, a department adds a VLAN, a cloud environment comes online, and each request is met with another subnet. Over time, the address plan becomes a long, flat list.Ask a network administrator how many su",
+   "first": "2026-12-17T10:11:15.493Z",
+   "score": -1,
+   "reasons": [
+    "-2 source manageengine-blog",
+    "+1 plans/price/availability \"plan\""
+   ],
+   "status": "below",
+   "hash": "f3b99038"
+  },
+  "https://manageengine.com/blog/general/your-next-insider-threat-might-not-be-human.html": {
+   "title": "Your next insider threat might not be human",
+   "link": "https://www.manageengine.com/blog/general/your-next-insider-threat-might-not-be-human.html",
+   "source": "manageengine-blog",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-16T17:30:00.000Z",
+   "updated": null,
+   "summary": "Five worthy reads is a regular column on five noteworthy items we’ve discovered while researching trending and timeless topics. This week, we explore the invisible workforce and why enterprises need to secure every identity.When organizations think about insider threats, employees misusing their acc",
+   "first": "2026-12-17T10:11:15.493Z",
+   "score": -2,
+   "reasons": [
+    "-2 source manageengine-blog"
+   ],
+   "status": "below",
+   "hash": "30ed2695"
   }
  },
  "devices": {
