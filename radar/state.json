@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-17T12:44:04.877Z",
+ "lastScan": "2026-12-17T13:12:03.350Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -12978,8 +12978,9 @@
     "+2 launch works with Microsoft 365 \"Microsoft 365\"",
     "+1 autocomplete (9)"
    ],
-   "status": "below",
-   "hash": "aef54939"
+   "status": "parked",
+   "hash": "aef54939",
+   "parkedAt": "2026-12-17T13:12:03.350Z"
   },
   "https://microsoft.com/microsoft-365/roadmap?id=580463": {
    "title": "Microsoft Dataverse: Support Customer Managed Key (CMK) in Sovereign Clouds",
@@ -17633,6 +17634,23 @@
    ],
    "status": "below",
    "hash": "7e46b558"
+  },
+  "https://ivanti.com/blog/how-endpoint-management-supports-dora-compliance": {
+   "title": "How Endpoint Management Supports DORA Compliance",
+   "link": "https://www.ivanti.com/blog/how-endpoint-management-supports-dora-compliance",
+   "source": "ivanti-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-17T13:00:06.000Z",
+   "updated": null,
+   "summary": "The European Union (EU) Digital Operational Resilience Act (DORA) has been in application since January 17th , 2025 . More than a year on, only 7% of institutions report full compliance, and 44% of German financial institutions remain non-compliant. The pattern is familiar: Organizations invest in g",
+   "first": "2026-12-17T13:12:03.350Z",
+   "score": -2,
+   "reasons": [
+    "-2 source ivanti-blog"
+   ],
+   "status": "below",
+   "hash": "72871abe"
   }
  },
  "devices": {
@@ -17686,7 +17704,8 @@
   "2026-12-17": [
    "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
    "Anthropic launches a beta letting developers add Claude as a sign-in option for ",
-   "OpenAI executives have discussed public IPO filing as early as February, The Inf"
+   "OpenAI executives have discussed public IPO filing as early as February, The Inf",
+   "What's new in Microsoft Entra PIM: just-in-time access for the teams around you"
   ]
  },
  "trends": {
@@ -18247,51 +18266,21 @@
   }
  },
  "missedCheck": {
-  "day": "2026-12-16",
-  "at": "2026-12-16T13:16:55.990Z",
-  "checked": 8,
+  "day": "2026-12-17",
+  "at": "2026-12-17T13:12:03.350Z",
+  "checked": 3,
   "covered": 0,
   "items": [
-   {
-    "title": "OpenAI taps Chinese ad agencies like BlueMedia, Meetsocial, and Tec-Do, which place ads for Chinese companies abroad, to boost revenue ahead of its 2027 IPO",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-15/openai-taps-chinese-ad-firms-to-boost-revenue-ahead-of-ipo",
-    "why": "trending (Techmeme, 2 reputable outlets), over the daily cap",
-    "parked": false
-   },
-   {
-    "title": "Introducing the reseller program for the Claude Partner Network",
-    "link": "https://claude.com/resources/articles/introducing-reseller-program",
-    "why": "below, score 9, claude-articles",
-    "parked": false
-   },
-   {
-    "title": "More control over Workspace Studio flows with per-step approvals, custom Gmail label triggers, and webhook headers",
-    "link": "http://workspaceupdates.googleblog.com/2026/12/more-control-over-workspace-studio-flows-with-per-step-approvals-custom-Gmail-label-triggers-and-webhook-headers.html",
-    "why": "below, score 9, workspace-updates",
-    "parked": false
-   },
-   {
-    "title": "Enhanced data sanitization in Windows",
-    "link": "https://techcommunity.microsoft.com/t5/windows-it-pro-blog/enhanced-data-sanitization-in-windows/ba-p/4581495",
-    "why": "below, score 9, tc-windows-itpro",
-    "parked": false
-   },
    {
     "title": "What's new in Microsoft Entra PIM: just-in-time access for the teams around you",
     "link": "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/what-s-new-in-microsoft-entra-pim-just-in-time-access-for-the/ba-p/4582060",
     "why": "below, score 9, tc-entra",
-    "parked": false
+    "parked": true
    },
    {
     "title": "Simplify and manage Google Antigravity usage for Google Workspace accounts and explore Google AI in the new AI discovery hub",
     "link": "http://workspaceupdates.googleblog.com/2026/12/simplify-and-manage-google-antigravity-usage-for-Google-Workspace-accounts-and-explore-Google-AI-in-the-new-AI-discovery-hub.html",
     "why": "below, score 9, workspace-updates",
-    "parked": false
-   },
-   {
-    "title": "Meet the new Gemini agent, built to stay steps ahead",
-    "link": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
-    "why": "below, score 8, gemini-blog",
     "parked": false
    },
    {
