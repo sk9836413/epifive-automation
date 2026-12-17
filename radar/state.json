@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-17T21:13:37.645Z",
+ "lastScan": "2026-12-17T21:44:24.813Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -18707,6 +18707,25 @@
    ],
    "status": "below",
    "hash": "7942b6b3"
+  },
+  "https://dell.com/en-us/blog/are-your-servers-ready-for-post-quantum-cryptography-": {
+   "title": "Are your servers ready for post-quantum cryptography?",
+   "link": "https://www.dell.com/en-us/blog/are-your-servers-ready-for-post-quantum-cryptography-",
+   "source": "dell-blog",
+   "topic": "laptops-hardware",
+   "category": "launch",
+   "date": "2026-12-17T21:00:00.000Z",
+   "updated": null,
+   "summary": "Learn how IT leaders can prepare Dell PowerEdge servers for post-quantum cryptography with a phased server refresh, dual-signed firmware and five planning steps.",
+   "first": "2026-12-17T21:44:24.813Z",
+   "score": -1,
+   "reasons": [
+    "-1 source dell-blog",
+    "covered by /blog/windows-server-2028-post-quantum-crypto-certificate-management"
+   ],
+   "status": "duplicate",
+   "hash": "3bf96662",
+   "post": "windows-server-2028-post-quantum-crypto-certificate-management"
   }
  },
  "devices": {
