@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-18T18:44:04.806Z",
+ "lastScan": "2026-12-18T19:17:08.237Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1384,83 +1384,6 @@
    "attempts": 1,
    "slug": "meta-eu-scam-ads-dsa-finding-what-to-do",
    "resultAt": "2026-12-04T19:54:14.772Z"
-  },
-  "https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for": {
-   "title": "Copilot Code (Preview) now available to Windows Insiders: build the tool you’ve been wishing for",
-   "link": "https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/",
-   "source": "windows-blog",
-   "topic": "how-to-tips",
-   "category": "launch",
-   "date": "2026-12-04T18:06:50.000Z",
-   "updated": null,
-   "summary": "Hello Windows Insiders, Most of us have a tool we wish existed: a tracker for a side business, a dashboard for the household budget, a study app built fr The post Copilot Code (Preview) now available to Windows Insiders: build the tool you’ve been wishing for appeared first on Windows Blog .",
-   "first": "2026-12-04T18:44:07.105Z",
-   "score": 9,
-   "reasons": [
-    "+1 source windows-blog",
-    "+3 niche (copilot, windows)",
-    "+2 launch \"now available\"",
-    "+1 plans/price/availability \"available to\"",
-    "+1 launch in the headline",
-    "+1 also on windows-insider"
-   ],
-   "status": "parked",
-   "hash": "dd87a93e",
-   "parkedAt": "2026-12-05T13:12:56.157Z"
-  },
-  "https://bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes": {
-   "title": "Sources: the EU plans to launch formal proceedings into Anthropic and OpenAI over AI agent hacks as early as this month, after requesting information in October",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes",
-   "source": "techmeme",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-04T18:20:38.000Z",
-   "summary": "Anthropic PBC and OpenAI are set to face formal probes in the European Union after both companies disclosed incidents during …",
-   "first": "2026-12-04T18:44:07.105Z",
-   "score": 11,
-   "reasons": [
-    "+1 trending: Techmeme top headline, Bloomberg"
-   ],
-   "trending": {
-    "key": "security:openai",
-    "titles": [
-     "Sources: the EU plans to launch formal proceedings into Anthropic and OpenAI over AI agent hacks as early as this month, after requesting information in October"
-    ],
-    "links": [
-     "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes"
-    ],
-    "outlets": [
-     "Bloomberg"
-    ],
-    "techmeme": true
-   },
-   "trendDay": "2026-12-05",
-   "hash": "f5049a91",
-   "status": "parked",
-   "parkedAt": "2026-12-04T19:10:07.781Z"
-  },
-  "https://techcommunity.microsoft.com/t5/microsoft-teams-blog/what-s-new-in-microsoft-teams-october-december-2026/ba-p/4572650": {
-   "title": "What's New in Microsoft Teams | October - December 2026",
-   "link": "https://techcommunity.microsoft.com/t5/microsoft-teams-blog/what-s-new-in-microsoft-teams-october-december-2026/ba-p/4572650",
-   "source": "tc-teams",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-04T11:00:00.000Z",
-   "updated": null,
-   "summary": "Teams is evolving from a place where people and agents talk about work to one where they get work done together. AI shows up across the whole experience. You can turn any search into a conversation with Copilot on mobile, get AI-generated meeting recaps without saving a transcript, bring bilingual m",
-   "first": "2026-12-04T19:10:07.781Z",
-   "score": 7,
-   "reasons": [
-    "+1 source tc-teams",
-    "+4 niche (copilot, microsoft teams, agents)",
-    "+2 user steps \"You can\"",
-    "backlog mc1532259-microsoft-team-retirement-translate-slide-powerpoint",
-    "covered by /blog/best-webcam-microsoft-teams-zoom-2026"
-   ],
-   "status": "duplicate",
-   "hash": "508b4dd3",
-   "backlog": "mc1532259-microsoft-team-retirement-translate-slide-powerpoint",
-   "post": "best-webcam-microsoft-teams-zoom-2026"
   },
   "https://microsoft.com/microsoft-365/roadmap?id=582697": {
    "title": "Microsoft Purview: DLP for Copilot Studio agents",
@@ -13301,8 +13224,12 @@
     "+1 retirement/migration",
     "+5 M365 retirement due in 45 days"
    ],
-   "status": "queued",
-   "hash": "4c0d448e"
+   "status": "writing",
+   "hash": "4c0d448e",
+   "kind": "new",
+   "extra": false,
+   "taskAt": "2026-12-18T19:17:08.237Z",
+   "attempts": 1
   },
   "https://microsoft.com/microsoft-365/roadmap?id=583238": {
    "title": "Microsoft Edge: Personalize Microsoft 365 Copilot responses with Edge browsing data",
@@ -17214,12 +17141,14 @@
     "+1 category (Security)",
     "+2 corroborated by thn (sonicwall)"
    ],
-   "status": "writing",
+   "status": "published",
    "hash": "a1e3c5fe",
    "kind": "new",
    "extra": false,
    "taskAt": "2026-12-18T18:44:04.806Z",
-   "attempts": 1
+   "attempts": 1,
+   "slug": "sonicwall-sma1000-auth-bypass-cve-2026-152654-patch",
+   "resultAt": "2026-12-18T18:53:49.419Z"
   },
   "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64219": {
    "title": "Government Stock - Full Auction Results",
@@ -18387,6 +18316,195 @@
    ],
    "status": "below",
    "hash": "61c0b4fd"
+  },
+  "https://workspaceupdates.googleblog.com/2026/12/choose-from-200-regional-voices-for-voiceovers-in-Google-Vids.html": {
+   "title": "Choose from 200+ regional voices for voiceovers in Google Vids",
+   "link": "http://workspaceupdates.googleblog.com/2026/12/choose-from-200-regional-voices-for-voiceovers-in-Google-Vids.html",
+   "source": "workspace-updates",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-18T18:54:16.004Z",
+   "updated": "2026-12-18T18:54:16.004Z",
+   "summary": "We're adding 186 new regional preset voices to voiceovers in Google Vids . Vids now offers 216 preset voices across 84 languages and 47 regions, such as Dallas English, Montreal French, and Tokyo Japanese. The voices are powered by Gemini text-to-speech, for natural-sounding narration that's easy to",
+   "first": "2026-12-18T19:17:08.237Z",
+   "score": 6,
+   "reasons": [
+    "+1 source workspace-updates",
+    "+2 niche (gemini)",
+    "+2 user steps \"you can\"",
+    "+1 plans/price/availability \"regions\""
+   ],
+   "status": "below",
+   "hash": "1fd8d8e5"
+  },
+  "https://salesforce.com/news/stories/inside-rapid-iteration-squads": {
+   "title": "Strong Opinions, Fast Iteration: What the Squads That Shipped Had in Common",
+   "link": "https://www.salesforce.com/news/stories/inside-rapid-iteration-squads/",
+   "source": "salesforce-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-18T19:00:04.000Z",
+   "updated": null,
+   "summary": "Salesforce recently pressure-tested its Rapid Iteration Squad (RIS) model, giving hundreds of teams a week to achieve what can often take months. One key learning: an active business stakeholder was what kept teams building, iterating, and shipping successfully.",
+   "first": "2026-12-18T19:17:08.237Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "d933873d"
+  },
+  "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud": {
+   "title": "What’s new with Google Cloud",
+   "link": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
+   "source": "gcloud-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-18T17:00:00.000Z",
+   "updated": null,
+   "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog",
+   "first": "2026-12-18T19:17:08.237Z",
+   "score": 2,
+   "reasons": [
+    "-1 source gcloud-blog",
+    "+3 niche (gemini, agent)"
+   ],
+   "status": "below",
+   "hash": "90a946d0"
+  },
+  "https://dell.com/en-us/blog/bringing-ai-enabled-medical-support-to-the-mission-edge": {
+   "title": "Bringing AI-Enabled Medical Support to the Mission Edge",
+   "link": "https://www.dell.com/en-us/blog/bringing-ai-enabled-medical-support-to-the-mission-edge",
+   "source": "dell-blog",
+   "topic": "laptops-hardware",
+   "category": "launch",
+   "date": "2026-12-18T15:00:00.000Z",
+   "updated": null,
+   "summary": "How Dell and NASA are testing a superintelligence-enabled medical assistant to support crews when communications with Earth are limited.",
+   "first": "2026-12-18T19:17:08.237Z",
+   "score": -4,
+   "reasons": [
+    "-1 source dell-blog",
+    "-3 corporate/announcement \"Mission\""
+   ],
+   "status": "below",
+   "hash": "a08a5142"
+  },
+  "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot": {
+   "title": "Gemini Helium in GitHub Copilot",
+   "link": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
+   "source": "github-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-18T18:58:43.000Z",
+   "updated": null,
+   "summary": "Google's Gemini Helium is now generally available in GitHub Copilot. Its intended use includes agentic coding, working through a task using a sequence of tool calls. Try it for tool-assisted, multist… The post Gemini Helium in GitHub Copilot appeared first on The GitHub Blog .",
+   "first": "2026-12-18T19:17:08.237Z",
+   "score": 7,
+   "reasons": [
+    "-1 source github-changelog",
+    "+4 niche (copilot, gemini, github copilot)",
+    "+2 launch \"generally available\"",
+    "+2 user steps \"Try it\""
+   ],
+   "status": "below",
+   "hash": "55f267f"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-additional-regions": {
+   "title": "Amazon EC2 G7 instances now available in additional Regions",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-additional-regions/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-18T18:00:00.000Z",
+   "updated": null,
+   "summary": "Amazon Elastic Compute Cloud (Amazon EC2) G7 instances powered by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs are now available in AWS Israel (Tel Aviv), Asia Pacific (Seoul, Tokyo) and Canada (Central) Regions. G7 instances deliver up to 4.6x AI inference performance and up to 2.1 graphics pe",
+   "first": "2026-12-18T19:17:08.237Z",
+   "score": 2,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now available\"",
+    "+1 plans/price/availability \"Regions\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "e8caf712"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-govcloud-west": {
+   "title": "Amazon EC2 G7 instances now available in AWS GovCloud (US-West) Region",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-govcloud-west/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-18T18:00:00.000Z",
+   "updated": null,
+   "summary": "Amazon Elastic Compute Cloud (Amazon EC2) G7 instances powered by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs are now available in AWS GovCloud (US-West) Region. G7 instances deliver up to 4.6x AI inference performance and up to 2.1 graphics performance compared to G6 instances. G7 instances a",
+   "first": "2026-12-18T19:17:08.237Z",
+   "score": 2,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now available\"",
+    "+1 plans/price/availability \"Region\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "ed274c37"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels": {
+   "title": "AWS WAF introduces granular IP category labels for anonymization sources",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-18T08:00:00.000Z",
+   "updated": null,
+   "summary": "AWS WAF now automatically labels requests from anonymizing sources with granular IP categories, such as residential proxies, open proxies, VPNs, and Tor network nodes. When the provider of the anonymizing source can be identified, AWS WAF also labels the request with the provider name. Compared with",
+   "first": "2026-12-18T19:17:08.237Z",
+   "score": 3,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"introduces\"",
+    "+2 user steps \"You can\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "d00a64a0"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock": {
+   "title": "Introducing GLM 5.4 on Amazon Bedrock",
+   "link": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+   "source": "aws-ml-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-18T19:10:24.000Z",
+   "updated": null,
+   "summary": "GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock. In this post, we show you how to try it on the Amazon Bedrock console, call it through APIs from Python, and connect it to OpenCode for AI-assisted coding.",
+   "first": "2026-12-18T19:17:08.237Z",
+   "score": 2,
+   "reasons": [
+    "-3 source aws-ml-blog",
+    "+2 launch \"Introducing\"",
+    "+2 user steps \"how to\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "b8932b79"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations": {
+   "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+   "link": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
+   "source": "aws-ml-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-18T18:44:55.000Z",
+   "updated": null,
+   "summary": "Amazon SageMaker AI inference recommendations now support numeric performance targets. Instead of optimizing toward a direction such as lowest cost or lowest latency, you set the exact latency, throughput, or cost number your application needs, and get ranked, deployment-ready recommendations marked",
+   "first": "2026-12-18T19:17:08.237Z",
+   "score": -1,
+   "reasons": [
+    "-3 source aws-ml-blog",
+    "+2 launch \"now support\""
+   ],
+   "status": "below",
+   "hash": "9566cf40"
   }
  },
  "devices": {
@@ -18509,14 +18627,15 @@
    ],
    "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
    "outlets": [
-    "CNBC"
+    "CNBC",
+    "Ars Technica"
    ],
    "techmeme": true,
    "category": "launch",
    "topic": "ai-automation",
    "parkOnly": false,
-   "last": "2026-12-18T16:17:32.000Z",
-   "date": "2026-12-18T16:17:32.000Z",
+   "last": "2026-12-18T16:33:45.000Z",
+   "date": "2026-12-18T16:33:45.000Z",
    "score": 11,
    "ref": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-10-gemini-transcribe-1-gemini-transcribe-1"
   },
