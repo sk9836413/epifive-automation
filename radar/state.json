@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-18T10:44:05.617Z",
+ "lastScan": "2026-12-18T11:15:36.387Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1329,25 +1329,6 @@
    "attempts": 1,
    "slug": "fake-meta-ads-manager-apps-facebook-account-check",
    "resultAt": "2026-12-04T19:19:05.331Z"
-  },
-  "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe": {
-   "title": "Messaging Interoperability: WhatsApp brings group messaging to third-party chats in Europe",
-   "link": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/",
-   "source": "meta-newsroom",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-12-04T10:00:25.000Z",
-   "updated": null,
-   "summary": "People using WhatsApp in Europe can already chat with friends and family on other messaging platforms that have chosen to make their apps interoperable with WhatsApp. We call this feature third-party chats, and we built it as part of Meta’s requirements under the Digital Markets Act (DMA). Last year",
-   "first": "2026-12-04T10:44:06.459Z",
-   "score": 7,
-   "reasons": [
-    "+3 niche (whatsapp)",
-    "+2 launch \"roll out\"",
-    "+2 user steps \"You can\""
-   ],
-   "status": "below",
-   "hash": "6e975a39"
   },
   "https://bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august": {
    "title": "Hackers now exploiting critical Veeam flaws patched in August",
@@ -8074,62 +8055,6 @@
    "attempts": 1,
    "slug": "iis2bleed-cve-2026-145705-http-sys-iis-what-to-do",
    "resultAt": "2026-12-15T10:56:45.558Z"
-  },
-  "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html": {
-   "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
-   "link": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-15T08:46:42.000Z",
-   "updated": null,
-   "summary": "Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers. The add-ons, available on the official add-ons site, pose as diagnostic tools to trick users into installing them, accord",
-   "first": "2026-12-15T10:44:06.048Z",
-   "score": 5,
-   "reasons": [
-    "+1 source thn",
-    "+3 incident \"steal\"",
-    "+1 user data or credentials exposed"
-   ],
-   "status": "below",
-   "hash": "60150314"
-  },
-  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64197": {
-   "title": "Result of Yield/Price Based Auction of State Government Securities",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64197",
-   "source": "rbi-press",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-12-15T15:40:00.000Z",
-   "updated": null,
-   "summary": "Sr. No State Amount to be raised (₹ Crore) Amount Accepted (₹ Crore) Cut off Price (₹)/ Yield (%) Tenor (Year) 1. Andhra Pradesh 1000 1000 96.73/7.9766 Re-issue of 7.56% Andhra Pradesh SGS 2039, issued on July 01, 2026 2. Goa 200 200 99.02/7.9920 Re-issue of 7.88% Goa SGS 2041, issued on September 2",
-   "first": "2026-12-15T10:44:06.048Z",
-   "score": 0,
-   "reasons": [
-    "-1 source rbi-press",
-    "+1 plans/price/availability \"Price\""
-   ],
-   "status": "below",
-   "hash": "72bdc8d3"
-  },
-  "https://manageengine.com/msp-central/blog/introducing-endpoint-detection-and-response-in-msp-central.html": {
-   "title": "Introducing Endpoint Detection and Response in MSP Central",
-   "link": "https://www.manageengine.com/msp-central/blog/introducing-endpoint-detection-and-response-in-msp-central.html",
-   "source": "manageengine-blog",
-   "topic": "security-identity",
-   "category": "launch",
-   "date": "2026-12-14T22:30:00.000Z",
-   "updated": null,
-   "summary": "Ask most MSPs what is happening on a client's endpoints right now—which processes are running, what an account is touching, and whether anything is moving quietly between machines—and most prevention tools cannot say. They are built to block a known-bad file at the door, not to show you what an atta",
-   "first": "2026-12-15T10:44:06.048Z",
-   "score": 1,
-   "reasons": [
-    "-2 source manageengine-blog",
-    "+2 launch \"Introducing\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "d71e1aec"
   },
   "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64198": {
    "title": "State Government Securities - Full Auction Result",
@@ -18549,6 +18474,43 @@
    ],
    "status": "below",
    "hash": "df22a108"
+  },
+  "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html": {
+   "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+   "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-18T11:13:35.000Z",
+   "updated": null,
+   "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip IP-based access rules",
+   "first": "2026-12-18T11:15:36.387Z",
+   "score": 7,
+   "reasons": [
+    "+1 source thn",
+    "+2 vulnerability \"Vulnerabilities\"",
+    "+2 user action \"Patches\"",
+    "+2 corroborated by bleepingcomputer (apache)"
+   ],
+   "status": "below",
+   "hash": "c277d4ce"
+  },
+  "https://odoo.com/blog/odoo-news-5/odoo-fiduciaries-program-the-digital-partner-to-grow-your-accounting-2609": {
+   "title": "Odoo Fiduciaries Program: The Digital Partner to Grow Your Accounting",
+   "link": "https://www.odoo.com/blog/odoo-news-5/odoo-fiduciaries-program-the-digital-partner-to-grow-your-accounting-2609",
+   "source": "odoo-news",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-18T10:48:05.000Z",
+   "updated": "2026-12-18T10:48:05.000Z",
+   "summary": "In today's market, accounting and tax advisors face a daily challenge: managing growing volumes of documents, increasingly tight deadlines, and businesses demanding real-time answers, while often stil...",
+   "first": "2026-12-18T11:15:36.387Z",
+   "score": -1,
+   "reasons": [
+    "-1 source odoo-news"
+   ],
+   "status": "below",
+   "hash": "435eedef"
   }
  },
  "devices": {
