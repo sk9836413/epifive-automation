@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-18T15:44:00.751Z",
+ "lastScan": "2026-12-18T16:16:35.890Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -12213,7 +12213,7 @@
     "re-scored (was 9)",
     "+1 autocomplete (9)"
    ],
-   "status": "queued",
+   "status": "expired",
    "hash": "a468d4bc"
   },
   "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": {
@@ -18366,6 +18366,156 @@
    ],
    "status": "below",
    "hash": "1f8653a5"
+  },
+  "https://openai.com/index/introducing-gpt-live-1-2": {
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "link": "https://openai.com/index/introducing-gpt-live-1-2",
+   "source": "openai-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-18T08:00:00.000Z",
+   "updated": null,
+   "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+   "first": "2026-12-18T16:16:35.890Z",
+   "score": 10,
+   "reasons": [
+    "+2 source openai-news",
+    "+4 niche (chatgpt, openai)",
+    "+2 launch \"Introducing\"",
+    "+1 launch in the headline",
+    "+1 autocomplete (4)"
+   ],
+   "status": "queued",
+   "hash": "bca5e618"
+  },
+  "https://ai.google.dev/gemini-api/docs/changelog#2026-12-18-gemini-helium-gemini-helium-generally-available-ga": {
+   "title": "Gemini Helium (gemini-helium) generally available (GA)",
+   "link": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-18-gemini-helium-gemini-helium-generally-available-ga",
+   "source": "gemini-api-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-18T12:00:00.000Z",
+   "updated": null,
+   "summary": "Released Gemini Helium (gemini-helium) on both the free and paid tiers in Google AI Studio and the Gemini API (across both the Interactions API and generateContent). Succeeding gemini-4-hydrogen, Helium delivers best-in-class intelligence with speed and efficiency for high-volume workloads, parallel",
+   "first": "2026-12-18T16:16:35.890Z",
+   "score": 5,
+   "reasons": [
+    "+2 niche (gemini)",
+    "+2 launch \"generally available\"",
+    "+1 plans/price/availability \"free\"",
+    "+1 launch in the headline",
+    "-1 in /news 2026-12-04-nginx-windows-boot-autopatch-finesse",
+    "covered by /blog/gemini-api-tool-retrieval-set-up"
+   ],
+   "status": "duplicate",
+   "hash": "e536b797",
+   "news": "2026-12-04-nginx-windows-boot-autopatch-finesse",
+   "post": "gemini-api-tool-retrieval-set-up"
+  },
+  "https://ai.google.dev/gemini-api/docs/changelog#2026-12-18-automatic-auto-video-processing-mode": {
+   "title": "Automatic (AUTO) video processing mode",
+   "link": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-18-automatic-auto-video-processing-mode",
+   "source": "gemini-api-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-18T12:00:00.000Z",
+   "updated": null,
+   "summary": "Added \"auto\" (media_processing=\"AUTO\" on generateContent) video processing so the server routes short clips through static processing and long videos through agentic processing without client-side duration checks. Supported Google GenAI SDK versions default to \"auto\" on gemini-helium, and you can op",
+   "first": "2026-12-18T16:16:35.890Z",
+   "score": 3,
+   "reasons": [
+    "+2 niche (gemini)",
+    "+2 user steps \"you can\"",
+    "-1 in /news 2026-12-04-nginx-windows-boot-autopatch-finesse",
+    "covered by /blog/gemini-api-tool-retrieval-set-up"
+   ],
+   "status": "duplicate",
+   "hash": "208c1075",
+   "news": "2026-12-04-nginx-windows-boot-autopatch-finesse",
+   "post": "gemini-api-tool-retrieval-set-up"
+  },
+  "https://zoom.com/en/blog/ai-quality-assurance-vs-manual-qa": {
+   "title": "AI quality assurance vs manual QA: Which one do you need?",
+   "link": "https://www.zoom.com/en/blog/ai-quality-assurance-vs-manual-qa/",
+   "source": "zoom-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-18T03:21:56.000Z",
+   "updated": null,
+   "summary": "Compare AI quality assurance and manual QA for contact centers, including scoring accuracy, interaction coverage, costs, and the benefits of automated evaluations.",
+   "first": "2026-12-18T16:16:35.890Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "3b7b6aa4"
+  },
+  "https://salesforce.com/blog/leo-pharma-agentforce": {
+   "title": "Healthy Skin Starts With Healthy Relationships: How LEO Pharma Is Connecting With Healthcare Professionals",
+   "link": "https://www.salesforce.com/blog/leo-pharma-agentforce/",
+   "source": "salesforce-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-18T15:56:08.000Z",
+   "updated": null,
+   "summary": "A global leader in medical dermatology is bringing its commercial engagement onto Life Sciences Cloud for Customer Engagement, to help its teams support healthcare professionals with the right information at the right moment.…",
+   "first": "2026-12-18T16:16:35.890Z",
+   "score": -1,
+   "reasons": [
+    "-1 source salesforce-blog"
+   ],
+   "status": "below",
+   "hash": "9e3438c8"
+  },
+  "https://sentinelone.com/blog/nemesiis-from-one-http-request-to-stolen-machine-keys": {
+   "title": "NemesIIS: From One HTTP Request to Stolen Machine Keys",
+   "link": "https://www.sentinelone.com/blog/nemesiis-from-one-http-request-to-stolen-machine-keys/",
+   "source": "sentinelone-blog",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-18T16:08:45.000Z",
+   "updated": null,
+   "summary": "A technical breakdown on how NemesIIS turns one unauthenticated HTTP request into ASP.NET code injection, stolen machine keys, web shells, and SYSTEM access.",
+   "first": "2026-12-18T16:16:35.890Z",
+   "score": -1,
+   "reasons": [
+    "-1 source sentinelone-blog"
+   ],
+   "status": "below",
+   "hash": "8886b9e"
+  },
+  "https://machinelearning.apple.com/research/scaling-laws-speech-models": {
+   "title": "Scaling Laws for Speech-Only Language Models",
+   "link": "https://machinelearning.apple.com/research/scaling-laws-speech-models",
+   "source": "apple-ml",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-18T00:00:00.000Z",
+   "updated": null,
+   "summary": "Recent unified speech tokenisers are designed to capture paralinguistic and acoustic cues alongside linguistic content, allowing speech-only language models (spoken LMs) to model not only what is said but also how it is spoken, without text supervision. Yet when one next-token objective must jointly",
+   "first": "2026-12-18T16:16:35.890Z",
+   "score": -2,
+   "reasons": [
+    "-2 source apple-ml"
+   ],
+   "status": "below",
+   "hash": "da4e5c8a"
+  },
+  "https://elevenlabs.io/blog/dubbing-translation": {
+   "title": "How a dub knows how long each line has to be",
+   "link": "https://elevenlabs.io/blog/dubbing-translation",
+   "source": "elevenlabs-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-18T12:00:00.000Z",
+   "updated": null,
+   "summary": "Eleven Dubbing v2.5 uses a translation model built for dubbing, balancing meaning, natural phrasing, and timing. Read how researchers built it.",
+   "first": "2026-12-18T16:16:35.890Z",
+   "score": -2,
+   "reasons": [
+    "-2 source elevenlabs-blog"
+   ],
+   "status": "below",
+   "hash": "e27bbc2"
   }
  },
  "devices": {
