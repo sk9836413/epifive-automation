@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-18T17:44:13.909Z",
+ "lastScan": "2026-12-18T18:16:58.641Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -18341,6 +18341,137 @@
    ],
    "status": "below",
    "hash": "3e216aea"
+  },
+  "https://claude.com/resources/articles/seven-security-projects-defenders-start-now": {
+   "title": "Seven security projects for defenders to start now",
+   "link": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
+   "source": "claude-articles",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-18T12:00:00.000Z",
+   "updated": null,
+   "summary": "Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.",
+   "first": "2026-12-18T18:16:58.641Z",
+   "score": 7,
+   "reasons": [
+    "+1 source claude-articles",
+    "+3 niche (claude, agents)",
+    "+2 user steps \"you can\"",
+    "+1 plans/price/availability \"plans\""
+   ],
+   "status": "below",
+   "hash": "bbd93ebf"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html": {
+   "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-18T17:44:35.000Z",
+   "updated": null,
+   "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabilities is below - CV",
+   "first": "2026-12-18T18:16:58.641Z",
+   "score": 8,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"Hackers\"",
+    "+2 exploited \"Hackers Exploit\"",
+    "+2 user action \"mitigate\""
+   ],
+   "status": "below",
+   "hash": "c6d14963"
+  },
+  "https://sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-51-8": {
+   "title": "The Good, the Bad and the Ugly in Cybersecurity - Week 51 (2026)",
+   "link": "https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-51-8/",
+   "source": "sentinelone-blog",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-18T18:06:17.000Z",
+   "updated": null,
+   "summary": "Police disrupt Akira's infrastructure, TA393 builds rapport with Gulf targets before phishing, and AI-assisted attackers breach the DoJ via NemesIIS.",
+   "first": "2026-12-18T18:16:58.641Z",
+   "score": -1,
+   "reasons": [
+    "-1 source sentinelone-blog"
+   ],
+   "status": "below",
+   "hash": "3ac633aa"
+  },
+  "https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox": {
+   "title": "Build in the cloud, ship behind the air gap: Cloud-speed DevX with GDC Sandbox",
+   "link": "https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox/",
+   "source": "gcloud-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": null,
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-18T18:16:58.641Z",
+   "score": -1,
+   "reasons": [
+    "-1 source gcloud-blog"
+   ],
+   "status": "below",
+   "hash": "296dc06"
+  },
+  "https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud": {
+   "title": "Code behind the air gap, ship at cloud speed: High-side DevX with Google Antigravity on Google Distributed Cloud",
+   "link": "https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud/",
+   "source": "gcloud-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": null,
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-18T18:16:58.641Z",
+   "score": -1,
+   "reasons": [
+    "-1 source gcloud-blog"
+   ],
+   "status": "below",
+   "hash": "ba17e322"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/lambda-bulk-stop-executions": {
+   "title": "AWS Lambda durable functions now supports stopping executions in bulk",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/lambda-bulk-stop-executions/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-18T17:37:00.000Z",
+   "updated": null,
+   "summary": "AWS Lambda durable functions now supports stopping durable executions in bulk. When a bug or operational incident results in the need to stop multiple durable executions, you can now stop a set of executions with a single API request, simplifying operations when running at scale in production. With ",
+   "first": "2026-12-18T18:16:58.641Z",
+   "score": 3,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now supports\"",
+    "+2 user steps \"you can\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "51b6550"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-domain-connect": {
+   "title": "Amazon SES now supports automatic domain verification with Domain Connect",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-domain-connect/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-18T08:00:00.000Z",
+   "updated": null,
+   "summary": "Amazon Simple Email Service (SES) now supports domain verification using Domain Connect, an open protocol being adopted by the top DNS providers that enables providers to apply DNS records on a customer’s behalf. Previously, verifying a sending domain required customers to manually create DKIM, cust",
+   "first": "2026-12-18T18:16:58.641Z",
+   "score": 3,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now supports\"",
+    "+2 user steps \"verify your\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "9777ff93"
   }
  },
  "devices": {
