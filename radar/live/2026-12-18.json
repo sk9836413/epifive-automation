@@ -2,7 +2,7 @@
  "date": "2026-12-18",
  "title": "Tech news today, 18 December 2026",
  "published": "2026-12-17T18:44:07.402Z",
- "updated": "2026-12-18T16:44:12.601Z",
+ "updated": "2026-12-18T17:16:46.232Z",
  "items": [
   {
    "id": "a61c9b10",
@@ -1226,7 +1226,123 @@
    "ai": null,
    "score": 7,
    "story": null
+  },
+  {
+   "id": "57c50506",
+   "key": "https://blog.dropbox.com/topics/company/dropbox-chatgpt-for-marketing",
+   "time": "2026-12-18T17:00:00.000Z",
+   "seen": "2026-12-18T17:16:46.232Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Take your next campaign from concept to launch with Dropbox in ChatGPT",
+   "summary": "Use Dropbox files in ChatGPT to turn past campaign insights into new concepts, on-brand channel drafts, and creative that’s ready to launch.",
+   "lines": [
+    "Dropbox describes using Dropbox files in ChatGPT to turn past campaign insights into new concepts, on-brand channel drafts, and creative ready to launch.",
+    "Marketing teams can reuse existing campaign files inside ChatGPT when developing new campaign material."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Dropbox Blog",
+    "url": "https://blog.dropbox.com/topics/company/dropbox-chatgpt-for-marketing"
+   },
+   "sourceId": "dropbox-blog",
+   "sourceMax": 3,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 5,
+   "story": null
+  },
+  {
+   "id": "fd0308ad",
+   "key": "https://veeam.com/blog/microsoft-teams-chat-backup.html",
+   "time": "2026-12-18T17:00:00.000Z",
+   "seen": "2026-12-18T17:16:46.232Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Announcing Microsoft Teams Chat Protection for Veeam Data Cloud",
+   "summary": "The workday has moved into Teams. It is where projects are discussed and managed, teams collaborate day to day, and decisions get made. These conversations hold valuable business information that keeps your organization running. The post Announcing Microsoft Teams Chat Protection for Veeam Data Cloud appeared first on Veeam Software Official Blog .",
+   "lines": [
+    "Veeam announced Microsoft Teams Chat Protection for Veeam Data Cloud.",
+    "Teams is where projects are discussed and managed and where decisions get made, and its chats hold business information that IT teams may need to protect."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Veeam Blog",
+    "url": "https://www.veeam.com/blog/microsoft-teams-chat-backup.html"
+   },
+   "sourceId": "veeam-blog",
+   "sourceMax": 1,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "132831a5",
+   "key": "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work",
+   "time": "2026-12-18T17:00:00.000Z",
+   "seen": "2026-12-18T17:16:46.232Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Looker brings governed business metrics to the Data agent in ChatGPT Work",
+   "summary": "Today, we’re introducing the Looker plugin for the Data agent in ChatGPT Work . The plugin connects ChatGPT Work directly to the Looker semantic layer, so your teams can ask business questions in plain language and build interactive charts and dashboards from governed enterprise data. Because Looker compiles every query using LookML , its semantic modeling language, answers stay grounded in consistent metric definitions while enforcing your existing row-level access controls. Figure 1 - Ground ChatGPT in Looker’s semantic layer to turn natural-language questions into consistent, trusted insights. Conversational BI grounded in LookML Rather than guessing at SQL joins against raw database tabl",
+   "lines": [
+    "Google Cloud introduced the Looker plugin for the Data agent in ChatGPT Work, which connects ChatGPT Work to the Looker semantic layer.",
+    "Business users can ask questions in plain language and build charts and dashboards from governed data, with answers based on consistent metric definitions and existing row-level access controls."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Google Cloud Blog",
+    "url": "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work/"
+   },
+   "sourceId": "gcloud-blog",
+   "sourceMax": 5,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "cb9a9129",
+   "key": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option",
+   "time": "2026-12-18T16:33:45.000Z",
+   "seen": "2026-12-18T17:16:46.232Z",
+   "kind": "ai-model",
+   "tier": 2,
+   "headline": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+   "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+   "lines": [
+    "Reported by Ars Technica: Gemini Helium is available today and replaces the month-old Gemini 4 Hydrogen.",
+    "According to the report, Gemini Helium outclasses Hydrogen while using fewer tokens.",
+    "Fewer tokens per task may matter to business users and IT teams evaluating AI model usage."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Ars Technica",
+    "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/"
+   },
+   "sourceId": "ars-technica",
+   "sourceMax": 3,
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": {
+    "model": "Gemini 4 Hydrogen",
+    "kind": "release"
+   },
+   "score": 6,
+   "story": "ai:gemini 4 hydrogen:release"
   }
  ],
- "description": "43 technology updates from official sources, updated hourly: PHP fixes two critical RCE flaws in Apache mod_php; SonicWall warns of critical SMA1000 flaw targeted in attacks; PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module."
+ "description": "47 technology updates from official sources, updated hourly: PHP fixes two critical RCE flaws in Apache mod_php; SonicWall warns of critical SMA1000 flaw targeted in attacks; PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module."
 }

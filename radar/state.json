@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-18T16:44:12.601Z",
+ "lastScan": "2026-12-18T17:16:46.232Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -12117,7 +12117,7 @@
     "+4 major platform (aws, pypi)",
     "+2 user action \"mitigated\""
    ],
-   "status": "queued",
+   "status": "expired",
    "hash": "8dd66f2e"
   },
   "https://workspaceupdates.googleblog.com/2026/12/ai-agents-in-google-chat-now-support-message-streaming-and-sessions-for-an-improved-experience.html": {
@@ -18296,6 +18296,174 @@
    ],
    "status": "below",
    "hash": "182ff64b"
+  },
+  "https://blog.dropbox.com/topics/company/dropbox-chatgpt-for-marketing": {
+   "title": "Take your next campaign from concept to launch with Dropbox in ChatGPT",
+   "link": "https://blog.dropbox.com/topics/company/dropbox-chatgpt-for-marketing",
+   "source": "dropbox-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-18T17:00:00.000Z",
+   "updated": null,
+   "summary": "Use Dropbox files in ChatGPT to turn past campaign insights into new concepts, on-brand channel drafts, and creative that’s ready to launch.",
+   "first": "2026-12-18T17:16:46.232Z",
+   "score": 6,
+   "reasons": [
+    "+3 niche (chatgpt)",
+    "+2 launch \"launch\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "ae13c3c6"
+  },
+  "https://blog.cloudflare.com/bgp-during-rpki-outage": {
+   "title": "Observing BGP during an RPKI outage",
+   "link": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
+   "source": "cloudflare-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-18T16:45:08.000Z",
+   "updated": null,
+   "summary": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future.",
+   "first": "2026-12-18T17:16:46.232Z",
+   "score": -1,
+   "reasons": [
+    "-1 source cloudflare-blog"
+   ],
+   "status": "below",
+   "hash": "52c03855"
+  },
+  "https://veeam.com/blog/microsoft-teams-chat-backup.html": {
+   "title": "Announcing Microsoft Teams Chat Protection for Veeam Data Cloud",
+   "link": "https://www.veeam.com/blog/microsoft-teams-chat-backup.html",
+   "source": "veeam-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-18T17:00:00.000Z",
+   "updated": null,
+   "summary": "The workday has moved into Teams. It is where projects are discussed and managed, teams collaborate day to day, and decisions get made. These conversations hold valuable business information that keeps your organization running. The post Announcing Microsoft Teams Chat Protection for Veeam Data Clou",
+   "first": "2026-12-18T17:16:46.232Z",
+   "score": 1,
+   "reasons": [
+    "-1 source veeam-blog",
+    "+2 niche (microsoft teams)"
+   ],
+   "status": "below",
+   "hash": "1432f805"
+  },
+  "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise": {
+   "title": "88+ top gen AI how-to guides for enterprise",
+   "link": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
+   "source": "gcloud-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-18T17:00:00.000Z",
+   "updated": null,
+   "summary": "The best way to learn AI is by building. From finding quick ways to deploy open models to building complex, multi-agentic systems, it’s easy to feel overwhelmed by the sheer volume of resources out there. To that end, we've compiled a living, curated collection of our 88+ favorite how-to guides for ",
+   "first": "2026-12-18T17:16:46.232Z",
+   "score": 2,
+   "reasons": [
+    "-1 source gcloud-blog",
+    "+3 niche (gemini, agents)"
+   ],
+   "status": "below",
+   "hash": "a9973d7b"
+  },
+  "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026": {
+   "title": "The year in Google Cloud - 2026",
+   "link": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
+   "source": "gcloud-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-18T17:00:00.000Z",
+   "updated": null,
+   "summary": "In a year that moved as fast as 2026, it is easy to forget what shipped last quarter, let alone back in January. To help you catch up, we’re recapping the top product launches, technical deep dives, thought leadership and customer stories that resonated most with our readers each month. Alongside ou",
+   "first": "2026-12-18T17:16:46.232Z",
+   "score": 3,
+   "reasons": [
+    "-1 source gcloud-blog",
+    "+2 launch \"launches\"",
+    "+2 user steps \"You can\""
+   ],
+   "status": "below",
+   "hash": "7fe1d8eb"
+  },
+  "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work": {
+   "title": "Looker brings governed business metrics to the Data agent in ChatGPT Work",
+   "link": "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work/",
+   "source": "gcloud-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-18T17:00:00.000Z",
+   "updated": null,
+   "summary": "Today, we’re introducing the Looker plugin for the Data agent in ChatGPT Work . The plugin connects ChatGPT Work directly to the Looker semantic layer, so your teams can ask business questions in plain language and build interactive charts and dashboards from governed enterprise data. Because Looker",
+   "first": "2026-12-18T17:16:46.232Z",
+   "score": 5,
+   "reasons": [
+    "-1 source gcloud-blog",
+    "+4 niche (chatgpt, agent)",
+    "+2 launch \"introducing\""
+   ],
+   "status": "below",
+   "hash": "3c86f693"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-global-resiliency-customer-first-callback": {
+   "title": "Amazon Connect Customer Global Resiliency now moves customer first callbacks to linked AWS Region during a region switch",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-global-resiliency-customer-first-callback",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-18T16:00:00.000Z",
+   "updated": null,
+   "summary": "Amazon Connect Customer Global Resiliency now moves queued customer first callbacks to your linked AWS Region during a region switch. End users who chose a callback instead of waiting on hold get their callback, regardless of which region serves your traffic. For example, an end user requests a call",
+   "first": "2026-12-18T17:16:46.232Z",
+   "score": 1,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"available in\"",
+    "+1 plans/price/availability \"Region\""
+   ],
+   "status": "below",
+   "hash": "fa8f3818"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-december-2026-mrp": {
+   "title": "Amazon RDS for Oracle now supports the December 2026 Monthly Recommended Patch",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-december-2026-mrp/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-18T04:15:00.000Z",
+   "updated": null,
+   "summary": "Amazon Relational Database Service (Amazon RDS) for Oracle now supports the December 2026 Monthly Recommended Patch (MRP) for Oracle Database version 19c and 26ai. The December 2026 MRP is applied on top of the October 2026 Release Update (RU) and includes the Oracle December Critical Security Patch",
+   "first": "2026-12-18T17:16:46.232Z",
+   "score": 1,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now supports\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "d1dd27a8"
+  },
+  "https://changelog.shopify.com/posts/see-shopify-tax-transaction-fees-by-order": {
+   "title": "See Shopify Tax transaction fees by order",
+   "link": "https://changelog.shopify.com/posts/see-shopify-tax-transaction-fees-by-order",
+   "source": "shopify-changelog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-18T17:00:00.000Z",
+   "updated": null,
+   "summary": "You can now see the fee for each order behind your Shopify Tax transaction fees. On your bill, select View report on the Shopify Tax transaction fees line. The report lists every order with Shopify Tax transaction fees in that billing period, so you can match each charge to its order. Who can see it",
+   "first": "2026-12-18T17:16:46.232Z",
+   "score": 3,
+   "reasons": [
+    "-2 source shopify-changelog",
+    "+2 launch \"You can now\"",
+    "+2 user steps \"You can\"",
+    "+1 plans/price/availability \"Rollout\""
+   ],
+   "status": "below",
+   "hash": "650db224"
   }
  },
  "devices": {
@@ -18423,15 +18591,14 @@
    ],
    "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
    "outlets": [
-    "CNBC",
-    "Ars Technica"
+    "CNBC"
    ],
    "techmeme": true,
    "category": "launch",
    "topic": "ai-automation",
    "parkOnly": false,
-   "last": "2026-12-18T16:33:45.000Z",
-   "date": "2026-12-18T16:33:45.000Z",
+   "last": "2026-12-18T16:17:32.000Z",
+   "date": "2026-12-18T16:17:32.000Z",
    "score": 11,
    "ref": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-10-gemini-transcribe-1-gemini-transcribe-1"
   },
@@ -18469,30 +18636,6 @@
    "date": "2026-12-15T14:27:48.000Z",
    "score": 11,
    "ref": "https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html"
-  },
-  "milestone:google|c74370c2": {
-   "first": "2026-12-14T17:10:00.000Z",
-   "decision": "parked",
-   "key": "milestone:google",
-   "title": "Google announces the Gemini agent, a free and proactive assistant with a continuous conversation thread, available via Gemini apps, RCS, iMessage, and email",
-   "titles": [
-    "Google announces the Gemini agent, a free and proactive assistant with a continuous conversation thread, available via Gemini apps, RCS, iMessage, and email"
-   ],
-   "links": [
-    "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/"
-   ],
-   "link": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
-   "outlets": [
-    "Wired"
-   ],
-   "techmeme": true,
-   "category": "launch",
-   "topic": "ai-automation",
-   "parkOnly": false,
-   "last": "2026-12-14T17:10:00.000Z",
-   "date": "2026-12-14T17:10:00.000Z",
-   "score": 11,
-   "ref": "https://gemini.google/us/release-notes#2026-12-14-meet-the-new-gemini-agent-personal-proactive-and-powerful-no"
   },
   "milestone:openai|7dc8a74b": {
    "first": "2026-12-14T19:10:02.000Z",
