@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-18T07:14:56.757Z",
+ "lastScan": "2026-12-18T07:44:05.077Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -8054,23 +8054,6 @@
    ],
    "status": "below",
    "hash": "6ed5feea"
-  },
-  "https://blogs.vmware.com/vmware-japan/2026/12/post-quantum-cryptography-vcf-update.html": {
-   "title": "VCFにおける耐量子計算機暗号（PQC）：最新アップデート",
-   "link": "https://blogs.vmware.com/vmware-japan/2026/12/post-quantum-cryptography-vcf-update.html",
-   "source": "vmware-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-15T05:59:31.000Z",
-   "updated": null,
-   "summary": "本ブログ記事は、2026年12月4日にVMware Cloud Foundation（VCF）公式ブログで公開された「Cryptography in VMware Cloud Foundation: An Update」の翻訳版です。 量子コンピュータやAIの急速な進化に伴い、暗号技術の刷新（耐量子計算機暗号：PQCへの移行）は、もはや遠い未来の課題ではなくなりつつあります。日本国内でも金融機関や重要インフラを中心に「2030年問題」を見据えた対応が進む中、「既存のVMware環境はどこまで安全なのか？」「インフラ担当者は今から何を準備すべきか？」と疑問をお持ちの方も多いのではないでしょうか。",
-   "first": "2026-12-15T07:43:58.001Z",
-   "score": -1,
-   "reasons": [
-    "-1 source vmware-blog"
-   ],
-   "status": "below",
-   "hash": "a4c58b3c"
   },
   "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMEp0Z3loTmQ1Rk1qYU1YOG5JUEZhMlpCQTdQSGtKbmtZUXA1NjNSWFZPU3RHbWowOWNyVEd6dzdpRExLenNTRHRYczIxaWpFQ1RHM090Q3htRXAyajl1Wk9WWWtjendWVlEtRnNBa2g5Y3p4aWFyWGFMUFh3NUszODFscWkxeEloTkNEWHhIR1lUcGktdW4xbHZLM01NeDZLcHROMHpoVUJoV25aVTJoVNIBtgFBVV95cUxPOFVWVXVCdG9DZWgzZmNrczhFNzlxUnBrSHd4V3pyLXdSRjlYNjBDb3JtQ2hGbVN2YkR0ODEtSmdseFppQi1ZSnhOb3hDMlVCQ05md2JzTHQ5WlFWLWo5ZFJGRDJYcHduVGRxQnp5dVdxa0xXeXA4c2U2WXBJTDJrbi03bll1V2FoSXFaRnFYc1hKT0NRendjcmdSZEFqUWJiUHBDRWZ6akFzbHotNU5nYWVvRmNZZw?oc=5": {
    "title": "Kotak Bank outage disrupts UPI, ATMs and banking services across India",
@@ -18479,15 +18462,17 @@
    "category": "launch",
    "date": "2026-12-18T12:40:00.000Z",
    "updated": null,
-   "summary": "",
+   "summary": "The 626 th meeting of the Central Board of Directors of Reserve Bank of India was held today in Shillong under the Chairmanship of Shri Sanjay Malhotra, Governor. The Board discussed global and domestic economic situation and associated challenges. The Board reviewed the activities of select Central",
    "first": "2026-12-18T07:14:56.757Z",
-   "score": 0,
+   "score": 1,
    "reasons": [
     "-1 source rbi-press",
-    "+1 plans/price/availability \"India\""
+    "+1 niche (kyc)",
+    "+1 plans/price/availability \"India\"",
+    "re-scored (was 0)"
    ],
    "status": "below",
-   "hash": "9c08417c"
+   "hash": "3af1ecd5"
   }
  },
  "devices": {
