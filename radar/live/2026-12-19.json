@@ -1,0 +1,124 @@
+{
+ "date": "2026-12-19",
+ "title": "Tech news today, 19 December 2026",
+ "published": "2026-12-18T18:44:04.806Z",
+ "updated": "2026-12-18T18:44:04.806Z",
+ "items": [
+  {
+   "id": "923bb376",
+   "key": "https://aws.amazon.com/about-aws/whats-new/2026/12/lambda-bulk-stop-executions",
+   "time": "2026-12-18T17:37:00.000Z",
+   "seen": "2026-12-18T18:44:04.806Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "AWS Lambda durable functions now supports stopping executions in bulk",
+   "summary": "AWS Lambda durable functions now supports stopping durable executions in bulk. When a bug or operational incident results in the need to stop multiple durable executions, you can now stop a set of executions with a single API request, simplifying operations when running at scale in production. With Lambda durable functions, you can build resilient multi-step applications and AI workflows that run for up to one year, with built-in checkpointing and automatic retries. With this launch, you can now stop executions in bulk by calling the new StopDurableExecutionsByFunction API. The new API starts a background job that stops all executions for a given function, or the set of executions that you s",
+   "lines": [
+    "AWS launched a way to stop multiple AWS Lambda durable executions in bulk with a single API request.",
+    "The new StopDurableExecutionsByFunction API starts a background job that stops all executions for a given function, or a set of executions that you specify.",
+    "This helps operators respond to a bug or incident that requires stopping many durable executions at scale in production."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "AWS What's New",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/lambda-bulk-stop-executions/"
+   },
+   "sourceId": "aws-whats-new",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "f2e5d2ca",
+   "key": "https://azure.microsoft.com/updates?id=583590",
+   "time": "2026-12-18T18:22:05.000Z",
+   "seen": "2026-12-18T18:44:04.806Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "[Launched] Generally Available: Azure Databricks Private network gateway",
+   "summary": "Private network gateway for Azure Databricks is now generally available. It connects Azure Databricks serverless compute to resources in a customer's virtual network (VNet), and to networks connected to it, through a single managed gateway. Customers can",
+   "lines": [
+    "Azure Databricks private network gateway is now generally available.",
+    "The gateway connects Azure Databricks serverless compute to resources in a customer's virtual network (VNet) and to networks connected to it, through a single managed gateway.",
+    "IT teams running Azure Databricks can use this managed gateway to reach private network resources from serverless compute."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Azure Updates",
+    "url": "https://azure.microsoft.com/updates?id=583590"
+   },
+   "sourceId": "azure-updates",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "54f10651",
+   "key": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+   "time": "2026-12-18T17:44:35.000Z",
+   "seen": "2026-12-18T18:44:04.806Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+   "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabilities is below - CVE-2026-146888 (CVSS score: 9.0) - A command injection vulnerability in the Audio, Web and",
+   "lines": [
+    "Reported by The Hacker News: Mitel confirmed on Thursday that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI).",
+    "The disclosure came days after Mitel released an updated hardening script to help customers mitigate their exposure.",
+    "The list includes CVE-2026-146888, a command injection flaw with a CVSS score of 9.0.",
+    "IT admins running these Mitel products should review the hardening script and apply the recommended mitigations."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 8,
+   "story": null
+  },
+  {
+   "id": "b643229d",
+   "key": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+   "time": "2026-12-18T17:45:31.000Z",
+   "seen": "2026-12-18T18:44:04.806Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+   "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps an embedded Rust agent into memory,\" Elastic Security Labs researchers Daniel Stepanic and Jia",
+   "lines": [
+    "Reported by The Hacker News: ClickFix social engineering lures on compromised WordPress sites, delivered via the KongTuke traffic distribution system (TDS), are being used to deploy a new Rust-based backdoor called SUOMIRAT.",
+    "According to Elastic Security Labs researchers, SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps an embedded Rust agent into memory.",
+    "Security teams should watch for fake fix prompts on websites, since this campaign relies on them to deliver the backdoor."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  }
+ ],
+ "description": "4 technology updates from official sources, updated hourly: Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs; AWS Lambda durable functions now supports stopping executions in bulk; [Launched] Generally Available: Azure Databricks Private network gateway."
+}
