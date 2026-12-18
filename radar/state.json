@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-18T21:44:23.367Z",
+ "lastScan": "2026-12-18T22:17:54.604Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -18222,6 +18222,46 @@
    "hash": "4c13c9a1",
    "status": "parked",
    "parkedAt": "2026-12-18T21:44:23.367Z"
+  },
+  "https://cloud.google.com/blog/topics/startups/how-10-cybersecurity-startups-are-turning-autonomous-defense-into-a-growth-engine": {
+   "title": "How 10 cybersecurity startups are turning autonomous defense into a growth engine",
+   "link": "https://cloud.google.com/blog/topics/startups/how-10-cybersecurity-startups-are-turning-autonomous-defense-into-a-growth-engine/",
+   "source": "gcloud-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-18T20:30:00.000Z",
+   "updated": null,
+   "summary": "In modern business, speed is the ultimate differentiator. Across every sector, organizations are rapidly adopting agents, workflows, and dynamic cloud architectures to outpace competition. However, innovation can’t act as an enterprise growth engine without foundational, proactive security. When sof",
+   "first": "2026-12-18T22:17:54.604Z",
+   "score": 1,
+   "reasons": [
+    "-1 source gcloud-blog",
+    "+1 niche (agents)",
+    "+1 also on google-cloud-startups"
+   ],
+   "status": "below",
+   "hash": "1a1064c"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-opus-5-5-seoul": {
+   "title": "Amazon Bedrock adds Claude Opus 5.5 in-region support in South Korea (Seoul)",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-opus-5-5-seoul/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-18T08:00:00.000Z",
+   "updated": null,
+   "summary": "Amazon Bedrock now adds in-region inference support for Claude Opus 5.5 in the Asia Pacific (Seoul) Region. Customers in regulated industries, including financial services, healthcare, and the public sector, can now use Anthropic's most capable Opus model while keeping inference and data within Sout",
+   "first": "2026-12-18T22:17:54.604Z",
+   "score": 3,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 niche (claude)",
+    "+2 user steps \"get started\"",
+    "+1 plans/price/availability \"region\""
+   ],
+   "status": "below",
+   "hash": "5f819659",
+   "story": "ai:claude opus 5.5:release"
   }
  },
  "devices": {
