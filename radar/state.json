@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-18T06:44:03.568Z",
+ "lastScan": "2026-12-18T07:14:56.757Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1329,46 +1329,6 @@
    "attempts": 1,
    "slug": "fake-meta-ads-manager-apps-facebook-account-check",
    "resultAt": "2026-12-04T19:19:05.331Z"
-  },
-  "https://bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack": {
-   "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
-   "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-04T01:08:48.000Z",
-   "updated": null,
-   "summary": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
-   "first": "2026-12-04T07:08:00.707Z",
-   "score": 6,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+3 incident \"breach\"",
-    "+1 user data or credentials exposed",
-    "+1 category (Security)"
-   ],
-   "status": "below",
-   "hash": "41a9be4f"
-  },
-  "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available": {
-   "title": "GitHub Copilot server-to-server authentication is now generally available",
-   "link": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
-   "source": "github-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-04T01:29:34.000Z",
-   "updated": null,
-   "summary": "Server-to-server authentication for GitHub Copilot is now generally available. Introduced in public preview in October, this capability lets services and agents built with the Copilot SDK use short-l… The post GitHub Copilot server-to-server authentication is now generally available appeared first o",
-   "first": "2026-12-04T07:08:00.707Z",
-   "score": 6,
-   "reasons": [
-    "-1 source github-changelog",
-    "+4 niche (copilot, github copilot, agents)",
-    "+2 launch \"generally available\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "da9bd28c"
   },
   "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html": {
    "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
@@ -17054,11 +17014,13 @@
    "updated": null,
    "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What's interesting this ",
    "first": "2026-12-17T19:13:04.913Z",
-   "score": 5,
+   "score": 6,
    "reasons": [
     "+1 source thn",
     "+3 incident \"Hijack\"",
-    "+1 user data or credentials exposed"
+    "+1 user data or credentials exposed",
+    "+1 also on gnews-tech",
+    "re-scored (was 5)"
    ],
    "status": "below",
    "hash": "ac371f5d"
@@ -18468,6 +18430,64 @@
    ],
    "status": "below",
    "hash": "e050ca07"
+  },
+  "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html": {
+   "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+   "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-18T06:04:58.000Z",
+   "updated": null,
+   "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday. The company found no evidence that encrypted vaul",
+   "first": "2026-12-18T07:14:56.757Z",
+   "score": 0,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"Hack\"",
+    "+1 user data or credentials exposed",
+    "-5 not an incident report \"Interview\""
+   ],
+   "status": "below",
+   "hash": "a296c36d"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html": {
+   "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-18T06:00:54.000Z",
+   "updated": null,
+   "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an af",
+   "first": "2026-12-18T07:14:56.757Z",
+   "score": 8,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"Hackers\"",
+    "+2 exploited \"Hackers Exploit\"",
+    "+2 user action \"fixed\""
+   ],
+   "status": "below",
+   "hash": "25b6854e"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64217": {
+   "title": "626 th Meeting of Central Board of the Reserve Bank of India",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64217",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-18T12:40:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-18T07:14:56.757Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"India\""
+   ],
+   "status": "below",
+   "hash": "9c08417c"
   }
  },
  "devices": {
