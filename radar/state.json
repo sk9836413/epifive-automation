@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-18T08:43:58.533Z",
+ "lastScan": "2026-12-18T09:15:38.666Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1329,27 +1329,6 @@
    "attempts": 1,
    "slug": "fake-meta-ads-manager-apps-facebook-account-check",
    "resultAt": "2026-12-04T19:19:05.331Z"
-  },
-  "https://bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians": {
-   "title": "Woolworths discloses data breach affecting 14 million Australians",
-   "link": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-04T08:38:40.000Z",
-   "updated": null,
-   "summary": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of 14 million Australians. [...]",
-   "first": "2026-12-04T09:08:21.367Z",
-   "score": 8,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+3 incident \"breach\"",
-    "+2 large scale \"14 million\"",
-    "+1 user data or credentials exposed",
-    "+1 category (Security)"
-   ],
-   "status": "below",
-   "hash": "5c6369df"
   },
   "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe": {
    "title": "Messaging Interoperability: WhatsApp brings group messaging to third-party chats in Europe",
@@ -18455,6 +18434,45 @@
    ],
    "status": "below",
    "hash": "726f7516"
+  },
+  "https://techcommunity.microsoft.com/t5/windows-server-news-and-best/ready-for-january-12-2027-prepare-for-your-windows-server-2016/ba-p/4583435": {
+   "title": "Ready for January 12, 2027: Prepare for your Windows Server 2016 End of Support",
+   "link": "https://techcommunity.microsoft.com/t5/windows-server-news-and-best/ready-for-january-12-2027-prepare-for-your-windows-server-2016/ba-p/4583435",
+   "source": "tc-windows-server",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-18T00:31:08.000Z",
+   "updated": null,
+   "summary": "Preparing for January 12, 2027 Windows Server 2016 reaches end of support on January 12, 2027 . After that date, servers running Windows Server 2016 will no longer receive regular security updates, non-security fixes or technical support. In February, we shared what this milestone means in Planning ",
+   "first": "2026-12-18T09:15:38.666Z",
+   "score": 4,
+   "reasons": [
+    "+1 niche (windows)",
+    "+2 user steps \"upgrade\"",
+    "+1 retirement/migration",
+    "covered by /blog/windows-server-2016-end-of-support-2027"
+   ],
+   "status": "duplicate",
+   "hash": "dcaba062",
+   "post": "windows-server-2016-end-of-support-2027"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64218": {
+   "title": "Government Stock - Auction Results: Cut-off",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64218",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-18T14:15:00.000Z",
+   "updated": null,
+   "summary": "6.53% GS 2031 7.71% GS 2066 I. Notified Amount ₹19,000 crore ₹14,000 crore II. Cut off Price (₹) / Implicit Yield at cut-off 97.59/7.1378% 99.38/7.7597% III. Amount accepted in the auction ₹19,000 crore ₹14,000 crore IV. Devolvement on Primary Dealers NIL NIL Ajit Prasad Deputy General Manager (Comm",
+   "first": "2026-12-18T09:15:38.666Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"₹1\""
+   ],
+   "status": "below",
+   "hash": "a2d3d41e"
   }
  },
  "devices": {
@@ -18678,34 +18696,6 @@
    "date": "2026-12-15T03:00:55.000Z",
    "score": 11,
    "ref": "https://axios.com/2026/12/14/openai-skydive-speech-computing"
-  },
-  "milestone:microsoft|57254a37": {
-   "first": "2026-12-14T08:44:29.000Z",
-   "decision": "parked",
-   "key": "milestone:microsoft",
-   "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
-   "titles": [
-    "Microsoft releases emergency fix for Windows Bluetooth issues"
-   ],
-   "links": [
-    "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNHBRamxIZmYtMjZGU0xmT1dSZWx0RF96bHc2WG5LRmlnRHIxUDlEOVN3cXpFbHRDV0VFaGdFeUVSVElYdTZxQlMxSDBSaGhvcUNoOEdOTFo0bjR3eGFKeFYzS252S0psdko5cXlWWnYtNmdOblhDS2xydFI5UVNjZXlVbnhtTUJudkhwSEZrQ2RWZEQ1Y2RoeU1adTU3cXdYaFVZeE9mWmxaQlNoYjJr0gG0AUFVX3lxTE1VVVFjVlhJRnQ4RXc1MDNpZldPR2cyNDZyWmg5aklINElNd0lkeHd3T1FxNW94R0NBZTl1ejNpaHVhOE94LXhxUXRqZk0tMl9OdGR3QjhwcXRoV25ZTzdmWGphVm15Q1BRT1U3NTBiV2laTXh0RHM0Q3Bha0kwV0lrVFNOT1JaQ0M4OTVKeldnOTBkQ2swTUQ4bEcybUJQSGRxYmZ3M1pUY0lEaTVqNC1yeHpiZg?oc=5"
-   ],
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
-   "outlets": [
-    "Ars Technica",
-    "ZDNet",
-    "The Register",
-    "BleepingComputer"
-   ],
-   "techmeme": false,
-   "category": "launch",
-   "topic": "how-to-tips",
-   "parkOnly": false,
-   "last": "2026-12-14T08:44:29.000Z",
-   "date": "2026-12-14T08:44:29.000Z",
-   "score": 12,
-   "ref": "https://bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues"
   },
   "milestone:apple|8e1c6bfc": {
    "first": "2026-12-14T21:08:38.000Z",
