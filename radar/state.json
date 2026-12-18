@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-18T09:15:38.666Z",
+ "lastScan": "2026-12-18T09:44:03.849Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -18473,6 +18473,45 @@
    ],
    "status": "below",
    "hash": "a2d3d41e"
+  },
+  "https://bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks": {
+   "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-18T09:16:32.000Z",
+   "updated": null,
+   "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
+   "first": "2026-12-18T09:44:03.849Z",
+   "score": 13,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+2 vulnerability \"flaw\"",
+    "+5 critical flaw in widely used software \"SonicWall\" / \"critical\"",
+    "+2 user action \"patched\"",
+    "+1 category (Security)",
+    "+2 corroborated by thn (sonicwall)"
+   ],
+   "status": "queued",
+   "hash": "a1e3c5fe"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64219": {
+   "title": "Government Stock - Full Auction Results",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64219",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-18T15:05:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-18T09:44:03.849Z",
+   "score": -1,
+   "reasons": [
+    "-1 source rbi-press"
+   ],
+   "status": "below",
+   "hash": "8e28f1f5"
   }
  },
  "devices": {
