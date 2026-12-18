@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-18T02:44:07.932Z",
+ "lastScan": "2026-12-18T03:14:29.085Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -18521,6 +18521,33 @@
    ],
    "status": "below",
    "hash": "b216a6e8"
+  },
+  "https://sec.okta.com/articles/2026/12/nodejs-26-x-security-update-cve-2026-143945": {
+   "title": "Node.js 26.x Security Update (CVE-2026-143945)",
+   "link": "https://sec.okta.com/articles/2026/12/nodejs-26-x-security-update-cve-2026-143945/",
+   "source": "okta-security",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-17T00:00:00.000Z",
+   "updated": null,
+   "summary": "What happened? On December 17, 2026, the Node.js project published a security advisory addressing CVE-2026-143945, a critical memory corruption vulnerability in JSON.parse() affecting Node.js versions 26.x prior to 26.15.1, allowing both denial-of-se ...",
+   "first": "2026-12-18T03:14:29.085Z",
+   "score": 10,
+   "reasons": [
+    "-1 source okta-security",
+    "+2 vulnerability \"CVE-2026-143945\"",
+    "+5 critical flaw in widely used software \"Node.js\" / \"critical\"",
+    "+2 user action \"Security Update\"",
+    "+2 corroborated by thn (node.js)",
+    "covered by /blog/polinrider-github-repos-poisoned-check-and-clean"
+   ],
+   "status": "writing",
+   "hash": "6935f21b",
+   "post": "polinrider-github-repos-poisoned-check-and-clean",
+   "kind": "update",
+   "extra": false,
+   "taskAt": "2026-12-18T03:14:29.085Z",
+   "attempts": 1
   }
  },
  "devices": {

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T21:14:04.191Z",
+ "generated": "2026-12-18T03:14:42.324Z",
  "about": "Microsoft 365 / Azure / GitHub retirements for https://www.epifive.com/microsoft-365-retirements. Built by radar/retirements.mjs from official notices; see that file for sources and date rules.",
  "sources": {
   "message-center": 113,
@@ -2347,23 +2347,6 @@
    "firstSeen": "2026-11-19T04:58:43.152Z"
   },
   {
-   "id": "MC1592704",
-   "source": "message-center",
-   "product": "power-platform",
-   "title": "Power Platform - Information about degraded functionality following removal of support for XSLT in web browsers",
-   "date": "2027-03-01",
-   "precision": "month",
-   "dateText": "Dynamics 365 Customer Engagement (on-premises): We will provide a patch by March 2027.",
-   "dateBasis": "stated",
-   "affected": "With the removal of XSLT support, the following legacy features will no longer function as designed and may render incorrectly in your web browser: Advanced Find in Power Apps; Form Editor in Dynamics 365 Customer…",
-   "action": "Power Apps and Dynamics 365 apps: We advise that you transition to modern experiences, including modern Advanced Find , Form Designer , and Power Platform Environment Settings .",
-   "url": "https://admin.microsoft.com/#/MessageCenter/:/messages/MC1592704",
-   "mirror": "https://mc.merill.net/message/MC1592704",
-   "published": "2026-12-15T00:50:53Z",
-   "guide": null,
-   "firstSeen": "2026-12-16T03:05:21.139Z"
-  },
-  {
    "id": "MC1594987",
    "source": "message-center",
    "product": "microsoft-365",
@@ -2730,6 +2713,23 @@
    "published": "2026-07-09T21:50:42Z",
    "guide": "conditional-access-custom-controls-external-mfa",
    "firstSeen": "2026-11-19T04:58:43.152Z"
+  },
+  {
+   "id": "MC1592704",
+   "source": "message-center",
+   "product": "power-platform",
+   "title": "Power Platform - Information about degraded functionality following removal of support for XSLT in web browsers",
+   "date": "2027-05-01",
+   "precision": "month",
+   "dateText": "All modern replacements are expected by May 2027.",
+   "dateBasis": "stated",
+   "affected": "With the removal of XSLT support, the following legacy features will no longer function as designed and may render incorrectly in your web browser: Advanced Find in Power Apps; Form Editor in Dynamics 365 Customer…",
+   "action": "Power Apps and Dynamics 365 apps: We advise that you transition to modern experiences, including modern Advanced Find , Form Designer , and Power Platform Environment Settings .",
+   "url": "https://admin.microsoft.com/#/MessageCenter/:/messages/MC1592704",
+   "mirror": "https://mc.merill.net/message/MC1592704",
+   "published": "2026-12-15T00:50:53Z",
+   "guide": null,
+   "firstSeen": "2026-12-16T03:05:21.139Z"
   },
   {
    "id": "AZ548497",
