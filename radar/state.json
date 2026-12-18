@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-18T13:44:02.512Z",
+ "lastScan": "2026-12-18T14:16:18.404Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -18559,6 +18559,62 @@
    "status": "duplicate",
    "hash": "b3a2e373",
    "post": "bitlocker-silent-encryption-intune"
+  },
+  "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ": {
+   "title": "AI Scan adds alerts for weak and classical cryptography",
+   "link": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/",
+   "source": "github-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-18T13:37:18.000Z",
+   "updated": null,
+   "summary": "You can now use AI Scan for repositories in GitHub code scanning to spot weak cryptography and prepare for a move to post-quantum cryptography (PQC). The post AI Scan adds alerts for weak and classical cryptography appeared first on The GitHub Blog .",
+   "first": "2026-12-18T14:16:18.404Z",
+   "score": 3,
+   "reasons": [
+    "-1 source github-changelog",
+    "+2 launch \"You can now\"",
+    "+2 user steps \"You can\""
+   ],
+   "status": "below",
+   "hash": "7e69c27"
+  },
+  "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga": {
+   "title": "Separate policy for Copilot in GitHub Mobile",
+   "link": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
+   "source": "github-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-18T13:32:36.000Z",
+   "updated": null,
+   "summary": "You can now control whether your teams can use GitHub Copilot in GitHub Mobile from an enterprise setting. The policy is generally available. The post Separate policy for Copilot in GitHub Mobile appeared first on The GitHub Blog .",
+   "first": "2026-12-18T14:16:18.404Z",
+   "score": 6,
+   "reasons": [
+    "-1 source github-changelog",
+    "+3 niche (copilot, github copilot)",
+    "+2 launch \"You can now\"",
+    "+2 user steps \"You can\""
+   ],
+   "status": "below",
+   "hash": "609feb48"
+  },
+  "https://salesforce.com/blog/small-business/ai-compliance-tips": {
+   "title": "5 AI Compliance Tips For Startups",
+   "link": "https://www.salesforce.com/blog/small-business/ai-compliance-tips/",
+   "source": "salesforce-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-18T14:00:00.000Z",
+   "updated": null,
+   "summary": "You don't need a legal team to keep your AI use safe, fair, and customer-ready — here are five tips to get it done by the end of the day.",
+   "first": "2026-12-18T14:16:18.404Z",
+   "score": -1,
+   "reasons": [
+    "-1 source salesforce-blog"
+   ],
+   "status": "below",
+   "hash": "a15416a7"
   }
  },
  "devices": {
