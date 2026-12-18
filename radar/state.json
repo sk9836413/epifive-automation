@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-18T12:44:03.959Z",
+ "lastScan": "2026-12-18T13:15:55.020Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -16264,8 +16264,9 @@
     "+1 plans/price/availability \"Free\"",
     "+1 autocomplete (3)"
    ],
-   "status": "below",
-   "hash": "b57c2dbb"
+   "status": "parked",
+   "hash": "b57c2dbb",
+   "parkedAt": "2026-12-18T13:15:55.020Z"
   },
   "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start": {
    "title": "The path to an AI-native SDLC: where and how to start",
@@ -18536,6 +18537,60 @@
    ],
    "status": "below",
    "hash": "78b3791"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64223": {
+   "title": "Auction of State Government Securities",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64223",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-18T18:30:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-18T13:15:55.020Z",
+   "score": -1,
+   "reasons": [
+    "-1 source rbi-press"
+   ],
+   "status": "below",
+   "hash": "4edf8eb3"
+  },
+  "https://blogs.vmware.com/cloud-foundation/2026/12/18/a-brief-look-at-vcf-agentic-ai-hub-technology-preview-edition-with-vsan": {
+   "title": "A Brief Look at VCF Agentic AI Hub (Technology Preview Edition) with vSAN",
+   "link": "https://blogs.vmware.com/cloud-foundation/2026/12/18/a-brief-look-at-vcf-agentic-ai-hub-technology-preview-edition-with-vsan/",
+   "source": "vmware-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-18T13:00:00.000Z",
+   "updated": null,
+   "summary": "AI coding assistants seem to be a perfect fit at helping with this complexity of modern data centers. Yet, if you ask a general-purpose LLM in a generic chat window to write a script for your environment powered by VMware Cloud Foundation (VCF), your results may include non-existent PowerCLI cmdlets",
+   "first": "2026-12-18T13:15:55.020Z",
+   "score": -1,
+   "reasons": [
+    "-1 source vmware-blog"
+   ],
+   "status": "below",
+   "hash": "bbae47b6"
+  },
+  "https://blogs.vmware.com/tanzu/data-orchestration-in-the-age-of-agentic-ai-using-tanzu-data-flow": {
+   "title": "Data Orchestration in the Age of Agentic AI Using Tanzu Data Flow",
+   "link": "https://blogs.vmware.com/tanzu/data-orchestration-in-the-age-of-agentic-ai-using-tanzu-data-flow/",
+   "source": "vmware-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-18T12:00:00.000Z",
+   "updated": null,
+   "summary": "Most early artificial intelligence (AI) initiatives fell short of expectations. To move agentic AI past basic use cases, like simple coding assistants, we need to rely on proven data patterns that enable continuous improvement and enterprise-grade reliability. Agentic AI refers to systems, or “agent",
+   "first": "2026-12-18T13:15:55.020Z",
+   "score": 3,
+   "reasons": [
+    "-1 source vmware-blog",
+    "+1 niche (agents)",
+    "+2 user steps \"enable\"",
+    "+1 plans/price/availability \"plan\""
+   ],
+   "status": "below",
+   "hash": "5ad47005"
   }
  },
  "devices": {
@@ -18587,7 +18642,8 @@
    "What's new in Microsoft Entra PIM: just-in-time access for the teams around you"
   ],
   "2026-12-18": [
-   "Anthropic launches Claude Conjectures, an open catalog of hundreds of biological"
+   "Anthropic launches Claude Conjectures, an open catalog of hundreds of biological",
+   "Talk instead of type with Claude in more apps and languages"
   ]
  },
  "trends": {
@@ -19147,28 +19203,16 @@
   }
  },
  "missedCheck": {
-  "day": "2026-12-17",
-  "at": "2026-12-17T13:12:03.350Z",
-  "checked": 3,
+  "day": "2026-12-18",
+  "at": "2026-12-18T13:15:55.020Z",
+  "checked": 1,
   "covered": 0,
   "items": [
    {
-    "title": "What's new in Microsoft Entra PIM: just-in-time access for the teams around you",
-    "link": "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/what-s-new-in-microsoft-entra-pim-just-in-time-access-for-the/ba-p/4582060",
-    "why": "below, score 9, tc-entra",
+    "title": "Talk instead of type with Claude in more apps and languages",
+    "link": "https://claude.com/resources/articles/talk-instead-of-type",
+    "why": "below, score 9, claude-articles",
     "parked": true
-   },
-   {
-    "title": "Simplify and manage Google Antigravity usage for Google Workspace accounts and explore Google AI in the new AI discovery hub",
-    "link": "http://workspaceupdates.googleblog.com/2026/12/simplify-and-manage-google-antigravity-usage-for-Google-Workspace-accounts-and-explore-Google-AI-in-the-new-AI-discovery-hub.html",
-    "why": "below, score 9, workspace-updates",
-    "parked": false
-   },
-   {
-    "title": "Making Claude Science easier to use and share",
-    "link": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share",
-    "why": "below, score 8, claude-articles",
-    "parked": false
    }
   ]
  },
