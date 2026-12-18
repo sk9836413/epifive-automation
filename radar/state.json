@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-18T16:16:35.890Z",
+ "lastScan": "2026-12-18T16:44:12.601Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1384,26 +1384,6 @@
    "attempts": 1,
    "slug": "meta-eu-scam-ads-dsa-finding-what-to-do",
    "resultAt": "2026-12-04T19:54:14.772Z"
-  },
-  "https://workspaceupdates.googleblog.com/2026/12/now-in-beta-directly-edit-client-side-encrypted-CSE-Microsoft-PowerPoint-files-in-Google-Slides.html": {
-   "title": "Now in beta: Directly edit client-side encrypted (CSE) Microsoft PowerPoint files in Google Slides",
-   "link": "http://workspaceupdates.googleblog.com/2026/12/now-in-beta-directly-edit-client-side-encrypted-CSE-Microsoft-PowerPoint-files-in-Google-Slides.html",
-   "source": "workspace-updates",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-04T16:17:34.558Z",
-   "updated": "2026-12-04T16:17:34.558Z",
-   "summary": "Using Office Editing, eligible customers can now directly open, view, edit, and save client-side encrypted (CSE) Microsoft PowerPoint (.pptx) files in Google Slides. This release expands Microsoft Office interoperability for CSE, enabling teams to work on sensitive Microsoft PowerPoint files directl",
-   "first": "2026-12-04T16:44:00.760Z",
-   "score": 6,
-   "reasons": [
-    "+1 source workspace-updates",
-    "+2 niche (powerpoint, google drive)",
-    "+2 user steps \"users can\"",
-    "+1 plans/price/availability \"eligible\""
-   ],
-   "status": "below",
-   "hash": "5ed27959"
   },
   "https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for": {
    "title": "Copilot Code (Preview) now available to Windows Insiders: build the tool you’ve been wishing for",
@@ -8197,58 +8177,6 @@
    "status": "below",
    "hash": "52cadd13"
   },
-  "https://salesforce.com/news/stories/video/prebuilt-ai-agents": {
-   "title": "What if the Agents You Need Were Already Built?",
-   "link": "https://www.salesforce.com/news/stories/video/prebuilt-ai-agents/",
-   "source": "salesforce-news",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-15T16:00:00.000Z",
-   "updated": null,
-   "summary": "",
-   "first": "2026-12-15T16:43:58.401Z",
-   "score": 1,
-   "reasons": [
-    "+1 niche (agents)"
-   ],
-   "status": "below",
-   "hash": "f80c3fc0"
-  },
-  "https://dell.com/en-us/blog/from-data-to-discovery-the-ai-foundation-for-healthcare-research": {
-   "title": "From Data to Discovery: The AI Foundation for Healthcare Research",
-   "link": "https://www.dell.com/en-us/blog/from-data-to-discovery-the-ai-foundation-for-healthcare-research",
-   "source": "dell-blog",
-   "topic": "laptops-hardware",
-   "category": "launch",
-   "date": "2026-12-15T16:00:00.000Z",
-   "updated": null,
-   "summary": "Learn why healthcare AI research starts with data readiness, and how storage, data engines, and a control plane work together with governance.",
-   "first": "2026-12-15T16:43:58.401Z",
-   "score": -4,
-   "reasons": [
-    "-1 source dell-blog",
-    "-3 corporate/announcement \"Research\""
-   ],
-   "status": "below",
-   "hash": "64afed71"
-  },
-  "https://dell.com/en-us/blog/the-hands-ai-can-t-replace": {
-   "title": "The Hands AI Can't Replace",
-   "link": "https://www.dell.com/en-us/blog/the-hands-ai-can-t-replace",
-   "source": "dell-blog",
-   "topic": "laptops-hardware",
-   "category": "launch",
-   "date": "2026-12-15T16:00:00.000Z",
-   "updated": null,
-   "summary": "Learn how the Royal College of Art uses AI and computer vision to document master embroidery techniques and preserve cultural skills for the future.",
-   "first": "2026-12-15T16:43:58.401Z",
-   "score": -1,
-   "reasons": [
-    "-1 source dell-blog"
-   ],
-   "status": "below",
-   "hash": "63bad281"
-  },
   "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option": {
    "title": "GitHub Copilot now supports computer use in cloud sessions",
    "link": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
@@ -8269,101 +8197,6 @@
    ],
    "status": "below",
    "hash": "43a67b0"
-  },
-  "https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview": {
-   "title": "Pull request artifacts are now in public preview",
-   "link": "https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/",
-   "source": "github-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-15T15:42:40.000Z",
-   "updated": null,
-   "summary": "Pull requests now have an Artifacts tab, a dedicated place for people, apps, and agents to attach analysis, demos, and other kinds of interactive evidence about a change. Pull request artifacts are n… The post Pull request artifacts are now in public preview appeared first on The GitHub Blog .",
-   "first": "2026-12-15T16:43:58.401Z",
-   "score": 0,
-   "reasons": [
-    "-1 source github-changelog",
-    "+1 niche (agents)"
-   ],
-   "status": "below",
-   "hash": "3d2aae16"
-  },
-  "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale": {
-   "title": "Agent Merge in the cloud adds review fixes and easier rollout",
-   "link": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/",
-   "source": "github-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-15T15:42:40.000Z",
-   "updated": null,
-   "summary": "With Agent Merge, Copilot watches your pull request and automatically fixes blockers that stand in the way of merging, so pull requests merge more quickly. Agent Merge is available in the cloud, and… The post Agent Merge in the cloud adds review fixes and easier rollout appeared first on The GitHub ",
-   "first": "2026-12-15T16:43:58.401Z",
-   "score": 5,
-   "reasons": [
-    "-1 source github-changelog",
-    "+3 niche (copilot, agent)",
-    "+2 launch \"available in\"",
-    "+1 plans/price/availability \"rollout\""
-   ],
-   "status": "below",
-   "hash": "83747c90"
-  },
-  "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools": {
-   "title": "Copilot Automations: easier sharing and new tools",
-   "link": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/",
-   "source": "github-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-15T15:42:40.000Z",
-   "updated": null,
-   "summary": "You can now copy automations between repositories and share them with others using a link. Automations can also work with issue and pull request artifacts and switch between branches. The post Copilot Automations: easier sharing and new tools appeared first on The GitHub Blog .",
-   "first": "2026-12-15T16:43:58.401Z",
-   "score": 5,
-   "reasons": [
-    "-1 source github-changelog",
-    "+2 niche (copilot)",
-    "+2 launch \"You can now\"",
-    "+2 user steps \"You can\""
-   ],
-   "status": "below",
-   "hash": "b3335351"
-  },
-  "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount": {
-   "title": "Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount",
-   "link": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/",
-   "source": "github-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-15T15:42:40.000Z",
-   "updated": null,
-   "summary": "In this changelog, five features in Copilot Code Review including Adaptive review effort, Max review effort, and Secret Protection AI Scan, are now generally available. A new 30% off discount for aut… The post Copilot code review: Max, Adaptive, security scans generally available, new 30% off discou",
-   "first": "2026-12-15T16:43:58.401Z",
-   "score": 4,
-   "reasons": [
-    "-1 source github-changelog",
-    "+2 niche (copilot)",
-    "+2 launch \"generally available\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "94472813"
-  },
-  "https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview": {
-   "title": "GitHub Noodles is in technical preview",
-   "link": "https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview/",
-   "source": "github-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-15T15:42:40.000Z",
-   "updated": null,
-   "summary": "GitHub became the system of record for code through commits, pull requests, reviews, and checks. Those primitives gave teams a shared way to trust software together. The post GitHub Noodles is in technical preview appeared first on The GitHub Blog .",
-   "first": "2026-12-15T16:43:58.401Z",
-   "score": -1,
-   "reasons": [
-    "-1 source github-changelog"
-   ],
-   "status": "below",
-   "hash": "ba6177f3"
   },
   "https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud": {
    "title": "New ways to build and test with Copilot in the cloud",
@@ -8387,97 +8220,6 @@
    "status": "duplicate",
    "hash": "e3a0398b",
    "post": "power-automate-copilot-build-flow-prompt"
-  },
-  "https://mc.merill.net/message/MC1594320": {
-   "title": "MC1594320: Content Editor web part removes script from linked files",
-   "link": "https://mc.merill.net/message/MC1594320",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-15T15:35:52.000Z",
-   "updated": null,
-   "summary": "Note! This Message Center communication may be updated as more details are confirmed. As mentioned in the Service Health Dashboard communication published under SP1585383, we're providing guidance on how admins can take action to restore the affected rendering functionality on any impacted SharePoin",
-   "first": "2026-12-15T16:43:58.401Z",
-   "score": 1,
-   "reasons": [
-    "-2 source mc-merill",
-    "+1 niche (sharepoint)",
-    "+2 user steps \"admins can\""
-   ],
-   "status": "below",
-   "hash": "dd20e8b8"
-  },
-  "https://iru.com/blog/update-your-familys-iphones": {
-   "title": "'Tis the season to update your family's iPhones",
-   "link": "https://www.iru.com/blog/update-your-familys-iphones",
-   "source": "iru-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-15T15:52:24.000Z",
-   "updated": null,
-   "summary": "The night the Optimizely breach hit The night the Optimizely breach hit the news, my first move wasn't to check my own patch level. It was to think about when my mom had last updated hers. I spend my working day reading malware and exploit writeups, and one more doesn't usually change my evening. Th",
-   "first": "2026-12-15T16:43:58.401Z",
-   "score": -2,
-   "reasons": [
-    "-2 source iru-blog"
-   ],
-   "status": "below",
-   "hash": "fce0c5da"
-  },
-  "https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick": {
-   "title": "When answering isn’t enough: Moving from Q&A to chat agents in AWS Quick",
-   "link": "https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/",
-   "source": "aws-ml-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-15T16:39:10.000Z",
-   "updated": null,
-   "summary": "Most teams start with a Q&A box wired to a knowledge base, until users stop asking and start demanding action. This post is an honest look at moving from knowledge-base Q&A to AWS Quick chat agents: what changes, what carries over, where the engineering effort goes, and how the economics shift.",
-   "first": "2026-12-15T16:43:58.401Z",
-   "score": -2,
-   "reasons": [
-    "-3 source aws-ml-blog",
-    "+1 niche (agents)"
-   ],
-   "status": "below",
-   "hash": "5e0ff6c6"
-  },
-  "https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production": {
-   "title": "Harness engineering in practice: moving Deep Insight from development to production",
-   "link": "https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/",
-   "source": "aws-ml-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-15T16:34:45.000Z",
-   "updated": null,
-   "summary": "Moving an AI agent from prototype to production raises hard questions: where to run the code it generates, how to keep session state across components, and how to keep sensitive data off the internet. This post shares how Deep Insight answers them with code execution on AWS Fargate, Amazon S3 as a s",
-   "first": "2026-12-15T16:43:58.401Z",
-   "score": 0,
-   "reasons": [
-    "-3 source aws-ml-blog",
-    "+1 niche (agent)",
-    "+2 user steps \"how to\""
-   ],
-   "status": "below",
-   "hash": "930fabfe"
-  },
-  "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore": {
-   "title": "Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore",
-   "link": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/",
-   "source": "aws-ml-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-15T16:32:34.000Z",
-   "updated": null,
-   "summary": "Amazon Finance Technology built a human-in-the-loop, multi-agent workflow on Amazon Bedrock AgentCore to manage the lifecycle of Amazon's corporate bank accounts. This post covers the architecture, the event-driven reconciliation loop that coordinates five specialized agents, and the design decision",
-   "first": "2026-12-15T16:43:58.401Z",
-   "score": -2,
-   "reasons": [
-    "-3 source aws-ml-blog",
-    "+1 niche (agent)"
-   ],
-   "status": "below",
-   "hash": "7ae279"
   },
   "https://openai.com/business/customer-stories/meesho-code-review-codex": {
    "title": "How Meesho lets AI clear low-risk pull requests",
@@ -12397,7 +12139,7 @@
     "+1 launch in the headline",
     "+1 autocomplete (9)"
    ],
-   "status": "queued",
+   "status": "expired",
    "hash": "47029a1e"
   },
   "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer": {
@@ -18516,6 +18258,44 @@
    ],
    "status": "below",
    "hash": "e27bbc2"
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium": {
+   "title": "Introducing Gemini Helium",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "source": "gemini-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-18T16:00:00.000Z",
+   "updated": null,
+   "summary": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.",
+   "first": "2026-12-18T16:44:12.601Z",
+   "score": 7,
+   "reasons": [
+    "+1 source gemini-blog",
+    "+2 niche (gemini)",
+    "+2 launch \"Introducing\"",
+    "+1 launch in the headline",
+    "+1 also on deepmind-blog, google-keyword"
+   ],
+   "status": "below",
+   "hash": "7bfed208"
+  },
+  "https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus": {
+   "title": "How we co-designed and trained the next fully open Olmo on Google Cloud TPUs",
+   "link": "https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/",
+   "source": "gcloud-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-18T16:30:00.000Z",
+   "updated": null,
+   "summary": "Google Cloud and the Seattle-based Allen Institute for AI co-designed and trained the next version of Olmo from scratch on Cloud TPUs. Starting before step zero, we ran architecture co-design, custom kernels, 14-trillion-token pretraining with Cloud Pathways, long-context and multimodal mid-training",
+   "first": "2026-12-18T16:44:12.601Z",
+   "score": -1,
+   "reasons": [
+    "-1 source gcloud-blog"
+   ],
+   "status": "below",
+   "hash": "182ff64b"
   }
  },
  "devices": {
@@ -18616,7 +18396,7 @@
    "first": "2026-12-10T18:25:01.000Z",
    "decision": "radar duplicate",
    "key": "milestone:google",
-   "title": "Google launches Titanium, its first dedicated frontier cyber model",
+   "title": "Google unveils Gemini Helium for high-volume workloads and complex tasks, saying it matches Hydrogen's top intelligence score with 40%+ fewer output tokens",
    "titles": [
     "Google launches Gemini Transcribe 1 and Transcribe Live 1, using a new naming system for Gemini Audio, with higher accuracy and support for ~1,000 custom terms",
     "Google announces new agentic capabilities for Gemini Live on Android and iOS, powered by its new Gemini 4 Live model, rolling out globally in 70+ languages",
@@ -18625,7 +18405,9 @@
     "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
     "Google launches Titanium, its first dedicated frontier cyber model",
     "Google Rolls Out New Gemini Cybersecurity Model to Select Cyber Partners",
-    "Google launches upgraded ‘Gemini Live 1’ just 14 days after its last audio model"
+    "Google launches upgraded ‘Gemini Live 1’ just 14 days after its last audio model",
+    "Google drops AI version numbers, announces Gemini Helium as new lightweight option",
+    "Google unveils Gemini Helium for high-volume workloads and complex tasks, saying it matches Hydrogen's top intelligence score with 40%+ fewer output tokens"
    ],
    "links": [
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
@@ -18636,20 +18418,20 @@
     "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZVBDQy1RbWZUSG41dlhaNFQ3QnRJMTBhOWYyRVRoWGZsX1l2dW5rT0pyc2FOM1pONXNMaVpzVWl6SWxoZ2c5cnNkLWx1S1ZFY2k2N2EzUmZIanRra3dLSXpIR2ZMWHh5cnRPMUlIbGJQVmVMNDhwU0lGZFQ3YlA1d3RJQ0o0RW5TeThRMV9vNjZGTWFOWV9EaUlIeloyYzlET2hGc2o4ZWNYX0FVT0E?oc=5",
     "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTFNSalBoSUc3Nl9xSjF0UzVCT1BNWHVsN3E2Y213Q0tDam0yTExoaXVtSEhrX3UtM2gxbUxKcmhPcGFiWHZqREt4TUdYSDVsZ044VnMySjdDb0hqZGNNdTlrUkhvX3VaeTAzdkp3Y0dYc1NFc1h5eXR0V0FicnEtdlJFdEJySGRHZXp6Q1N1RURVanpyaC1SZ2VtRlE4YzR1WkE?oc=5",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1a2lTR2g4YTAwTnQybkRxeHJNSlpzMTI2YVRhWllRNjBKTHBIeW5QXzBuclF6R1hMcWhVNkd4ZFhwbmVVUEttQmFyeERfYzQ3S3pFOXduZTNHd2R3TVExNEtqMmQ4UQ?oc=5"
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1a2lTR2g4YTAwTnQybkRxeHJNSlpzMTI2YVRhWllRNjBKTHBIeW5QXzBuclF6R1hMcWhVNkd4ZFhwbmVVUEttQmFyeERfYzQ3S3pFOXduZTNHd2R3TVExNEtqMmQ4UQ?oc=5",
+    "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
    ],
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTFNSalBoSUc3Nl9xSjF0UzVCT1BNWHVsN3E2Y213Q0tDam0yTExoaXVtSEhrX3UtM2gxbUxKcmhPcGFiWHZqREt4TUdYSDVsZ044VnMySjdDb0hqZGNNdTlrUkhvX3VaeTAzdkp3Y0dYc1NFc1h5eXR0V0FicnEtdlJFdEJySGRHZXp6Q1N1RURVanpyaC1SZ2VtRlE4YzR1WkE?oc=5",
+   "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
    "outlets": [
     "CNBC",
-    "TechCrunch",
-    "ZDNet"
+    "Ars Technica"
    ],
-   "techmeme": false,
+   "techmeme": true,
    "category": "launch",
    "topic": "ai-automation",
    "parkOnly": false,
-   "last": "2026-12-16T22:01:11.000Z",
-   "date": "2026-12-16T22:01:11.000Z",
+   "last": "2026-12-18T16:33:45.000Z",
+   "date": "2026-12-18T16:33:45.000Z",
    "score": 11,
    "ref": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-10-gemini-transcribe-1-gemini-transcribe-1"
   },
