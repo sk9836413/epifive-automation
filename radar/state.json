@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-18T22:44:20.215Z",
+ "lastScan": "2026-12-18T23:17:51.699Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -18171,6 +18171,187 @@
    "status": "below",
    "hash": "4c9c851d",
    "news": "2026-11-13-netapp-ldap-refs-copilot-schedules"
+  },
+  "https://openai.com/index/faster-inference-with-etched": {
+   "title": "From better models to faster inference with Etched",
+   "link": "https://openai.com/index/faster-inference-with-etched",
+   "source": "openai-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-18T00:00:00.000Z",
+   "updated": null,
+   "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+   "first": "2026-12-18T23:17:51.699Z",
+   "score": 1,
+   "reasons": [
+    "+2 source openai-news",
+    "+1 niche (openai)",
+    "-2 category (none)"
+   ],
+   "status": "below",
+   "hash": "747b5a3c"
+  },
+  "https://workspaceupdates.googleblog.com/2026/12/weekly-recap-12-18-2026.html": {
+   "title": "Google Workspace Weekly Recap - December 18, 2026",
+   "link": "http://workspaceupdates.googleblog.com/2026/12/weekly-recap-12-18-2026.html",
+   "source": "workspace-updates",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-18T22:31:56.440Z",
+   "updated": "2026-12-18T22:31:56.440Z",
+   "summary": "Easily view your Google Calendar in another time zone We’re introducing a quick way to temporarily view your Google Calendar on the web in another time zone — without changing your primary time zone settings or reloading the page. | Learn more . Find your next meeting faster, customize your theme wi",
+   "first": "2026-12-18T23:17:51.699Z",
+   "score": 4,
+   "reasons": [
+    "+1 source workspace-updates",
+    "+4 niche (google workspace, gmail, google meet)",
+    "+2 launch \"introducing\"",
+    "-3 corporate/announcement \"Recap\""
+   ],
+   "status": "below",
+   "hash": "231e71f0"
+  },
+  "https://workspaceupdates.googleblog.com/2026/12/more-ways-to-learn-with-immersive-audio-Overviews-and-comics-in-Gemini-Notebook.html": {
+   "title": "More ways to learn with Immersive Audio Overviews and comics in Gemini Notebook",
+   "link": "http://workspaceupdates.googleblog.com/2026/12/more-ways-to-learn-with-immersive-audio-Overviews-and-comics-in-Gemini-Notebook.html",
+   "source": "workspace-updates",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-18T22:14:01.686Z",
+   "updated": "2026-12-18T22:14:01.686Z",
+   "summary": "Gemini Notebook is expanding Studio artifacts with an immersive format in beta for Audio Overviews and a new comic creation experience powered by Nano Banana 3. Both updates support different ways for people to process complex information. With this new immersive format, people can customize their o",
+   "first": "2026-12-18T23:17:51.699Z",
+   "score": 3,
+   "reasons": [
+    "+1 source workspace-updates",
+    "+2 niche (gemini)"
+   ],
+   "status": "below",
+   "hash": "3a5015ce"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft": {
+   "title": "AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-18T22:43:00.000Z",
+   "updated": null,
+   "summary": "AWS Control Tower Account Factory for Terraform (AFT) is now available in the AWS European Sovereign Cloud. AFT is an AWS solution that automates account provisioning and customization in AWS Control Tower environments using Terraform. Version 1.25.0 adds two capabilities to the organizations vendin",
+   "first": "2026-12-18T23:17:51.699Z",
+   "score": 3,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now available\"",
+    "+2 user steps \"configure\"",
+    "+1 plans/price/availability \"Regions\""
+   ],
+   "status": "below",
+   "hash": "3f61927a"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-three-active-multi-region-cluster-peering": {
+   "title": "Amazon Aurora DSQL now supports three-active multi-Region cluster peering",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-three-active-multi-region-cluster-peering/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-18T19:32:00.000Z",
+   "updated": null,
+   "summary": "Amazon Aurora DSQL now supports three-active multi-Region cluster peering. Each of the three peered Regions has its own endpoint and a full copy of your data, and applications in all three Regions read and write to one strongly consistent database. Until now, a multi-Region cluster had two peer Regi",
+   "first": "2026-12-18T23:17:51.699Z",
+   "score": 2,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now supports\"",
+    "+1 plans/price/availability \"Region\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "4b75d7f2"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-triggers": {
+   "title": "Amazon Aurora DSQL now supports PostgreSQL triggers",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-triggers/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-18T19:23:00.000Z",
+   "updated": null,
+   "summary": "Amazon Aurora DSQL now supports PostgreSQL triggers. A trigger runs a function automatically when an INSERT, UPDATE, or DELETE changes a table or view. You can run a trigger before or after the operation, once for each modified row or once for each statement and use INSTEAD OF triggers on views. Tri",
+   "first": "2026-12-18T23:17:51.699Z",
+   "score": 4,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now supports\"",
+    "+2 user steps \"You can\"",
+    "+1 plans/price/availability \"Regions\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "bfe6c237"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-major-version-upgrade": {
+   "title": "Amazon RDS for Db2 now supports major version upgrades to Db2 12.1",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-major-version-upgrade",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-18T08:08:00.000Z",
+   "updated": null,
+   "summary": "Amazon Relational Database Service (Amazon RDS) for Db2 now supports in-place major version upgrades from Db2 11.5 to Db2 12.1.5 and later.​ ​​​You can upgrade by modifying the DB instance using the AWS Management Console, the AWS Command Line Interface (AWS CLI), or the Amazon RDS API. A major vers",
+   "first": "2026-12-18T23:17:51.699Z",
+   "score": 4,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now supports\"",
+    "+2 user steps \"You can\"",
+    "+1 plans/price/availability \"Regions\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "d77b347d"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-ipam-policies-support-nlb": {
+   "title": "Amazon VPC IPAM policies now support Network Load Balancers",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-ipam-policies-support-nlb/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-18T08:00:00.000Z",
+   "updated": null,
+   "summary": "Amazon Virtual Private Cloud (VPC) IP Address Manager (IPAM) policies now let you control which public IPv4 addresses your internet-facing Network Load Balancers (NLBs) use. You can now centrally configure and enforce IP allocation strategies for NLBs across AWS accounts and AWS Regions, improving o",
+   "first": "2026-12-18T23:17:51.699Z",
+   "score": 4,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now support\"",
+    "+2 user steps \"You can\"",
+    "+1 plans/price/availability \"Regions\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "ab056d67"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-discovery": {
+   "title": "AWS Interconnect - last mile launches partner discovery service",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-discovery/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-18T08:00:00.000Z",
+   "updated": null,
+   "summary": "Today, AWS announced a discovery service for AWS Interconnect - last mile. You can now see which last mile providers can connect your location to AWS, without contacting them one by one. You can also compare their installation times, SLAs, and supported bandwidth, then start your order. At launch, t",
+   "first": "2026-12-18T23:17:51.699Z",
+   "score": 4,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"launches\"",
+    "+2 user steps \"You can\"",
+    "+1 plans/price/availability \"Region\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "dcc1ac6b"
   }
  },
  "devices": {

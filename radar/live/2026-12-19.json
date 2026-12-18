@@ -2,7 +2,7 @@
  "date": "2026-12-19",
  "title": "Tech news today, 19 December 2026",
  "published": "2026-12-18T18:44:04.806Z",
- "updated": "2026-12-18T22:44:20.215Z",
+ "updated": "2026-12-18T23:17:51.699Z",
  "items": [
   {
    "id": "923bb376",
@@ -405,7 +405,64 @@
    "ai": null,
    "score": 8,
    "story": null
+  },
+  {
+   "id": "042a4e75",
+   "key": "https://workspaceupdates.googleblog.com/2026/12/more-ways-to-learn-with-immersive-audio-Overviews-and-comics-in-Gemini-Notebook.html",
+   "time": "2026-12-18T22:14:01.686Z",
+   "seen": "2026-12-18T23:17:51.699Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "More ways to learn with Immersive Audio Overviews and comics in Gemini Notebook",
+   "summary": "Gemini Notebook is expanding Studio artifacts with an immersive format in beta for Audio Overviews and a new comic creation experience powered by Nano Banana 3. Both updates support different ways for people to process complex information. With this new immersive format, people can customize their own experience with music, sound effects, and multiple speakers, languages, and accents. Notebook will suggest formats based on the provided sources to help get users started, or they can customize their own and tailor it to how they learn best. For example, learners and professionals can generate Immersive Audio Overviews to turn dense notes or research into audio recaps for commutes. This feature",
+   "lines": [
+    "Gemini Notebook is adding an immersive format for Audio Overviews, in beta, and a new comic creation experience powered by Nano Banana 3 to Studio artifacts.",
+    "The immersive Audio Overviews format is in beta.",
+    "Both formats give learners and professionals different ways to process complex information, such as turning dense notes or research into audio recaps for commutes."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Google Workspace Updates",
+    "url": "http://workspaceupdates.googleblog.com/2026/12/more-ways-to-learn-with-immersive-audio-Overviews-and-comics-in-Gemini-Notebook.html"
+   },
+   "sourceId": "workspace-updates",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "0a561c28",
+   "key": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft",
+   "time": "2026-12-18T22:43:00.000Z",
+   "seen": "2026-12-18T23:17:51.699Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls",
+   "summary": "AWS Control Tower Account Factory for Terraform (AFT) is now available in the AWS European Sovereign Cloud. AFT is an AWS solution that automates account provisioning and customization in AWS Control Tower environments using Terraform. Version 1.25.0 adds two capabilities to the organizations vending method, where AFT creates accounts through AWS Organizations. First, AFT can create a VPC in each new account using the Regions, CIDR range, number of Availability Zones, and subnets you configure. New accounts come with networking already set up. Second, AFT can vend accounts into controls-only OUs, meaning OUs that have controls enabled but no baseline. To improve supply-chain security, AFT ad",
+   "lines": [
+    "AWS Control Tower Account Factory for Terraform (AFT) version 1.25.0 adds a VPC creation option and controls-only OU support for the organizations vending method.",
+    "AFT is now available in the AWS European Sovereign Cloud.",
+    "New accounts can be created with networking already configured, and accounts can be placed into OUs that have controls enabled without a baseline."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "AWS What's New",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/"
+   },
+   "sourceId": "aws-whats-new",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "14 technology updates from official sources, updated hourly: Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs; Quest Diagnostics breach exposes health data of 2.45 million patients; GitHub Copilot models deprecated on December 18, 2026."
+ "description": "16 technology updates from official sources, updated hourly: Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs; Quest Diagnostics breach exposes health data of 2.45 million patients; GitHub Copilot models deprecated on December 18, 2026."
 }
