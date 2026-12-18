@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-18T05:13:17.197Z",
+ "lastScan": "2026-12-18T05:44:16.206Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -8043,81 +8043,6 @@
    ],
    "backlog": "saas-outage-plan-small-business-microsoft-365-jira-slack-down-one-page-us",
    "post": "outlook-com-cant-send-email-ndr-december-2026"
-  },
-  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64196": {
-   "title": "Scheduled Banks’ Statement of Position in India as on November 30, 2026",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64196",
-   "source": "rbi-press",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-12-15T10:10:00.000Z",
-   "updated": null,
-   "summary": "(Amount in ₹ crore) SCHEDULED COMMERCIAL BANKS (Including RRBs, SFBs, PBs and LABs) ALL SCHEDULED BANKS 28-Nov-2025# 15-Nov-2026 30-Nov-2026 28-Nov-2025# 15-Nov-2026 30-Nov-2026 I LIABILITIES TO THE BKG.SYSTEM (A) a) Demand & Time deposits from banks 322855.52 430427.65 444532.04 330192.55 438419.22",
-   "first": "2026-12-15T05:13:17.439Z",
-   "score": 0,
-   "reasons": [
-    "-1 source rbi-press",
-    "+1 plans/price/availability \"India\""
-   ],
-   "status": "below",
-   "hash": "1685572"
-  },
-  "https://dell.com/en-us/blog/how-utah-gets-ai-in-state-government-right": {
-   "title": "How Utah Gets AI in State Government Right",
-   "link": "https://www.dell.com/en-us/blog/how-utah-gets-ai-in-state-government-right",
-   "source": "dell-blog",
-   "topic": "laptops-hardware",
-   "category": "launch",
-   "date": "2026-12-15T15:00:00.000Z",
-   "updated": null,
-   "summary": "Lessons from Utah’s pro-human AI approach: training, human review, and early accountability planning for responsible AI in government.",
-   "first": "2026-12-15T05:13:17.439Z",
-   "score": -1,
-   "reasons": [
-    "-1 source dell-blog"
-   ],
-   "status": "below",
-   "hash": "5748c09d"
-  },
-  "https://mc.merill.net/message/MC1593036": {
-   "title": "MC1593036: Microsoft Teams: Pages (Loop) shared in chats and channels will open in Teams by default",
-   "link": "https://mc.merill.net/message/MC1593036",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-15T04:25:27.000Z",
-   "updated": null,
-   "summary": "Pages (Loop) shared in Microsoft Teams chats and channels will open by default within Teams, allowing users to edit and discuss content directly in the main or a separate Teams window. Rollout begins mid-January 2027, with general availability by early February 2027. Users can still choose to open P",
-   "first": "2026-12-15T05:43:56.913Z",
-   "score": 5,
-   "reasons": [
-    "-2 source mc-merill",
-    "+2 niche (microsoft teams)",
-    "+2 launch \"general availability\"",
-    "+2 user steps \"Users can\"",
-    "+1 plans/price/availability \"Rollout\""
-   ],
-   "status": "below",
-   "hash": "9dbd2d13"
-  },
-  "https://mc.merill.net/message/MC1593034": {
-   "title": "MC1593034: Microsoft Teams: Set and manage meeting timers in Teams Rooms on Windows",
-   "link": "https://mc.merill.net/message/MC1593034",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-15T04:22:19.000Z",
-   "updated": null,
-   "summary": "Microsoft Teams Rooms on Windows will introduce a shared countdown timer, controllable via the room's touch console, visible to all participants, and integrated with Copilot-created agendas. This feature requires a Teams Rooms Pro license and will roll out globally from mid-January to early February",
-   "first": "2026-12-15T05:43:56.913Z",
-   "score": 4,
-   "reasons": [
-    "-2 source mc-merill",
-    "+4 niche (copilot, microsoft teams, windows)",
-    "+2 launch \"roll out\""
-   ],
-   "status": "below",
-   "hash": "3103c68b"
   },
   "https://zoho.com/blog/marketplace/app-spotlight-proposal-biz-for-zoho-crm.html": {
    "title": "App Spotlight: Proposal.biz for Zoho CRM",
@@ -18488,6 +18413,46 @@
    ],
    "status": "below",
    "hash": "7e1500d0"
+  },
+  "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html": {
+   "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+   "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-18T05:21:43.000Z",
+   "updated": null,
+   "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an",
+   "first": "2026-12-18T05:44:16.206Z",
+   "score": 8,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"flaws\"",
+    "+2 exploited \"Exploited\"",
+    "+2 user action \"fix\""
+   ],
+   "status": "below",
+   "hash": "566dcf98"
+  },
+  "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html": {
+   "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+   "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-18T05:21:26.000Z",
+   "updated": null,
+   "summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass i",
+   "first": "2026-12-18T05:44:16.206Z",
+   "score": 10,
+   "reasons": [
+    "+1 source thn",
+    "+2 vulnerability \"Vulnerability\"",
+    "+5 critical flaw in widely used software \"SonicWall\" / \"Critical\"",
+    "+2 user action \"fixes\""
+   ],
+   "status": "queued",
+   "hash": "8a19fd"
   }
  },
  "devices": {

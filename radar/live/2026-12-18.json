@@ -2,7 +2,7 @@
  "date": "2026-12-18",
  "title": "Tech news today, 18 December 2026",
  "published": "2026-12-17T18:44:07.402Z",
- "updated": "2026-12-18T02:14:18.745Z",
+ "updated": "2026-12-18T05:44:16.206Z",
  "items": [
   {
    "id": "a61c9b10",
@@ -832,7 +832,91 @@
    "ai": null,
    "score": 5,
    "story": null
+  },
+  {
+   "id": "894ccb99",
+   "key": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+   "time": "2026-12-18T05:21:26.000Z",
+   "seen": "2026-12-18T05:44:16.206Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+   "summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass in the management API. \"The management console REST API of SonicWall SMA 1000 Series appliances",
+   "lines": [
+    "Reported by The Hacker News: SonicWall has released security fixes for a critical vulnerability in SMA 1000 Series appliances, which is believed to have seen exploitation attempts in the wild.",
+    "The vulnerability, tracked as CVE-2026-152654 with a CVSS score of 9.8, is an authentication bypass in the management API.",
+    "IT teams running SMA 1000 Series appliances should confirm whether the fixes apply to their devices and prioritize patching given the suspected exploitation."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 10,
+   "story": null
+  },
+  {
+   "id": "4e03f391",
+   "key": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+   "time": "2026-12-18T05:21:43.000Z",
+   "seen": "2026-12-18T05:44:16.206Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+   "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code. \"",
+   "lines": [
+    "Reported by The Hacker News: ServiceNow has shipped updates to fix three security flaws in its AI Platform, including one critical-rated flaw that the headline says is being exploited in attacks.",
+    "The critical flaw, tracked as CVE-2026-138442 with a CVSS score of 9.3, is a sandbox escape that could let an unauthenticated user bypass script sandbox restrictions and execute arbitrary code.",
+    "Teams running the ServiceNow AI Platform should apply the updates, since the flaw could allow code execution on an affected instance."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 8,
+   "story": null
+  },
+  {
+   "id": "214092e1",
+   "key": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+   "time": "2026-12-18T05:18:19.000Z",
+   "seen": "2026-12-18T05:44:16.206Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+   "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are listed below - CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA device",
+   "lines": [
+    "Reported by The Hacker News: Broadcom on Thursday released updates to address 13 security vulnerabilities in VMware ESX, vCenter, Workstation, Fusion, and Remote Console.",
+    "Four of the issues are critical and could be exploited to execute arbitrary code on the system; one listed flaw, CVE-2026-149556 with a CVSS score of 9.3, is a heap out-of-bounds memory access in the SVGA device.",
+    "Admins running these VMware products should review the update list and prioritize the critical issues, which could enable VM escape and code execution on hosts."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "29 technology updates from official sources, updated hourly: PHP fixes two critical RCE flaws in Apache mod_php; PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module; Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requ"
+ "description": "32 technology updates from official sources, updated hourly: PHP fixes two critical RCE flaws in Apache mod_php; PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module; SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerabili"
 }
