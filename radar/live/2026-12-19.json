@@ -2,7 +2,7 @@
  "date": "2026-12-19",
  "title": "Tech news today, 19 December 2026",
  "published": "2026-12-18T18:44:04.806Z",
- "updated": "2026-12-18T21:17:30.262Z",
+ "updated": "2026-12-18T21:44:23.367Z",
  "items": [
   {
    "id": "923bb376",
@@ -320,7 +320,65 @@
    "ai": null,
    "score": 5,
    "story": null
+  },
+  {
+   "id": "6ba6ab3d",
+   "key": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+   "time": "2026-12-18T21:30:00.000Z",
+   "seen": "2026-12-18T21:44:23.367Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Reduce your AI spend and accelerate coding agent development with Spanner Graph",
+   "summary": "As AI coding agents become more central to software development, enterprise teams scaling them across large codebases face rising token costs. AI agents aren’t always spending tokens to do valuable work. Too often, agents spend tokens on inefficient, multi-turn file scanning just to find the right code. To address this, we are introducing Spanner code graph (SpannerCG), an open-source code-graph indexer and MCP tool. Based on benchmarks with large multi-file repositories, SpannerCG allows AI coding agents to use up to 50% fewer tokens and make up to 65% fewer tool calls. SpannerCG builds code graphs of your repositories on Spanner, providing agents with precise code navigation and impact ana",
+   "lines": [
+    "Google Cloud introduced Spanner code graph (SpannerCG), an open-source code-graph indexer and MCP tool for AI coding agents working across large codebases.",
+    "Benchmarks on large multi-file repositories showed SpannerCG letting coding agents use up to 50% fewer tokens and make up to 65% fewer tool calls.",
+    "Because agents often spend tokens on repeated file scanning to find code, the tool targets lower token costs for enterprise teams scaling coding agents."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Google Cloud Blog",
+    "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner/"
+   },
+   "sourceId": "gcloud-blog",
+   "sourceMax": 5,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "76230974",
+   "key": "https://mc.merill.net/message/MC1598761",
+   "time": "2026-12-18T20:27:40.000Z",
+   "seen": "2026-12-18T21:44:23.367Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "MC1598761: Power Platform - Auto-claim policy for Power Apps Premium will apply to apps running on Copilot Managed Runtime",
+   "summary": "We are announcing the ability to use the auto-claim policy for Power Apps Premium with apps running on Copilot Managed Runtime. This feature will begin deploying on February 1, 2027, and will reach general availability worldwide a few weeks later. How does this affect me? When enabled in the Microsoft 365 admin center, the auto-claim policy for Power Apps Premium will automatically assign licenses when users launch apps running on Copilot Managed Runtime.Users without a Power Apps Premium licens...",
+   "lines": [
+    "Power Platform is extending the auto-claim policy for Power Apps Premium to apps running on Copilot Managed Runtime.",
+    "Deployment begins February 1, 2027, with general availability worldwide a few weeks later.",
+    "When enabled in the Microsoft 365 admin center, the policy automatically assigns Power Apps Premium licenses when users launch these apps, so admins should review license settings before rollout."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Microsoft 365 Message Center (community mirror mc.merill.net)",
+    "url": "https://mc.merill.net/message/MC1598761"
+   },
+   "sourceId": "mc-merill",
+   "sourceMax": 5,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "11 technology updates from official sources, updated hourly: Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs; GitHub Copilot models deprecated on December 18, 2026; New Workspace MCP and CLI updates and Workspace Studio approval controls."
+ "description": "13 technology updates from official sources, updated hourly: Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs; GitHub Copilot models deprecated on December 18, 2026; New Workspace MCP and CLI updates and Workspace Studio approval controls."
 }
