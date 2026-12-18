@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-18T14:16:18.404Z",
+ "lastScan": "2026-12-18T14:44:03.418Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1384,48 +1384,6 @@
    "attempts": 1,
    "slug": "meta-eu-scam-ads-dsa-finding-what-to-do",
    "resultAt": "2026-12-04T19:54:14.772Z"
-  },
-  "https://bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware": {
-   "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-04T14:15:23.000Z",
-   "updated": null,
-   "summary": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
-   "first": "2026-12-04T14:16:51.081Z",
-   "score": 9,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+3 incident \"Hackers\"",
-    "+3 major platform (chrome)",
-    "+1 user data or credentials exposed",
-    "+1 category (Security)"
-   ],
-   "status": "below",
-   "hash": "bb4206c7"
-  },
-  "https://ai.google.dev/gemini-api/docs/changelog#2026-12-04-durable-implicit-caching-ssd-for-gemini-4-models": {
-   "title": "Durable implicit caching (SSD) for Gemini 4 models",
-   "link": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-04-durable-implicit-caching-ssd-for-gemini-4-models",
-   "source": "gemini-api-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-04T12:00:00.000Z",
-   "updated": null,
-   "summary": "Gemini 4 models can now store evicted implicit cache prefixes in encrypted durable storage (SSD) for up to 12 hours to increase cache hit rates, at no extra storage fee. Projects with an approved zero data retention (ZDR) exception remain on in-memory caching. See Implicit caching and Zero data rete",
-   "first": "2026-12-04T14:43:57.302Z",
-   "score": 1,
-   "reasons": [
-    "+2 niche (gemini)",
-    "-1 in /news 2026-12-04-nginx-windows-boot-autopatch-finesse",
-    "covered by /blog/gemini-api-tool-retrieval-set-up"
-   ],
-   "status": "duplicate",
-   "hash": "6fd5cf49",
-   "news": "2026-12-04-nginx-windows-boot-autopatch-finesse",
-   "post": "gemini-api-tool-retrieval-set-up"
   },
   "https://workspaceupdates.googleblog.com/2026/12/now-in-beta-directly-edit-client-side-encrypted-CSE-Microsoft-PowerPoint-files-in-Google-Slides.html": {
    "title": "Now in beta: Directly edit client-side encrypted (CSE) Microsoft PowerPoint files in Google Slides",
@@ -8082,138 +8040,6 @@
    "slug": "netscaler-svm-cve-2026-141110-exploited-patch-now",
    "resultAt": "2026-12-15T13:25:41.644Z"
   },
-  "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026": {
-   "title": "3 things we learned from 60 million AI interactions",
-   "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-   "source": "google-keyword",
-   "topic": "how-to-tips",
-   "category": "launch",
-   "date": "2026-12-15T14:00:00.000Z",
-   "updated": null,
-   "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
-   "first": "2026-12-15T14:16:38.945Z",
-   "score": 0,
-   "reasons": [],
-   "status": "below",
-   "hash": "745c210d"
-  },
-  "https://blog.google/company-news/outreach-and-initiatives/google-org/georgia-forestry-foundation-mass-timber": {
-   "title": "We’re supporting Georgia’s working forests and building with local timber.",
-   "link": "https://blog.google/company-news/outreach-and-initiatives/google-org/georgia-forestry-foundation-mass-timber/",
-   "source": "google-keyword",
-   "topic": "how-to-tips",
-   "category": "launch",
-   "date": "2026-12-15T14:00:00.000Z",
-   "updated": null,
-   "summary": "Google is supporting Georgia forests and building data center offices with local mass timber. Find out how this aids local landowners.",
-   "first": "2026-12-15T14:16:38.945Z",
-   "score": 0,
-   "reasons": [],
-   "status": "below",
-   "hash": "ada2ff5"
-  },
-  "https://proxmox.com/en/about/company-details/press-releases/proxmox-ve-open-e-storage-integration": {
-   "title": "Proxmox adds Open-E as Solution Provider for high-availability ZFS storage",
-   "link": "https://www.proxmox.com/en/about/company-details/press-releases/proxmox-ve-open-e-storage-integration",
-   "source": "proxmox-press",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-14T09:58:51.000Z",
-   "updated": null,
-   "summary": "",
-   "first": "2026-12-15T14:16:38.945Z",
-   "score": 0,
-   "reasons": [],
-   "status": "below",
-   "hash": "a7ae6023"
-  },
-  "https://salesforce.com/blog/building-direct-sends-from-email-to-multichannel-messaging": {
-   "title": "Building Direct Sends from Email to Multichannel Messaging",
-   "link": "https://www.salesforce.com/blog/building-direct-sends-from-email-to-multichannel-messaging/",
-   "source": "salesforce-blog",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-15T14:13:37.000Z",
-   "updated": null,
-   "summary": "When an order is confirmed, checkout has already decided to send a message. The Direct Send API lets it hand that decision to Marketing Cloud, first for email and now for SMS, WhatsApp, RCS, and Push. Here's how the High Scale Flow team built it and where it's headed next.",
-   "first": "2026-12-15T14:16:38.945Z",
-   "score": 2,
-   "reasons": [
-    "-1 source salesforce-blog",
-    "+3 niche (whatsapp)"
-   ],
-   "status": "below",
-   "hash": "f7a19389"
-  },
-  "https://salesforce.com/blog/small-business/small-business-website-design": {
-   "title": "Design Inspo: 7 Small Business Websites to Boost Your Site Aesthetic",
-   "link": "https://www.salesforce.com/blog/small-business/small-business-website-design/",
-   "source": "salesforce-blog",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-15T14:00:00.000Z",
-   "updated": null,
-   "summary": "Whether you’re starting out with a fresh website, or redesigning — these SMB sites are sure to inspire you.",
-   "first": "2026-12-15T14:16:38.945Z",
-   "score": -1,
-   "reasons": [
-    "-1 source salesforce-blog"
-   ],
-   "status": "below",
-   "hash": "9b04749c"
-  },
-  "https://backblaze.com/blog/backblaze-drive-stats-for-q3-2026": {
-   "title": "Backblaze Drive Stats for Q3 2026",
-   "link": "https://www.backblaze.com/blog/backblaze-drive-stats-for-q3-2026/",
-   "source": "backblaze-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-15T14:00:00.000Z",
-   "updated": null,
-   "summary": "Backblaze analyzed 369,682 hard drives in Q3 2026 and recorded a 1.30% annualized failure rate. The fleet also shifted toward larger drives. Models rated 20TB and above now account for nearly 31% of drives and just over 41% of total rated capacity. We dig into what drive age and model-level results ",
-   "first": "2026-12-15T14:16:38.945Z",
-   "score": -1,
-   "reasons": [
-    "-1 source backblaze-blog"
-   ],
-   "status": "below",
-   "hash": "944c1cf7"
-  },
-  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64201": {
-   "title": "RBI Issues Amendment Directions on ‘Branch Authorisation’",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64201",
-   "source": "rbi-press",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-12-15T19:20:00.000Z",
-   "updated": null,
-   "summary": "The Reserve Bank had reviewed the Business Correspondent framework for banks and had issued the draft Reserve Bank of India (Branch Authorisation) Amendment Directions on April 06, 2026 , for seeking feedback from stakeholders. 2. Feedback received on the above draft Directions has been examined and",
-   "first": "2026-12-15T14:16:38.945Z",
-   "score": 0,
-   "reasons": [
-    "-1 source rbi-press",
-    "+1 plans/price/availability \"India\""
-   ],
-   "status": "below",
-   "hash": "83adcc90"
-  },
-  "https://blog.scalefusion.com/identity-orchestration": {
-   "title": "What Is Identity Orchestration? How It Works Across Identity Systems",
-   "link": "https://blog.scalefusion.com/identity-orchestration/",
-   "source": "scalefusion-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-15T13:38:01.000Z",
-   "updated": null,
-   "summary": "Identity orchestration is a workflow layer that coordinates identity data, policy decisions, and access actions across connected systems without necessarily replacing them. When employees join, change roles, or leave an organization, IT and identity management teams need to coordinate access changes",
-   "first": "2026-12-15T14:16:38.945Z",
-   "score": -2,
-   "reasons": [
-    "-2 source scalefusion-blog"
-   ],
-   "status": "below",
-   "hash": "75cdc326"
-  },
   "https://news.google.com/rss/articles/CBMiUkFVX3lxTE44MUU5RF9kMU5zbXFmN2xGUncyQ2EyX0hyZ2tXc25PMmNCb1pESkI1MnpwS1NKSlNZR3dGVU44djJkRHBXMXM3OE9QNlFWc0lqb0E?oc=5": {
    "title": "Uday Kotak, founder and director of Kotak Mahindra Bank, urged Indian businesses to fight back amid AI disruption, geopolitical uncertainty and shifting global capital flows, emphasising the need to strengthen their technological, human and institutional capab",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE44MUU5RF9kMU5zbXFmN2xGUncyQ2EyX0hyZ2tXc25PMmNCb1pESkI1MnpwS1NKSlNZR3dGVU44djJkRHBXMXM3OE9QNlFWc0lqb0E?oc=5",
@@ -8266,25 +8092,6 @@
    ],
    "backlog": "saas-outage-plan-small-business-microsoft-365-jira-slack-down-one-page-us",
    "post": "outlook-com-cant-send-email-ndr-december-2026"
-  },
-  "https://openai.com/index/enterprise-ai-in-2027": {
-   "title": "AI use is accelerating. So is the gap between companies.",
-   "link": "https://openai.com/index/enterprise-ai-in-2027",
-   "source": "openai-news",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-15T06:00:00.000Z",
-   "updated": null,
-   "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-   "first": "2026-12-15T14:43:57.475Z",
-   "score": 5,
-   "reasons": [
-    "+2 source openai-news",
-    "+1 niche (agents)",
-    "+2 user steps \"how to\""
-   ],
-   "status": "below",
-   "hash": "54655676"
   },
   "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html": {
    "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
@@ -8339,43 +8146,6 @@
    "attempts": 1,
    "slug": "veeam-service-provider-console-v9-4-upgrade-self-service",
    "resultAt": "2026-12-15T18:55:47.094Z"
-  },
-  "https://qualcomm.com/news/releases/2026/12/-qualcomm-completes-aimotive-acquisition--building-on-snapdragon": {
-   "title": " qualcomm completes aimotive acquisition  building on snapdragon",
-   "link": "https://www.qualcomm.com/news/releases/2026/12/-qualcomm-completes-aimotive-acquisition--building-on-snapdragon",
-   "source": "qualcomm-releases",
-   "topic": "mobiles",
-   "category": "launch",
-   "date": "2026-12-15T00:00:00.000Z",
-   "updated": null,
-   "summary": "",
-   "first": "2026-12-15T14:43:57.475Z",
-   "score": -1,
-   "reasons": [
-    "-1 source qualcomm-releases"
-   ],
-   "status": "below",
-   "hash": "b233fae5"
-  },
-  "https://blog.github.com/changelog/2026-12-15-trigger-version-updates-from-the-dependabot-api-ga": {
-   "title": "Trigger Dependabot version updates with the REST API",
-   "link": "https://blog.github.com/changelog/2026-12-15-trigger-version-updates-from-the-dependabot-api-ga/",
-   "source": "github-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-15T14:31:48.000Z",
-   "updated": null,
-   "summary": "You can now trigger Dependabot version updates using the REST API, including: The post Trigger Dependabot version updates with the REST API appeared first on The GitHub Blog .",
-   "first": "2026-12-15T14:43:57.475Z",
-   "score": 2,
-   "reasons": [
-    "-1 source github-changelog",
-    "+2 launch \"You can now\"",
-    "+2 user steps \"You can\"",
-    "-1 narrow audience \"API\""
-   ],
-   "status": "below",
-   "hash": "dfd86952"
   },
   "https://apple.com/newsroom/2026/12/apple-music-introduces-selfie-sing": {
    "title": "Apple Music introduces Selfie Sing",
