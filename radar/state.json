@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-18T11:15:36.387Z",
+ "lastScan": "2026-12-18T11:44:04.840Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -8055,42 +8055,6 @@
    "attempts": 1,
    "slug": "iis2bleed-cve-2026-145705-http-sys-iis-what-to-do",
    "resultAt": "2026-12-15T10:56:45.558Z"
-  },
-  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64198": {
-   "title": "State Government Securities - Full Auction Result",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64198",
-   "source": "rbi-press",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-12-15T16:45:00.000Z",
-   "updated": null,
-   "summary": "The result of the auction of State Government Securities held on December 15, 2026 is as under: (Amount in ₹ Crore) ANDHRA PRADESH SGS 2039 GOA SGS 2041 GUJARAT SGS 2034 GUJARAT SGS 2040 Notified Amount 1000 200 1000 1000 Tenor Re-issue of 7.56% ANDHRA SGS 2039 issued on 01-JUL-2026 Re-issue of 7.88",
-   "first": "2026-12-15T11:43:57.372Z",
-   "score": 0,
-   "reasons": [
-    "-1 source rbi-press",
-    "+1 plans/price/availability \"Price\"",
-    "re-scored (was -1)"
-   ],
-   "status": "below",
-   "hash": "332146cb"
-  },
-  "https://news.sap.com/2026/12/meyer-turku-sets-course-for-sap-cloud-erp": {
-   "title": "Meyer Turku Sets Course for SAP Cloud ERP",
-   "link": "https://news.sap.com/2026/12/meyer-turku-sets-course-for-sap-cloud-erp/",
-   "source": "sap-news",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-15T11:15:00.000Z",
-   "updated": null,
-   "summary": "The move enables new growth opportunities and provides the ship builder with stronger capabilities to develop its business.",
-   "first": "2026-12-15T11:43:57.372Z",
-   "score": -1,
-   "reasons": [
-    "-1 source sap-news"
-   ],
-   "status": "below",
-   "hash": "5c103710"
   },
   "https://apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston": {
    "title": "Apple begins Mac mini final assembly in Houston",
@@ -18511,6 +18475,63 @@
    ],
    "status": "below",
    "hash": "435eedef"
+  },
+  "https://bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks": {
+   "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-18T11:24:48.000Z",
+   "updated": null,
+   "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
+   "first": "2026-12-18T11:44:04.840Z",
+   "score": 9,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+3 incident \"zero-day\"",
+    "+2 exploited \"exploited\"",
+    "+2 user action \"patches\"",
+    "+1 category (Security)"
+   ],
+   "status": "below",
+   "hash": "f8dd75c8"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64221": {
+   "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64221",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-18T17:00:00.000Z",
+   "updated": null,
+   "summary": "1. Reserve Bank of India - Liabilities and Assets* (₹ Crore) Item 2025 2026 Variation Dec. 12 Dec. 4 Dec. 11 Week Year 1 2 3 4 5 4 Loans and Advances 4.1 Central Government 0 0 0 0 0 4.2 State Governments 26355 34444 24075 -10368 -2279 * Data are provisional; difference, if any, is due to rounding o",
+   "first": "2026-12-18T11:44:04.840Z",
+   "score": 1,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 niche (exchange)",
+    "+1 plans/price/availability \"India\""
+   ],
+   "status": "below",
+   "hash": "d6afa4d7"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220": {
+   "title": "Minutes of the Monetary Policy Committee Meeting, December 2 to 4, 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-18T17:00:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-18T11:44:04.840Z",
+   "score": -1,
+   "reasons": [
+    "-1 source rbi-press"
+   ],
+   "status": "below",
+   "hash": "cb19bbdb"
   }
  },
  "devices": {
