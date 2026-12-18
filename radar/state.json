@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-18T03:14:29.085Z",
+ "lastScan": "2026-12-18T03:44:02.867Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -8017,23 +8017,6 @@
    "hash": "8e1c6bfc",
    "status": "parked",
    "parkedAt": "2026-12-15T02:32:21.104Z"
-  },
-  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64195": {
-   "title": "Money Market Operations as on December 14, 2026",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64195",
-   "source": "rbi-press",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-12-15T09:00:00.000Z",
-   "updated": null,
-   "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 7,35,260.34 5.78 4.80-6.30 I. Call Money 11,992.83 5.84 4.80-6.00 II. Triparty Repo 5,22,739.55 5.75 5.30-5.88 III. Market Repo 1,91,759.41 5.83 5",
-   "first": "2026-12-15T03:43:55.200Z",
-   "score": -1,
-   "reasons": [
-    "-1 source rbi-press"
-   ],
-   "status": "below",
-   "hash": "d7c6e84b"
   },
   "https://mc.merill.net/message/MC1593033": {
    "title": "MC1593033: Microsoft Excel: Review and undo Copilot edits with the new Review edits feature",
@@ -18541,13 +18524,33 @@
     "+2 corroborated by thn (node.js)",
     "covered by /blog/polinrider-github-repos-poisoned-check-and-clean"
    ],
-   "status": "writing",
+   "status": "skipped",
    "hash": "6935f21b",
    "post": "polinrider-github-repos-poisoned-check-and-clean",
    "kind": "update",
    "extra": false,
    "taskAt": "2026-12-18T03:14:29.085Z",
-   "attempts": 1
+   "attempts": 1,
+   "slug": "polinrider-github-repos-poisoned-check-and-clean",
+   "resultAt": "2026-12-18T03:15:44.629Z",
+   "skipReason": "RADAR-SKIP: no material change (Node.js 26.x CVE-2026-143945 advisory is unrelated to the PolinRider post it was matched to; needs its own incident guide from the Node.js project's advisory)"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64215": {
+   "title": "Money Market Operations as on December 17, 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64215",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-18T09:00:00.000Z",
+   "updated": null,
+   "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 7,39,322.99 6.04 4.80-8.25 I. Call Money 16,375.45 6.11 4.80-6.30 II. Triparty Repo 5,20,570.70 6.00 5.30-6.22 III. Market Repo 1,92,039.24 6.12 5",
+   "first": "2026-12-18T03:44:02.867Z",
+   "score": -1,
+   "reasons": [
+    "-1 source rbi-press"
+   ],
+   "status": "below",
+   "hash": "95908fb8"
   }
  },
  "devices": {
