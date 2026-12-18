@@ -36,3 +36,4 @@
 - 2026-12-15 | iphone-backup-icloud-vs-computer-restore | slides 8 (planned) | fb: https://www.facebook.com/1428744796978054_122133191943497479 | ig: https://www.instagram.com/p/Dg9asFcESKv/
 - 2026-12-16 | transfer-photos-iphone-to-windows-pc | slides 8 (planned) | fb: https://www.facebook.com/1428744796978054_122133540537497479 | ig: https://www.instagram.com/p/Dg_7Fl9oEIf/
 - 2026-12-17 | chrome-running-slow-fix-extensions-cache-memory | slides 8 (planned) | fb: https://www.facebook.com/1428744796978054_122133799965497479 | ig: https://www.instagram.com/p/DhCgk2vmrzp/
+- 2026-12-18 | iphone-software-update-stuck-fix | slides 8 (planned) | fb: https://www.facebook.com/1428744796978054_122134084335497479 | ig: https://www.instagram.com/p/DhFFuJfjF7K/
