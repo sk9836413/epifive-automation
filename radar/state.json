@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-18T01:44:03.206Z",
+ "lastScan": "2026-12-18T02:14:18.745Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -7962,99 +7962,6 @@
    "update": "progress",
    "resultAt": "2026-12-15T00:53:25.379Z"
   },
-  "https://openai.com/business/customer-stories/ollive-ai-decisions-api": {
-   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-   "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-   "source": "openai-news",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-14T00:00:00.000Z",
-   "updated": null,
-   "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-   "first": "2026-12-15T01:44:06.889Z",
-   "score": 1,
-   "reasons": [
-    "+2 source openai-news",
-    "+2 niche (codex, agents)",
-    "-1 narrow audience \"API\"",
-    "-2 category (none)"
-   ],
-   "status": "below",
-   "hash": "d136e375"
-  },
-  "https://microsoft.ai/news/introducing-mai-realtime-1": {
-   "title": "Introducing mai realtime 1",
-   "link": "https://microsoft.ai/news/introducing-mai-realtime-1/",
-   "source": "microsoft-ai",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-14T17:29:40.000Z",
-   "updated": null,
-   "summary": "",
-   "first": "2026-12-15T01:44:06.889Z",
-   "score": 3,
-   "reasons": [
-    "+2 launch \"Introducing\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "9ef3314e",
-   "story": "ai:mai realtime 1:release"
-  },
-  "https://microsoft.ai/news/introducing-mai-cyber-1-flash-inside-mdash": {
-   "title": "Introducing mai cyber 1 flash inside mdash",
-   "link": "https://microsoft.ai/news/introducing-mai-cyber-1-flash-inside-mdash/",
-   "source": "microsoft-ai",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-14T21:19:36.000Z",
-   "updated": null,
-   "summary": "",
-   "first": "2026-12-15T01:44:06.889Z",
-   "score": 3,
-   "reasons": [
-    "+2 launch \"Introducing\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "406a7d",
-   "story": "ai:mai cyber 1 flash:release"
-  },
-  "https://news.samsung.com/global/samsungs-approach-to-smart-tv-accessibility-earns-gaad-foundation-recognition": {
-   "title": "Samsung’s Approach to Smart TV Accessibility Earns GAAD Foundation Recognition",
-   "link": "https://news.samsung.com/global/samsungs-approach-to-smart-tv-accessibility-earns-gaad-foundation-recognition",
-   "source": "samsung-global",
-   "topic": "mobiles",
-   "category": "launch",
-   "date": "2026-12-15T08:00:00.000Z",
-   "updated": null,
-   "summary": "Accessibility is woven into the TV viewing experience in ways that may not always be obvious. From reading subtitles aloud and enlarging sign language windows to letting family members watch the same program at different volumes, Samsung Smart TVs help break down barriers so users can enjoy content ",
-   "first": "2026-12-15T01:44:06.889Z",
-   "score": 3,
-   "reasons": [
-    "+1 niche (windows)",
-    "+2 user steps \"users can\""
-   ],
-   "status": "below",
-   "hash": "987fd4dc"
-  },
-  "https://crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis": {
-   "title": "How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)",
-   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/",
-   "source": "crowdstrike-blog",
-   "topic": "security-identity",
-   "category": "launch",
-   "date": "2026-12-14T08:00:00.000Z",
-   "updated": null,
-   "summary": "",
-   "first": "2026-12-15T01:44:06.889Z",
-   "score": -1,
-   "reasons": [
-    "-1 source crowdstrike-blog"
-   ],
-   "status": "below",
-   "hash": "abeb213c"
-  },
   "https://microsoft.com/microsoft-365/roadmap?id=583088": {
    "title": "Microsoft Copilot (Microsoft 365): AI in SharePoint",
    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583088",
@@ -8077,183 +7984,6 @@
    "hash": "1e5972f4",
    "backlog": "sharepoint-restore-deleted-site",
    "post": "business-central-microsoft-365-integration"
-  },
-  "https://microsoft.com/microsoft-365/roadmap?id=582982": {
-   "title": "Microsoft Teams: Detect third-party applications capturing Teams meeting audio",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582982",
-   "source": "m365-roadmap",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-15T00:07:57.000Z",
-   "updated": "2026-12-15T00:07:57.000Z",
-   "summary": "Teams admins can enable detection of third-party applications capturing Teams meeting audio on participants' devices. This capability helps meeting participants identify potential unauthorized audio capture, improving awareness of meeting privacy risks and helping organizations protect sensitive mee",
-   "first": "2026-12-15T01:44:06.889Z",
-   "score": -1,
-   "reasons": [
-    "-1 source m365-roadmap",
-    "+2 niche (microsoft teams)",
-    "+2 user steps \"admins can\"",
-    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
-   ],
-   "status": "below",
-   "hash": "2d52e3f3"
-  },
-  "https://microsoft.com/microsoft-365/roadmap?id=582729": {
-   "title": "Microsoft Copilot (Microsoft 365): Choose the AI model and reasoning effort in SharePoint and OneDrive",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582729",
-   "source": "m365-roadmap",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-15T00:07:57.000Z",
-   "updated": "2026-12-15T00:07:57.000Z",
-   "summary": "Users whose organization has enabled Copilot Credits can choose which AI model Copilot in SharePoint and OneDrive uses, and set how much reasoning effort it applies, from Light to Max. Auto remains the default and is included with Microsoft 365 Copilot; choosing a specific model uses Copilot Credits",
-   "first": "2026-12-15T01:44:06.889Z",
-   "score": 1,
-   "reasons": [
-    "-1 source m365-roadmap",
-    "+4 niche (copilot, microsoft 365, sharepoint)",
-    "+2 launch \"available in\"",
-    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
-   ],
-   "status": "below",
-   "hash": "866b8ef4"
-  },
-  "https://microsoft.com/microsoft-365/roadmap?id=582258": {
-   "title": "Dynamics 365 Finance: Multi-ledgers",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582258",
-   "source": "m365-roadmap",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-15T00:07:57.000Z",
-   "updated": "2026-12-15T00:07:57.000Z",
-   "summary": "This feature will enable organizations to maintain up to two active parallel ledgers alongside a legal entity’s primary ledger. Each parallel ledger will provide a separate accounting view, configured with a currency, fiscal calendar, chart of accounts, and accounting convention. In this release, pa",
-   "first": "2026-12-15T01:44:06.889Z",
-   "score": -4,
-   "reasons": [
-    "-1 source m365-roadmap",
-    "+2 user steps \"enable\"",
-    "-5 category (In development, General Availability, Preview)",
-    "backlog dynamics-365-finance-supply-chain-overview-licensing"
-   ],
-   "status": "below",
-   "hash": "1d693359",
-   "backlog": "dynamics-365-finance-supply-chain-overview-licensing"
-  },
-  "https://microsoft.com/microsoft-365/roadmap?id=582256": {
-   "title": "Dynamics 365 Finance: Ledger posting rules",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582256",
-   "source": "m365-roadmap",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-15T00:07:57.000Z",
-   "updated": "2026-12-15T00:07:57.000Z",
-   "summary": "Ledger posting rules centralize posting-account configuration in rule sets organized by chart of accounts. Each rule set determines the main accounts used for supported document types. Ledger assignments let you schedule when a rule set takes effect. Migration tools help you reuse eligible posting-p",
-   "first": "2026-12-15T01:44:06.889Z",
-   "score": -3,
-   "reasons": [
-    "-1 source m365-roadmap",
-    "+2 user steps \"Migration\"",
-    "+1 plans/price/availability \"eligible\"",
-    "-5 category (In development, General Availability, Preview)"
-   ],
-   "status": "below",
-   "hash": "e0640c80"
-  },
-  "https://microsoft.com/microsoft-365/roadmap?id=581775": {
-   "title": "Dynamics 365 Supply Chain Management: Prospect to Cash with Dual-write Async",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581775",
-   "source": "m365-roadmap",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-15T00:07:57.000Z",
-   "updated": "2026-12-15T00:07:57.000Z",
-   "summary": "Faster, more scalable prospect to cash with dual-write async Sales and operations teams can now run the prospect-to-cash process between Dynamics 365 Sales and Dynamics 365 Supply Chain Management with dual-write async. Quotations, orders and invoices sync in the background, so users no longer wait ",
-   "first": "2026-12-15T01:44:06.889Z",
-   "score": -3,
-   "reasons": [
-    "-1 source m365-roadmap",
-    "+2 user steps \"setup\"",
-    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
-   ],
-   "status": "below",
-   "hash": "e3e52700"
-  },
-  "https://microsoft.com/microsoft-365/roadmap?id=581774": {
-   "title": "Dynamics 365 Supply Chain Management: Advanced Backorder Management",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=581774",
-   "source": "m365-roadmap",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-15T00:07:57.000Z",
-   "updated": "2026-12-15T00:07:57.000Z",
-   "summary": "**Advanced Backorder Management **makes backorders a fully managed process in Dynamics 365 Supply Chain Management. You decide how unfulfilled sales orders are handled, manage delivery dates as supply changes, and customers are kept informed. **What's new **- Set backorder policies once, and every s",
-   "first": "2026-12-15T01:44:06.889Z",
-   "score": -4,
-   "reasons": [
-    "-1 source m365-roadmap",
-    "+2 launch \"arrives\"",
-    "-5 category (In development, General Availability, Preview)",
-    "backlog dynamics-365-finance-supply-chain-overview-licensing"
-   ],
-   "status": "below",
-   "hash": "a52b27ac",
-   "backlog": "dynamics-365-finance-supply-chain-overview-licensing"
-  },
-  "https://microsoft.com/microsoft-365/roadmap?id=580453": {
-   "title": "Power Apps: Use the modern Attachments control in production canvas apps",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=580453",
-   "source": "m365-roadmap",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-15T00:07:57.000Z",
-   "updated": "2026-12-15T00:07:57.000Z",
-   "summary": "The modern Attachments control is planned to reach general availability for canvas apps. Makers can add, download, and remove files through a Fluent attachment experience, use the control in forms or standalone, and save changes with SubmitForm or Power Fx. More info: https://learn.microsoft.com/en-",
-   "first": "2026-12-15T01:44:06.889Z",
-   "score": -1,
-   "reasons": [
-    "-1 source m365-roadmap",
-    "+2 launch \"general availability\"",
-    "+2 user steps \"download\"",
-    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
-   ],
-   "status": "below",
-   "hash": "cd0d22e4"
-  },
-  "https://microsoft.com/microsoft-365/roadmap?id=579900": {
-   "title": "Microsoft Copilot (Microsoft 365): Create and Update CRM records from Sales Agent",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=579900",
-   "source": "m365-roadmap",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-15T00:07:57.000Z",
-   "updated": "2026-12-15T00:07:57.000Z",
-   "summary": "Sellers can keep CRM up to date while working in Sales Agent. Using natural-language requests, they can create new CRM records, update existing information, and delete records that are no longer needed, without switching away from the conversation to maintain data in a separate application. This hel",
-   "first": "2026-12-15T01:44:06.889Z",
-   "score": -2,
-   "reasons": [
-    "-1 source m365-roadmap",
-    "+4 niche (copilot, microsoft 365, agent)",
-    "-5 category (In development, General Availability, Preview)"
-   ],
-   "status": "below",
-   "hash": "5401010c"
-  },
-  "https://mc.merill.net/message/MC1592704": {
-   "title": "MC1592704: Power Platform - Information about degraded functionality following removal of support for XSLT in web browsers",
-   "link": "https://mc.merill.net/message/MC1592704",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-15T01:04:05.000Z",
-   "updated": null,
-   "summary": "Recent updates have removed support for XSLT (Extensible Stylesheet Language Transformations) in most major web browsers. This removal will affect a subset of legacy features within Power Platform services and Dynamics 365 apps, causing them to no longer function as designed. How does this affect me",
-   "first": "2026-12-15T01:44:06.889Z",
-   "score": -2,
-   "reasons": [
-    "-2 source mc-merill"
-   ],
-   "status": "below",
-   "hash": "b216a6e8"
   },
   "https://aws.amazon.com/about-aws/whats-new/2026/12/managed-flink-reduces-downtime": {
    "title": "Amazon Managed Service for Apache Flink reduces downtime during application updates, maintenance, and scaling by 70%",
@@ -18854,6 +18584,23 @@
    ],
    "status": "below",
    "hash": "8d02b9c9"
+  },
+  "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/external-id-unveils-new-advanced-branding-and-visual/ba-p/4581492": {
+   "title": "External ID unveils new, advanced branding and visual customizations for hosted authentication flows",
+   "link": "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/external-id-unveils-new-advanced-branding-and-visual/ba-p/4581492",
+   "source": "tc-entra",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-17T21:21:02.000Z",
+   "updated": null,
+   "summary": "Sign-in is a moment that shapes how users see your brand. From the first account creation to every return visit, make it an experience that builds confidence, keeps users engaged, and feels unmistakably yours. Microsoft Entra External ID’s modern design system, flexible styling, and custom HTML/JS l",
+   "first": "2026-12-18T02:14:18.745Z",
+   "score": 1,
+   "reasons": [
+    "+1 niche (entra)"
+   ],
+   "status": "below",
+   "hash": "28ad1271"
   }
  },
  "devices": {
