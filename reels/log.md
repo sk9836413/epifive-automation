@@ -25,3 +25,4 @@
 - 2026-12-16 | windows-server-2028-vs-2025-should-you-upgrade | ig-en: https://www.instagram.com/reel/Dg_WSOehsBK/
 - 2026-12-17 | azure-budgets-cost-alerts-setup | ig-en: https://www.instagram.com/reel/DhB7DNLBCwN/
 - 2026-12-17 | meta-muse-india-launch-whatsapp-ios-price-set-up | ig-en: https://www.instagram.com/reel/DhB9oP4s6U8/
+- 2026-12-18 | windows-server-2028-hardened-security-baseline-legacy-apps | ig-en: https://www.instagram.com/reel/DhEf2q2O2w2/
