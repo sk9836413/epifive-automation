@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-17T23:43:58.467Z",
+ "lastScan": "2026-12-18T00:14:23.931Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -7927,123 +7927,6 @@
    "status": "duplicate",
    "hash": "55eae8c4",
    "post": "microsoft-agent-framework-pypi-compromise-check-rotate"
-  },
-  "https://openai.com/index/preserving-human-understanding": {
-   "title": "Preserving human understanding in the age of superintelligence",
-   "link": "https://openai.com/index/preserving-human-understanding",
-   "source": "openai-news",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-14T12:00:00.000Z",
-   "updated": null,
-   "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-   "first": "2026-12-14T23:43:58.784Z",
-   "score": 5,
-   "reasons": [
-    "+2 source openai-news",
-    "+1 niche (openai)",
-    "+1 plans/price/availability \"plans\"",
-    "+1 also on techmeme",
-    "re-scored (was 4)"
-   ],
-   "status": "below",
-   "hash": "45332c39"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-js-sdk-v10": {
-   "title": "Amazon Cognito launches version 10 of the Identity SDK for JavaScript",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-js-sdk-v10/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-14T19:00:00.000Z",
-   "updated": null,
-   "summary": "Amazon Cognito now provides version 10 of the Amazon Cognito Identity SDK for JavaScript. With it, you can add sign-up, sign-in, and session management to browser, server, and edge applications with a single library. Amazon Cognito helps you implement secure sign-in and access control for users, AI ",
-   "first": "2026-12-14T23:43:58.784Z",
-   "score": 4,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 niche (passkeys, agents)",
-    "+2 launch \"launches\"",
-    "+2 user steps \"you can\"",
-    "+1 launch in the headline",
-    "-1 narrow audience \"SDK\""
-   ],
-   "status": "below",
-   "hash": "45eeb54a"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-network-firewall-agentic-offensive-frameworks": {
-   "title": "AWS Network Firewall now detects Agentic Offensive Frameworks",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-network-firewall-agentic-offensive-frameworks",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-14T18:00:00.000Z",
-   "updated": null,
-   "summary": "AWS Network Firewall active threat defense managed rule groups now include indicators of compromise (IoCs) for numerous Agentic Offensive Frameworks (AOFs), including ARTEX, Cairn, CyberStrike, CyberStrike AI, HexStrike, PentAGI, RedAmon, RedCell, ScopeWeaver, Strix, and Xalgorix. Active threat defe",
-   "first": "2026-12-14T23:43:58.784Z",
-   "score": -2,
-   "reasons": [
-    "-2 source aws-whats-new"
-   ],
-   "status": "below",
-   "hash": "4a165f71"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-55-uk-london": {
-   "title": "Amazon Bedrock adds Claude Sonnet 5.5 and Claude Haiku 5.5 in-region support in the UK (London)",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-55-uk-london/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-14T08:00:00.000Z",
-   "updated": null,
-   "summary": "Amazon Bedrock now adds in-region inference support for Claude Sonnet 5.5 and Claude Haiku 5.5 in the UK (London) Region. Customers in regulated industries, including financial services, healthcare, and the public sector, can now use more of the latest Claude models while keeping inference within th",
-   "first": "2026-12-14T23:43:58.784Z",
-   "score": 3,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 niche (claude)",
-    "+2 launch \"launch\"",
-    "+1 plans/price/availability \"region\""
-   ],
-   "status": "below",
-   "hash": "34680b04",
-   "story": "ai:claude sonnet 5.5:release"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/quick-edit-analysis": {
-   "title": "AWS Quick expands Generate Analysis to edit existing analyses with natural language",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/quick-edit-analysis/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-14T08:00:00.000Z",
-   "updated": null,
-   "summary": "AWS Quick Sight Dashboard authors can now edit analyses with natural language in AWS Quick, eliminating repetitive clicks through menus, sheets, and formulas. This expansion of Generate Analysis makes dashboard authoring easier. Both editing and generating analyses now happen in the same chat where ",
-   "first": "2026-12-14T23:43:58.784Z",
-   "score": 0,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 user steps \"You can\""
-   ],
-   "status": "below",
-   "hash": "d604d9a7"
-  },
-  "https://intuit.com/blog/innovative-thinking/tech-innovation/leading-ai-native-engineering-organization": {
-   "title": "Leading an AI-native engineering org: what changes for leaders when agents join the team",
-   "link": "https://www.intuit.com/blog/innovative-thinking/tech-innovation/leading-ai-native-engineering-organization/",
-   "source": "intuit-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-14T22:46:11.000Z",
-   "updated": null,
-   "summary": "For most of my career, the job of an engineering leader had a familiar shape. You hired great people, set direction, cleared obstacles, and reviewed the work. Then AI agents began writing code, drafting designs, and investigating incidents next to our engineers, and that shape started to change. An ",
-   "first": "2026-12-14T23:43:58.784Z",
-   "score": -1,
-   "reasons": [
-    "-2 source intuit-blog",
-    "+1 niche (agents)"
-   ],
-   "status": "below",
-   "hash": "60e24702"
   },
   "https://openai.com/business/customer-stories/mixi-codex": {
    "title": "How teams across MIXI build software with Codex",
