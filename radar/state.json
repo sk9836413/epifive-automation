@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-18T08:15:14.970Z",
+ "lastScan": "2026-12-18T08:43:58.533Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1329,46 +1329,6 @@
    "attempts": 1,
    "slug": "fake-meta-ads-manager-apps-facebook-account-check",
    "resultAt": "2026-12-04T19:19:05.331Z"
-  },
-  "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html": {
-   "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
-   "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-04T07:26:58.000Z",
-   "updated": null,
-   "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. The technique is one of nine vulnerabilities detailed in the report, five o",
-   "first": "2026-12-04T08:19:23.527Z",
-   "score": 6,
-   "reasons": [
-    "+1 source thn",
-    "+3 incident \"Hackers\"",
-    "+2 user action \"fix\""
-   ],
-   "status": "below",
-   "hash": "33f48f88"
-  },
-  "https://mc.merill.net/message/MC1480873": {
-   "title": "MC1480873: Connected Platforms - Agent 365 extends observability to third-party agents",
-   "link": "https://mc.merill.net/message/MC1480873",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-03T22:20:41.000Z",
-   "updated": null,
-   "summary": "Microsoft Agent 365 will support observability for third-party agents from Amazon Bedrock, Google Vertex AI, and Anthropic Claude, enabling unified monitoring of runs, sessions, tool calls, and exceptions. Rollout begins December 2026 (preview) and March 2027 (general availability), with admin contr",
-   "first": "2026-12-04T08:19:23.527Z",
-   "score": 6,
-   "reasons": [
-    "-2 source mc-merill",
-    "+3 niche (claude, agent)",
-    "+2 launch \"general availability\"",
-    "+2 user steps \"setup\"",
-    "+1 plans/price/availability \"Rollout\""
-   ],
-   "status": "below",
-   "hash": "79ff89ee"
   },
   "https://bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians": {
    "title": "Woolworths discloses data breach affecting 14 million Australians",
@@ -8081,23 +8041,6 @@
     "kotak"
    ],
    "post": "kotak-bank-outage-december-2026-what-to-do"
-  },
-  "https://news.samsung.com/global/ces-innovation-awards-2027-honoree-ufs-5-0-the-industrys-first-next-generation-storage-solution-optimized-for-on-device-ai": {
-   "title": "[CES Innovation Awards® 2027 Honoree] UFS 5.0: The Industry’s First Next-Generation Storage Solution Optimized for On-Device AI",
-   "link": "https://news.samsung.com/global/ces-innovation-awards-2027-honoree-ufs-5-0-the-industrys-first-next-generation-storage-solution-optimized-for-on-device-ai",
-   "source": "samsung-global",
-   "topic": "mobiles",
-   "category": "launch",
-   "date": "2026-12-15T15:25:00.000Z",
-   "updated": null,
-   "summary": "As AI moves beyond massive data centers and into the smartphones and PCs we use every day, the demands placed on memory are becoming more specialized. In Edge AI environments — where physical space and battery capacity are tightly constrained — memory must deliver on three fronts at once: ultra-high",
-   "first": "2026-12-15T08:43:56.896Z",
-   "score": -3,
-   "reasons": [
-    "-3 corporate/announcement \"Awards\""
-   ],
-   "status": "below",
-   "hash": "8ad40e03"
   },
   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZUFIby1yeloxN0szd3ozVVg5R1ZaVElzV3BOWGd5YXBOdjk1RWxIQzZ2SWk5bW1HeURla0VtR1JHbUs3aDZrNUg4MTlaSlhxV0pZSzI0WHktVHdlM1VOTlo2WGYxVWF4N2Z5VDYzY1M3THlfS2JKSmwzQ1V3QUZodWtBZV9keWZsOGNnTm04UFYtNHJxNEFjOTVZZnBxZWNWZkFDdWFId3NqMEXSAbABQVVfeXFMTV9vR3VyNmtpRkdnS28zMnNNdS1OQkl6blhtZW9UbTk3czBtUGtxQTF0ZWNxbEdHLTFCeFBxTmhLaFYtX0UyNjNHejh5N2NxM281Q1FDU2kyRG5pbDVDOENPbkVsd0VOaS0yQ3NGQnZkbjNOZTNXbXVDbG41czZEQlhkT3QxT2tId1NwdUhIcHp4Q2s3NmxwRWpFSG5ma2JqRG14dnNNQVJ6Ny1iblVZVXY?oc=5": {
    "title": "Kotak Mahindra Bank outage hits services after cloud alert",
@@ -18494,6 +18437,24 @@
    ],
    "status": "below",
    "hash": "ec1bc7ac"
+  },
+  "https://tallysolutions.com/tally/rcm-purchase-e-invoicing-in-tallyprime": {
+   "title": "Purchase e-Invoicing for RCM Purchases and Imports of Services in TallyPrime",
+   "link": "https://tallysolutions.com/tally/rcm-purchase-e-invoicing-in-tallyprime/",
+   "source": "tally-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-18T08:22:37.000Z",
+   "updated": null,
+   "summary": "Say you hire an unregistered transporter to deliver goods to your warehouse. Your accounts team records the freight expense in TallyPrime. If GST is payable under reverse charge and your business is required to raise a self-invoice, your team prepares that invoice for the purchase. From 1 January 20",
+   "first": "2026-12-18T08:43:58.533Z",
+   "score": -1,
+   "reasons": [
+    "-2 source tally-blog",
+    "+1 plans/price/availability \"India\""
+   ],
+   "status": "below",
+   "hash": "726f7516"
   }
  },
  "devices": {
