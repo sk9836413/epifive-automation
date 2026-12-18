@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-18T19:17:08.237Z",
+ "lastScan": "2026-12-18T19:44:01.023Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -13224,12 +13224,14 @@
     "+1 retirement/migration",
     "+5 M365 retirement due in 45 days"
    ],
-   "status": "writing",
+   "status": "published",
    "hash": "4c0d448e",
    "kind": "new",
    "extra": false,
    "taskAt": "2026-12-18T19:17:08.237Z",
-   "attempts": 1
+   "attempts": 1,
+   "slug": "smtp-auth-basic-auth-january-2027-exemption-check",
+   "resultAt": "2026-12-18T19:28:45.842Z"
   },
   "https://microsoft.com/microsoft-365/roadmap?id=583238": {
    "title": "Microsoft Edge: Personalize Microsoft 365 Copilot responses with Edge browsing data",
@@ -14326,8 +14328,12 @@
     "+2 user action \"fixed\"",
     "+2 corroborated by bleepingcomputer (android)"
    ],
-   "status": "queued",
-   "hash": "e9d94be2"
+   "status": "writing",
+   "hash": "e9d94be2",
+   "kind": "new",
+   "extra": true,
+   "taskAt": "2026-12-18T19:44:01.023Z",
+   "attempts": 1
   },
   "https://googlecloudpresscorner.com/2026-12-17-THRUWAY-AUTHORITY-PARTNERS-WITH-GOOGLE-PUBLIC-SECTOR-TO-ADVANCE-WORK-ZONE-SAFETY-WITH-AI-POWERED-EDGE-TECHNOLOGY": {
    "title": "THRUWAY AUTHORITY PARTNERS WITH GOOGLE PUBLIC SECTOR TO ADVANCE WORK ZONE SAFETY WITH AI-POWERED EDGE TECHNOLOGY",
@@ -18505,6 +18511,65 @@
    ],
    "status": "below",
    "hash": "9566cf40"
+  },
+  "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being": {
+   "title": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+   "link": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
+   "source": "meta-ai-tag",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-18T19:40:47.000Z",
+   "updated": null,
+   "summary": "This year, we launched Muse, the world’s first personal AI agent, introduced new AI glasses and capabilities, continued to advance our AI infrastructure, increased protections for teens, and so much more. Today, the power of personal superintelligence is available to everyone and embedded across our",
+   "first": "2026-12-18T19:44:01.023Z",
+   "score": 4,
+   "reasons": [
+    "+1 niche (agent)",
+    "+2 launch \"launched\"",
+    "+1 plans/price/availability \"available to\""
+   ],
+   "status": "below",
+   "hash": "3767619d"
+  },
+  "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026": {
+   "title": "GitHub Copilot models deprecated on December 18, 2026",
+   "link": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
+   "source": "github-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-18T19:18:01.000Z",
+   "updated": null,
+   "summary": "As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions). The post GitHub Copilot models deprecated on December 18, 2026 appeared first on The GitHub Blog .",
+   "first": "2026-12-18T19:44:01.023Z",
+   "score": 11,
+   "reasons": [
+    "-1 source github-changelog",
+    "+4 niche (copilot, github copilot, agent)",
+    "+1 retirement/migration",
+    "+7 M365 retirement due in 0 days",
+    "covered by /blog/github-copilot-model-deprecation-december-2026"
+   ],
+   "status": "duplicate",
+   "hash": "bcce16e4",
+   "post": "github-copilot-model-deprecation-december-2026"
+  },
+  "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials": {
+   "title": "GitHub Apps now trust Actions workflows as credentials",
+   "link": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
+   "source": "github-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-18T19:13:01.000Z",
+   "updated": null,
+   "summary": "As part of our continued efforts to strengthen GitHub Actions security, GitHub Apps introduced workload federation support for GitHub Actions workflows, now in public preview. A trusted workflow can… The post GitHub Apps now trust Actions workflows as credentials appeared first on The GitHub Blog .",
+   "first": "2026-12-18T19:44:01.023Z",
+   "score": 1,
+   "reasons": [
+    "-1 source github-changelog",
+    "+2 launch \"introduced\""
+   ],
+   "status": "below",
+   "hash": "888f5a8b"
   }
  },
  "devices": {
