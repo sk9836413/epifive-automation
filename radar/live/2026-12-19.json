@@ -2,7 +2,7 @@
  "date": "2026-12-19",
  "title": "Tech news today, 19 December 2026",
  "published": "2026-12-18T18:44:04.806Z",
- "updated": "2026-12-18T19:44:01.023Z",
+ "updated": "2026-12-18T21:17:30.262Z",
  "items": [
   {
    "id": "923bb376",
@@ -292,7 +292,35 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "b5cf985b",
+   "key": "https://workspaceupdates.googleblog.com/2026/12/new-workspace-mcp-and-cli-updates-and-workspace-studio-approval-controls.html",
+   "time": "2026-12-18T21:07:37.097Z",
+   "seen": "2026-12-18T21:17:30.262Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "New Workspace MCP and CLI updates and Workspace Studio approval controls",
+   "summary": "We’re expanding the Google Workspace Model Context Protocol (MCP) toolset and Workspace CLI commands across Google Tasks and Chat, and giving users new visibility and control in Workspace Studio over third-party AI agents using MCP and CLI. New Workspace MCP tools and CLI commands for Google Tasks and Google Chat We’re expanding the actions third-party AI agents can take on a user's behalf via Workspace MCP and CLI (with existing user review and admin governance controls in place): Google Tasks (3 new tools): create_task_list — create a new task list update_task_list — rename a task list move_task — move a task to another list or reorder it within a list Existing Tasks tools also add support",
+   "lines": [
+    "Google Workspace is expanding its Model Context Protocol (MCP) toolset and Workspace CLI commands to Google Tasks and Chat, and adding Workspace Studio controls over third-party AI agents that use MCP or CLI.",
+    "Google Tasks gets three new tools: create_task_list, update_task_list (rename a task list), and move_task (move a task to another list or reorder it within a list).",
+    "IT teams and business users get more visibility and control over the actions third-party AI agents can take on a user's behalf, with existing user review and admin governance controls in place."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Google Workspace Updates",
+    "url": "http://workspaceupdates.googleblog.com/2026/12/new-workspace-mcp-and-cli-updates-and-workspace-studio-approval-controls.html"
+   },
+   "sourceId": "workspace-updates",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 5,
+   "story": null
   }
  ],
- "description": "10 technology updates from official sources, updated hourly: Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs; GitHub Copilot models deprecated on December 18, 2026; Choose from 200+ regional voices for voiceovers in Google Vids."
+ "description": "11 technology updates from official sources, updated hourly: Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs; GitHub Copilot models deprecated on December 18, 2026; New Workspace MCP and CLI updates and Workspace Studio approval controls."
 }
