@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-18T00:44:01.744Z",
+ "lastScan": "2026-12-18T01:14:30.876Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -18736,6 +18736,124 @@
    ],
    "status": "below",
    "hash": "23c8a929"
+  },
+  "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics": {
+   "title": "Corrected VS Code agent counts in Copilot usage metrics",
+   "link": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
+   "source": "github-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-18T00:58:37.000Z",
+   "updated": null,
+   "summary": "We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers' actual Copilot usage hasn't changed. Only how it's counted has. The post Corrected VS Code agent counts in Copilot usage metrics appeared first on The GitHub Blog .",
+   "first": "2026-12-18T01:14:30.876Z",
+   "score": 2,
+   "reasons": [
+    "-1 source github-changelog",
+    "+3 niche (copilot, agent)"
+   ],
+   "status": "below",
+   "hash": "c6230918"
+  },
+  "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga": {
+   "title": "GitHub Copilot app versions now available in the usage metrics API",
+   "link": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/",
+   "source": "github-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-18T00:46:43.000Z",
+   "updated": null,
+   "summary": "You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports. The post GitHub Copilot app versions now available in the usage metrics API appeared first on The GitHub Blog .",
+   "first": "2026-12-18T01:14:30.876Z",
+   "score": 6,
+   "reasons": [
+    "-1 source github-changelog",
+    "+3 niche (copilot, github copilot)",
+    "+2 launch \"now available\"",
+    "+2 user steps \"You can\"",
+    "+1 launch in the headline",
+    "-1 narrow audience \"API\""
+   ],
+   "status": "below",
+   "hash": "a76d8faa"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines": {
+   "title": "Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-17T22:56:00.000Z",
+   "updated": null,
+   "summary": "AWS announces the ability to build an entire data lake pipeline in SQL with Apache Iceberg materialized views. A materialized view precomputes a query and stores the result as an Apache Iceberg table in the AWS Glue Data Catalog, so repeated, complex queries run faster. In AWS testing, a Glue Iceber",
+   "first": "2026-12-18T01:14:30.876Z",
+   "score": -2,
+   "reasons": [
+    "-2 source aws-whats-new"
+   ],
+   "status": "below",
+   "hash": "45b56a88"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-answering-machine-detection": {
+   "title": "Amazon Connect expands Answering Machine Detection to all outbound calls",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-answering-machine-detection/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-17T21:10:00.000Z",
+   "updated": null,
+   "summary": "Amazon Connect now offers Answering Machine Detection (AMD) for agent-initiated outbound calls and agent-first callbacks. Previously available only for Outbound Campaigns and Customer First Callbacks, AMD is now supported for agent-initiated outbound calling workflows in Amazon Connect. This expansi",
+   "first": "2026-12-18T01:14:30.876Z",
+   "score": 1,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+1 niche (agent)",
+    "+2 user steps \"configure\""
+   ],
+   "status": "below",
+   "hash": "c8a77387"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-ram-sharing": {
+   "title": "Amazon SageMaker AI Flexible Training Plans now support cross-account sharing with AWS RAM",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-ram-sharing/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-17T08:00:00.000Z",
+   "updated": null,
+   "summary": "Amazon SageMaker AI Flexible Training Plans now integrate with AWS Resource Access Manager (AWS RAM), so you can share a training plan you own with other AWS accounts in your organization. Teams in those accounts can run workloads on the plan's reserved GPU capacity without buying capacity of their ",
+   "first": "2026-12-18T01:14:30.876Z",
+   "score": 4,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now support\"",
+    "+2 user steps \"you can\"",
+    "+1 plans/price/availability \"Plans\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "b616fee8"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-fungibility": {
+   "title": "Amazon SageMaker Flexible Training Plans now support training and inference on same capacity",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-fungibility/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-17T08:00:00.000Z",
+   "updated": null,
+   "summary": "Amazon SageMaker AI Flexible Training Plans can now be associated with more than one SageMaker AI resource type. You can run SageMaker training jobs, SageMaker HyperPod clusters, SageMaker Inference endpoints and SageMaker Studio apps, on the same plan's reserved capacity. This means that one reserv",
+   "first": "2026-12-18T01:14:30.876Z",
+   "score": 4,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now support\"",
+    "+2 user steps \"You can\"",
+    "+1 plans/price/availability \"Plans\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "8d02b9c9"
   }
  },
  "devices": {
