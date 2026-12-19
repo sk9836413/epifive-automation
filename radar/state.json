@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-19T02:44:01.721Z",
+ "lastScan": "2026-12-19T03:18:27.404Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -17144,12 +17144,14 @@
    "updated": null,
    "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
    "first": "2026-12-18T20:17:18.935Z",
-   "score": 0,
+   "score": 1,
    "reasons": [
     "+2 source openai-news",
     "+3 niche (openai, codex, agent)",
+    "+1 also on techmeme",
     "-3 corporate/announcement \"research\"",
-    "-2 category (Research)"
+    "-2 category (Research)",
+    "re-scored (was 0)"
    ],
    "status": "below",
    "hash": "7b55a0a6"
@@ -17898,6 +17900,26 @@
    ],
    "status": "below",
    "hash": "61f5b95c"
+  },
+  "https://veeam.com/blog/migrate-to-veeam-software-appliance.html": {
+   "title": "Moving to V13.2: Your Veeam Software Appliance questions, answered",
+   "link": "https://www.veeam.com/blog/migrate-to-veeam-software-appliance.html",
+   "source": "veeam-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-19T02:58:25.000Z",
+   "updated": null,
+   "summary": "Since the Veeam Software Appliance was first launched in 2025, one of the most common questions has been, “When can I migrate my Windows server to it?” The post Moving to V13.2: Your Veeam Software Appliance questions, answered appeared first on Veeam Software Official Blog .",
+   "first": "2026-12-19T03:18:27.404Z",
+   "score": 4,
+   "reasons": [
+    "-1 source veeam-blog",
+    "+1 niche (windows)",
+    "+2 launch \"launched\"",
+    "+2 user steps \"migrate\""
+   ],
+   "status": "below",
+   "hash": "d4cebc64"
   }
  },
  "devices": {
@@ -18068,35 +18090,6 @@
    "date": "2026-12-15T14:27:48.000Z",
    "score": 11,
    "ref": "https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html"
-  },
-  "milestone:openai|7dc8a74b": {
-   "first": "2026-12-14T19:10:02.000Z",
-   "decision": "parked",
-   "key": "milestone:openai",
-   "title": "OpenAI launches AI tool allowing users to control their computer by voice",
-   "titles": [
-    "OpenAI launches Skydive, a ChatGPT computer use tool driven by voice or text that it says responds 17x faster than before, for Pro and Business Premium on macOS",
-    "OpenAI launches AI interface for controlling computer by voice",
-    "OpenAI launches AI tool allowing users to control their computer by voice"
-   ],
-   "links": [
-    "https://www.axios.com/2026/12/14/openai-skydive-speech-computing",
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOXBtdklyNjFBMkdiU3l4NzBmUFhidVdJd244QlBPcHhWb2xBcWRLcDI3QjNCZC1GYVZFMG85UHJ2SzFLWkk2V0g3R2VnV2NfNlZmTWQzQ2p6cDhQb3VaWm1qS19FMmRxM3o3Q29jYnV6TktRSDJDQXBrcFltbmROanVadkowRk9jLWRqc1RSNkhxWTNNS19WbkZQT20wWk5ZQTFMYkhHZ3dCSVXSAbABQVVfeXFMUDZ6Rkt0SThVVmFyVHpKMkdnRlVXZk04MmJGZ1EteW9sUzdmTkZrdHM3ek9oMVRJSDM5TjBQZDY4ZUhlNVlqWGkzb01XQWtGbHdKa2dBVjFNTXgzZlZQNDQtQ3pjMFBTWXFtY0YtMVZIZHVBT1JaS0o0eDJBdkVUTmNuN3hmbE9GQ2dBT09xZlp4LTZNM0NkdlNxb0hqV2pKd2d5dS1XbFk5NVZ2cG15UFc?oc=5"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOXBtdklyNjFBMkdiU3l4NzBmUFhidVdJd244QlBPcHhWb2xBcWRLcDI3QjNCZC1GYVZFMG85UHJ2SzFLWkk2V0g3R2VnV2NfNlZmTWQzQ2p6cDhQb3VaWm1qS19FMmRxM3o3Q29jYnV6TktRSDJDQXBrcFltbmROanVadkowRk9jLWRqc1RSNkhxWTNNS19WbkZQT20wWk5ZQTFMYkhHZ3dCSVXSAbABQVVfeXFMUDZ6Rkt0SThVVmFyVHpKMkdnRlVXZk04MmJGZ1EteW9sUzdmTkZrdHM3ek9oMVRJSDM5TjBQZDY4ZUhlNVlqWGkzb01XQWtGbHdKa2dBVjFNTXgzZlZQNDQtQ3pjMFBTWXFtY0YtMVZIZHVBT1JaS0o0eDJBdkVUTmNuN3hmbE9GQ2dBT09xZlp4LTZNM0NkdlNxb0hqV2pKd2d5dS1XbFk5NVZ2cG15UFc?oc=5",
-   "outlets": [
-    "Bloomberg",
-    "CNBC",
-    "Axios"
-   ],
-   "techmeme": false,
-   "category": "launch",
-   "topic": "ai-automation",
-   "parkOnly": false,
-   "last": "2026-12-15T03:00:55.000Z",
-   "date": "2026-12-15T03:00:55.000Z",
-   "score": 11,
-   "ref": "https://axios.com/2026/12/14/openai-skydive-speech-computing"
   },
   "security:openai|45929742": {
    "first": "2026-12-15T06:35:05.000Z",
