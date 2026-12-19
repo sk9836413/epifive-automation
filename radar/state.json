@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-19T06:44:15.404Z",
+ "lastScan": "2026-12-19T07:19:05.269Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -17816,6 +17816,28 @@
    "reasons": [],
    "status": "below",
    "hash": "d05b5608"
+  },
+  "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html": {
+   "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+   "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-19T06:57:04.000Z",
+   "updated": null,
+   "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content, including more relevant ads an",
+   "first": "2026-12-19T07:19:05.269Z",
+   "score": 9,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"Hijack\"",
+    "+4 major platform (meta, apple, facebook)",
+    "+1 user data or credentials exposed",
+    "covered by /blog/fake-meta-ads-manager-apps-facebook-account-check"
+   ],
+   "status": "duplicate",
+   "hash": "e55e795",
+   "post": "fake-meta-ads-manager-apps-facebook-account-check"
   }
  },
  "devices": {
