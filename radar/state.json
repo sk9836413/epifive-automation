@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-19T15:20:16.933Z",
+ "lastScan": "2026-12-19T16:20:44.828Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -8786,95 +8786,6 @@
    "slug": "intune-cname-autodiscovery-windows-mdm-enrollment-ends",
    "resultAt": "2026-12-17T19:55:54.110Z"
   },
-  "https://salesforce.com/blog/blip-live-jev": {
-   "title": "BLIP-Live-Jev: A Small Model That Knows When to Call On a Bigger One",
-   "link": "https://www.salesforce.com/blog/blip-live-jev/",
-   "source": "salesforce-blog",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-16T15:38:19.000Z",
-   "updated": null,
-   "summary": "Imagine asking a video assistant to let you know when someone begins pouring juice into a bottle. For several seconds, nothing relevant happens. Then pouring starts, and the assistant responds. As the same…",
-   "first": "2026-12-16T15:43:59.244Z",
-   "score": -1,
-   "reasons": [
-    "-1 source salesforce-blog"
-   ],
-   "status": "below",
-   "hash": "cc9bc852"
-  },
-  "https://cloud.google.com/blog/topics/public-sector/accelerating-research-and-scientific-discovery-in-the-agentic-era": {
-   "title": "Accelerating research and scientific discovery in the agentic era",
-   "link": "https://cloud.google.com/blog/topics/public-sector/accelerating-research-and-scientific-discovery-in-the-agentic-era/",
-   "source": "gcloud-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-16T15:00:00.000Z",
-   "updated": null,
-   "summary": "In the high-stakes world of research, the most precious resource isn't funding or lab space – it’s time. For decades, the public sector and higher education institutions have operated as the primary engine for global innovation. Yet today, researchers confront a troubling reality: despite having acc",
-   "first": "2026-12-16T15:43:59.244Z",
-   "score": -4,
-   "reasons": [
-    "-1 source gcloud-blog",
-    "-3 corporate/announcement \"research\""
-   ],
-   "status": "below",
-   "hash": "f11de39a"
-  },
-  "https://dell.com/en-us/blog/dell-pro-rugged-durability-explained": {
-   "title": "Dell Pro Rugged Durability Explained",
-   "link": "https://www.dell.com/en-us/blog/dell-pro-rugged-durability-explained",
-   "source": "dell-blog",
-   "topic": "laptops-hardware",
-   "category": "launch",
-   "date": "2026-12-16T15:00:00.000Z",
-   "updated": null,
-   "summary": "Learn how Dell Pro Rugged systems are tested and certified, and how to choose the right rugged level for field work environments.",
-   "first": "2026-12-16T15:43:59.244Z",
-   "score": 1,
-   "reasons": [
-    "-1 source dell-blog",
-    "+2 user steps \"how to\""
-   ],
-   "status": "below",
-   "hash": "a8adf147"
-  },
-  "https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga": {
-   "title": "Download GitHub Enterprise Server licenses with the REST API",
-   "link": "https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga/",
-   "source": "github-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-16T14:49:35.000Z",
-   "updated": null,
-   "summary": "GitHub Enterprise owners can now download the latest metered GitHub Enterprise Server license through the REST API. This lets you automate license retrieval without visiting the website or supplying… The post Download GitHub Enterprise Server licenses with the REST API appeared first on The GitHub B",
-   "first": "2026-12-16T15:43:59.244Z",
-   "score": 0,
-   "reasons": [
-    "-1 source github-changelog",
-    "+2 user steps \"Download\"",
-    "-1 narrow audience \"API\""
-   ],
-   "status": "below",
-   "hash": "913f7d62"
-  },
-  "https://elevenlabs.io/blog/iheartmedia": {
-   "title": "iHeartMedia localizes English podcasts into Arabic with ElevenLabs",
-   "link": "https://elevenlabs.io/blog/iheartmedia",
-   "source": "elevenlabs-blog",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-16T12:00:00.000Z",
-   "updated": null,
-   "summary": "iHeartMedia grows its global brand footprint by localizing their leading content for new audiences with ElevenLabs.",
-   "first": "2026-12-16T15:43:59.244Z",
-   "score": -2,
-   "reasons": [
-    "-2 source elevenlabs-blog"
-   ],
-   "status": "below",
-   "hash": "8a791537"
-  },
   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense": {
    "title": "Advancing frontier cyber defense with Gemini Titanium",
    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
@@ -17272,6 +17183,67 @@
    ],
    "status": "below",
    "hash": "3725a359"
+  },
+  "https://bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware": {
+   "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
+   "link": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-19T15:26:32.000Z",
+   "updated": null,
+   "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
+   "first": "2026-12-19T16:20:44.828Z",
+   "score": 11,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+3 incident \"malware\"",
+    "+4 major platform (github, openai, claude)",
+    "+2 user action \"fixes\"",
+    "+1 category (Security)",
+    "covered by /blog/vite-cve-2026-140097-sw-rpc-backdoor-what-to-do"
+   ],
+   "status": "duplicate",
+   "hash": "7637a4ab",
+   "post": "vite-cve-2026-140097-sw-rpc-backdoor-what-to-do"
+  },
+  "https://bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003": {
+   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+   "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-19T15:17:34.000Z",
+   "updated": null,
+   "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+   "first": "2026-12-19T16:20:44.828Z",
+   "score": 5,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+3 incident \"breach\"",
+    "+2 large scale \"2.24 million\"",
+    "+1 user data or credentials exposed",
+    "-2 category (Security, Gaming)"
+   ],
+   "status": "below",
+   "hash": "883d72fb"
+  },
+  "https://intuit.com/blog/innovative-thinking/accounting-certifications": {
+   "title": "7 Accounting Certifications to Get in 2026",
+   "link": "https://www.intuit.com/blog/innovative-thinking/accounting-certifications/",
+   "source": "intuit-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-19T16:17:14.000Z",
+   "updated": null,
+   "summary": "Demand for qualified finance and accounting professionals is climbing. Yet, 84% of accounting and finance leaders say the industry is facing a talent shortage. And 77% report at least one hiring struggle in the last year. That gap doesn’t automatically translate to easier hiring. Some jobs require o",
+   "first": "2026-12-19T16:20:44.828Z",
+   "score": -2,
+   "reasons": [
+    "-2 source intuit-blog"
+   ],
+   "status": "below",
+   "hash": "42613403"
   }
  },
  "devices": {

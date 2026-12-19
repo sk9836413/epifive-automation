@@ -2,7 +2,7 @@
  "date": "2026-12-19",
  "title": "Tech news today, 19 December 2026",
  "published": "2026-12-18T18:44:04.806Z",
- "updated": "2026-12-19T08:19:26.495Z",
+ "updated": "2026-12-19T16:20:44.828Z",
  "items": [
   {
    "id": "923bb376",
@@ -754,7 +754,63 @@
    "ai": null,
    "score": 13,
    "story": null
+  },
+  {
+   "id": "5cbe6181",
+   "key": "https://bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware",
+   "time": "2026-12-19T15:26:32.000Z",
+   "seen": "2026-12-19T16:20:44.828Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
+   "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
+   "lines": [
+    "Reported by BleepingComputer: Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware.",
+    "The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects.",
+    "IT teams should know that bug report threads on public code repositories can contain fake fix instructions that lead to malware."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 11,
+   "story": null
+  },
+  {
+   "id": "cf2686ca",
+   "key": "https://bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003",
+   "time": "2026-12-19T15:17:34.000Z",
+   "seen": "2026-12-19T16:20:44.828Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+   "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+   "lines": [
+    "Reported by BleepingComputer: Japanese gaming company Konami disclosed that hackers accessed systems storing account data at its online store, Konami Style.",
+    "The breach is reported to impact up to 2.24 million accounts, with data dating back to 2003.",
+    "Business users with accounts on consumer online stores may want to review password reuse and watch for suspicious account activity."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 5,
+   "story": null
   }
  ],
- "description": "26 technology updates from official sources, updated hourly: Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP; FAA imposes ground stop at Los Angeles airport over radar outage; Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA."
+ "description": "28 technology updates from official sources, updated hourly: Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP; FAA imposes ground stop at Los Angeles airport over radar outage; GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware."
 }
