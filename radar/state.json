@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-19T14:16:40.892Z",
+ "lastScan": "2026-12-19T14:44:01.491Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -8781,40 +8781,6 @@
    "status": "below",
    "hash": "9430d8e6"
   },
-  "https://apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory": {
-   "title": "Micron and Apple expand partnership with American-made memory",
-   "link": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-   "source": "apple-newsroom",
-   "topic": "mobiles",
-   "category": "launch",
-   "date": "2026-12-16T14:15:02.969Z",
-   "updated": "2026-12-16T14:15:02.969Z",
-   "summary": "Micron Technology, Inc. and Apple today announced a set of strategic agreements that expand their long-standing partnership.",
-   "first": "2026-12-16T14:44:00.555Z",
-   "score": -2,
-   "reasons": [
-    "+1 source apple-newsroom",
-    "+1 also on techmeme",
-    "-4 customer story"
-   ],
-   "status": "below",
-   "hash": "f20db8bf"
-  },
-  "https://blog.dropbox.com/topics/company/ashraf-alkarmi-named-ceo-randy-gottfried-rukmini-sivaraman-join-board": {
-   "title": "Ashraf Alkarmi named sole CEO; Randy Gottfried, Rukmini Sivaraman join Board",
-   "link": "https://blog.dropbox.com/topics/company/ashraf-alkarmi-named-ceo-randy-gottfried-rukmini-sivaraman-join-board",
-   "source": "dropbox-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-16T14:00:00.000Z",
-   "updated": null,
-   "summary": "Today, we announced that Ashraf Alkarmi is stepping into the role of sole CEO at Dropbox, and co-founder Drew Houston is moving into the role of Executive Chairman. We also announced the appointment of Randy Gottfried and Rukmini Sivaraman to our Board of Directors.",
-   "first": "2026-12-16T14:44:00.555Z",
-   "score": 0,
-   "reasons": [],
-   "status": "below",
-   "hash": "a926addc"
-  },
   "https://techcommunity.microsoft.com/t5/intune-customer-success/preparing-for-end-of-support-for-cname-auto-discovery-in-windows/ba-p/4564973": {
    "title": "Preparing for end of support for CNAME auto-discovery in Windows MDM-only enrollment",
    "link": "https://techcommunity.microsoft.com/t5/intune-customer-success/preparing-for-end-of-support-for-cname-auto-discovery-in-windows/ba-p/4564973",
@@ -17310,6 +17276,23 @@
    ],
    "status": "below",
    "hash": "10455e2c"
+  },
+  "https://mc.merill.net/message/MC1599509": {
+   "title": "MC1599509: Dynamics 365: Critical security updates and service disruption",
+   "link": "https://mc.merill.net/message/MC1599509",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-19T13:18:10.000Z",
+   "updated": null,
+   "summary": "We recently rolled out critical security updates across Dynamics 365 to help protect the service and customer environments. We apologize for the disruption these updates caused and recognize the impact that updates without advance notice can have on business operations. What happened? We applied cri",
+   "first": "2026-12-19T14:44:01.491Z",
+   "score": -2,
+   "reasons": [
+    "-2 source mc-merill"
+   ],
+   "status": "below",
+   "hash": "3725a359"
   }
  },
  "devices": {
@@ -17445,41 +17428,6 @@
    "date": "2026-12-18T16:17:32.000Z",
    "score": 11,
    "ref": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-10-gemini-transcribe-1-gemini-transcribe-1"
-  },
-  "milestone:apple|48748da": {
-   "first": "2026-12-10T20:35:01.000Z",
-   "decision": "parked",
-   "key": "milestone:apple",
-   "title": "Apple begins shipping its first US-assembled Mac minis from Houston, set to reach US customers next week; the site, which also makes AI servers, doubled in size",
-   "titles": [
-    "Apple releases HomeView 27.3, adding support for third-party \"conversational apps\", which include AI chatbot apps like ChatGPT, Claude, and Gemini",
-    "Apple releases iOS 27.3, featuring a redesigned Health app, expanded Siri AI capabilities, face unlock for iPhone Duo, Adaptive Dark Mode for Safari, and more",
-    "Apple releases macOS Golden Gate 27.3, adding Live Activities, AI privacy controls, including stronger Full Disk Access warnings, Safari vertical tabs, and more",
-    "Apple Releases macOS Golden Gate 27.3 With Live Activities, Safari Vertical Tabs, AI Privacy Controls and More",
-    "Apple begins shipping its first US-assembled Mac minis from Houston, set to reach US customers next week; the site, which also makes AI servers, doubled in size",
-    "Apple begins shipping Mac Minis assembled in Houston"
-   ],
-   "links": [
-    "https://9to5mac.com/2026/12/10/homeview-adds-chatgpt-claude-gemini-more-with-new-update/",
-    "https://9to5mac.com/2026/12/14/ios-27-3-new-iphone-features/",
-    "https://www.macrumors.com/2026/12/14/apple-releases-macos-27-3/",
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WcURtYi1ON0ZRY3k1VTgwN0VndlZjWkxtRDNBeWsyTmctaF9MMXExamY5al9wRUNZdThCaDlpWVNiQTgyME5Qa3JkcUpMR3VLWmpvLUQxcEY5WXpBd0JRem9sbENGOE9OU3ZENmd6TlQ?oc=5",
-    "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html",
-    "https://www.theverge.com/tech/1056353/apple-mac-mini-assembly-houston"
-   ],
-   "link": "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html",
-   "outlets": [
-    "CNBC",
-    "The Verge"
-   ],
-   "techmeme": true,
-   "category": "launch",
-   "topic": "ai-automation",
-   "parkOnly": false,
-   "last": "2026-12-15T14:27:48.000Z",
-   "date": "2026-12-15T14:27:48.000Z",
-   "score": 11,
-   "ref": "https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html"
   },
   "security:openai|45929742": {
    "first": "2026-12-15T06:35:05.000Z",
