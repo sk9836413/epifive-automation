@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-19T01:44:17.840Z",
+ "lastScan": "2026-12-19T02:18:39.309Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1384,35 +1384,6 @@
    "attempts": 1,
    "slug": "meta-eu-scam-ads-dsa-finding-what-to-do",
    "resultAt": "2026-12-04T19:54:14.772Z"
-  },
-  "https://9to5google.com/2026/12/04/android-18-beta-1-pixel": {
-   "title": "Google releases the first beta of Android 18, moving to a biweekly update cadence instead of monthly releases; Android 17 Beta 1 was launched in February 2026",
-   "link": "https://9to5google.com/2026/12/04/android-18-beta-1-pixel/",
-   "source": "techmeme",
-   "topic": "mobiles",
-   "category": "launch",
-   "date": "2026-12-05T02:06:04.000Z",
-   "summary": "With Android 17 QPR2 launching on Pixel last month and 17 QPR3 currently being tested, Google today is rolling out Android 18 Beta 1.",
-   "first": "2026-12-05T02:11:19.947Z",
-   "score": 11,
-   "reasons": [
-    "+1 trending: Techmeme top headline, no reputable outlet named"
-   ],
-   "trending": {
-    "key": "milestone:google",
-    "titles": [
-     "Google releases the first beta of Android 18, moving to a biweekly update cadence instead of monthly releases; Android 17 Beta 1 was launched in February 2026"
-    ],
-    "links": [
-     "https://9to5google.com/2026/12/04/android-18-beta-1-pixel/"
-    ],
-    "outlets": [],
-    "techmeme": true
-   },
-   "trendDay": "2026-12-05",
-   "hash": "55860621",
-   "status": "parked",
-   "parkedAt": "2026-12-05T02:11:19.947Z"
   },
   "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html": {
    "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
@@ -17976,6 +17947,24 @@
    ],
    "status": "queued",
    "hash": "3fd3d"
+  },
+  "https://connectwise.com/company/trust/security-bulletins/2026-12-18-r1soft-vulnerability-bulletin": {
+   "title": "ConnectWise R1Soft and Continuity Backup 6.18.8 Security fix",
+   "link": "https://www.connectwise.com/company/trust/security-bulletins/2026-12-18-r1soft-vulnerability-bulletin",
+   "source": "connectwise-bulletins",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-18T00:00:00.000Z",
+   "updated": null,
+   "summary": "ConnectWise has identified a critical authentication vulnerability affecting the R1Soft Server Backup and Continuity Agent.",
+   "first": "2026-12-19T02:18:39.309Z",
+   "score": 4,
+   "reasons": [
+    "+2 vulnerability \"vulnerability\"",
+    "+2 user action \"fix\""
+   ],
+   "status": "below",
+   "hash": "61f5b95c"
   }
  },
  "devices": {
