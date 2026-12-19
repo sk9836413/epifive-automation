@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-19T14:44:01.491Z",
+ "lastScan": "2026-12-19T15:20:16.933Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1412,27 +1412,6 @@
    "attempts": 1,
    "slug": "azure-apim-classic-pingidm-kev-what-to-do",
    "resultAt": "2026-12-05T18:56:37.351Z"
-  },
-  "https://bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response": {
-   "title": "GL.iNet admits using reverse shells on routers during breach response",
-   "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-05T15:05:15.000Z",
-   "updated": null,
-   "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
-   "first": "2026-12-05T15:13:18.770Z",
-   "score": 9,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+3 incident \"breach\"",
-    "+3 major platform (gl.inet)",
-    "+1 user data or credentials exposed",
-    "+1 category (Security)"
-   ],
-   "status": "below",
-   "hash": "5e55aa22"
   },
   "https://bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers": {
    "title": "Mixpanel discloses new security breach impacting customers",
@@ -11988,7 +11967,7 @@
     "+5 critical flaw in widely used software \"PHP\" / \"Critical\"",
     "+2 user action \"Patches\""
    ],
-   "status": "queued",
+   "status": "expired",
    "hash": "9c71efea"
   },
   "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html": {
