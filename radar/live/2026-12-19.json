@@ -2,7 +2,7 @@
  "date": "2026-12-19",
  "title": "Tech news today, 19 December 2026",
  "published": "2026-12-18T18:44:04.806Z",
- "updated": "2026-12-18T23:44:03.859Z",
+ "updated": "2026-12-19T00:43:59.693Z",
  "items": [
   {
    "id": "923bb376",
@@ -520,7 +520,35 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "86d8187e",
+   "key": "https://security.paloaltonetworks.com/CVE-2026-0339",
+   "time": "2026-12-19T00:20:00.000Z",
+   "seen": "2026-12-19T00:43:59.693Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
+   "summary": "Palo Alto Networks Security Advisory: CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization An improper authorization vulnerability in the Idira PAM Self-Hosted Digital Vault enables an authenticated user with low privileges to sign in with elevated privileges. CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Description An improper authorization vulnerability in the Idira PAM Self-Hosted Digital Vault enables an authenticated user with low privileges to sign in with elevated privileges. Product Status Required Configuration for Exposure Customers are only impacted if FIDO authentication is enabled on PVWA. Severity: MEDIUM, Suggested Urgency:",
+   "lines": [
+    "Palo Alto Networks published security advisory CVE-2026-0339 for the Idira PAM Self-Hosted Digital Vault, describing an improper authorization vulnerability.",
+    "An authenticated user with low privileges can sign in with elevated privileges. The advisory rates severity as MEDIUM.",
+    "Customers are affected only if FIDO authentication is enabled on PVWA. IT teams running this configuration should review the advisory for privilege escalation risk."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Palo Alto Networks Security Advisories",
+    "url": "https://security.paloaltonetworks.com/CVE-2026-0339"
+   },
+   "sourceId": "paloalto-advisories",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "18 technology updates from official sources, updated hourly: Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs; Quest Diagnostics breach exposes health data of 2.45 million patients; GitHub Copilot models deprecated on December 18, 2026."
+ "description": "19 technology updates from official sources, updated hourly: Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs; Quest Diagnostics breach exposes health data of 2.45 million patients; GitHub Copilot models deprecated on December 18, 2026."
 }
