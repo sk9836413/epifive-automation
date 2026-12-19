@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-19T20:21:23.435Z",
+ "lastScan": "2026-12-19T21:21:11.690Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1412,27 +1412,6 @@
    "attempts": 1,
    "slug": "azure-apim-classic-pingidm-kev-what-to-do",
    "resultAt": "2026-12-05T18:56:37.351Z"
-  },
-  "https://bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers": {
-   "title": "Mixpanel discloses new security breach impacting customers",
-   "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-05T20:33:30.000Z",
-   "updated": null,
-   "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
-   "first": "2026-12-05T20:43:55.288Z",
-   "score": 8,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+3 incident \"breach\"",
-    "+2 exploited \"exploited\"",
-    "+1 user data or credentials exposed",
-    "+1 category (Security)"
-   ],
-   "status": "below",
-   "hash": "fe393458"
   },
   "https://bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data": {
    "title": "Monash IVF data breach exposes fertility, patient data",
@@ -9205,61 +9184,6 @@
    "slug": "fortiweb-cve-2026-142383-admin-bypass-patch",
    "resultAt": "2026-12-17T18:54:32.684Z"
   },
-  "https://veeam.com/blog/shadow-ai-data-leaks-and-how-to-prevent-them.html": {
-   "title": "Shadow AI is a data leakage problem",
-   "link": "https://www.veeam.com/blog/shadow-ai-data-leaks-and-how-to-prevent-them.html",
-   "source": "veeam-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-16T20:26:18.000Z",
-   "updated": null,
-   "summary": "Open by naming the behavior directly: employees are already pasting notes, uploading files, and asking questions of consumer AI tools using company data, often with no malicious intent and no awareness that IT or security ever needs to know. State plainly that this isn't a policy failure or a rogue ",
-   "first": "2026-12-16T20:44:24.018Z",
-   "score": -1,
-   "reasons": [
-    "-1 source veeam-blog"
-   ],
-   "status": "below",
-   "hash": "bedeed7b"
-  },
-  "https://iru.com/blog/audit-engagements": {
-   "title": "Bring the auditor to the evidence: introducing Audit Engagements in Iru",
-   "link": "https://www.iru.com/blog/audit-engagements",
-   "source": "iru-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-16T20:25:52.000Z",
-   "updated": null,
-   "summary": "Your compliance evidence already lives in Iru. Your controls are mapped, your artifacts are attached, and your status is current. Then audit season starts, and suddenly none of that matters if the audit itself happens somewhere else.",
-   "first": "2026-12-16T20:44:24.018Z",
-   "score": 1,
-   "reasons": [
-    "-2 source iru-blog",
-    "+2 launch \"introducing\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "375a6dab"
-  },
-  "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs": {
-   "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
-   "link": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
-   "source": "aws-ml-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-16T20:36:31.000Z",
-   "updated": null,
-   "summary": "Connect the Listen Labs MCP server to AWS Quick to run customer research from goal to findings in one conversation. This post walks through designing and launching an AI-moderated concept test with a human approval step, turning finished interviews into a findings brief, and saving the process as a ",
-   "first": "2026-12-16T20:44:24.018Z",
-   "score": -4,
-   "reasons": [
-    "-3 source aws-ml-blog",
-    "+2 launch \"launching\"",
-    "-3 corporate/announcement \"research\""
-   ],
-   "status": "below",
-   "hash": "e130bba7"
-  },
   "https://bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details": {
    "title": "Hostelworld data breach exposes guest bookings, contact details",
    "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
@@ -14976,12 +14900,14 @@
     "+1 retirement/migration",
     "+7 M365 retirement due in 44 days"
    ],
-   "status": "writing",
+   "status": "published",
    "hash": "59d32548",
    "kind": "new",
    "extra": false,
    "taskAt": "2026-12-19T20:21:23.435Z",
-   "attempts": 1
+   "attempts": 1,
+   "slug": "copilot-researcher-report-viewer-retirement-export",
+   "resultAt": "2026-12-19T20:30:47.023Z"
   },
   "https://azure.microsoft.com/updates?id=583590": {
    "title": "[Launched] Generally Available: Azure Databricks Private network gateway",
@@ -16387,8 +16313,12 @@
     "+2 user action \"fixes\"",
     "+1 category (Security)"
    ],
-   "status": "queued",
-   "hash": "93708bff"
+   "status": "writing",
+   "hash": "93708bff",
+   "kind": "new",
+   "extra": true,
+   "taskAt": "2026-12-19T21:21:11.690Z",
+   "attempts": 1
   },
   "https://intuit.com/blog/life-at-intuit/intuit-experts/cpa-resume-example-tips": {
    "title": "Certified Public Accountant (CPA) Resume: Examples, Tips, and Templates",
