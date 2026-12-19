@@ -198,6 +198,8 @@ jobs:
     if: github.event_name == 'workflow_dispatch' && inputs.mode == 'write'
     runs-on: ubuntu-24.04
     timeout-minutes: 90
+    outputs:
+      late_url: ${{ steps.indexnow.outputs.late_url }}
     concurrency:
       group: radar-write
       cancel-in-progress: false
@@ -417,17 +419,21 @@ jobs:
           [ -n "$done" ] || { echo "::error::Could not push to the site repo"; exit 1; }
 
       - name: Ping IndexNow
+        id: indexnow
         if: ${{ !inputs.dry_run && steps.verdict.outputs.result == 'published' && steps.publish.outcome == 'success' }}
         env:
           URL: https://www.epifive.com/blog/${{ steps.post.outputs.slug }}
           KIND: ${{ steps.task.outputs.kind }}
           TODAY: ${{ steps.task.outputs.today }}
         run: |
+          live=
           for i in $(seq 1 40); do
-            if [ "$KIND" = "update" ]; then curl -s "$URL" | grep -q "Updated $TODAY" && break
-            else [ "$(curl -s -o /dev/null -w '%{http_code}' "$URL")" = "200" ] && break; fi
+            if [ "$KIND" = "update" ]; then curl -s "$URL" | grep -q "Updated $TODAY" && { live=1; break; }
+            else [ "$(curl -s -o /dev/null -w '%{http_code}' "$URL")" = "200" ] && { live=1; break; }; fi
             sleep 20
           done
+          # a new post that is not live yet (slow Pages build): the indexnow-late job pings it once it answers 200
+          if [ -z "$live" ] && [ "$KIND" != "update" ]; then echo "late_url=$URL" >> "$GITHUB_OUTPUT"; echo "::notice::$URL not live yet: indexnow-late will ping it."; exit 0; fi
           node scripts/seo/indexnow.mjs "$URL"
 
       - name: Ping WebSub (feeds)
@@ -522,3 +528,28 @@ jobs:
             [ "$DRY" = "true" ] && echo && echo "_Dry run: nothing was published._"
             true # the last test above is false on real runs; without this the step (and the run) showed "failed"
           } >> "$GITHUB_STEP_SUMMARY"
+
+  # A slow Cloudflare Pages build (30+ min on busy days) used to make the ping above go out while the page was still a
+  # 404, so Bing listed the new post under "Failing URLs". The write job pings only when the page is live; otherwise it
+  # hands the URL here, and this job waits up to 60 minutes and pings once the page answers 200 (never a 404 URL).
+  indexnow-late:
+    needs: write
+    if: ${{ always() && needs.write.outputs.late_url != '' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    steps:
+      - name: Ping IndexNow once the page is live
+        env:
+          URL: ${{ needs.write.outputs.late_url }}
+        run: |
+          for i in $(seq 1 180); do
+            if [ "$(curl -s -o /dev/null -w '%{http_code}' "$URL")" = "200" ]; then
+              curl -sS -X POST https://api.indexnow.org/indexnow \
+                -H 'Content-Type: application/json; charset=utf-8' \
+                -d "{\"host\":\"www.epifive.com\",\"key\":\"5bbd01230376e7468f09aef0ef85403c\",\"keyLocation\":\"https://www.epifive.com/5bbd01230376e7468f09aef0ef85403c.txt\",\"urlList\":[\"$URL\"]}" \
+                -w '\nIndexNow HTTP %{http_code}\n'
+              exit 0
+            fi
+            sleep 20
+          done
+          echo "::warning::$URL was not live after 60 minutes: not sent to IndexNow (Bing still finds it in the sitemap)."

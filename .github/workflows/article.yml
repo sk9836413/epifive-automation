@@ -30,6 +30,8 @@ jobs:
   write:
     runs-on: ubuntu-24.04
     timeout-minutes: 75
+    outputs:
+      late_url: ${{ steps.indexnow.outputs.late_url }}
     steps:
       - name: Check Claude token
         id: gate
@@ -171,14 +173,18 @@ jobs:
           echo "chain=true" >> "$GITHUB_OUTPUT"
 
       - name: Ping IndexNow
+        id: indexnow
         if: steps.post.outputs.slug != '' && !inputs.dry_run
         env:
           URL: https://www.epifive.com/blog/${{ steps.post.outputs.slug }}
         run: |
+          live=
           for i in $(seq 1 30); do
-            [ "$(curl -s -o /dev/null -w '%{http_code}' "$URL")" = "200" ] && break
+            [ "$(curl -s -o /dev/null -w '%{http_code}' "$URL")" = "200" ] && { live=1; break; }
             sleep 20
           done
+          # not live yet (slow Pages build): the indexnow-late job pings it once it answers 200
+          if [ -z "$live" ]; then echo "late_url=$URL" >> "$GITHUB_OUTPUT"; echo "::notice::$URL not live after 10 min: indexnow-late will ping it."; exit 0; fi
           curl -sS -X POST https://api.indexnow.org/indexnow \
             -H 'Content-Type: application/json; charset=utf-8' \
             -d "{\"host\":\"www.epifive.com\",\"key\":\"5bbd01230376e7468f09aef0ef85403c\",\"keyLocation\":\"https://www.epifive.com/5bbd01230376e7468f09aef0ef85403c.txt\",\"urlList\":[\"$URL\"]}" \
@@ -640,3 +646,28 @@ jobs:
           else
             echo "::notice::Today: $n/$MAX articles, ${r:-0}/$RMAX refreshes, interlink done: finished for the day."
           fi
+
+  # A slow Cloudflare Pages build (30+ min on busy days) used to make the ping above go out while the page was still a
+  # 404, so Bing listed the new post under "Failing URLs". The write job pings only when the page is live; otherwise it
+  # hands the URL here, and this job waits up to 60 minutes and pings once the page answers 200 (never a 404 URL).
+  indexnow-late:
+    needs: write
+    if: ${{ always() && needs.write.outputs.late_url != '' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    steps:
+      - name: Ping IndexNow once the page is live
+        env:
+          URL: ${{ needs.write.outputs.late_url }}
+        run: |
+          for i in $(seq 1 180); do
+            if [ "$(curl -s -o /dev/null -w '%{http_code}' "$URL")" = "200" ]; then
+              curl -sS -X POST https://api.indexnow.org/indexnow \
+                -H 'Content-Type: application/json; charset=utf-8' \
+                -d "{\"host\":\"www.epifive.com\",\"key\":\"5bbd01230376e7468f09aef0ef85403c\",\"keyLocation\":\"https://www.epifive.com/5bbd01230376e7468f09aef0ef85403c.txt\",\"urlList\":[\"$URL\"]}" \
+                -w '\nIndexNow HTTP %{http_code}\n'
+              exit 0
+            fi
+            sleep 20
+          done
+          echo "::warning::$URL was not live after 60 minutes: not sent to IndexNow (Bing still finds it in the sitemap)."
