@@ -2,7 +2,7 @@
  "date": "2026-12-19",
  "title": "Tech news today, 19 December 2026",
  "published": "2026-12-18T18:44:04.806Z",
- "updated": "2026-12-19T07:19:05.269Z",
+ "updated": "2026-12-19T08:19:26.495Z",
  "items": [
   {
    "id": "923bb376",
@@ -726,7 +726,35 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "feadfaf8",
+   "key": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+   "time": "2026-12-19T07:23:54.000Z",
+   "seen": "2026-12-19T08:19:26.495Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+   "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A kernel fix has been available since October. Horn ran the test on a modified kernel that widened the",
+   "lines": [
+    "Reported by The Hacker News: Google Project Zero researcher Jann Horn published a lab test showing a critical Linux kernel TCP flaw can be triggered over a single ordinary TCP connection.",
+    "A kernel fix has been available since October.",
+    "Turning off Multipath TCP does not place a server out of the flaw's reach, so IT teams running Linux should confirm the kernel fix is applied rather than relying on that setting."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 13,
+   "story": null
   }
  ],
- "description": "25 technology updates from official sources, updated hourly: FAA imposes ground stop at Los Angeles airport over radar outage; Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA; Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs."
+ "description": "26 technology updates from official sources, updated hourly: Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP; FAA imposes ground stop at Los Angeles airport over radar outage; Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA."
 }

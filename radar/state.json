@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-19T07:44:11.792Z",
+ "lastScan": "2026-12-19T08:19:26.495Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -17838,6 +17838,28 @@
    "status": "duplicate",
    "hash": "e55e795",
    "post": "fake-meta-ads-manager-apps-facebook-account-check"
+  },
+  "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html": {
+   "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+   "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-19T07:23:54.000Z",
+   "updated": null,
+   "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A kernel",
+   "first": "2026-12-19T08:19:26.495Z",
+   "score": 14,
+   "reasons": [
+    "+1 source thn",
+    "+2 vulnerability \"Flaw\"",
+    "+3 major platform (google)",
+    "+5 critical flaw in widely used software \"Linux Kernel\" / \"Critical\"",
+    "+2 user action \"fix\"",
+    "+1 autocomplete (9)"
+   ],
+   "status": "queued",
+   "hash": "183788a6"
   }
  },
  "devices": {
