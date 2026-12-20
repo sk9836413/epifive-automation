@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-20T18:44:00.286Z",
+ "lastScan": "2026-12-20T19:25:55.637Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -9703,64 +9703,6 @@
    "status": "below",
    "hash": "31b53f45"
   },
-  "https://claude.com/resources/articles/how-teams-evaluate-new-models": {
-   "title": "How to evaluate new models: four best practices from six teams",
-   "link": "https://claude.com/resources/articles/how-teams-evaluate-new-models",
-   "source": "claude-articles",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-17T12:00:00.000Z",
-   "updated": null,
-   "summary": "Optiver, Rogo, Deloitte, Walleye Capital, Factory, and Box on building evals from real work and finding the right balance between quality and cost.",
-   "first": "2026-12-17T18:44:07.402Z",
-   "score": 3,
-   "reasons": [
-    "+1 source claude-articles",
-    "+3 niche (claude, agents)",
-    "+2 user steps \"How to\"",
-    "-3 corporate/announcement \"evaluate\""
-   ],
-   "status": "below",
-   "hash": "e8d6ff53"
-  },
-  "https://mistral.ai/news/mistral-5": {
-   "title": "Mistral 5. Nano and Flash",
-   "link": "https://mistral.ai/news/mistral-5/",
-   "source": "mistral-news",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-17T12:00:06.000Z",
-   "updated": null,
-   "summary": "",
-   "first": "2026-12-17T18:44:07.402Z",
-   "score": 1,
-   "reasons": [
-    "+1 also on techmeme",
-    "re-scored (was 0)"
-   ],
-   "status": "below",
-   "hash": "10114e1"
-  },
-  "https://microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/16/business-central-expense-agent": {
-   "title": "The Expense Agent in Dynamics 365 Business Central is now generally available",
-   "link": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/16/business-central-expense-agent/",
-   "source": "dynamics-365-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-16T17:09:31.000Z",
-   "updated": null,
-   "summary": "The Expense Agent in Microsoft Dynamics 365 Business Central is now generally available, bringing AI-powered automation to expense reporting. It helps businesses simplify expense management, reduce manual work, and streamline everyday financial processes. The post The Expense Agent in Dynamics 365 B",
-   "first": "2026-12-17T18:44:07.402Z",
-   "score": 3,
-   "reasons": [
-    "-1 source dynamics-365-blog",
-    "+1 niche (agent)",
-    "+2 launch \"generally available\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "c4718870"
-  },
   "https://sec.okta.com/articles/2026/12/linux-kernel-dirty%20wrap-security-update-cve-2026-145930": {
    "title": "Linux Kernel (“Dirty Wrap”) Security Update CVE-2026-145930",
    "link": "https://sec.okta.com/articles/2026/12/linux-kernel-dirty wrap-security-update-cve-2026-145930/",
@@ -9830,27 +9772,6 @@
    "hash": "67cb0233",
    "backlog": "mc1448373-team-device-management-transition-admin-center"
   },
-  "https://mc.merill.net/message/MC1227622": {
-   "title": "MC1227622: Transitioning Teams Android Device Management from Teams admin Center to the Teams Rooms Pro Management portal",
-   "link": "https://mc.merill.net/message/MC1227622",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-17T17:49:48.000Z",
-   "updated": null,
-   "summary": "Teams Android device management is transitioning from the Teams admin center to the Teams Rooms Pro Management portal by July 2026 (public cloud) and late 2026–early 2027 (GCC, GCC High, DoD). PMP will unify management of all Teams devices with enhanced features; TAC device management will be deprec",
-   "first": "2026-12-17T18:44:07.402Z",
-   "score": 3,
-   "reasons": [
-    "-2 source mc-merill",
-    "+4 niche (teams admin, android)",
-    "+1 retirement/migration",
-    "backlog mc1448373-team-device-management-transition-admin-center"
-   ],
-   "status": "below",
-   "hash": "b31fceeb",
-   "backlog": "mc1448373-team-device-management-transition-admin-center"
-  },
   "https://mc.merill.net/message/MC1469551": {
    "title": "MC1469551: Teams admin center device state rules and health alerts retire; use Teams Rooms Pro Management portal",
    "link": "https://mc.merill.net/message/MC1469551",
@@ -9871,44 +9792,6 @@
    ],
    "status": "expired",
    "hash": "b88f7c12"
-  },
-  "https://mc.merill.net/message/MC1583201": {
-   "title": "MC1583201: (Update)Microsoft Teams: Mixed multi-tenant organization (MTO) group chats will support messaging on desktop and the web",
-   "link": "https://mc.merill.net/message/MC1583201",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-17T17:30:26.000Z",
-   "updated": null,
-   "summary": "Microsoft Teams will enable messaging in mixed multi-tenant organization (MTO) group chats on desktop and web, aligning with mobile behavior. Rollout starts December 2026, completing by February 2027 for all environments. Chats with only MTO users remain blocked. No admin action required; inform use",
-   "first": "2026-12-17T18:44:07.402Z",
-   "score": 3,
-   "reasons": [
-    "-2 source mc-merill",
-    "+2 niche (microsoft teams)",
-    "+2 user steps \"enable\"",
-    "+1 plans/price/availability \"Rollout\""
-   ],
-   "status": "below",
-   "hash": "594cbf5c"
-  },
-  "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2": {
-   "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
-   "link": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
-   "source": "aws-ml-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-17T18:31:34.000Z",
-   "updated": null,
-   "summary": "GS Caltex and GS Neotek moved their existing machine learning models onto one standard template and a single Jenkins pipeline, and built an agent on Claude Code and Amazon Bedrock to run many ML projects at once. Onboarding a new model dropped from a week of work to a median of 4.3 hours.",
-   "first": "2026-12-17T18:44:07.402Z",
-   "score": 0,
-   "reasons": [
-    "-3 source aws-ml-blog",
-    "+3 niche (claude, agent)"
-   ],
-   "status": "below",
-   "hash": "741bfdc0"
   },
   "https://anthropic.com/conjectures": {
    "title": "Anthropic launches Claude Conjectures, an open catalog of hundreds of biological candidates discovered using Claude agents, and offers $100M in research grants",
@@ -9980,142 +9863,6 @@
    "status": "below",
    "hash": "ac371f5d"
   },
-  "https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql": {
-   "title": "From 24 hours to 6 seconds: Support agents with ADK and Cloud SQL",
-   "link": "https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql/",
-   "source": "gcloud-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-17T17:00:00.000Z",
-   "updated": null,
-   "summary": "You can eliminate knowledge latency during critical incident response by using event-driven Markdown ingestion, transactional PostgreSQL vector indexing, and the Agent Development Kit (ADK) for Python. Try out the step-by-step guide and explore the GitHub sample . During major service disruptions or",
-   "first": "2026-12-17T19:13:04.913Z",
-   "score": 4,
-   "reasons": [
-    "-1 source gcloud-blog",
-    "+1 niche (agents)",
-    "+2 launch \"launches\"",
-    "+2 user steps \"You can\""
-   ],
-   "status": "below",
-   "hash": "cf8fdeb1"
-  },
-  "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud": {
-   "title": "What’s new with Google Data Cloud",
-   "link": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
-   "source": "gcloud-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-17T08:00:00.000Z",
-   "updated": null,
-   "summary": "December 14 - December 18 Unified Pipelines & Connections in BigQuery Studio is now GA: The BigQuery pipelines & connections page is now generally available, bringing scheduled queries, BigQuery Data Transfers, Dataform workflows, notebooks, data preparations, Managed Service for Apache Airflow DAGs",
-   "first": "2026-12-17T19:13:04.913Z",
-   "score": 3,
-   "reasons": [
-    "-1 source gcloud-blog",
-    "+2 launch \"generally available\"",
-    "+2 user steps \"configure\""
-   ],
-   "status": "below",
-   "hash": "fddc516e"
-  },
-  "https://dell.com/en-us/blog/post-quantum-cryptography-how-to-protect-your-data-center-from-quantum-threats": {
-   "title": "Post-Quantum Cryptography: How to Protect Your Data Center From Quantum Threats",
-   "link": "https://www.dell.com/en-us/blog/post-quantum-cryptography-how-to-protect-your-data-center-from-quantum-threats",
-   "source": "dell-blog",
-   "topic": "laptops-hardware",
-   "category": "launch",
-   "date": "2026-12-17T18:00:00.000Z",
-   "updated": null,
-   "summary": "",
-   "first": "2026-12-17T19:13:04.913Z",
-   "score": 1,
-   "reasons": [
-    "-1 source dell-blog",
-    "+2 user steps \"How to\""
-   ],
-   "status": "below",
-   "hash": "6698ca19"
-  },
-  "https://salesforce.com/blog/three-shifts-enterprise-ai-2027": {
-   "title": "The Three Shifts That Will Define Enterprise AI Next Year",
-   "link": "https://www.salesforce.com/blog/three-shifts-enterprise-ai-2027/",
-   "source": "salesforce-blog",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-17T18:56:58.000Z",
-   "updated": null,
-   "summary": "I get asked every December what will change in enterprise AI, and in most years the honest answer is that the models will get better while the work stays roughly where it was. …",
-   "first": "2026-12-17T19:13:04.913Z",
-   "score": -1,
-   "reasons": [
-    "-1 source salesforce-blog"
-   ],
-   "status": "below",
-   "hash": "1c107fa0"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-evs-i7ie-metal-24xl-sizer": {
-   "title": "Amazon EVS now supports i7ie.metal-24xl instances and introduces the Amazon EVS Sizer",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-evs-i7ie-metal-24xl-sizer/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-17T18:00:00.000Z",
-   "updated": null,
-   "summary": "Today, we're announcing that Amazon Elastic VMware Service (Amazon EVS) now supports the i7ie.metal-24xl Amazon Elastic Compute Cloud (Amazon EC2) bare metal instance type. We're also launching the Amazon EVS Sizer, a new tool that helps you plan your Amazon EVS host and storage needs based on your ",
-   "first": "2026-12-17T19:13:04.913Z",
-   "score": 2,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"now supports\"",
-    "+1 plans/price/availability \"plan\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "7f1a9ac2"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-mwaa-provisioned-aws-govcloud": {
-   "title": "Amazon MWAA Provisioned environments now available in AWS GovCloud (US)",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-mwaa-provisioned-aws-govcloud/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-17T18:00:00.000Z",
-   "updated": null,
-   "summary": "Amazon Managed Workflows for Apache Airflow (Amazon MWAA) Provisioned environments are now available in AWS GovCloud (US-East) and AWS GovCloud (US-West), joining Amazon MWAA Serverless, which is already available in both Regions. This expansion helps government agencies and regulated industries orc",
-   "first": "2026-12-17T19:13:04.913Z",
-   "score": 4,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"now available\"",
-    "+2 user steps \"You can\"",
-    "+1 plans/price/availability \"Regions\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "21ea782b"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/partner-central-disbursement-settings": {
-   "title": "AWS Partner Central now supports AWS Marketplace disbursement settings",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/partner-central-disbursement-settings/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-17T08:00:00.000Z",
-   "updated": null,
-   "summary": "AWS Marketplace sellers can now manage bank accounts and disbursement methods on the new Disbursements page in AWS Partner Central. Until now, sellers could manage these settings only in the AWS Marketplace Management Portal (AMMP). On the Disbursements page, sellers can add bank accounts, choose th",
-   "first": "2026-12-17T19:13:04.913Z",
-   "score": 2,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"now supports\"",
-    "+2 user steps \"get started\"",
-    "+1 launch in the headline",
-    "-1 narrow audience \"Marketplace\""
-   ],
-   "status": "below",
-   "hash": "b9b8bb2b"
-  },
   "https://azure.microsoft.com/updates?id=583435": {
    "title": "[Launched] Generally Available: SqlClient | AI Skill for SDS to MDS migration and MDS to latest MDS",
    "link": "https://azure.microsoft.com/updates?id=583435",
@@ -10136,26 +9883,6 @@
    ],
    "status": "below",
    "hash": "df8a61d9"
-  },
-  "https://elevenlabs.io/blog/voice-agent-downtime": {
-   "title": "Voice agent downtime: Causes, fixes, and your response plan",
-   "link": "https://elevenlabs.io/blog/voice-agent-downtime",
-   "source": "elevenlabs-blog",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-17T12:00:00.000Z",
-   "updated": null,
-   "summary": "Learn what causes voice agent downtime, how ElevenAgents handles LLM failures and capacity spikes, and how to build a failover plan that keeps calls moving",
-   "first": "2026-12-17T19:13:04.913Z",
-   "score": 2,
-   "reasons": [
-    "-2 source elevenlabs-blog",
-    "+1 niche (agent)",
-    "+2 user steps \"how to\"",
-    "+1 plans/price/availability \"plan\""
-   ],
-   "status": "below",
-   "hash": "6d9df63c"
   },
   "https://bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups": {
    "title": "Redis suffers security breach exposing customer database backups",
@@ -13735,12 +13462,14 @@
     "+1 retirement/migration",
     "+9 M365 retirement due in 0 days"
    ],
-   "status": "writing",
+   "status": "published",
    "hash": "3fd3d",
    "kind": "new",
    "extra": false,
    "taskAt": "2026-12-20T18:44:00.286Z",
-   "attempts": 1
+   "attempts": 1,
+   "slug": "office-2016-insert-online-video-retirement",
+   "resultAt": "2026-12-20T18:52:34.536Z"
   },
   "https://connectwise.com/company/trust/security-bulletins/2026-12-18-r1soft-vulnerability-bulletin": {
    "title": "ConnectWise R1Soft and Continuity Backup 6.18.8 Security fix",
@@ -14478,22 +14207,24 @@
    "first": "2026-12-17T17:35:01.000Z",
    "decision": "parked",
    "key": "milestone:anthropic",
-   "title": "Anthropic launches Claude Conjectures, an open catalog of hundreds of candidate biology discoveries made using Claude agents, and offers up to $100M in grants",
+   "title": "Anthropic-owned open-source JavaScript runtime Bun ships v1.5 with an ahead-of-time compiler that it says cut Claude Code's memory and CPU use by 40% each",
    "titles": [
     "Anthropic launches Claude Conjectures, an open catalog of hundreds of biological candidates discovered using Claude agents, and offers $100M in research grants",
-    "Anthropic launches Claude Conjectures, an open catalog of hundreds of candidate biology discoveries made using Claude agents, and offers up to $100M in grants"
+    "Anthropic launches Claude Conjectures, an open catalog of hundreds of candidate biology discoveries made using Claude agents, and offers up to $100M in grants",
+    "Anthropic-owned open-source JavaScript runtime Bun ships v1.5 with an ahead-of-time compiler that it says cut Claude Code's memory and CPU use by 40% each"
    ],
    "links": [
-    "https://www.anthropic.com/conjectures"
+    "https://www.anthropic.com/conjectures",
+    "https://thenewstack.io/bun-javascript-aot-compiler/"
    ],
-   "link": "https://www.anthropic.com/conjectures",
+   "link": "https://thenewstack.io/bun-javascript-aot-compiler/",
    "outlets": [],
    "techmeme": true,
    "category": "launch",
    "topic": "ai-automation",
    "parkOnly": false,
-   "last": "2026-12-17T17:35:01.000Z",
-   "date": "2026-12-17T17:35:01.000Z",
+   "last": "2026-12-20T18:55:01.000Z",
+   "date": "2026-12-20T18:55:01.000Z",
    "score": 11,
    "ref": "https://anthropic.com/conjectures"
   },
