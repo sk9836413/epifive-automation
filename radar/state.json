@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-20T21:26:15.452Z",
+ "lastScan": "2026-12-20T22:14:03.191Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -9922,61 +9922,6 @@
    "status": "duplicate",
    "hash": "3bf96662",
    "post": "windows-server-2028-post-quantum-crypto-certificate-management"
-  },
-  "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server": {
-   "title": "List GitHub Code Quality findings with the GitHub MCP server",
-   "link": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/",
-   "source": "github-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-17T21:38:38.000Z",
-   "updated": null,
-   "summary": "The GitHub MCP server now includes a list_code_quality_findings tool, so your AI agents can find and triage GitHub Code Quality findings in a repository without you looking up finding numbers first. The post List GitHub Code Quality findings with the GitHub MCP server appeared first on The GitHub Bl",
-   "first": "2026-12-17T22:13:44.226Z",
-   "score": 0,
-   "reasons": [
-    "-1 source github-changelog",
-    "+1 niche (agents)"
-   ],
-   "status": "below",
-   "hash": "d69552a7"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/database-cluster-groups-aurora-postgresql-preview": {
-   "title": "Announcing database cluster groups for Amazon Aurora PostgreSQL (Preview)",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/database-cluster-groups-aurora-postgresql-preview",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-17T17:00:00.000Z",
-   "updated": null,
-   "summary": "Today, AWS announces the preview of database cluster groups for Amazon Aurora PostgreSQL, a new capability to manage multiple database clusters as a group, simplifying operations and scaling while preserving the flexibility and control of independent database clusters. With database cluster group, y",
-   "first": "2026-12-17T22:13:44.226Z",
-   "score": 0,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 user steps \"you can\""
-   ],
-   "status": "below",
-   "hash": "fe790334"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-adds-vdm-healthpage": {
-   "title": "Amazon SES introduces a health page in Virtual Deliverability Manager",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-adds-vdm-healthpage/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-17T08:00:00.000Z",
-   "updated": null,
-   "summary": "Amazon Simple Email Service (SES) now offers a health page in Virtual Deliverability Manager (VDM) that gives each account a health score from 0 to 100 and shows the recommendations that lower it. The health page updates the Advisor page and helps you move from identifying a deliverability issue to ",
-   "first": "2026-12-17T22:13:44.226Z",
-   "score": 1,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"introduces\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "a8474b8d"
   },
   "https://techcommunity.microsoft.com/t5/microsoft-defender-blog/protect-against-agentic-offensive-frameworks-with-microsoft/ba-p/4583399": {
    "title": "Protect against Agentic Offensive Frameworks with Microsoft Defender and Microsoft Perception",
