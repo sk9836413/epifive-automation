@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-21T11:54:14.950Z",
+ "lastScan": "2026-12-21T12:23:39.586Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -10013,60 +10013,6 @@
    "status": "below",
    "hash": "f8dd75c8"
   },
-  "https://techcommunity.microsoft.com/t5/windows-it-pro-blog/get-ready-for-per-app-camera-microphone-and-location-controls/ba-p/4583436": {
-   "title": "Get ready for per-app camera, microphone, and location controls",
-   "link": "https://techcommunity.microsoft.com/t5/windows-it-pro-blog/get-ready-for-per-app-camera-microphone-and-location-controls/ba-p/4583436",
-   "source": "tc-windows-itpro",
-   "topic": "how-to-tips",
-   "category": "launch",
-   "date": "2026-12-18T00:15:24.000Z",
-   "updated": null,
-   "summary": "Whether you're an IT admin or a developer, you expect to decide which apps can access their camera, microphone, and location. Per-app consent isn't new on Windows. Packaged Windows apps already offer per-app controls: an app asks the first time, and the user can change their decision later in Settin",
-   "first": "2026-12-18T12:15:51.719Z",
-   "score": 4,
-   "reasons": [
-    "+1 source tc-windows-itpro",
-    "+1 niche (windows)",
-    "+2 user steps \"user can\""
-   ],
-   "status": "below",
-   "hash": "23e916d2"
-  },
-  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64222": {
-   "title": "Auction of 91-Day, 182-Day and 364-Day Treasury Bills",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64222",
-   "source": "rbi-press",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-12-18T17:30:00.000Z",
-   "updated": null,
-   "summary": "Reserve Bank of India announces the auction of Government of India Treasury Bills as per the following details: Sr. No. Treasury Bill Notified Amount (₹ crore) Auction Date Settlement Date 1 91-Day 8,000 December 23, 2026 (Wednesday) December 24, 2026 (Thursday) 2 182-Day 8,000 3 364-Day 7,000 Total",
-   "first": "2026-12-18T12:15:51.719Z",
-   "score": 0,
-   "reasons": [
-    "-1 source rbi-press",
-    "+1 plans/price/availability \"India\""
-   ],
-   "status": "below",
-   "hash": "86b6e839"
-  },
-  "https://news.sap.com/2026/12/ai-powered-future-of-sales-performance-management": {
-   "title": "The AI-Powered Future of Sales Performance Management",
-   "link": "https://news.sap.com/2026/12/ai-powered-future-of-sales-performance-management/",
-   "source": "sap-news",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-18T12:15:00.000Z",
-   "updated": null,
-   "summary": "SAP is helping organizations move toward a more intelligent and adaptive model for revenue operations.",
-   "first": "2026-12-18T12:15:51.719Z",
-   "score": -1,
-   "reasons": [
-    "-1 source sap-news"
-   ],
-   "status": "below",
-   "hash": "78b3791"
-  },
   "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64223": {
    "title": "Auction of State Government Securities",
    "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64223",
@@ -12839,6 +12785,50 @@
    ],
    "status": "below",
    "hash": "4f8f9886"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64230": {
+   "title": "RBI issues Reserve Bank of India (Secondary Market Transactions in Government Securities) Directions, 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64230",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-21T17:40:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-21T12:23:39.586Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"India\""
+   ],
+   "status": "below",
+   "hash": "d6d3a934"
+  },
+  "https://sophos.com/en-us/security-advisories/sophos-sa-20261221-nodejs-json-parse": {
+   "title": "Advisory: Node.js 26 JSON.parse Remote Code Execution Vulnerability (CVE-2026-143945)",
+   "link": "https://www.sophos.com/en-us/security-advisories/sophos-sa-20261221-nodejs-json-parse",
+   "source": "sophos-advisories",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-21T00:00:00.000Z",
+   "updated": null,
+   "summary": "Severity: Informational CVE: CVE-2026-143945 First Published: Mon, 21 Dec 2026 10:55:00 GMT Updated: Mon, 21 Dec 2026 00:00:00 GMT Publication ID: sophos-sa-20261221-nodejs-json-parse Article Version: 1",
+   "first": "2026-12-21T12:23:39.586Z",
+   "score": 8,
+   "reasons": [
+    "-1 source sophos-advisories",
+    "+2 vulnerability \"Vulnerability\"",
+    "+5 critical flaw in widely used software \"Node.js\" / \"Remote Code Execution\"",
+    "+2 user action \"Advisory\"",
+    "covered by /blog/polinrider-github-repos-poisoned-check-and-clean"
+   ],
+   "status": "writing",
+   "hash": "a1681829",
+   "post": "polinrider-github-repos-poisoned-check-and-clean",
+   "kind": "update",
+   "extra": false,
+   "taskAt": "2026-12-21T12:23:39.586Z",
+   "attempts": 1
   }
  },
  "devices": {

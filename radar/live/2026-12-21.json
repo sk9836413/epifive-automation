@@ -2,7 +2,7 @@
  "date": "2026-12-21",
  "title": "Tech news today, 21 December 2026",
  "published": "2026-12-20T21:26:15.452Z",
- "updated": "2026-12-21T11:54:14.950Z",
+ "updated": "2026-12-21T12:23:39.586Z",
  "items": [
   {
    "id": "44a505d3",
@@ -193,7 +193,63 @@
    "ai": null,
    "score": 6,
    "story": null
+  },
+  {
+   "id": "75e5908b",
+   "key": "https://sophos.com/en-us/security-advisories/sophos-sa-20261221-nodejs-json-parse",
+   "time": "2026-12-21T00:00:00.000Z",
+   "seen": "2026-12-21T12:23:39.586Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Advisory: Node.js 26 JSON.parse Remote Code Execution Vulnerability (CVE-2026-143945)",
+   "summary": "Severity: Informational CVE: CVE-2026-143945 First Published: Mon, 21 Dec 2026 10:55:00 GMT Updated: Mon, 21 Dec 2026 00:00:00 GMT Publication ID: sophos-sa-20261221-nodejs-json-parse Article Version: 1",
+   "lines": [
+    "Sophos published an advisory on a Node.js 26 JSON.parse remote code execution vulnerability, CVE-2026-143945.",
+    "The advisory was first published Mon, 21 Dec 2026 10:55:00 GMT and last updated Mon, 21 Dec 2026 00:00:00 GMT, with severity listed as Informational.",
+    "IT teams running Node.js 26 can use the advisory to check whether their environments are affected."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Sophos Security Advisories",
+    "url": "https://www.sophos.com/en-us/security-advisories/sophos-sa-20261221-nodejs-json-parse"
+   },
+   "sourceId": "sophos-advisories",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 8,
+   "story": null
+  },
+  {
+   "id": "4fe32108",
+   "key": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+   "time": "2026-12-21T11:30:25.000Z",
+   "seen": "2026-12-21T12:23:39.586Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+   "summary": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones, according to ESET. The platform is said to have transitioned from a web-only version to offering an operating",
+   "lines": [
+    "Reported by The Hacker News: Cybersecurity researchers disclosed two mobile malware families distributed through a fraudulent online investment platform named AuroraEx.",
+    "The threat deploys GhostBroker on Android devices and DarkSwordBroker on iPhones, according to ESET.",
+    "The malware targets 150+ crypto wallet apps, so business users and IT teams should be aware of fake investment platforms that install malware on phones."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "6 technology updates from official sources, updated hourly: SpaceX postpones Starship test flight over launchpad issue; European railway operator Eurostar discloses data breach; Samsung Unveils ‘The First Look 2027’ Teaser."
+ "description": "8 technology updates from official sources, updated hourly: SpaceX postpones Starship test flight over launchpad issue; Advisory: Node.js 26 JSON.parse Remote Code Execution Vulnerability (CVE-2026-143945); European railway operator Eurostar discloses data breach."
 }
