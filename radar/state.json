@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-21T09:27:59.067Z",
+ "lastScan": "2026-12-21T10:28:06.239Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1469,31 +1469,6 @@
    "attempts": 1,
    "slug": "exchange-server-cve-2026-145693-owa-xss-mitigation",
    "resultAt": "2026-12-07T09:29:00.218Z"
-  },
-  "https://bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability": {
-   "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-07T09:34:17.000Z",
-   "updated": null,
-   "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
-   "first": "2026-12-07T10:20:05.572Z",
-   "score": 14,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+3 incident \"actively exploited\"",
-    "+3 major platform (azure)",
-    "+2 exploited \"exploited\"",
-    "+2 government alert \"CISA warns\"",
-    "+2 user action \"mitigate\"",
-    "+1 category (Security, Microsoft)",
-    "covered by /blog/azure-apim-classic-pingidm-kev-what-to-do"
-   ],
-   "status": "duplicate",
-   "hash": "6834401d",
-   "post": "azure-apim-classic-pingidm-kev-what-to-do"
   },
   "https://bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information": {
    "title": "NRG Energy discloses data breach exposing customer information",
@@ -10017,60 +9992,6 @@
    "slug": "sonicwall-sma1000-auth-bypass-cve-2026-152654-patch",
    "resultAt": "2026-12-18T18:53:49.419Z"
   },
-  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64219": {
-   "title": "Government Stock - Full Auction Results",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64219",
-   "source": "rbi-press",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-12-18T15:05:00.000Z",
-   "updated": null,
-   "summary": "(Amount in ₹ Crore) Auction Results 6.53% GS 2031 7.71% GS 2066 I. Notified Amount 19,000 14,000 II. Competitive Bids Received (i) Number 262 254 (ii) Amount 50,658.000 32,198.000 III. Cut-off price (₹) / Yield 97.59 99.38 (YTM: 7.1378%) (YTM: 7.7597%) IV. Competitive Bids Accepted (i) Number 92 108",
-   "first": "2026-12-18T09:44:03.849Z",
-   "score": 0,
-   "reasons": [
-    "-1 source rbi-press",
-    "+1 plans/price/availability \"price\"",
-    "re-scored (was -1)"
-   ],
-   "status": "below",
-   "hash": "acdd60c5"
-  },
-  "https://manageengine.com/blog/itom/full-stack-observability-msp/rmm-tool-for-multi-client-it-management.html": {
-   "title": "The role of RMM tools in simplifying multi-tenant IT management for MSPs",
-   "link": "https://www.manageengine.com/blog/itom/full-stack-observability-msp/rmm-tool-for-multi-client-it-management.html",
-   "source": "manageengine-blog",
-   "topic": "security-identity",
-   "category": "launch",
-   "date": "2026-12-17T22:30:00.000Z",
-   "updated": null,
-   "summary": "What's your reflex when you're hit by escalations from multiple clients on a Friday evening? The most natural reaction is to attend to the client who shouts the loudest, or the one whose SLA has been breached the most.You open every possible tool, find out what's gone wrong and what was missed, and ",
-   "first": "2026-12-18T10:15:30.271Z",
-   "score": -2,
-   "reasons": [
-    "-2 source manageengine-blog"
-   ],
-   "status": "below",
-   "hash": "51662bec"
-  },
-  "https://manageengine.com/digital-employee-experience/blog/what-if-you-knew-what-was-wrong-before-you-opened-the-remote-session.html": {
-   "title": "What if you knew what was wrong before you opened the remote session?",
-   "link": "https://www.manageengine.com/digital-employee-experience/blog/what-if-you-knew-what-was-wrong-before-you-opened-the-remote-session.html",
-   "source": "manageengine-blog",
-   "topic": "security-identity",
-   "category": "launch",
-   "date": "2026-12-17T17:30:00.000Z",
-   "updated": null,
-   "summary": "You're on the service desk when a ticket comes in: \"Laptop freezes during video calls. Worse since last week.\"That's all the information you have to work with. The freeze could be a background process holding the CPU, memory running out, a weak Wi-Fi signal, or a power plan throttling the device. Ea",
-   "first": "2026-12-18T10:15:30.271Z",
-   "score": -1,
-   "reasons": [
-    "-2 source manageengine-blog",
-    "+1 plans/price/availability \"plan\""
-   ],
-   "status": "below",
-   "hash": "df22a108"
-  },
   "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html": {
    "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
    "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
@@ -12893,6 +12814,35 @@
    ],
    "status": "below",
    "hash": "4fa5b82c"
+  },
+  "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers": {
+   "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
+   "link": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers",
+   "source": "techmeme",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-21T05:01:34.000Z",
+   "summary": "",
+   "first": "2026-12-21T10:28:06.239Z",
+   "score": 11,
+   "reasons": [
+    "+1 trending: Techmeme top headline, no reputable outlet named"
+   ],
+   "trending": {
+    "key": "security:microsoft",
+    "titles": [
+     "Microsoft CEO warns AI risks tipping the scales in favor of hackers"
+    ],
+    "links": [
+     "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers"
+    ],
+    "outlets": [],
+    "techmeme": true
+   },
+   "trendDay": "2026-12-21",
+   "hash": "951205f",
+   "status": "parked",
+   "parkedAt": "2026-12-21T10:28:06.239Z"
   }
  },
  "devices": {
@@ -12939,7 +12889,9 @@
    "Anthropic releases Rattle, a Rust-like language with built-in formal verificatio"
   ],
   "2026-12-20": [],
-  "2026-12-21": []
+  "2026-12-21": [
+   "Microsoft CEO warns AI risks tipping the scales in favor of hackers"
+  ]
  },
  "trends": {
   "milestone:google|7691bbfb": {
@@ -13131,6 +13083,28 @@
    "date": "2026-12-19T17:55:00.000Z",
    "score": 11,
    "ref": "https://anthropic.com/news/expanding-safeguards-ai-research"
+  },
+  "security:microsoft|951205f": {
+   "first": "2026-12-21T05:01:34.000Z",
+   "decision": "parked",
+   "key": "security:microsoft",
+   "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
+   "titles": [
+    "Microsoft CEO warns AI risks tipping the scales in favor of hackers"
+   ],
+   "links": [
+    "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers"
+   ],
+   "link": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers",
+   "outlets": [],
+   "techmeme": true,
+   "category": "incident",
+   "topic": "security-identity",
+   "parkOnly": false,
+   "last": "2026-12-21T05:01:34.000Z",
+   "date": "2026-12-21T05:01:34.000Z",
+   "score": 11,
+   "ref": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers"
   }
  },
  "missedCheck": {
