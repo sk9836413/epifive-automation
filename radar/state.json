@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-21T03:27:19.948Z",
+ "lastScan": "2026-12-21T04:27:17.197Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -9951,23 +9951,6 @@
    "resultAt": "2026-12-18T03:15:44.629Z",
    "skipReason": "RADAR-SKIP: no material change (Node.js 26.x CVE-2026-143945 advisory is unrelated to the PolinRider post it was matched to; needs its own incident guide from the Node.js project's advisory)"
   },
-  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64215": {
-   "title": "Money Market Operations as on December 17, 2026",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64215",
-   "source": "rbi-press",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-12-18T09:00:00.000Z",
-   "updated": null,
-   "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 7,39,322.99 6.04 4.80-8.25 I. Call Money 16,375.45 6.11 4.80-6.30 II. Triparty Repo 5,20,570.70 6.00 5.30-6.22 III. Market Repo 1,92,039.24 6.12 5",
-   "first": "2026-12-18T03:44:02.867Z",
-   "score": -1,
-   "reasons": [
-    "-1 source rbi-press"
-   ],
-   "status": "below",
-   "hash": "95908fb8"
-  },
   "https://news.lenovo.com/bringing-physical-ai-into-energy-operations-lenovo-expands-collaboration-with-china-southern-power-grid-from-china-to-global-markets": {
    "title": "Bringing Physical AI into Energy Operations: Lenovo Expands Collaboration from Local to Global Markets",
    "link": "https://news.lenovo.com/bringing-physical-ai-into-energy-operations-lenovo-expands-collaboration-with-china-southern-power-grid-from-china-to-global-markets/",
@@ -12966,6 +12949,62 @@
    "reasons": [],
    "status": "below",
    "hash": "1f2c159a"
+  },
+  "https://bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts": {
+   "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+   "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-21T03:53:54.000Z",
+   "updated": null,
+   "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]",
+   "first": "2026-12-21T04:27:17.197Z",
+   "score": 8,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+3 incident \"hijack\"",
+    "+2 exploited \"exploited\"",
+    "+1 user data or credentials exposed",
+    "contains claims: label them as claims",
+    "+1 category (Security)"
+   ],
+   "status": "below",
+   "hash": "9fec4fc8"
+  },
+  "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/external-id-unveils-new-advanced-branding-and-visual/ba-p/4581492": {
+   "title": "External ID unveils new, advanced branding and visual customizations for hosted authentication flows",
+   "link": "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/external-id-unveils-new-advanced-branding-and-visual/ba-p/4581492",
+   "source": "tc-entra",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-19T21:07:20.000Z",
+   "updated": null,
+   "summary": "Sign-in is a moment that shapes how users see your brand. From the first account creation to every return visit, make it an experience that builds confidence, keeps users engaged, and feels unmistakably yours. Microsoft Entra External ID’s modern design system, flexible styling, and custom HTML/JS l",
+   "first": "2026-12-21T04:27:17.197Z",
+   "score": 1,
+   "reasons": [
+    "+1 niche (entra)"
+   ],
+   "status": "below",
+   "hash": "28ad1271"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64226": {
+   "title": "Money Market Operations as on December 18, 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64226",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-21T09:00:00.000Z",
+   "updated": null,
+   "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 13,934.40 6.32 5.01-8.30 I. Call Money 1,117.80 5.80 5.10-6.04 II. Triparty Repo 1,956.45 5.69 5.30-5.95 III. Market Repo 360.15 5.32 5.01-5.50 IV",
+   "first": "2026-12-21T04:27:17.197Z",
+   "score": -1,
+   "reasons": [
+    "-1 source rbi-press"
+   ],
+   "status": "below",
+   "hash": "161170e2"
   }
  },
  "devices": {
