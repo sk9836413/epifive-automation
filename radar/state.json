@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-21T00:26:40.552Z",
+ "lastScan": "2026-12-21T01:19:55.358Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -9923,76 +9923,6 @@
    "hash": "3bf96662",
    "post": "windows-server-2028-post-quantum-crypto-certificate-management"
   },
-  "https://news.samsung.com/global/samsung-brings-grand-theft-auto-vito-smart-tvs-via-xbox-cloud-gaming": {
-   "title": "Samsung Brings Grand Theft Auto VI to Smart TVs via Xbox Cloud Gaming",
-   "link": "https://news.samsung.com/global/samsung-brings-grand-theft-auto-vito-smart-tvs-via-xbox-cloud-gaming",
-   "source": "samsung-global",
-   "topic": "mobiles",
-   "category": "launch",
-   "date": "2026-12-18T08:00:00.000Z",
-   "updated": null,
-   "summary": "Samsung Electronics today announced that Grand Theft Auto VI is now playable on Samsung Smart TVs through XBOX Cloud Gaming on Samsung Gaming Hub, making Samsung the first Smart TV brand to offer the game through cloud streaming. With this integration, players can now stream the game directly on the",
-   "first": "2026-12-18T00:44:01.744Z",
-   "score": 0,
-   "reasons": [],
-   "status": "below",
-   "hash": "b8a8cf66"
-  },
-  "https://news.samsung.com/global/samsung-and-nvidia-collaborate-to-bring-hdr10-gaming-to-nvidia-geforce-now": {
-   "title": "Samsung and NVIDIA Collaborate To Bring HDR10+ GAMING to NVIDIA GeForce NOW",
-   "link": "https://news.samsung.com/global/samsung-and-nvidia-collaborate-to-bring-hdr10-gaming-to-nvidia-geforce-now",
-   "source": "samsung-global",
-   "topic": "mobiles",
-   "category": "launch",
-   "date": "2026-12-18T08:00:00.000Z",
-   "updated": null,
-   "summary": "Samsung Electronics today announced a collaboration with NVIDIA to bring HDR10+ GAMING and HDR10+ ADAPTIVE to NVIDIA GeForce NOW, with plans to launch in the first half of 2027. GeForce NOW is NVIDIA’s cloud gaming service and runs games on remote servers, streaming them over the internet. Through i",
-   "first": "2026-12-18T00:44:01.744Z",
-   "score": 1,
-   "reasons": [
-    "+2 launch \"launch\"",
-    "+2 user steps \"users can\"",
-    "+1 plans/price/availability \"plans\"",
-    "-4 customer story"
-   ],
-   "status": "below",
-   "hash": "78ffe81e"
-  },
-  "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling": {
-   "title": "Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta",
-   "link": "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/",
-   "source": "kubernetes-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-17T18:30:00.000Z",
-   "updated": null,
-   "summary": "AI/ML training, batch processing and other distributed workloads need the scheduler to treat a group of Pods as one unit: place all of it or none of it, keep it close together on the network, and preempt it as a whole rather than Pod by Pod. Since Kubernetes v1.35, the Workload-Aware Scheduling (WAS",
-   "first": "2026-12-18T00:44:01.744Z",
-   "score": -2,
-   "reasons": [
-    "-2 source kubernetes-blog"
-   ],
-   "status": "below",
-   "hash": "23c8a929"
-  },
-  "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics": {
-   "title": "Corrected VS Code agent counts in Copilot usage metrics",
-   "link": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
-   "source": "github-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-18T00:58:37.000Z",
-   "updated": null,
-   "summary": "We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers' actual Copilot usage hasn't changed. Only how it's counted has. The post Corrected VS Code agent counts in Copilot usage metrics appeared first on The GitHub Blog .",
-   "first": "2026-12-18T01:14:30.876Z",
-   "score": 2,
-   "reasons": [
-    "-1 source github-changelog",
-    "+3 niche (copilot, agent)"
-   ],
-   "status": "below",
-   "hash": "c6230918"
-  },
   "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga": {
    "title": "GitHub Copilot app versions now available in the usage metrics API",
    "link": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/",
@@ -10014,84 +9944,6 @@
    ],
    "status": "below",
    "hash": "a76d8faa"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines": {
-   "title": "Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-17T22:56:00.000Z",
-   "updated": null,
-   "summary": "AWS announces the ability to build an entire data lake pipeline in SQL with Apache Iceberg materialized views. A materialized view precomputes a query and stores the result as an Apache Iceberg table in the AWS Glue Data Catalog, so repeated, complex queries run faster. In AWS testing, a Glue Iceber",
-   "first": "2026-12-18T01:14:30.876Z",
-   "score": -2,
-   "reasons": [
-    "-2 source aws-whats-new"
-   ],
-   "status": "below",
-   "hash": "45b56a88"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-answering-machine-detection": {
-   "title": "Amazon Connect expands Answering Machine Detection to all outbound calls",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-answering-machine-detection/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-17T21:10:00.000Z",
-   "updated": null,
-   "summary": "Amazon Connect now offers Answering Machine Detection (AMD) for agent-initiated outbound calls and agent-first callbacks. Previously available only for Outbound Campaigns and Customer First Callbacks, AMD is now supported for agent-initiated outbound calling workflows in Amazon Connect. This expansi",
-   "first": "2026-12-18T01:14:30.876Z",
-   "score": 1,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+1 niche (agent)",
-    "+2 user steps \"configure\""
-   ],
-   "status": "below",
-   "hash": "c8a77387"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-ram-sharing": {
-   "title": "Amazon SageMaker AI Flexible Training Plans now support cross-account sharing with AWS RAM",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-ram-sharing/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-17T08:00:00.000Z",
-   "updated": null,
-   "summary": "Amazon SageMaker AI Flexible Training Plans now integrate with AWS Resource Access Manager (AWS RAM), so you can share a training plan you own with other AWS accounts in your organization. Teams in those accounts can run workloads on the plan's reserved GPU capacity without buying capacity of their ",
-   "first": "2026-12-18T01:14:30.876Z",
-   "score": 4,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"now support\"",
-    "+2 user steps \"you can\"",
-    "+1 plans/price/availability \"Plans\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "b616fee8"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-fungibility": {
-   "title": "Amazon SageMaker Flexible Training Plans now support training and inference on same capacity",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-fungibility/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-17T08:00:00.000Z",
-   "updated": null,
-   "summary": "Amazon SageMaker AI Flexible Training Plans can now be associated with more than one SageMaker AI resource type. You can run SageMaker training jobs, SageMaker HyperPod clusters, SageMaker Inference endpoints and SageMaker Studio apps, on the same plan's reserved capacity. This means that one reserv",
-   "first": "2026-12-18T01:14:30.876Z",
-   "score": 4,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"now support\"",
-    "+2 user steps \"You can\"",
-    "+1 plans/price/availability \"Plans\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "8d02b9c9"
   },
   "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/external-id-unveils-new-advanced-branding-and-visual/ba-p/4581492": {
    "title": "External ID unveils new, advanced branding and visual customizations for hosted authentication flows",
@@ -13157,6 +13009,21 @@
    ],
    "status": "below",
    "hash": "81a9c14c"
+  },
+  "https://news.samsung.com/global/samsung-unveils-the-first-look-2027-teaser": {
+   "title": "Samsung Unveils ‘The First Look 2027’ Teaser",
+   "link": "https://news.samsung.com/global/samsung-unveils-the-first-look-2027-teaser",
+   "source": "samsung-global",
+   "topic": "mobiles",
+   "category": "launch",
+   "date": "2026-12-21T08:00:00.000Z",
+   "updated": null,
+   "summary": "Samsung Electronics today released a teaser video offering a glimpse of its upcoming TV lineup ahead of ‘The First Look 2027,’ its dedicated CES® 2027 showcase. The First Look will open with a press conference at 7 p.m. PST on Jan. 4, with Samsung’s Exhibition Zone being open Jan. 5–7 at Wynn Las Ve",
+   "first": "2026-12-21T01:19:55.358Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "1f2c159a"
   }
  },
  "devices": {
