@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-21T16:58:32.762Z",
+ "lastScan": "2026-12-21T17:29:25.859Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -10039,155 +10039,6 @@
    "status": "below",
    "hash": "ae13c3c6"
   },
-  "https://blog.cloudflare.com/bgp-during-rpki-outage": {
-   "title": "Observing BGP during an RPKI outage",
-   "link": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
-   "source": "cloudflare-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-18T16:45:08.000Z",
-   "updated": null,
-   "summary": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future.",
-   "first": "2026-12-18T17:16:46.232Z",
-   "score": -1,
-   "reasons": [
-    "-1 source cloudflare-blog"
-   ],
-   "status": "below",
-   "hash": "52c03855"
-  },
-  "https://veeam.com/blog/microsoft-teams-chat-backup.html": {
-   "title": "Announcing Microsoft Teams Chat Protection for Veeam Data Cloud",
-   "link": "https://www.veeam.com/blog/microsoft-teams-chat-backup.html",
-   "source": "veeam-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-18T17:00:00.000Z",
-   "updated": null,
-   "summary": "The workday has moved into Teams. It is where projects are discussed and managed, teams collaborate day to day, and decisions get made. These conversations hold valuable business information that keeps your organization running. The post Announcing Microsoft Teams Chat Protection for Veeam Data Clou",
-   "first": "2026-12-18T17:16:46.232Z",
-   "score": 1,
-   "reasons": [
-    "-1 source veeam-blog",
-    "+2 niche (microsoft teams)"
-   ],
-   "status": "below",
-   "hash": "1432f805"
-  },
-  "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise": {
-   "title": "88+ top gen AI how-to guides for enterprise",
-   "link": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
-   "source": "gcloud-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-18T17:00:00.000Z",
-   "updated": null,
-   "summary": "The best way to learn AI is by building. From finding quick ways to deploy open models to building complex, multi-agentic systems, it’s easy to feel overwhelmed by the sheer volume of resources out there. To that end, we've compiled a living, curated collection of our 88+ favorite how-to guides for ",
-   "first": "2026-12-18T17:16:46.232Z",
-   "score": 2,
-   "reasons": [
-    "-1 source gcloud-blog",
-    "+3 niche (gemini, agents)"
-   ],
-   "status": "below",
-   "hash": "a9973d7b"
-  },
-  "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026": {
-   "title": "The year in Google Cloud - 2026",
-   "link": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
-   "source": "gcloud-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-18T17:00:00.000Z",
-   "updated": null,
-   "summary": "In a year that moved as fast as 2026, it is easy to forget what shipped last quarter, let alone back in January. To help you catch up, we’re recapping the top product launches, technical deep dives, thought leadership and customer stories that resonated most with our readers each month. Alongside ou",
-   "first": "2026-12-18T17:16:46.232Z",
-   "score": 3,
-   "reasons": [
-    "-1 source gcloud-blog",
-    "+2 launch \"launches\"",
-    "+2 user steps \"You can\""
-   ],
-   "status": "below",
-   "hash": "7fe1d8eb"
-  },
-  "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work": {
-   "title": "Looker brings governed business metrics to the Data agent in ChatGPT Work",
-   "link": "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work/",
-   "source": "gcloud-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-18T17:00:00.000Z",
-   "updated": null,
-   "summary": "Today, we’re introducing the Looker plugin for the Data agent in ChatGPT Work . The plugin connects ChatGPT Work directly to the Looker semantic layer, so your teams can ask business questions in plain language and build interactive charts and dashboards from governed enterprise data. Because Looker",
-   "first": "2026-12-18T17:16:46.232Z",
-   "score": 5,
-   "reasons": [
-    "-1 source gcloud-blog",
-    "+4 niche (chatgpt, agent)",
-    "+2 launch \"introducing\""
-   ],
-   "status": "below",
-   "hash": "3c86f693"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-global-resiliency-customer-first-callback": {
-   "title": "Amazon Connect Customer Global Resiliency now moves customer first callbacks to linked AWS Region during a region switch",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-global-resiliency-customer-first-callback",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-18T16:00:00.000Z",
-   "updated": null,
-   "summary": "Amazon Connect Customer Global Resiliency now moves queued customer first callbacks to your linked AWS Region during a region switch. End users who chose a callback instead of waiting on hold get their callback, regardless of which region serves your traffic. For example, an end user requests a call",
-   "first": "2026-12-18T17:16:46.232Z",
-   "score": 1,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"available in\"",
-    "+1 plans/price/availability \"Region\""
-   ],
-   "status": "below",
-   "hash": "fa8f3818"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-december-2026-mrp": {
-   "title": "Amazon RDS for Oracle now supports the December 2026 Monthly Recommended Patch",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-december-2026-mrp/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-18T04:15:00.000Z",
-   "updated": null,
-   "summary": "Amazon Relational Database Service (Amazon RDS) for Oracle now supports the December 2026 Monthly Recommended Patch (MRP) for Oracle Database version 19c and 26ai. The December 2026 MRP is applied on top of the October 2026 Release Update (RU) and includes the Oracle December Critical Security Patch",
-   "first": "2026-12-18T17:16:46.232Z",
-   "score": 1,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"now supports\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "d1dd27a8"
-  },
-  "https://changelog.shopify.com/posts/see-shopify-tax-transaction-fees-by-order": {
-   "title": "See Shopify Tax transaction fees by order",
-   "link": "https://changelog.shopify.com/posts/see-shopify-tax-transaction-fees-by-order",
-   "source": "shopify-changelog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-18T17:00:00.000Z",
-   "updated": null,
-   "summary": "You can now see the fee for each order behind your Shopify Tax transaction fees. On your bill, select View report on the Shopify Tax transaction fees line. The report lists every order with Shopify Tax transaction fees in that billing period, so you can match each charge to its order. Who can see it",
-   "first": "2026-12-18T17:16:46.232Z",
-   "score": 3,
-   "reasons": [
-    "-2 source shopify-changelog",
-    "+2 launch \"You can now\"",
-    "+2 user steps \"You can\"",
-    "+1 plans/price/availability \"Rollout\""
-   ],
-   "status": "below",
-   "hash": "650db224"
-  },
   "https://openai.com/index/how-we-built-intelligent-ui": {
    "title": "How we built Intelligent UI in ChatGPT",
    "link": "https://openai.com/index/how-we-built-intelligent-ui",
@@ -12940,6 +12791,93 @@
    ],
    "status": "below",
    "hash": "a5de6dfe"
+  },
+  "https://blog.google/products/marketingplatform/analytics/google-trends-ask-advisor": {
+   "title": "Spot market shifts faster with Google Trends in Ask Advisor.",
+   "link": "https://blog.google/products/marketingplatform/analytics/google-trends-ask-advisor/",
+   "source": "google-keyword",
+   "topic": "how-to-tips",
+   "category": "launch",
+   "date": "2026-12-21T17:00:00.000Z",
+   "updated": null,
+   "summary": "Spot market shifts using Google Trends in Ask Advisor in Google Analytics to analyze search interest metrics. See what's new.",
+   "first": "2026-12-21T17:29:25.859Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "e5ace0bd"
+  },
+  "https://veeam.com/blog/veeam-data-cloud-post-quantum.html": {
+   "title": "The NSA’s post-quantum advisory applies to your cloud data, too (here’s how Veeam protects it)",
+   "link": "https://www.veeam.com/blog/veeam-data-cloud-post-quantum.html",
+   "source": "veeam-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-21T17:25:03.000Z",
+   "updated": null,
+   "summary": "On Dec. 2, the NSA urged organizations to move to post-quantum cryptography as soon as possible. My colleague Brad Linch explained what the advisory means for the backups you run yourself with Veeam Backup & Replication and laid out a 90-day plan to act on it. This post, in addition, covers your clo",
+   "first": "2026-12-21T17:29:25.859Z",
+   "score": 0,
+   "reasons": [
+    "-1 source veeam-blog",
+    "+1 plans/price/availability \"plan\""
+   ],
+   "status": "below",
+   "hash": "d85ceed6"
+  },
+  "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month": {
+   "title": "What’s new in AI infrastructure and orchestration in December",
+   "link": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/",
+   "source": "gcloud-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-21T17:00:00.000Z",
+   "updated": null,
+   "summary": "In the final weeks of the year, the pace of Google Cloud’s AI infrastructure and orchestration news didn’t slow down one bit. Whether it was launching a million reinforcement learning sandboxes in under 28 seconds, scaling GKE clusters to 5,000 nodes on demand, or tightening agent governance, observ",
+   "first": "2026-12-21T17:29:25.859Z",
+   "score": 2,
+   "reasons": [
+    "-1 source gcloud-blog",
+    "+1 niche (agent)",
+    "+2 launch \"launching\""
+   ],
+   "status": "below",
+   "hash": "98ffae6c"
+  },
+  "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026": {
+   "title": "Cloud CISO Perspectives: 3 cloud security lessons from 2026",
+   "link": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/",
+   "source": "gcloud-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-21T17:00:00.000Z",
+   "updated": null,
+   "summary": "Welcome to the second Cloud CISO Perspectives for December 2026. Today, Chris Betz looks back at how 2026 changed cybersecurity, and what that means for the year ahead. As with all Cloud CISO Perspectives, the contents of this newsletter are posted to the Google Cloud blog . If you’re reading this o",
+   "first": "2026-12-21T17:29:25.859Z",
+   "score": 1,
+   "reasons": [
+    "-1 source gcloud-blog",
+    "+2 user steps \"you can\""
+   ],
+   "status": "below",
+   "hash": "98b813fd"
+  },
+  "https://salesforce.com/blog/blip-live-mod": {
+   "title": "BLIP-Live-MoD: Teaching Ambient AI Not Just When to Speak, But What to Observe",
+   "link": "https://www.salesforce.com/blog/blip-live-mod/",
+   "source": "salesforce-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-21T17:06:11.000Z",
+   "updated": null,
+   "summary": "Picture a network technician leaning into a dense server rack wearing AI-powered smart glasses. A standard RGB camera captures dozens of cables, ports, and labels all at once. Without gaze sensors, also known…",
+   "first": "2026-12-21T17:29:25.859Z",
+   "score": -1,
+   "reasons": [
+    "-1 source salesforce-blog"
+   ],
+   "status": "below",
+   "hash": "cf27c31"
   }
  },
  "devices": {
@@ -13206,21 +13144,24 @@
    "key": "milestone:openai",
    "title": "OpenAI launches Voyager, an initiative to give select corporate and research partners like AMD and Epic early access to unreleased AI models like GPT-Ada",
    "titles": [
-    "OpenAI launches Voyager, an initiative to give select corporate and research partners like AMD and Epic early access to unreleased AI models like GPT-Ada"
+    "OpenAI launches Voyager, an initiative to give select corporate and research partners like AMD and Epic early access to unreleased AI models like GPT-Ada",
+    "OpenAI just announced a program that will give select companies access to its most advanced models"
    ],
    "links": [
-    "https://www.bloomberg.com/news/articles/2026-12-21/openai-to-offer-select-customers-access-to-powerful-unreleased-ai-models"
+    "https://www.bloomberg.com/news/articles/2026-12-21/openai-to-offer-select-customers-access-to-powerful-unreleased-ai-models",
+    "https://www.engadget.com/2352693/open-ai-voyager-will-give-select-companies-access-to-its-most-advanced-models/"
    ],
    "link": "https://www.bloomberg.com/news/articles/2026-12-21/openai-to-offer-select-customers-access-to-powerful-unreleased-ai-models",
    "outlets": [
-    "Bloomberg"
+    "Bloomberg",
+    "Engadget"
    ],
    "techmeme": true,
    "category": "launch",
    "topic": "ai-automation",
    "parkOnly": false,
-   "last": "2026-12-21T13:50:07.000Z",
-   "date": "2026-12-21T13:50:07.000Z",
+   "last": "2026-12-21T17:17:57.000Z",
+   "date": "2026-12-21T17:17:57.000Z",
    "score": 11,
    "ref": "https://openai.com/index/voyager"
   }
