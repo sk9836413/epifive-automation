@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-21T22:30:17.667Z",
+ "lastScan": "2026-12-21T23:30:13.348Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1470,36 +1470,6 @@
    "slug": "exchange-server-cve-2026-145693-owa-xss-mitigation",
    "resultAt": "2026-12-07T09:29:00.218Z"
   },
-  "https://status.cloud.microsoft/#2026-12-07-users-may-not-be-receiving-responses-from-microsoft-copilot-": {
-   "title": "Users may not be receiving responses from Microsoft Copilot to their prompts relating to uploaded local files",
-   "link": "https://status.cloud.microsoft/#2026-12-07-users-may-not-be-receiving-responses-from-microsoft-copilot-",
-   "source": "status-m365-consumer",
-   "topic": "microsoft-365",
-   "category": "outage",
-   "date": "2026-12-07T23:00:07.623Z",
-   "updated": "2026-12-07T23:00:07.623Z",
-   "summary": "User impact: Users may not be receiving responses from Microsoft Copilot to their prompts relating to uploaded local files. Current status: We've reversed the impacting change and are monitoring our service health telemetry to confirm that the impact is remediated. Next update by: Tuesday, December ",
-   "first": "2026-12-07T23:07:39.113Z",
-   "score": 11,
-   "reasons": [
-    "+6 status-page incident \"service degradation\"",
-    "+3 major platform (microsoft)",
-    "+2 large incident (impact major, 0 service(s))",
-    "backlog teams-not-working-today-fix-windows-mac-us"
-   ],
-   "status": "skipped",
-   "hash": "9e2f114f",
-   "families": [
-    "microsoft"
-   ],
-   "backlog": "teams-not-working-today-fix-windows-mac-us",
-   "kind": "new",
-   "extra": false,
-   "taskAt": "2026-12-07T23:07:39.113Z",
-   "attempts": 1,
-   "resultAt": "2026-12-07T23:09:00.098Z",
-   "skipReason": "RADAR-SKIP: niche feature only (consumer Copilot replies about uploaded local files), no incident ID, Microsoft already reversed the change and is monitoring; nothing for readers to do"
-  },
   "https://bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks": {
    "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
    "link": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
@@ -1526,28 +1496,6 @@
    "attempts": 1,
    "slug": "fake-github-windows-apps-clickfix-infostealer-what-to-do",
    "resultAt": "2026-12-07T23:33:16.144Z"
-  },
-  "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud": {
-   "title": "How enterprises are scaling agentic work with Gemini 4 Hydrogen and Neon on Google Cloud",
-   "link": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud/",
-   "source": "gcloud-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-07T23:00:00.000Z",
-   "updated": null,
-   "summary": "Since launching Gemini 4 Hydrogen and Gemini 4 Neon on Google Cloud, forward-looking enterprises are moving fast to bring agents to production, with launch volume more than doubling what we saw for Gemini 3 Pro. 1 Today, we’ll share how you can make the most out of Hydrogen and Neon by showing real-",
-   "first": "2026-12-07T23:22:52.748Z",
-   "score": 7,
-   "reasons": [
-    "-1 source gcloud-blog",
-    "+3 niche (gemini, agents)",
-    "+2 launch \"launching\"",
-    "+2 user steps \"you can\"",
-    "+1 plans/price/availability \"plan\""
-   ],
-   "status": "below",
-   "hash": "89771307",
-   "story": "ai:gemini 4 hydrogen:release"
   },
   "https://microsoft.com/microsoft-365/roadmap?id=582698": {
    "title": "Microsoft Purview: DLP for Microsoft Foundry agents",
@@ -10175,209 +10123,6 @@
    "status": "below",
    "hash": "3f0abbab"
   },
-  "https://mc.merill.net/message/MC1550540": {
-   "title": "MC1550540: Microsoft 365 Copilot: Copilot Workspaces is replacing standalone agent selection with agentic chat",
-   "link": "https://mc.merill.net/message/MC1550540",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-18T22:14:28.000Z",
-   "updated": null,
-   "summary": "Microsoft 365 Copilot Workspaces will replace standalone agent selection (Researcher, Analyst, Designer) with an agentic chat that applies skills based on user requests. This simplifies workflows without losing capabilities. The change begins December 2026 in Frontier preview, with no admin action r",
-   "first": "2026-12-18T22:44:20.215Z",
-   "score": 1,
-   "reasons": [
-    "-2 source mc-merill",
-    "+4 niche (copilot, microsoft 365, agent)",
-    "-1 in /news 2026-11-13-netapp-ldap-refs-copilot-schedules"
-   ],
-   "status": "below",
-   "hash": "4c9c851d",
-   "news": "2026-11-13-netapp-ldap-refs-copilot-schedules"
-  },
-  "https://openai.com/index/faster-inference-with-etched": {
-   "title": "From better models to faster inference with Etched",
-   "link": "https://openai.com/index/faster-inference-with-etched",
-   "source": "openai-news",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-18T00:00:00.000Z",
-   "updated": null,
-   "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-   "first": "2026-12-18T23:17:51.699Z",
-   "score": 2,
-   "reasons": [
-    "+2 source openai-news",
-    "+1 niche (openai)",
-    "+1 also on techmeme",
-    "-2 category (none)",
-    "re-scored (was 1)"
-   ],
-   "status": "below",
-   "hash": "747b5a3c"
-  },
-  "https://workspaceupdates.googleblog.com/2026/12/weekly-recap-12-18-2026.html": {
-   "title": "Google Workspace Weekly Recap - December 18, 2026",
-   "link": "http://workspaceupdates.googleblog.com/2026/12/weekly-recap-12-18-2026.html",
-   "source": "workspace-updates",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-18T22:31:56.440Z",
-   "updated": "2026-12-18T22:31:56.440Z",
-   "summary": "Easily view your Google Calendar in another time zone We’re introducing a quick way to temporarily view your Google Calendar on the web in another time zone — without changing your primary time zone settings or reloading the page. | Learn more . Find your next meeting faster, customize your theme wi",
-   "first": "2026-12-18T23:17:51.699Z",
-   "score": 4,
-   "reasons": [
-    "+1 source workspace-updates",
-    "+4 niche (google workspace, gmail, google meet)",
-    "+2 launch \"introducing\"",
-    "-3 corporate/announcement \"Recap\""
-   ],
-   "status": "below",
-   "hash": "231e71f0"
-  },
-  "https://workspaceupdates.googleblog.com/2026/12/more-ways-to-learn-with-immersive-audio-Overviews-and-comics-in-Gemini-Notebook.html": {
-   "title": "More ways to learn with Immersive Audio Overviews and comics in Gemini Notebook",
-   "link": "http://workspaceupdates.googleblog.com/2026/12/more-ways-to-learn-with-immersive-audio-Overviews-and-comics-in-Gemini-Notebook.html",
-   "source": "workspace-updates",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-18T22:14:01.686Z",
-   "updated": "2026-12-18T22:14:01.686Z",
-   "summary": "Gemini Notebook is expanding Studio artifacts with an immersive format in beta for Audio Overviews and a new comic creation experience powered by Nano Banana 3. Both updates support different ways for people to process complex information. With this new immersive format, people can customize their o",
-   "first": "2026-12-18T23:17:51.699Z",
-   "score": 3,
-   "reasons": [
-    "+1 source workspace-updates",
-    "+2 niche (gemini)"
-   ],
-   "status": "below",
-   "hash": "3a5015ce"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft": {
-   "title": "AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-18T22:43:00.000Z",
-   "updated": null,
-   "summary": "AWS Control Tower Account Factory for Terraform (AFT) is now available in the AWS European Sovereign Cloud. AFT is an AWS solution that automates account provisioning and customization in AWS Control Tower environments using Terraform. Version 1.25.0 adds two capabilities to the organizations vendin",
-   "first": "2026-12-18T23:17:51.699Z",
-   "score": 3,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"now available\"",
-    "+2 user steps \"configure\"",
-    "+1 plans/price/availability \"Regions\""
-   ],
-   "status": "below",
-   "hash": "3f61927a"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-three-active-multi-region-cluster-peering": {
-   "title": "Amazon Aurora DSQL now supports three-active multi-Region cluster peering",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-three-active-multi-region-cluster-peering/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-18T19:32:00.000Z",
-   "updated": null,
-   "summary": "Amazon Aurora DSQL now supports three-active multi-Region cluster peering. Each of the three peered Regions has its own endpoint and a full copy of your data, and applications in all three Regions read and write to one strongly consistent database. Until now, a multi-Region cluster had two peer Regi",
-   "first": "2026-12-18T23:17:51.699Z",
-   "score": 2,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"now supports\"",
-    "+1 plans/price/availability \"Region\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "4b75d7f2"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-triggers": {
-   "title": "Amazon Aurora DSQL now supports PostgreSQL triggers",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-triggers/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-18T19:23:00.000Z",
-   "updated": null,
-   "summary": "Amazon Aurora DSQL now supports PostgreSQL triggers. A trigger runs a function automatically when an INSERT, UPDATE, or DELETE changes a table or view. You can run a trigger before or after the operation, once for each modified row or once for each statement and use INSTEAD OF triggers on views. Tri",
-   "first": "2026-12-18T23:17:51.699Z",
-   "score": 4,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"now supports\"",
-    "+2 user steps \"You can\"",
-    "+1 plans/price/availability \"Regions\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "bfe6c237"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-major-version-upgrade": {
-   "title": "Amazon RDS for Db2 now supports major version upgrades to Db2 12.1",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-major-version-upgrade",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-18T08:08:00.000Z",
-   "updated": null,
-   "summary": "Amazon Relational Database Service (Amazon RDS) for Db2 now supports in-place major version upgrades from Db2 11.5 to Db2 12.1.5 and later.​ ​​​You can upgrade by modifying the DB instance using the AWS Management Console, the AWS Command Line Interface (AWS CLI), or the Amazon RDS API. A major vers",
-   "first": "2026-12-18T23:17:51.699Z",
-   "score": 4,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"now supports\"",
-    "+2 user steps \"You can\"",
-    "+1 plans/price/availability \"Regions\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "d77b347d"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-ipam-policies-support-nlb": {
-   "title": "Amazon VPC IPAM policies now support Network Load Balancers",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-ipam-policies-support-nlb/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-18T08:00:00.000Z",
-   "updated": null,
-   "summary": "Amazon Virtual Private Cloud (VPC) IP Address Manager (IPAM) policies now let you control which public IPv4 addresses your internet-facing Network Load Balancers (NLBs) use. You can now centrally configure and enforce IP allocation strategies for NLBs across AWS accounts and AWS Regions, improving o",
-   "first": "2026-12-18T23:17:51.699Z",
-   "score": 4,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"now support\"",
-    "+2 user steps \"You can\"",
-    "+1 plans/price/availability \"Regions\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "ab056d67"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-discovery": {
-   "title": "AWS Interconnect - last mile launches partner discovery service",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-discovery/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-18T08:00:00.000Z",
-   "updated": null,
-   "summary": "Today, AWS announced a discovery service for AWS Interconnect - last mile. You can now see which last mile providers can connect your location to AWS, without contacting them one by one. You can also compare their installation times, SLAs, and supported bandwidth, then start your order. At launch, t",
-   "first": "2026-12-18T23:17:51.699Z",
-   "score": 4,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"launches\"",
-    "+2 user steps \"You can\"",
-    "+1 plans/price/availability \"Region\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "dcc1ac6b"
-  },
   "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/holiday-how-to-part-1-cut-access-sprawl-by-automating-least/ba-p/4581978": {
    "title": "Holiday how-to, Part 1: Cut access sprawl by automating least privilege with Microsoft Entra Suite",
    "link": "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/holiday-how-to-part-1-cut-access-sprawl-by-automating-least/ba-p/4581978",
@@ -12992,6 +12737,66 @@
    ],
    "status": "below",
    "hash": "e733439b"
+  },
+  "https://bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users": {
+   "title": "Yazio data breach exposes personal data of 26.5 million users",
+   "link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-21T23:00:16.000Z",
+   "updated": null,
+   "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
+   "first": "2026-12-21T23:30:13.348Z",
+   "score": 8,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+3 incident \"breach\"",
+    "+2 large scale \"26.5 million\"",
+    "+1 user data or credentials exposed",
+    "+1 category (Security)"
+   ],
+   "status": "below",
+   "hash": "3e722cb8"
+  },
+  "https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com": {
+   "title": "Email notification fixes on github.com",
+   "link": "https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com/",
+   "source": "github-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-21T22:29:48.000Z",
+   "updated": null,
+   "summary": "We’ve fixed several issues affecting notification emails on github.com, including updating email headers and the \"Pull Request pushes\" email setting. The post Email notification fixes on github.com appeared first on The GitHub Blog .",
+   "first": "2026-12-21T23:30:13.348Z",
+   "score": -1,
+   "reasons": [
+    "-1 source github-changelog"
+   ],
+   "status": "below",
+   "hash": "c31cd402"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-profiles-global-resiliency": {
+   "title": "Amazon Connect Customer Profiles now supports Amazon Connect Customer Global Resiliency",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-profiles-global-resiliency/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-21T20:00:00.000Z",
+   "updated": null,
+   "summary": "Amazon Connect Customer Profiles supports global resiliency for your customer data stored within Amazon Connect Customer. You configure Customer Profiles once in the source Region, and the service copies the customer profile configuration, calculated attribute definitions, and layouts to the replica",
+   "first": "2026-12-21T23:30:13.348Z",
+   "score": 5,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+1 niche (agent)",
+    "+2 launch \"now supports\"",
+    "+2 user steps \"configure\"",
+    "+1 plans/price/availability \"Region\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "e99b564"
   }
  },
  "devices": {
