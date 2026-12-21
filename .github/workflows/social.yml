@@ -612,11 +612,14 @@ jobs:
         run: |
           git clone -q --depth 1 "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "$RUNNER_TEMP/auto"
           cd "$RUNNER_TEMP/auto"
-          node "$GITHUB_WORKSPACE/ops/reels/queue.mjs" add --file reels/queue.jsonl --slug "$SLUG" --run "${{ github.run_id }}" --artifact "social-$SLUG" --due "$EN_AT"
+          # Instagram's English Reel at 12:30 IST (07:00 UTC), at least 5 h after the Hinglish one (owner, 21 Dec 2026: the
+          # family's reach plan, "dopahar 12-1 ya shaam 6-7", not the old 06:00 IST slot); YouTube / Facebook keep EN_AT.
+          IG_AT=$(node -e 'const n = Date.now() + 5 * 3600e3, d = new Date(); let t = Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate(), 7, 0); while (t < n) t += 864e5; console.log(new Date(t).toISOString().replace(".000Z", "Z"))')
+          node "$GITHUB_WORKSPACE/ops/reels/queue.mjs" add --file reels/queue.jsonl --slug "$SLUG" --run "${{ github.run_id }}" --artifact "social-$SLUG" --due "$IG_AT"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add reels/queue.jsonl
-          git commit -qm "Queue English Instagram Reel: $SLUG at $EN_AT"
+          git commit -qm "Queue English Instagram Reel: $SLUG at $IG_AT"
           for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
 
   free-tool:
