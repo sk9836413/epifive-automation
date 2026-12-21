@@ -39,3 +39,4 @@
 - 2026-12-18 | iphone-software-update-stuck-fix | slides 8 (planned) | fb: https://www.facebook.com/1428744796978054_122134084335497479 | ig: https://www.instagram.com/p/DhFFuJfjF7K/
 - 2026-12-19 | zoho-crm-api-oauth-refresh-token-self-client | slides 7 (recent) | fb: https://www.facebook.com/1428744796978054_122134427121497479 | ig: https://www.instagram.com/p/DhHq8L9nfc2/
 - 2026-12-20 | endpoint-central-vs-intune-comparison | slides 7 (recent) | fb: https://www.facebook.com/1428744796978054_122134737687497479 | ig: https://www.instagram.com/p/DhKQOnYDTOI/
+- 2026-12-21 | log360-vs-eventlog-analyzer-differences | slides 7 (recent) | fb: https://www.facebook.com/1428744796978054_122134933665497479 | ig: https://www.instagram.com/p/DhM1pZojTd_/
