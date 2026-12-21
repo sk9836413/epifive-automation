@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-21T14:44:01.836Z",
+ "lastScan": "2026-12-21T15:29:03.649Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1469,45 +1469,6 @@
    "attempts": 1,
    "slug": "exchange-server-cve-2026-145693-owa-xss-mitigation",
    "resultAt": "2026-12-07T09:29:00.218Z"
-  },
-  "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents": {
-   "title": "How Anthropic's engineers turn ideas into AI agents",
-   "link": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
-   "source": "claude-articles",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-07T12:00:00.000Z",
-   "updated": null,
-   "summary": "The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.",
-   "first": "2026-12-07T15:21:17.976Z",
-   "score": 6,
-   "reasons": [
-    "+1 source claude-articles",
-    "+3 niche (claude, agents)",
-    "+2 user steps \"enable\""
-   ],
-   "status": "below",
-   "hash": "4eada156"
-  },
-  "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html": {
-   "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-   "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-07T12:56:26.000Z",
-   "updated": null,
-   "summary": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maximum severity. \"Succe",
-   "first": "2026-12-07T15:21:17.976Z",
-   "score": 6,
-   "reasons": [
-    "+1 source thn",
-    "+2 vulnerability \"Flaw\"",
-    "+2 user action \"security updates\"",
-    "+1 also on gnews-tech"
-   ],
-   "status": "below",
-   "hash": "93d0d44e"
   },
   "https://techcommunity.microsoft.com/t5/exchange-team-blog/addressing-the-exchange-server-december-2026-vulnerability-cve/ba-p/4579588": {
    "title": "Addressing the Exchange Server December 2026 vulnerability CVE-2026-145693",
@@ -9971,44 +9932,6 @@
    "status": "below",
    "hash": "609feb48"
   },
-  "https://claude.com/resources/articles/morgan-stanley-works-with-claude": {
-   "title": "Morgan Stanley works with Claude to investigate financial differences and help fund administration",
-   "link": "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
-   "source": "claude-articles",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-18T12:00:00.000Z",
-   "updated": null,
-   "summary": "Morgan Stanley worked with Anthropic to create agents that trace information and investigate exceptions, giving finance and fund specialists more time for work that requires their judgment.",
-   "first": "2026-12-18T15:16:28.335Z",
-   "score": 5,
-   "reasons": [
-    "+1 source claude-articles",
-    "+3 niche (claude, agents)",
-    "+1 plans/price/availability \"plans\""
-   ],
-   "status": "below",
-   "hash": "954b86e5"
-  },
-  "https://salesforce.com/blog/aiforce-customer-zero-lessons": {
-   "title": "How AIforce Improved Our Business as Customer Zero: Lessons From Inside Salesforce",
-   "link": "https://www.salesforce.com/blog/aiforce-customer-zero-lessons/",
-   "source": "salesforce-blog",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-18T14:55:47.000Z",
-   "updated": null,
-   "summary": "We brought Salesforce data and workflows into the tools employees already use, with their existing permissions in place. Here’s what we learned from the rollout and how sellers using Salesforce in Claude save an average of 3.2 hours a week.",
-   "first": "2026-12-18T15:16:28.335Z",
-   "score": 2,
-   "reasons": [
-    "-1 source salesforce-blog",
-    "+2 niche (claude)",
-    "+1 plans/price/availability \"rollout\""
-   ],
-   "status": "below",
-   "hash": "7997433b"
-  },
   "https://elevenlabs.io/blog/myconnecting-mycoach-ia": {
    "title": "Practice a new language out loud before the client call",
    "link": "https://elevenlabs.io/blog/myconnecting-mycoach-ia",
@@ -12981,6 +12904,46 @@
    ],
    "status": "below",
    "hash": "808b8214"
+  },
+  "https://bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information": {
+   "title": "Coinbase data breach exposes customer KYC verification information",
+   "link": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-21T15:26:55.000Z",
+   "updated": null,
+   "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
+   "first": "2026-12-21T15:29:03.649Z",
+   "score": 6,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+3 incident \"breach\"",
+    "+1 user data or credentials exposed",
+    "+1 category (Security)"
+   ],
+   "status": "below",
+   "hash": "f46d1832"
+  },
+  "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot": {
+   "title": "GPT-Ada is now in private preview for GitHub Copilot",
+   "link": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
+   "source": "github-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-21T14:43:59.000Z",
+   "updated": null,
+   "summary": "OpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers. The post GPT-Ada is now in private preview for GitHub Copilot appeared first on The GitHub Blog .",
+   "first": "2026-12-21T15:29:03.649Z",
+   "score": 4,
+   "reasons": [
+    "-1 source github-changelog",
+    "+4 niche (copilot, openai, github copilot)",
+    "+2 launch \"now available\"",
+    "-1 narrow audience \"private preview\""
+   ],
+   "status": "below",
+   "hash": "d7dbcff1"
   }
  },
  "devices": {

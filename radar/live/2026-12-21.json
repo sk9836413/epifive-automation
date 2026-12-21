@@ -2,7 +2,7 @@
  "date": "2026-12-21",
  "title": "Tech news today, 21 December 2026",
  "published": "2026-12-20T21:26:15.452Z",
- "updated": "2026-12-21T14:16:42.531Z",
+ "updated": "2026-12-21T15:29:03.649Z",
  "items": [
   {
    "id": "44a505d3",
@@ -479,7 +479,120 @@
    "ai": null,
    "score": 10,
    "story": "trend:milestone:openai"
+  },
+  {
+   "id": "1905316d",
+   "key": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
+   "time": "2026-12-21T14:43:59.000Z",
+   "seen": "2026-12-21T15:29:03.649Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "GPT-Ada is now in private preview for GitHub Copilot",
+   "summary": "OpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers. The post GPT-Ada is now in private preview for GitHub Copilot appeared first on The GitHub Blog .",
+   "lines": [
+    "OpenAI's GPT-Ada is now in private preview for GitHub Copilot.",
+    "It is available to a limited group of customers.",
+    "IT teams using GitHub Copilot can note that access to this preview is restricted to selected customers."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "GitHub Changelog",
+    "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/"
+   },
+   "sourceId": "github-changelog",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "b35ef8cb",
+   "key": "https://bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information",
+   "time": "2026-12-21T15:26:55.000Z",
+   "seen": "2026-12-21T15:29:03.649Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Coinbase data breach exposes customer KYC verification information",
+   "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
+   "lines": [
+    "Reported by BleepingComputer: Coinbase says attackers who hacked identity verification provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information.",
+    "Businesses that rely on third-party identity verification vendors may face data exposure when those vendors are breached."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 6,
+   "story": null
+  },
+  {
+   "id": "63dbfd8e",
+   "key": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data",
+   "time": "2026-12-21T14:56:40.000Z",
+   "seen": "2026-12-21T15:29:03.649Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
+   "summary": "Some 43 U.S. attorneys general secured millions for consumers following TechCrunch's reporting into one of two AT&T data breaches in 2024.",
+   "lines": [
+    "Reported by TechCrunch: Some 43 U.S. attorneys general secured $59 million from AT&T after dual breaches exposed millions of customers' data.",
+    "The funds were secured following TechCrunch's reporting into one of two AT&T data breaches in 2024.",
+    "Customer data breaches can lead to state-level payments to consumers, which is relevant for IT and compliance teams."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/"
+   },
+   "sourceId": "techcrunch",
+   "sourceMax": 3,
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 5,
+   "story": null
+  },
+  {
+   "id": "62373759",
+   "key": "https://bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection",
+   "time": "2026-12-21T15:01:11.000Z",
+   "seen": "2026-12-21T15:29:03.649Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Why Infostealer-Stolen Passwords Outlive the Infection",
+   "summary": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and prevent their continued use. [...]",
+   "lines": [
+    "Reported by BleepingComputer: Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated.",
+    "Specops Software examines why these credentials remain a lasting threat and how organizations can detect exposed passwords and prevent their continued use.",
+    "IT teams should note that remediating a malware infection does not by itself make stolen passwords unusable."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "16 technology updates from official sources, updated hourly: SpaceX postpones Starship test flight over launchpad issue; OpenAI launches Voyager, an initiative to give select corporate and research partners like AMD and Epic early access to unreleased AI models like GPT-Ada; Advisory: Node.js 26 JSO"
+ "description": "20 technology updates from official sources, updated hourly: SpaceX postpones Starship test flight over launchpad issue; OpenAI launches Voyager, an initiative to give select corporate and research partners like AMD and Epic early access to unreleased AI models like GPT-Ada; Advisory: Node.js 26 JSO"
 }
