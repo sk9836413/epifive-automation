@@ -2,7 +2,7 @@
  "date": "2026-12-21",
  "title": "Tech news today, 21 December 2026",
  "published": "2026-12-20T21:26:15.452Z",
- "updated": "2026-12-21T06:27:33.557Z",
+ "updated": "2026-12-21T09:27:59.067Z",
  "items": [
   {
    "id": "44a505d3",
@@ -103,7 +103,70 @@
    "ai": null,
    "score": 4,
    "story": "device:apple watch"
+  },
+  {
+   "id": "b8ded8db",
+   "key": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
+   "time": "2026-12-21T08:46:08.000Z",
+   "seen": "2026-12-21T09:27:59.067Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Code scanning webhook for completed SARIF uploads",
+   "summary": "You can now tell when GitHub code scanning has finished processing a SARIF upload without polling the API. The code_scanning_analysis webhook sends a completed event when processing ends, whether it… The post Code scanning webhook for completed SARIF uploads appeared first on The GitHub Blog .",
+   "lines": [
+    "GitHub added a code_scanning_analysis webhook that sends a completed event when code scanning finishes processing a SARIF upload.",
+    "IT teams can learn when SARIF processing ends without polling the API."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "GitHub Changelog",
+    "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/"
+   },
+   "sourceId": "github-changelog",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "fa09a220",
+   "key": "https://gsmarena.com/heres_a_quick_look_at_the_new_oppo_reno17-news-75997.php",
+   "time": "2026-12-21T08:31:02.000Z",
+   "seen": "2026-12-21T09:27:59.067Z",
+   "kind": "device",
+   "tier": 2,
+   "headline": "Here's a quick look at the new Oppo Reno17",
+   "summary": "Today we have with us the new Oppo Reno17, which is the third Reno series phone that we have gotten our hands on this year after the Reno15 and Reno16 that came out earlier in 2026. This one is expected to launch early next year — and we will have more to talk about then — but today we can share a quick look at the device. The Reno17 looks quite similar overall to the Reno16. The camera island on the back has the same four cutouts as before for the three camera lenses and the flash, although the flash has been moved up a bit and a stylized Reno logo has been placed in its stead. We...",
+   "lines": [
+    "Reported by GSMArena news: Oppo has a new Reno17 phone, the third Reno series device this year after the Reno15 and Reno16.",
+    "The Reno17 is expected to launch early next year.",
+    "The camera island keeps the same four cutouts for three lenses and the flash, but the flash sits slightly higher and a stylized Reno logo takes its former spot.",
+    "In this early look, the design closely resembles the Reno16, so business users comparing models may see little visible change."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "GSMArena news",
+    "url": "https://www.gsmarena.com/heres_a_quick_look_at_the_new_oppo_reno17-news-75997.php"
+   },
+   "sourceId": "gsmarena-news",
+   "sourceMax": 3,
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": {
+    "model": "Oppo Reno17",
+    "brand": "OPPO",
+    "category": "phone",
+    "key": "oppo reno17"
+   },
+   "ai": null,
+   "score": 4,
+   "story": "device:oppo reno17"
   }
  ],
- "description": "3 technology updates from official sources, updated hourly: SpaceX postpones Starship test flight over launchpad issue; Samsung Unveils ‘The First Look 2027’ Teaser; How you can give your old Apple Watch a new purpose around your home."
+ "description": "5 technology updates from official sources, updated hourly: SpaceX postpones Starship test flight over launchpad issue; Samsung Unveils ‘The First Look 2027’ Teaser; How you can give your old Apple Watch a new purpose around your home."
 }

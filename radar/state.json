@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-21T08:28:08.264Z",
+ "lastScan": "2026-12-21T09:27:59.067Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -9968,24 +9968,6 @@
    "status": "below",
    "hash": "25b6854e"
   },
-  "https://tallysolutions.com/tally/rcm-purchase-e-invoicing-in-tallyprime": {
-   "title": "Purchase e-Invoicing for RCM Purchases and Imports of Services in TallyPrime",
-   "link": "https://tallysolutions.com/tally/rcm-purchase-e-invoicing-in-tallyprime/",
-   "source": "tally-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-18T08:22:37.000Z",
-   "updated": null,
-   "summary": "Say you hire an unregistered transporter to deliver goods to your warehouse. Your accounts team records the freight expense in TallyPrime. If GST is payable under reverse charge and your business is required to raise a self-invoice, your team prepares that invoice for the purchase. From 1 January 20",
-   "first": "2026-12-18T08:43:58.533Z",
-   "score": -1,
-   "reasons": [
-    "-2 source tally-blog",
-    "+1 plans/price/availability \"India\""
-   ],
-   "status": "below",
-   "hash": "726f7516"
-  },
   "https://techcommunity.microsoft.com/t5/windows-server-news-and-best/ready-for-january-12-2027-prepare-for-your-windows-server-2016/ba-p/4583435": {
    "title": "Ready for January 12, 2027: Prepare for your Windows Server 2016 End of Support",
    "link": "https://techcommunity.microsoft.com/t5/windows-server-news-and-best/ready-for-january-12-2027-prepare-for-your-windows-server-2016/ba-p/4583435",
@@ -10006,24 +9988,6 @@
    "status": "duplicate",
    "hash": "dcaba062",
    "post": "windows-server-2016-end-of-support-2027"
-  },
-  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64218": {
-   "title": "Government Stock - Auction Results: Cut-off",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64218",
-   "source": "rbi-press",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-12-18T14:15:00.000Z",
-   "updated": null,
-   "summary": "6.53% GS 2031 7.71% GS 2066 I. Notified Amount ₹19,000 crore ₹14,000 crore II. Cut off Price (₹) / Implicit Yield at cut-off 97.59/7.1378% 99.38/7.7597% III. Amount accepted in the auction ₹19,000 crore ₹14,000 crore IV. Devolvement on Primary Dealers NIL NIL Ajit Prasad Deputy General Manager (Comm",
-   "first": "2026-12-18T09:15:38.666Z",
-   "score": 0,
-   "reasons": [
-    "-1 source rbi-press",
-    "+1 plans/price/availability \"₹1\""
-   ],
-   "status": "below",
-   "hash": "a2d3d41e"
   },
   "https://bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks": {
    "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
@@ -12910,6 +12874,25 @@
    ],
    "status": "below",
    "hash": "fdf174fe"
+  },
+  "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion": {
+   "title": "Code scanning webhook for completed SARIF uploads",
+   "link": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/",
+   "source": "github-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-21T08:46:08.000Z",
+   "updated": null,
+   "summary": "You can now tell when GitHub code scanning has finished processing a SARIF upload without polling the API. The code_scanning_analysis webhook sends a completed event when processing ends, whether it… The post Code scanning webhook for completed SARIF uploads appeared first on The GitHub Blog .",
+   "first": "2026-12-21T09:27:59.067Z",
+   "score": 3,
+   "reasons": [
+    "-1 source github-changelog",
+    "+2 launch \"You can now\"",
+    "+2 user steps \"You can\""
+   ],
+   "status": "below",
+   "hash": "4fa5b82c"
   }
  },
  "devices": {
