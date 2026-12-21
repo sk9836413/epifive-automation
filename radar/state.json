@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-21T12:23:39.586Z",
+ "lastScan": "2026-12-21T12:55:51.769Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -12822,13 +12822,73 @@
     "+2 user action \"Advisory\"",
     "covered by /blog/polinrider-github-repos-poisoned-check-and-clean"
    ],
-   "status": "writing",
+   "status": "skipped",
    "hash": "a1681829",
    "post": "polinrider-github-repos-poisoned-check-and-clean",
    "kind": "update",
    "extra": false,
    "taskAt": "2026-12-21T12:23:39.586Z",
-   "attempts": 1
+   "attempts": 1,
+   "slug": "polinrider-github-repos-poisoned-check-and-clean",
+   "resultAt": "2026-12-21T12:25:30.706Z",
+   "skipReason": "RADAR-SKIP: no material change (Sophos Node.js 26 JSON.parse advisory is unrelated to the PolinRider post; a standalone Node.js CVE guide needs the Node.js project's own advisory as primary source)"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64231": {
+   "title": "Auction of Government of India Dated Securities",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64231",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-21T17:55:00.000Z",
+   "updated": null,
+   "summary": "Government of India (GoI) has announced the sale (re-issue) of four dated securities for a notified amount of ₹33,000 crore as per the following details: Sr No Security Date of Repayment Notified Amount (₹ Crore) GoI specific Notification Auction Date Settlement Date 1 6.20% GS 2029 Aug 17, 2029 9,0",
+   "first": "2026-12-21T12:55:51.769Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"India\""
+   ],
+   "status": "below",
+   "hash": "1bcb4d"
+  },
+  "https://mc.merill.net/message/MC1575962": {
+   "title": "MC1575962: Microsoft 365 Copilot: New language preference setting for Voice conversations",
+   "link": "https://mc.merill.net/message/MC1575962",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-21T11:43:46.000Z",
+   "updated": null,
+   "summary": "Microsoft 365 Copilot introduces a new voice language preference setting, allowing users to select their spoken language for conversations. The rollout starts mid-December 2026 and completes by mid-January 2027. No admin action or compliance concerns are required.",
+   "first": "2026-12-21T12:55:51.769Z",
+   "score": 5,
+   "reasons": [
+    "-2 source mc-merill",
+    "+4 niche (copilot, microsoft 365)",
+    "+2 launch \"introduces\"",
+    "+1 plans/price/availability \"rollout\""
+   ],
+   "status": "below",
+   "hash": "c94b7464"
+  },
+  "https://mc.merill.net/message/MC1574663": {
+   "title": "MC1574663: Microsoft Teams: Facilitator follow-up mode",
+   "link": "https://mc.merill.net/message/MC1574663",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-21T11:32:24.000Z",
+   "updated": null,
+   "summary": "Microsoft Teams' Facilitator follow-up mode lets users chat naturally in meeting chats without repeatedly tagging it. Rolling out worldwide from April 2027, it enhances conversation flow for Copilot-licensed users. No action is required, and no compliance issues are identified.",
+   "first": "2026-12-21T12:55:51.769Z",
+   "score": 4,
+   "reasons": [
+    "-2 source mc-merill",
+    "+4 niche (copilot, microsoft teams)",
+    "+2 launch \"Rolling out\""
+   ],
+   "status": "below",
+   "hash": "fb73a849"
   }
  },
  "devices": {
@@ -12973,33 +13033,6 @@
    "date": "2026-12-17T19:25:02.000Z",
    "score": 11,
    "ref": "https://claude.com/resources/articles/connect-plugins-with-claude-account"
-  },
-  "security:android|b9d9bfe4": {
-   "first": "2026-12-17T10:00:00.000Z",
-   "decision": "covered",
-   "key": "security:android",
-   "title": "Citizen Lab says a now-patched zero-click exploit targeted WeChat and Weixin's Android apps via friend requests, linking it to Israeli spyware company Candiru",
-   "titles": [
-    "Citizen Lab says a now-patched zero-click exploit targeted WeChat and Weixin's Android apps via friend requests, linking it to Israeli spyware company Candiru",
-    "New GhostBroker Android malware uses 133 exploits to root devices"
-   ],
-   "links": [
-    "https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/",
-    "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/"
-   ],
-   "link": "https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/",
-   "outlets": [
-    "Wired",
-    "BleepingComputer"
-   ],
-   "techmeme": true,
-   "category": "incident",
-   "topic": "security-identity",
-   "parkOnly": false,
-   "last": "2026-12-17T12:30:00.000Z",
-   "date": "2026-12-17T12:30:00.000Z",
-   "score": 11,
-   "post": "tzrat-android-malware-check-phone-remove"
   },
   "milestone:anthropic|2c6c2ede": {
    "first": "2026-12-17T17:35:01.000Z",
