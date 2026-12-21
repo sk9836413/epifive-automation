@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-21T21:30:07.594Z",
+ "lastScan": "2026-12-21T22:30:17.667Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1469,66 +1469,6 @@
    "attempts": 1,
    "slug": "exchange-server-cve-2026-145693-owa-xss-mitigation",
    "resultAt": "2026-12-07T09:29:00.218Z"
-  },
-  "https://status.cloud.microsoft/#2026-12-07-we-re-looking-into-a-potential-problem-impacting-microsoft-3": {
-   "title": "We're looking into a potential problem impacting Microsoft 365 Copilot Chat",
-   "link": "https://status.cloud.microsoft/#2026-12-07-we-re-looking-into-a-potential-problem-impacting-microsoft-3",
-   "source": "status-m365-consumer",
-   "topic": "microsoft-365",
-   "category": "outage",
-   "date": "2026-12-07T21:35:02.980Z",
-   "updated": "2026-12-07T21:35:02.980Z",
-   "summary": "User impact: We're checking for potential impact to your users. Current status: We're investigating a potential issue impacting Microsoft 365 Copilot Chat and checking for impact to your organization. We'll provide an update within 30 minutes.",
-   "first": "2026-12-07T21:37:18.575Z",
-   "score": 11,
-   "reasons": [
-    "+6 status-page incident \"service degradation\"",
-    "+3 major platform (microsoft)",
-    "+2 large incident (impact major, 0 service(s))",
-    "backlog teams-not-working-today-fix-windows-mac-us"
-   ],
-   "status": "skipped",
-   "hash": "514f9799",
-   "families": [
-    "microsoft"
-   ],
-   "backlog": "teams-not-working-today-fix-windows-mac-us",
-   "kind": "new",
-   "extra": false,
-   "taskAt": "2026-12-07T21:37:18.575Z",
-   "attempts": 1,
-   "resultAt": "2026-12-07T21:38:37.830Z",
-   "skipReason": "RADAR-SKIP: Microsoft 365 Copilot Chat status post is only a 'potential problem' (single update, 21:35 UTC 7 Dec, impact not confirmed, all other services operational); niche feature, nothing concrete"
-  },
-  "https://status.cloud.microsoft/#2026-12-07-users-aren-t-receiving-responses-from-microsoft-copilot-to-t": {
-   "title": "Users aren't receiving responses from Microsoft Copilot to their prompts relating to uploaded local files",
-   "link": "https://status.cloud.microsoft/#2026-12-07-users-aren-t-receiving-responses-from-microsoft-copilot-to-t",
-   "source": "status-m365-consumer",
-   "topic": "microsoft-365",
-   "category": "outage",
-   "date": "2026-12-07T21:45:25.867Z",
-   "updated": "2026-12-07T21:45:25.867Z",
-   "summary": "User impact: Users aren't receiving responses from Microsoft Copilot to their prompts relating to uploaded local files. Current status: We've",
-   "first": "2026-12-07T21:52:22.504Z",
-   "score": 11,
-   "reasons": [
-    "+6 status-page incident \"service degradation\"",
-    "+3 major platform (microsoft)",
-    "+2 large incident (impact major, 0 service(s))",
-    "backlog teams-not-working-today-fix-windows-mac-us"
-   ],
-   "status": "skipped",
-   "hash": "84bcb909",
-   "families": [
-    "microsoft"
-   ],
-   "backlog": "teams-not-working-today-fix-windows-mac-us",
-   "kind": "new",
-   "extra": false,
-   "taskAt": "2026-12-07T21:52:22.504Z",
-   "attempts": 1,
-   "resultAt": "2026-12-07T21:53:32.128Z",
-   "skipReason": "RADAR-SKIP: niche feature only (consumer Copilot replies about uploaded local files, one service degraded, no incident ID, vendor text truncated at \"Current status: We've\", nothing readers can verify "
   },
   "https://status.cloud.microsoft/#2026-12-07-users-may-not-be-receiving-responses-from-microsoft-copilot-": {
    "title": "Users may not be receiving responses from Microsoft Copilot to their prompts relating to uploaded local files",
@@ -10164,25 +10104,6 @@
    "hash": "bcce16e4",
    "post": "github-copilot-model-deprecation-december-2026"
   },
-  "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner": {
-   "title": "Reduce your AI spend and accelerate coding agent development with Spanner Graph",
-   "link": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner/",
-   "source": "gcloud-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-18T21:30:00.000Z",
-   "updated": null,
-   "summary": "As AI coding agents become more central to software development, enterprise teams scaling them across large codebases face rising token costs. AI agents aren’t always spending tokens to do valuable work. Too often, agents spend tokens on inefficient, multi-turn file scanning just to find the right c",
-   "first": "2026-12-18T21:44:23.367Z",
-   "score": 2,
-   "reasons": [
-    "-1 source gcloud-blog",
-    "+1 niche (agent)",
-    "+2 launch \"introducing\""
-   ],
-   "status": "below",
-   "hash": "d60af247"
-  },
   "https://mc.merill.net/message/MC1598761": {
    "title": "MC1598761: Power Platform - Auto-claim policy for Power Apps Premium will apply to apps running on Copilot Managed Runtime",
    "link": "https://mc.merill.net/message/MC1598761",
@@ -10231,46 +10152,6 @@
    "hash": "4c13c9a1",
    "status": "parked",
    "parkedAt": "2026-12-18T21:44:23.367Z"
-  },
-  "https://cloud.google.com/blog/topics/startups/how-10-cybersecurity-startups-are-turning-autonomous-defense-into-a-growth-engine": {
-   "title": "How 10 cybersecurity startups are turning autonomous defense into a growth engine",
-   "link": "https://cloud.google.com/blog/topics/startups/how-10-cybersecurity-startups-are-turning-autonomous-defense-into-a-growth-engine/",
-   "source": "gcloud-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-18T20:30:00.000Z",
-   "updated": null,
-   "summary": "In modern business, speed is the ultimate differentiator. Across every sector, organizations are rapidly adopting agents, workflows, and dynamic cloud architectures to outpace competition. However, innovation can’t act as an enterprise growth engine without foundational, proactive security. When sof",
-   "first": "2026-12-18T22:17:54.604Z",
-   "score": 1,
-   "reasons": [
-    "-1 source gcloud-blog",
-    "+1 niche (agents)",
-    "+1 also on google-cloud-startups"
-   ],
-   "status": "below",
-   "hash": "1a1064c"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-opus-5-5-seoul": {
-   "title": "Amazon Bedrock adds Claude Opus 5.5 in-region support in South Korea (Seoul)",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-opus-5-5-seoul/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-18T08:00:00.000Z",
-   "updated": null,
-   "summary": "Amazon Bedrock now adds in-region inference support for Claude Opus 5.5 in the Asia Pacific (Seoul) Region. Customers in regulated industries, including financial services, healthcare, and the public sector, can now use Anthropic's most capable Opus model while keeping inference and data within Sout",
-   "first": "2026-12-18T22:17:54.604Z",
-   "score": 3,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 niche (claude)",
-    "+2 user steps \"get started\"",
-    "+1 plans/price/availability \"region\""
-   ],
-   "status": "below",
-   "hash": "5f819659",
-   "story": "ai:claude opus 5.5:release"
   },
   "https://bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients": {
    "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
@@ -12645,12 +12526,14 @@
     "+1 plans/price/availability \"plans\"",
     "+1 also on meta-ai-tag"
    ],
-   "status": "writing",
+   "status": "published",
    "hash": "b734a43e",
    "kind": "new",
    "extra": false,
    "taskAt": "2026-12-21T21:30:07.594Z",
-   "attempts": 1
+   "attempts": 1,
+   "slug": "meta-muse-network-connect-muses-set-up",
+   "resultAt": "2026-12-21T21:41:15.322Z"
   },
   "https://ninjaone.com/blog/how-enterprises-use-mdm-for-logistics-device-management": {
    "title": "How Enterprises Use MDM for Logistics Device Management",
@@ -13007,6 +12890,108 @@
    ],
    "status": "below",
    "hash": "f767024a"
+  },
+  "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot": {
+   "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+   "link": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+   "source": "github-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-21T22:00:36.000Z",
+   "updated": null,
+   "summary": "Claude Opus 5.6 and Claude Sonnet 5.6, Anthropic's newest Opus and Sonnet models, are now generally available in GitHub Copilot. The post Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot appeared first on The GitHub Blog .",
+   "first": "2026-12-21T22:30:17.667Z",
+   "score": 5,
+   "reasons": [
+    "-1 source github-changelog",
+    "+4 niche (copilot, claude, github copilot)",
+    "+2 launch \"generally available\"",
+    "backlog ai-coding-assistants-compared",
+    "covered by /blog/copilot-claude-opus-4-8-fast-deprecated-switch-model"
+   ],
+   "status": "duplicate",
+   "hash": "695ab5ab",
+   "story": "ai:claude opus 5.6:release",
+   "backlog": "ai-coding-assistants-compared",
+   "post": "copilot-claude-opus-4-8-fast-deprecated-switch-model"
+  },
+  "https://mc.merill.net/message/MC1459130": {
+   "title": "MC1459130: Improved capabilities for files with Copilot in OneDrive Web",
+   "link": "https://mc.merill.net/message/MC1459130",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-21T21:50:39.000Z",
+   "updated": null,
+   "summary": "Copilot in OneDrive Web now offers enhanced file capabilities, enabling users with a Microsoft 365 Copilot license to find, analyze, summarize, and create content using natural language without opening files. It respects existing permissions and governance, rolled out globally by October 2026 with t",
+   "first": "2026-12-21T22:30:17.667Z",
+   "score": 2,
+   "reasons": [
+    "-2 source mc-merill",
+    "+4 niche (copilot, microsoft 365, onedrive)"
+   ],
+   "status": "below",
+   "hash": "1f4b06b6"
+  },
+  "https://mc.merill.net/message/MC1602135": {
+   "title": "MC1602135: Generate workflow field values with AI",
+   "link": "https://mc.merill.net/message/MC1602135",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-21T21:15:39.000Z",
+   "updated": null,
+   "summary": "AI in Microsoft Teams Workflows app will generate values for supported fields using natural language descriptions and prior workflow data, enabling dynamic workflows with less manual setup. This feature rolls out worldwide mid to late January 2027, requires no admin action, and aligns with existing ",
+   "first": "2026-12-21T22:30:17.667Z",
+   "score": 4,
+   "reasons": [
+    "-2 source mc-merill",
+    "+2 niche (microsoft teams)",
+    "+2 launch \"rolls out\"",
+    "+2 user steps \"setup\""
+   ],
+   "status": "below",
+   "hash": "8e2b248e"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-50-new-voices": {
+   "title": "Amazon Connect Customer adds 50 new voices for agentic self-service",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-50-new-voices/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-21T20:13:00.000Z",
+   "updated": null,
+   "summary": "Amazon Connect Customer adds 50 new voices for agentic self-service across 36 existing locales, bringing the total to more than 200 voice options. With this launch, you can deliver natural conversations in the languages your customers prefer, with a wider range of human-sounding voices to reflect yo",
+   "first": "2026-12-21T22:30:17.667Z",
+   "score": 2,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"launch\"",
+    "+2 user steps \"you can\""
+   ],
+   "status": "below",
+   "hash": "9861ccdc"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-4-new-locales": {
+   "title": "Amazon Connect Customer now supports four new locales for agentic voice experiences",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-4-new-locales/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-21T18:30:00.000Z",
+   "updated": null,
+   "summary": "Amazon Connect Customer now supports four new locales for agentic voice, with 18 new natural-sounding voices across Catalan (ca-ES), Basque (eu-ES), Galician (gl-ES), and Cantonese (zh-HK). With this launch, you can deliver natural, human-like voice AI experiences to a broader range of customers acr",
+   "first": "2026-12-21T22:30:17.667Z",
+   "score": 4,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now supports\"",
+    "+2 user steps \"you can\"",
+    "+1 plans/price/availability \"regions\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "e733439b"
   }
  },
  "devices": {
