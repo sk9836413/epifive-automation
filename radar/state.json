@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-21T19:29:46.309Z",
+ "lastScan": "2026-12-21T20:29:54.848Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1469,73 +1469,6 @@
    "attempts": 1,
    "slug": "exchange-server-cve-2026-145693-owa-xss-mitigation",
    "resultAt": "2026-12-07T09:29:00.218Z"
-  },
-  "https://techcommunity.microsoft.com/t5/exchange-team-blog/addressing-the-exchange-server-december-2026-vulnerability-cve/ba-p/4579588": {
-   "title": "Addressing the Exchange Server December 2026 vulnerability CVE-2026-145693",
-   "link": "https://techcommunity.microsoft.com/t5/exchange-team-blog/addressing-the-exchange-server-december-2026-vulnerability-cve/ba-p/4579588",
-   "source": "tc-exchange",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-07T02:12:00.000Z",
-   "updated": null,
-   "summary": "On December 6, 2026, Microsoft disclosed CVE-2026-145693 , a reported vulnerability affecting Exchange Outlook Web Access (OWA). An attacker could exploit this issue by sending a specially crafted email to a user. If the user opens the email in Outlook Web Access and certain interaction conditions a",
-   "first": "2026-12-07T19:43:59.657Z",
-   "score": 5,
-   "reasons": [
-    "+1 source tc-exchange",
-    "+3 niche (outlook, exchange)",
-    "+1 plans/price/availability \"Subscription\"",
-    "covered by /blog/exchange-server-cve-2026-145693-owa-xss-mitigation"
-   ],
-   "status": "duplicate",
-   "hash": "9e658d45",
-   "post": "exchange-server-cve-2026-145693-owa-xss-mitigation"
-  },
-  "https://bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software": {
-   "title": "HashiCorp GitHub breach exposes keys used to publish software",
-   "link": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-07T18:25:28.000Z",
-   "updated": null,
-   "summary": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]",
-   "first": "2026-12-07T19:43:59.657Z",
-   "score": 9,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+3 incident \"breach\"",
-    "+3 major platform (github)",
-    "+1 user data or credentials exposed",
-    "+1 category (Security)"
-   ],
-   "status": "below",
-   "hash": "e5439666"
-  },
-  "https://bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks": {
-   "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-07T09:34:17.000Z",
-   "updated": null,
-   "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
-   "first": "2026-12-07T19:43:59.657Z",
-   "score": 14,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+3 incident \"steal\"",
-    "+3 major platform (azure)",
-    "+2 exploited \"exploited\"",
-    "+2 government alert \"CISA warns\"",
-    "+2 user action \"mitigate\"",
-    "+1 category (Security, Microsoft)",
-    "covered by /blog/azure-apim-classic-pingidm-kev-what-to-do"
-   ],
-   "status": "duplicate",
-   "hash": "7fdeb0c2",
-   "post": "azure-apim-classic-pingidm-kev-what-to-do"
   },
   "https://workspaceupdates.googleblog.com/2026/12/sheets-canvas-is-now-available-in-28-additional-languages.html": {
    "title": "Sheets canvas is now available in 28 additional languages",
@@ -10231,27 +10164,6 @@
    "status": "below",
    "hash": "55f267f"
   },
-  "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being": {
-   "title": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
-   "link": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
-   "source": "meta-newsroom",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-12-18T20:00:47.000Z",
-   "updated": null,
-   "summary": "This year, we launched Muse, the world’s first personal AI agent, introduced new AI glasses and capabilities, continued to advance our AI infrastructure, increased protections for teens, and so much more. Today, the power of personal superintelligence is available to everyone and embedded across our",
-   "first": "2026-12-18T19:44:01.023Z",
-   "score": 5,
-   "reasons": [
-    "+1 niche (agent)",
-    "+2 launch \"launched\"",
-    "+1 plans/price/availability \"available to\"",
-    "+1 also on meta-ai-tag",
-    "re-scored (was 4)"
-   ],
-   "status": "below",
-   "hash": "3767619d"
-  },
   "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026": {
    "title": "GitHub Copilot models deprecated on December 18, 2026",
    "link": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
@@ -10273,139 +10185,6 @@
    "status": "duplicate",
    "hash": "bcce16e4",
    "post": "github-copilot-model-deprecation-december-2026"
-  },
-  "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials": {
-   "title": "GitHub Apps now trust Actions workflows as credentials",
-   "link": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
-   "source": "github-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-18T19:13:01.000Z",
-   "updated": null,
-   "summary": "As part of our continued efforts to strengthen GitHub Actions security, GitHub Apps introduced workload federation support for GitHub Actions workflows, now in public preview. A trusted workflow can… The post GitHub Apps now trust Actions workflows as credentials appeared first on The GitHub Blog .",
-   "first": "2026-12-18T19:44:01.023Z",
-   "score": 1,
-   "reasons": [
-    "-1 source github-changelog",
-    "+2 launch \"introduced\""
-   ],
-   "status": "below",
-   "hash": "888f5a8b"
-  },
-  "https://openai.com/index/human-oversight-of-ai-research": {
-   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-   "link": "https://openai.com/index/human-oversight-of-ai-research",
-   "source": "openai-news",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-18T11:30:00.000Z",
-   "updated": null,
-   "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-   "first": "2026-12-18T20:17:18.935Z",
-   "score": 1,
-   "reasons": [
-    "+2 source openai-news",
-    "+3 niche (openai, codex, agent)",
-    "+1 also on techmeme",
-    "-3 corporate/announcement \"research\"",
-    "-2 category (Research)",
-    "re-scored (was 0)"
-   ],
-   "status": "below",
-   "hash": "7b55a0a6"
-  },
-  "https://bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site": {
-   "title": "Side-channel attack could leak 1Password vault data to any site",
-   "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-18T19:54:51.000Z",
-   "updated": null,
-   "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
-   "first": "2026-12-18T20:17:18.935Z",
-   "score": 5,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+2 vulnerability \"flaw\"",
-    "+1 user data or credentials exposed",
-    "contains claims: label them as claims",
-    "+1 category (Security)"
-   ],
-   "status": "below",
-   "hash": "185e69be"
-  },
-  "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review": {
-   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-   "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-   "source": "google-keyword",
-   "topic": "how-to-tips",
-   "category": "launch",
-   "date": "2026-12-18T16:00:00.000Z",
-   "updated": null,
-   "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
-   "first": "2026-12-18T20:17:18.935Z",
-   "score": -3,
-   "reasons": [
-    "-3 corporate/announcement \"Research\""
-   ],
-   "status": "below",
-   "hash": "83c13a4e"
-  },
-  "https://zoom.com/en/blog/ai-phone-answering-services-for-small-businesses": {
-   "title": "From call to conversation: Why your phone should do more than just ring",
-   "link": "https://www.zoom.com/en/blog/ai-phone-answering-services-for-small-businesses/",
-   "source": "zoom-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-18T18:00:00.000Z",
-   "updated": null,
-   "summary": "Zoom Virtual Agent Receptionist can answer questions, book appointments, and pass callers to the right person with context, so your team can spend its time on the calls that need them.",
-   "first": "2026-12-18T20:17:18.935Z",
-   "score": 1,
-   "reasons": [
-    "+1 niche (agent)"
-   ],
-   "status": "below",
-   "hash": "ab3ff6d5"
-  },
-  "https://cloud.google.com/blog/topics/consulting/fix-production-issues-faster-with-real-time-agent-evaluation": {
-   "title": "How our field engineers fixed production issues faster with real-time agent evaluation",
-   "link": "https://cloud.google.com/blog/topics/consulting/fix-production-issues-faster-with-real-time-agent-evaluation/",
-   "source": "gcloud-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-18T20:00:00.000Z",
-   "updated": null,
-   "summary": "Deploying a conversational agent is only part of preparing it for production. Once real users interact with a multi-step system, models can drift from brand guidelines, pass incorrect parameters to external tools or return answers that conflict with retrieved facts. Without continuous evaluation, te",
-   "first": "2026-12-18T20:17:18.935Z",
-   "score": -1,
-   "reasons": [
-    "-1 source gcloud-blog",
-    "+3 niche (gemini, agent)",
-    "-3 corporate/announcement \"evaluation\""
-   ],
-   "status": "below",
-   "hash": "3da6c043"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets": {
-   "title": "SageMaker AI Inference Recommendations adds numeric performance targets",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-18T08:00:00.000Z",
-   "updated": null,
-   "summary": "Amazon SageMaker AI Generative AI Inference Recommendations now lets customers set numeric performance targets. Customers enter targets such as p90 end-to-end latency of 8,500 milliseconds or less, at least 20 requests per second, or at most $1.00 per million output tokens. SageMaker AI shows which ",
-   "first": "2026-12-18T20:17:18.935Z",
-   "score": 1,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"launch\"",
-    "+1 plans/price/availability \"$1\""
-   ],
-   "status": "below",
-   "hash": "9df2c5d9"
   },
   "https://workspaceupdates.googleblog.com/2026/12/new-workspace-mcp-and-cli-updates-and-workspace-studio-approval-controls.html": {
    "title": "New Workspace MCP and CLI updates and Workspace Studio approval controls",
@@ -12831,6 +12610,243 @@
    ],
    "status": "below",
    "hash": "86ce2571"
+  },
+  "https://blogs.windows.com/windows-insider/2026/12/21/closing-out-2026-with-gratitude-to-the-windows-insider-community": {
+   "title": "Closing out 2026 with gratitude to the Windows Insider community",
+   "link": "https://blogs.windows.com/windows-insider/2026/12/21/closing-out-2026-with-gratitude-to-the-windows-insider-community/",
+   "source": "windows-blog",
+   "topic": "how-to-tips",
+   "category": "launch",
+   "date": "2026-12-21T20:00:11.000Z",
+   "updated": null,
+   "summary": "Hello Windows Insiders, In March, The post Closing out 2026 with gratitude to the Windows Insider community appeared first on Windows Blog .",
+   "first": "2026-12-21T20:29:54.848Z",
+   "score": 3,
+   "reasons": [
+    "+1 source windows-blog",
+    "+1 niche (windows)",
+    "+1 also on windows-insider"
+   ],
+   "status": "below",
+   "hash": "3dbd0c20"
+  },
+  "https://anthropic.com/news/joint-statement-cryptography": {
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "source": "anthropic-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-21T00:00:00.000Z",
+   "updated": null,
+   "summary": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
+   "first": "2026-12-21T20:29:54.848Z",
+   "score": 4,
+   "reasons": [
+    "+1 source anthropic-news",
+    "+1 niche (openai)",
+    "+2 user steps \"migration\""
+   ],
+   "status": "below",
+   "hash": "b7877bbf"
+  },
+  "https://claude.com/resources/articles/claude-3d-builds": {
+   "title": "Turn ideas into physical objects with Claude 3D Builds",
+   "link": "https://claude.com/resources/articles/claude-3d-builds",
+   "source": "claude-articles",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-21T12:00:00.000Z",
+   "updated": null,
+   "summary": "Go from idea to 3D model with Claude 3D Builds, now in beta.",
+   "first": "2026-12-21T20:29:54.848Z",
+   "score": 9,
+   "reasons": [
+    "+1 source claude-articles",
+    "+4 niche (microsoft 365, claude)",
+    "+2 user steps \"get started\"",
+    "+1 plans/price/availability \"plans\"",
+    "+1 autocomplete (2)"
+   ],
+   "status": "below",
+   "hash": "531a0e88"
+  },
+  "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together": {
+   "title": "Muse Network: Connect Your Muses and Get More Done Together",
+   "link": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+   "source": "meta-newsroom",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-21T20:20:58.000Z",
+   "updated": null,
+   "summary": "Muse Network lets your Muse work with the Muses of the people closest to you to coordinate plans, work on projects, and handle follow-ups on your behalf. The post Muse Network: Connect Your Muses and Get More Done Together appeared first on Meta Newsroom .",
+   "first": "2026-12-21T20:29:54.848Z",
+   "score": 2,
+   "reasons": [
+    "+1 plans/price/availability \"plans\"",
+    "+1 also on meta-ai-tag"
+   ],
+   "status": "below",
+   "hash": "b734a43e"
+  },
+  "https://ninjaone.com/blog/how-enterprises-use-mdm-for-logistics-device-management": {
+   "title": "How Enterprises Use MDM for Logistics Device Management",
+   "link": "https://www.ninjaone.com/blog/how-enterprises-use-mdm-for-logistics-device-management/",
+   "source": "ninjaone-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-21T10:04:23.000Z",
+   "updated": null,
+   "summary": "Devices are the backbone of enterprise logistics, keeping the whole system running. Since devices are used for different operations, such as the rugged scanner that processes inbound freight in a distribution center, down to a driver tablet that captures proof-of-delivery signature, managing each of",
+   "first": "2026-12-21T20:29:54.848Z",
+   "score": -5,
+   "reasons": [
+    "-1 source ninjaone-blog",
+    "-4 customer story",
+    "backlog mdm-plus-android-ios-enrollment"
+   ],
+   "status": "below",
+   "hash": "26dce14b",
+   "backlog": "mdm-plus-android-ios-enrollment"
+  },
+  "https://mc.merill.net/message/MC1602078": {
+   "title": "MC1602078: NOTICE: Microsoft-managed CA policy coming to your tenant: Block high-risk service principals",
+   "link": "https://mc.merill.net/message/MC1602078",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-21T20:13:15.000Z",
+   "updated": null,
+   "summary": "Introduction As part of Microsoft's ongoing efforts to strengthen identity security and help organizations protect their applications and resources, Microsoft will be rolling out a new Microsoft-managed Conditional Access policy—Block high-risk service principals—in your tenant. This policy helps pr",
+   "first": "2026-12-21T20:29:54.848Z",
+   "score": 0,
+   "reasons": [
+    "-2 source mc-merill",
+    "+2 launch \"rolling out\""
+   ],
+   "status": "below",
+   "hash": "c7a98df"
+  },
+  "https://mc.merill.net/message/MC1602018": {
+   "title": "MC1602018: NOTICE: Microsoft-managed CA policy coming to your tenant: Block high-risk service principals",
+   "link": "https://mc.merill.net/message/MC1602018",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-21T20:12:35.000Z",
+   "updated": null,
+   "summary": "Introduction As part of Microsoft's ongoing efforts to strengthen identity security and help organizations protect their applications and resources, Microsoft will be rolling out a new Microsoft-managed Conditional Access policy—Block high-risk service principals—in your tenant. This policy helps pr",
+   "first": "2026-12-21T20:29:54.848Z",
+   "score": 0,
+   "reasons": [
+    "-2 source mc-merill",
+    "+2 launch \"rolling out\""
+   ],
+   "status": "below",
+   "hash": "24d0a4fd"
+  },
+  "https://mc.merill.net/message/MC1601982": {
+   "title": "MC1601982: (Microsoft Copilot): MAI Work Flash model rolling out in Copilot Chat",
+   "link": "https://mc.merill.net/message/MC1601982",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-21T19:20:20.000Z",
+   "updated": null,
+   "summary": "Microsoft is rolling out the MAI Work Flash model in Microsoft Copilot Chat for North America Frontier users with a Microsoft 365 Copilot subscription starting mid-December 2026. It offers fast, efficient responses, selectable in Chat, with no separate admin controls, and is covered by existing Micr",
+   "first": "2026-12-21T20:29:54.848Z",
+   "score": 6,
+   "reasons": [
+    "-2 source mc-merill",
+    "+4 niche (copilot, microsoft 365)",
+    "+2 launch \"rolling out\"",
+    "+1 plans/price/availability \"subscription\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "d22bdb7b",
+   "story": "ai:mai work flash:release"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-aws": {
+   "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on AWS",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-aws/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-21T15:00:00.000Z",
+   "updated": null,
+   "summary": "AWS now offers Claude Sonnet 5.6 and Claude Opus 5.6, the latest Claude models for everyday coding and professional work. Claude Opus 5.6 is the most intelligent Claude Opus model for complex coding and professional work. It can work for hours, understand large code bases, and create higher quality ",
+   "first": "2026-12-21T20:29:54.848Z",
+   "score": 3,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 niche (claude)",
+    "+2 launch \"now available\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "a9e725de",
+   "story": "ai:claude sonnet 5.6:release"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-apps-privatelink-windows-byol": {
+   "title": "Amazon WorkSpaces Applications adds AWS PrivateLink for Windows Desktop OS",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-apps-privatelink-windows-byol/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-21T08:00:00.000Z",
+   "updated": null,
+   "summary": "Amazon WorkSpaces Applications now supports AWS PrivateLink for Windows Desktop operating system (BYOL) workloads, enabling you to stream business-critical applications requiring Windows Desktop operating systems like Windows 11 while keeping all network traffic on the AWS network. Previously, for W",
+   "first": "2026-12-21T20:29:54.848Z",
+   "score": 5,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+3 niche (windows 11, windows)",
+    "+2 launch \"now supports\"",
+    "+2 user steps \"you can\""
+   ],
+   "status": "below",
+   "hash": "6d46da5f"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws": {
+   "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+   "link": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
+   "source": "aws-ml-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-21T19:58:28.000Z",
+   "updated": null,
+   "summary": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and Claude Platform on AWS. Learn what's new in each model, how the two work together, and how to start building with them on Amazon Bedrock.",
+   "first": "2026-12-21T20:29:54.848Z",
+   "score": 4,
+   "reasons": [
+    "-3 source aws-ml-blog",
+    "+2 niche (claude)",
+    "+2 launch \"Introducing\"",
+    "+2 user steps \"how to\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "2c6d1d",
+   "story": "ai:claude opus 5.6:release"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore": {
+   "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
+   "link": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
+   "source": "aws-ml-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-21T19:48:44.000Z",
+   "updated": null,
+   "summary": "SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered ETL and legacy-migration tool on Amazon Bedrock AgentCore that automates the full five-phase migration lifecycle. Learn how a managed agent runtime let SnapLogic cut migration costs by up to 80% and go from concept to production ",
+   "first": "2026-12-21T20:29:54.848Z",
+   "score": 0,
+   "reasons": [
+    "-3 source aws-ml-blog",
+    "+1 niche (agent)",
+    "+2 user steps \"migration\""
+   ],
+   "status": "below",
+   "hash": "b36dc27e"
   }
  },
  "devices": {
@@ -12976,21 +12992,33 @@
    "first": "2026-12-19T17:55:00.000Z",
    "decision": "parked",
    "key": "milestone:anthropic",
-   "title": "Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain",
+   "title": "Anthropic debuts new models with controversial restrictions on AI research",
    "titles": [
-    "Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain"
+    "Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain",
+    "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+    "Anthropic releases two AI models for complex business tasks at no extra cost",
+    "Anthropic debuts new models with controversial restrictions on AI research",
+    "Anthropic launches Opus 5.6 and Sonnet 5.6, with cryptography restrictions"
    ],
    "links": [
-    "https://thenewstack.io/anthropic-rattle-verified-language/"
+    "https://thenewstack.io/anthropic-rattle-verified-language/",
+    "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+    "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+    "https://www.zdnet.com/innovation/anthropic-launches-opus-5-6-and-sonnet-5-6-despite-6-week-slowdown/",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa1FucmtwZEs4Z09wSEtmNFVOSW1NV0s3M05jMklCT3NuakRvblJVUjZjNDNxRXM4dUVTV0JjVWNWdlNXM0JjOVdtdi11Yy03b0pKMnFmMExvWWhzRk5Hb1E4MXBwMi1yS1NFck5vUGlKTzA2RVZ3Q2xybGs5TTJWdU1pWF9SQjBqT3RUajVXQUVUWXc5N1g3YWNROURxQURmLTh5Wmc3WQ?oc=5"
    ],
-   "link": "https://thenewstack.io/anthropic-rattle-verified-language/",
-   "outlets": [],
-   "techmeme": true,
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+   "outlets": [
+    "The Verge",
+    "TechCrunch",
+    "ZDNet"
+   ],
+   "techmeme": false,
    "category": "launch",
    "topic": "ai-automation",
    "parkOnly": false,
-   "last": "2026-12-19T17:55:00.000Z",
-   "date": "2026-12-19T17:55:00.000Z",
+   "last": "2026-12-21T20:00:48.000Z",
+   "date": "2026-12-21T20:00:48.000Z",
    "score": 11,
    "ref": "https://anthropic.com/news/expanding-safeguards-ai-research"
   },

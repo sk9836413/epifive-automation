@@ -2,7 +2,7 @@
  "date": "2026-12-22",
  "title": "Tech news today, 22 December 2026",
  "published": "2026-12-21T19:29:46.309Z",
- "updated": "2026-12-21T19:29:46.309Z",
+ "updated": "2026-12-21T20:29:54.848Z",
  "items": [
   {
    "id": "16cbbd9b",
@@ -240,7 +240,169 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "324d4ec4",
+   "key": "https://mc.merill.net/message/MC1601982",
+   "time": "2026-12-21T19:20:20.000Z",
+   "seen": "2026-12-21T20:29:54.848Z",
+   "kind": "ai-model",
+   "tier": 2,
+   "headline": "MC1601982: (Microsoft Copilot): MAI Work Flash model rolling out in Copilot Chat",
+   "summary": "Microsoft is rolling out the MAI Work Flash model in Microsoft Copilot Chat for North America Frontier users with a Microsoft 365 Copilot subscription starting mid-December 2026. It offers fast, efficient responses, selectable in Chat, with no separate admin controls, and is covered by existing Microsoft compliance terms.",
+   "lines": [
+    "Microsoft is rolling out the MAI Work Flash model in Microsoft Copilot Chat.",
+    "The rollout covers North America Frontier users with a Microsoft 365 Copilot subscription, starting mid-December 2026.",
+    "The model gives fast, efficient responses and is selectable in Chat, with no separate admin controls; existing Microsoft compliance terms apply."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Microsoft 365 Message Center (community mirror mc.merill.net)",
+    "url": "https://mc.merill.net/message/MC1601982"
+   },
+   "sourceId": "mc-merill",
+   "sourceMax": 5,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": {
+    "model": "MAI Work Flash",
+    "kind": "release"
+   },
+   "score": 8,
+   "story": "ai:mai work flash:release"
+  },
+  {
+   "id": "077d8a54",
+   "key": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-aws",
+   "time": "2026-12-21T15:00:00.000Z",
+   "seen": "2026-12-21T20:29:54.848Z",
+   "kind": "ai-model",
+   "tier": 2,
+   "headline": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on AWS",
+   "summary": "AWS now offers Claude Sonnet 5.6 and Claude Opus 5.6, the latest Claude models for everyday coding and professional work. Claude Opus 5.6 is the most intelligent Claude Opus model for complex coding and professional work. It can work for hours, understand large code bases, and create higher quality visual artifacts for work. Claude Sonnet 5.6 improves on Claude Sonnet 5.5 across coding, agentic, and professional tasks, helping teams building on Sonnet get higher quality output on everyday work. Claude Opus 5.6 improves on Claude Opus 5.5 across coding, knowledge work, building visual artifacts, and physical engineering. It takes on complex engineering work such as auditing large codebases an",
+   "lines": [
+    "AWS now offers Claude Sonnet 5.6 and Claude Opus 5.6, the latest Claude models for everyday coding and professional work.",
+    "Claude Opus 5.6 is the most intelligent Claude Opus model for complex coding and professional work, and can work for hours and understand large code bases.",
+    "Claude Sonnet 5.6 improves on Claude Sonnet 5.5 across coding, agentic, and professional tasks.",
+    "Teams building on AWS can evaluate both models for coding and professional work."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "AWS What's New",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-aws/"
+   },
+   "sourceId": "aws-whats-new",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": {
+    "model": "Claude Sonnet 5.6",
+    "kind": "release"
+   },
+   "score": 6,
+   "story": "ai:claude sonnet 5.6:release"
+  },
+  {
+   "id": "53b7372e",
+   "key": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws",
+   "time": "2026-12-21T19:58:28.000Z",
+   "seen": "2026-12-21T20:29:54.848Z",
+   "kind": "ai-model",
+   "tier": 2,
+   "headline": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+   "summary": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and Claude Platform on AWS. Learn what's new in each model, how the two work together, and how to start building with them on Amazon Bedrock.",
+   "lines": [
+    "Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and Claude Platform on AWS.",
+    "An AWS Machine Learning Blog post covers what's new in each model and how the two work together.",
+    "Teams building on Amazon Bedrock can use the post to learn how to start building with both models."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "AWS Machine Learning Blog",
+    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/"
+   },
+   "sourceId": "aws-ml-blog",
+   "sourceMax": 2,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": {
+    "model": "Claude Opus 5.6",
+    "kind": "release"
+   },
+   "score": 5,
+   "story": "ai:claude opus 5.6:release"
+  },
+  {
+   "id": "3229486f",
+   "key": "https://blogs.windows.com/windows-insider/2026/12/21/closing-out-2026-with-gratitude-to-the-windows-insider-community",
+   "time": "2026-12-21T20:00:11.000Z",
+   "seen": "2026-12-21T20:29:54.848Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Closing out 2026 with gratitude to the Windows Insider community",
+   "summary": "Hello Windows Insiders, In March, The post Closing out 2026 with gratitude to the Windows Insider community appeared first on Windows Blog .",
+   "lines": [
+    "Windows Blog published a post thanking the Windows Insider community as 2026 closes.",
+    "The post does not describe any product, feature, or policy change."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Windows Blog",
+    "url": "https://blogs.windows.com/windows-insider/2026/12/21/closing-out-2026-with-gratitude-to-the-windows-insider-community/"
+   },
+   "sourceId": "windows-blog",
+   "reported": false,
+   "also": [
+    "windows-insider"
+   ],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "599a3a1b",
+   "key": "https://theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+   "time": "2026-12-21T19:00:00.000Z",
+   "seen": "2026-12-21T20:29:54.848Z",
+   "kind": "trending",
+   "topic": "milestone",
+   "tier": 2,
+   "trending": true,
+   "trendKey": "milestone:anthropic",
+   "techmeme": false,
+   "headline": "Anthropic debuts new models with controversial restrictions on AI research",
+   "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than […]",
+   "lines": [
+    "Reported by The Verge: Anthropic debuts new models with controversial restrictions on AI research.",
+    "Also reported by TechCrunch, ZDNet."
+   ],
+   "linesBy": "template",
+   "source": {
+    "name": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+   },
+   "sourceId": "the-verge",
+   "sourceMax": 4,
+   "reported": true,
+   "also": [
+    "TechCrunch",
+    "ZDNet"
+   ],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 10,
+   "story": "trend:milestone:anthropic",
+   "linesNote": "name not in the headline: Claude Opus; name not in the headline: Claude Sonnet"
   }
  ],
- "description": "8 technology updates from official sources, updated hourly: Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365; Xiaomi 18 Pro and Xiaomi 18 Pro Max are now available in the UK; MC1601860: Updates available for Microsoft 365 Apps for Current Channel."
+ "description": "13 technology updates from official sources, updated hourly: Anthropic debuts new models with controversial restrictions on AI research; Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365; MC1601982: (Microsoft Copilot): MAI Work Flash model rolling out in"
 }
