@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-21T16:29:13.200Z",
+ "lastScan": "2026-12-21T16:58:32.762Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -10020,23 +10020,6 @@
    "status": "below",
    "hash": "7bfed208"
   },
-  "https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus": {
-   "title": "How we co-designed and trained the next fully open Olmo on Google Cloud TPUs",
-   "link": "https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/",
-   "source": "gcloud-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-18T16:30:00.000Z",
-   "updated": null,
-   "summary": "Google Cloud and the Seattle-based Allen Institute for AI co-designed and trained the next version of Olmo from scratch on Cloud TPUs. Starting before step zero, we ran architecture co-design, custom kernels, 14-trillion-token pretraining with Cloud Pathways, long-context and multimodal mid-training",
-   "first": "2026-12-18T16:44:12.601Z",
-   "score": -1,
-   "reasons": [
-    "-1 source gcloud-blog"
-   ],
-   "status": "below",
-   "hash": "182ff64b"
-  },
   "https://blog.dropbox.com/topics/company/dropbox-chatgpt-for-marketing": {
    "title": "Take your next campaign from concept to launch with Dropbox in ChatGPT",
    "link": "https://blog.dropbox.com/topics/company/dropbox-chatgpt-for-marketing",
@@ -12901,6 +12884,62 @@
    ],
    "status": "below",
    "hash": "30f5bb36"
+  },
+  "https://zoom.com/en/blog/test-ai-customer-service-agent": {
+   "title": "How to test an AI customer service agent before launch",
+   "link": "https://www.zoom.com/en/blog/test-ai-customer-service-agent/",
+   "source": "zoom-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-21T16:05:41.000Z",
+   "updated": null,
+   "summary": "Test an AI customer service agent before launch with simulated voice and chat conversations, clear pass criteria, quality scores, and regression checks.",
+   "first": "2026-12-21T16:58:32.762Z",
+   "score": 6,
+   "reasons": [
+    "+1 niche (agent)",
+    "+2 launch \"launch\"",
+    "+2 user steps \"How to\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "fb1d7251"
+  },
+  "https://intuit.com/blog/innovative-thinking/ai-architecture-agent-beyond-code-search": {
+   "title": "Code Search Answers Your Question. Judgment Checks the Question.",
+   "link": "https://www.intuit.com/blog/innovative-thinking/ai-architecture-agent-beyond-code-search/",
+   "source": "intuit-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-21T16:39:02.000Z",
+   "updated": null,
+   "summary": "You ask an AI coding tool to add a feature. The code compiles and every test passes. Is it done? Not necessarily. Passing tests shows the code does what it was written to do, not that it was the right thing to build. Bridging that gap requires architectural judgment: deciding how a change fits the T",
+   "first": "2026-12-21T16:58:32.762Z",
+   "score": -2,
+   "reasons": [
+    "-2 source intuit-blog"
+   ],
+   "status": "below",
+   "hash": "8ad78405"
+  },
+  "https://intuit.com/blog/innovative-thinking/how-to-showcase-ai-skills-on-resume-and-in-interviews": {
+   "title": "How to prove you’re AI-fluent, from resume to interview",
+   "link": "https://www.intuit.com/blog/innovative-thinking/how-to-showcase-ai-skills-on-resume-and-in-interviews/",
+   "source": "intuit-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-21T16:38:43.000Z",
+   "updated": null,
+   "summary": "What “AI-fluent” actually means Alex Williams, a staff Emerging Talent recruiter at Intuit, says it comes down to how you use the tools: “you’ve moved beyond just being a consumer of AI tools, and you’ve really stepped into being a creator or a critical thinker with these tools.” Show it on your res",
+   "first": "2026-12-21T16:58:32.762Z",
+   "score": -3,
+   "reasons": [
+    "-2 source intuit-blog",
+    "+2 user steps \"How to\"",
+    "-3 corporate/announcement \"interview\""
+   ],
+   "status": "below",
+   "hash": "a5de6dfe"
   }
  },
  "devices": {
