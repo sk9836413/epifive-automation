@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-21T06:27:33.557Z",
+ "lastScan": "2026-12-21T07:22:29.437Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1413,29 +1413,6 @@
    "slug": "azure-apim-classic-pingidm-kev-what-to-do",
    "resultAt": "2026-12-05T18:56:37.351Z"
   },
-  "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html": {
-   "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
-   "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-07T06:16:21.000Z",
-   "updated": null,
-   "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other inte",
-   "first": "2026-12-07T07:19:36.911Z",
-   "score": 11,
-   "reasons": [
-    "+1 source thn",
-    "+3 incident \"Zero-Day\"",
-    "+3 major platform (outlook)",
-    "+2 exploited \"Zero-Day\"",
-    "+2 user action \"Patch\"",
-    "covered by /blog/patch-tuesday-november-2026"
-   ],
-   "status": "update-candidate",
-   "hash": "c22c7199",
-   "post": "patch-tuesday-november-2026"
-  },
   "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html": {
    "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
    "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
@@ -1462,26 +1439,6 @@
    "attempts": 1,
    "slug": "apache-submarine-cve-2026-129817-no-patch-what-to-do",
    "resultAt": "2026-12-07T07:30:28.737Z"
-  },
-  "https://tallysolutions.com/accounting/how-much-does-accounting-software-cost-for-a-small-business-in-india": {
-   "title": "How Much Does Accounting Software Cost for a Small Business in India?",
-   "link": "https://tallysolutions.com/accounting/how-much-does-accounting-software-cost-for-a-small-business-in-india/",
-   "source": "tally-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-07T06:22:23.000Z",
-   "updated": null,
-   "summary": "For a small business owner, accounting software is more than a tool for recording sales and expenses. It helps maintain financial records, prepare invoices, track payments, manage inventory, and understand the business’s cash position. Choosing the right software can reduce manual work and make ever",
-   "first": "2026-12-07T07:19:36.911Z",
-   "score": -1,
-   "reasons": [
-    "-2 source tally-blog",
-    "+1 plans/price/availability \"India\"",
-    "covered by /blog/erp-implementation-cost-budget-small-business"
-   ],
-   "status": "duplicate",
-   "hash": "b9061267",
-   "post": "erp-implementation-cost-budget-small-business"
   },
   "https://bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks": {
    "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
@@ -9991,26 +9948,6 @@
    "status": "expired",
    "hash": "8a19fd"
   },
-  "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html": {
-   "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-   "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-18T06:04:58.000Z",
-   "updated": null,
-   "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday. The company found no evidence that encrypted vaul",
-   "first": "2026-12-18T07:14:56.757Z",
-   "score": 0,
-   "reasons": [
-    "+1 source thn",
-    "+3 incident \"Hack\"",
-    "+1 user data or credentials exposed",
-    "-5 not an incident report \"Interview\""
-   ],
-   "status": "below",
-   "hash": "a296c36d"
-  },
   "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html": {
    "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
@@ -10030,26 +9967,6 @@
    ],
    "status": "below",
    "hash": "25b6854e"
-  },
-  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64217": {
-   "title": "626 th Meeting of Central Board of the Reserve Bank of India",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64217",
-   "source": "rbi-press",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-12-18T12:40:00.000Z",
-   "updated": null,
-   "summary": "The 626 th meeting of the Central Board of Directors of Reserve Bank of India was held today in Shillong under the Chairmanship of Shri Sanjay Malhotra, Governor. The Board discussed global and domestic economic situation and associated challenges. The Board reviewed the activities of select Central",
-   "first": "2026-12-18T07:14:56.757Z",
-   "score": 1,
-   "reasons": [
-    "-1 source rbi-press",
-    "+1 niche (kyc)",
-    "+1 plans/price/availability \"India\"",
-    "re-scored (was 0)"
-   ],
-   "status": "below",
-   "hash": "3af1ecd5"
   },
   "https://bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview": {
    "title": "1password links November security breach to fake job interview",
@@ -12846,8 +12763,11 @@
    "updated": null,
    "summary": "Samsung Electronics today released a teaser video offering a glimpse of its upcoming TV lineup ahead of ‘The First Look 2027,’ its dedicated CES® 2027 showcase. The First Look will open with a press conference at 7 p.m. PST on Jan. 4, with Samsung’s Exhibition Zone being open Jan. 5–7 at Wynn Las Ve",
    "first": "2026-12-21T01:19:55.358Z",
-   "score": 0,
-   "reasons": [],
+   "score": 1,
+   "reasons": [
+    "+1 also on samsung-india",
+    "re-scored (was 0)"
+   ],
    "status": "below",
    "hash": "1f2c159a"
   },
@@ -12861,14 +12781,16 @@
    "updated": null,
    "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]",
    "first": "2026-12-21T04:27:17.197Z",
-   "score": 8,
+   "score": 9,
    "reasons": [
     "+1 source bleepingcomputer",
     "+3 incident \"hijack\"",
     "+2 exploited \"exploited\"",
     "+1 user data or credentials exposed",
+    "+1 also on gnews-tech",
     "contains claims: label them as claims",
-    "+1 category (Security)"
+    "+1 category (Security)",
+    "re-scored (was 8)"
    ],
    "status": "below",
    "hash": "9fec4fc8"
@@ -12975,6 +12897,40 @@
    ],
    "status": "below",
    "hash": "d73a46ba"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64229": {
+   "title": "Money Market Operations as on December 20, 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64229",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-21T12:10:00.000Z",
+   "updated": null,
+   "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 0.00 - - I. Call Money 0.00 - - II. Triparty Repo 0.00 - - III. Market Repo 0.00 - - IV. Repo in Corporate Bond 0.00 - - B. Term Segment I. Notice",
+   "first": "2026-12-21T07:22:29.437Z",
+   "score": -1,
+   "reasons": [
+    "-1 source rbi-press"
+   ],
+   "status": "below",
+   "hash": "8922c393"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64228": {
+   "title": "Money Market Operations as on December 19, 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64228",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-21T12:05:00.000Z",
+   "updated": null,
+   "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 14,175.33 5.81 5.05-6.20 I. Call Money 2,391.50 5.80 5.05-6.01 II. Triparty Repo 11,479.10 5.82 5.50-6.20 III. Market Repo 304.73 5.59 5.25-5.75 I",
+   "first": "2026-12-21T07:22:29.437Z",
+   "score": -1,
+   "reasons": [
+    "-1 source rbi-press"
+   ],
+   "status": "below",
+   "hash": "fdf174fe"
   }
  },
  "devices": {
