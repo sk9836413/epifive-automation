@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-21T10:28:06.239Z",
+ "lastScan": "2026-12-21T11:28:14.190Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1469,26 +1469,6 @@
    "attempts": 1,
    "slug": "exchange-server-cve-2026-145693-owa-xss-mitigation",
    "resultAt": "2026-12-07T09:29:00.218Z"
-  },
-  "https://bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information": {
-   "title": "NRG Energy discloses data breach exposing customer information",
-   "link": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-07T11:18:27.000Z",
-   "updated": null,
-   "summary": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]",
-   "first": "2026-12-07T11:20:13.663Z",
-   "score": 6,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+3 incident \"breach\"",
-    "+1 user data or credentials exposed",
-    "+1 category (Security)"
-   ],
-   "status": "below",
-   "hash": "415f3d50"
   },
   "https://bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain": {
    "title": "TeamViewer urges customers to patch max severity RCE chain",
@@ -10012,23 +9992,6 @@
    "status": "below",
    "hash": "c277d4ce"
   },
-  "https://odoo.com/blog/odoo-news-5/odoo-fiduciaries-program-the-digital-partner-to-grow-your-accounting-2609": {
-   "title": "Odoo Fiduciaries Program: The Digital Partner to Grow Your Accounting",
-   "link": "https://www.odoo.com/blog/odoo-news-5/odoo-fiduciaries-program-the-digital-partner-to-grow-your-accounting-2609",
-   "source": "odoo-news",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-18T10:48:05.000Z",
-   "updated": "2026-12-18T10:48:05.000Z",
-   "summary": "In today's market, accounting and tax advisors face a daily challenge: managing growing volumes of documents, increasingly tight deadlines, and businesses demanding real-time answers, while often stil...",
-   "first": "2026-12-18T11:15:36.387Z",
-   "score": -1,
-   "reasons": [
-    "-1 source odoo-news"
-   ],
-   "status": "below",
-   "hash": "435eedef"
-  },
   "https://bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks": {
    "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
    "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
@@ -12843,6 +12806,57 @@
    "hash": "951205f",
    "status": "parked",
    "parkedAt": "2026-12-21T10:28:06.239Z"
+  },
+  "https://news.sap.com/2026/12/sap-customer-experience-2026-year-autonomous-cx-arrived": {
+   "title": "SAP Customer Experience 2026: The Year Autonomous CX Arrived",
+   "link": "https://news.sap.com/2026/12/sap-customer-experience-2026-year-autonomous-cx-arrived/",
+   "source": "sap-news",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-21T11:15:00.000Z",
+   "updated": null,
+   "summary": "Bringing together trusted AI, enterprise data, and business processes shaped SAP CX innovation in 2026.",
+   "first": "2026-12-21T11:28:14.190Z",
+   "score": -1,
+   "reasons": [
+    "-1 source sap-news"
+   ],
+   "status": "below",
+   "hash": "69eebfb9"
+  },
+  "https://blog.scalefusion.com/what-is-risk-based-vulnerability-management": {
+   "title": "Risk-Based Vulnerability Management (RBVM): A Practical Guide to Prioritization and Remediation",
+   "link": "https://blog.scalefusion.com/what-is-risk-based-vulnerability-management/",
+   "source": "scalefusion-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-21T10:53:27.000Z",
+   "updated": null,
+   "summary": "When vulnerability backlogs exceed available remediation capacity, security leaders, vulnerability teams, and IT administrators need a repeatable way to decide what to fix first. Risk-based vulnerability management (RBVM) prioritizes each affected vulnerability instance by combining technical severi",
+   "first": "2026-12-21T11:28:14.190Z",
+   "score": -2,
+   "reasons": [
+    "-2 source scalefusion-blog"
+   ],
+   "status": "below",
+   "hash": "60ee9ea9"
+  },
+  "https://manageengine.com/blog/general/the-holiday-blind-spot-should-you-worry-about-whats-happening-behind-your-closed-office-doors.html": {
+   "title": "The holiday blind spot: Should you worry about what's happening behind your closed office doors?",
+   "link": "https://www.manageengine.com/blog/general/the-holiday-blind-spot-should-you-worry-about-whats-happening-behind-your-closed-office-doors.html",
+   "source": "manageengine-blog",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-21T12:30:00.000Z",
+   "updated": null,
+   "summary": "As the year draws to a close, your business operations may be slowing down. The office is quieter, calendars clear up, and your employees wrap up their final projects and start setting out-of-office replies. If you're in Australia and New Zealand, this period also marks the beginning of the summer h",
+   "first": "2026-12-21T11:28:14.190Z",
+   "score": -2,
+   "reasons": [
+    "-2 source manageengine-blog"
+   ],
+   "status": "below",
+   "hash": "6ec38128"
   }
  },
  "devices": {
