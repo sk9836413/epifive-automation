@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-21T23:30:13.348Z",
+ "lastScan": "2026-12-22T00:30:52.451Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -10123,160 +10123,6 @@
    "status": "below",
    "hash": "3f0abbab"
   },
-  "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/holiday-how-to-part-1-cut-access-sprawl-by-automating-least/ba-p/4581978": {
-   "title": "Holiday how-to, Part 1: Cut access sprawl by automating least privilege with Microsoft Entra Suite",
-   "link": "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/holiday-how-to-part-1-cut-access-sprawl-by-automating-least/ba-p/4581978",
-   "source": "tc-entra",
-   "topic": "security-identity",
-   "category": "launch",
-   "date": "2026-12-18T16:00:00.000Z",
-   "updated": null,
-   "summary": "Welcome to Part 1 of our holiday how-to series. First up: enforce least-privilege access. Year-end brings role changes, new projects, and contractors rolling off. Each change means a ticket and a manual grant, and old access often never gets removed. Microsoft's 2026 Secure Access report found 24% o",
-   "first": "2026-12-18T23:44:03.859Z",
-   "score": 3,
-   "reasons": [
-    "+1 niche (entra)",
-    "+2 user steps \"how to\""
-   ],
-   "status": "below",
-   "hash": "dbb43df7"
-  },
-  "https://mc.merill.net/message/MC1562269": {
-   "title": "MC1562269: Sync between Copilot desktop app and Microsoft Edge",
-   "link": "https://mc.merill.net/message/MC1562269",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-18T22:50:47.000Z",
-   "updated": null,
-   "summary": "Optional sync of passwords, personal info, settings, and browsing history between Copilot desktop app and Microsoft Edge will roll out worldwide from mid-January to February 2027. Sync is account-based, opt-in, excludes payment info, and aims to improve user continuity and organizational productivit",
-   "first": "2026-12-18T23:44:03.859Z",
-   "score": 4,
-   "reasons": [
-    "-2 source mc-merill",
-    "+2 niche (copilot)",
-    "+2 launch \"roll out\"",
-    "+2 user steps \"opt-in\""
-   ],
-   "status": "below",
-   "hash": "e60a21e6"
-  },
-  "https://mc.merill.net/message/MC1155311": {
-   "title": "MC1155311: Viva Engage: Agents in Viva Engage communities Public Preview",
-   "link": "https://mc.merill.net/message/MC1155311",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-18T22:30:00.000Z",
-   "updated": null,
-   "summary": "Viva Engage’s Community Agent is in Public Preview, allowing admins to add AI agents that draft answers using community and selected SharePoint content. Features include tagging by members, analytics, and additional knowledge sources. General availability is planned for March 2027, with default enab",
-   "first": "2026-12-18T23:44:03.859Z",
-   "score": 2,
-   "reasons": [
-    "-2 source mc-merill",
-    "+2 niche (sharepoint, agents)",
-    "+2 launch \"General availability\""
-   ],
-   "status": "below",
-   "hash": "8280c5b7"
-  },
-  "https://openai.com/business/customer-stories/qodo": {
-   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-   "link": "https://openai.com/business/customer-stories/qodo",
-   "source": "openai-news",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-18T00:00:00.000Z",
-   "updated": null,
-   "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-   "first": "2026-12-19T00:18:00.901Z",
-   "score": 2,
-   "reasons": [
-    "+2 source openai-news"
-   ],
-   "status": "below",
-   "hash": "da05d7f9"
-  },
-  "https://microsoft.com/microsoft-365/roadmap?id=583626": {
-   "title": "SharePoint: Target news notifications to a specific audience",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583626",
-   "source": "m365-roadmap",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-18T23:15:16.000Z",
-   "updated": "2026-12-18T23:15:16.000Z",
-   "summary": "Authors of news posts in organizational news sites, including home sites, can choose to notify only the intended audience of a news post instead of using SharePoint's automatic notifications. This gives corporate communicators a predictable way to reach the colleagues a post is meant for, and reader",
-   "first": "2026-12-19T00:18:00.901Z",
-   "score": -4,
-   "reasons": [
-    "-1 source m365-roadmap",
-    "+1 niche (sharepoint)",
-    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
-   ],
-   "status": "below",
-   "hash": "92bf3e34"
-  },
-  "https://microsoft.com/microsoft-365/roadmap?id=583361": {
-   "title": "Microsoft Edge: Separate Copilot conversations across browser tabs",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583361",
-   "source": "m365-roadmap",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-18T23:15:16.000Z",
-   "updated": "2026-12-18T23:15:16.000Z",
-   "summary": "Copilot in Edge will support separate conversations across browser tabs, so users can keep multiple conversations open at the same time. When users switch tabs, Edge displays the conversation associated with that tab. Tabs opened from an existing tab or a Copilot conversation retain that conversatio",
-   "first": "2026-12-19T00:18:00.901Z",
-   "score": -1,
-   "reasons": [
-    "-1 source m365-roadmap",
-    "+2 niche (copilot)",
-    "+2 user steps \"users can\"",
-    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
-   ],
-   "status": "below",
-   "hash": "f4865f0c"
-  },
-  "https://microsoft.com/microsoft-365/roadmap?id=583236": {
-   "title": "Microsoft Power Platform governance and administration: Auto-claim Power Apps Premium licenses for Copilot Managed Runtime app launches",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583236",
-   "source": "m365-roadmap",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-18T23:15:16.000Z",
-   "updated": "2026-12-18T23:15:16.000Z",
-   "summary": "The auto-claim policy for Power Apps Premium will also assign licenses when users launch apps on Copilot Managed Runtime. This change applies only to organizations that have an auto-claim policy for Power Apps Premium turned on in the Microsoft 365 admin center. When it's on: If the user launching t",
-   "first": "2026-12-19T00:18:00.901Z",
-   "score": 4,
-   "reasons": [
-    "-1 source m365-roadmap",
-    "+4 niche (copilot, microsoft 365)",
-    "+2 launch \"launches\"",
-    "+2 user steps \"claim\"",
-    "+1 launch in the headline",
-    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
-   ],
-   "status": "below",
-   "hash": "a2f6a78b"
-  },
-  "https://microsoft.com/microsoft-365/roadmap?id=573622": {
-   "title": "Dynamics 365 Business Central: Finland - Install Finland localization as an extension to the base app",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=573622",
-   "source": "m365-roadmap",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-18T23:07:57.000Z",
-   "updated": "2026-12-18T23:07:57.000Z",
-   "summary": "The localized version for Finland is available as a set of extensions on the W1 base app. This version includes a data upgrade feature to simplify the transition from the previous localization. This release moves the product closer to full delocalization, so ISVs can reach a wider market. Some featu",
-   "first": "2026-12-19T00:18:00.901Z",
-   "score": -4,
-   "reasons": [
-    "-1 source m365-roadmap",
-    "+2 user steps \"Install\"",
-    "-5 category (In development, General Availability, Preview)"
-   ],
-   "status": "below",
-   "hash": "ae36e78f"
-  },
   "https://openai.com/business/customer-stories/abundance-wealth-counselors": {
    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
    "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
@@ -12797,6 +12643,84 @@
    ],
    "status": "below",
    "hash": "e99b564"
+  },
+  "https://anthropic.com/news/piloting-a-speed-limit": {
+   "title": "Piloting a speed limit on AI self-improvement",
+   "link": "https://www.anthropic.com/news/piloting-a-speed-limit",
+   "source": "anthropic-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-21T00:00:00.000Z",
+   "updated": null,
+   "summary": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
+   "first": "2026-12-22T00:30:52.451Z",
+   "score": 4,
+   "reasons": [
+    "+1 source anthropic-news",
+    "+2 user steps \"enable\"",
+    "+1 plans/price/availability \"plan\""
+   ],
+   "status": "below",
+   "hash": "6060a0bc"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/custom-rule-limits": {
+   "title": "Amazon VPC now supports custom rule limits for individual security groups",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/custom-rule-limits/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-21T23:31:00.000Z",
+   "updated": null,
+   "summary": "Amazon Virtual Private Cloud (Amazon VPC) now lets you configure the maximum number of inbound or outbound rules for each security group. This way, you can set up different rule limits on different security groups. A security group acts as a virtual firewall for your EC2 instances and other AWS reso",
+   "first": "2026-12-22T00:30:52.451Z",
+   "score": 3,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now supports\"",
+    "+2 user steps \"configure\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "303fd712"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-idle-worker-costs": {
+   "title": "AWS Deadline Cloud now includes idle worker costs in usage explorer and budget manager",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-idle-worker-costs/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-21T23:12:00.000Z",
+   "updated": null,
+   "summary": "AWS Deadline Cloud now tracks worker compute costs that accrue outside of job sessions, including worker startup, shutdown, and idle time between sessions. Deadline Cloud is a fully managed service that helps teams run compute-intensive workloads for visual effects, animation, product design, simula",
+   "first": "2026-12-22T00:30:52.451Z",
+   "score": -2,
+   "reasons": [
+    "-2 source aws-whats-new"
+   ],
+   "status": "below",
+   "hash": "1549dfd8"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock": {
+   "title": "Daybreak Red: GPT-6.2 Cyber from OpenAI is now available on Amazon Bedrock",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-21T16:00:00.000Z",
+   "updated": null,
+   "summary": "Starting today, eligible customers can access Daybreak Red: GPT-6.2 Cyber from OpenAI on Amazon Bedrock. GPT-6.2 Cyber is a part of Daybreak, the cyber defense initiative from OpenAI that gives defenders governed access to frontier AI for cybersecurity work. Daybreak Red: GPT-6.2 Cyber is built for ",
+   "first": "2026-12-22T00:30:52.451Z",
+   "score": 3,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+1 niche (openai)",
+    "+2 launch \"now available\"",
+    "+1 plans/price/availability \"eligible\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "a3ff54eb",
+   "story": "ai:gpt-6.2:release"
   }
  },
  "devices": {
@@ -12854,7 +12778,7 @@
    "first": "2026-12-10T18:25:01.000Z",
    "decision": "radar duplicate",
    "key": "milestone:google",
-   "title": "Google unveils Gemini Helium for high-volume workloads and complex tasks, saying it matches Hydrogen's top intelligence score with 40%+ fewer output tokens",
+   "title": "Google launches Antigravity apps for Android and iOS; they're not currently available in the European Economic Area, the UK, or Switzerland",
    "titles": [
     "Google launches Gemini Transcribe 1 and Transcribe Live 1, using a new naming system for Gemini Audio, with higher accuracy and support for ~1,000 custom terms",
     "Google announces new agentic capabilities for Gemini Live on Android and iOS, powered by its new Gemini 4 Live model, rolling out globally in 70+ languages",
@@ -12879,17 +12803,14 @@
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1a2lTR2g4YTAwTnQybkRxeHJNSlpzMTI2YVRhWllRNjBKTHBIeW5QXzBuclF6R1hMcWhVNkd4ZFhwbmVVUEttQmFyeERfYzQ3S3pFOXduZTNHd2R3TVExNEtqMmQ4UQ?oc=5",
     "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
    ],
-   "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
-   "outlets": [
-    "CNBC",
-    "Ars Technica"
-   ],
+   "link": "https://thenextweb.com/news/antigravity-mobile-app-android-ios-europe",
+   "outlets": [],
    "techmeme": true,
    "category": "launch",
-   "topic": "ai-automation",
+   "topic": "mobiles",
    "parkOnly": false,
-   "last": "2026-12-18T16:17:32.000Z",
-   "date": "2026-12-18T16:17:32.000Z",
+   "last": "2026-12-21T23:55:01.000Z",
+   "date": "2026-12-21T23:55:01.000Z",
    "score": 11,
    "ref": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-10-gemini-transcribe-1-gemini-transcribe-1"
   },
@@ -13071,21 +12992,25 @@
    "first": "2026-12-21T21:01:36.000Z",
    "decision": "queued",
    "key": "milestone:meta",
-   "title": "Meta launches Muse Network, letting users' Muse agents work with those of family, friends, and colleagues to compare calendars, coordinate plans, and more",
+   "title": "Meta launches Muse Network, letting users' personal AI agents work together",
    "titles": [
-    "Meta launches Muse Network, letting users' Muse agents work with those of family, friends, and colleagues to compare calendars, coordinate plans, and more"
+    "Meta launches Muse Network, letting users' Muse agents work with those of family, friends, and colleagues to compare calendars, coordinate plans, and more",
+    "Meta launches Muse Network, letting users' personal AI agents work together"
    ],
    "links": [
-    "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+    "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+    "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/"
    ],
-   "link": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
-   "outlets": [],
+   "link": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/",
+   "outlets": [
+    "Engadget"
+   ],
    "techmeme": true,
    "category": "launch",
    "topic": "ai-automation",
    "parkOnly": false,
-   "last": "2026-12-21T21:01:36.000Z",
-   "date": "2026-12-21T21:01:36.000Z",
+   "last": "2026-12-21T23:50:55.000Z",
+   "date": "2026-12-21T23:50:55.000Z",
    "score": 11,
    "ref": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together"
   }
