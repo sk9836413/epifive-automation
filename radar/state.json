@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-22T18:12:24.541Z",
+ "lastScan": "2026-12-22T18:44:02.029Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1497,30 +1497,6 @@
    "slug": "fake-github-windows-apps-clickfix-infostealer-what-to-do",
    "resultAt": "2026-12-07T23:33:16.144Z"
   },
-  "https://ai.google.dev/gemini-api/docs/changelog#2026-12-08-lyria-realtime-deprecation": {
-   "title": "Lyria RealTime deprecation",
-   "link": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-08-lyria-realtime-deprecation",
-   "source": "gemini-api-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-08T12:00:00.000Z",
-   "updated": null,
-   "summary": "lyria-realtime-exp is deprecated and will shut down on December 15, 2026. Starting on that date, Lyria RealTime will no longer be available in the Gemini API or Google AI Studio. API requests won't automatically reroute. Live Music sessions will fail with WebSocket close errors, and REST calls to ly",
-   "first": "2026-12-08T18:25:35.971Z",
-   "score": 6,
-   "reasons": [
-    "+2 niche (gemini)",
-    "+2 launch \"available in\"",
-    "+2 user steps \"disable\"",
-    "+1 retirement/migration",
-    "-1 in /news 2026-12-04-nginx-windows-boot-autopatch-finesse",
-    "covered by /blog/gemini-api-tool-retrieval-set-up"
-   ],
-   "status": "duplicate",
-   "hash": "45ea5ae2",
-   "news": "2026-12-04-nginx-windows-boot-autopatch-finesse",
-   "post": "gemini-api-tool-retrieval-set-up"
-  },
   "patch-tuesday-2026-12": {
    "title": "Microsoft December 2026 Patch Tuesday security updates",
    "link": "https://msrc.microsoft.com/update-guide/releaseNote/2026-Dec",
@@ -1543,36 +1519,6 @@
    "attempts": 1,
    "slug": "patch-tuesday-december-2026",
    "resultAt": "2026-12-08T19:36:32.325Z"
-  },
-  "https://status.cloud.microsoft/#2026-12-08-some-users-may-be-unable-to-send-email-messages-to-intended-": {
-   "title": "Some users may be unable to send email messages to intended recipients through Outlook.com",
-   "link": "https://status.cloud.microsoft/#2026-12-08-some-users-may-be-unable-to-send-email-messages-to-intended-",
-   "source": "status-m365-consumer",
-   "topic": "microsoft-365",
-   "category": "outage",
-   "date": "2026-12-08T18:35:53.240Z",
-   "updated": "2026-12-08T18:35:53.240Z",
-   "summary": "User impact: Users may be unable to send email messages to intended recipients through Outlook.com. More info: Users may be returned a Non-Delivery Report (NDR). Current status: Our service monitors alerted us to impact to a subset of users who may be unable to send messages to intended recipients i",
-   "first": "2026-12-08T18:40:39.788Z",
-   "score": 11,
-   "reasons": [
-    "+6 status-page incident \"service degradation\"",
-    "+3 major platform (microsoft)",
-    "+2 large incident (impact major, 0 service(s))",
-    "backlog teams-not-working-today-fix-windows-mac-us"
-   ],
-   "status": "skipped",
-   "hash": "544ca857",
-   "families": [
-    "microsoft"
-   ],
-   "backlog": "teams-not-working-today-fix-windows-mac-us",
-   "kind": "new",
-   "extra": false,
-   "taskAt": "2026-12-08T18:40:39.788Z",
-   "attempts": 1,
-   "resultAt": "2026-12-08T18:42:03.874Z",
-   "skipReason": "RADAR-SKIP: Outlook.com send-mail issue is a single Microsoft status post (service degradation, \"a subset of users\", no incident ID, no scope, cause not stated); too thin and too small for an outage g"
   },
   "https://claude.com/resources/articles/claude-tag-generally-available-in-slack": {
    "title": "Claude Tag is now generally available in Slack",
@@ -9936,62 +9882,6 @@
    "slug": "fake-github-issue-fixes-codex-claude-code-powershell-malware",
    "resultAt": "2026-12-19T21:30:19.845Z"
   },
-  "https://intuit.com/blog/life-at-intuit/intuit-experts/how-to-become-a-cpa-in-arizona": {
-   "title": "How to Become a CPA in Arizona",
-   "link": "https://www.intuit.com/blog/life-at-intuit/intuit-experts/how-to-become-a-cpa-in-arizona/",
-   "source": "intuit-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-19T18:08:14.000Z",
-   "updated": null,
-   "summary": "Becoming a certified public accountant (CPA) in Arizona requires a mix of education, a passing score on the Uniform CPA Exam, and real-world accounting experience. It can take about 6 years to meet all these requirements, but the payoff can be worth it. CPAs are in demand across industries. The US B",
-   "first": "2026-12-19T18:20:43.874Z",
-   "score": 0,
-   "reasons": [
-    "-2 source intuit-blog",
-    "+2 user steps \"How to\""
-   ],
-   "status": "below",
-   "hash": "b0195e0a"
-  },
-  "https://intuit.com/blog/life-at-intuit/intuit-experts/tax-preparer-interview-questions": {
-   "title": "14 Common Tax Preparer Interview Questions and How to Prepare",
-   "link": "https://www.intuit.com/blog/life-at-intuit/intuit-experts/tax-preparer-interview-questions/",
-   "source": "intuit-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-19T17:51:11.000Z",
-   "updated": null,
-   "summary": "Tax preparer interview questions go well beyond tax code and processes. Hiring managers want to know how well you know your software and how you handle clients in different situations, too. They want to see that you can problem-solve effectively and maintain accuracy under pressure. In other words, ",
-   "first": "2026-12-19T18:20:43.874Z",
-   "score": -3,
-   "reasons": [
-    "-2 source intuit-blog",
-    "+2 user steps \"How to\"",
-    "-3 corporate/announcement \"Interview\""
-   ],
-   "status": "below",
-   "hash": "22c42e8b"
-  },
-  "https://intuit.com/blog/life-at-intuit/intuit-experts/how-to-become-enrolled-agent": {
-   "title": "How to Become an Enrolled Agent in 4 Steps",
-   "link": "https://www.intuit.com/blog/life-at-intuit/intuit-experts/how-to-become-enrolled-agent/",
-   "source": "intuit-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-19T17:34:07.000Z",
-   "updated": null,
-   "summary": "An enrolled agent (EA) is a federally licensed tax practitioner with unlimited rights to represent taxpayers before the IRS. EA status is the highest credential the agency awards. That means EAs can represent any client, on any tax matter, before any IRS office. That falls within the same scope of p",
-   "first": "2026-12-19T18:20:43.874Z",
-   "score": 1,
-   "reasons": [
-    "-2 source intuit-blog",
-    "+1 niche (agent)",
-    "+2 user steps \"How to\""
-   ],
-   "status": "below",
-   "hash": "2a739ac4"
-  },
   "https://dell.com/en-us/blog/make-your-ciso-your-ai-growth-partner": {
    "title": "Make Your CISO Your AI Growth Partner",
    "link": "https://www.dell.com/en-us/blog/make-your-ciso-your-ai-growth-partner",
@@ -12560,8 +12450,12 @@
     "+2 user action \"patches\"",
     "+1 category (Security)"
    ],
-   "status": "queued",
-   "hash": "d04d32c7"
+   "status": "writing",
+   "hash": "d04d32c7",
+   "kind": "new",
+   "extra": false,
+   "taskAt": "2026-12-22T18:44:02.029Z",
+   "attempts": 1
   },
   "https://news.samsung.com/global/samsung-to-unveil-new-bespoke-ai-appliances-designed-to-make-better-use-of-space-and-time-at-ces-2027": {
    "title": "Samsung To Unveil New Bespoke AI Appliances Designed To Make Better Use of Space and Time at CES 2027",
@@ -13147,6 +13041,83 @@
    ],
    "status": "below",
    "hash": "66b120f6"
+  },
+  "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html": {
+   "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+   "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-22T17:42:41.000Z",
+   "updated": null,
+   "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in late last week and m",
+   "first": "2026-12-22T18:44:02.029Z",
+   "score": 5,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"Hacker\"",
+    "+1 user data or credentials exposed"
+   ],
+   "status": "below",
+   "hash": "81bc9b2d"
+  },
+  "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html": {
+   "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+   "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-22T17:31:20.000Z",
+   "updated": null,
+   "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by ZeroBEC, comes after it i",
+   "first": "2026-12-22T18:44:02.029Z",
+   "score": 8,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"Phishing\"",
+    "+3 major platform (microsoft 365)",
+    "+1 user data or credentials exposed",
+    "covered by /blog/hostile-harbor-microsoft-365-rogue-authenticator-check"
+   ],
+   "status": "update-candidate",
+   "hash": "505325b1",
+   "post": "hostile-harbor-microsoft-365-rogue-authenticator-check"
+  },
+  "https://blog.cloudflare.com/dos-protection-stun-turn": {
+   "title": "How we built UDP flood protection for Cloudflare Realtime",
+   "link": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+   "source": "cloudflare-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-22T18:28:16.000Z",
+   "updated": null,
+   "summary": "Cloudflare Realtime powers global, high-performance real-time products. After a traffic burst caused an incident in 2025, we built our own anti-DoS protection using eBPF socket filters at the edge.",
+   "first": "2026-12-22T18:44:02.029Z",
+   "score": -1,
+   "reasons": [
+    "-1 source cloudflare-blog"
+   ],
+   "status": "below",
+   "hash": "312d8740"
+  },
+  "https://mc.merill.net/message/MC1492959": {
+   "title": "MC1492959: Audio Overview Updates",
+   "link": "https://mc.merill.net/message/MC1492959",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-22T17:34:29.000Z",
+   "updated": null,
+   "summary": "Microsoft is updating Audio Overview to support topic-based episodes for easier navigation, apply Microsoft Purview sensitivity labels to saved files in OneDrive, and include more content types like OneNote, Loop pages, emails, and Teams chats. The rollout begins November 2026 with no admin action r",
+   "first": "2026-12-22T18:44:02.029Z",
+   "score": 0,
+   "reasons": [
+    "-2 source mc-merill",
+    "+1 niche (onedrive)",
+    "+1 plans/price/availability \"rollout\""
+   ],
+   "status": "below",
+   "hash": "d844edee"
   }
  },
  "devices": {
@@ -13163,12 +13134,6 @@
   }
  },
  "trendBudget": {
-  "2026-12-15": [
-   "OpenAI launches Skydive, a ChatGPT computer use tool driven by voice or text tha",
-   "Microsoft releases emergency fix for Windows Bluetooth issues",
-   "Apple indefinitely delays launch of some AI-powered smartwatch features, Bloombe",
-   "OpenAI pledges to help Australia fight cyberattacks, offering its most advanced "
-  ],
   "2026-12-16": [
    "Google announces Lyria 4 music AI with more \"creative control\"",
    "A researcher posts hotd0g, an iOS zero-day that lets malicious apps read and mod",
@@ -13200,7 +13165,8 @@
    "Palo Alto Networks, LevelBlue, TeamT5, and other cybersecurity incident response",
    "Turn ideas into physical objects with Claude 3D Builds",
    "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak"
-  ]
+  ],
+  "2026-12-23": []
  },
  "trends": {
   "milestone:google|7691bbfb": {
@@ -13463,7 +13429,6 @@
    "link": "https://www.zdnet.com/tech/apple-ios-27-3-1-zero-day-patch/",
    "outlets": [
     "ZDNet",
-    "The Register",
     "BleepingComputer",
     "The Hacker News"
    ],
@@ -13473,7 +13438,7 @@
    "parkOnly": false,
    "last": "2026-12-22T14:59:22.000Z",
    "date": "2026-12-22T14:59:22.000Z",
-   "score": 12,
+   "score": 11,
    "post": "apple-ios-27-3-1-zero-day-update-what-to-do"
   },
   "security:palo alto|5d94fad6": {

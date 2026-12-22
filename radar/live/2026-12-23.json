@@ -1,0 +1,65 @@
+{
+ "date": "2026-12-23",
+ "title": "Tech news today, 23 December 2026",
+ "published": "2026-12-22T18:44:02.029Z",
+ "updated": "2026-12-22T18:44:02.029Z",
+ "items": [
+  {
+   "id": "0a2f9bf7",
+   "key": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+   "time": "2026-12-22T17:31:20.000Z",
+   "seen": "2026-12-22T18:44:02.029Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+   "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026, disguised as an Adobe Sign request lure",
+   "lines": [
+    "Reported by The Hacker News: Cybersecurity researchers disclosed Demon Cookies, a previously unreported adversary-in-the-middle (AitM) phishing kit that steals access to Microsoft 365 accounts even when multi-factor authentication (MFA) is enabled.",
+    "The discovery, reported by ZeroBEC, followed a phishing campaign identified on December 11, 2026, disguised as an Adobe Sign request lure.",
+    "Why it matters: MFA alone may not block this type of phishing, so IT teams may want to review Microsoft 365 sign-in protections and user awareness of lure emails."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": "hostile-harbor-microsoft-365-rogue-authenticator-check",
+   "device": null,
+   "ai": null,
+   "score": 8,
+   "story": null
+  },
+  {
+   "id": "535873a7",
+   "key": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+   "time": "2026-12-22T17:42:41.000Z",
+   "seen": "2026-12-22T18:44:02.029Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+   "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in late last week and moved through internal systems for 32 hours before being cut off. The attacker also read or",
+   "lines": [
+    "Reported by The Hacker News: The World Wide Web Consortium (W3C) reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords.",
+    "The attacker got in late last week and moved through internal systems for 32 hours before being cut off.",
+    "Why it matters: Public-facing tools can be an entry point to internal systems, so IT teams may want to review exposure of such services and how account password hashes are stored."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 5,
+   "story": null
+  }
+ ],
+ "description": "2 technology updates from official sources, updated hourly: New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA; Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes."
+}
