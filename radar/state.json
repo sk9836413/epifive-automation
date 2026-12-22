@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-22T21:34:20.177Z",
+ "lastScan": "2026-12-22T22:34:23.304Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1519,27 +1519,6 @@
    "attempts": 1,
    "slug": "patch-tuesday-december-2026",
    "resultAt": "2026-12-08T19:36:32.325Z"
-  },
-  "https://ivanti.com/blog/december-2026-patch-tuesday": {
-   "title": "December 2026 Patch Tuesday",
-   "link": "https://www.ivanti.com/blog/december-2026-patch-tuesday",
-   "source": "ivanti-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-08T22:13:41.000Z",
-   "updated": null,
-   "summary": "December is often a time of reflection and 2026 gives us a lot to reflect on. As I was looking at the accelerated CVE disclosures, exploits in 2026 and the resulting Patch Apocalypse that has ensued, I remembered a moment from earlier in my career. In the summer of 2015, Windows 10 launched with a n",
-   "first": "2026-12-08T22:26:26.905Z",
-   "score": 3,
-   "reasons": [
-    "-2 source ivanti-blog",
-    "+3 niche (windows 10, windows)",
-    "+2 launch \"launched\"",
-    "covered by /blog/android-december-2026-patch-video-decoder-ims-rce"
-   ],
-   "status": "duplicate",
-   "hash": "57d7798e",
-   "post": "android-december-2026-patch-video-decoder-ims-rce"
   },
   "https://workspaceupdates.googleblog.com/2026/12/google-meet-now-supports-sending-1080p-HD-video-from-Android-based-meeting-room-hardware-by-Logitech.html": {
    "title": "Google Meet now supports sending 1080p HD video from Android-based meeting room hardware by Logitech",
@@ -13231,13 +13210,16 @@
     "+2 user action \"fix\"",
     "covered by /blog/cisco-expressway-cve-2026-76466-exploited-patch"
    ],
-   "status": "writing",
+   "status": "skipped",
    "hash": "b46c307f",
    "post": "cisco-expressway-cve-2026-76466-exploited-patch",
    "kind": "update",
    "extra": false,
    "taskAt": "2026-12-22T21:34:20.177Z",
-   "attempts": 1
+   "attempts": 1,
+   "slug": "cisco-expressway-cve-2026-76466-exploited-patch",
+   "resultAt": "2026-12-22T21:37:16.286Z",
+   "skipReason": "RADAR-SKIP: no material change (Cisco's nginx advisory v1.13 does not list Expressway as affected; the post's CVE-2026-76466 facts are unchanged)"
   },
   "https://aws.amazon.com/about-aws/whats-new/2026/12/multi-party-approval-primary-email": {
    "title": "AWS Organizations now protects primary email with multi-party approval",
@@ -13257,6 +13239,46 @@
    ],
    "status": "below",
    "hash": "23abec29"
+  },
+  "https://bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records": {
+   "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+   "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-22T22:32:06.000Z",
+   "updated": null,
+   "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+   "first": "2026-12-22T22:34:23.304Z",
+   "score": 9,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+3 incident \"breach\"",
+    "+2 large scale \"27.6 million\"",
+    "+1 user data or credentials exposed",
+    "+1 category (Security)",
+    "+1 autocomplete (3)"
+   ],
+   "status": "below",
+   "hash": "b11396fa"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore": {
+   "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
+   "link": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
+   "source": "aws-ml-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-22T21:40:14.000Z",
+   "updated": null,
+   "summary": "The writing-agentcore-policy skill turns natural language policy rules into validated Dogwood policies for Amazon Bedrock AgentCore, right inside your coding agent. This post shows how the skill translates a bank's policy document, which authoring decisions it makes, and how the wording of a rule sh",
+   "first": "2026-12-22T22:34:23.304Z",
+   "score": -2,
+   "reasons": [
+    "-3 source aws-ml-blog",
+    "+1 niche (agent)"
+   ],
+   "status": "below",
+   "hash": "45b05841"
   }
  },
  "devices": {
@@ -13372,28 +13394,6 @@
    "date": "2026-12-20T18:55:01.000Z",
    "score": 11,
    "ref": "https://anthropic.com/conjectures"
-  },
-  "milestone:meta|4c13c9a1": {
-   "first": "2026-12-18T21:36:07.000Z",
-   "decision": "parked",
-   "key": "milestone:meta",
-   "title": "Meta unveils Muse Glimmer 1.5, a dense 30B open-weight model that it says is competitive with Haiku 5.5, and releases muse-inference, a local inference engine",
-   "titles": [
-    "Meta unveils Muse Glimmer 1.5, a dense 30B open-weight model that it says is competitive with Haiku 5.5, and releases muse-inference, a local inference engine"
-   ],
-   "links": [
-    "https://thenewstack.io/meta-muse-glimmer-1-5-local/"
-   ],
-   "link": "https://thenewstack.io/meta-muse-glimmer-1-5-local/",
-   "outlets": [],
-   "techmeme": true,
-   "category": "launch",
-   "topic": "ai-automation",
-   "parkOnly": false,
-   "last": "2026-12-18T21:36:07.000Z",
-   "date": "2026-12-18T21:36:07.000Z",
-   "score": 11,
-   "ref": "https://thenewstack.io/meta-muse-glimmer-1-5-local"
   },
   "milestone:anthropic|cf32eb16": {
    "first": "2026-12-19T17:55:00.000Z",
@@ -13552,35 +13552,36 @@
    "first": "2026-12-21T23:14:35.000Z",
    "decision": "covered",
    "key": "security:apple",
-   "title": "Apple just patched a zero-day flaw tied to targeted attacks – update ASAP",
+   "title": "Apple says security flaw exploited in 'extremely sophisticated attack'",
    "titles": [
     "Apple's latest OS updates fix security flaw that 'may have been exploited'",
     "Apple patches MobileBackup zero-day flaw exploited in attacks",
     "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
     "Apple just patched a zero-day flaw tied to targeted attacks – update ASAP",
-    "Apple has plugged an iPhone zero-day that may have been used in 'highly targeted' attacks."
+    "Apple has plugged an iPhone zero-day that may have been used in 'highly targeted' attacks.",
+    "Apple says security flaw exploited in 'extremely sophisticated attack'"
    ],
    "links": [
     "https://www.engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited/",
     "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
     "https://news.google.com/rss/articles/CBMid0FVX3lxTE1FLW5KQWhmdVAtMW92MXAyUFJyYmxrR25janVacVR1QUJMcG84WEthekxMQ0FpOWRldTN1cmtIM3FiQW13SXN3VHNCT3Rod0JXak9jeTB2N1ppVDhvVlhkVml1OXJqRUNJS0I5a1NOaHJleGYxRk0w?oc=5",
     "https://www.zdnet.com/tech/apple-ios-27-3-1-zero-day-patch/",
-    "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTGNqZGsxakpRbGl3YVZrVVhIZ1hNWDhHYjRDY3NWQUtRNWJrVHhIU2lsRUV1c2tvU05PeElGaUMybUdzYjdHR09WNVdYczZFRWR0OS1tN1NCb3RjYjlLY0laZ0NJVHp4am8wZHd4UDlnQmtNLWl0TGczUVlBRWlpbXA4Zkh5ZTZnb0praTEyNDBBSGdlMTZlYzNGLWtuODFYWkNpcWpjaHZSeFlmOEl1bWI2Zy1POXJqenFaZEFn?oc=5"
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTGNqZGsxakpRbGl3YVZrVVhIZ1hNWDhHYjRDY3NWQUtRNWJrVHhIU2lsRUV1c2tvU05PeElGaUMybUdzYjdHR09WNVdYczZFRWR0OS1tN1NCb3RjYjlLY0laZ0NJVHp4am8wZHd4UDlnQmtNLWl0TGczUVlBRWlpbXA4Zkh5ZTZnb0praTEyNDBBSGdlMTZlYzNGLWtuODFYWkNpcWpjaHZSeFlmOEl1bWI2Zy1POXJqenFaZEFn?oc=5",
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxORlpjRlZtVHI1cm9MQXhpZnY5OWRGTzVRbnRBVE1UZy1kRHRiMlBzX1NjM001NWg0ZmV3MGt5LTVIWVlPUDBMOWhORWx4VHdTa2x4LUtMMjBXZ1l5THo4OHRnX1Z1UlZKWmFPMVN4R1VTcm1kSGZ3N1VaUWV3bTg4a05zdWV0TEFyYldHV1R6OWIxSVNkb2VzRktDYndkamsydno1b3UtY1A0YXMtelh0SXNB?oc=5"
    ],
-   "link": "https://www.zdnet.com/tech/apple-ios-27-3-1-zero-day-patch/",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORlpjRlZtVHI1cm9MQXhpZnY5OWRGTzVRbnRBVE1UZy1kRHRiMlBzX1NjM001NWg0ZmV3MGt5LTVIWVlPUDBMOWhORWx4VHdTa2x4LUtMMjBXZ1l5THo4OHRnX1Z1UlZKWmFPMVN4R1VTcm1kSGZ3N1VaUWV3bTg4a05zdWV0TEFyYldHV1R6OWIxSVNkb2VzRktDYndkamsydno1b3UtY1A0YXMtelh0SXNB?oc=5",
    "outlets": [
     "Reuters",
     "ZDNet",
-    "The Register",
     "BleepingComputer"
    ],
    "techmeme": false,
    "category": "incident",
    "topic": "security-identity",
    "parkOnly": false,
-   "last": "2026-12-22T14:59:22.000Z",
-   "date": "2026-12-22T14:59:22.000Z",
-   "score": 12,
+   "last": "2026-12-22T20:37:32.000Z",
+   "date": "2026-12-22T20:37:32.000Z",
+   "score": 11,
    "post": "apple-ios-27-3-1-zero-day-update-what-to-do"
   },
   "security:palo alto|5d94fad6": {
