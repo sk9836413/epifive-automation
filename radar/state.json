@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-22T18:44:02.029Z",
+ "lastScan": "2026-12-22T19:33:51.947Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1519,95 +1519,6 @@
    "attempts": 1,
    "slug": "patch-tuesday-december-2026",
    "resultAt": "2026-12-08T19:36:32.325Z"
-  },
-  "https://claude.com/resources/articles/claude-tag-generally-available-in-slack": {
-   "title": "Claude Tag is now generally available in Slack",
-   "link": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
-   "source": "claude-articles",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-08T12:00:00.000Z",
-   "updated": null,
-   "summary": "Tag @Claude in Slack like a teammate or have it monitor a channel to triage, investigate, and finish work alongside your team.",
-   "first": "2026-12-08T19:25:47.558Z",
-   "score": 9,
-   "reasons": [
-    "+1 source claude-articles",
-    "+2 niche (claude)",
-    "+2 launch \"generally available\"",
-    "+2 user steps \"you can\"",
-    "+1 plans/price/availability \"countries\"",
-    "+1 launch in the headline"
-   ],
-   "status": "parked",
-   "hash": "42077ea0",
-   "parkedAt": "2026-12-09T13:17:07.000Z"
-  },
-  "https://bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days": {
-   "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-08T19:03:53.000Z",
-   "updated": null,
-   "summary": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks. [...]",
-   "first": "2026-12-08T19:25:47.558Z",
-   "score": 9,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+3 incident \"zero days\"",
-    "+2 exploited \"zero days\"",
-    "+2 user action \"Patch\"",
-    "+1 category (Microsoft, Security)",
-    "covered by /blog/azure-apim-classic-pingidm-kev-what-to-do"
-   ],
-   "status": "update-candidate",
-   "hash": "3697919c",
-   "post": "azure-apim-classic-pingidm-kev-what-to-do"
-  },
-  "https://bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released": {
-   "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-08T18:41:02.000Z",
-   "updated": null,
-   "summary": "Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features. [...]",
-   "first": "2026-12-08T19:25:47.558Z",
-   "score": 9,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+2 vulnerability \"vulnerabilities\"",
-    "+3 major platform (windows)",
-    "+2 user action \"Patch\"",
-    "-1 category (Microsoft, Software)",
-    "+2 corroborated by mc-merill (windows)",
-    "re-scored (was 7)"
-   ],
-   "status": "below",
-   "hash": "dbcedce6"
-  },
-  "https://workspaceupdates.googleblog.com/2026/12/google-pics-upgrades-to-nano-banana-3-with-layer-editing-one-click-image-tools-and-visual-inspiration.html": {
-   "title": "Google Pics upgrades to Nano Banana 3 with layer editing, one-click image tools, and visual inspiration",
-   "link": "http://workspaceupdates.googleblog.com/2026/12/google-pics-upgrades-to-nano-banana-3-with-layer-editing-one-click-image-tools-and-visual-inspiration.html",
-   "source": "workspace-updates",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-08T18:04:42.446Z",
-   "updated": "2026-12-08T18:04:42.446Z",
-   "summary": "Starting today, we’re beginning to upgrade Google Pics to Nano Banana 3 , as well as introducing layer-based precision editing, transparent backgrounds, and a rich gallery of inspiration you can remix. These improvements will benefit users across the standalone Pics app and Google Drive integration,",
-   "first": "2026-12-08T19:25:47.558Z",
-   "score": 6,
-   "reasons": [
-    "+1 source workspace-updates",
-    "+1 niche (google drive)",
-    "+2 launch \"Starting today\"",
-    "+2 user steps \"upgrade\""
-   ],
-   "status": "below",
-   "hash": "1a5df8f5"
   },
   "https://bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports": {
    "title": "Texas Workforce Commission down for days amid account hijack reports",
@@ -12450,12 +12361,14 @@
     "+2 user action \"patches\"",
     "+1 category (Security)"
    ],
-   "status": "writing",
+   "status": "skipped",
    "hash": "d04d32c7",
    "kind": "new",
    "extra": false,
    "taskAt": "2026-12-22T18:44:02.029Z",
-   "attempts": 1
+   "attempts": 1,
+   "resultAt": "2026-12-22T18:46:29.333Z",
+   "skipReason": "RADAR-SKIP: covered by /blog/apple-ios-27-3-1-zero-day-update-what-to-do"
   },
   "https://news.samsung.com/global/samsung-to-unveil-new-bespoke-ai-appliances-designed-to-make-better-use-of-space-and-time-at-ces-2027": {
    "title": "Samsung To Unveil New Bespoke AI Appliances Designed To Make Better Use of Space and Time at CES 2027",
@@ -13118,6 +13031,104 @@
    ],
    "status": "below",
    "hash": "d844edee"
+  },
+  "https://openai.com/index/chatgpt-financial-services-updates": {
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "link": "https://openai.com/index/chatgpt-financial-services-updates",
+   "source": "openai-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-22T19:00:00.000Z",
+   "updated": null,
+   "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+   "first": "2026-12-22T19:33:51.947Z",
+   "score": 12,
+   "reasons": [
+    "+2 source openai-news",
+    "+3 niche (chatgpt)",
+    "+2 vertical AI \"ChatGPT for Financial Services\"",
+    "+2 category (Product)",
+    "+2 vertical AI launch floor \"ChatGPT for Financial Services\"",
+    "+1 autocomplete (10)"
+   ],
+   "status": "writing",
+   "hash": "d852ff66",
+   "story": "vertical:chatgpt:financial services",
+   "kind": "new",
+   "extra": false,
+   "taskAt": "2026-12-22T19:33:51.947Z",
+   "attempts": 1
+  },
+  "https://openai.com/index/openai-safety-cases-update": {
+   "title": "An update on OpenAI’s approach to safety cases",
+   "link": "https://openai.com/index/openai-safety-cases-update",
+   "source": "openai-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-22T12:00:00.000Z",
+   "updated": null,
+   "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+   "first": "2026-12-22T19:33:51.947Z",
+   "score": 3,
+   "reasons": [
+    "+2 source openai-news",
+    "+1 niche (openai)"
+   ],
+   "status": "below",
+   "hash": "d9d9dd23"
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson": {
+   "title": "How we got Gemini back to the frontier",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+   "source": "gemini-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-22T19:20:00.000Z",
+   "updated": null,
+   "summary": "Melvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and tests daily with 100,000 Google engineers.",
+   "first": "2026-12-22T19:33:51.947Z",
+   "score": 5,
+   "reasons": [
+    "+1 source gemini-blog",
+    "+3 niche (gemini, agents)",
+    "+1 also on google-keyword"
+   ],
+   "status": "below",
+   "hash": "63c294c9"
+  },
+  "https://blog.webex.com/workspaces/cisco-leads-the-2026-frost-radar-for-meeting-room-video-conferencing-devices": {
+   "title": "Cisco leads the 2026 Frost Radar™ for meeting room video ...",
+   "link": "https://blog.webex.com/workspaces/cisco-leads-the-2026-frost-radar-for-meeting-room-video-conferencing-devices/",
+   "source": "webex-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-22T19:26:56.000Z",
+   "updated": null,
+   "summary": "For the third year in a row, Frost & Sullivan has placed Cisco highest in both growth and innovation. This […] The post Cisco leads the 2026 Frost Radar™ for meeting room video ... appeared first on Webex Blog .",
+   "first": "2026-12-22T19:33:51.947Z",
+   "score": -1,
+   "reasons": [
+    "-1 source webex-blog"
+   ],
+   "status": "below",
+   "hash": "bc7c911"
+  },
+  "https://intel.com/content/www/us/en/newsroom/news/client-computing/2026-budget-buyers-guide.html": {
+   "title": "Budget laptop buyer’s guide",
+   "link": "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/2026-budget-buyers-guide.html",
+   "source": "intel-newsroom",
+   "topic": "laptops-hardware",
+   "category": "launch",
+   "date": "2026-12-22T12:00:00.000Z",
+   "updated": null,
+   "summary": "Client Computing",
+   "first": "2026-12-22T19:33:51.947Z",
+   "score": -1,
+   "reasons": [
+    "-1 source intel-newsroom"
+   ],
+   "status": "below",
+   "hash": "dbc43014"
   }
  },
  "devices": {
