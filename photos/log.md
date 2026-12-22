@@ -40,3 +40,4 @@
 - 2026-12-19 | zoho-crm-api-oauth-refresh-token-self-client | slides 7 (recent) | fb: https://www.facebook.com/1428744796978054_122134427121497479 | ig: https://www.instagram.com/p/DhHq8L9nfc2/
 - 2026-12-20 | endpoint-central-vs-intune-comparison | slides 7 (recent) | fb: https://www.facebook.com/1428744796978054_122134737687497479 | ig: https://www.instagram.com/p/DhKQOnYDTOI/
 - 2026-12-21 | log360-vs-eventlog-analyzer-differences | slides 7 (recent) | fb: https://www.facebook.com/1428744796978054_122134933665497479 | ig: https://www.instagram.com/p/DhM1pZojTd_/
+- 2026-12-22 | shared-mailbox-vs-distribution-list-vs-security-group | slides 8 (recent) | fb: https://www.facebook.com/1428744796978054_122135308605497479 | ig: https://www.instagram.com/p/DhPax0BDUMd/
