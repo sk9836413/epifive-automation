@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-22T22:34:23.304Z",
+ "lastScan": "2026-12-22T23:14:41.835Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -13279,6 +13279,77 @@
    ],
    "status": "below",
    "hash": "45b05841"
+  },
+  "https://news.samsung.com/global/infographic-from-smart-tv-to-ai-screens-samsung-opens-a-new-chapter-for-television": {
+   "title": "[Infographic] From Smart TV to AI Screens: Samsung Opens a New Chapter for Television",
+   "link": "https://news.samsung.com/global/infographic-from-smart-tv-to-ai-screens-samsung-opens-a-new-chapter-for-television",
+   "source": "samsung-global",
+   "topic": "mobiles",
+   "category": "launch",
+   "date": "2026-12-23T08:00:00.000Z",
+   "updated": null,
+   "summary": "Samsung Electronics helped pioneer the smart TV category, transforming the television from a screen for watching content into a platform for enjoying content, apps and services. Over the past decade, TVs have evolved rapidly in both hardware and software. As display technology has advanced from QLED",
+   "first": "2026-12-22T23:14:41.835Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "5181dd3c"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-shared-branding": {
+   "title": "Amazon Cognito now supports shared managed login branding",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-shared-branding/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-22T19:00:00.000Z",
+   "updated": null,
+   "summary": "Amazon Cognito now supports assigning one managed login branding style and one set of terms documents to multiple application clients (app clients) in a user pool. Amazon Cognito helps you add sign-up, sign-in, and access control to your web applications, mobile applications, and AI agents. Managed ",
+   "first": "2026-12-22T23:14:41.835Z",
+   "score": 4,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+1 niche (agents)",
+    "+2 launch \"now supports\"",
+    "+2 user steps \"you can\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "85f3eeb3"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock": {
+   "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
+   "link": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/",
+   "source": "aws-ml-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-22T23:03:22.000Z",
+   "updated": null,
+   "summary": "Nice One, a leading beauty and personal care ecommerce platform in Saudi Arabia, replaced keyword search with AI-powered semantic search on Amazon Bedrock and Amazon OpenSearch Service. See how the team built intent-aware Arabic search, the pragmatic engineering choices they made, and the results it",
+   "first": "2026-12-22T23:14:41.835Z",
+   "score": -3,
+   "reasons": [
+    "-3 source aws-ml-blog"
+   ],
+   "status": "below",
+   "hash": "12617733"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock": {
+   "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
+   "link": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
+   "source": "aws-ml-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-22T22:45:37.000Z",
+   "updated": null,
+   "summary": "Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the Strands Agents SDK. A single AWS CloudFormation template provisions the vector store, semantic cache, and multi-engine connectors for Amazon Redshift, Amazon RDS, and Snowflake, deployable in under 30 minutes on AgentCore runtime ",
+   "first": "2026-12-22T23:14:41.835Z",
+   "score": -2,
+   "reasons": [
+    "-3 source aws-ml-blog",
+    "+1 niche (agent)"
+   ],
+   "status": "below",
+   "hash": "8e9a3fe6"
   }
  },
  "devices": {
