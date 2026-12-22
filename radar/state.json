@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-22T14:44:04.053Z",
+ "lastScan": "2026-12-22T15:33:13.220Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1496,34 +1496,6 @@
    "attempts": 1,
    "slug": "fake-github-windows-apps-clickfix-infostealer-what-to-do",
    "resultAt": "2026-12-07T23:33:16.144Z"
-  },
-  "https://bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks": {
-   "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-08T15:01:11.000Z",
-   "updated": null,
-   "summary": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their impact, and safely recover affected systems. [...]",
-   "first": "2026-12-08T15:25:10.321Z",
-   "score": 10,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+3 incident \"Zero-Day\"",
-    "+2 exploited \"Zero-Day\"",
-    "+2 user action \"Patch\"",
-    "+1 category (Security)",
-    "+1 autocomplete (5)"
-   ],
-   "status": "skipped",
-   "hash": "56374a9e",
-   "kind": "new",
-   "extra": true,
-   "taskAt": "2026-12-08T21:26:15.720Z",
-   "attempts": 1,
-   "resultAt": "2026-12-08T21:28:58.000Z",
-   "skipReason": "RADAR-SKIP: news only (vendor-sponsored best-practice piece on zero-day layers, no specific incident or primary source)"
   },
   "https://research.meta.ai/blog/muse-ember-1-1": {
    "title": "Meta launches Muse Ember 1.1, saying it is smarter across agents, coding, and multimodal work, at $0.07/1M input and $0.35/1M output tokens, 30% below Ember 1.0",
@@ -13075,6 +13047,39 @@
    ],
    "status": "below",
    "hash": "6d79d5bd"
+  },
+  "https://openai.com/index/opening-an-openai-office-in-canada": {
+   "title": "Opening an OpenAI Office in Canada",
+   "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "source": "openai-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-22T00:00:00.000Z",
+   "updated": null,
+   "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+   "first": "2026-12-22T15:33:13.220Z",
+   "score": 3,
+   "reasons": [
+    "+2 source openai-news",
+    "+1 niche (openai)"
+   ],
+   "status": "below",
+   "hash": "87181a8a"
+  },
+  "https://mistral.ai/news/mistral-discovery": {
+   "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+   "link": "https://mistral.ai/news/mistral-discovery/",
+   "source": "mistral-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-22T12:00:42.000Z",
+   "updated": null,
+   "summary": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.",
+   "first": "2026-12-22T15:33:13.220Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "d047de58"
   }
  },
  "devices": {
@@ -13379,26 +13384,30 @@
    "titles": [
     "Apple's latest OS updates fix security flaw that 'may have been exploited'",
     "Apple patches MobileBackup zero-day flaw exploited in attacks",
-    "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks"
+    "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+    "Apple just patched a zero-day flaw tied to targeted attacks – update ASAP"
    ],
    "links": [
     "https://www.engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited/",
     "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-    "https://news.google.com/rss/articles/CBMid0FVX3lxTE1FLW5KQWhmdVAtMW92MXAyUFJyYmxrR25janVacVR1QUJMcG84WEthekxMQ0FpOWRldTN1cmtIM3FiQW13SXN3VHNCT3Rod0JXak9jeTB2N1ppVDhvVlhkVml1OXJqRUNJS0I5a1NOaHJleGYxRk0w?oc=5"
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE1FLW5KQWhmdVAtMW92MXAyUFJyYmxrR25janVacVR1QUJMcG84WEthekxMQ0FpOWRldTN1cmtIM3FiQW13SXN3VHNCT3Rod0JXak9jeTB2N1ppVDhvVlhkVml1OXJqRUNJS0I5a1NOaHJleGYxRk0w?oc=5",
+    "https://www.zdnet.com/tech/apple-ios-27-3-1-zero-day-patch/"
    ],
    "link": "https://www.engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited/",
    "outlets": [
     "Engadget",
+    "ZDNet",
     "BleepingComputer",
-    "The Hacker News"
+    "The Hacker News",
+    "SecurityWeek"
    ],
    "techmeme": false,
    "category": "incident",
    "topic": "security-identity",
    "parkOnly": false,
-   "last": "2026-12-22T10:05:05.000Z",
-   "date": "2026-12-22T10:05:05.000Z",
-   "score": 11,
+   "last": "2026-12-22T14:59:22.000Z",
+   "date": "2026-12-22T14:59:22.000Z",
+   "score": 13,
    "post": "apple-ios-27-3-1-zero-day-update-what-to-do"
   },
   "security:palo alto|5d94fad6": {

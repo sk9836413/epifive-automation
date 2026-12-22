@@ -2,7 +2,7 @@
  "date": "2026-12-22",
  "title": "Tech news today, 22 December 2026",
  "published": "2026-12-21T19:29:46.309Z",
- "updated": "2026-12-22T14:44:04.053Z",
+ "updated": "2026-12-22T15:33:13.220Z",
  "items": [
   {
    "id": "16cbbd9b",
@@ -958,7 +958,96 @@
    "ai": null,
    "score": 4,
    "story": null
+  },
+  {
+   "id": "75845678",
+   "key": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "time": "2026-12-22T00:00:00.000Z",
+   "seen": "2026-12-22T15:33:13.220Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Opening an OpenAI Office in Canada",
+   "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+   "lines": [
+    "OpenAI is opening an office in Toronto, Canada, and hiring locally.",
+    "For IT and business teams, the news signals a local OpenAI presence in Canada and cites Canadian companies using AI to manage inventory and review financial documents."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "OpenAI News",
+    "url": "https://openai.com/index/opening-an-openai-office-in-canada"
+   },
+   "sourceId": "openai-news",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 5,
+   "story": null
+  },
+  {
+   "id": "5d975587",
+   "key": "https://gsmarena.com/redmi_note_18_pro_max_arrives_with_a_10080mah_battery-news-76022.php",
+   "time": "2026-12-22T15:02:02.000Z",
+   "seen": "2026-12-22T15:33:13.220Z",
+   "kind": "device",
+   "tier": 2,
+   "headline": "Redmi Note 18 Pro Max arrives with a 10,080mAh battery",
+   "summary": "As promised, Xiaomi has unveiled its new Redmi Note 18 lineup in China, headlined by the Note 18 Pro Max, which packs a massive 10,080mAh battery, the largest ever fitted to a Redmi smartphone. The Redmi Note 18 Pro Max is powered by the 4nm octa-core Dimensity 7550-Ultra chipset, paired with 8GB of LPDDR4X RAM and up to 512GB of UFS 2.2 storage. The phone sports a 6.83-inch AMOLED display with a 120Hz refresh rate, 1.5K resolution, and up to 3,500 nits of peak brightness. You also get an optical under-display fingerprint scanner, uniform 1.3mm bezels, and Gorilla Glass Victus 2...",
+   "lines": [
+    "Reported by GSMArena news: Xiaomi unveiled the Redmi Note 18 lineup in China, led by the Note 18 Pro Max with a 10,080mAh battery, the largest ever fitted to a Redmi smartphone.",
+    "The Pro Max uses a 4nm octa-core Dimensity 7550-Ultra chipset, 8GB LPDDR4X RAM, up to 512GB UFS 2.2 storage, and a 6.83-inch 120Hz AMOLED display with up to 3,500 nits peak brightness.",
+    "For IT teams and business buyers, the listed specifications cover battery, processor, memory, storage and display."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "GSMArena news",
+    "url": "https://www.gsmarena.com/redmi_note_18_pro_max_arrives_with_a_10080mah_battery-news-76022.php"
+   },
+   "sourceId": "gsmarena-news",
+   "sourceMax": 3,
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": {
+    "model": "Xiaomi Redmi Note 18 Pro",
+    "brand": "Xiaomi",
+    "category": "phone",
+    "key": "xiaomi redmi note 18 pro"
+   },
+   "ai": null,
+   "score": 6,
+   "story": "device:xiaomi redmi note 18 pro"
+  },
+  {
+   "id": "92760829",
+   "key": "https://zdnet.com/tech/apple-ios-27-3-1-zero-day-patch",
+   "time": "2026-12-22T14:59:22.000Z",
+   "seen": "2026-12-22T15:33:13.220Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Apple just patched a zero-day flaw tied to targeted attacks – update ASAP",
+   "summary": "All Apple users should install the latest update to patch a serious security flaw. Here’s why.",
+   "lines": [
+    "Reported by ZDNET: Apple has patched a zero-day flaw tied to targeted attacks.",
+    "The text advises all Apple users to install the latest update to fix the serious security flaw."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "ZDNET",
+    "url": "https://www.zdnet.com/tech/apple-ios-27-3-1-zero-day-patch/"
+   },
+   "sourceId": "zdnet",
+   "sourceMax": 3,
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
   }
  ],
- "description": "32 technology updates from official sources, updated hourly: Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks; Apple patches MobileBackup zero-day flaw exploited in attacks; Amazon-backed Indian insurer Acko seeks $135 million in IPO issue."
+ "description": "35 technology updates from official sources, updated hourly: Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks; Apple patches MobileBackup zero-day flaw exploited in attacks; Amazon-backed Indian insurer Acko seeks $135 million in IPO issue."
 }
