@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-22T10:31:59.246Z",
+ "lastScan": "2026-12-22T11:23:59.295Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -10111,28 +10111,6 @@
    "slug": "linux-kernel-cve-2026-98432-tcp-uaf-patch-now",
    "resultAt": "2026-12-19T19:33:32.844Z"
   },
-  "https://mc.merill.net/message/MC1599358": {
-   "title": "MC1599358: Updates available for Microsoft 365 Apps for Semi-Annual Enterprise Channel",
-   "link": "https://mc.merill.net/message/MC1599358",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-19T09:45:42.000Z",
-   "updated": null,
-   "summary": "We've released updates to the following update channel for Microsoft 365 Apps: Semi-Annual Enterprise Channel When this will happen: We'll be gradually rolling out this update of Microsoft 365 Apps to users on that update channel starting December 19th, 2026 (PST). How this will affect your organiza",
-   "first": "2026-12-19T11:19:35.983Z",
-   "score": 4,
-   "reasons": [
-    "-2 source mc-merill",
-    "+2 niche (microsoft 365)",
-    "+2 launch \"rolling out\"",
-    "+2 user steps \"you can\"",
-    "backlog microsoft-365-apps-update-channels"
-   ],
-   "status": "below",
-   "hash": "3e622be2",
-   "backlog": "microsoft-365-apps-update-channels"
-  },
   "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64225": {
    "title": "171 st Special SLBC Meeting for the State of Rajasthan",
    "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64225",
@@ -12966,6 +12944,61 @@
    ],
    "status": "below",
    "hash": "ca5aede0"
+  },
+  "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/holiday-how-to-part-1-cut-access-sprawl-by-automating-least/ba-p/4581978": {
+   "title": "Holiday how-to, Part 1: Cut access sprawl by automating least privilege with Microsoft Entra Suite",
+   "link": "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/holiday-how-to-part-1-cut-access-sprawl-by-automating-least/ba-p/4581978",
+   "source": "tc-entra",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-21T18:07:59.000Z",
+   "updated": null,
+   "summary": "Welcome to Part 1 of our holiday how-to series. First up: enforce least-privilege access. Year-end brings role changes, new projects, and contractors rolling off. Each change means a ticket and a manual grant, and old access often never gets removed. Microsoft's 2026 Secure Access report found 24% o",
+   "first": "2026-12-22T11:23:59.295Z",
+   "score": 3,
+   "reasons": [
+    "+1 niche (entra)",
+    "+2 user steps \"how to\""
+   ],
+   "status": "below",
+   "hash": "dbb43df7"
+  },
+  "https://manageengine.com/products/applications_manager/blog/meet-ask-zia-your-ai-assistant-in-applications-manager.html": {
+   "title": "Meet Ask Zia: Your AI assistant in Applications Manager",
+   "link": "https://www.manageengine.com/products/applications_manager/blog/meet-ask-zia-your-ai-assistant-in-applications-manager.html",
+   "source": "manageengine-blog",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-21T22:30:00.000Z",
+   "updated": null,
+   "summary": "Every monitoring team knows the feeling: Something looks off, and the first question isn't \"How do we fix it?\" but \"Which dashboard do I open?\"Alarms, performance metrics, and topology information are spread across different sections of a monitoring tool. Finding the relevant information and connect",
+   "first": "2026-12-22T11:23:59.295Z",
+   "score": -1,
+   "reasons": [
+    "-2 source manageengine-blog",
+    "+1 niche (ai assistant)"
+   ],
+   "status": "below",
+   "hash": "e47216e3"
+  },
+  "https://manageengine.com/blog/general/manageengine-userconf-benelux-2027.html": {
+   "title": "ManageEngine UserConf Benelux 2027: Our first-ever user conference in the region!",
+   "link": "https://www.manageengine.com/blog/general/manageengine-userconf-benelux-2027.html",
+   "source": "manageengine-blog",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-21T17:30:00.000Z",
+   "updated": null,
+   "summary": "Your day might start with a support ticket from a colleague in Brussels, an audit question from Luxembourg, or a security alert from the Rotterdam office. IT challenges across the Benelux rarely stop at national borders, and neither should the conversations around solving them.That's why we're bring",
+   "first": "2026-12-22T11:23:59.295Z",
+   "score": -4,
+   "reasons": [
+    "-2 source manageengine-blog",
+    "+1 plans/price/availability \"region\"",
+    "-3 corporate/announcement \"conference\""
+   ],
+   "status": "below",
+   "hash": "e115671a"
   }
  },
  "devices": {
