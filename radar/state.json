@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-22T19:33:51.947Z",
+ "lastScan": "2026-12-22T20:33:59.946Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1519,68 +1519,6 @@
    "attempts": 1,
    "slug": "patch-tuesday-december-2026",
    "resultAt": "2026-12-08T19:36:32.325Z"
-  },
-  "https://bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports": {
-   "title": "Texas Workforce Commission down for days amid account hijack reports",
-   "link": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-08T19:34:56.000Z",
-   "updated": null,
-   "summary": "The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing \"emergency maintenance.\" The outage followed reports from Texas residents that attackers hijacked their accounts overnight, changing email addresses, bank details and MFA ",
-   "first": "2026-12-08T20:26:02.910Z",
-   "score": 6,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+3 incident \"hijack\"",
-    "+1 user data or credentials exposed",
-    "+1 category (Security)"
-   ],
-   "status": "below",
-   "hash": "acf51bb4"
-  },
-  "https://workspaceupdates.googleblog.com/2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html": {
-   "title": "“Take notes for me” and meeting transcripts in Google Meet expand to 25 languages",
-   "link": "http://workspaceupdates.googleblog.com/2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html",
-   "source": "workspace-updates",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-08T18:53:22.080Z",
-   "updated": "2026-12-08T18:53:22.080Z",
-   "summary": "Google Meet is expanding spoken language support for “Take notes for me” (for both virtual and in-person meetings ), meeting transcripts , and Meet-generated captions in meeting recordings from 8 languages to 25 languages across web, mobile (Android and iOS), and Google Meet hardware, wherever each ",
-   "first": "2026-12-08T20:26:02.910Z",
-   "score": 7,
-   "reasons": [
-    "+1 source workspace-updates",
-    "+3 niche (android, google meet)",
-    "+2 launch \"expand to\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "5835efbc"
-  },
-  "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1": {
-   "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
-   "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
-   "source": "cisco-psirt",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-08T19:25:19.000Z",
-   "updated": null,
-   "summary": "On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9.5 through 1.31.8 and is fixed in releases 1.31.9 (mainline) and 1.30.7 (stable). These vulnerabilit",
-   "first": "2026-12-08T20:26:02.910Z",
-   "score": 8,
-   "reasons": [
-    "-1 source cisco-psirt",
-    "+2 vulnerability \"Vulnerabilities\"",
-    "+5 critical flaw in widely used software \"nginx\" / \"critical\"",
-    "+2 user action \"fix\"",
-    "covered by /blog/cisco-expressway-cve-2026-76466-exploited-patch"
-   ],
-   "status": "update-candidate",
-   "hash": "b46c307f",
-   "post": "cisco-expressway-cve-2026-76466-exploited-patch"
   },
   "https://microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent": {
    "title": "ClickFix campaign targets crypto users with AI coding agent",
@@ -9793,23 +9731,6 @@
    "slug": "fake-github-issue-fixes-codex-claude-code-powershell-malware",
    "resultAt": "2026-12-19T21:30:19.845Z"
   },
-  "https://dell.com/en-us/blog/make-your-ciso-your-ai-growth-partner": {
-   "title": "Make Your CISO Your AI Growth Partner",
-   "link": "https://www.dell.com/en-us/blog/make-your-ciso-your-ai-growth-partner",
-   "source": "dell-blog",
-   "topic": "laptops-hardware",
-   "category": "launch",
-   "date": "2026-12-18T16:00:00.000Z",
-   "updated": null,
-   "summary": "",
-   "first": "2026-12-19T20:21:23.435Z",
-   "score": -1,
-   "reasons": [
-    "-1 source dell-blog"
-   ],
-   "status": "below",
-   "hash": "4f49181c"
-  },
   "https://intel.com/content/www/us/en/newsroom/news/client-computing/the-best-employee-experiences-start-with-technology-that-works-together.html": {
    "title": "Best Experiences Start with Technology That Works",
    "link": "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/the-best-employee-experiences-start-with-technology-that-works-together.html",
@@ -13019,18 +12940,19 @@
    "source": "mc-merill",
    "topic": "microsoft-365",
    "category": "launch",
-   "date": "2026-12-22T17:34:29.000Z",
+   "date": "2026-12-22T19:36:00.000Z",
    "updated": null,
-   "summary": "Microsoft is updating Audio Overview to support topic-based episodes for easier navigation, apply Microsoft Purview sensitivity labels to saved files in OneDrive, and include more content types like OneNote, Loop pages, emails, and Teams chats. The rollout begins November 2026 with no admin action r",
+   "summary": "Microsoft is enhancing Audio Overview with topic-based episodes for easier navigation, support for sensitivity labels on files saved to OneDrive, and expanded content types including OneNote, Loop pages, emails, and Teams chats. The update rolls out worldwide from November 2026 to January 2027 with ",
    "first": "2026-12-22T18:44:02.029Z",
-   "score": 0,
+   "score": 1,
    "reasons": [
     "-2 source mc-merill",
     "+1 niche (onedrive)",
-    "+1 plans/price/availability \"rollout\""
+    "+2 launch \"rolls out\"",
+    "re-scored (was 0)"
    ],
    "status": "below",
-   "hash": "d844edee"
+   "hash": "48c16294"
   },
   "https://openai.com/index/chatgpt-financial-services-updates": {
    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -13051,13 +12973,15 @@
     "+2 vertical AI launch floor \"ChatGPT for Financial Services\"",
     "+1 autocomplete (10)"
    ],
-   "status": "writing",
+   "status": "published",
    "hash": "d852ff66",
    "story": "vertical:chatgpt:financial services",
    "kind": "new",
    "extra": false,
    "taskAt": "2026-12-22T19:33:51.947Z",
-   "attempts": 1
+   "attempts": 1,
+   "slug": "chatgpt-financial-services-gpt-6-3-astra-access",
+   "resultAt": "2026-12-22T19:43:37.169Z"
   },
   "https://openai.com/index/openai-safety-cases-update": {
    "title": "An update on OpenAI’s approach to safety cases",
@@ -13129,6 +13053,146 @@
    ],
    "status": "below",
    "hash": "dbc43014"
+  },
+  "https://zoom.com/en/blog/collaboration-contract-renewal-checklist": {
+   "title": "Before your next renewal: what IT should consider",
+   "link": "https://www.zoom.com/en/blog/collaboration-contract-renewal-checklist/",
+   "source": "zoom-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-22T19:43:55.000Z",
+   "updated": null,
+   "summary": "Use your renewal notice to review your contract, your usage data, and your options side by side.",
+   "first": "2026-12-22T20:33:59.946Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "97da127c"
+  },
+  "https://zoom.com/en/blog/growing-call-volumes-lean-it-teams": {
+   "title": "The IT challenge of growing call volumes (and lean teams to match)",
+   "link": "https://www.zoom.com/en/blog/growing-call-volumes-lean-it-teams/",
+   "source": "zoom-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-22T17:20:43.000Z",
+   "updated": null,
+   "summary": "Hiring and tools both cost something. Here's how lean IT and front-desk teams can decide which calls need a person and which just need a good answer.",
+   "first": "2026-12-22T20:33:59.946Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "b4617e4d"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-files-european-sovereign-cloud": {
+   "title": "Amazon S3 Files is now available in the AWS European Sovereign Cloud",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-files-european-sovereign-cloud/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-22T18:24:00.000Z",
+   "updated": null,
+   "summary": "Amazon S3 Files is now available in the AWS European Sovereign Cloud. S3 Files delivers a shared file system that connects any AWS compute resource directly with your data in Amazon S3. That means file-based applications, agents, and teams can now access and work with your S3 data as a file system u",
+   "first": "2026-12-22T20:33:59.946Z",
+   "score": 3,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+1 niche (agents)",
+    "+2 launch \"now available\"",
+    "+1 plans/price/availability \"Regions\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "76fb9df9"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-postgresql-extended-support": {
+   "title": "Amazon RDS for PostgreSQL announces Extended Support minor versions 13.23-rds.20261112 ,12.22-rds.20261113, and 11.22-rds.20261202",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-postgresql-extended-support/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-22T17:00:00.000Z",
+   "updated": null,
+   "summary": "Amazon Relational Database Service (RDS) for PostgreSQL announces Amazon RDS Extended Support minor versions 13.23-rds.20261112 ,12.22-rds.20261113, and 11.22-rds.20261202. Amazon RDS Extended Support provides up to three additional years of fixes for critical Common Vulnerabilities and Exposures (C",
+   "first": "2026-12-22T20:33:59.946Z",
+   "score": 0,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 user steps \"upgrade\""
+   ],
+   "status": "below",
+   "hash": "2378de85"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-custom-supports-latest-cumulative-update-gdr-microsoft-sql-server": {
+   "title": "Amazon RDS Custom now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-custom-supports-latest-cumulative-update-gdr-microsoft-sql-server/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-22T08:30:00.000Z",
+   "updated": null,
+   "summary": "Amazon Relational Database Service (Amazon RDS) Custom for SQL Server now supports the latest Cumulative Updates (CU) and General Distribution Release (GDR) updates for Microsoft SQL Server. This release includes support for SQL Server 2019 CU32+GDR KB5132745 (RDS version 15.00.4510.2.v1) and SQL Se",
+   "first": "2026-12-22T20:33:59.946Z",
+   "score": 3,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now supports\"",
+    "+2 user steps \"You can\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "b8e0b42a"
+  },
+  "https://machinelearning.apple.com/research/co-evolving-generative-retriever": {
+   "title": "It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning",
+   "link": "https://machinelearning.apple.com/research/co-evolving-generative-retriever",
+   "source": "apple-ml",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-22T00:00:00.000Z",
+   "updated": null,
+   "summary": "Retrieval is the first stage of modern search and advertising systems, selecting a candidate set from a large item universe for downstream ranking and auction. Recent work increasingly leverages LLMs to improve retrieval through query expansion, data synthesis, and retrieval-feedback training. Howev",
+   "first": "2026-12-22T20:33:59.946Z",
+   "score": -2,
+   "reasons": [
+    "-2 source apple-ml"
+   ],
+   "status": "below",
+   "hash": "186cc3b9"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge": {
+   "title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
+   "link": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/",
+   "source": "aws-ml-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-22T19:42:53.000Z",
+   "updated": null,
+   "summary": "Code LLMs do well on languages common in public data and poorly on those that aren't. This post covers a joint AWS and SAP engagement that post-trained Amazon Nova 2 Lite for ABAP and the SAP Ariba codebase using a two-stage continued pre-training and supervised fine-tuning recipe, with execution-ba",
+   "first": "2026-12-22T20:33:59.946Z",
+   "score": -3,
+   "reasons": [
+    "-3 source aws-ml-blog"
+   ],
+   "status": "below",
+   "hash": "2f034a6a"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey": {
+   "title": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey",
+   "link": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/",
+   "source": "aws-ml-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-22T19:38:45.000Z",
+   "updated": null,
+   "summary": "Learn how in-house legal teams can use the Harvey Legal AI connector in AWS Quick to get cited responses from Harvey Vaults and research knowledge sources, and combine them with business data. We walk through two agentic workflows, a cross-border tax memo and a clause review across agreements, then ",
+   "first": "2026-12-22T20:33:59.946Z",
+   "score": -3,
+   "reasons": [
+    "-3 source aws-ml-blog"
+   ],
+   "status": "below",
+   "hash": "bef95c61"
   }
  },
  "devices": {
@@ -13441,7 +13505,8 @@
    "outlets": [
     "ZDNet",
     "BleepingComputer",
-    "The Hacker News"
+    "The Hacker News",
+    "SecurityWeek"
    ],
    "techmeme": false,
    "category": "incident",
@@ -13449,7 +13514,7 @@
    "parkOnly": false,
    "last": "2026-12-22T14:59:22.000Z",
    "date": "2026-12-22T14:59:22.000Z",
-   "score": 11,
+   "score": 12,
    "post": "apple-ios-27-3-1-zero-day-update-what-to-do"
   },
   "security:palo alto|5d94fad6": {
