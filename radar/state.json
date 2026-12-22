@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-22T14:16:49.803Z",
+ "lastScan": "2026-12-22T14:44:04.053Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -10045,23 +10045,6 @@
    "slug": "linux-kernel-cve-2026-98432-tcp-uaf-patch-now",
    "resultAt": "2026-12-19T19:33:32.844Z"
   },
-  "https://mc.merill.net/message/MC1599509": {
-   "title": "MC1599509: Dynamics 365: Critical security updates and service disruption",
-   "link": "https://mc.merill.net/message/MC1599509",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-19T13:18:10.000Z",
-   "updated": null,
-   "summary": "We recently rolled out critical security updates across Dynamics 365 to help protect the service and customer environments. We apologize for the disruption these updates caused and recognize the impact that updates without advance notice can have on business operations. What happened? We applied cri",
-   "first": "2026-12-19T14:44:01.491Z",
-   "score": -2,
-   "reasons": [
-    "-2 source mc-merill"
-   ],
-   "status": "below",
-   "hash": "3725a359"
-  },
   "https://bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware": {
    "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
    "link": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
@@ -13012,10 +12995,12 @@
    "updated": null,
    "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
    "first": "2026-12-22T14:16:49.803Z",
-   "score": 2,
+   "score": 3,
    "reasons": [
     "+1 source deepmind-blog",
-    "+1 niche (agents)"
+    "+1 niche (agents)",
+    "+1 also on google-keyword",
+    "re-scored (was 2)"
    ],
    "status": "below",
    "hash": "5dd4df0b"
@@ -13054,6 +13039,42 @@
    ],
    "status": "below",
    "hash": "efae112e"
+  },
+  "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/holiday-how-to-part-2-swap-your-vpn-for-zero-trust-access-with/ba-p/4583091": {
+   "title": "Holiday how-to, Part 2: Swap your VPN for Zero Trust access with Microsoft Entra Suite",
+   "link": "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/holiday-how-to-part-2-swap-your-vpn-for-zero-trust-access-with/ba-p/4583091",
+   "source": "tc-entra",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-21T23:13:23.000Z",
+   "updated": null,
+   "summary": "Welcome to Part 2 of our holiday how-to series. If you missed it, start with Part 1 on least-privilege access . Start a Microsoft Entra Suite trial to build along over the break. A VPN puts people on the network, not on an app. Once someone connects, whether an employee or an attacker with stolen cr",
+   "first": "2026-12-22T14:44:04.053Z",
+   "score": 1,
+   "reasons": [
+    "+1 niche (entra)"
+   ],
+   "status": "below",
+   "hash": "57ce8ab8"
+  },
+  "https://changelog.shopify.com/posts/see-how-shoppers-interact-with-each-product-in-shopify-analytics": {
+   "title": "See how shoppers interact with each product in Shopify Analytics",
+   "link": "https://changelog.shopify.com/posts/see-how-shoppers-interact-with-each-product-in-shopify-analytics",
+   "source": "shopify-changelog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-22T14:30:00.000Z",
+   "updated": null,
+   "summary": "You can now see how shoppers interact with each product in your online store. Product sessions shows how many sessions viewed each product's page, added it to the cart, reached checkout with it, and bought it, so you can spot products that get attention but don't sell. A new product_sessions schema,",
+   "first": "2026-12-22T14:44:04.053Z",
+   "score": 2,
+   "reasons": [
+    "-2 source shopify-changelog",
+    "+2 launch \"You can now\"",
+    "+2 user steps \"You can\""
+   ],
+   "status": "below",
+   "hash": "6d79d5bd"
   }
  },
  "devices": {
