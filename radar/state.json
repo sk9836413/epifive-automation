@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-22T15:33:13.220Z",
+ "lastScan": "2026-12-22T16:33:16.297Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1496,35 +1496,6 @@
    "attempts": 1,
    "slug": "fake-github-windows-apps-clickfix-infostealer-what-to-do",
    "resultAt": "2026-12-07T23:33:16.144Z"
-  },
-  "https://research.meta.ai/blog/muse-ember-1-1": {
-   "title": "Meta launches Muse Ember 1.1, saying it is smarter across agents, coding, and multimodal work, at $0.07/1M input and $0.35/1M output tokens, 30% below Ember 1.0",
-   "link": "https://research.meta.ai/blog/muse-ember-1-1",
-   "source": "techmeme",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-08T16:21:14.000Z",
-   "summary": "Before release, we evaluated Muse Ember 1.1 under our Meta Superintelligence Scaling Framework, the same framework we apply …",
-   "first": "2026-12-08T16:25:16.872Z",
-   "score": 11,
-   "reasons": [
-    "+1 trending: Techmeme top headline, no reputable outlet named"
-   ],
-   "trending": {
-    "key": "milestone:meta",
-    "titles": [
-     "Meta launches Muse Ember 1.1, saying it is smarter across agents, coding, and multimodal work, at $0.07/1M input and $0.35/1M output tokens, 30% below Ember 1.0"
-    ],
-    "links": [
-     "https://research.meta.ai/blog/muse-ember-1-1"
-    ],
-    "outlets": [],
-    "techmeme": true
-   },
-   "trendDay": "2026-12-08",
-   "hash": "c6cb8186",
-   "status": "parked",
-   "parkedAt": "2026-12-08T16:25:16.872Z"
   },
   "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3": {
    "title": "Bringing Nano Banana 3 to Google Flow",
@@ -10040,44 +10011,6 @@
    "hash": "7637a4ab",
    "post": "vite-cve-2026-140097-sw-rpc-backdoor-what-to-do"
   },
-  "https://bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003": {
-   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-   "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-19T15:17:34.000Z",
-   "updated": null,
-   "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
-   "first": "2026-12-19T16:20:44.828Z",
-   "score": 5,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+3 incident \"breach\"",
-    "+2 large scale \"2.24 million\"",
-    "+1 user data or credentials exposed",
-    "-2 category (Security, Gaming)"
-   ],
-   "status": "below",
-   "hash": "883d72fb"
-  },
-  "https://intuit.com/blog/innovative-thinking/accounting-certifications": {
-   "title": "7 Accounting Certifications to Get in 2026",
-   "link": "https://www.intuit.com/blog/innovative-thinking/accounting-certifications/",
-   "source": "intuit-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-19T16:17:14.000Z",
-   "updated": null,
-   "summary": "Demand for qualified finance and accounting professionals is climbing. Yet, 84% of accounting and finance leaders say the industry is facing a talent shortage. And 77% report at least one hiring struggle in the last year. That gap doesn’t automatically translate to easier hiring. Some jobs require o",
-   "first": "2026-12-19T16:20:44.828Z",
-   "score": -2,
-   "reasons": [
-    "-2 source intuit-blog"
-   ],
-   "status": "below",
-   "hash": "42613403"
-  },
   "https://bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware": {
    "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
    "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
@@ -13080,6 +13013,105 @@
    "reasons": [],
    "status": "below",
    "hash": "d047de58"
+  },
+  "https://bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft": {
+   "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+   "link": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-22T15:36:47.000Z",
+   "updated": null,
+   "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
+   "first": "2026-12-22T16:33:16.297Z",
+   "score": 6,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+3 incident \"stolen\"",
+    "+1 user data or credentials exposed",
+    "contains claims: label them as claims",
+    "+1 category (Security)"
+   ],
+   "status": "below",
+   "hash": "3e079d74"
+  },
+  "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html": {
+   "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+   "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-22T14:53:38.000Z",
+   "updated": null,
+   "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been foun",
+   "first": "2026-12-22T16:33:16.297Z",
+   "score": 8,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"Hackers\"",
+    "+3 major platform (pypi)",
+    "+1 user data or credentials exposed",
+    "covered by /blog/microsoft-agent-framework-pypi-compromise-check-rotate"
+   ],
+   "status": "writing",
+   "hash": "82840e15",
+   "post": "microsoft-agent-framework-pypi-compromise-check-rotate",
+   "kind": "update",
+   "extra": false,
+   "taskAt": "2026-12-22T16:33:16.297Z",
+   "attempts": 1
+  },
+  "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq": {
+   "title": "GM is building its new in-car OnStar assistant with Google Cloud and Gemini",
+   "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+   "source": "google-keyword",
+   "topic": "how-to-tips",
+   "category": "launch",
+   "date": "2026-12-22T16:00:00.000Z",
+   "updated": null,
+   "summary": "GM is building its new OnStar AI Assistant with Google Cloud and Gemini to power smarter, context-aware vehicle controls. Find out how.",
+   "first": "2026-12-22T16:33:16.297Z",
+   "score": 3,
+   "reasons": [
+    "+3 niche (gemini, ai assistant)"
+   ],
+   "status": "below",
+   "hash": "2eee1c78"
+  },
+  "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust": {
+   "title": "Meet GPT-Ada, an AI model designed to keep working on tough problems",
+   "link": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
+   "source": "ms-source",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-21T15:55:46.000Z",
+   "updated": null,
+   "summary": "The post Meet GPT-Ada, an AI model designed to keep working on tough problems appeared first on Source .",
+   "first": "2026-12-22T16:33:16.297Z",
+   "score": -1,
+   "reasons": [
+    "-1 source ms-source"
+   ],
+   "status": "below",
+   "hash": "d0262082"
+  },
+  "https://salesforce.com/blog/agent-swarm": {
+   "title": "More Agents, Better Results? What Makes AI Agent Teams Effective",
+   "link": "https://www.salesforce.com/blog/agent-swarm/",
+   "source": "salesforce-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-22T16:17:37.000Z",
+   "updated": null,
+   "summary": "More AI agents don’t automatically make a better team. What matters is whether there’s meaningful work to share and whether agents can effectively build on each other’s contributions. The Rise of Agent Swarms…",
+   "first": "2026-12-22T16:33:16.297Z",
+   "score": 0,
+   "reasons": [
+    "-1 source salesforce-blog",
+    "+1 niche (agents)"
+   ],
+   "status": "below",
+   "hash": "8e9aec7e"
   }
  },
  "devices": {
@@ -13397,9 +13429,9 @@
    "outlets": [
     "Engadget",
     "ZDNet",
+    "The Register",
     "BleepingComputer",
-    "The Hacker News",
-    "SecurityWeek"
+    "The Hacker News"
    ],
    "techmeme": false,
    "category": "incident",
