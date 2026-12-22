@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-22T00:30:52.451Z",
+ "lastScan": "2026-12-22T01:30:55.562Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1496,50 +1496,6 @@
    "attempts": 1,
    "slug": "fake-github-windows-apps-clickfix-infostealer-what-to-do",
    "resultAt": "2026-12-07T23:33:16.144Z"
-  },
-  "https://microsoft.com/microsoft-365/roadmap?id=582698": {
-   "title": "Microsoft Purview: DLP for Microsoft Foundry agents",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582698",
-   "source": "m365-roadmap",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-08T00:19:29.000Z",
-   "updated": "2026-12-08T00:19:29.000Z",
-   "summary": "Admins can now use Microsoft Purview Data Loss Prevention (DLP) to protect sensitive data in interactions with agents built in Microsoft Foundry. Create a DLP policy for the Agents location, scope it to specific agents, and block sensitive information in user prompts, agent responses, and supported ",
-   "first": "2026-12-08T01:23:00.649Z",
-   "score": -2,
-   "reasons": [
-    "-1 source m365-roadmap",
-    "+2 niche (defender, agents)",
-    "+2 user steps \"Admins can\"",
-    "-5 category (In development, General Availability, Preview)",
-    "backlog purview-dlp-copilot-prompts-sensitive-info",
-    "covered by /blog/purview-dlp-microsoft-365-copilot"
-   ],
-   "status": "duplicate",
-   "hash": "db7ea0bb",
-   "backlog": "purview-dlp-copilot-prompts-sensitive-info",
-   "post": "purview-dlp-microsoft-365-copilot"
-  },
-  "https://microsoft.com/microsoft-365/roadmap?id=573289": {
-   "title": "Microsoft Copilot (Microsoft 365): Dataverse Data Available in Agent Builder Declarative Agents",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=573289",
-   "source": "m365-roadmap",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-08T00:18:46.000Z",
-   "updated": "2026-12-08T00:18:46.000Z",
-   "summary": "Makers can now select Power Apps and Dynamics 365 data as a knowledge data source when creating and editing Declarative Agents built in Agent Builder. GA date: November CY2026 Preview date: September CY2026",
-   "first": "2026-12-08T01:23:00.649Z",
-   "score": 6,
-   "reasons": [
-    "-1 source m365-roadmap",
-    "+4 niche (copilot, microsoft 365, agent)",
-    "+2 launch \"Available in\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "852ea80e"
   },
   "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp": {
    "title": "Introducing Scam Alert on WhatsApp",
@@ -10123,77 +10079,6 @@
    "status": "below",
    "hash": "3f0abbab"
   },
-  "https://openai.com/business/customer-stories/abundance-wealth-counselors": {
-   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-   "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-   "source": "openai-news",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-18T00:00:00.000Z",
-   "updated": null,
-   "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-   "first": "2026-12-19T00:43:59.693Z",
-   "score": 4,
-   "reasons": [
-    "+2 source openai-news",
-    "+4 niche (chatgpt, codex)",
-    "-2 category (none)"
-   ],
-   "status": "below",
-   "hash": "9714bd3c"
-  },
-  "https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta": {
-   "title": "Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files",
-   "link": "https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/",
-   "source": "kubernetes-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-18T18:30:00.000Z",
-   "updated": null,
-   "summary": "With the recent release Kubernetes v1.38, file user ownership (UID) fields for configMap , secret , downwardAPI and projected volumes were promoted to beta. This feature is enabled by default via the AtomicWriteVolumeUserFields feature gate. The problem Many popular software requires strict file own",
-   "first": "2026-12-19T00:43:59.693Z",
-   "score": 0,
-   "reasons": [
-    "-2 source kubernetes-blog",
-    "+2 user steps \"Configure\""
-   ],
-   "status": "below",
-   "hash": "5a2551c4"
-  },
-  "https://crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp": {
-   "title": "Investigate AI Threats with Falcon Guardian and CrowdStrike MCP",
-   "link": "https://www.crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp/",
-   "source": "crowdstrike-blog",
-   "topic": "security-identity",
-   "category": "launch",
-   "date": "2026-12-18T06:00:00.000Z",
-   "updated": null,
-   "summary": "",
-   "first": "2026-12-19T01:18:13.505Z",
-   "score": -1,
-   "reasons": [
-    "-1 source crowdstrike-blog"
-   ],
-   "status": "below",
-   "hash": "69800705"
-  },
-  "https://intuit.com/blog/innovative-thinking/accounting-major": {
-   "title": "What Is an Accounting Major?",
-   "link": "https://www.intuit.com/blog/innovative-thinking/accounting-major/",
-   "source": "intuit-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-19T00:53:47.000Z",
-   "updated": null,
-   "summary": "An accounting major is a degree program built around core accounting principles, along with taxes, auditing, financial analysis, and financial reporting. It gives you the skills to help people and businesses manage their finances and make strategic decisions. Graduates work across nearly every indus",
-   "first": "2026-12-19T01:18:13.505Z",
-   "score": -2,
-   "reasons": [
-    "-2 source intuit-blog"
-   ],
-   "status": "below",
-   "hash": "c3183d2a"
-  },
   "https://anthropic.com/news/expanding-safeguards-ai-research": {
    "title": "Expanding our safeguards on AI research",
    "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
@@ -12721,6 +12606,42 @@
    "status": "below",
    "hash": "a3ff54eb",
    "story": "ai:gpt-6.2:release"
+  },
+  "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra": {
+   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "source": "openai-news",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-21T00:00:00.000Z",
+   "updated": null,
+   "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+   "first": "2026-12-22T01:30:55.562Z",
+   "score": 2,
+   "reasons": [
+    "+2 source openai-news"
+   ],
+   "status": "below",
+   "hash": "8933016d"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=583099": {
+   "title": "Microsoft Copilot (Microsoft 365): Cowork for GCC High",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583099",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-22T00:03:26.000Z",
+   "updated": "2026-12-22T00:03:26.000Z",
+   "summary": "Copilot Cowork makes it easy to delegate work. Describe the outcome you want and Cowork automatically grounds the work in your emails, meetings, messages, files, and data. GA date: January CY2027",
+   "first": "2026-12-22T01:30:55.562Z",
+   "score": -1,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+4 niche (copilot, microsoft 365)",
+    "-4 category (In development, General Availability, GCC High)"
+   ],
+   "status": "below",
+   "hash": "16aec477"
   }
  },
  "devices": {
@@ -12890,8 +12811,8 @@
    "category": "launch",
    "topic": "ai-automation",
    "parkOnly": false,
-   "last": "2026-12-21T20:00:48.000Z",
-   "date": "2026-12-21T20:00:48.000Z",
+   "last": "2026-12-21T19:42:34.000Z",
+   "date": "2026-12-21T19:42:34.000Z",
    "score": 11,
    "ref": "https://anthropic.com/news/expanding-safeguards-ai-research"
   },
