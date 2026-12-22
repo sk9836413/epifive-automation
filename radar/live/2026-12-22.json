@@ -2,7 +2,7 @@
  "date": "2026-12-22",
  "title": "Tech news today, 22 December 2026",
  "published": "2026-12-21T19:29:46.309Z",
- "updated": "2026-12-22T02:30:48.616Z",
+ "updated": "2026-12-22T03:30:57.916Z",
  "items": [
   {
    "id": "16cbbd9b",
@@ -636,7 +636,63 @@
    "ai": null,
    "score": 4,
    "story": null
+  },
+  {
+   "id": "4bb9d16f",
+   "key": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+   "time": "2026-12-22T02:39:40.000Z",
+   "seen": "2026-12-22T03:30:57.916Z",
+   "kind": "security",
+   "tier": 1,
+   "headline": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+   "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database. The iPhone maker said the issue was addressed by restricting",
+   "lines": [
+    "Reported by The Hacker News: Apple on Monday released a new version of iOS and iPadOS to address a security flaw that Apple said may have been exploited in sophisticated attacks.",
+    "The flaw, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when a maliciously crafted SQLite database is processed.",
+    "IT teams managing iPhone and iPad devices may want to review the update and its deployment plans, since the flaw may already have been exploited."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 12,
+   "story": null
+  },
+  {
+   "id": "fe4defba",
+   "key": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+   "time": "2026-12-22T02:26:28.000Z",
+   "seen": "2026-12-22T03:30:57.916Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+   "summary": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual activity,\" Click said in an alert. \"We are treating this matter as a high priority and are working",
+   "lines": [
+    "Reported by The Hacker News: Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of unauthorized abuse of customer application secrets.",
+    "Click said in an alert that the platform was taken offline as a precaution while its technical teams investigate and assess unusual activity, and that it is treating the matter as a high priority.",
+    "The headline reports the abuse spans 18 tenants, so business users and IT teams with Click or ClickDimensions integrations may want to check the application secrets connected to the service."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "21 technology updates from official sources, updated hourly: Anthropic debuts new models with controversial restrictions on AI research; Meta launches Muse Network, letting users' personal AI agents work together; Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Micro"
+ "description": "23 technology updates from official sources, updated hourly: Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks; Anthropic debuts new models with controversial restrictions on AI research; Meta launches Muse Network, letting users' personal AI agents work toget"
 }
