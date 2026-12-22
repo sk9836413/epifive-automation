@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-22T05:44:03.013Z",
+ "lastScan": "2026-12-22T06:31:22.699Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1496,25 +1496,6 @@
    "attempts": 1,
    "slug": "fake-github-windows-apps-clickfix-infostealer-what-to-do",
    "resultAt": "2026-12-07T23:33:16.144Z"
-  },
-  "https://zoho.com/blog/general/update_on_ruby_vulnerability%28cve-2026-132825%29.html": {
-   "title": "Update on Ruby vulnerability (CVE-2026-132825)",
-   "link": "https://www.zoho.com/blog/general/update_on_ruby_vulnerability%28cve-2026-132825%29.html",
-   "source": "zoho-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-07T20:01:23.000Z",
-   "updated": null,
-   "summary": "Overview On November 18, 2026, Ruby released security updates for CVE-2026-132825 (Ruby2Shell/GHSA-34m4-m9fh-gqp5), a critical one-byte heap buffer overflow in Ruby’s string case-conversion logic when handling crafted single-byte encodings (such as ISO-8859-1 or Windows-1252), which can lead to memo",
-   "first": "2026-12-08T06:23:40.851Z",
-   "score": 1,
-   "reasons": [
-    "+1 niche (windows)",
-    "covered by /blog/cert-flag-high-severity-vulnerability-egov-digit"
-   ],
-   "status": "duplicate",
-   "hash": "9e31ae3f",
-   "post": "cert-flag-high-severity-vulnerability-egov-digit"
   },
   "https://bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers": {
    "title": "Australia Post discloses data breach affecting 5 million customers",
@@ -10120,36 +10101,6 @@
    "slug": "office-2016-insert-online-video-retirement",
    "resultAt": "2026-12-20T18:52:34.536Z"
   },
-  "https://zoho.com/blog/marketplace/app-spotlight-twilio-connect-for-zoho-crm.html": {
-   "title": "App Spotlight: Twilio Connect for Zoho CRM",
-   "link": "https://www.zoho.com/blog/marketplace/app-spotlight-twilio-connect-for-zoho-crm.html",
-   "source": "zoho-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-18T13:59:57.000Z",
-   "updated": null,
-   "summary": "Twilio Connect brings two-way Twilio SMS into Zoho CRM. Sales and support teams text leads, contacts, and deals from the record page, with every message logged against the right record. Get the extensionBusiness needsCustomers answer a text far faster than an email or a missed call, so many teams al",
-   "first": "2026-12-19T06:18:56.365Z",
-   "score": 0,
-   "reasons": [],
-   "status": "below",
-   "hash": "62deb3c5"
-  },
-  "https://zoho.com/blog/marketplace/app-spotlight-time-tracking-for-zoho-crm.html": {
-   "title": "App Spotlight: Time Tracking for Zoho CRM",
-   "link": "https://www.zoho.com/blog/marketplace/app-spotlight-time-tracking-for-zoho-crm.html",
-   "source": "zoho-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-18T13:36:58.000Z",
-   "updated": null,
-   "summary": "Time Tracking for Zoho CRM lets teams track billable time on Deals, Leads, Contacts, and Accounts when enabled, with hourly rates, billing, and reports built in. No separate app needed.Get the extensionBusiness needsService teams, agencies, and consultants do their client work inside Zoho CRM, but t",
-   "first": "2026-12-19T06:18:56.365Z",
-   "score": 0,
-   "reasons": [],
-   "status": "below",
-   "hash": "d05b5608"
-  },
   "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html": {
    "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
    "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
@@ -12687,6 +12638,96 @@
    ],
    "status": "below",
    "hash": "125e1184"
+  },
+  "https://zoho.com/blog/marketplace/app-spotlight-springverify-for-zoho-people.html": {
+   "title": "App Spotlight: SpringVerify for Zoho People",
+   "link": "https://www.zoho.com/blog/marketplace/app-spotlight-springverify-for-zoho-people.html",
+   "source": "zoho-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-21T17:01:42.000Z",
+   "updated": null,
+   "summary": "App Spotlight brings you hand-picked solutions that enhance your Zoho apps and tools. Visit Zoho Marketplace to explore all of our apps, integrations, and extensions.Seamlessly collect and validate your employee's documents right within Zoho People with SpringVerify, an AI-first background verificat",
+   "first": "2026-12-22T06:31:22.699Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "f9a0c184"
+  },
+  "https://tallysolutions.com/accounting/security-deposit-accounting-entries-refunds-india": {
+   "title": "Security Deposit Accounting in India: Journal Entries, Refunds and Financial Statement Treatment",
+   "link": "https://tallysolutions.com/accounting/security-deposit-accounting-entries-refunds-india/",
+   "source": "tally-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-22T06:24:09.000Z",
+   "updated": null,
+   "summary": "Your landlord requests a 6-months’ rental payment as a deposit. Now you must decide whether to categorise this as an expense. Unfortunately, many people incorrectly do this and so affect their profits. India recorded 83.3 million sq ft of gross office leasing in 2025, according to JLL, so deposits a",
+   "first": "2026-12-22T06:31:22.699Z",
+   "score": -1,
+   "reasons": [
+    "-2 source tally-blog",
+    "+1 plans/price/availability \"India\""
+   ],
+   "status": "below",
+   "hash": "dc7de249"
+  },
+  "https://tallysolutions.com/accounting/warranty-accounting-expenses-provisions-replacement-stock-india": {
+   "title": "Warranty Accounting in India: Recording Warranty Expenses, Provisions and Replacement Stock",
+   "link": "https://tallysolutions.com/accounting/warranty-accounting-expenses-provisions-replacement-stock-india/",
+   "source": "tally-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-22T06:19:57.000Z",
+   "updated": null,
+   "summary": "India’s extended warranty market was worth USD 4.40 billion in 2025. Each of these warranties has an associated cost which must be accounted for. As soon as you sell with a warranty in place, you are liable for future repair costs. This article explains how warranty accounting in India works. It des",
+   "first": "2026-12-22T06:31:22.699Z",
+   "score": 1,
+   "reasons": [
+    "-2 source tally-blog",
+    "+2 user steps \"how to\"",
+    "+1 plans/price/availability \"India\""
+   ],
+   "status": "below",
+   "hash": "2822a447"
+  },
+  "https://tallysolutions.com/accounting/sales-commission-accounting-calculation-entries-tds-gst-india": {
+   "title": "Sales Commission Accounting in India: Calculation, Journal Entries, TDS and GST Considerations",
+   "link": "https://tallysolutions.com/accounting/sales-commission-accounting-calculation-entries-tds-gst-india/",
+   "source": "tally-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-22T06:13:55.000Z",
+   "updated": null,
+   "summary": "According to a Salesforce survey in March 2026, Indian sales staff only spend 41% of their time selling. Focusing on commission is not effective. Here is a straightforward explanation of sales commission accounting in India, including how to calculate, the relevant journal entries and the effect of ",
+   "first": "2026-12-22T06:31:22.699Z",
+   "score": 1,
+   "reasons": [
+    "-2 source tally-blog",
+    "+2 user steps \"how to\"",
+    "+1 plans/price/availability \"India\""
+   ],
+   "status": "below",
+   "hash": "50fb3491"
+  },
+  "https://tallysolutions.com/accounting/consignment-accounting-entries-consignor-consignee-india": {
+   "title": "Consignment accounting in India: Entries and responsibilities for consignor and consignee",
+   "link": "https://tallysolutions.com/accounting/consignment-accounting-entries-consignor-consignee-india/",
+   "source": "tally-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-22T05:46:34.000Z",
+   "updated": null,
+   "summary": "Consignment accounting in India records goods that a consignor sends to an agent, the consignee, to sell on its behalf. According to GSTN data, India generated a record 156.21 million e-way bills (electronic permits for moving goods worth over ₹50,000) in October 2026, up 23.14% year-on-year. As mor",
+   "first": "2026-12-22T06:31:22.699Z",
+   "score": 0,
+   "reasons": [
+    "-2 source tally-blog",
+    "+1 niche (agent)",
+    "+1 plans/price/availability \"India\""
+   ],
+   "status": "below",
+   "hash": "da3de9bb"
   }
  },
  "devices": {
