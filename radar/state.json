@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-22T23:14:41.835Z",
+ "lastScan": "2026-12-22T23:44:03.977Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1519,26 +1519,6 @@
    "attempts": 1,
    "slug": "patch-tuesday-december-2026",
    "resultAt": "2026-12-08T19:36:32.325Z"
-  },
-  "https://workspaceupdates.googleblog.com/2026/12/google-meet-now-supports-sending-1080p-HD-video-from-Android-based-meeting-room-hardware-by-Logitech.html": {
-   "title": "Google Meet now supports sending 1080p HD video from Android-based meeting room hardware by Logitech",
-   "link": "http://workspaceupdates.googleblog.com/2026/12/google-meet-now-supports-sending-1080p-HD-video-from-Android-based-meeting-room-hardware-by-Logitech.html",
-   "source": "workspace-updates",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-08T22:33:40.411Z",
-   "updated": "2026-12-08T22:33:40.411Z",
-   "summary": "We previously launched support for sending full HD video (1080p) in Meet from room hardware based on ChromeOS . We’re gradually extending that capability to Google Meet room hardware based on Android. This release brings full HD video to Android-based Logitech devices running Meet. Google Meet will ",
-   "first": "2026-12-08T23:26:54.148Z",
-   "score": 7,
-   "reasons": [
-    "+1 source workspace-updates",
-    "+3 niche (android, google meet)",
-    "+2 launch \"now supports\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "69ec7c8e"
   },
   "https://ai.google.dev/gemini-api/docs/changelog#2026-12-08-managed-agents-dashboard-in-google-ai-studio": {
    "title": "Managed Agents Dashboard in Google AI Studio",
@@ -13350,6 +13330,25 @@
    ],
    "status": "below",
    "hash": "8e9a3fe6"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai": {
+   "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+   "link": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+   "source": "aws-ml-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-22T23:26:22.000Z",
+   "updated": null,
+   "summary": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces. With Amazon Bedrock AgentCore optimization and Amazon SageMaker AI multi-turn reinforcement learning, Zuora raised P2 incident recall from 45.3% to 93.3% on live sh",
+   "first": "2026-12-22T23:44:03.977Z",
+   "score": 0,
+   "reasons": [
+    "-3 source aws-ml-blog",
+    "+3 niche (claude, agent)"
+   ],
+   "status": "below",
+   "hash": "1a7ad9d5",
+   "story": "ai:claude sonnet 4.5:release"
   }
  },
  "devices": {
@@ -13644,7 +13643,8 @@
    "outlets": [
     "Reuters",
     "ZDNet",
-    "BleepingComputer"
+    "BleepingComputer",
+    "The Hacker News"
    ],
    "techmeme": false,
    "category": "incident",
@@ -13652,7 +13652,7 @@
    "parkOnly": false,
    "last": "2026-12-22T20:37:32.000Z",
    "date": "2026-12-22T20:37:32.000Z",
-   "score": 11,
+   "score": 12,
    "post": "apple-ios-27-3-1-zero-day-update-what-to-do"
   },
   "security:palo alto|5d94fad6": {

@@ -2,7 +2,7 @@
  "date": "2026-12-23",
  "title": "Tech news today, 23 December 2026",
  "published": "2026-12-22T18:44:02.029Z",
- "updated": "2026-12-22T22:34:23.304Z",
+ "updated": "2026-12-22T23:44:03.977Z",
  "items": [
   {
    "id": "0a2f9bf7",
@@ -294,7 +294,39 @@
    "ai": null,
    "score": 8,
    "story": null
+  },
+  {
+   "id": "e3b7b8c9",
+   "key": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai",
+   "time": "2026-12-22T23:26:22.000Z",
+   "seen": "2026-12-22T23:44:03.977Z",
+   "kind": "ai-model",
+   "tier": 2,
+   "headline": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+   "summary": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces. With Amazon Bedrock AgentCore optimization and Amazon SageMaker AI multi-turn reinforcement learning, Zuora raised P2 incident recall from 45.3% to 93.3% on live shadow traffic, with no human-labeled data required.",
+   "lines": [
+    "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces.",
+    "Using Amazon Bedrock AgentCore optimization and Amazon SageMaker AI multi-turn reinforcement learning, Zuora raised P2 incident recall from 45.3% to 93.3% on live shadow traffic, with no human-labeled data required.",
+    "For IT teams, this shows how production AI agents can be tuned from their own operational traces without manual labeling."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "AWS Machine Learning Blog",
+    "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/"
+   },
+   "sourceId": "aws-ml-blog",
+   "sourceMax": 2,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": {
+    "model": "Claude Sonnet 4.5",
+    "kind": "release"
+   },
+   "score": 3,
+   "story": "ai:claude sonnet 4.5:release"
   }
  ],
- "description": "10 technology updates from official sources, updated hourly: The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra; Nvidia CEO Jensen Huang says company has drawn up a succession plan for emergencies | Hindustan Times; New Demon Cookies Phishing Kit Enables Microsoft 365 Account Tak"
+ "description": "11 technology updates from official sources, updated hourly: The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra; Nvidia CEO Jensen Huang says company has drawn up a succession plan for emergencies | Hindustan Times; New Demon Cookies Phishing Kit Enables Microsoft 365 Account Tak"
 }
