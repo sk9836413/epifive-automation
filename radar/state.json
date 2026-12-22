@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-22T20:33:59.946Z",
+ "lastScan": "2026-12-22T21:34:20.177Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1519,26 +1519,6 @@
    "attempts": 1,
    "slug": "patch-tuesday-december-2026",
    "resultAt": "2026-12-08T19:36:32.325Z"
-  },
-  "https://microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent": {
-   "title": "ClickFix campaign targets crypto users with AI coding agent",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
-   "source": "ms-security-blog",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-08T19:31:32.000Z",
-   "updated": null,
-   "summary": "Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that deploys a malicious browser extension and abuses a legitimate AI coding agent to steal data. The post ClickFix campaign targets crypto users with AI coding agent appeared first on Microsoft Security Blog",
-   "first": "2026-12-08T21:26:15.720Z",
-   "score": 4,
-   "reasons": [
-    "+3 incident \"steal\"",
-    "+1 user data or credentials exposed",
-    "covered by /blog/docker-sandboxes-cve-2026-136998-api-key-check"
-   ],
-   "status": "duplicate",
-   "hash": "78dc5946",
-   "post": "docker-sandboxes-cve-2026-136998-api-key-check"
   },
   "https://ivanti.com/blog/december-2026-patch-tuesday": {
    "title": "December 2026 Patch Tuesday",
@@ -12993,10 +12973,12 @@
    "updated": null,
    "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
    "first": "2026-12-22T19:33:51.947Z",
-   "score": 3,
+   "score": 4,
    "reasons": [
     "+2 source openai-news",
-    "+1 niche (openai)"
+    "+1 niche (openai)",
+    "+1 also on techmeme",
+    "re-scored (was 3)"
    ],
    "status": "below",
    "hash": "d9d9dd23"
@@ -13193,6 +13175,88 @@
    ],
    "status": "below",
    "hash": "bef95c61"
+  },
+  "https://netgate.com/blog/netgate-in-2026-a-year-of-upstream-work-in-freebsd-and-vpp": {
+   "title": "Netgate in 2026: A Year of Upstream Work in FreeBSD and VPP",
+   "link": "https://www.netgate.com/blog/netgate-in-2026-a-year-of-upstream-work-in-freebsd-and-vpp",
+   "source": "netgate-blog",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-22T21:09:37.000Z",
+   "updated": null,
+   "summary": "Every year we put engineers to work on the open source projects underneath our products. pfSense ® software runs on FreeBSD. TNSR ® software runs on VPP, the FD.io Vector Packet Processor, and uses Clixon for its management plane. When we fix a bug or add a feature in one of these projects, we send ",
+   "first": "2026-12-22T21:34:20.177Z",
+   "score": -1,
+   "reasons": [
+    "-1 source netgate-blog"
+   ],
+   "status": "below",
+   "hash": "ec929197"
+  },
+  "https://blog.cloudflare.com/autonomous-waf": {
+   "title": "Introducing Autonomous WAF: The attack is in the pattern",
+   "link": "https://blog.cloudflare.com/autonomous-waf/",
+   "source": "cloudflare-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-22T20:50:57.000Z",
+   "updated": null,
+   "summary": "AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a rule to stop them. It’s available in closed beta and will be an optional feature of Cloudflare WAF.",
+   "first": "2026-12-22T21:34:20.177Z",
+   "score": 3,
+   "reasons": [
+    "-1 source cloudflare-blog",
+    "+1 niche (agents)",
+    "+2 launch \"Introducing\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "8f566a27"
+  },
+  "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1": {
+   "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
+   "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+   "source": "cisco-psirt",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-21T21:31:42.000Z",
+   "updated": null,
+   "summary": "On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9.5 through 1.31.8 and is fixed in releases 1.31.9 (mainline) and 1.30.7 (stable). These vulnerabilit",
+   "first": "2026-12-22T21:34:20.177Z",
+   "score": 8,
+   "reasons": [
+    "-1 source cisco-psirt",
+    "+2 vulnerability \"Vulnerabilities\"",
+    "+5 critical flaw in widely used software \"nginx\" / \"critical\"",
+    "+2 user action \"fix\"",
+    "covered by /blog/cisco-expressway-cve-2026-76466-exploited-patch"
+   ],
+   "status": "writing",
+   "hash": "b46c307f",
+   "post": "cisco-expressway-cve-2026-76466-exploited-patch",
+   "kind": "update",
+   "extra": false,
+   "taskAt": "2026-12-22T21:34:20.177Z",
+   "attempts": 1
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/multi-party-approval-primary-email": {
+   "title": "AWS Organizations now protects primary email with multi-party approval",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/multi-party-approval-primary-email/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-22T08:00:00.000Z",
+   "updated": null,
+   "summary": "AWS Organizations now supports Multi-party approval for changes to the primary email address of your organizations’s management account. Until now, only the root user could change this email address, so whoever held the root user credentials could change it alone. With this launch, customers can ini",
+   "first": "2026-12-22T21:34:20.177Z",
+   "score": 2,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now supports\"",
+    "+2 user steps \"configure\""
+   ],
+   "status": "below",
+   "hash": "23abec29"
   }
  },
  "devices": {
@@ -13493,20 +13557,22 @@
     "Apple's latest OS updates fix security flaw that 'may have been exploited'",
     "Apple patches MobileBackup zero-day flaw exploited in attacks",
     "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-    "Apple just patched a zero-day flaw tied to targeted attacks – update ASAP"
+    "Apple just patched a zero-day flaw tied to targeted attacks – update ASAP",
+    "Apple has plugged an iPhone zero-day that may have been used in 'highly targeted' attacks."
    ],
    "links": [
     "https://www.engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited/",
     "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
     "https://news.google.com/rss/articles/CBMid0FVX3lxTE1FLW5KQWhmdVAtMW92MXAyUFJyYmxrR25janVacVR1QUJMcG84WEthekxMQ0FpOWRldTN1cmtIM3FiQW13SXN3VHNCT3Rod0JXak9jeTB2N1ppVDhvVlhkVml1OXJqRUNJS0I5a1NOaHJleGYxRk0w?oc=5",
-    "https://www.zdnet.com/tech/apple-ios-27-3-1-zero-day-patch/"
+    "https://www.zdnet.com/tech/apple-ios-27-3-1-zero-day-patch/",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTGNqZGsxakpRbGl3YVZrVVhIZ1hNWDhHYjRDY3NWQUtRNWJrVHhIU2lsRUV1c2tvU05PeElGaUMybUdzYjdHR09WNVdYczZFRWR0OS1tN1NCb3RjYjlLY0laZ0NJVHp4am8wZHd4UDlnQmtNLWl0TGczUVlBRWlpbXA4Zkh5ZTZnb0praTEyNDBBSGdlMTZlYzNGLWtuODFYWkNpcWpjaHZSeFlmOEl1bWI2Zy1POXJqenFaZEFn?oc=5"
    ],
    "link": "https://www.zdnet.com/tech/apple-ios-27-3-1-zero-day-patch/",
    "outlets": [
+    "Reuters",
     "ZDNet",
-    "BleepingComputer",
-    "The Hacker News",
-    "SecurityWeek"
+    "The Register",
+    "BleepingComputer"
    ],
    "techmeme": false,
    "category": "incident",

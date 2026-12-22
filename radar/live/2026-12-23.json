@@ -2,7 +2,7 @@
  "date": "2026-12-23",
  "title": "Tech news today, 23 December 2026",
  "published": "2026-12-22T18:44:02.029Z",
- "updated": "2026-12-22T20:33:59.946Z",
+ "updated": "2026-12-22T21:34:20.177Z",
  "items": [
   {
    "id": "0a2f9bf7",
@@ -211,7 +211,63 @@
    "ai": null,
    "score": 11,
    "story": "trend:leadership:nvidia"
+  },
+  {
+   "id": "99942b86",
+   "key": "https://blog.cloudflare.com/autonomous-waf",
+   "time": "2026-12-22T20:50:57.000Z",
+   "seen": "2026-12-22T21:34:20.177Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Introducing Autonomous WAF: The attack is in the pattern",
+   "summary": "AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a rule to stop them. It’s available in closed beta and will be an optional feature of Cloudflare WAF.",
+   "lines": [
+    "Cloudflare introduced Autonomous WAF, which monitors a zone's traffic behavior over minutes to spot attack campaigns and anomalies, then recommends a rule to stop them.",
+    "Autonomous WAF is in closed beta and will be an optional feature of Cloudflare WAF.",
+    "It targets AI agent probes that look harmless one request at a time, which can be hard for IT teams to catch with single-request checks."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Cloudflare Blog",
+    "url": "https://blog.cloudflare.com/autonomous-waf/"
+   },
+   "sourceId": "cloudflare-blog",
+   "sourceMax": 4,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "2ede5e3a",
+   "key": "https://bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data",
+   "time": "2026-12-22T21:25:12.000Z",
+   "seen": "2026-12-22T21:34:20.177Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+   "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
+   "lines": [
+    "Reported by BleepingComputer: Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies.",
+    "Businesses and IT teams that rely on Microsoft cloud partners may want to review how their partners' CSP management environments are secured."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "7 technology updates from official sources, updated hourly: The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra; Nvidia CEO Jensen Huang says company has drawn up a succession plan for emergencies | Hindustan Times; New Demon Cookies Phishing Kit Enables Microsoft 365 Account Take"
+ "description": "9 technology updates from official sources, updated hourly: The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra; Nvidia CEO Jensen Huang says company has drawn up a succession plan for emergencies | Hindustan Times; New Demon Cookies Phishing Kit Enables Microsoft 365 Account Take"
 }
