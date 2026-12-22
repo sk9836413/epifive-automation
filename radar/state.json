@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-22T17:33:27.233Z",
+ "lastScan": "2026-12-22T18:12:24.541Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -12055,9 +12055,11 @@
    "updated": null,
    "summary": "Samsung Electronics today unveiled its 2027 soundbar lineup, announcing new models ahead of CES® 2027. The lineup is led by the HW-Q1000J, which introduces dedicated bottom audio channels that complement surround and overhead sound to create a three-layer listening experience. The new 13.2.4-channel",
    "first": "2026-12-22T02:30:48.616Z",
-   "score": 2,
+   "score": 3,
    "reasons": [
-    "+2 launch \"introduces\""
+    "+2 launch \"introduces\"",
+    "+1 also on gnews-tech",
+    "re-scored (was 2)"
    ],
    "status": "below",
    "hash": "af7f5ab"
@@ -13109,6 +13111,42 @@
    ],
    "status": "below",
    "hash": "3f043922"
+  },
+  "https://techcommunity.microsoft.com/t5/microsoft-defender-blog/protect-against-agentic-offensive-frameworks-with-microsoft/ba-p/4583399": {
+   "title": "Protect against Agentic Offensive Frameworks with Microsoft Defender and Microsoft Perception",
+   "link": "https://techcommunity.microsoft.com/t5/microsoft-defender-blog/protect-against-agentic-offensive-frameworks-with-microsoft/ba-p/4583399",
+   "source": "tc-defender-xdr",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-22T02:08:20.000Z",
+   "updated": null,
+   "summary": "Agentic offensive frameworks (AOFs) are changing the speed and scale at which cyberattacks unfold. These frameworks use AI agents to autonomously identify vulnerabilities, exploit systems, steal credentials, and move laterally across environments, executing attack stages in minutes and operating aro",
+   "first": "2026-12-22T18:12:24.541Z",
+   "score": 2,
+   "reasons": [
+    "+2 niche (defender, agents)"
+   ],
+   "status": "below",
+   "hash": "efbf4fef"
+  },
+  "https://changelog.shopify.com/posts/chargeback-reports-now-use-the-unified-disputes-dataset": {
+   "title": "Chargeback reports now use the unified Disputes dataset",
+   "link": "https://changelog.shopify.com/posts/chargeback-reports-now-use-the-unified-disputes-dataset",
+   "source": "shopify-changelog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-22T17:00:00.000Z",
+   "updated": null,
+   "summary": "All chargeback metrics are now available in the Disputes dataset in Shopify Analytics, bringing chargebacks and inquiries together in one place. Default Shopify reports: Shopify's built-in chargeback reports ( Chargeback rate , Rolling 90-day chargeback rate (NDRP) , Chargeback rate (fraud) , and Ch",
+   "first": "2026-12-22T18:12:24.541Z",
+   "score": 1,
+   "reasons": [
+    "-2 source shopify-changelog",
+    "+1 niche (fraud)",
+    "+2 launch \"now available\""
+   ],
+   "status": "below",
+   "hash": "66b120f6"
   }
  },
  "devices": {
