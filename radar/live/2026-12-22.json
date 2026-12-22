@@ -2,7 +2,7 @@
  "date": "2026-12-22",
  "title": "Tech news today, 22 December 2026",
  "published": "2026-12-21T19:29:46.309Z",
- "updated": "2026-12-22T09:31:50.881Z",
+ "updated": "2026-12-22T10:31:59.246Z",
  "items": [
   {
    "id": "16cbbd9b",
@@ -812,7 +812,92 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "a09dbe6d",
+   "key": "https://news.samsung.com/global/samsung-to-unveil-new-bespoke-ai-appliances-designed-to-make-better-use-of-space-and-time-at-ces-2027",
+   "time": "2026-12-22T10:31:59.246Z",
+   "seen": "2026-12-22T10:31:59.246Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Samsung To Unveil New Bespoke AI Appliances Designed To Make Better Use of Space and Time at CES 2027",
+   "summary": "Samsung Electronics today announced that it will showcase its latest Bespoke AI appliances at CES® 2027, introducing innovations designed to help users make better use of space and time at home. The new lineup will be on display from Jan. 5–7 in the Exhibition Zone of “The First Look,” Samsung’s dedicated space at CES in […]",
+   "lines": [
+    "Samsung Electronics announced it will showcase its latest Bespoke AI appliances at CES 2027, with innovations designed to help users make better use of space and time at home.",
+    "The lineup will be on display Jan. 5–7 in the Exhibition Zone of \"The First Look,\" Samsung's dedicated space at CES.",
+    "The announcement gives IT and business users an early look at the direction of Samsung's consumer AI appliance lineup."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Samsung Newsroom (global)",
+    "url": "https://news.samsung.com/global/samsung-to-unveil-new-bespoke-ai-appliances-designed-to-make-better-use-of-space-and-time-at-ces-2027"
+   },
+   "sourceId": "samsung-global",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "e88f2838",
+   "key": "https://bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks",
+   "time": "2026-12-22T10:05:05.000Z",
+   "seen": "2026-12-22T10:31:59.246Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+   "summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
+   "lines": [
+    "Reported by BleepingComputer: Apple released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices.",
+    "The flaw is named MobileBackup in the headline.",
+    "IT teams that manage iOS devices may need to confirm that the security updates are installed."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 13,
+   "story": null
+  },
+  {
+   "id": "b9495004",
+   "key": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+   "time": "2026-12-22T08:51:20.000Z",
+   "seen": "2026-12-22T10:31:59.246Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+   "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface for managing OpenWrt routers. The default firewall blocks access to the web server from the internet, so with standard",
+   "lines": [
+    "Reported by The Hacker News: OpenWrt released version 25.12.7 to fix a critical flaw in uhttpd, the default web server, that lets anyone who can reach a router's web interface run commands as root without logging in.",
+    "The default firewall blocks access to the web server from the internet.",
+    "IT teams running OpenWrt routers may need to check their version and confirm the web interface is not reachable from untrusted networks."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 8,
+   "story": null
   }
  ],
- "description": "27 technology updates from official sources, updated hourly: Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks; Amazon-backed Indian insurer Acko seeks $135 million in IPO issue; Anthropic debuts new models with controversial restrictions on AI research."
+ "description": "30 technology updates from official sources, updated hourly: Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks; Apple patches MobileBackup zero-day flaw exploited in attacks; Amazon-backed Indian insurer Acko seeks $135 million in IPO issue."
 }

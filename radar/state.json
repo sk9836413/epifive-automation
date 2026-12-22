@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-22T09:31:50.881Z",
+ "lastScan": "2026-12-22T10:31:59.246Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1496,46 +1496,6 @@
    "attempts": 1,
    "slug": "fake-github-windows-apps-clickfix-infostealer-what-to-do",
    "resultAt": "2026-12-07T23:33:16.144Z"
-  },
-  "https://bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers": {
-   "title": "Australia Post discloses data breach affecting 5 million customers",
-   "link": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-08T09:57:06.000Z",
-   "updated": null,
-   "summary": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
-   "first": "2026-12-08T10:24:19.395Z",
-   "score": 8,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+3 incident \"breach\"",
-    "+2 large scale \"5 million\"",
-    "+1 user data or credentials exposed",
-    "+1 category (Security)"
-   ],
-   "status": "below",
-   "hash": "80153fc5"
-  },
-  "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html": {
-   "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
-   "link": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-08T08:48:17.000Z",
-   "updated": null,
-   "summary": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move follows an attack late last week in which the infrastructure software maker's own automation accounts were used to run credential-stealing co",
-   "first": "2026-12-08T10:24:19.395Z",
-   "score": 6,
-   "reasons": [
-    "+1 source thn",
-    "+3 incident \"stealing\"",
-    "+2 user action \"Urges Users\""
-   ],
-   "status": "below",
-   "hash": "26e7df9a"
   },
   "https://bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday": {
    "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
@@ -10151,41 +10111,6 @@
    "slug": "linux-kernel-cve-2026-98432-tcp-uaf-patch-now",
    "resultAt": "2026-12-19T19:33:32.844Z"
   },
-  "https://manageengine.com/it-operations-management/blog/ran-out-of-cloud-280-flights-cancelled-heres-6-lessons-from-the-azure-outage.html": {
-   "title": "Ran out of cloud, 280+ flights cancelled. Here's 6 lessons from the Azure outage",
-   "link": "https://www.manageengine.com/it-operations-management/blog/ran-out-of-cloud-280-flights-cancelled-heres-6-lessons-from-the-azure-outage.html",
-   "source": "manageengine-blog",
-   "topic": "security-identity",
-   "category": "launch",
-   "date": "2026-12-18T22:30:00.000Z",
-   "updated": null,
-   "summary": "On December 13, Microsoft Azure began crashing across multiple regions. Storage became unreachable, and the virtual machines, databases, and key vaults that depend on it failed to connect.In India, IndiGo Airline's systems were hit. Staff at some airports wrote boarding passes by hand, and the airli",
-   "first": "2026-12-19T10:19:31.019Z",
-   "score": -1,
-   "reasons": [
-    "-2 source manageengine-blog",
-    "+1 plans/price/availability \"regions\""
-   ],
-   "status": "below",
-   "hash": "d2eb3128"
-  },
-  "https://manageengine.com/blog/general/top-tips-your-ip-address-is-exposed4-ways-to-protect-your-online-privacy.html": {
-   "title": "Top tips: Your IP address is exposed—4 ways to protect your online privacy",
-   "link": "https://www.manageengine.com/blog/general/top-tips-your-ip-address-is-exposed4-ways-to-protect-your-online-privacy.html",
-   "source": "manageengine-blog",
-   "topic": "security-identity",
-   "category": "launch",
-   "date": "2026-12-18T17:30:00.000Z",
-   "updated": null,
-   "summary": "Every time you connect to the internet, your device uses an Internet Protocol (IP) address to communicate with websites and online services. While it's essential for browsing, your IP address can reveal your approximate location and internet service provider.This means an exposed IP address can make",
-   "first": "2026-12-19T10:19:31.019Z",
-   "score": -2,
-   "reasons": [
-    "-2 source manageengine-blog"
-   ],
-   "status": "below",
-   "hash": "3956876a"
-  },
   "https://mc.merill.net/message/MC1599358": {
    "title": "MC1599358: Updates available for Microsoft 365 Apps for Semi-Annual Enterprise Channel",
    "link": "https://mc.merill.net/message/MC1599358",
@@ -12946,6 +12871,101 @@
    ],
    "status": "below",
    "hash": "c359fd41"
+  },
+  "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html": {
+   "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+   "link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-22T08:51:20.000Z",
+   "updated": null,
+   "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface for managing OpenWrt rou",
+   "first": "2026-12-22T10:31:59.246Z",
+   "score": 8,
+   "reasons": [
+    "+1 source thn",
+    "+2 vulnerability \"Flaw\"",
+    "+3 major platform (openwrt)",
+    "+2 user action \"Patches\""
+   ],
+   "status": "below",
+   "hash": "63bcb59e"
+  },
+  "https://bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks": {
+   "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-22T10:05:05.000Z",
+   "updated": null,
+   "summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
+   "first": "2026-12-22T10:31:59.246Z",
+   "score": 13,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+3 incident \"zero-day\"",
+    "+4 major platform (apple, ios)",
+    "+2 exploited \"zero-day\"",
+    "+2 user action \"patches\"",
+    "+1 category (Security)"
+   ],
+   "status": "queued",
+   "hash": "d04d32c7"
+  },
+  "https://news.samsung.com/global/samsung-to-unveil-new-bespoke-ai-appliances-designed-to-make-better-use-of-space-and-time-at-ces-2027": {
+   "title": "Samsung To Unveil New Bespoke AI Appliances Designed To Make Better Use of Space and Time at CES 2027",
+   "link": "https://news.samsung.com/global/samsung-to-unveil-new-bespoke-ai-appliances-designed-to-make-better-use-of-space-and-time-at-ces-2027",
+   "source": "samsung-global",
+   "topic": "mobiles",
+   "category": "launch",
+   "date": "2026-12-22T17:00:00.000Z",
+   "updated": null,
+   "summary": "Samsung Electronics today announced that it will showcase its latest Bespoke AI appliances at CES® 2027, introducing innovations designed to help users make better use of space and time at home. The new lineup will be on display from Jan. 5–7 in the Exhibition Zone of “The First Look,” Samsung’s ded",
+   "first": "2026-12-22T10:31:59.246Z",
+   "score": 2,
+   "reasons": [
+    "+2 launch \"introducing\""
+   ],
+   "status": "below",
+   "hash": "25ccd41e"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64237": {
+   "title": "Result of Yield/Price Based Auction of State Government Securities",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64237",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-22T15:50:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-22T10:31:59.246Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"Price\""
+   ],
+   "status": "below",
+   "hash": "f1e5d665"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64236": {
+   "title": "RBI Issues Amendment Directions harmonising and consolidating Control Functions",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64236",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-22T15:35:00.000Z",
+   "updated": null,
+   "summary": "The Reserve Bank of India had issued the Draft Directions harmonising and consolidating instructions on Control Functions, applicable to all regulated entities, on June 10, 2026, inviting feedback from regulated entities, members of public and other stakeholders. 2. Feedback received on the above Dr",
+   "first": "2026-12-22T10:31:59.246Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"India\""
+   ],
+   "status": "below",
+   "hash": "ca5aede0"
   }
  },
  "devices": {
@@ -13238,6 +13258,36 @@
    "date": "2026-12-21T23:50:55.000Z",
    "score": 11,
    "ref": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together"
+  },
+  "security:apple|4257f371": {
+   "first": "2026-12-21T23:14:35.000Z",
+   "decision": "covered",
+   "key": "security:apple",
+   "title": "Apple's latest OS updates fix security flaw that 'may have been exploited'",
+   "titles": [
+    "Apple's latest OS updates fix security flaw that 'may have been exploited'",
+    "Apple patches MobileBackup zero-day flaw exploited in attacks",
+    "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks"
+   ],
+   "links": [
+    "https://www.engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited/",
+    "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE1FLW5KQWhmdVAtMW92MXAyUFJyYmxrR25janVacVR1QUJMcG84WEthekxMQ0FpOWRldTN1cmtIM3FiQW13SXN3VHNCT3Rod0JXak9jeTB2N1ppVDhvVlhkVml1OXJqRUNJS0I5a1NOaHJleGYxRk0w?oc=5"
+   ],
+   "link": "https://www.engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited/",
+   "outlets": [
+    "Engadget",
+    "BleepingComputer",
+    "The Hacker News"
+   ],
+   "techmeme": false,
+   "category": "incident",
+   "topic": "security-identity",
+   "parkOnly": false,
+   "last": "2026-12-22T10:05:05.000Z",
+   "date": "2026-12-22T10:05:05.000Z",
+   "score": 11,
+   "post": "apple-ios-27-3-1-zero-day-update-what-to-do"
   }
  },
  "missedCheck": {
