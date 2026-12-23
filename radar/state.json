@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-22T23:44:03.977Z",
+ "lastScan": "2026-12-23T00:34:46.710Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -13349,6 +13349,23 @@
    "status": "below",
    "hash": "1a7ad9d5",
    "story": "ai:claude sonnet 4.5:release"
+  },
+  "https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha": {
+   "title": "Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)",
+   "link": "https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/",
+   "source": "kubernetes-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-22T18:30:00.000Z",
+   "updated": null,
+   "summary": "A seccomp profile restricts which system calls a container can make. Kubernetes v1.38 lets a Pod pull its seccomp profile from an OCI registry, the same way it pulls its container images. With the alpha SecurityProfileOCI feature gate enabled, you set the type of the seccompProfile to OCI and point ",
+   "first": "2026-12-23T00:34:46.710Z",
+   "score": -2,
+   "reasons": [
+    "-2 source kubernetes-blog"
+   ],
+   "status": "below",
+   "hash": "c271ead5"
   }
  },
  "devices": {
