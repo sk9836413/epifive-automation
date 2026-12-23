@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-23T22:07:07.335Z",
+ "lastScan": "2026-12-23T22:37:58.401Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1633,46 +1633,6 @@
    "slug": "outlook-com-cant-send-email-ndr-december-2026",
    "resultAt": "2026-12-09T21:18:08.478Z",
    "update": "close"
-  },
-  "https://fortiguard.fortinet.com/psirt/FG-IR-26-290": {
-   "title": "Authentication bypass in administrative interface",
-   "link": "https://fortiguard.fortinet.com/psirt/FG-IR-26-290",
-   "source": "fortinet-psirt",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-09T07:00:00.000Z",
-   "updated": null,
-   "summary": "CVSSv3 Score: 9.6 An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests.This vulnerability was found being exploited in the wild on FortiManager with the f",
-   "first": "2026-12-09T22:17:43.934Z",
-   "score": 6,
-   "reasons": [
-    "-1 source fortinet-psirt",
-    "+3 incident \"exploited in the wild\"",
-    "+2 exploited \"exploited\"",
-    "+2 user action \"indicators of compromise\""
-   ],
-   "status": "below",
-   "hash": "804785c4"
-  },
-  "https://fortiguard.fortinet.com/psirt/FG-IR-26-287": {
-   "title": "Session Hijacking via Global Scope Override in SSLVPN Portal JavaScript",
-   "link": "https://fortiguard.fortinet.com/psirt/FG-IR-26-287",
-   "source": "fortinet-psirt",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-09T07:00:00.000Z",
-   "updated": null,
-   "summary": "CVSSv3 Score: 4.9 Improperly Implemented Security Check for Standard vulnerability [CWE-358] in FortiOS Web-Mode SSLVPN may allow a remote unauthenticated attacker to hijack a user session via a Global Scope Override in the SSL VPN Portal JavaScript. This requires the victim to visit an attacker own",
-   "first": "2026-12-09T22:17:43.934Z",
-   "score": 8,
-   "reasons": [
-    "-1 source fortinet-psirt",
-    "+3 incident \"Hijacking\"",
-    "+5 critical flaw in widely used software \"FortiOS\" / \"unauthenticated\"",
-    "+1 user data or credentials exposed"
-   ],
-   "status": "below",
-   "hash": "1bca8ddf"
   },
   "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents": {
    "title": "Try your Google AI Ultra plan in eligible coding agents",
@@ -14221,6 +14181,50 @@
    ],
    "status": "below",
    "hash": "fa029088"
+  },
+  "https://mc.merill.net/message/MC1604647": {
+   "title": "MC1604647: Updates available for Microsoft 365 Apps for Semi-Annual Enterprise Channel",
+   "link": "https://mc.merill.net/message/MC1604647",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-23T21:45:25.000Z",
+   "updated": null,
+   "summary": "We've released updates to the following update channel for Microsoft 365 Apps: Semi-Annual Enterprise Channel When this will happen: We'll be gradually rolling out this update of Microsoft 365 Apps to users on that update channel starting December 23rd, 2026 (PST). How this will affect your organiza",
+   "first": "2026-12-23T22:37:58.401Z",
+   "score": 4,
+   "reasons": [
+    "-2 source mc-merill",
+    "+2 niche (microsoft 365)",
+    "+2 launch \"rolling out\"",
+    "+2 user steps \"you can\"",
+    "backlog microsoft-365-apps-update-channels"
+   ],
+   "status": "below",
+   "hash": "364f54f9",
+   "backlog": "microsoft-365-apps-update-channels"
+  },
+  "https://mc.merill.net/message/MC1604646": {
+   "title": "MC1604646: Updates available for Microsoft 365 Apps for Monthly Enterprise Channel",
+   "link": "https://mc.merill.net/message/MC1604646",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-23T21:45:20.000Z",
+   "updated": null,
+   "summary": "We've released updates to the following update channel for Microsoft 365 Apps: Monthly Enterprise Channel When this will happen: We'll be gradually rolling out this update of Microsoft 365 Apps to users on that update channel starting December 23rd, 2026 (PST). How this will affect your organization",
+   "first": "2026-12-23T22:37:58.401Z",
+   "score": 4,
+   "reasons": [
+    "-2 source mc-merill",
+    "+2 niche (microsoft 365)",
+    "+2 launch \"rolling out\"",
+    "+2 user steps \"you can\"",
+    "backlog microsoft-365-apps-update-channels"
+   ],
+   "status": "below",
+   "hash": "32153fbc",
+   "backlog": "microsoft-365-apps-update-channels"
   }
  },
  "devices": {
