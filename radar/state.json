@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-23T00:34:46.710Z",
+ "lastScan": "2026-12-23T01:34:51.688Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -13366,6 +13366,182 @@
    ],
    "status": "below",
    "hash": "c271ead5"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=583886": {
+   "title": "SharePoint: AI-powered workflows",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583886",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-23T00:15:15.000Z",
+   "updated": "2026-12-23T00:15:15.000Z",
+   "summary": "Users can create workflows using natural language and combine AI capabilities with existing workflow actions to automate business processes. AI steps can analyze and reason over SharePoint content, and workflows can run automatically based on triggers or schedules. For example, when a new document i",
+   "first": "2026-12-23T01:34:51.688Z",
+   "score": 0,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+3 niche (copilot, sharepoint)",
+    "+2 user steps \"Users can\"",
+    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
+   ],
+   "status": "below",
+   "hash": "126fe04d"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=583635": {
+   "title": "Microsoft Purview: Data Loss Prevention for Microsoft Cowork",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583635",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-23T00:15:15.000Z",
+   "updated": "2026-12-23T00:15:15.000Z",
+   "summary": "Microsoft Purview Data Loss Prevention (DLP) is expanding to Microsoft Cowork, allowing data security admins to use a single policy across Microsoft 365 Copilot and Cowork. This integration helps protect sensitive AI interactions by: Preventing the use of labeled knowledge sources Blocking prompts t",
+   "first": "2026-12-23T01:34:51.688Z",
+   "score": -1,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+4 niche (copilot, microsoft 365)",
+    "-4 category (In development, General Availability, GCC High)"
+   ],
+   "status": "below",
+   "hash": "e344fcb7"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=583416": {
+   "title": "Microsoft Edge: User education for clearing browsing data on exit with policy control",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583416",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-23T00:15:15.000Z",
+   "updated": "2026-12-23T00:15:15.000Z",
+   "summary": "Microsoft Edge shows a warning when the browser closes, a notice in the password save and update bubble, and a banner on the Passwords settings page when an organization requires clear browsing data on exit. Administrators can turn these messages on or off with the new ClearBrowsingDataOnExitEducati",
+   "first": "2026-12-23T01:34:51.688Z",
+   "score": -4,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+1 niche (password)",
+    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
+   ],
+   "status": "below",
+   "hash": "a45d5504"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=575286": {
+   "title": "Microsoft Purview: Data Loss Prevention-Data Security for non-Microsoft connected apps",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=575286",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-23T00:13:34.000Z",
+   "updated": "2026-12-23T00:13:34.000Z",
+   "summary": "Microsoft Purview Data Loss Prevention and Auto-labeling capabilities extend to non-Microsoft connected app ie Google Workspace, Box, Dropbox, Salesforce, ServiceNow, AWS, Cisco Webex. The conditions and applications supported for each of these applications vary. GA date: March CY2027",
+   "first": "2026-12-23T01:34:51.688Z",
+   "score": -3,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+2 niche (google workspace)",
+    "-4 category (In development, General Availability, GCC)"
+   ],
+   "status": "below",
+   "hash": "485bb3cc"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=582563": {
+   "title": "Microsoft Teams: My Teams chat files is now a special folder in OneDrive",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582563",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-23T00:11:16.000Z",
+   "updated": "2026-12-23T00:11:16.000Z",
+   "summary": "Files shared by users in Teams chats are stored in the Microsoft Teams chat files folder under My Files in OneDrive. This is now a special folder in OneDrive, which means users can rename the folder as they want. GA date: February CY2027",
+   "first": "2026-12-23T01:34:51.688Z",
+   "score": 0,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+3 niche (microsoft teams, onedrive)",
+    "+2 user steps \"users can\"",
+    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
+   ],
+   "status": "below",
+   "hash": "e15eb7bc"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=583108": {
+   "title": "Planner: Undo and redo in unified plans",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583108",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-23T00:10:49.000Z",
+   "updated": "2026-12-23T00:10:49.000Z",
+   "summary": "You can now undo and redo changes in unified plans in Microsoft Planner. If you make an edit by mistake, such as changing a task's details, moving a task, or deleting something, you can quickly reverse it with undo. If you change your mind, use redo to apply the change again. This makes it easier to",
+   "first": "2026-12-23T01:34:51.688Z",
+   "score": 0,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+2 launch \"You can now\"",
+    "+2 user steps \"You can\"",
+    "+1 plans/price/availability \"plans\"",
+    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
+   ],
+   "status": "below",
+   "hash": "1a94d875"
+  },
+  "https://intel.com/content/www/us/en/newsroom/news/artificial-intelligence/samsung-ai-powered-vran-commercial-networks.html": {
+   "title": "Samsung AI-powered vRAN for commercial networks",
+   "link": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/samsung-ai-powered-vran-commercial-networks.html",
+   "source": "intel-newsroom",
+   "topic": "laptops-hardware",
+   "category": "launch",
+   "date": "2026-12-22T12:00:00.000Z",
+   "updated": null,
+   "summary": "Artificial Intelligence (AI)",
+   "first": "2026-12-23T01:34:51.688Z",
+   "score": -1,
+   "reasons": [
+    "-1 source intel-newsroom"
+   ],
+   "status": "below",
+   "hash": "109bb05d"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-account-management-self-service-reopening": {
+   "title": "AWS Account Management now supports self-service account reopening",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-account-management-self-service-reopening/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-23T00:49:00.000Z",
+   "updated": null,
+   "summary": "Today, AWS Account Management announces self-service account reopening for AWS accounts. You can now reopen a standalone, management, or member account that you closed yourself, during the post-closure period. Previously, you needed to contact AWS Support to reopen a closed account. To reopen an acc",
+   "first": "2026-12-23T01:34:51.688Z",
+   "score": 3,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now supports\"",
+    "+2 user steps \"You can\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "d7b801d5"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-tables-direct-streaming-ingestion-additional-regions": {
+   "title": "Amazon S3 Tables now support writing rows directly into Apache Iceberg tables in 9 additional AWS Regions",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-tables-direct-streaming-ingestion-additional-regions/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-22T20:00:00.000Z",
+   "updated": null,
+   "summary": "You can now stream rows directly into Apache Iceberg tables in Amazon S3 Tables in 9 additional AWS Regions: US West (N. California), Canada (Central), Asia Pacific (Hong Kong, Hyderabad, Malaysia, Osaka, Thailand), and Europe (Milan, Spain). With direct streaming ingestion, your applications, devic",
+   "first": "2026-12-23T01:34:51.688Z",
+   "score": 4,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now support\"",
+    "+2 user steps \"You can\"",
+    "+1 plans/price/availability \"Regions\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "98b51df4"
   }
  },
  "devices": {

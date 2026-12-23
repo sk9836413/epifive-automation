@@ -2,7 +2,7 @@
  "date": "2026-12-23",
  "title": "Tech news today, 23 December 2026",
  "published": "2026-12-22T18:44:02.029Z",
- "updated": "2026-12-22T23:44:03.977Z",
+ "updated": "2026-12-23T01:34:51.688Z",
  "items": [
   {
    "id": "0a2f9bf7",
@@ -326,7 +326,65 @@
    },
    "score": 3,
    "story": "ai:claude sonnet 4.5:release"
+  },
+  {
+   "id": "372883ab",
+   "key": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-account-management-self-service-reopening",
+   "time": "2026-12-23T00:49:00.000Z",
+   "seen": "2026-12-23T01:34:51.688Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "AWS Account Management now supports self-service account reopening",
+   "summary": "Today, AWS Account Management announces self-service account reopening for AWS accounts. You can now reopen a standalone, management, or member account that you closed yourself, during the post-closure period. Previously, you needed to contact AWS Support to reopen a closed account. To reopen an account, sign in as the root user and choose Reopen account on the Account page of the AWS Management Console. If the account has a linked AWS GovCloud (US) account, the AWS GovCloud (US) account also reopens. Users with the required permissions in the management account can attach a service control policy (SCP) to prevent member accounts from reopening themselves. If a member account was closed from",
+   "lines": [
+    "AWS Account Management now supports self-service account reopening for AWS accounts.",
+    "Users can reopen a standalone, management, or member account they closed themselves during the post-closure period, by signing in as the root user and choosing Reopen account on the Account page of the AWS Management Console.",
+    "Previously, reopening a closed account required contacting AWS Support. Management account users with the required permissions can attach a service control policy (SCP) to block member accounts from reopening themselves."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "AWS What's New",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-account-management-self-service-reopening/"
+   },
+   "sourceId": "aws-whats-new",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "75676060",
+   "key": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-tables-direct-streaming-ingestion-additional-regions",
+   "time": "2026-12-22T20:00:00.000Z",
+   "seen": "2026-12-23T01:34:51.688Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Amazon S3 Tables now support writing rows directly into Apache Iceberg tables in 9 additional AWS Regions",
+   "summary": "You can now stream rows directly into Apache Iceberg tables in Amazon S3 Tables in 9 additional AWS Regions: US West (N. California), Canada (Central), Asia Pacific (Hong Kong, Hyderabad, Malaysia, Osaka, Thailand), and Europe (Milan, Spain). With direct streaming ingestion, your applications, devices, and services can write rows to Iceberg tables with a single API call, without running ingestion infrastructure. For workloads that require near real-time data freshness, the PutRows API can lower costs by up to 80% compared to building and managing your own streaming ingestion. You can send rows in JSON or Avro OCF format, and any number of producers can write to the same table at once. S3 Tab",
+   "lines": [
+    "Amazon S3 Tables now supports streaming rows directly into Apache Iceberg tables in 9 additional AWS Regions.",
+    "The added Regions are US West (N. California), Canada (Central), Asia Pacific (Hong Kong, Hyderabad, Malaysia, Osaka, Thailand), and Europe (Milan, Spain).",
+    "Applications, devices, and services can write rows with a single PutRows API call without running ingestion infrastructure, which can lower costs by up to 80% compared to a self-managed streaming setup for near real-time workloads."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "AWS What's New",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-tables-direct-streaming-ingestion-additional-regions/"
+   },
+   "sourceId": "aws-whats-new",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "11 technology updates from official sources, updated hourly: The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra; Nvidia CEO Jensen Huang says company has drawn up a succession plan for emergencies | Hindustan Times; New Demon Cookies Phishing Kit Enables Microsoft 365 Account Tak"
+ "description": "13 technology updates from official sources, updated hourly: The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra; Nvidia CEO Jensen Huang says company has drawn up a succession plan for emergencies | Hindustan Times; New Demon Cookies Phishing Kit Enables Microsoft 365 Account Tak"
 }
