@@ -259,6 +259,26 @@ jobs:
           rm -f "${{ steps.pick.outputs.dir }}"/frame-* "${{ steps.pick.outputs.dir }}"/hi/frame-*
           node scripts/social/validate.mjs "${{ steps.pick.outputs.slug }}" "${{ steps.pick.outputs.dir }}" --part en
 
+      - name: Hinglish version in the Gemini voice
+        if: steps.pick.outputs.slug != '' && steps.pick.outputs.hinglish == 'true' && steps.pick.outputs.format != 'dialogue'
+        continue-on-error: true
+        timeout-minutes: 25
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SLUG: ${{ steps.pick.outputs.slug }}
+          DIR: ${{ steps.pick.outputs.dir }}
+        run: |
+          [ -n "$GEMINI_API_KEY" ] && [ -s "$DIR/hi/cards.txt" ] && [ -s "$DIR/hi/reel.mp4" ] || exit 0
+          cp -r "$DIR/hi" "$RUNNER_TEMP/hi-before"
+          set -- "$SLUG" --lang hi --points "$DIR/points.txt" --cards "$DIR/hi/cards.txt" --captions "$DIR/hi/captions.srt" --out "$DIR/hi/reel.mp4"
+          [ -s "$DIR/hi/reel.json" ] && set -- "$@" --reel "$DIR/hi/reel.json"
+          node scripts/social/video.mjs "$@" 2>&1 | tail -5
+          if ! node scripts/social/validate.mjs "$SLUG" "$DIR" --part hi; then
+            echo "::warning::The re-voiced Hinglish version did not validate: the first one is used"
+            rm -rf "$DIR/hi" && cp -r "$RUNNER_TEMP/hi-before" "$DIR/hi"
+          fi
+          rm -f "$DIR"/hi/frame-*
+
       - name: Cache Whisper model
         if: steps.pick.outputs.slug != '' && steps.pick.outputs.hinglish == 'true'
         uses: actions/cache@v4
@@ -284,6 +304,12 @@ jobs:
               if "$PYTHON" scripts/social/hinglish-check.py --audio "$DIR/hi/reel.mp4" --narration "$DIR/hi/narration.txt" > "$DIR/hi/voice-check.json"; then ok=true; fi
               cat "$DIR/hi/voice-check.json"
             fi
+          fi
+          if [ "$ok" != true ] && [ -d "$RUNNER_TEMP/hi-before" ]; then
+            echo "::notice::The Gemini voice did not pass; back to the first Hinglish version"
+            rm -rf "$DIR/hi" && cp -r "$RUNNER_TEMP/hi-before" "$DIR/hi"
+            if node scripts/social/validate.mjs "${{ steps.pick.outputs.slug }}" "$DIR" --part hi \
+              && "$PYTHON" scripts/social/hinglish-check.py --audio "$DIR/hi/reel.mp4" --narration "$DIR/hi/narration.txt" > "$DIR/hi/voice-check.json"; then ok=true; fi
           fi
           if [ "$ok" = true ]; then
             en_at=$(node scripts/social/slots.mjs english)
@@ -652,6 +678,8 @@ jobs:
 
       - name: Render the free-tool reel (Hinglish and English, one version per platform)
         if: steps.pick.outputs.id != ''
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}  # the Hinglish narrator (gemini_voice.py), else edge-tts
         run: |
           node scripts/social/free-tool.mjs render "${{ steps.pick.outputs.id }}" --out "${{ steps.pick.outputs.dir }}" --lang both
           for f in "${{ steps.pick.outputs.dir }}"/reel*.mp4 "${{ steps.pick.outputs.dir }}"/hi/reel*.mp4; do
@@ -679,6 +707,15 @@ jobs:
             "$PYTHON" -m pip install -q faster-whisper > /dev/null 2>&1 || echo "::warning::faster-whisper install failed"
             if "$PYTHON" scripts/social/hinglish-check.py --audio "$DIR/hi/reel.mp4" --narration "$DIR/hi/narration.txt" > "$DIR/hi/voice-check.json"; then ok=true; fi
             cat "$DIR/hi/voice-check.json"
+            if [ "$ok" != true ] && grep -q '"voice": "gemini' "$DIR/hi/reel-meta.json"; then
+              # the Gemini take was misheard: the usual voice instead, checked the same way
+              echo "::notice::The Gemini voice did not pass the check; rendering Hinglish in the usual voice"
+              if REEL_GEMINI=off node scripts/social/free-tool.mjs render "${{ steps.pick.outputs.id }}" --out "$DIR" --lang hi; then
+                for f in "$DIR"/hi/reel*.mp4; do node scripts/social/reel-spec.mjs "$f" --fix || true; done
+                if "$PYTHON" scripts/social/hinglish-check.py --audio "$DIR/hi/reel.mp4" --narration "$DIR/hi/narration.txt" > "$DIR/hi/voice-check.json"; then ok=true; fi
+                cat "$DIR/hi/voice-check.json"
+              fi
+            fi
           fi
           echo "ok=$ok" >> "$GITHUB_OUTPUT"
           echo "en_at=$(node scripts/social/slots.mjs english --slot 02:00)" >> "$GITHUB_OUTPUT"
