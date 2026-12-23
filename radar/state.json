@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-23T13:17:00.725Z",
+ "lastScan": "2026-12-23T13:44:01.014Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1573,26 +1573,6 @@
    "attempts": 1,
    "slug": "watchguard-wsm-fireware-cve-2026-142511-patch",
    "resultAt": "2026-12-10T20:46:52.620Z"
-  },
-  "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html": {
-   "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
-   "link": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-09T12:40:00.000Z",
-   "updated": null,
-   "summary": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterday. The escape worked in gVisor's default configur",
-   "first": "2026-12-09T13:17:07.000Z",
-   "score": 8,
-   "reasons": [
-    "+1 source thn",
-    "+2 vulnerability \"Flaws\"",
-    "+3 major platform (google)",
-    "+2 user action \"fix\""
-   ],
-   "status": "below",
-   "hash": "1414d1e7"
   },
   "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion": {
    "title": "Bringing the Gemini agent to businesses everywhere",
