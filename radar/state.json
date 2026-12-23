@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-23T05:13:21.325Z",
+ "lastScan": "2026-12-23T05:44:00.142Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -13560,6 +13560,121 @@
    "hash": "79be849f",
    "status": "parked",
    "parkedAt": "2026-12-23T05:13:21.325Z"
+  },
+  "https://mc.merill.net/message/MC1603756": {
+   "title": "MC1603756: Microsoft Planner: Introducing a new Blocked status and editable Completion (%) column",
+   "link": "https://mc.merill.net/message/MC1603756",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-23T04:50:40.000Z",
+   "updated": null,
+   "summary": "Microsoft Planner introduces a new Blocked status and editable Completion (%) column for EVO plans, rolling out worldwide in mid-January 2027. Status and completion are independent, with legacy clients showing different status mappings. No action is required, but update documentation and inform user",
+   "first": "2026-12-23T05:44:00.142Z",
+   "score": 2,
+   "reasons": [
+    "-2 source mc-merill",
+    "+2 launch \"Introducing\"",
+    "+1 plans/price/availability \"plans\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "a141e1e3"
+  },
+  "https://mc.merill.net/message/MC1603751": {
+   "title": "MC1603751: 1080p Resolution Support for Microsoft Teams Town Hall Silent Testing",
+   "link": "https://mc.merill.net/message/MC1603751",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-23T04:49:02.000Z",
+   "updated": null,
+   "summary": "Microsoft Teams Town Hall silent tests now support 1080p resolution at 4 Mbps, allowing IT admins to better assess network readiness. This feature will roll out worldwide from mid to late January 2027. No action is required, and no compliance changes are involved.",
+   "first": "2026-12-23T05:44:00.142Z",
+   "score": 2,
+   "reasons": [
+    "-2 source mc-merill",
+    "+2 niche (microsoft teams)",
+    "+2 launch \"now support\""
+   ],
+   "status": "below",
+   "hash": "8326e74f"
+  },
+  "https://mc.merill.net/message/MC1603750": {
+   "title": "MC1603750: iOS 27: Blocked websites may remain accessible in Microsoft Defender for Endpoint",
+   "link": "https://mc.merill.net/message/MC1603750",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-23T04:48:33.000Z",
+   "updated": null,
+   "summary": "On iOS 27, Apple's Connectivity Assist can bypass Microsoft Defender for Endpoint Web Protection, allowing blocked websites to open when both Wi-Fi and cellular data are on. Users should disable Connectivity Assist in device Wi-Fi settings to maintain web protection until Apple fixes the issue.",
+   "first": "2026-12-23T05:44:00.142Z",
+   "score": 3,
+   "reasons": [
+    "-2 source mc-merill",
+    "+3 niche (ios 27, defender)",
+    "+2 user steps \"disable\""
+   ],
+   "status": "below",
+   "hash": "d180c927"
+  },
+  "https://mc.merill.net/message/MC1603749": {
+   "title": "MC1603749: [Copilotforce] Salesforce Plugin in Microsoft Copilot (public preview)",
+   "link": "https://mc.merill.net/message/MC1603749",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-23T04:47:00.000Z",
+   "updated": null,
+   "summary": "Salesforce Plugin in Microsoft Copilot (Copilotforce) is in public preview, enabling live Salesforce data and skills within Copilot experiences. Administrators configure the connector; users sign in with their Salesforce accounts. It supports real-time data access, updates, and enforces Salesforce p",
+   "first": "2026-12-23T05:44:00.142Z",
+   "score": 4,
+   "reasons": [
+    "-2 source mc-merill",
+    "+4 niche (copilot, microsoft 365)",
+    "+2 user steps \"configure\""
+   ],
+   "status": "below",
+   "hash": "6a1d5220"
+  },
+  "https://mc.merill.net/message/MC1603746": {
+   "title": "MC1603746: AI-powered workflows in SharePoint",
+   "link": "https://mc.merill.net/message/MC1603746",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-23T04:44:23.000Z",
+   "updated": null,
+   "summary": "SharePoint introduces AI-powered workflows allowing users to create and automate processes using natural language and AI steps that analyze content. Launching January 2027, these workflows consume Copilot Credits. Administrators should review billing, inform users, and update documentation. Existing",
+   "first": "2026-12-23T05:44:00.142Z",
+   "score": 3,
+   "reasons": [
+    "-2 source mc-merill",
+    "+3 niche (copilot, sharepoint)",
+    "+2 launch \"introduces\""
+   ],
+   "status": "below",
+   "hash": "ca3e973"
+  },
+  "https://mc.merill.net/message/MC1603745": {
+   "title": "MC1603745: Reminder: SMTP AUTH Basic authentication will be disabled by default starting late January 2027",
+   "link": "https://mc.merill.net/message/MC1603745",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-23T04:43:39.000Z",
+   "updated": null,
+   "summary": "Starting late January 2027, Exchange Online will disable Basic authentication for SMTP AUTH by default, completing by mid-March. Affected mailboxes must switch to modern authentication (OAuth) or request exemptions. Use the SMTP AUTH Clients Submission report and self-service diagnostic to manage th",
+   "first": "2026-12-23T05:44:00.142Z",
+   "score": 1,
+   "reasons": [
+    "-2 source mc-merill",
+    "+1 niche (exchange)",
+    "+2 user steps \"disable\""
+   ],
+   "status": "below",
+   "hash": "8e994b73"
   }
  },
  "devices": {
@@ -13835,14 +13950,15 @@
    "first": "2026-12-21T23:14:35.000Z",
    "decision": "covered",
    "key": "security:apple",
-   "title": "Apple says security flaw exploited in 'extremely sophisticated attack'",
+   "title": "Apple just patched a zero-day flaw tied to targeted attacks – update ASAP",
    "titles": [
     "Apple's latest OS updates fix security flaw that 'may have been exploited'",
     "Apple patches MobileBackup zero-day flaw exploited in attacks",
     "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
     "Apple just patched a zero-day flaw tied to targeted attacks – update ASAP",
     "Apple has plugged an iPhone zero-day that may have been used in 'highly targeted' attacks.",
-    "Apple says security flaw exploited in 'extremely sophisticated attack'"
+    "Apple says security flaw exploited in 'extremely sophisticated attack'",
+    "Apple Releases Emergency iPhone Security Update After Zero-Day Exploited In Attacks"
    ],
    "links": [
     "https://www.engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited/",
@@ -13850,9 +13966,10 @@
     "https://news.google.com/rss/articles/CBMid0FVX3lxTE1FLW5KQWhmdVAtMW92MXAyUFJyYmxrR25janVacVR1QUJMcG84WEthekxMQ0FpOWRldTN1cmtIM3FiQW13SXN3VHNCT3Rod0JXak9jeTB2N1ppVDhvVlhkVml1OXJqRUNJS0I5a1NOaHJleGYxRk0w?oc=5",
     "https://www.zdnet.com/tech/apple-ios-27-3-1-zero-day-patch/",
     "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTGNqZGsxakpRbGl3YVZrVVhIZ1hNWDhHYjRDY3NWQUtRNWJrVHhIU2lsRUV1c2tvU05PeElGaUMybUdzYjdHR09WNVdYczZFRWR0OS1tN1NCb3RjYjlLY0laZ0NJVHp4am8wZHd4UDlnQmtNLWl0TGczUVlBRWlpbXA4Zkh5ZTZnb0praTEyNDBBSGdlMTZlYzNGLWtuODFYWkNpcWpjaHZSeFlmOEl1bWI2Zy1POXJqenFaZEFn?oc=5",
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxORlpjRlZtVHI1cm9MQXhpZnY5OWRGTzVRbnRBVE1UZy1kRHRiMlBzX1NjM001NWg0ZmV3MGt5LTVIWVlPUDBMOWhORWx4VHdTa2x4LUtMMjBXZ1l5THo4OHRnX1Z1UlZKWmFPMVN4R1VTcm1kSGZ3N1VaUWV3bTg4a05zdWV0TEFyYldHV1R6OWIxSVNkb2VzRktDYndkamsydno1b3UtY1A0YXMtelh0SXNB?oc=5"
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxORlpjRlZtVHI1cm9MQXhpZnY5OWRGTzVRbnRBVE1UZy1kRHRiMlBzX1NjM001NWg0ZmV3MGt5LTVIWVlPUDBMOWhORWx4VHdTa2x4LUtMMjBXZ1l5THo4OHRnX1Z1UlZKWmFPMVN4R1VTcm1kSGZ3N1VaUWV3bTg4a05zdWV0TEFyYldHV1R6OWIxSVNkb2VzRktDYndkamsydno1b3UtY1A0YXMtelh0SXNB?oc=5",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNGh1T3JTWnVLQm8zVkdpWUJKQXR1M01LTktXV2RfanI5YkN1RUdWLVBGSWt5SkxRS1dNc0J2OE01eEkyXzgxdVZQU2FHZWk4azdTcEVtcktpQ29nSklzSWhyVm5WQV9BTE9QY0VXbERtWlJnTUVnMGtBZnNEUjVpRGF4eW5zTlRlemJtSA?oc=5"
    ],
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORlpjRlZtVHI1cm9MQXhpZnY5OWRGTzVRbnRBVE1UZy1kRHRiMlBzX1NjM001NWg0ZmV3MGt5LTVIWVlPUDBMOWhORWx4VHdTa2x4LUtMMjBXZ1l5THo4OHRnX1Z1UlZKWmFPMVN4R1VTcm1kSGZ3N1VaUWV3bTg4a05zdWV0TEFyYldHV1R6OWIxSVNkb2VzRktDYndkamsydno1b3UtY1A0YXMtelh0SXNB?oc=5",
+   "link": "https://www.zdnet.com/tech/apple-ios-27-3-1-zero-day-patch/",
    "outlets": [
     "Reuters",
     "ZDNet",
@@ -13863,8 +13980,8 @@
    "category": "incident",
    "topic": "security-identity",
    "parkOnly": false,
-   "last": "2026-12-22T20:37:32.000Z",
-   "date": "2026-12-22T20:37:32.000Z",
+   "last": "2026-12-22T18:00:03.000Z",
+   "date": "2026-12-22T18:00:03.000Z",
    "score": 12,
    "post": "apple-ios-27-3-1-zero-day-update-what-to-do"
   },
