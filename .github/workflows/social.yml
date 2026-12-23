@@ -771,3 +771,69 @@ jobs:
           path: ${{ steps.pick.outputs.dir }}
           retention-days: 30
           if-no-files-found: ignore
+
+  # Keeps five free-tool scripts ready (owner, 23 Dec 2026: the series stopped on 11 Dec when the hand-written ones ran
+  # out). Claude writes one script a run, the checks decide; it runs after the day's Short, so it never holds it up.
+  tool-script:
+    needs: free-tool
+    if: always() && vars.FREE_TOOL_REELS == 'on' && (github.event_name == 'schedule' || !inputs.smoke)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: sk9836413/EPIVIFE
+          token: ${{ secrets.SITE_REPO_TOKEN }}
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci --no-audit --no-fund
+
+      - name: Count the ready scripts
+        id: todo
+        run: |
+          node scripts/social/free-tool.mjs todo > "$RUNNER_TEMP/todo.json"
+          node -e 'const j = require(process.argv[1]); console.log(`ready: ${j.ready}, tools left: ${j.left}, write one: ${j.write}`)' "$RUNNER_TEMP/todo.json"
+          echo "write=$(node -p 'require(process.argv[1]).write' "$RUNNER_TEMP/todo.json")" >> "$GITHUB_OUTPUT"
+          if [ -d .git ]; then grep -qx '.ops-\*' .git/info/exclude || printf '.ops-*\n' >> .git/info/exclude; fi
+          cp ops/prompts/free-tool-script-claude.md .ops-prompt.md
+
+      - name: Write the next script (Claude)
+        if: steps.todo.outputs.write == 'true'
+        continue-on-error: true
+        uses: anthropics/claude-code-action@v1
+        env:
+          BASH_DEFAULT_TIMEOUT_MS: '120000'
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          allowed_bots: "*"
+          claude_args: |
+            --max-turns 60
+            --allowedTools "Read,Write,Edit,Glob,Grep,Bash(node scripts/social/free-tool.mjs todo:*),Bash(node scripts/social/free-tool.mjs check:*),Bash(node scripts/social/tool-shots.mjs:*),Bash(ls:*)"
+          prompt: Your task for this run is in the file .ops-prompt.md in the repository root. Read it first and follow it exactly.
+
+      - name: Check and push
+        if: steps.todo.outputs.write == 'true'
+        run: |
+          # Only new scripts and pictures count; anything else the run touched is dropped.
+          for f in $(git ls-files --others --exclude-standard automation/free-tools | grep -E '^automation/free-tools/[a-z0-9-]+\.json$'); do
+            id=$(basename "$f" .json)
+            if node scripts/social/free-tool.mjs check "$id"; then git add "$f"; echo "- New free-tool script: $id" >> "$GITHUB_STEP_SUMMARY"
+            else echo "::warning::$id failed the checks and was dropped"; rm -f "$f"; fi
+          done
+          if ! git diff --cached --quiet; then
+            git add automation/free-tools/shots
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -q -m "Free-tool Shorts: new script [CF-Pages-Skip]"
+            git checkout -q -- . 
+            for i in 1 2 3; do git pull -q --rebase "$SITE_REMOTE" main && git push -q "$SITE_REMOTE" HEAD:main && break; sleep 10; done
+          fi
+          ready=$(node scripts/social/free-tool.mjs todo | node -p 'JSON.parse(require("fs").readFileSync(0)).ready')
+          echo "Ready scripts: $ready"
+          if [ "$ready" -lt 2 ]; then echo "::error::Only $ready free-tool script(s) left: the daily Short will stop"; exit 1; fi
