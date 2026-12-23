@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-23T21:37:47.059Z",
+ "lastScan": "2026-12-23T22:07:07.335Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -14197,11 +14197,30 @@
    },
    "trendDay": "2026-12-24",
    "hash": "5e85f508",
-   "status": "writing",
+   "status": "published",
    "kind": "new",
    "extra": false,
    "taskAt": "2026-12-23T21:37:47.059Z",
-   "attempts": 1
+   "attempts": 1,
+   "slug": "cloudflare-ai-attacks-3000-percent-response-calls-what-to-do",
+   "resultAt": "2026-12-23T21:48:37.559Z"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai": {
+   "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
+   "link": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
+   "source": "aws-ml-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-23T21:52:19.000Z",
+   "updated": null,
+   "summary": "A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using AWS Quick, including a personal \"second brain\" that runs on your calendar and email and an app built and published in a single session.",
+   "first": "2026-12-23T22:07:07.335Z",
+   "score": -3,
+   "reasons": [
+    "-3 source aws-ml-blog"
+   ],
+   "status": "below",
+   "hash": "fa029088"
   }
  },
  "devices": {
