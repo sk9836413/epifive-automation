@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-23T03:22:58.495Z",
+ "lastScan": "2026-12-23T04:35:20.884Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1519,113 +1519,6 @@
    "attempts": 1,
    "slug": "patch-tuesday-december-2026",
    "resultAt": "2026-12-08T19:36:32.325Z"
-  },
-  "https://mc.merill.net/message/MC1584733": {
-   "title": "MC1584733: Updates available for Microsoft 365 Apps for all channels",
-   "link": "https://mc.merill.net/message/MC1584733",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-09T01:15:42.000Z",
-   "updated": null,
-   "summary": "We've released updates to the following update channels for Microsoft 365 Apps: Current ChannelMonthly Enterprise ChannelSemi-Annual Enterprise Channel When this will happen: We'll be gradually rolling out these updates of Microsoft 365 Apps to users on those update channels starting December 8th, 2",
-   "first": "2026-12-09T03:27:31.328Z",
-   "score": 2,
-   "reasons": [
-    "-2 source mc-merill",
-    "+2 niche (microsoft 365)",
-    "+2 launch \"rolling out\"",
-    "backlog power-apps-pricing-licensing-explained",
-    "covered by /blog/high-volume-email-hve-microsoft-365"
-   ],
-   "status": "duplicate",
-   "hash": "c9ed73c3",
-   "backlog": "power-apps-pricing-licensing-explained",
-   "post": "high-volume-email-hve-microsoft-365"
-  },
-  "https://mc.merill.net/message/MC1325414": {
-   "title": "MC1325414: Microsoft Entra ID SSPR will require registered authentication methods starting November 9, 2026",
-   "link": "https://mc.merill.net/message/MC1325414",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-08T18:28:34.000Z",
-   "updated": null,
-   "summary": "Starting March 2027, Microsoft Entra ID SSPR will require users to verify identity only with explicitly registered authentication methods, no longer accepting directory-sourced contact info. Organizations must ensure all users register methods before enforcement to avoid password reset issues. This ",
-   "first": "2026-12-09T03:27:31.328Z",
-   "score": -1,
-   "reasons": [
-    "-2 source mc-merill",
-    "+2 niche (entra, password)",
-    "-1 in /news 2026-11-03-sspr-registered-methods-power-platform-models",
-    "covered by /blog/entra-sspr-setup-password-writeback"
-   ],
-   "status": "duplicate",
-   "hash": "803436aa",
-   "news": "2026-11-03-sspr-registered-methods-power-platform-models",
-   "post": "entra-sspr-setup-password-writeback"
-  },
-  "https://mc.merill.net/message/MC1584389": {
-   "title": "MC1584389: The December 2026 Windows security update is now available",
-   "link": "https://mc.merill.net/message/MC1584389",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-08T18:17:00.000Z",
-   "updated": null,
-   "summary": "The December 2026 security update is now available for all supported versions of Windows. We recommend that you install these updates promptly. For more information about the contents of this update, see the release notes, which are accessible from the Windows 11 update history page. To learn more a",
-   "first": "2026-12-09T03:27:31.328Z",
-   "score": 6,
-   "reasons": [
-    "-2 source mc-merill",
-    "+3 niche (windows 11, windows)",
-    "+2 launch \"now available\"",
-    "+2 user steps \"install\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "28160d33"
-  },
-  "https://mc.merill.net/message/MC1288531": {
-   "title": "MC1288531: Microsoft Viva - Copilot Analytics: Export agent data from the Agent Dashboard",
-   "link": "https://mc.merill.net/message/MC1288531",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-08T17:48:50.000Z",
-   "updated": null,
-   "summary": "Microsoft Viva will add an export feature in the Agent Dashboard for eligible users with 50+ Copilot licenses to download de-identified agent usage data for up to six months. Rollout starts late May 2026 (preview) and mid-November 2026 (general availability). Admins can manage or disable this featur",
-   "first": "2026-12-09T03:27:31.328Z",
-   "score": 6,
-   "reasons": [
-    "-2 source mc-merill",
-    "+3 niche (copilot, agent)",
-    "+2 launch \"general availability\"",
-    "+2 user steps \"download\"",
-    "+1 plans/price/availability \"eligible\""
-   ],
-   "status": "below",
-   "hash": "ec8dd98"
-  },
-  "https://mc.merill.net/message/MC1302906": {
-   "title": "MC1302906: Microsoft 365 Copilot: Schedule prompts in Agent Builder",
-   "link": "https://mc.merill.net/message/MC1302906",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-08T17:19:30.000Z",
-   "updated": null,
-   "summary": "Microsoft 365 Copilot's planned feature to schedule automated prompt workflows in Agent Builder is postponed. When launched, users can create, manage, and run scheduled prompts (hourly to yearly) for their agents individually, enhancing automation while respecting existing policies and data complian",
-   "first": "2026-12-09T03:27:31.328Z",
-   "score": 6,
-   "reasons": [
-    "-2 source mc-merill",
-    "+4 niche (copilot, microsoft 365, agent)",
-    "+2 launch \"launched\"",
-    "+2 user steps \"users can\""
-   ],
-   "status": "below",
-   "hash": "fb3d0c8"
   },
   "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html": {
    "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
@@ -13553,12 +13446,74 @@
     "+2 corroborated by sophos-advisories (CVE-2026-143945)",
     "+1 autocomplete (4)"
    ],
-   "status": "writing",
+   "status": "published",
    "hash": "73b7c140",
    "kind": "new",
    "extra": true,
    "taskAt": "2026-12-23T03:22:58.495Z",
-   "attempts": 1
+   "attempts": 1,
+   "slug": "nodejs-26-json-parse-cve-2026-143945-upgrade",
+   "resultAt": "2026-12-23T03:33:13.328Z"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64240": {
+   "title": "Money Market Operations as on December 22, 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64240",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-23T09:00:00.000Z",
+   "updated": null,
+   "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 7,05,688.50 6.03 1.00-8.25 I. Call Money 14,545.18 6.07 4.80-6.35 II. Triparty Repo 4,92,595.25 6.02 5.89-6.30 III. Market Repo 1,88,306.27 6.03 1",
+   "first": "2026-12-23T04:35:20.884Z",
+   "score": -1,
+   "reasons": [
+    "-1 source rbi-press"
+   ],
+   "status": "below",
+   "hash": "d85e13e9"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/network-security-mgr-govcloud": {
+   "title": "AWS Network Security Manager is now available in AWS GovCloud (US) Regions",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/network-security-mgr-govcloud",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-21T23:00:00.000Z",
+   "updated": null,
+   "summary": "Today, AWS announces the general availability of AWS Network Security Manager in AWS GovCloud (US). Network Security Manager features always-on security deployment automation that applies AWS WAF, and AWS Shield security protection to Internet facing assets like AWS Application Load Balancer. This a",
+   "first": "2026-12-23T04:35:20.884Z",
+   "score": 2,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now available\"",
+    "+1 plans/price/availability \"Regions\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "45a577a7"
+  },
+  "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeVhyeklsVkYyLVVkS3d0cVVGeFdtUkxsVDJOa2tMMGtpaWVkbk1KejNkZmpwX2IyUkVCZ3o3MXdib3hsRG9MQ0dtY2wzT3dKSlNVbFNVNUd3OWpVTHRhTC1nbGxOajNHbFo4UzF2RzlERTVYdFBUa1oxeFdQckMyQVJ2QzVUSzBwVkpkTEp0VlJLN1M5SDI2bnZsXzNwWHpFREZabWpiOFBuNWFWWkstV3czcHFiTkZOeFRBeXJVZGJ5ZEZpeE9ZS29yNUtCZWpWTFJkczhPbXdfZlHSAeIBQVVfeXFMTmtHdktkMElhcDhDaU1YUHRyVmYwOW9MRmFPNGFnNWFRWkJ4OU5ReV9uSW1KaDI1aGQ5WDBwZjRpNlB1Zko1WmdrRjhycExKTmZCMFl6Ri0xNHlMZHQ3c3k0RU9sdUZSLV93R3pZZTBaM3BjTkctR3N1Qkd4b2hOeUt2MXIzeUI0bGpEZjN4SFR6dEVKRkFRWVdFcFFrMURVWkRSVUtmeDBTbFgzVHVWR0pDcHJYRUxtZ1lscjEwQmZYNUp0UENfSVV4YkVxN1AwaHRPNk9GU0o0ajNlM29VcTI5UQ?oc=5": {
+   "title": "Indian Bank outage fuels cybersecurity concerns",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeVhyeklsVkYyLVVkS3d0cVVGeFdtUkxsVDJOa2tMMGtpaWVkbk1KejNkZmpwX2IyUkVCZ3o3MXdib3hsRG9MQ0dtY2wzT3dKSlNVbFNVNUd3OWpVTHRhTC1nbGxOajNHbFo4UzF2RzlERTVYdFBUa1oxeFdQckMyQVJ2QzVUSzBwVkpkTEp0VlJLN1M5SDI2bnZsXzNwWHpFREZabWpiOFBuNWFWWkstV3czcHFiTkZOeFRBeXJVZGJ5ZEZpeE9ZS29yNUtCZWpWTFJkczhPbXdfZlHSAeIBQVVfeXFMTmtHdktkMElhcDhDaU1YUHRyVmYwOW9MRmFPNGFnNWFRWkJ4OU5ReV9uSW1KaDI1aGQ5WDBwZjRpNlB1Zko1WmdrRjhycExKTmZCMFl6Ri0xNHlMZHQ3c3k0RU9sdUZSLV93R3pZZTBaM3BjTkctR3N1Qkd4b2hOeUt2MXIzeUI0bGpEZjN4SFR6dEVKRkFRWVdFcFFrMURVWkRSVUtmeDBTbFgzVHVWR0pDcHJYRUxtZ1lscjEwQmZYNUp0UENfSVV4YkVxN1AwaHRPNk9GU0o0ajNlM29VcTI5UQ?oc=5",
+   "source": "gnews-infra",
+   "topic": "online-safety",
+   "category": "outage",
+   "date": "2026-12-22T11:37:50.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-23T04:35:20.884Z",
+   "score": 9,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"outage\"",
+    "+3 major platform (bank-in)",
+    "+1 autocomplete (8)"
+   ],
+   "status": "below",
+   "hash": "1ddde9e2",
+   "families": [
+    "bank-in"
+   ]
   }
  },
  "devices": {
