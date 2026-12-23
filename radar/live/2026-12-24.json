@@ -2,7 +2,7 @@
  "date": "2026-12-24",
  "title": "Tech news today, 24 December 2026",
  "published": "2026-12-23T18:37:22.148Z",
- "updated": "2026-12-23T18:37:22.148Z",
+ "updated": "2026-12-23T19:37:29.594Z",
  "items": [
   {
    "id": "5c65af1b",
@@ -297,7 +297,36 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "2b7fb96c",
+   "key": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-18-7-17-12-16-16-15-20-14-25",
+   "time": "2026-12-23T17:00:00.000Z",
+   "seen": "2026-12-23T19:37:29.594Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Amazon Aurora now supports PostgreSQL 18.7, 17.12, 16.16, 15.20, and 14.25",
+   "summary": "Amazon Aurora PostgreSQL-Compatible Edition now supports PostgreSQL versions 18.7, 17.12, 16.16, 15.20, and 14.25, which include bug fixes from the PostgreSQL community and Aurora-specific enhancements. We recommend upgrading to the latest minor versions to benefit from these improvements and address Common Vulnerabilities and Exposures (CVEs), as detailed in the release notes . You can upgrade your databases during scheduled maintenance windows using automatic minor version upgrades. To simplify operations at scale, enable automatic minor version upgrades and use the AWS Organizations Upgrade Rollout Policy to orchestrate multiple upgrades in phases, validating on lower-priority environment",
+   "lines": [
+    "Amazon Aurora PostgreSQL-Compatible Edition now supports PostgreSQL versions 18.7, 17.12, 16.16, 15.20, and 14.25.",
+    "Databases can be upgraded during scheduled maintenance windows using automatic minor version upgrades.",
+    "The releases include PostgreSQL community bug fixes and Aurora-specific enhancements, and AWS recommends upgrading to address CVEs. The AWS Organizations Upgrade Rollout Policy can phase upgrades across multiple environments."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "AWS What's New",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-18-7-17-12-16-16-15-20-14-25/"
+   },
+   "sourceId": "aws-whats-new",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "10 technology updates from official sources, updated hourly: SpaceX's Starship lands in Texas, completing first full recovery of an orbital rocket; New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords; W3C resets all account passwords after hackers breach its system"
+ "description": "11 technology updates from official sources, updated hourly: SpaceX's Starship lands in Texas, completing first full recovery of an orbital rocket; New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords; W3C resets all account passwords after hackers breach its system"
 }
