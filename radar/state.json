@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-23T04:35:20.884Z",
+ "lastScan": "2026-12-23T05:13:21.325Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -13514,6 +13514,52 @@
    "families": [
     "bank-in"
    ]
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64241": {
+   "title": "Result of the 14-day Variable Rate Repo (VRR) auction held on December 23, 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64241",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-23T10:20:00.000Z",
+   "updated": null,
+   "summary": "Tenor 14-day Notified Amount (in ₹ crore) 50,000 Total amount of bids received (in ₹ crore) 45,590 Amount allotted (in ₹ crore) 45,590 Cut off Rate (%) 6.01 Weighted Average Rate (%) 6.01 Partial Allotment Percentage of bids received at cut off rate (%) NA Ajit Prasad Deputy General Manager (Communi",
+   "first": "2026-12-23T05:13:21.325Z",
+   "score": -1,
+   "reasons": [
+    "-1 source rbi-press"
+   ],
+   "status": "below",
+   "hash": "5e210eba"
+  },
+  "https://anthropic.com/research/oss-scanner-dec-2026": {
+   "title": "Anthropic says its OSS Scanner initiative has enrolled 594 open-source projects and sent 85,077 vulnerability reports, with maintainers patching 21,337 issues",
+   "link": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+   "source": "techmeme",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-23T05:10:01.000Z",
+   "summary": "In October, we released OSS Scanner, a free, opt-in tool that uses our most capable models to find vulnerabilities in open-source projects and suggest patches.",
+   "first": "2026-12-23T05:13:21.325Z",
+   "score": 11,
+   "reasons": [
+    "+1 trending: Techmeme top headline, no reputable outlet named"
+   ],
+   "trending": {
+    "key": "security:anthropic",
+    "titles": [
+     "Anthropic says its OSS Scanner initiative has enrolled 594 open-source projects and sent 85,077 vulnerability reports, with maintainers patching 21,337 issues"
+    ],
+    "links": [
+     "https://www.anthropic.com/research/oss-scanner-dec-2026"
+    ],
+    "outlets": [],
+    "techmeme": true
+   },
+   "trendDay": "2026-12-23",
+   "hash": "79be849f",
+   "status": "parked",
+   "parkedAt": "2026-12-23T05:13:21.325Z"
   }
  },
  "devices": {
@@ -13562,7 +13608,9 @@
    "Turn ideas into physical objects with Claude 3D Builds",
    "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak"
   ],
-  "2026-12-23": []
+  "2026-12-23": [
+   "Anthropic says its OSS Scanner initiative has enrolled 594 open-source projects "
+  ]
  },
  "trends": {
   "milestone:google|7691bbfb": {
@@ -13843,6 +13891,52 @@
    "date": "2026-12-22T11:40:01.000Z",
    "score": 11,
    "ref": "https://bloomberg.com/news/features/2026-12-22/ai-cyberattacks-are-overwhelming-the-world-s-cyber-defense-firms"
+  },
+  "security:anthropic|79be849f": {
+   "first": "2026-12-23T05:10:01.000Z",
+   "decision": "parked",
+   "key": "security:anthropic",
+   "title": "Anthropic says its OSS Scanner initiative has enrolled 594 open-source projects and sent 85,077 vulnerability reports, with maintainers patching 21,337 issues",
+   "titles": [
+    "Anthropic says its OSS Scanner initiative has enrolled 594 open-source projects and sent 85,077 vulnerability reports, with maintainers patching 21,337 issues"
+   ],
+   "links": [
+    "https://www.anthropic.com/research/oss-scanner-dec-2026"
+   ],
+   "link": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+   "outlets": [],
+   "techmeme": true,
+   "category": "incident",
+   "topic": "security-identity",
+   "parkOnly": false,
+   "last": "2026-12-23T05:10:01.000Z",
+   "date": "2026-12-23T05:10:01.000Z",
+   "score": 11,
+   "ref": "https://anthropic.com/research/oss-scanner-dec-2026"
+  },
+  "security:ivanti|27568360": {
+   "first": "2026-12-23T04:50:01.000Z",
+   "decision": "covered",
+   "key": "security:ivanti",
+   "title": "Ivanti takes its entire cloud-hosted IT Service Management (ITSM) platform offline after an AI-powered attack gives hackers access to customers' IT credentials",
+   "titles": [
+    "Ivanti takes its entire cloud-hosted IT Service Management (ITSM) platform offline after an AI-powered attack gives hackers access to customers' IT credentials"
+   ],
+   "links": [
+    "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108"
+   ],
+   "link": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
+   "outlets": [
+    "The Register"
+   ],
+   "techmeme": true,
+   "category": "incident",
+   "topic": "security-identity",
+   "parkOnly": false,
+   "last": "2026-12-23T04:50:01.000Z",
+   "date": "2026-12-23T04:50:01.000Z",
+   "score": 11,
+   "post": "ivanti-itsm-cve-2026-126124-patch-check"
   }
  },
  "missedCheck": {
