@@ -2,7 +2,7 @@
  "date": "2026-12-23",
  "title": "Tech news today, 23 December 2026",
  "published": "2026-12-22T18:44:02.029Z",
- "updated": "2026-12-23T01:34:51.688Z",
+ "updated": "2026-12-23T03:22:58.495Z",
  "items": [
   {
    "id": "0a2f9bf7",
@@ -384,7 +384,36 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "4cf7f1e8",
+   "key": "https://security.paloaltonetworks.com/CVE-2026-109618",
+   "time": "2026-12-23T00:00:00.000Z",
+   "seen": "2026-12-23T03:22:58.495Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)",
+   "summary": "Palo Alto Networks Security Advisory: CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products Palo Alto Networks is aware of two critical vulnerabilities in PHP: CVE-2026-109618 and CVE-2026-109619. CVE-2026-109618 involves a remote code execution vulnerability where handling out-of-memory errors via longjmp() leaves request memory uninitialized due to improper control flow management, allowing attackers to reliably achieve RCE using out-of-memory (OOM) triggers. CVE-2026-109619 describes a remote code execution vulnerability where longjmp() fatal error handling leaves global memory pointing to freed memory regions. These re",
+   "lines": [
+    "Palo Alto Networks published a security advisory on two critical PHP vulnerabilities, CVE-2026-109618 and CVE-2026-109619, and their impact on its products.",
+    "CVE-2026-109618 is a remote code execution flaw in which out-of-memory error handling via longjmp() leaves request memory uninitialized, letting attackers reliably achieve RCE using out-of-memory triggers.",
+    "CVE-2026-109619 is a remote code execution flaw in which longjmp() fatal error handling leaves global memory pointing to freed memory regions.",
+    "IT teams that run PHP or Palo Alto Networks products may need to review the advisory to assess their exposure."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Palo Alto Networks Security Advisories",
+    "url": "https://security.paloaltonetworks.com/CVE-2026-109618"
+   },
+   "sourceId": "paloalto-advisories",
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "13 technology updates from official sources, updated hourly: The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra; Nvidia CEO Jensen Huang says company has drawn up a succession plan for emergencies | Hindustan Times; New Demon Cookies Phishing Kit Enables Microsoft 365 Account Tak"
+ "description": "14 technology updates from official sources, updated hourly: The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra; Nvidia CEO Jensen Huang says company has drawn up a succession plan for emergencies | Hindustan Times; New Demon Cookies Phishing Kit Enables Microsoft 365 Account Tak"
 }

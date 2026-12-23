@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-23T02:35:01.832Z",
+ "lastScan": "2026-12-23T03:22:58.495Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -13519,6 +13519,46 @@
    ],
    "status": "below",
    "hash": "98b51df4"
+  },
+  "https://blog.google/company-news/inside-google/around-the-globe/google-asia/japan-creative-community-ai-responsible-2026": {
+   "title": "How we’re partnering with Japan’s creative community to build AI responsibly",
+   "link": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/japan-creative-community-ai-responsible-2026/",
+   "source": "google-keyword",
+   "topic": "how-to-tips",
+   "category": "launch",
+   "date": "2026-12-23T02:00:00.000Z",
+   "updated": null,
+   "summary": "How we partnered with Japan’s creative community to explore generative AI, while building responsibly and respecting creators.",
+   "first": "2026-12-23T03:22:58.495Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "6a1c82a0"
+  },
+  "https://microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js": {
+   "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
+   "source": "ms-security-blog",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-23T02:43:08.000Z",
+   "updated": null,
+   "summary": "CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and, under specific conditions, run code. Learn how to find, patch, and protect affected apps. The post Defending against a critical JSON.parse vulnerability in Node.js appeared first on Microsoft Security Blog .",
+   "first": "2026-12-23T03:22:58.495Z",
+   "score": 12,
+   "reasons": [
+    "+2 vulnerability \"vulnerability\"",
+    "+5 critical flaw in widely used software \"Node.js\" / \"critical\"",
+    "+2 user action \"patch\"",
+    "+2 corroborated by sophos-advisories (CVE-2026-143945)",
+    "+1 autocomplete (4)"
+   ],
+   "status": "writing",
+   "hash": "73b7c140",
+   "kind": "new",
+   "extra": true,
+   "taskAt": "2026-12-23T03:22:58.495Z",
+   "attempts": 1
   }
  },
  "devices": {
