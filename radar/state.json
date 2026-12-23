@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-23T19:37:29.594Z",
+ "lastScan": "2026-12-23T20:37:39.092Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1633,27 +1633,6 @@
    "slug": "outlook-com-cant-send-email-ndr-december-2026",
    "resultAt": "2026-12-09T21:18:08.478Z",
    "update": "close"
-  },
-  "https://bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data": {
-   "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
-   "link": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-09T20:11:08.000Z",
-   "updated": null,
-   "summary": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
-   "first": "2026-12-09T20:31:15.951Z",
-   "score": 9,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+3 incident \"steal\"",
-    "+3 major platform (windows)",
-    "+1 user data or credentials exposed",
-    "+1 category (Security, Artificial Intelligence)"
-   ],
-   "status": "below",
-   "hash": "ad7d5b5f"
   },
   "https://openai.com/index/violence-interventions-in-chatgpt": {
    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
@@ -14091,6 +14070,123 @@
    ],
    "status": "below",
    "hash": "15afe288"
+  },
+  "https://blog.cloudflare.com/tepd-disaggregation": {
+   "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+   "link": "https://blog.cloudflare.com/tepd-disaggregation/",
+   "source": "cloudflare-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-23T20:11:04.000Z",
+   "updated": null,
+   "summary": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
+   "first": "2026-12-23T20:37:39.092Z",
+   "score": 1,
+   "reasons": [
+    "-1 source cloudflare-blog",
+    "+2 user steps \"enable\""
+   ],
+   "status": "below",
+   "hash": "542bbbb5"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/c9gd-instances-europe-stockholm": {
+   "title": "Amazon EC2 C9gd instances are now available in Europe (Stockholm)",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/c9gd-instances-europe-stockholm/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-22T15:50:00.000Z",
+   "updated": null,
+   "summary": "Amazon Elastic Compute Cloud (Amazon EC2) C9gd instances are now available in the Europe (Stockholm) region. These instances are powered by AWS Graviton5 processors, the fifth generation of custom-designed CPUs, which deliver the best price performance for a broad range of workloads running on Amazo",
+   "first": "2026-12-23T20:37:39.092Z",
+   "score": 2,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now available\"",
+    "+1 plans/price/availability \"region\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "ef3cc561"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/m8gd-in-additional-regions": {
+   "title": "Amazon EC2 M8gd instances are now available in additional regions",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/m8gd-in-additional-regions/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-22T15:47:00.000Z",
+   "updated": null,
+   "summary": "Amazon Elastic Compute Cloud (Amazon EC2) M8gd instances with up to 11.4 TB of local NVMe-based SSD block-level storage are now available in Asia Pacific (Osaka) and Israel (Tel Aviv) AWS Regions. These instances are powered by AWS Graviton4 processors, delivering up to 30% better performance over G",
+   "first": "2026-12-23T20:37:39.092Z",
+   "score": 2,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now available\"",
+    "+1 plans/price/availability \"regions\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "2311753b"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-m9gd-instances-europe-stockholm": {
+   "title": "Amazon EC2 M9gd instances are now available in Europe (Stockholm)",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-m9gd-instances-europe-stockholm/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-22T15:40:00.000Z",
+   "updated": null,
+   "summary": "Amazon Elastic Compute Cloud (Amazon EC2) M9gd instances , powered by AWS Graviton5 processors, are now available in Europe (Stockholm) region. AWS Graviton5 processors are the fifth generation of custom-designed AWS processors, delivering the best price performance for general purpose workloads run",
+   "first": "2026-12-23T20:37:39.092Z",
+   "score": 2,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now available\"",
+    "+1 plans/price/availability \"region\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "948fd478"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c8id-instances-europe-regions": {
+   "title": "Amazon EC2 C8id instances now available in Europe (Ireland) and Europe (London)",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c8id-instances-europe-regions/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-22T15:37:00.000Z",
+   "updated": null,
+   "summary": "Amazon EC2 C8id instances with up to 22.8 TB of local NVMe-based SSD block-level storage are now available in Europe (Ireland) and Europe (London). C8id instances offer 3 times more vCPUs, memory, and local storage compared to previous sixth-generation instances. These instances deliver up to 43% hi",
+   "first": "2026-12-23T20:37:39.092Z",
+   "score": 1,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now available\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "3ae2b3ff"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c8gd-instances-europe-paris": {
+   "title": "Amazon EC2 C8gd instances now available in Europe (Paris) Region",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c8gd-instances-europe-paris/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-22T15:34:00.000Z",
+   "updated": null,
+   "summary": "Amazon Elastic Compute Cloud (Amazon EC2) C8gd instances with up to 11.4 TB of local NVMe-based SSD block-level storage are now available in Europe (Paris) Region. These instances are powered by AWS Graviton4 processors, delivering up to 30% better performance over Graviton3-based instances. They ha",
+   "first": "2026-12-23T20:37:39.092Z",
+   "score": 2,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now available\"",
+    "+1 plans/price/availability \"Region\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "b2dcdf9f"
   }
  },
  "devices": {
