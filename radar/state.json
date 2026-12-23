@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-23T11:36:19.104Z",
+ "lastScan": "2026-12-23T12:36:28.227Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1573,51 +1573,6 @@
    "attempts": 1,
    "slug": "watchguard-wsm-fireware-cve-2026-142511-patch",
    "resultAt": "2026-12-10T20:46:52.620Z"
-  },
-  "https://bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates": {
-   "title": "Microsoft resolves SQL Server issues caused by Windows updates",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
-   "source": "bleepingcomputer",
-   "topic": "cloud",
-   "category": "incident",
-   "date": "2026-12-09T11:56:28.000Z",
-   "updated": null,
-   "summary": "Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]",
-   "first": "2026-12-09T12:29:19.804Z",
-   "score": 14,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+5 broken Microsoft update \"issues\"",
-    "+3 major platform (windows)",
-    "+2 Microsoft-confirmed \"known issue\"",
-    "+1 user action \"fixed\"",
-    "+2 corroborated by mc-merill, thn (windows)",
-    "same incident as \"Microsoft fixes boot issues caused by recent Windows updates\""
-   ],
-   "status": "duplicate",
-   "hash": "4ab1796f"
-  },
-  "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html": {
-   "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
-   "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-09T11:26:24.000Z",
-   "updated": null,
-   "summary": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execution affecting Micro",
-   "first": "2026-12-09T12:29:19.804Z",
-   "score": 7,
-   "reasons": [
-    "+1 source thn",
-    "+2 vulnerability \"Flaw\"",
-    "+2 user action \"patched\"",
-    "+2 corroborated by bleepingcomputer (CVE-2026-142748)",
-    "covered by /blog/patch-tuesday-december-2026"
-   ],
-   "status": "duplicate",
-   "hash": "e4927c7f",
-   "post": "patch-tuesday-december-2026"
   },
   "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html": {
    "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
