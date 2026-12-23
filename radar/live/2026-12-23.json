@@ -2,7 +2,7 @@
  "date": "2026-12-23",
  "title": "Tech news today, 23 December 2026",
  "published": "2026-12-22T18:44:02.029Z",
- "updated": "2026-12-23T07:36:06.431Z",
+ "updated": "2026-12-23T08:36:01.377Z",
  "items": [
   {
    "id": "0a2f9bf7",
@@ -590,7 +590,61 @@
    ],
    "score": 8,
    "story": "outage:bank-in"
+  },
+  {
+   "id": "d6b5b927",
+   "key": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+   "time": "2026-12-23T08:06:55.000Z",
+   "seen": "2026-12-23T08:36:01.377Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+   "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave the attackers a way back in. The company matched key IDs recorded in later successful sign-ins to client secrets that",
+   "lines": [
+    "Reported by The Hacker News: Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said.",
+    "For IT teams, replacing the stolen credentials alone may not remove attacker access, because the attackers' own app secrets can remain a way back in."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 5,
+   "story": null
+  },
+  {
+   "id": "b59c24a5",
+   "key": "https://bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist",
+   "time": "2026-12-23T08:30:49.000Z",
+   "seen": "2026-12-23T08:36:01.377Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+   "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
+   "lines": [
+    "Reported by BleepingComputer: A man has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, which was part of a $190 million hack.",
+    "The case involves one of the largest hacks in DeFi (decentralized finance) history, which is relevant to businesses with crypto asset exposure."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "20 technology updates from official sources, updated hourly: The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra; Nvidia CEO Jensen Huang says company has drawn up a succession plan for emergencies | Hindustan Times; New Demon Cookies Phishing Kit Enables Microsoft 365 Account Tak"
+ "description": "22 technology updates from official sources, updated hourly: The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra; Nvidia CEO Jensen Huang says company has drawn up a succession plan for emergencies | Hindustan Times; New Demon Cookies Phishing Kit Enables Microsoft 365 Account Tak"
 }

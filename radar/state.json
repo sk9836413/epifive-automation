@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-23T07:36:06.431Z",
+ "lastScan": "2026-12-23T08:36:01.377Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1548,50 +1548,6 @@
    "slug": "iis2bleed-cve-2026-145705-http-sys-iis-what-to-do",
    "resultAt": "2026-12-09T20:41:43.670Z"
   },
-  "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html": {
-   "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
-   "link": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-09T06:42:54.000Z",
-   "updated": null,
-   "summary": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft fixed the flaw, tracked as CVE-2026-142748 and called NemesIIS",
-   "first": "2026-12-09T07:43:57.791Z",
-   "score": 5,
-   "reasons": [
-    "+1 source thn",
-    "+2 vulnerability \"Flaw\"",
-    "+2 user action \"Patches\"",
-    "covered by /blog/patch-tuesday-december-2026"
-   ],
-   "status": "duplicate",
-   "hash": "9743f373",
-   "post": "patch-tuesday-december-2026"
-  },
-  "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html": {
-   "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
-   "link": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-09T06:22:36.000Z",
-   "updated": null,
-   "summary": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release. Of these vulnerabilities, 811 security flaws have been addressed in Windows, 220 in Office, 104 in SQL Server, 78",
-   "first": "2026-12-09T07:43:57.791Z",
-   "score": 12,
-   "reasons": [
-    "+1 source thn",
-    "+3 incident \"Hackers\"",
-    "+4 major platform (windows, sharepoint)",
-    "+2 exploited \"Hackers Actively Exploit\"",
-    "+2 user action \"Patches\"",
-    "covered by /blog/entra-app-registration-vs-enterprise-application"
-   ],
-   "status": "duplicate",
-   "hash": "1dab3e8",
-   "post": "entra-app-registration-vs-enterprise-application"
-  },
   "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html": {
    "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
    "link": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
@@ -1617,57 +1573,6 @@
    "attempts": 1,
    "slug": "watchguard-wsm-fireware-cve-2026-142511-patch",
    "resultAt": "2026-12-10T20:46:52.620Z"
-  },
-  "https://bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway": {
-   "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
-   "link": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-09T08:25:38.000Z",
-   "updated": null,
-   "summary": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]",
-   "first": "2026-12-09T08:28:31.201Z",
-   "score": 9,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+2 vulnerability \"flaws\"",
-    "+2 user action \"patches\"",
-    "+1 category (Security)",
-    "+2 corroborated by thn (sap)",
-    "+1 autocomplete (2)"
-   ],
-   "status": "below",
-   "hash": "8dc3aaf3"
-  },
-  "https://asia.nikkei.com/business/tech/semiconductors/japan-s-rapidus-taps-nvidia-to-speed-up-chipmaking": {
-   "title": "Rapidus announces Rapidus Dream, an initiative backed by Nvidia to use AI and digital twins of its fabs to accelerate advanced chip development and production",
-   "link": "https://asia.nikkei.com/business/tech/semiconductors/japan-s-rapidus-taps-nvidia-to-speed-up-chipmaking",
-   "source": "techmeme",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-09T07:50:01.000Z",
-   "summary": "TOKYO Japanese chipmaker Rapidus on Wednesday announced an initiative to use artificial intelligence and virtual replicas …",
-   "first": "2026-12-09T08:28:31.201Z",
-   "score": 11,
-   "reasons": [
-    "+1 trending: Techmeme top headline, no reputable outlet named"
-   ],
-   "trending": {
-    "key": "milestone:nvidia",
-    "titles": [
-     "Rapidus announces Rapidus Dream, an initiative backed by Nvidia to use AI and digital twins of its fabs to accelerate advanced chip development and production"
-    ],
-    "links": [
-     "https://asia.nikkei.com/business/tech/semiconductors/japan-s-rapidus-taps-nvidia-to-speed-up-chipmaking"
-    ],
-    "outlets": [],
-    "techmeme": true
-   },
-   "trendDay": "2026-12-09",
-   "hash": "28f84173",
-   "status": "parked",
-   "parkedAt": "2026-12-09T08:28:31.201Z"
   },
   "https://bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates": {
    "title": "Microsoft fixes boot issues caused by recent Windows updates",
@@ -13879,6 +13784,43 @@
    "families": [
     "bank-in"
    ]
+  },
+  "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html": {
+   "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+   "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-23T08:06:55.000Z",
+   "updated": null,
+   "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave the attackers a way b",
+   "first": "2026-12-23T08:36:01.377Z",
+   "score": 5,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"Hackers\"",
+    "+1 user data or credentials exposed"
+   ],
+   "status": "below",
+   "hash": "34b05c04"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64245": {
+   "title": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64245",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-23T13:55:00.000Z",
+   "updated": null,
+   "summary": "T-Bill 91-Day* 182-Day 364-Day I. Total Face Value Notified ₹8,000 Crore ₹8,000 Crore ₹7,000 Crore II. Cut-off Price (₹) and Implicit Yield at Cut-Off Price 98.5001 (YTM: 6.1077%) NA NA III. Total Face Value Accepted ₹3,625 Crore NIL NIL * Partial amount of ₹3,625 crore has been accepted Ajit Prasad",
+   "first": "2026-12-23T08:36:01.377Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"₹8\""
+   ],
+   "status": "below",
+   "hash": "45b08ba4"
   }
  },
  "devices": {
