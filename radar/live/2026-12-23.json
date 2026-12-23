@@ -2,7 +2,7 @@
  "date": "2026-12-23",
  "title": "Tech news today, 23 December 2026",
  "published": "2026-12-22T18:44:02.029Z",
- "updated": "2026-12-23T10:44:04.864Z",
+ "updated": "2026-12-23T11:36:19.104Z",
  "items": [
   {
    "id": "0a2f9bf7",
@@ -698,7 +698,35 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "629ba5a8",
+   "key": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+   "time": "2026-12-23T10:00:46.000Z",
+   "seen": "2026-12-23T11:36:19.104Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+   "summary": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had issued those credentials still accepted them. The attacker got into the cloud database service last week through a",
+   "lines": [
+    "Reported by The Hacker News: An attacker who broke into Scylla Cloud last week regained access on Saturday using stolen credentials that ScyllaDB had already deleted from its Jenkins build server.",
+    "According to NebuSec, the incident response firm ScyllaDB hired to investigate, the services that issued those credentials still accepted them.",
+    "For IT teams, deleting a credential from a build system may not revoke it, so confirm that the issuing services also invalidate it."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "24 technology updates from official sources, updated hourly: The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra; Nvidia CEO Jensen Huang says company has drawn up a succession plan for emergencies | Hindustan Times; ServiceNow warns of AI Platform zero-day exploited in attacks."
+ "description": "25 technology updates from official sources, updated hourly: The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra; Nvidia CEO Jensen Huang says company has drawn up a succession plan for emergencies | Hindustan Times; ServiceNow warns of AI Platform zero-day exploited in attacks."
 }

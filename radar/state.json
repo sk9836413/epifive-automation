@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-23T10:44:04.864Z",
+ "lastScan": "2026-12-23T11:36:19.104Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1573,36 +1573,6 @@
    "attempts": 1,
    "slug": "watchguard-wsm-fireware-cve-2026-142511-patch",
    "resultAt": "2026-12-10T20:46:52.620Z"
-  },
-  "https://bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw": {
-   "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
-   "link": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-09T10:50:25.000Z",
-   "updated": null,
-   "summary": "​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]",
-   "first": "2026-12-09T11:29:08.692Z",
-   "score": 16,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+3 incident \"flaw\"",
-    "+2 exploited \"exploited\"",
-    "+5 critical flaw in widely used software \"Ivanti\" / \"remote code execution\"",
-    "+2 user action \"patched\"",
-    "+1 category (Security)",
-    "+2 corroborated by thn (ivanti)"
-   ],
-   "status": "parked",
-   "hash": "d162dd08",
-   "kind": "new",
-   "extra": false,
-   "taskAt": "2026-12-09T18:30:38.754Z",
-   "attempts": 1,
-   "resultAt": "2026-12-09T18:33:51.761Z",
-   "skipReason": "RADAR-SKIP: Ivanti ITSM advisory page (hub.ivanti.com) renders only with JavaScript and could not be read, and the CVE IDs in the report could not be confirmed on any other source, so no primary-sourc",
-   "parkedAt": "2026-12-09T18:40:43.534Z"
   },
   "https://bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates": {
    "title": "Microsoft resolves SQL Server issues caused by Windows updates",
