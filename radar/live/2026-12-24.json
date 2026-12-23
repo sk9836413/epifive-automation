@@ -2,7 +2,7 @@
  "date": "2026-12-24",
  "title": "Tech news today, 24 December 2026",
  "published": "2026-12-23T18:37:22.148Z",
- "updated": "2026-12-23T20:37:39.092Z",
+ "updated": "2026-12-23T21:37:47.059Z",
  "items": [
   {
    "id": "5c65af1b",
@@ -354,7 +354,93 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "1e4d5671",
+   "key": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-experience-four-new-regions",
+   "time": "2026-12-23T18:11:00.000Z",
+   "seen": "2026-12-23T21:37:47.059Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "New AWS experience now places builders in four additional AWS Regions",
+   "summary": "The new AWS experience is now available in four additional AWS Regions: Europe (Ireland) eu-west-1, Europe (London) eu-west-2, Asia Pacific (Mumbai) ap-south-1, and Asia Pacific (Tokyo) ap-northeast-1. With this launch, you can start building in a Region closer to you and your users. When you sign up, AWS assigns your first project a home Region based on the country in your contact address. Until now, your projects were placed in one of three Regions: US East (Ohio) us-east-2, Europe (Stockholm) eu-north-1, or Asia Pacific (Sydney) ap-southeast-2. Starting today, if you are in Ireland, the United Kingdom, India, Japan, or one of 32 other countries and territories, your new projects are place",
+   "lines": [
+    "The new AWS experience is now available in four more Regions: Europe (Ireland), Europe (London), Asia Pacific (Mumbai), and Asia Pacific (Tokyo).",
+    "The Region codes are eu-west-1, eu-west-2, ap-south-1, and ap-northeast-1. Projects were previously placed in US East (Ohio), Europe (Stockholm), or Asia Pacific (Sydney).",
+    "New projects receive a home Region based on the country in the sign-up contact address, so users in the covered countries can build in a Region closer to them."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "AWS What's New",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-experience-four-new-regions/"
+   },
+   "sourceId": "aws-whats-new",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "bc668736",
+   "key": "https://bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records",
+   "time": "2026-12-23T20:56:29.000Z",
+   "seen": "2026-12-23T21:37:47.059Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Casio says Yotpo breach exposed 1.35 million customer records",
+   "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+   "lines": [
+    "Reported by BleepingComputer: Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers.",
+    "The breach is reported to have exposed 1.35 million customer records.",
+    "Organizations that rely on third-party service providers may need to review how vendors handle customer data and how breaches are reported to them."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 8,
+   "story": null
+  },
+  {
+   "id": "84b54256",
+   "key": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+   "time": "2026-12-23T19:36:16.000Z",
+   "seen": "2026-12-23T21:37:47.059Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+   "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026. Across all patches, the median time to fix was 6.6 days across all",
+   "lines": [
+    "Reported by The Hacker News: Anthropic released an updated version of its OSS Scanner tool on Tuesday.",
+    "Anthropic states that open-source maintainers fixed 21,337 vulnerabilities reported through the opt-in scanner since its launch in October 2026.",
+    "OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026, with a median time to fix of 6.6 days across all patches.",
+    "Teams that depend on open-source software can track fixes for issues found by automated scanning."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 5,
+   "story": null
   }
  ],
- "description": "12 technology updates from official sources, updated hourly: SpaceX's Starship lands in Texas, completing first full recovery of an orbital rocket; New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords; W3C resets all account passwords after hackers breach its system"
+ "description": "15 technology updates from official sources, updated hourly: SpaceX's Starship lands in Texas, completing first full recovery of an orbital rocket; New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords; Casio says Yotpo breach exposed 1.35 million customer records."
 }

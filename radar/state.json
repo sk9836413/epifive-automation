@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-23T20:37:39.092Z",
+ "lastScan": "2026-12-23T21:37:47.059Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1633,106 +1633,6 @@
    "slug": "outlook-com-cant-send-email-ndr-december-2026",
    "resultAt": "2026-12-09T21:18:08.478Z",
    "update": "close"
-  },
-  "https://openai.com/index/violence-interventions-in-chatgpt": {
-   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-   "link": "https://openai.com/index/violence-interventions-in-chatgpt",
-   "source": "openai-news",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-09T18:00:00.000Z",
-   "updated": null,
-   "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-   "first": "2026-12-09T21:31:18.954Z",
-   "score": 6,
-   "reasons": [
-    "+2 source openai-news",
-    "+4 niche (chatgpt, openai)"
-   ],
-   "status": "below",
-   "hash": "56cd695a"
-  },
-  "https://claude.com/resources/articles/async-tools": {
-   "title": "Keep agents working while they wait for tools",
-   "link": "https://claude.com/resources/articles/async-tools",
-   "source": "claude-articles",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-09T12:00:00.000Z",
-   "updated": null,
-   "summary": "",
-   "first": "2026-12-09T21:31:18.954Z",
-   "score": 6,
-   "reasons": [
-    "+1 source claude-articles",
-    "+3 niche (claude, agents)",
-    "+2 user steps \"You can\""
-   ],
-   "status": "below",
-   "hash": "ae9938f5"
-  },
-  "https://bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks": {
-   "title": "Bare metal host Latitude.sh breach led to customer server hacks",
-   "link": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-09T20:57:15.000Z",
-   "updated": null,
-   "summary": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
-   "first": "2026-12-09T21:31:18.954Z",
-   "score": 6,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+3 incident \"breach\"",
-    "+1 user data or credentials exposed",
-    "+1 category (Security, Cloud)"
-   ],
-   "status": "below",
-   "hash": "d1aa610"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-talk-preview": {
-   "title": "You can now talk with AWS Quick (Preview)",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-talk-preview/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-09T18:44:00.000Z",
-   "updated": null,
-   "summary": "You can now have a spoken conversation with AWS Quick about your calendar, email, and messages on desktop and mobile, in preview. This update is built for moments when you need answers and typing isn’t practical, like when you’re between meetings or away from your desk. For example, you can catch up",
-   "first": "2026-12-09T21:31:18.954Z",
-   "score": 4,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"You can now\"",
-    "+2 user steps \"You can\"",
-    "+1 plans/price/availability \"Regions\"",
-    "+1 launch in the headline",
-    "covered by /blog/aws-quick-docs-preview-regions-request-access"
-   ],
-   "status": "duplicate",
-   "hash": "274d2891",
-   "post": "aws-quick-docs-preview-regions-request-access"
-  },
-  "https://changelog.shopify.com/posts/shopify-pos-is-now-supported-in-sweden": {
-   "title": "Shopify POS is now supported in Sweden",
-   "link": "https://changelog.shopify.com/posts/shopify-pos-is-now-supported-in-sweden",
-   "source": "shopify-changelog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-09T18:20:00.000Z",
-   "updated": null,
-   "summary": "If you sell in person in Sweden, you can now run payments, hardware, and cash register compliance with Shopify POS. With one unified system for everything you need to sell, you won’t need to reconcile separate tools or keep a separate compliance device in your store. Here’s what’s now supported in S",
-   "first": "2026-12-09T21:31:18.954Z",
-   "score": 6,
-   "reasons": [
-    "-2 source shopify-changelog",
-    "+4 niche (iphone, android)",
-    "+2 launch \"you can now\"",
-    "+2 user steps \"you can\""
-   ],
-   "status": "below",
-   "hash": "f5a23f82"
   },
   "https://fortiguard.fortinet.com/psirt/FG-IR-26-290": {
    "title": "Authentication bypass in administrative interface",
@@ -14187,6 +14087,121 @@
    ],
    "status": "below",
    "hash": "b2dcdf9f"
+  },
+  "https://bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records": {
+   "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+   "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-23T20:56:29.000Z",
+   "updated": null,
+   "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+   "first": "2026-12-23T21:37:47.059Z",
+   "score": 8,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+3 incident \"breach\"",
+    "+2 large scale \"1.35 million\"",
+    "+1 user data or credentials exposed",
+    "+1 category (Security)"
+   ],
+   "status": "below",
+   "hash": "25ea6de5"
+  },
+  "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html": {
+   "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+   "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-23T19:36:16.000Z",
+   "updated": null,
+   "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports a",
+   "first": "2026-12-23T21:37:47.059Z",
+   "score": 5,
+   "reasons": [
+    "+1 source thn",
+    "+2 vulnerability \"Flaws\"",
+    "+2 user action \"Patched\"",
+    "backlog anthropic-say-oss-scanner-initiative-enrolled-594",
+    "covered by /blog/anthropic-llm-logic-bugs-agentic-code-review"
+   ],
+   "status": "duplicate",
+   "hash": "974bbe4e",
+   "backlog": "anthropic-say-oss-scanner-initiative-enrolled-594",
+   "post": "anthropic-llm-logic-bugs-agentic-code-review"
+  },
+  "https://salesforce.com/blog/ai-sovereignty-security-strategy": {
+   "title": "Sovereignty Alone Is Not a Security Strategy",
+   "link": "https://www.salesforce.com/blog/ai-sovereignty-security-strategy/",
+   "source": "salesforce-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-23T21:01:26.000Z",
+   "updated": null,
+   "summary": "Sovereignty is an increasingly important element of cybersecurity architecture. But it is not, by itself, a security strategy. Explore 6 tradeoffs every CIO must weigh.",
+   "first": "2026-12-23T21:37:47.059Z",
+   "score": -1,
+   "reasons": [
+    "-1 source salesforce-blog"
+   ],
+   "status": "below",
+   "hash": "1864942e"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-experience-four-new-regions": {
+   "title": "New AWS experience now places builders in four additional AWS Regions",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-experience-four-new-regions/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-23T18:11:00.000Z",
+   "updated": null,
+   "summary": "The new AWS experience is now available in four additional AWS Regions: Europe (Ireland) eu-west-1, Europe (London) eu-west-2, Asia Pacific (Mumbai) ap-south-1, and Asia Pacific (Tokyo) ap-northeast-1. With this launch, you can start building in a Region closer to you and your users. When you sign u",
+   "first": "2026-12-23T21:37:47.059Z",
+   "score": 3,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now available\"",
+    "+2 user steps \"you can\"",
+    "+1 plans/price/availability \"Regions\""
+   ],
+   "status": "below",
+   "hash": "a2ec907d"
+  },
+  "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off": {
+   "title": "Cloudflare says calls to its cyberattack response team have jumped 3,000% since December 1, as hackers increasingly use autonomous AI tools to carry out attacks",
+   "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+   "source": "techmeme",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-23T21:05:03.000Z",
+   "summary": "Internet infrastructure provider Cloudflare says that calls to its cyberattack response team have increased by 3,000% since December 1 …",
+   "first": "2026-12-23T21:37:47.059Z",
+   "score": 11,
+   "reasons": [
+    "+1 trending: Techmeme top headline, TechCrunch"
+   ],
+   "trending": {
+    "key": "security:cloudflare",
+    "titles": [
+     "Cloudflare says calls to its cyberattack response team have jumped 3,000% since December 1, as hackers increasingly use autonomous AI tools to carry out attacks"
+    ],
+    "links": [
+     "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+    ],
+    "outlets": [
+     "TechCrunch"
+    ],
+    "techmeme": true
+   },
+   "trendDay": "2026-12-24",
+   "hash": "5e85f508",
+   "status": "writing",
+   "kind": "new",
+   "extra": false,
+   "taskAt": "2026-12-23T21:37:47.059Z",
+   "attempts": 1
   }
  },
  "devices": {
@@ -14232,7 +14247,9 @@
   "2026-12-23": [
    "Anthropic says its OSS Scanner initiative has enrolled 594 open-source projects "
   ],
-  "2026-12-24": []
+  "2026-12-24": [
+   "Cloudflare says calls to its cyberattack response team have jumped 3,000% since "
+  ]
  },
  "trends": {
   "milestone:google|7691bbfb": {
@@ -14562,6 +14579,30 @@
    "date": "2026-12-23T04:50:01.000Z",
    "score": 11,
    "post": "ivanti-itsm-cve-2026-126124-patch-check"
+  },
+  "security:cloudflare|5e85f508": {
+   "first": "2026-12-23T21:05:03.000Z",
+   "decision": "queued",
+   "key": "security:cloudflare",
+   "title": "Cloudflare says calls to its cyberattack response team have jumped 3,000% since December 1, as hackers increasingly use autonomous AI tools to carry out attacks",
+   "titles": [
+    "Cloudflare says calls to its cyberattack response team have jumped 3,000% since December 1, as hackers increasingly use autonomous AI tools to carry out attacks"
+   ],
+   "links": [
+    "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+   ],
+   "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+   "outlets": [
+    "TechCrunch"
+   ],
+   "techmeme": true,
+   "category": "incident",
+   "topic": "security-identity",
+   "parkOnly": false,
+   "last": "2026-12-23T21:05:03.000Z",
+   "date": "2026-12-23T21:05:03.000Z",
+   "score": 11,
+   "ref": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off"
   }
  },
  "missedCheck": {
