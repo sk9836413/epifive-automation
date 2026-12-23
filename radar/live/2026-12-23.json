@@ -2,7 +2,7 @@
  "date": "2026-12-23",
  "title": "Tech news today, 23 December 2026",
  "published": "2026-12-22T18:44:02.029Z",
- "updated": "2026-12-23T12:36:28.227Z",
+ "updated": "2026-12-23T13:17:00.725Z",
  "items": [
   {
    "id": "0a2f9bf7",
@@ -754,7 +754,91 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "4ab42bfa",
+   "key": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+   "time": "2026-12-23T12:16:48.000Z",
+   "seen": "2026-12-23T13:17:00.725Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+   "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces and virtual network devices the attack requires. The fix is already in the stable kernels released",
+   "lines": [
+    "Reported by The Hacker News: The Linux kernel project announced 548 CVEs in a single day, 71% more than in the previous two weeks combined.",
+    "Among them is a 14-year-old flaw in the TUN network driver that lets an unprivileged local user read kernel memory on systems that allow creating the required namespaces and virtual network devices.",
+    "The fix is already in the stable kernels released. IT teams running Linux should review affected systems and plan to apply the stable kernel updates."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 5,
+   "story": null
+  },
+  {
+   "id": "cc494940",
+   "key": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+   "time": "2026-12-23T12:09:21.000Z",
+   "seen": "2026-12-23T13:17:00.725Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+   "summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers. Which systems the credentials unlocked, when the access began, and who was behind it remain",
+   "lines": [
+    "Reported by The Hacker News: Redis said credentials exposed in last week's breach of its development systems have been used to gain unauthorized access.",
+    "Redis has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers.",
+    "Which systems the credentials unlocked, when the access began, and who was behind it remain unresolved. Admins who use Redis services may want to review access controls and credential handling."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 5,
+   "story": null
+  },
+  {
+   "id": "c2946848",
+   "key": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+   "time": "2026-12-23T12:56:04.000Z",
+   "seen": "2026-12-23T13:17:00.725Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+   "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve forged answers for nonexistent names in the parent zone above it, without intercepted traffic or",
+   "lines": [
+    "Reported by The Hacker News: A flaw in DNSSEC validation let three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, return forged addresses for nonexistent names and mark them as authenticated.",
+    "An attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve forged answers for nonexistent names in the parent zone above it, without intercepted traffic.",
+    "DNS administrators running these resolvers should review the software they use and how it handles DNSSEC validation."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "26 technology updates from official sources, updated hourly: The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra; Nvidia CEO Jensen Huang says company has drawn up a succession plan for emergencies | Hindustan Times; ServiceNow warns of AI Platform zero-day exploited in attacks."
+ "description": "29 technology updates from official sources, updated hourly: The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra; Nvidia CEO Jensen Huang says company has drawn up a succession plan for emergencies | Hindustan Times; ServiceNow warns of AI Platform zero-day exploited in attacks."
 }
