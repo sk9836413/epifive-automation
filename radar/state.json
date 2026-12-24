@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-24T09:39:46.079Z",
+ "lastScan": "2026-12-24T10:39:41.673Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1687,29 +1687,6 @@
    "attempts": 1,
    "slug": "edge-manifest-v2-extensions-retirement-2027-admin-guide",
    "resultAt": "2026-12-10T19:49:44.931Z"
-  },
-  "https://bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks": {
-   "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-10T09:44:22.000Z",
-   "updated": null,
-   "summary": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]",
-   "first": "2026-12-10T10:29:36.638Z",
-   "score": 11,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+3 incident \"zero-day\"",
-    "+2 exploited \"zero-day\"",
-    "+2 user action \"patch\"",
-    "+1 category (Security)",
-    "+2 corroborated by thn, cisco-psirt (cisco)",
-    "same incident as \"Hackers Exploit Cisco Secure Email Gateway Flaw That Can Gra\""
-   ],
-   "status": "duplicate",
-   "hash": "eeedfe0c"
   },
   "https://theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare": {
    "title": "Cloudflare CEO Matthew Prince sparks crypto industry backlash over his \"vagueposting\" about Bitcoin cryptography; some post vague claims about Cloudflare flaws",
@@ -14200,6 +14177,76 @@
    "families": [
     "whatsapp"
    ]
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64250": {
+   "title": "Government Stock - Full Auction Results",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64250",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-24T15:25:00.000Z",
+   "updated": null,
+   "summary": "(Amount in ₹ Crore) Auction Results 6.20% GS 2029* 6.57% GS 2033 7.63% GS 2056 7.50% GOI SGrB 2056 I. Notified Amount 9,000 12,000 9,000 3,000 II. Competitive Bids Received (i) Number 78 163 235 68 (ii) Amount 14,298.000 22,276.000 22,500.000 7,916.605 III. Cut-off price (₹) / Yield 98.23 96.59 98.8",
+   "first": "2026-12-24T10:39:41.673Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"price\""
+   ],
+   "status": "below",
+   "hash": "ebfb3970"
+  },
+  "https://manageengine.com/blog/general/modern-cyberattacks-how-enterprises-can-defend-against-them.html": {
+   "title": "Modern cyberattacks: How enterprises can defend against them",
+   "link": "https://www.manageengine.com/blog/general/modern-cyberattacks-how-enterprises-can-defend-against-them.html",
+   "source": "manageengine-blog",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-23T22:30:00.000Z",
+   "updated": null,
+   "summary": "Imagine an employee unknowingly entering their credentials into a fraudulent login page. What begins as a compromised account can escalate into unauthorized access to critical systems, exposing sensitive information and disrupting business operations.Modern cyberattacks often combine credential thef",
+   "first": "2026-12-24T10:39:41.673Z",
+   "score": -2,
+   "reasons": [
+    "-2 source manageengine-blog"
+   ],
+   "status": "below",
+   "hash": "ca73e4a2"
+  },
+  "https://manageengine.com/products/desktop-central/blog/manageengine-endpoint-central-featured-in-the-gigaom-patch-management-radar-2026.html": {
+   "title": "ManageEngine Endpoint Central featured in the GigaOm Patch Management Radar 2026",
+   "link": "https://www.manageengine.com/products/desktop-central/blog/manageengine-endpoint-central-featured-in-the-gigaom-patch-management-radar-2026.html",
+   "source": "manageengine-blog",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-23T20:30:00.000Z",
+   "updated": null,
+   "summary": "ManageEngine Endpoint Central is featured in the GigaOm Patch Management Radar 2026, which examines the evolving patch management landscape and the technologies shaping how organizations secure and maintain their endpoint environments.Endpoint Central has been featured in the GigaOm Patch Management",
+   "first": "2026-12-24T10:39:41.673Z",
+   "score": -2,
+   "reasons": [
+    "-2 source manageengine-blog"
+   ],
+   "status": "below",
+   "hash": "407bc51b"
+  },
+  "https://manageengine.com/patch-management/blog/patch-management-policy-template-for-schools-colleges-and-universities.html": {
+   "title": "Patch management policy template for schools, colleges, and universities",
+   "link": "https://www.manageengine.com/patch-management/blog/patch-management-policy-template-for-schools-colleges-and-universities.html",
+   "source": "manageengine-blog",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-23T17:30:00.000Z",
+   "updated": null,
+   "summary": "Has an auditor, insurer, or board member asked to see your patch management policy? It's a common request for schools, colleges, and universities, and one that often falls on the IT team with little notice. The good news is that you're likely doing the hard part already: testing and rolling out upda",
+   "first": "2026-12-24T10:39:41.673Z",
+   "score": 0,
+   "reasons": [
+    "-2 source manageengine-blog",
+    "+2 launch \"rolling out\""
+   ],
+   "status": "below",
+   "hash": "a2169280"
   }
  },
  "devices": {
