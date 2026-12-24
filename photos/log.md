@@ -42,3 +42,4 @@
 - 2026-12-21 | log360-vs-eventlog-analyzer-differences | slides 7 (recent) | fb: https://www.facebook.com/1428744796978054_122134933665497479 | ig: https://www.instagram.com/p/DhM1pZojTd_/
 - 2026-12-22 | shared-mailbox-vs-distribution-list-vs-security-group | slides 8 (recent) | fb: https://www.facebook.com/1428744796978054_122135308605497479 | ig: https://www.instagram.com/p/DhPax0BDUMd/
 - 2026-12-23 | pam360-vs-cyberark-privileged-access | slides 7 (recent) | fb: https://www.facebook.com/1428744796978054_122135589147497479 | ig: https://www.instagram.com/p/DhSAF-UDqcs/
+- 2026-12-24 | asobi-ps5-cloud-streaming-blocked-what-still-works | slides 8 (top traffic) | fb: https://www.facebook.com/1428744796978054_122135876043497479 | ig: https://www.instagram.com/p/DhUldzqD_Au/
