@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-23T23:38:09.019Z",
+ "lastScan": "2026-12-24T00:38:15.967Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -14151,6 +14151,117 @@
    "status": "below",
    "hash": "32153fbc",
    "backlog": "microsoft-365-apps-update-channels"
+  },
+  "https://news.samsung.com/global/samsung-tv-plus-brings-the-nutcracker-and-nanta-to-30-countries": {
+   "title": "Samsung TV Plus Brings ‘The Nutcracker’ and ‘NANTA’ to 30 Countries",
+   "link": "https://news.samsung.com/global/samsung-tv-plus-brings-the-nutcracker-and-nanta-to-30-countries",
+   "source": "samsung-global",
+   "topic": "mobiles",
+   "category": "launch",
+   "date": "2026-12-24T08:00:00.000Z",
+   "updated": null,
+   "summary": "Samsung Electronics is expanding its K-content offerings in this holiday season. Samsung TV Plus, its free ad-supported streaming TV service, will exclusively stream Seoul Ballet Theatre’s “The Nutcracker” and the Korean percussion comedy “NANTA” in 30 countries. The two productions add Korean perfo",
+   "first": "2026-12-24T00:38:15.967Z",
+   "score": 1,
+   "reasons": [
+    "+1 plans/price/availability \"Countries\""
+   ],
+   "status": "below",
+   "hash": "52168c3c"
+  },
+  "https://crowdstrike.com/en-us/blog/artex-has-called-in-your-access-debt": {
+   "title": "ARTEX Has Called In Your Access Debt",
+   "link": "https://www.crowdstrike.com/en-us/blog/artex-has-called-in-your-access-debt/",
+   "source": "crowdstrike-blog",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-23T05:00:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-24T00:38:15.967Z",
+   "score": -1,
+   "reasons": [
+    "-1 source crowdstrike-blog"
+   ],
+   "status": "below",
+   "hash": "51077e43"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode": {
+   "title": "Amazon ECS Service Connect now supports FIPS mode for service-to-service communication",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-23T22:23:00.000Z",
+   "updated": null,
+   "summary": "Amazon Elastic Container Service (Amazon ECS) Service Connect now supports Federal Information Processing Standard (FIPS) mode on AWS Fargate, Amazon EC2, and Amazon ECS Managed Instances. If you have FIPS requirements, such as workloads subject to the Federal Risk and Authorization Management Progr",
+   "first": "2026-12-24T00:38:15.967Z",
+   "score": 3,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now supports\"",
+    "+2 user steps \"you can\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "94b42994"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu": {
+   "title": "Claude Fable 5.2 and Mythos 5.2 now available on Amazon Bedrock with EU cross-Region inference",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-23T16:00:00.000Z",
+   "updated": null,
+   "summary": "We're excited to announce that Anthropic's Claude Fable 5.2 and Claude Mythos 5.2 are now available on Amazon Bedrock with Europe (EU) geographic cross-Region inference. Customers with European data residency requirements, including those in financial services, healthcare, and the public sector, can",
+   "first": "2026-12-24T00:38:15.967Z",
+   "score": 4,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 niche (claude)",
+    "+2 launch \"now available\"",
+    "+1 plans/price/availability \"Region\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "2f87a0de",
+   "story": "ai:claude fable 5.2:release"
+  },
+  "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits": {
+   "title": "Kubernetes v1.38: Per-Pod PID Limits in Alpha",
+   "link": "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/",
+   "source": "kubernetes-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-23T18:30:00.000Z",
+   "updated": null,
+   "summary": "Kubernetes v1.38 introduces an Alpha feature that lets individual Pods set their own process ID (PID) limits. This builds on the node-level PID limiting that has been available since Kubernetes 1.14, filling a gap that cluster operators and application developers have felt as workloads have grown mo",
+   "first": "2026-12-24T00:38:15.967Z",
+   "score": 0,
+   "reasons": [
+    "-2 source kubernetes-blog",
+    "+2 launch \"introduces\""
+   ],
+   "status": "below",
+   "hash": "6202b736"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick": {
+   "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+   "link": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
+   "source": "aws-ml-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-23T23:54:25.000Z",
+   "updated": null,
+   "summary": "HPE's FinOps team made multicloud cost management self-service by building an AI-powered semantic layer on AWS Quick. Engineers and executives can now ask natural language questions about AWS and other cloud provider costs and get fast, trustworthy answers in seconds, instead of filing a ticket and ",
+   "first": "2026-12-24T00:38:15.967Z",
+   "score": -3,
+   "reasons": [
+    "-3 source aws-ml-blog"
+   ],
+   "status": "below",
+   "hash": "469cc418"
   }
  },
  "devices": {

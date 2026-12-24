@@ -2,7 +2,7 @@
  "date": "2026-12-24",
  "title": "Tech news today, 24 December 2026",
  "published": "2026-12-23T18:37:22.148Z",
- "updated": "2026-12-23T22:07:07.335Z",
+ "updated": "2026-12-24T00:38:15.967Z",
  "items": [
   {
    "id": "5c65af1b",
@@ -476,7 +476,65 @@
    "ai": null,
    "score": 10,
    "story": "trend:milestone:tesla"
+  },
+  {
+   "id": "684cb6e8",
+   "key": "https://news.samsung.com/global/samsung-tv-plus-brings-the-nutcracker-and-nanta-to-30-countries",
+   "time": "2026-12-24T00:38:15.967Z",
+   "seen": "2026-12-24T00:38:15.967Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Samsung TV Plus Brings ‘The Nutcracker’ and ‘NANTA’ to 30 Countries",
+   "summary": "Samsung Electronics is expanding its K-content offerings in this holiday season. Samsung TV Plus, its free ad-supported streaming TV service, will exclusively stream Seoul Ballet Theatre’s “The Nutcracker” and the Korean percussion comedy “NANTA” in 30 countries. The two productions add Korean performing arts to the service’s lineup of dramas, variety shows, and K-pop performances. […]",
+   "lines": [
+    "Samsung Electronics' free ad-supported streaming service, Samsung TV Plus, will exclusively stream Seoul Ballet Theatre's \"The Nutcracker\" and the Korean percussion comedy \"NANTA\" in 30 countries.",
+    "The productions add Korean performing arts to the service's lineup of dramas, variety shows, and K-pop performances.",
+    "For IT teams and business users, this is a consumer content update with no direct effect on IT operations."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Samsung Newsroom (global)",
+    "url": "https://news.samsung.com/global/samsung-tv-plus-brings-the-nutcracker-and-nanta-to-30-countries"
+   },
+   "sourceId": "samsung-global",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "cf8bb78b",
+   "key": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode",
+   "time": "2026-12-23T22:23:00.000Z",
+   "seen": "2026-12-24T00:38:15.967Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Amazon ECS Service Connect now supports FIPS mode for service-to-service communication",
+   "summary": "Amazon Elastic Container Service (Amazon ECS) Service Connect now supports Federal Information Processing Standard (FIPS) mode on AWS Fargate, Amazon EC2, and Amazon ECS Managed Instances. If you have FIPS requirements, such as workloads subject to the Federal Risk and Authorization Management Program (FedRAMP), you can now use Service Connect to connect your services and encrypt the traffic between them using only FIPS-approved cipher suites. FIPS is a U.S. and Canadian government standard that specifies the security requirements for cryptographic modules that protect sensitive information. When your tasks use Service Connect TLS and run on FIPS-enabled compute, Amazon ECS automatically con",
+   "lines": [
+    "Amazon ECS Service Connect now supports FIPS mode on AWS Fargate, Amazon EC2, and Amazon ECS Managed Instances.",
+    "FIPS is a U.S. and Canadian government standard that specifies security requirements for cryptographic modules that protect sensitive information.",
+    "Teams with FIPS requirements, such as FedRAMP workloads, can encrypt service-to-service traffic using only FIPS-approved cipher suites when tasks use Service Connect TLS on FIPS-enabled compute."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "AWS What's New",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/"
+   },
+   "sourceId": "aws-whats-new",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "16 technology updates from official sources, updated hourly: SpaceX's Starship lands in Texas, completing first full recovery of an orbital rocket; Tesla delivers first steering-wheel-less Cybercab to private buyer; New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwor"
+ "description": "18 technology updates from official sources, updated hourly: SpaceX's Starship lands in Texas, completing first full recovery of an orbital rocket; Tesla delivers first steering-wheel-less Cybercab to private buyer; New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwor"
 }
