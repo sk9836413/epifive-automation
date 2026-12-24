@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-24T10:39:41.673Z",
+ "lastScan": "2026-12-24T11:39:54.678Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1687,37 +1687,6 @@
    "attempts": 1,
    "slug": "edge-manifest-v2-extensions-retirement-2027-admin-guide",
    "resultAt": "2026-12-10T19:49:44.931Z"
-  },
-  "https://theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare": {
-   "title": "Cloudflare CEO Matthew Prince sparks crypto industry backlash over his \"vagueposting\" about Bitcoin cryptography; some post vague claims about Cloudflare flaws",
-   "link": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
-   "source": "techmeme",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-10T11:10:01.000Z",
-   "summary": "The Cloudflare CEO's vagueposting about flaws in Bitcoin cryptography has caused a backlash.",
-   "first": "2026-12-10T11:33:26.805Z",
-   "score": 11,
-   "reasons": [
-    "+1 trending: Techmeme top headline, The Verge"
-   ],
-   "trending": {
-    "key": "security:cloudflare",
-    "titles": [
-     "Cloudflare CEO Matthew Prince sparks crypto industry backlash over his \"vagueposting\" about Bitcoin cryptography; some post vague claims about Cloudflare flaws"
-    ],
-    "links": [
-     "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare"
-    ],
-    "outlets": [
-     "The Verge"
-    ],
-    "techmeme": true
-   },
-   "trendDay": "2026-12-10",
-   "hash": "9557501e",
-   "status": "parked",
-   "parkedAt": "2026-12-10T11:33:26.805Z"
   },
   "https://sophos.com/en-us/security-advisories/sophos-sa-20261210-nemesiis": {
    "title": "Advisory: Microsoft IIS and ASP.NET Framework Vulnerability - NemesIIS (CVE-2026-142748)",
@@ -8682,57 +8651,6 @@
    "status": "parked",
    "parkedAt": "2026-12-21T10:28:06.239Z"
   },
-  "https://news.sap.com/2026/12/sap-customer-experience-2026-year-autonomous-cx-arrived": {
-   "title": "SAP Customer Experience 2026: The Year Autonomous CX Arrived",
-   "link": "https://news.sap.com/2026/12/sap-customer-experience-2026-year-autonomous-cx-arrived/",
-   "source": "sap-news",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-21T11:15:00.000Z",
-   "updated": null,
-   "summary": "Bringing together trusted AI, enterprise data, and business processes shaped SAP CX innovation in 2026.",
-   "first": "2026-12-21T11:28:14.190Z",
-   "score": -1,
-   "reasons": [
-    "-1 source sap-news"
-   ],
-   "status": "below",
-   "hash": "69eebfb9"
-  },
-  "https://blog.scalefusion.com/what-is-risk-based-vulnerability-management": {
-   "title": "Risk-Based Vulnerability Management (RBVM): A Practical Guide to Prioritization and Remediation",
-   "link": "https://blog.scalefusion.com/what-is-risk-based-vulnerability-management/",
-   "source": "scalefusion-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-21T10:53:27.000Z",
-   "updated": null,
-   "summary": "When vulnerability backlogs exceed available remediation capacity, security leaders, vulnerability teams, and IT administrators need a repeatable way to decide what to fix first. Risk-based vulnerability management (RBVM) prioritizes each affected vulnerability instance by combining technical severi",
-   "first": "2026-12-21T11:28:14.190Z",
-   "score": -2,
-   "reasons": [
-    "-2 source scalefusion-blog"
-   ],
-   "status": "below",
-   "hash": "60ee9ea9"
-  },
-  "https://manageengine.com/blog/general/the-holiday-blind-spot-should-you-worry-about-whats-happening-behind-your-closed-office-doors.html": {
-   "title": "The holiday blind spot: Should you worry about what's happening behind your closed office doors?",
-   "link": "https://www.manageengine.com/blog/general/the-holiday-blind-spot-should-you-worry-about-whats-happening-behind-your-closed-office-doors.html",
-   "source": "manageengine-blog",
-   "topic": "security-identity",
-   "category": "launch",
-   "date": "2026-12-21T12:30:00.000Z",
-   "updated": null,
-   "summary": "As the year draws to a close, your business operations may be slowing down. The office is quieter, calendars clear up, and your employees wrap up their final projects and start setting out-of-office replies. If you're in Australia and New Zealand, this period also marks the beginning of the summer h",
-   "first": "2026-12-21T11:28:14.190Z",
-   "score": -2,
-   "reasons": [
-    "-2 source manageengine-blog"
-   ],
-   "status": "below",
-   "hash": "6ec38128"
-  },
   "https://bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach": {
    "title": "European railway operator Eurostar discloses data breach",
    "link": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
@@ -14247,6 +14165,50 @@
    ],
    "status": "below",
    "hash": "a2169280"
+  },
+  "https://bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw": {
+   "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+   "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-24T10:50:25.000Z",
+   "updated": null,
+   "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
+   "first": "2026-12-24T11:39:54.678Z",
+   "score": 11,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+2 vulnerability \"flaw\"",
+    "+3 major platform (windows)",
+    "+2 user action \"mitigations\"",
+    "+1 category (Security, Microsoft)",
+    "+2 corroborated by thn (windows)"
+   ],
+   "status": "writing",
+   "hash": "6846adf4",
+   "kind": "new",
+   "extra": true,
+   "taskAt": "2026-12-24T11:39:54.678Z",
+   "attempts": 1
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64251": {
+   "title": "Scheme for writing books originally in Hindi on Economics/Banking/Financial subjects - Year 2025-26 - Declaration of Result",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64251",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-24T16:25:00.000Z",
+   "updated": null,
+   "summary": "Reserve Bank of India had invited entries under the captioned scheme vide Press Release dated August 04, 2026 . On evaluation of the entries received, it has been decided to award the book ‘लोक वित्त (सिद्धांत, व्यवहार और समकालीन परिप्रेक्ष्य)’, co-authored by Dr. Sagar Sanwariya, Dr. Kanhaiya Lal a",
+   "first": "2026-12-24T11:39:54.678Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"India\""
+   ],
+   "status": "below",
+   "hash": "a2a3aa66"
   }
  },
  "devices": {
