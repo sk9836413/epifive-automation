@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-24T07:39:23.068Z",
+ "lastScan": "2026-12-24T08:39:26.457Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1687,99 +1687,6 @@
    "attempts": 1,
    "slug": "edge-manifest-v2-extensions-retirement-2027-admin-guide",
    "resultAt": "2026-12-10T19:49:44.931Z"
-  },
-  "https://bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark": {
-   "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
-   "link": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-10T08:01:11.000Z",
-   "updated": null,
-   "summary": "The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S. Labor Department has opened a criminal probe as attacks hit unemployment systems in at least 17 states. [...]",
-   "first": "2026-12-10T08:33:04.690Z",
-   "score": 6,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+3 incident \"hijacked\"",
-    "+1 user data or credentials exposed",
-    "+1 category (Security)"
-   ],
-   "status": "below",
-   "hash": "e3899823"
-  },
-  "https://bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks": {
-   "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-10T07:35:31.000Z",
-   "updated": null,
-   "summary": "Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. [...]",
-   "first": "2026-12-10T08:33:04.690Z",
-   "score": 9,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+3 incident \"flaw\"",
-    "+2 exploited \"exploited\"",
-    "+2 user action \"patches\"",
-    "+1 category (Security, Microsoft)"
-   ],
-   "status": "below",
-   "hash": "f52db6c0"
-  },
-  "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html": {
-   "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
-   "link": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-10T07:27:01.000Z",
-   "updated": null,
-   "summary": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution. Only servers that have HTTP/2 turned on and that perform reverse DNS lookups of a client's address are affec",
-   "first": "2026-12-10T08:33:04.690Z",
-   "score": 10,
-   "reasons": [
-    "+1 source thn",
-    "+2 vulnerability \"Flaw\"",
-    "+5 critical flaw in widely used software \"Apache\" / \"Critical\"",
-    "+2 user action \"Patches\"",
-    "covered by /blog/apache-http-server-http2-rce-cve-2026-119618-patch"
-   ],
-   "status": "duplicate",
-   "hash": "fcca18ec",
-   "post": "apache-http-server-http2-rce-cve-2026-119618-patch"
-  },
-  "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html": {
-   "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
-   "link": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-10T06:41:22.000Z",
-   "updated": null,
-   "summary": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network. The a",
-   "first": "2026-12-10T08:33:04.690Z",
-   "score": 12,
-   "reasons": [
-    "+1 source thn",
-    "+2 vulnerability \"Flaw\"",
-    "+5 critical flaw in widely used software \"Ivanti\" / \"CVSS 10.0\"",
-    "+2 user action \"Patch\"",
-    "+2 corroborated by bleepingcomputer (ivanti)",
-    "covered by /blog/ivanti-itsm-cve-2026-126124-patch-check"
-   ],
-   "status": "skipped",
-   "hash": "76d1254d",
-   "post": "ivanti-itsm-cve-2026-126124-patch-check",
-   "kind": "update",
-   "extra": false,
-   "taskAt": "2026-12-10T08:33:04.690Z",
-   "attempts": 1,
-   "slug": "ivanti-itsm-cve-2026-126124-patch-check",
-   "resultAt": "2026-12-10T08:35:58.147Z",
-   "skipReason": "RADAR-SKIP: no material change"
   },
   "https://bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates": {
    "title": "Microsoft confirms Bluetooth issues after December Windows updates",
