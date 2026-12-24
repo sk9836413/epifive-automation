@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-24T09:14:18.625Z",
+ "lastScan": "2026-12-24T09:39:46.079Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1687,38 +1687,6 @@
    "attempts": 1,
    "slug": "edge-manifest-v2-extensions-retirement-2027-admin-guide",
    "resultAt": "2026-12-10T19:49:44.931Z"
-  },
-  "https://bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates": {
-   "title": "Microsoft confirms Bluetooth issues after December Windows updates",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
-   "source": "bleepingcomputer",
-   "topic": "cloud",
-   "category": "incident",
-   "date": "2026-12-10T08:40:20.000Z",
-   "updated": null,
-   "summary": "Microsoft has confirmed that this month's Windows 11 KB5135566 security update is causing Bluetooth issues that prevent users from making calls using hands-free devices. [...]",
-   "first": "2026-12-10T09:33:11.588Z",
-   "score": 15,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+5 broken Microsoft update \"issues\"",
-    "+3 major platform (windows)",
-    "+2 Microsoft-confirmed \"Microsoft confirms\"",
-    "+1 update named (KB5135566)",
-    "+1 user action \"security update\"",
-    "+2 corroborated by mc-merill, thn, paloalto-advisories (windows)",
-    "covered by /blog/azure-apim-classic-pingidm-kev-what-to-do"
-   ],
-   "status": "skipped",
-   "hash": "4c6c6095",
-   "post": "azure-apim-classic-pingidm-kev-what-to-do",
-   "kind": "update",
-   "extra": false,
-   "taskAt": "2026-12-10T09:33:11.588Z",
-   "attempts": 1,
-   "slug": "azure-apim-classic-pingidm-kev-what-to-do",
-   "resultAt": "2026-12-10T09:34:30.705Z",
-   "skipReason": "RADAR-SKIP: no material change (post covers Azure APIM Classic and PingIDM CISA KEV flaws; the Windows KB5135566 Bluetooth calling issue is a different incident, so the match is wrong)"
   },
   "https://bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks": {
    "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
@@ -8708,25 +8676,6 @@
    "status": "below",
    "hash": "9fec4fc8"
   },
-  "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion": {
-   "title": "Code scanning webhook for completed SARIF uploads",
-   "link": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/",
-   "source": "github-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-21T08:46:08.000Z",
-   "updated": null,
-   "summary": "You can now tell when GitHub code scanning has finished processing a SARIF upload without polling the API. The code_scanning_analysis webhook sends a completed event when processing ends, whether it… The post Code scanning webhook for completed SARIF uploads appeared first on The GitHub Blog .",
-   "first": "2026-12-21T09:27:59.067Z",
-   "score": 3,
-   "reasons": [
-    "-1 source github-changelog",
-    "+2 launch \"You can now\"",
-    "+2 user steps \"You can\""
-   ],
-   "status": "below",
-   "hash": "4fa5b82c"
-  },
   "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers": {
    "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
    "link": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers",
@@ -14228,6 +14177,29 @@
    ],
    "status": "below",
    "hash": "53eee0f2"
+  },
+  "https://medianama.com/2026/12/223-whatsapp-business-api-sim-binding-roll-out": {
+   "title": "WhatsApp Business API users report disruptions as SIM binding rolls out",
+   "link": "https://www.medianama.com/2026/12/223-whatsapp-business-api-sim-binding-roll-out/",
+   "source": "medianama",
+   "topic": "how-to-tips",
+   "category": "outage",
+   "date": "2026-12-24T09:26:30.000Z",
+   "updated": null,
+   "summary": "Businesses using WhatsApp's messaging infrastructure report disruptions as questions remain over the technical implementation of DoT's SIM binding directions. The post WhatsApp Business API users report disruptions as SIM binding rolls out appeared first on MEDIANAMA .",
+   "first": "2026-12-24T09:39:46.079Z",
+   "score": 9,
+   "reasons": [
+    "+1 source medianama",
+    "+4 outage \"disruptions\"",
+    "+3 major platform (whatsapp)",
+    "+1 autocomplete (9)"
+   ],
+   "status": "below",
+   "hash": "261d764c",
+   "families": [
+    "whatsapp"
+   ]
   }
  },
  "devices": {
@@ -14381,7 +14353,7 @@
    "first": "2026-12-21T05:01:34.000Z",
    "decision": "parked",
    "key": "security:microsoft",
-   "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+   "title": "Microsoft analyzes hundreds of exposed attacker-controlled servers to show how hackers use AI agents and to estimate the inference costs of agentic attacks",
    "titles": [
     "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
     "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
@@ -14392,10 +14364,8 @@
     "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
     "https://www.microsoft.com/"
    ],
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
-   "outlets": [
-    "BleepingComputer"
-   ],
+   "link": "https://www.microsoft.com/",
+   "outlets": [],
    "techmeme": true,
    "category": "incident",
    "topic": "security-identity",
