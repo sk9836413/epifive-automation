@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-24T19:41:10.522Z",
+ "lastScan": "2026-12-24T20:41:22.322Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1716,48 +1716,6 @@
    "attempts": 1,
    "slug": "iis2bleed-cve-2026-145705-http-sys-iis-what-to-do",
    "resultAt": "2026-12-10T14:53:37.396Z"
-  },
-  "https://bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks": {
-   "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-10T20:18:19.000Z",
-   "updated": null,
-   "summary": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
-   "first": "2026-12-10T20:35:05.338Z",
-   "score": 10,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+3 incident \"zero-day\"",
-    "+2 exploited \"zero-day\"",
-    "+2 user action \"emergency patch\"",
-    "+1 category (Security, Microsoft)",
-    "+1 autocomplete (5)"
-   ],
-   "status": "expired",
-   "hash": "852d62ef"
-  },
-  "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot": {
-   "title": "Programmatic tool calling in GitHub Copilot",
-   "link": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
-   "source": "github-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-10T19:34:24.000Z",
-   "updated": null,
-   "summary": "You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, and the Copilot SDK, available in public preview. The post Programmatic tool calling in GitHub Copilot appeared first on The GitHub Blog .",
-   "first": "2026-12-10T20:35:05.338Z",
-   "score": 6,
-   "reasons": [
-    "-1 source github-changelog",
-    "+3 niche (copilot, github copilot)",
-    "+2 launch \"You can now\"",
-    "+2 user steps \"You can\""
-   ],
-   "status": "below",
-   "hash": "428e1dd9"
   },
   "https://sec.okta.com/articles/2026/12/nemesiis-iis2bleed-microsoft-asp.net-rce-security-updates-cve-2026-142748-cve-2026-145705": {
    "title": "NemesIIS & IIS2Bleed: Microsoft ASP.NET RCE Security Updates (CVE-2026-142748, CVE-2026-145705)",
@@ -8499,44 +8457,6 @@
    "status": "below",
    "hash": "fd871bb1"
   },
-  "https://blogs.windows.com/windows-insider/2026/12/21/closing-out-2026-with-gratitude-to-the-windows-insider-community": {
-   "title": "Closing out 2026 with gratitude to the Windows Insider community",
-   "link": "https://blogs.windows.com/windows-insider/2026/12/21/closing-out-2026-with-gratitude-to-the-windows-insider-community/",
-   "source": "windows-blog",
-   "topic": "how-to-tips",
-   "category": "launch",
-   "date": "2026-12-21T20:00:11.000Z",
-   "updated": null,
-   "summary": "Hello Windows Insiders, In March, The post Closing out 2026 with gratitude to the Windows Insider community appeared first on Windows Blog .",
-   "first": "2026-12-21T20:29:54.848Z",
-   "score": 3,
-   "reasons": [
-    "+1 source windows-blog",
-    "+1 niche (windows)",
-    "+1 also on windows-insider"
-   ],
-   "status": "below",
-   "hash": "3dbd0c20"
-  },
-  "https://anthropic.com/news/joint-statement-cryptography": {
-   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-   "link": "https://www.anthropic.com/news/joint-statement-cryptography",
-   "source": "anthropic-news",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-21T00:00:00.000Z",
-   "updated": null,
-   "summary": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
-   "first": "2026-12-21T20:29:54.848Z",
-   "score": 4,
-   "reasons": [
-    "+1 source anthropic-news",
-    "+1 niche (openai)",
-    "+2 user steps \"migration\""
-   ],
-   "status": "below",
-   "hash": "b7877bbf"
-  },
   "https://claude.com/resources/articles/claude-3d-builds": {
    "title": "Turn ideas into physical objects with Claude 3D Builds",
    "link": "https://claude.com/resources/articles/claude-3d-builds",
@@ -8583,62 +8503,6 @@
    "slug": "meta-muse-network-connect-muses-set-up",
    "resultAt": "2026-12-21T21:41:15.322Z"
   },
-  "https://ninjaone.com/blog/how-enterprises-use-mdm-for-logistics-device-management": {
-   "title": "How Enterprises Use MDM for Logistics Device Management",
-   "link": "https://www.ninjaone.com/blog/how-enterprises-use-mdm-for-logistics-device-management/",
-   "source": "ninjaone-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-21T10:04:23.000Z",
-   "updated": null,
-   "summary": "Devices are the backbone of enterprise logistics, keeping the whole system running. Since devices are used for different operations, such as the rugged scanner that processes inbound freight in a distribution center, down to a driver tablet that captures proof-of-delivery signature, managing each of",
-   "first": "2026-12-21T20:29:54.848Z",
-   "score": -5,
-   "reasons": [
-    "-1 source ninjaone-blog",
-    "-4 customer story",
-    "backlog mdm-plus-android-ios-enrollment"
-   ],
-   "status": "below",
-   "hash": "26dce14b",
-   "backlog": "mdm-plus-android-ios-enrollment"
-  },
-  "https://mc.merill.net/message/MC1602078": {
-   "title": "MC1602078: NOTICE: Microsoft-managed CA policy coming to your tenant: Block high-risk service principals",
-   "link": "https://mc.merill.net/message/MC1602078",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-21T20:13:15.000Z",
-   "updated": null,
-   "summary": "Introduction As part of Microsoft's ongoing efforts to strengthen identity security and help organizations protect their applications and resources, Microsoft will be rolling out a new Microsoft-managed Conditional Access policy—Block high-risk service principals—in your tenant. This policy helps pr",
-   "first": "2026-12-21T20:29:54.848Z",
-   "score": 0,
-   "reasons": [
-    "-2 source mc-merill",
-    "+2 launch \"rolling out\""
-   ],
-   "status": "below",
-   "hash": "c7a98df"
-  },
-  "https://mc.merill.net/message/MC1602018": {
-   "title": "MC1602018: NOTICE: Microsoft-managed CA policy coming to your tenant: Block high-risk service principals",
-   "link": "https://mc.merill.net/message/MC1602018",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-21T20:12:35.000Z",
-   "updated": null,
-   "summary": "Introduction As part of Microsoft's ongoing efforts to strengthen identity security and help organizations protect their applications and resources, Microsoft will be rolling out a new Microsoft-managed Conditional Access policy—Block high-risk service principals—in your tenant. This policy helps pr",
-   "first": "2026-12-21T20:29:54.848Z",
-   "score": 0,
-   "reasons": [
-    "-2 source mc-merill",
-    "+2 launch \"rolling out\""
-   ],
-   "status": "below",
-   "hash": "24d0a4fd"
-  },
   "https://mc.merill.net/message/MC1601982": {
    "title": "MC1601982: (Microsoft Copilot): MAI Work Flash model rolling out in Copilot Chat",
    "link": "https://mc.merill.net/message/MC1601982",
@@ -8660,88 +8524,6 @@
    "status": "below",
    "hash": "d22bdb7b",
    "story": "ai:mai work flash:release"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-aws": {
-   "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on AWS",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-aws/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-21T15:00:00.000Z",
-   "updated": null,
-   "summary": "AWS now offers Claude Sonnet 5.6 and Claude Opus 5.6, the latest Claude models for everyday coding and professional work. Claude Opus 5.6 is the most intelligent Claude Opus model for complex coding and professional work. It can work for hours, understand large code bases, and create higher quality ",
-   "first": "2026-12-21T20:29:54.848Z",
-   "score": 3,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 niche (claude)",
-    "+2 launch \"now available\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "a9e725de",
-   "story": "ai:claude sonnet 5.6:release"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-apps-privatelink-windows-byol": {
-   "title": "Amazon WorkSpaces Applications adds AWS PrivateLink for Windows Desktop OS",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-apps-privatelink-windows-byol/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-21T08:00:00.000Z",
-   "updated": null,
-   "summary": "Amazon WorkSpaces Applications now supports AWS PrivateLink for Windows Desktop operating system (BYOL) workloads, enabling you to stream business-critical applications requiring Windows Desktop operating systems like Windows 11 while keeping all network traffic on the AWS network. Previously, for W",
-   "first": "2026-12-21T20:29:54.848Z",
-   "score": 5,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+3 niche (windows 11, windows)",
-    "+2 launch \"now supports\"",
-    "+2 user steps \"you can\""
-   ],
-   "status": "below",
-   "hash": "6d46da5f"
-  },
-  "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws": {
-   "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
-   "link": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
-   "source": "aws-ml-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-21T19:58:28.000Z",
-   "updated": null,
-   "summary": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and Claude Platform on AWS. Learn what's new in each model, how the two work together, and how to start building with them on Amazon Bedrock.",
-   "first": "2026-12-21T20:29:54.848Z",
-   "score": 4,
-   "reasons": [
-    "-3 source aws-ml-blog",
-    "+2 niche (claude)",
-    "+2 launch \"Introducing\"",
-    "+2 user steps \"how to\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "2c6d1d",
-   "story": "ai:claude opus 5.6:release"
-  },
-  "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore": {
-   "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
-   "link": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
-   "source": "aws-ml-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-21T19:48:44.000Z",
-   "updated": null,
-   "summary": "SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered ETL and legacy-migration tool on Amazon Bedrock AgentCore that automates the full five-phase migration lifecycle. Learn how a managed agent runtime let SnapLogic cut migration costs by up to 80% and go from concept to production ",
-   "first": "2026-12-21T20:29:54.848Z",
-   "score": 0,
-   "reasons": [
-    "-3 source aws-ml-blog",
-    "+1 niche (agent)",
-    "+2 user steps \"migration\""
-   ],
-   "status": "below",
-   "hash": "b36dc27e"
   },
   "https://openai.com/index/introducing-gpt-6-2-cyber": {
    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
@@ -13182,6 +12964,58 @@
    ],
    "status": "below",
    "hash": "23c4ee6f"
+  },
+  "https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox": {
+   "title": "Build in the cloud, ship behind the air gap: Cloud-speed DevX with GDC Sandbox",
+   "link": "https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox/",
+   "source": "gcloud-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": null,
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-24T20:41:22.322Z",
+   "score": -1,
+   "reasons": [
+    "-1 source gcloud-blog"
+   ],
+   "status": "below",
+   "hash": "296dc06"
+  },
+  "https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud": {
+   "title": "Code behind the air gap, ship at cloud speed: High-side DevX with Google Antigravity on Google Distributed Cloud",
+   "link": "https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud/",
+   "source": "gcloud-blog",
+   "topic": "cloud",
+   "category": "launch",
+   "date": null,
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-24T20:41:22.322Z",
+   "score": -1,
+   "reasons": [
+    "-1 source gcloud-blog"
+   ],
+   "status": "below",
+   "hash": "ba17e322"
+  },
+  "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains": {
+   "title": "Automations cron trigger and more in Copilot for JetBrains",
+   "link": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+   "source": "github-changelog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-24T19:35:18.000Z",
+   "updated": null,
+   "summary": "This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets y… The post Automations cron trigger and more in Copilot for JetBrains appeared first on The GitHub Bl",
+   "first": "2026-12-24T20:41:22.322Z",
+   "score": 2,
+   "reasons": [
+    "-1 source github-changelog",
+    "+3 niche (copilot, github copilot)"
+   ],
+   "status": "below",
+   "hash": "e72c786"
   }
  },
  "devices": {
