@@ -1,12 +1,13 @@
 {
- "generated": "2026-12-24T15:40:37.151Z",
+ "generated": "2026-12-24T21:41:29.775Z",
  "about": "Microsoft 365 / Azure / GitHub retirements for https://www.epifive.com/microsoft-365-retirements. Built by radar/retirements.mjs from official notices; see that file for sources and date rules.",
  "sources": {
-  "message-center": 108,
-  "azure": 80,
   "github": 3
  },
- "errors": [],
+ "errors": [
+  "Message Center: https://raw.githubusercontent.com/merill/mc/main/@data/messages.json: HTTP 503",
+  "Azure updates: https://raw.githubusercontent.com/merill/mc/main/@data/azure.json: HTTP 503"
+ ],
  "items": [
   {
    "id": "AZ565393",
