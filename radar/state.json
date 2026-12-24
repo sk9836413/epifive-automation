@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-24T18:41:01.407Z",
+ "lastScan": "2026-12-24T19:41:10.522Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1716,77 +1716,6 @@
    "attempts": 1,
    "slug": "iis2bleed-cve-2026-145705-http-sys-iis-what-to-do",
    "resultAt": "2026-12-10T14:53:37.396Z"
-  },
-  "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html": {
-   "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
-   "link": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-10T17:43:18.000Z",
-   "updated": null,
-   "summary": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. The attacks work when an application serializes or parses data that an attacker ca",
-   "first": "2026-12-10T19:34:48.343Z",
-   "score": 10,
-   "reasons": [
-    "+1 source thn",
-    "+2 vulnerability \"Flaws\"",
-    "+3 major platform (openai)",
-    "+2 large scale \"238 Million\"",
-    "+2 user action \"fixed\""
-   ],
-   "status": "expired",
-   "hash": "129fc96c"
-  },
-  "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/cisco-is-a-2026-inc-best-in-business.html": {
-   "title": "Cisco is a 2026 Inc. Best in Business",
-   "link": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/cisco-is-a-2026-inc-best-in-business.html?source=rss",
-   "source": "cisco-newsroom",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-09T13:00:00.000Z",
-   "updated": null,
-   "summary": "Cisco is a 2026 Inc. Best in Business More RSS Feeds: https://newsroom.cisco.com/c/r/newsroom/en/us/rss-feeds.html",
-   "first": "2026-12-10T19:34:48.343Z",
-   "score": -1,
-   "reasons": [
-    "-1 source cisco-newsroom",
-    "covered by /blog/best-endpoint-protection-small-business-2026"
-   ],
-   "status": "duplicate",
-   "hash": "e0f1aaf5",
-   "post": "best-endpoint-protection-small-business-2026"
-  },
-  "https://bloomberg.com/news/articles/2026-12-10/youtube-enters-audiobook-market-to-take-on-spotify-amazon": {
-   "title": "YouTube debuts a books landing page with free audiobooks, \"BookTube\" content, and direct sales via YouTube Shopping, competing with Spotify and Amazon's Audible",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-10/youtube-enters-audiobook-market-to-take-on-spotify-amazon",
-   "source": "techmeme",
-   "topic": "how-to-tips",
-   "category": "launch",
-   "date": "2026-12-10T16:45:58.000Z",
-   "summary": "YouTube viewers can begin streaming audiobooks for free Biggest audiobook publishers have yet to opt into the offering",
-   "first": "2026-12-10T19:34:48.343Z",
-   "score": 11,
-   "reasons": [
-    "+1 trending: Techmeme top headline, Bloomberg"
-   ],
-   "trending": {
-    "key": "milestone:amazon",
-    "titles": [
-     "YouTube debuts a books landing page with free audiobooks, \"BookTube\" content, and direct sales via YouTube Shopping, competing with Spotify and Amazon's Audible"
-    ],
-    "links": [
-     "https://www.bloomberg.com/news/articles/2026-12-10/youtube-enters-audiobook-market-to-take-on-spotify-amazon"
-    ],
-    "outlets": [
-     "Bloomberg"
-    ],
-    "techmeme": true
-   },
-   "trendDay": "2026-12-11",
-   "hash": "a5a49f8",
-   "status": "parked",
-   "parkedAt": "2026-12-10T19:34:48.343Z"
   },
   "https://bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks": {
    "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
@@ -8570,227 +8499,6 @@
    "status": "below",
    "hash": "fd871bb1"
   },
-  "https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox": {
-   "title": "Build in the cloud, ship behind the air gap: Cloud-speed DevX with GDC Sandbox",
-   "link": "https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox/",
-   "source": "gcloud-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": null,
-   "updated": null,
-   "summary": "",
-   "first": "2026-12-21T19:29:46.309Z",
-   "score": -1,
-   "reasons": [
-    "-1 source gcloud-blog"
-   ],
-   "status": "below",
-   "hash": "296dc06"
-  },
-  "https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud": {
-   "title": "Code behind the air gap, ship at cloud speed: High-side DevX with Google Antigravity on Google Distributed Cloud",
-   "link": "https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud/",
-   "source": "gcloud-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": null,
-   "updated": null,
-   "summary": "",
-   "first": "2026-12-21T19:29:46.309Z",
-   "score": -1,
-   "reasons": [
-    "-1 source gcloud-blog"
-   ],
-   "status": "below",
-   "hash": "ba17e322"
-  },
-  "https://mc.merill.net/message/MC1601860": {
-   "title": "MC1601860: Updates available for Microsoft 365 Apps for Current Channel",
-   "link": "https://mc.merill.net/message/MC1601860",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-21T19:00:41.000Z",
-   "updated": null,
-   "summary": "We've released updates to the following update channel for Microsoft 365 Apps: Current Channel When this will happen: We'll be gradually rolling out this update of Microsoft 365 Apps to users on that update channel starting December 21st, 2026 (PST). How this will affect your organization: If your M",
-   "first": "2026-12-21T19:29:46.309Z",
-   "score": 4,
-   "reasons": [
-    "-2 source mc-merill",
-    "+2 niche (microsoft 365)",
-    "+2 launch \"rolling out\"",
-    "+2 user steps \"you can\"",
-    "backlog microsoft-365-apps-update-channels"
-   ],
-   "status": "below",
-   "hash": "95cd613b",
-   "backlog": "microsoft-365-apps-update-channels"
-  },
-  "https://mc.merill.net/message/MC1601847": {
-   "title": "MC1601847: (Preview) Microsoft 365 admin center – Usage reports: Microsoft Clipchamp usage",
-   "link": "https://mc.merill.net/message/MC1601847",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-21T18:38:54.000Z",
-   "updated": null,
-   "summary": "A new Microsoft Clipchamp usage report is launching in public preview late December 2026, showing organization-wide and user-level video creation, editing, and viewing activity. It includes detailed metrics, export options, and will be accessible in the Microsoft 365 admin center under Reports > Usa",
-   "first": "2026-12-21T19:29:46.309Z",
-   "score": 2,
-   "reasons": [
-    "-2 source mc-merill",
-    "+2 niche (microsoft 365)",
-    "+2 launch \"launching\""
-   ],
-   "status": "below",
-   "hash": "ccef86d1"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-simplifies-cases-apis": {
-   "title": "Amazon Connect Customer simplifies Cases APIs for faster integration",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-simplifies-cases-apis",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-21T16:00:00.000Z",
-   "updated": null,
-   "summary": "Amazon Connect Customer simplifies more than 20 Cases APIs, helping developers integrate Cases into custom agent workspaces and business applications with fewer API calls and less code. Developers can now refer to fields, templates, layouts, and case rules by name and to cases by reference ID, elimi",
-   "first": "2026-12-21T19:29:46.309Z",
-   "score": -1,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+1 niche (agent)"
-   ],
-   "status": "below",
-   "hash": "e1bb5f42"
-  },
-  "https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable": {
-   "title": "Kubernetes v1.38: kubectl user preferences (kuberc) are now stable",
-   "link": "https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/",
-   "source": "kubernetes-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-21T18:30:00.000Z",
-   "updated": null,
-   "summary": "Kubernetes has always been rather strict when it comes to backwards compatibility. You can read about it in the version skew policy or in the deprecation policy . On the one hand, this strong guarantee ensures that our users can always rely on kubectl's behavior to be consistent across versions. At ",
-   "first": "2026-12-21T19:29:46.309Z",
-   "score": 1,
-   "reasons": [
-    "-2 source kubernetes-blog",
-    "+2 user steps \"You can\"",
-    "+1 retirement/migration"
-   ],
-   "status": "below",
-   "hash": "8d866cea"
-  },
-  "https://azure.microsoft.com/updates?id=583697": {
-   "title": "[Launched] Generally Available: Vector data type support in mssql-python",
-   "link": "https://azure.microsoft.com/updates?id=583697",
-   "source": "azure-updates",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-21T17:59:04.000Z",
-   "updated": "2026-12-21T17:59:04.000Z",
-   "summary": "mssql-python 1.20.0 adds native support for the SQL Server vector data type, including float32 and float16 vectors, bulk copy, and Arrow. Python applications can read and write embeddings natively instead of as JSON strings, giving them the foundation for",
-   "first": "2026-12-21T19:29:46.309Z",
-   "score": 1,
-   "reasons": [
-    "-2 source azure-updates",
-    "+2 launch \"Launched\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "73bfb757"
-  },
-  "https://azure.microsoft.com/updates?id=583702": {
-   "title": "[Launched] Generally Available: Vector data type support in tedious for Node.js",
-   "link": "https://azure.microsoft.com/updates?id=583702",
-   "source": "azure-updates",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-21T17:58:24.000Z",
-   "updated": "2026-12-21T17:58:24.000Z",
-   "summary": "The tedious driver for Node.js now supports the SQL Server vector data type. Applications can send vector parameters and read vector columns natively, giving Node.js and TypeScript libraries the foundation to support vector search on Azure SQL Database an",
-   "first": "2026-12-21T19:29:46.309Z",
-   "score": 1,
-   "reasons": [
-    "-2 source azure-updates",
-    "+2 launch \"Launched\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "ed330678"
-  },
-  "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making": {
-   "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
-   "link": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
-   "source": "aws-ml-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-21T19:01:49.000Z",
-   "updated": null,
-   "summary": "EFAv5 is the fifth generation of the AWS Elastic Fabric Adapter, built on the AWS Nitro System and available on Amazon EC2 P7n UltraServers along with Trn3SR, Trn4, and C9gn instances. It delivers up to a 10x message rate improvement, 4x more throughput, and a step change in latency over EFAv4. We l",
-   "first": "2026-12-21T19:29:46.309Z",
-   "score": 0,
-   "reasons": [
-    "-3 source aws-ml-blog",
-    "+2 launch \"Introducing\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "8747eba2"
-  },
-  "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift": {
-   "title": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift",
-   "link": "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/",
-   "source": "aws-ml-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-21T19:00:09.000Z",
-   "updated": null,
-   "summary": "To defend every financial transaction during an audit, businesses must link documents that share no common identifier. This post shows a pattern that uses generative AI once to discover linkage rules from sample document bundles, then runs them as deterministic SQL in Amazon Redshift, keeping each l",
-   "first": "2026-12-21T19:29:46.309Z",
-   "score": -3,
-   "reasons": [
-    "-3 source aws-ml-blog"
-   ],
-   "status": "below",
-   "hash": "1c7cc17d"
-  },
-  "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai": {
-   "title": "Cyber security LLM training and long-context inference at TrendAI",
-   "link": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/",
-   "source": "aws-ml-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-21T18:57:41.000Z",
-   "updated": null,
-   "summary": "Learn how TrendAI and the AWS Forward Deployed Engineering improved reasoning quality and long-context inference efficiency for a production cyber security LLM, cutting P95 latency in us-east-1 from 214 seconds to 25 seconds while improving detection across every evaluated task.",
-   "first": "2026-12-21T19:29:46.309Z",
-   "score": -3,
-   "reasons": [
-    "-3 source aws-ml-blog"
-   ],
-   "status": "below",
-   "hash": "10b76875"
-  },
-  "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos": {
-   "title": "Open source local AI for text, speech, and LLMs with memory on macOS",
-   "link": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/",
-   "source": "aws-ml-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-21T18:55:13.000Z",
-   "updated": null,
-   "summary": "cross-app-local-ai is an open source native macOS app that brings text generation, speech-to-text, and text-to-speech to any application through a single hotkey. All three AI capabilities can run entirely on-device, with optional Amazon Bedrock cloud inference. A per-app memory system learns your wr",
-   "first": "2026-12-21T19:29:46.309Z",
-   "score": -2,
-   "reasons": [
-    "-3 source aws-ml-blog",
-    "+1 niche (macos)"
-   ],
-   "status": "below",
-   "hash": "86ce2571"
-  },
   "https://blogs.windows.com/windows-insider/2026/12/21/closing-out-2026-with-gratitude-to-the-windows-insider-community": {
    "title": "Closing out 2026 with gratitude to the Windows Insider community",
    "link": "https://blogs.windows.com/windows-insider/2026/12/21/closing-out-2026-with-gratitude-to-the-windows-insider-community/",
@@ -13436,6 +13144,44 @@
    ],
    "status": "below",
    "hash": "6f94646a"
+  },
+  "https://veeam.com/blog/small-business-backup-strategy-2.html": {
+   "title": "Backup solutions for small business: Local, cloud, or hybrid? Five criteria to decide",
+   "link": "https://www.veeam.com/blog/small-business-backup-strategy-2.html",
+   "source": "veeam-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-24T19:05:07.000Z",
+   "updated": null,
+   "summary": "Choosing a backup model is the easy part. Defending it to whoever controls the budget is harder, because the questions that matter never appear on a pricing page. Can your connection carry it? Can one person run it? Can you prove critical data and applications will come back in time? The post Backup",
+   "first": "2026-12-24T19:41:10.522Z",
+   "score": 0,
+   "reasons": [
+    "-1 source veeam-blog",
+    "+1 plans/price/availability \"pricing\""
+   ],
+   "status": "below",
+   "hash": "f6497b0b"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london": {
+   "title": "Amazon EC2 M8a instances now available in the Europe (London) Region",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-24T18:09:00.000Z",
+   "updated": null,
+   "summary": "Starting today, general-purpose Amazon EC2 M8a instances are available in the AWS Europe (London) Region. M8a instances are powered by 5th Gen AMD EPYC processors (formerly code named Turin) with a maximum frequency of 4.5 GHz, deliver up to 30% higher performance, and up to 19% better price-perform",
+   "first": "2026-12-24T19:41:10.522Z",
+   "score": 2,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now available\"",
+    "+1 plans/price/availability \"Region\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "23c4ee6f"
   }
  },
  "devices": {
@@ -13520,31 +13266,6 @@
    "date": "2026-12-21T23:55:01.000Z",
    "score": 11,
    "ref": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-10-gemini-transcribe-1-gemini-transcribe-1"
-  },
-  "milestone:anthropic|2c6c2ede": {
-   "first": "2026-12-17T17:35:01.000Z",
-   "decision": "parked",
-   "key": "milestone:anthropic",
-   "title": "Anthropic-owned open-source JavaScript runtime Bun ships v1.5 with an ahead-of-time compiler that it says cut Claude Code's memory and CPU use by 40% each",
-   "titles": [
-    "Anthropic launches Claude Conjectures, an open catalog of hundreds of biological candidates discovered using Claude agents, and offers $100M in research grants",
-    "Anthropic launches Claude Conjectures, an open catalog of hundreds of candidate biology discoveries made using Claude agents, and offers up to $100M in grants",
-    "Anthropic-owned open-source JavaScript runtime Bun ships v1.5 with an ahead-of-time compiler that it says cut Claude Code's memory and CPU use by 40% each"
-   ],
-   "links": [
-    "https://www.anthropic.com/conjectures",
-    "https://thenewstack.io/bun-javascript-aot-compiler/"
-   ],
-   "link": "https://thenewstack.io/bun-javascript-aot-compiler/",
-   "outlets": [],
-   "techmeme": true,
-   "category": "launch",
-   "topic": "ai-automation",
-   "parkOnly": false,
-   "last": "2026-12-20T18:55:01.000Z",
-   "date": "2026-12-20T18:55:01.000Z",
-   "score": 11,
-   "ref": "https://anthropic.com/conjectures"
   },
   "milestone:anthropic|cf32eb16": {
    "first": "2026-12-19T17:55:00.000Z",
