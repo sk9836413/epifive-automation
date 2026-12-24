@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-24T12:39:57.900Z",
+ "lastScan": "2026-12-24T13:16:58.439Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -8678,63 +8678,6 @@
    "resultAt": "2026-12-21T12:25:30.706Z",
    "skipReason": "RADAR-SKIP: no material change (Sophos Node.js 26 JSON.parse advisory is unrelated to the PolinRider post; a standalone Node.js CVE guide needs the Node.js project's own advisory as primary source)"
   },
-  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64231": {
-   "title": "Auction of Government of India Dated Securities",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64231",
-   "source": "rbi-press",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-12-21T17:55:00.000Z",
-   "updated": null,
-   "summary": "Government of India (GoI) has announced the sale (re-issue) of four dated securities for a notified amount of ₹33,000 crore as per the following details: Sr No Security Date of Repayment Notified Amount (₹ Crore) GoI specific Notification Auction Date Settlement Date 1 6.20% GS 2029 Aug 17, 2029 9,0",
-   "first": "2026-12-21T12:55:51.769Z",
-   "score": 0,
-   "reasons": [
-    "-1 source rbi-press",
-    "+1 plans/price/availability \"India\""
-   ],
-   "status": "below",
-   "hash": "1bcb4d"
-  },
-  "https://mc.merill.net/message/MC1575962": {
-   "title": "MC1575962: Microsoft 365 Copilot: New language preference setting for Voice conversations",
-   "link": "https://mc.merill.net/message/MC1575962",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-21T11:43:46.000Z",
-   "updated": null,
-   "summary": "Microsoft 365 Copilot introduces a new voice language preference setting, allowing users to select their spoken language for conversations. The rollout starts mid-December 2026 and completes by mid-January 2027. No admin action or compliance concerns are required.",
-   "first": "2026-12-21T12:55:51.769Z",
-   "score": 5,
-   "reasons": [
-    "-2 source mc-merill",
-    "+4 niche (copilot, microsoft 365)",
-    "+2 launch \"introduces\"",
-    "+1 plans/price/availability \"rollout\""
-   ],
-   "status": "below",
-   "hash": "c94b7464"
-  },
-  "https://mc.merill.net/message/MC1574663": {
-   "title": "MC1574663: Microsoft Teams: Facilitator follow-up mode",
-   "link": "https://mc.merill.net/message/MC1574663",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-21T11:32:24.000Z",
-   "updated": null,
-   "summary": "Microsoft Teams' Facilitator follow-up mode lets users chat naturally in meeting chats without repeatedly tagging it. Rolling out worldwide from April 2027, it enhances conversation flow for Copilot-licensed users. No action is required, and no compliance issues are identified.",
-   "first": "2026-12-21T12:55:51.769Z",
-   "score": 4,
-   "reasons": [
-    "-2 source mc-merill",
-    "+4 niche (copilot, microsoft teams)",
-    "+2 launch \"Rolling out\""
-   ],
-   "status": "below",
-   "hash": "fb73a849"
-  },
   "https://bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts": {
    "title": "Nestlé data breach exposed information of 1 million accounts",
    "link": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
@@ -14206,6 +14149,23 @@
    ],
    "status": "below",
    "hash": "6eb8fffc"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64254": {
+   "title": "RBI Bulletin – December 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64254",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-24T18:20:00.000Z",
+   "updated": null,
+   "summary": "Today, the Reserve Bank released the December 2026 issue of its monthly Bulletin. The Bulletin includes three speeches, four articles and current statistics. The four articles are: I. State of the Economy; II. Monetary Indicators and Their Information Content for Policy: Evidence from Pre- and Post-",
+   "first": "2026-12-24T13:16:58.439Z",
+   "score": -1,
+   "reasons": [
+    "-1 source rbi-press"
+   ],
+   "status": "below",
+   "hash": "3bef5eb4"
   }
  },
  "devices": {
@@ -14613,8 +14573,8 @@
   }
  },
  "missedCheck": {
-  "day": "2026-12-23",
-  "at": "2026-12-23T13:17:00.725Z",
+  "day": "2026-12-24",
+  "at": "2026-12-24T13:16:58.439Z",
   "checked": 0,
   "covered": 0,
   "items": []
