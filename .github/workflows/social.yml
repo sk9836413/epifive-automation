@@ -174,7 +174,14 @@ jobs:
             echo "slug=" >> "$GITHUB_OUTPUT"
             exit 0
           fi
+          # The owner's priority list goes before a promo (24 Dec 2026: on 23 Dec a promo took the day's Short from the first
+          # AI post of the list, so Instagram, which takes AI only, got none).
+          first=""
           if [ -z "$slug" ] && [ "$count" -eq 0 ]; then
+            first="$(node scripts/social/pick.mjs)"
+            tr -d '\r' < automation/social-priority.txt | grep -qxF "$first" || first=""
+          fi
+          if [ -z "$slug" ] && [ "$count" -eq 0 ] && [ -z "$first" ]; then
             node scripts/social/promo.mjs > "$RUNNER_TEMP/promo.json"
             slug=$(node -p "require('$RUNNER_TEMP/promo.json').slug || ''")
             if [ -n "$slug" ]; then
