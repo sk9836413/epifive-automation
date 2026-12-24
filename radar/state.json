@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-24T21:27:34.341Z",
+ "lastScan": "2026-12-24T22:41:39.538Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1716,53 +1716,6 @@
    "attempts": 1,
    "slug": "iis2bleed-cve-2026-145705-http-sys-iis-what-to-do",
    "resultAt": "2026-12-10T14:53:37.396Z"
-  },
-  "https://sec.okta.com/articles/2026/12/nemesiis-iis2bleed-microsoft-asp.net-rce-security-updates-cve-2026-142748-cve-2026-145705": {
-   "title": "NemesIIS & IIS2Bleed: Microsoft ASP.NET RCE Security Updates (CVE-2026-142748, CVE-2026-145705)",
-   "link": "https://sec.okta.com/articles/2026/12/nemesiis-iis2bleed-microsoft-asp.net-rce-security-updates-cve-2026-142748-cve-2026-145705/",
-   "source": "okta-security",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-10T00:00:00.000Z",
-   "updated": null,
-   "summary": "Microsoft and researchers disclosed critical vulnerabilities, referred to as “NemesIIS” (CVE-2026-142748) and “IIS2Bleed” (CVE-2026-145705), in the .NET Framework’s ASP.NET runtime compilation pipeline and HTTP.sys that allow unauthenticated remote attackers to execute arbitrary code on Microsoft II",
-   "first": "2026-12-10T22:35:27.107Z",
-   "score": 8,
-   "reasons": [
-    "-1 source okta-security",
-    "+2 vulnerability \"CVE-2026-142748\"",
-    "+3 major platform (okta)",
-    "+2 user action \"Security Updates\"",
-    "+2 corroborated by vmware-blog, crowdstrike-blog, salesforce-blog (CVE-2026-142748)",
-    "same incident as \"Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impa\""
-   ],
-   "status": "duplicate",
-   "hash": "7d6171ad",
-   "post": "iis2bleed-cve-2026-145705-http-sys-iis-what-to-do"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-europe-paris-region": {
-   "title": "AWS Quick is now available in the Europe (Paris) Region",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-europe-paris-region/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-10T19:46:00.000Z",
-   "updated": null,
-   "summary": "You can now use AWS Quick in the Europe (Paris) Region. In this Region, business teams now get chat, research, agents, and spaces, alongside the dashboards already available there. Ask questions across your business data and connected apps, then turn the answers into documents, presentations, and sp",
-   "first": "2026-12-10T22:35:27.107Z",
-   "score": 5,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+1 niche (agents)",
-    "+2 launch \"now available\"",
-    "+2 user steps \"You can\"",
-    "+1 plans/price/availability \"Region\"",
-    "+1 launch in the headline",
-    "covered by /blog/aws-quick-docs-preview-regions-request-access"
-   ],
-   "status": "duplicate",
-   "hash": "d2c273b8",
-   "post": "aws-quick-docs-preview-regions-request-access"
   },
   "https://mc.merill.net/message/MC1587361": {
    "title": "MC1587361: Microsoft Copilot Code is now rolling out",
@@ -8548,180 +8501,6 @@
    "hash": "ab77455d",
    "parkedAt": "2026-12-22T13:17:01.628Z"
   },
-  "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026": {
-   "title": "70 of our most helpful tips and prompts of 2026",
-   "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-   "source": "gemini-blog",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-21T16:00:00.000Z",
-   "updated": null,
-   "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
-   "first": "2026-12-21T21:30:07.594Z",
-   "score": 5,
-   "reasons": [
-    "+1 source gemini-blog",
-    "+3 niche (gemini, google photos)",
-    "+1 also on google-keyword"
-   ],
-   "status": "below",
-   "hash": "fcda61a7"
-  },
-  "https://techcommunity.microsoft.com/t5/microsoft-defender-blog/best-practices-hunt-for-data-loss-prevention-behaviors-in/ba-p/4573838": {
-   "title": "Best practices: Hunt for data loss prevention behaviors in Microsoft Defender",
-   "link": "https://techcommunity.microsoft.com/t5/microsoft-defender-blog/best-practices-hunt-for-data-loss-prevention-behaviors-in/ba-p/4573838",
-   "source": "tc-defender-xdr",
-   "topic": "security-identity",
-   "category": "launch",
-   "date": "2026-12-21T17:00:00.000Z",
-   "updated": null,
-   "summary": "Co-author: Michal Ling Security teams receive an abundance of signals. Triaging those signals to understand which activity requires immediate attention, which provides useful context, and where analysts should focus first is the challenge. DLP signals add essential visibility into how sensitive data",
-   "first": "2026-12-21T21:30:07.594Z",
-   "score": 1,
-   "reasons": [
-    "+1 niche (defender)"
-   ],
-   "status": "below",
-   "hash": "54ac260"
-  },
-  "https://docker.com/blog/how-to-sandbox-claude-code": {
-   "title": "How to Sandbox Claude Code: Run It Unattended, Safely",
-   "link": "https://www.docker.com/blog/how-to-sandbox-claude-code/",
-   "source": "docker-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-21T21:04:02.000Z",
-   "updated": null,
-   "summary": "A Claude Code sandbox lets you turn off permission prompts and step away. Learn what it has to contain and how to set one up in four commands.",
-   "first": "2026-12-21T21:30:07.594Z",
-   "score": 3,
-   "reasons": [
-    "-1 source docker-blog",
-    "+2 niche (claude)",
-    "+2 user steps \"How to\""
-   ],
-   "status": "below",
-   "hash": "a23f4e69"
-  },
-  "https://docker.com/blog/docker-sandboxes-local-vs-cloud": {
-   "title": "Docker Sandboxes, Local vs. Cloud: Where Each Agent Task Should Run",
-   "link": "https://www.docker.com/blog/docker-sandboxes-local-vs-cloud/",
-   "source": "docker-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-21T20:43:27.000Z",
-   "updated": null,
-   "summary": "Docker Sandboxes runs the same microVM on your laptop and in the cloud. Learn which agent tasks belong where, and how to move a sandbox in one command.",
-   "first": "2026-12-21T21:30:07.594Z",
-   "score": 2,
-   "reasons": [
-    "-1 source docker-blog",
-    "+1 niche (agent)",
-    "+2 user steps \"how to\""
-   ],
-   "status": "below",
-   "hash": "a3a0abbd"
-  },
-  "https://mc.merill.net/message/MC1602122": {
-   "title": "MC1602122: Add Microsoft 365 Copilot to your Teams Workflows",
-   "link": "https://mc.merill.net/message/MC1602122",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-21T21:13:44.000Z",
-   "updated": null,
-   "summary": "Microsoft 365 Copilot will be integrated into Teams Workflows by late February 2027, enabling users to automate content summarization, generation, and transformation with options for human review. No admin action is needed, but organizations should update user guidance and review AI data policies ac",
-   "first": "2026-12-21T21:30:07.594Z",
-   "score": 2,
-   "reasons": [
-    "-2 source mc-merill",
-    "+4 niche (copilot, microsoft 365)"
-   ],
-   "status": "below",
-   "hash": "82e59378"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud": {
-   "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-21T20:25:00.000Z",
-   "updated": null,
-   "summary": "AWS now offers Claude Sonnet 5.6 and Claude Opus 5.6, the latest Claude models for everyday coding and professional work, on Amazon Bedrock in the AWS GovCloud (US-West) and AWS GovCloud (US-East) Regions. Claude Sonnet 5.6 is generally available, and Claude Opus 5.6 is available for eligible custom",
-   "first": "2026-12-21T21:30:07.594Z",
-   "score": 4,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 niche (claude)",
-    "+2 launch \"now available\"",
-    "+1 plans/price/availability \"Regions\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "4ad1d063",
-   "story": "ai:claude sonnet 5.6:release"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/storage-gateway-ldaps-s3-file-gateway": {
-   "title": "AWS Storage Gateway now supports LDAPS for Active Directory on S3 File Gateway",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/storage-gateway-ldaps-s3-file-gateway/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-21T13:00:00.000Z",
-   "updated": null,
-   "summary": "AWS Storage Gateway now supports LDAP over TLS (LDAPS) between Amazon S3 File Gateway and Microsoft Active Directory for SMB file shares. This encrypts directory traffic between your gateway and your domain controllers. Many organizations require LDAPS for all Active Directory connections as part of",
-   "first": "2026-12-21T21:30:07.594Z",
-   "score": 3,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"now supports\"",
-    "+2 user steps \"you can\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "3a9f01f5"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-sqs-100-message-attributes": {
-   "title": "Amazon SQS now supports up to 100 message attributes",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-sqs-100-message-attributes/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-21T08:00:00.000Z",
-   "updated": null,
-   "summary": "Amazon Simple Queue Service (Amazon SQS) now supports up to 100 message attributes per message, increased from 10, so you can attach richer metadata to messages sent to your standard and FIFO queues. Amazon Simple Notification Service (Amazon SNS) subscriptions that deliver to Amazon SQS queues with",
-   "first": "2026-12-21T21:30:07.594Z",
-   "score": 4,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"now supports\"",
-    "+2 user steps \"you can\"",
-    "+1 plans/price/availability \"subscriptions\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "de6beb9"
-  },
-  "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation": {
-   "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
-   "link": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
-   "source": "aws-ml-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-21T21:20:55.000Z",
-   "updated": null,
-   "summary": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore. Build a calibration set from stored sessions, capture SME ground truth and scores, compare candidate judges against that reference, and version the judge and dataset so future agent chan",
-   "first": "2026-12-21T21:30:07.594Z",
-   "score": -5,
-   "reasons": [
-    "-3 source aws-ml-blog",
-    "+1 niche (agent)",
-    "-3 corporate/announcement \"evaluation\""
-   ],
-   "status": "below",
-   "hash": "f767024a"
-  },
   "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot": {
    "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
    "link": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
@@ -8745,84 +8524,6 @@
    "story": "ai:claude opus 5.6:release",
    "backlog": "ai-coding-assistants-compared",
    "post": "copilot-claude-opus-4-8-fast-deprecated-switch-model"
-  },
-  "https://mc.merill.net/message/MC1459130": {
-   "title": "MC1459130: Improved capabilities for files with Copilot in OneDrive Web",
-   "link": "https://mc.merill.net/message/MC1459130",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-21T21:50:39.000Z",
-   "updated": null,
-   "summary": "Copilot in OneDrive Web now offers enhanced file capabilities, enabling users with a Microsoft 365 Copilot license to find, analyze, summarize, and create content using natural language without opening files. It respects existing permissions and governance, rolled out globally by October 2026 with t",
-   "first": "2026-12-21T22:30:17.667Z",
-   "score": 2,
-   "reasons": [
-    "-2 source mc-merill",
-    "+4 niche (copilot, microsoft 365, onedrive)"
-   ],
-   "status": "below",
-   "hash": "1f4b06b6"
-  },
-  "https://mc.merill.net/message/MC1602135": {
-   "title": "MC1602135: Generate workflow field values with AI",
-   "link": "https://mc.merill.net/message/MC1602135",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-21T21:15:39.000Z",
-   "updated": null,
-   "summary": "AI in Microsoft Teams Workflows app will generate values for supported fields using natural language descriptions and prior workflow data, enabling dynamic workflows with less manual setup. This feature rolls out worldwide mid to late January 2027, requires no admin action, and aligns with existing ",
-   "first": "2026-12-21T22:30:17.667Z",
-   "score": 4,
-   "reasons": [
-    "-2 source mc-merill",
-    "+2 niche (microsoft teams)",
-    "+2 launch \"rolls out\"",
-    "+2 user steps \"setup\""
-   ],
-   "status": "below",
-   "hash": "8e2b248e"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-50-new-voices": {
-   "title": "Amazon Connect Customer adds 50 new voices for agentic self-service",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-50-new-voices/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-21T20:13:00.000Z",
-   "updated": null,
-   "summary": "Amazon Connect Customer adds 50 new voices for agentic self-service across 36 existing locales, bringing the total to more than 200 voice options. With this launch, you can deliver natural conversations in the languages your customers prefer, with a wider range of human-sounding voices to reflect yo",
-   "first": "2026-12-21T22:30:17.667Z",
-   "score": 2,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"launch\"",
-    "+2 user steps \"you can\""
-   ],
-   "status": "below",
-   "hash": "9861ccdc"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-4-new-locales": {
-   "title": "Amazon Connect Customer now supports four new locales for agentic voice experiences",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-4-new-locales/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-21T18:30:00.000Z",
-   "updated": null,
-   "summary": "Amazon Connect Customer now supports four new locales for agentic voice, with 18 new natural-sounding voices across Catalan (ca-ES), Basque (eu-ES), Galician (gl-ES), and Cantonese (zh-HK). With this launch, you can deliver natural, human-like voice AI experiences to a broader range of customers acr",
-   "first": "2026-12-21T22:30:17.667Z",
-   "score": 4,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"now supports\"",
-    "+2 user steps \"you can\"",
-    "+1 plans/price/availability \"regions\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "e733439b"
   },
   "https://bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users": {
    "title": "Yazio data breach exposes personal data of 26.5 million users",
@@ -13016,6 +12717,26 @@
    ],
    "status": "below",
    "hash": "e72c786"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-supports-latest-cumulative-update-gdr-microsoft-sql-server": {
+   "title": "Amazon RDS now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-supports-latest-cumulative-update-gdr-microsoft-sql-server/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-24T08:30:00.000Z",
+   "updated": null,
+   "summary": "Amazon Relational Database Service (Amazon RDS) for SQL Server now supports the latest Cumulative Updates (CU) and General Distribution Release (GDR) updates for Microsoft SQL Server. This release includes support for Microsoft SQL Server 2017 CU31+GDR KB5132746 (RDS version 14.00.3570.2.v1), SQL Se",
+   "first": "2026-12-24T22:41:39.538Z",
+   "score": 3,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now supports\"",
+    "+2 user steps \"upgrade\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "80d157f1"
   }
  },
  "devices": {
