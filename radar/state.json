@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-24T11:39:54.678Z",
+ "lastScan": "2026-12-24T12:39:57.900Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1687,28 +1687,6 @@
    "attempts": 1,
    "slug": "edge-manifest-v2-extensions-retirement-2027-admin-guide",
    "resultAt": "2026-12-10T19:49:44.931Z"
-  },
-  "https://sophos.com/en-us/security-advisories/sophos-sa-20261210-nemesiis": {
-   "title": "Advisory: Microsoft IIS and ASP.NET Framework Vulnerability - NemesIIS (CVE-2026-142748)",
-   "link": "https://www.sophos.com/en-us/security-advisories/sophos-sa-20261210-nemesiis",
-   "source": "sophos-advisories",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-10T00:00:00.000Z",
-   "updated": null,
-   "summary": "Severity: Informational CVE: CVE-2026-142748 First Published: Thu, 10 Dec 2026 10:55:00 GMT Updated: Thu, 10 Dec 2026 00:00:00 GMT Publication ID: sophos-sa-20261210-nemesiis Article Version: 1",
-   "first": "2026-12-10T12:33:35.895Z",
-   "score": 5,
-   "reasons": [
-    "-1 source sophos-advisories",
-    "+2 vulnerability \"Vulnerability\"",
-    "+2 user action \"Advisory\"",
-    "+2 corroborated by crowdstrike-blog, salesforce-blog, sentinelone-blog (CVE-2026-142748)",
-    "covered by /blog/iis2bleed-cve-2026-145705-http-sys-iis-what-to-do"
-   ],
-   "status": "duplicate",
-   "hash": "554a91ac",
-   "post": "iis2bleed-cve-2026-145705-http-sys-iis-what-to-do"
   },
   "https://bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data": {
    "title": "Nestlé confirms cyberattack impacting customer, partner data",
@@ -8671,24 +8649,6 @@
    "status": "below",
    "hash": "4f8f9886"
   },
-  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64230": {
-   "title": "RBI issues Reserve Bank of India (Secondary Market Transactions in Government Securities) Directions, 2026",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64230",
-   "source": "rbi-press",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-12-21T17:40:00.000Z",
-   "updated": null,
-   "summary": "",
-   "first": "2026-12-21T12:23:39.586Z",
-   "score": 0,
-   "reasons": [
-    "-1 source rbi-press",
-    "+1 plans/price/availability \"India\""
-   ],
-   "status": "below",
-   "hash": "d6d3a934"
-  },
   "https://sophos.com/en-us/security-advisories/sophos-sa-20261221-nodejs-json-parse": {
    "title": "Advisory: Node.js 26 JSON.parse Remote Code Execution Vulnerability (CVE-2026-143945)",
    "link": "https://www.sophos.com/en-us/security-advisories/sophos-sa-20261221-nodejs-json-parse",
@@ -14185,12 +14145,14 @@
     "+1 category (Security, Microsoft)",
     "+2 corroborated by thn (windows)"
    ],
-   "status": "writing",
+   "status": "published",
    "hash": "6846adf4",
    "kind": "new",
    "extra": true,
    "taskAt": "2026-12-24T11:39:54.678Z",
-   "attempts": 1
+   "attempts": 1,
+   "slug": "windows-smb-cve-2026-126983-signing-flaw-mitigations",
+   "resultAt": "2026-12-24T11:50:33.381Z"
   },
   "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64251": {
    "title": "Scheme for writing books originally in Hindi on Economics/Banking/Financial subjects - Year 2025-26 - Declaration of Result",
@@ -14209,6 +14171,41 @@
    ],
    "status": "below",
    "hash": "a2a3aa66"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64253": {
+   "title": "Auction of 91-Day, 182-Day and 364-Day Treasury Bills",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64253",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-24T17:15:00.000Z",
+   "updated": null,
+   "summary": "Reserve Bank of India announces the auction of Government of India Treasury Bills as per the following details: Sr. No. Treasury Bill Notified Amount (₹ crore) Auction Date Settlement Date 1 91-Day 8,000 December 30, 2026 (Wednesday) December 31, 2026 (Thursday) 2 182-Day 8,000 3 364-Day 7,000 Total",
+   "first": "2026-12-24T12:39:57.900Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"India\""
+   ],
+   "status": "below",
+   "hash": "8bf44507"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64252": {
+   "title": "Reserve Money and Money Supply for the fortnight ended on December 15, 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64252",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-24T17:05:00.000Z",
+   "updated": null,
+   "summary": "The Reserve Bank has today released data on Reserve Money and Money Supply for the fortnight ended on December 15, 2026. Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1774",
+   "first": "2026-12-24T12:39:57.900Z",
+   "score": -1,
+   "reasons": [
+    "-1 source rbi-press"
+   ],
+   "status": "below",
+   "hash": "6eb8fffc"
   }
  },
  "devices": {
