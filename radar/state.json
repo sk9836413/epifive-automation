@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-24T13:44:01.937Z",
+ "lastScan": "2026-12-24T14:16:44.990Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1687,26 +1687,6 @@
    "attempts": 1,
    "slug": "edge-manifest-v2-extensions-retirement-2027-admin-guide",
    "resultAt": "2026-12-10T19:49:44.931Z"
-  },
-  "https://bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data": {
-   "title": "Nestlé confirms cyberattack impacting customer, partner data",
-   "link": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-10T14:04:41.000Z",
-   "updated": null,
-   "summary": "Nestlé has confirmed that attackers breached its systems and accessed information belonging to employees, consumers, and business partners. [...]",
-   "first": "2026-12-10T14:16:38.769Z",
-   "score": 6,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+3 incident \"breached\"",
-    "+1 user data or credentials exposed",
-    "+1 category (Security)"
-   ],
-   "status": "below",
-   "hash": "2ab91e91"
   },
   "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html": {
    "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
@@ -8736,77 +8716,6 @@
    "trendDay": "2026-12-21",
    "parkedAt": "2026-12-21T14:16:42.531Z"
   },
-  "https://openai.com/index/gpt-ada-physics": {
-   "title": "GPT-Ada helps physicists make progress on decades-old problems",
-   "link": "https://openai.com/index/gpt-ada-physics",
-   "source": "openai-news",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-21T06:00:00.000Z",
-   "updated": null,
-   "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-   "first": "2026-12-21T14:16:42.531Z",
-   "score": 2,
-   "reasons": [
-    "+2 source openai-news"
-   ],
-   "status": "below",
-   "hash": "b016d019"
-  },
-  "https://openai.com/index/next-generation-game-development": {
-   "title": "The next generation of game development",
-   "link": "https://openai.com/index/next-generation-game-development",
-   "source": "openai-news",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-21T05:44:00.000Z",
-   "updated": null,
-   "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-   "first": "2026-12-21T14:16:42.531Z",
-   "score": 3,
-   "reasons": [
-    "+2 source openai-news",
-    "+1 niche (openai)"
-   ],
-   "status": "below",
-   "hash": "31563a10"
-  },
-  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64232": {
-   "title": "RBI to conduct 28-day Variable Rate Repo (VRR) auction under LAF on December 22, 2026",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64232",
-   "source": "rbi-press",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-12-21T19:10:00.000Z",
-   "updated": null,
-   "summary": "On a review of current and evolving liquidity conditions, it has been decided to conduct a Variable Rate Repo (VRR) auction on Tuesday, December 22, 2026, as under: Sl. No. Notified Amount (₹ crore) Tenor (day) Window Timing Date of Reversal 1 1,25,000 28 09:30 AM to 10:00 AM January 19, 2027 (Tuesd",
-   "first": "2026-12-21T14:16:42.531Z",
-   "score": -1,
-   "reasons": [
-    "-1 source rbi-press"
-   ],
-   "status": "below",
-   "hash": "1149d1a"
-  },
-  "https://blog.cloudflare.com/global-rate-limiting": {
-   "title": "Introducing global rate limiting",
-   "link": "https://blog.cloudflare.com/global-rate-limiting/",
-   "source": "cloudflare-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-21T14:00:00.000Z",
-   "updated": null,
-   "summary": "Cloudflare's new global rate limiting protects origin servers from highly distributed attacks. Learn how we built a tiered, push-based replication system to synchronize counters across our edge network without sacrificing performance.",
-   "first": "2026-12-21T14:16:42.531Z",
-   "score": 2,
-   "reasons": [
-    "-1 source cloudflare-blog",
-    "+2 launch \"Introducing\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "c6b0130"
-  },
   "https://dell.com/en-us/blog/agentic-ai-and-you-sizing-an-ai-workstation": {
    "title": "Agentic AI and You: Sizing an AI Workstation",
    "link": "https://www.dell.com/en-us/blog/agentic-ai-and-you-sizing-an-ai-workstation",
@@ -8839,24 +8748,6 @@
    },
    "trendDay": "2026-12-21",
    "parkedAt": "2026-12-21T14:16:42.531Z"
-  },
-  "https://salesforce.com/blog/small-business/ai-virtual-sales-assistants-for-startups": {
-   "title": "7 Ways Startups Are Using AI Virtual Sales Assistants",
-   "link": "https://www.salesforce.com/blog/small-business/ai-virtual-sales-assistants-for-startups/",
-   "source": "salesforce-blog",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-21T14:00:00.000Z",
-   "updated": null,
-   "summary": "Find out why 91% of sales professionals say that AI agents are mission-critical to business success.",
-   "first": "2026-12-21T14:16:42.531Z",
-   "score": 0,
-   "reasons": [
-    "-1 source salesforce-blog",
-    "+1 niche (agents)"
-   ],
-   "status": "below",
-   "hash": "30e5a671"
   },
   "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64233": {
    "title": "34 th Meeting of the FSDC Sub-Committee",
@@ -14150,6 +14041,27 @@
    ],
    "status": "below",
    "hash": "d905cf0c"
+  },
+  "https://bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers": {
+   "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+   "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-24T14:00:43.000Z",
+   "updated": null,
+   "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+   "first": "2026-12-24T14:16:44.990Z",
+   "score": 8,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+3 incident \"breach\"",
+    "+2 large scale \"17.45 million\"",
+    "+1 user data or credentials exposed",
+    "+1 category (Security)"
+   ],
+   "status": "below",
+   "hash": "6f94646a"
   }
  },
  "devices": {
