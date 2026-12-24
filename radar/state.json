@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-24T22:41:39.538Z",
+ "lastScan": "2026-12-24T23:41:46.549Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -8546,45 +8546,6 @@
    "status": "below",
    "hash": "3e722cb8"
   },
-  "https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com": {
-   "title": "Email notification fixes on github.com",
-   "link": "https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com/",
-   "source": "github-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-21T22:29:48.000Z",
-   "updated": null,
-   "summary": "We’ve fixed several issues affecting notification emails on github.com, including updating email headers and the \"Pull Request pushes\" email setting. The post Email notification fixes on github.com appeared first on The GitHub Blog .",
-   "first": "2026-12-21T23:30:13.348Z",
-   "score": -1,
-   "reasons": [
-    "-1 source github-changelog"
-   ],
-   "status": "below",
-   "hash": "c31cd402"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-profiles-global-resiliency": {
-   "title": "Amazon Connect Customer Profiles now supports Amazon Connect Customer Global Resiliency",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-profiles-global-resiliency/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-21T20:00:00.000Z",
-   "updated": null,
-   "summary": "Amazon Connect Customer Profiles supports global resiliency for your customer data stored within Amazon Connect Customer. You configure Customer Profiles once in the source Region, and the service copies the customer profile configuration, calculated attribute definitions, and layouts to the replica",
-   "first": "2026-12-21T23:30:13.348Z",
-   "score": 5,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+1 niche (agent)",
-    "+2 launch \"now supports\"",
-    "+2 user steps \"configure\"",
-    "+1 plans/price/availability \"Region\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "e99b564"
-  },
   "https://anthropic.com/news/piloting-a-speed-limit": {
    "title": "Piloting a speed limit on AI self-improvement",
    "link": "https://www.anthropic.com/news/piloting-a-speed-limit",
@@ -12737,6 +12698,25 @@
    ],
    "status": "below",
    "hash": "80d157f1"
+  },
+  "https://mc.merill.net/message/MC1605702": {
+   "title": "MC1605702: Upcoming changes to classic pages in the Tenant Admin (TA) site collection of SharePoint admin center (SPAC)",
+   "link": "https://mc.merill.net/message/MC1605702",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-24T23:15:20.000Z",
+   "updated": null,
+   "summary": "Classic pages in the SharePoint admin center tenant admin site will become read-only or be retired starting late December 2026 through February 2027. Admins should check in-app banners, use read-only pages for reference, switch to modern admin for retired pages, and update documentation accordingly.",
+   "first": "2026-12-24T23:41:46.549Z",
+   "score": 1,
+   "reasons": [
+    "-2 source mc-merill",
+    "+1 niche (sharepoint)",
+    "+2 user steps \"switch to\""
+   ],
+   "status": "below",
+   "hash": "16da91c2"
   }
  },
  "devices": {
