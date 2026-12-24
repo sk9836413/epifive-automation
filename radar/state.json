@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-24T00:38:15.967Z",
+ "lastScan": "2026-12-24T01:38:28.666Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -8904,24 +8904,6 @@
    "slug": "fake-github-issue-fixes-codex-claude-code-powershell-malware",
    "resultAt": "2026-12-19T21:30:19.845Z"
   },
-  "https://news.samsung.com/global/samsung-unveils-the-first-look-2027-teaser": {
-   "title": "Samsung Unveils ‘The First Look 2027’ Teaser",
-   "link": "https://news.samsung.com/global/samsung-unveils-the-first-look-2027-teaser",
-   "source": "samsung-global",
-   "topic": "mobiles",
-   "category": "launch",
-   "date": "2026-12-21T08:00:00.000Z",
-   "updated": null,
-   "summary": "Samsung Electronics today released a teaser video offering a glimpse of its upcoming TV lineup ahead of ‘The First Look 2027,’ its dedicated CES® 2027 showcase. The First Look will open with a press conference at 7 p.m. PST on Jan. 4, with Samsung’s Exhibition Zone being open Jan. 5–7 at Wynn Las Ve",
-   "first": "2026-12-21T01:19:55.358Z",
-   "score": 1,
-   "reasons": [
-    "+1 also on samsung-india",
-    "re-scored (was 0)"
-   ],
-   "status": "below",
-   "hash": "1f2c159a"
-  },
   "https://bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts": {
    "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
    "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
@@ -14262,6 +14244,107 @@
    ],
    "status": "below",
    "hash": "469cc418"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=583239": {
+   "title": "Microsoft Edge: Modernized network error pages",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583239",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-24T00:00:52.000Z",
+   "updated": "2026-12-24T00:00:52.000Z",
+   "summary": "Microsoft Edge is modernizing its built-in network error pages with updated visual styling and accessibility improvements using the latest Edge UI design system. Existing error page functionality, offline behavior, and enterprise policies remain unchanged. GA date: February CY2027",
+   "first": "2026-12-24T01:38:28.666Z",
+   "score": -5,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
+   ],
+   "status": "below",
+   "hash": "d995e9b9"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=580473": {
+   "title": "Power Automate: Auto-recovery of desktop flows",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=580473",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-23T23:59:08.000Z",
+   "updated": "2026-12-23T23:59:08.000Z",
+   "summary": "Power Automate will automatically recover desktop flows after unexpected failures, helping preserve work in progress and minimize the loss of unsaved changes. Makers can quickly resume their work without having to recreate changes made before the failure. GA date: March CY2027",
+   "first": "2026-12-24T01:38:28.666Z",
+   "score": -5,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))",
+    "backlog power-automate-cloud-flows-vs-desktop-flows-which-to-use"
+   ],
+   "status": "below",
+   "hash": "d48daf0b",
+   "backlog": "power-automate-cloud-flows-vs-desktop-flows-which-to-use"
+  },
+  "https://mc.merill.net/message/MC1604776": {
+   "title": "MC1604776: Updates available for Microsoft 365 Apps for Current Channel",
+   "link": "https://mc.merill.net/message/MC1604776",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-24T01:00:44.000Z",
+   "updated": null,
+   "summary": "We've released updates to the following update channel for Microsoft 365 Apps: Current Channel When this will happen: We'll be gradually rolling out this update of Microsoft 365 Apps to users on that update channel starting December 23rd, 2026 (PST). How this will affect your organization: If your M",
+   "first": "2026-12-24T01:38:28.666Z",
+   "score": 4,
+   "reasons": [
+    "-2 source mc-merill",
+    "+2 niche (microsoft 365)",
+    "+2 launch \"rolling out\"",
+    "+2 user steps \"you can\"",
+    "backlog microsoft-365-apps-update-channels"
+   ],
+   "status": "below",
+   "hash": "54bac8cb",
+   "backlog": "microsoft-365-apps-update-channels"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/upgrade-windows-11-byol-workspaces": {
+   "title": "Upgrade Bring Your Own License (BYOL) WorkSpaces in place",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/upgrade-windows-11-byol-workspaces/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-23T20:37:00.000Z",
+   "updated": null,
+   "summary": "AWS announces in-place upgrades for Windows 11 Bring Your Own License (BYOL) WorkSpaces, so customers can move to a newer Windows version in place. Users keep their apps and data during the upgrade. The benefit for customers is a direct path to a current Windows release on the WorkSpaces they alread",
+   "first": "2026-12-24T01:38:28.666Z",
+   "score": 6,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+3 niche (windows 11, windows)",
+    "+2 launch \"arrive\"",
+    "+2 user steps \"Upgrade\"",
+    "+1 plans/price/availability \"regions\""
+   ],
+   "status": "below",
+   "hash": "cdbc9034"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore": {
+   "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+   "link": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+   "source": "aws-ml-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-24T01:38:04.000Z",
+   "updated": null,
+   "summary": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent's code.",
+   "first": "2026-12-24T01:38:28.666Z",
+   "score": 2,
+   "reasons": [
+    "-3 source aws-ml-blog",
+    "+1 niche (agents)",
+    "+2 launch \"now supports\"",
+    "+2 user steps \"you can\""
+   ],
+   "status": "below",
+   "hash": "230ba326"
   }
  },
  "devices": {
