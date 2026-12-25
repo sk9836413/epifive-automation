@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-25T12:43:29.975Z",
+ "lastScan": "2026-12-25T13:17:04.069Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1829,34 +1829,6 @@
    "attempts": 1,
    "slug": "github-may-2026-incident-4300-repos-what-to-check",
    "resultAt": "2026-12-11T20:25:28.851Z"
-  },
-  "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html": {
-   "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-   "link": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-11T12:00:03.000Z",
-   "updated": null,
-   "summary": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported. Affected customers were notified yesterday, when the Microsoft-owned developer ",
-   "first": "2026-12-11T13:16:56.579Z",
-   "score": 11,
-   "reasons": [
-    "+1 source thn",
-    "+3 incident \"Data Exposure\"",
-    "+3 major platform (github)",
-    "+2 large scale \"4,300 Internal Repositories\"",
-    "+1 user data or credentials exposed",
-    "+1 autocomplete (6)"
-   ],
-   "status": "skipped",
-   "hash": "49ef7eee",
-   "kind": "new",
-   "extra": false,
-   "taskAt": "2026-12-12T19:42:26.564Z",
-   "attempts": 1,
-   "resultAt": "2026-12-12T19:44:45.094Z",
-   "skipReason": "RADAR-SKIP: covered by /blog/github-may-2026-incident-4300-repos-what-to-check"
   },
   "https://ai.google.dev/gemini-api/docs/changelog#2026-12-11-upcoming-gemini-4-prompt-caching-updates-and-prici": {
    "title": "Upcoming Gemini 4 prompt caching updates and pricing changes (effective January 12, 2027)",
@@ -12321,8 +12293,8 @@
   }
  },
  "missedCheck": {
-  "day": "2026-12-24",
-  "at": "2026-12-24T13:16:58.439Z",
+  "day": "2026-12-25",
+  "at": "2026-12-25T13:17:04.069Z",
   "checked": 0,
   "covered": 0,
   "items": []
