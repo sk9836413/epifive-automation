@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-25T17:44:03.812Z",
+ "lastScan": "2026-12-25T18:44:05.498Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -8316,61 +8316,6 @@
    "resultAt": "2026-12-22T16:35:32.017Z",
    "skipReason": "RADAR-SKIP: different incident (PyMilvus 3.0.6 PyPI release-pipeline compromise is not the agent-framework incident in /blog/microsoft-agent-framework-pypi-compromise-check-rotate; needs its own guide"
   },
-  "https://techcommunity.microsoft.com/t5/microsoft-defender-blog/protect-against-agentic-offensive-frameworks-with-microsoft/ba-p/4583399": {
-   "title": "Protect against Agentic Offensive Frameworks with Microsoft Defender and Microsoft Perception",
-   "link": "https://techcommunity.microsoft.com/t5/microsoft-defender-blog/protect-against-agentic-offensive-frameworks-with-microsoft/ba-p/4583399",
-   "source": "tc-defender-xdr",
-   "topic": "security-identity",
-   "category": "launch",
-   "date": "2026-12-22T02:08:20.000Z",
-   "updated": null,
-   "summary": "Agentic offensive frameworks (AOFs) are changing the speed and scale at which cyberattacks unfold. These frameworks use AI agents to autonomously identify vulnerabilities, exploit systems, steal credentials, and move laterally across environments, executing attack stages in minutes and operating aro",
-   "first": "2026-12-22T18:12:24.541Z",
-   "score": 2,
-   "reasons": [
-    "+2 niche (defender, agents)"
-   ],
-   "status": "below",
-   "hash": "efbf4fef"
-  },
-  "https://changelog.shopify.com/posts/chargeback-reports-now-use-the-unified-disputes-dataset": {
-   "title": "Chargeback reports now use the unified Disputes dataset",
-   "link": "https://changelog.shopify.com/posts/chargeback-reports-now-use-the-unified-disputes-dataset",
-   "source": "shopify-changelog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-22T17:00:00.000Z",
-   "updated": null,
-   "summary": "All chargeback metrics are now available in the Disputes dataset in Shopify Analytics, bringing chargebacks and inquiries together in one place. Default Shopify reports: Shopify's built-in chargeback reports ( Chargeback rate , Rolling 90-day chargeback rate (NDRP) , Chargeback rate (fraud) , and Ch",
-   "first": "2026-12-22T18:12:24.541Z",
-   "score": 1,
-   "reasons": [
-    "-2 source shopify-changelog",
-    "+1 niche (fraud)",
-    "+2 launch \"now available\""
-   ],
-   "status": "below",
-   "hash": "66b120f6"
-  },
-  "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html": {
-   "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-   "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-22T17:42:41.000Z",
-   "updated": null,
-   "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in late last week and m",
-   "first": "2026-12-22T18:44:02.029Z",
-   "score": 5,
-   "reasons": [
-    "+1 source thn",
-    "+3 incident \"Hacker\"",
-    "+1 user data or credentials exposed"
-   ],
-   "status": "below",
-   "hash": "81bc9b2d"
-  },
   "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html": {
    "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
    "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
@@ -8392,43 +8337,6 @@
    "status": "update-candidate",
    "hash": "505325b1",
    "post": "hostile-harbor-microsoft-365-rogue-authenticator-check"
-  },
-  "https://blog.cloudflare.com/dos-protection-stun-turn": {
-   "title": "How we built UDP flood protection for Cloudflare Realtime",
-   "link": "https://blog.cloudflare.com/dos-protection-stun-turn/",
-   "source": "cloudflare-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-22T18:28:16.000Z",
-   "updated": null,
-   "summary": "Cloudflare Realtime powers global, high-performance real-time products. After a traffic burst caused an incident in 2025, we built our own anti-DoS protection using eBPF socket filters at the edge.",
-   "first": "2026-12-22T18:44:02.029Z",
-   "score": -1,
-   "reasons": [
-    "-1 source cloudflare-blog"
-   ],
-   "status": "below",
-   "hash": "312d8740"
-  },
-  "https://mc.merill.net/message/MC1492959": {
-   "title": "MC1492959: Audio Overview Updates",
-   "link": "https://mc.merill.net/message/MC1492959",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-22T19:36:00.000Z",
-   "updated": null,
-   "summary": "Microsoft is enhancing Audio Overview with topic-based episodes for easier navigation, support for sensitivity labels on files saved to OneDrive, and expanded content types including OneNote, Loop pages, emails, and Teams chats. The update rolls out worldwide from November 2026 to January 2027 with ",
-   "first": "2026-12-22T18:44:02.029Z",
-   "score": 1,
-   "reasons": [
-    "-2 source mc-merill",
-    "+1 niche (onedrive)",
-    "+2 launch \"rolls out\"",
-    "re-scored (was 0)"
-   ],
-   "status": "below",
-   "hash": "48c16294"
   },
   "https://openai.com/index/chatgpt-financial-services-updates": {
    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -11511,12 +11419,34 @@
     "+5 critical flaw in widely used software \"Docker\" / \"Critical\"",
     "+2 user action \"Fixes\""
    ],
-   "status": "writing",
+   "status": "published",
    "hash": "5f0877e5",
    "kind": "new",
    "extra": false,
    "taskAt": "2026-12-25T17:44:03.812Z",
-   "attempts": 1
+   "attempts": 1,
+   "slug": "adminer-6-3-4-pre-auth-rce-docker-image-check",
+   "resultAt": "2026-12-25T17:55:55.985Z"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html": {
+   "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-25T17:19:21.000Z",
+   "updated": null,
+   "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds w",
+   "first": "2026-12-25T18:44:05.498Z",
+   "score": 8,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"Hackers\"",
+    "+2 exploited \"Hackers Exploit\"",
+    "+2 user action \"patched\""
+   ],
+   "status": "below",
+   "hash": "5ea4ffa8"
   }
  },
  "devices": {
@@ -11533,10 +11463,6 @@
   }
  },
  "trendBudget": {
-  "2026-12-18": [
-   "Anthropic launches Claude Conjectures, an open catalog of hundreds of biological",
-   "Talk instead of type with Claude in more apps and languages"
-  ],
   "2026-12-19": [
    "Meta unveils Muse Glimmer 1.5, a dense 30B open-weight model that it says is com",
    "Anthropic releases Rattle, a Rust-like language with built-in formal verificatio"
@@ -11559,7 +11485,8 @@
   "2026-12-24": [
    "Cloudflare says calls to its cyberattack response team have jumped 3,000% since "
   ],
-  "2026-12-25": []
+  "2026-12-25": [],
+  "2026-12-26": []
  },
  "trends": {
   "milestone:google|7691bbfb": {
