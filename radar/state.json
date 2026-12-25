@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-25T08:10:19.666Z",
+ "lastScan": "2026-12-25T08:42:57.818Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1744,86 +1744,6 @@
    "attempts": 1,
    "slug": "power-platform-comment-import-export-retirement",
    "resultAt": "2026-12-12T18:55:17.641Z"
-  },
-  "https://bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates": {
-   "title": "Microsoft confirms Windows Hello issues after December updates",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
-   "source": "bleepingcomputer",
-   "topic": "cloud",
-   "category": "incident",
-   "date": "2026-12-11T08:23:15.000Z",
-   "updated": null,
-   "summary": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]",
-   "first": "2026-12-11T08:36:55.069Z",
-   "score": 15,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+5 broken Microsoft update \"issues\"",
-    "+3 major platform (windows)",
-    "+2 Microsoft-confirmed \"Microsoft confirms\"",
-    "+1 update named (KB5135566)",
-    "+1 user action \"security update\"",
-    "+2 corroborated by mc-merill, paloalto-advisories, gcloud-blog (windows)",
-    "covered by /blog/azure-apim-classic-pingidm-kev-what-to-do"
-   ],
-   "status": "skipped",
-   "hash": "f06ce58e",
-   "post": "azure-apim-classic-pingidm-kev-what-to-do",
-   "kind": "update",
-   "extra": false,
-   "taskAt": "2026-12-11T08:36:55.069Z",
-   "attempts": 1,
-   "slug": "azure-apim-classic-pingidm-kev-what-to-do",
-   "resultAt": "2026-12-11T08:39:42.851Z",
-   "skipReason": "RADAR-SKIP: wrong update target: /blog/azure-apim-classic-pingidm-kev-what-to-do is about Azure APIM and PingIDM KEV flaws, not the Windows Hello sign-in issue after KB5135566 (no post covers it; park"
-  },
-  "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html": {
-   "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
-   "link": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-11T07:06:30.000Z",
-   "updated": null,
-   "summary": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. \"As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure development lifecycle by ",
-   "first": "2026-12-11T08:36:55.069Z",
-   "score": 10,
-   "reasons": [
-    "+1 source thn",
-    "+2 vulnerability \"Flaws\"",
-    "+5 critical flaw in widely used software \"Citrix\" / \"Critical\"",
-    "+2 user action \"Patches\"",
-    "covered by /blog/apache-submarine-cve-2026-129817-no-patch-what-to-do"
-   ],
-   "status": "duplicate",
-   "hash": "57d25fed",
-   "post": "apache-submarine-cve-2026-129817-no-patch-what-to-do"
-  },
-  "msrc:CVE-2026-139933:critical": {
-   "title": "Microsoft Teams SDK Spoofing Vulnerability (CVE-2026-139933): Critical, CVSS 9.1, added to the December 2026 security release",
-   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139933",
-   "source": "msrc",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-10T16:00:00.000Z",
-   "first": "2026-12-11T08:36:55.069Z",
-   "summary": "Microsoft Security Update Guide: CVE-2026-139933 \"Microsoft Teams SDK Spoofing Vulnerability\" (Microsoft Teams SDK), Critical, CVSS 9.1, Spoofing; exploited: No, publicly disclosed: No; added by Microsoft on 2026-12-10 to the December 2026 release (Patch Tuesday was 2026-12-08). Affected: Microsoft Teams SDK. Data: https://api.msrc.microsoft.com/sug/v2.0/en-US/vulnerability?$filter=cveNumber%20eq%20'CVE-2026-139933' Monthly summary: /blog/patch-tuesday-december-2026.",
-   "score": 14,
-   "reasons": [
-    "MSRC watcher: added by Microsoft on 2026-12-10 to the December 2026 release (Patch Tuesday was 2026-12-08)",
-    "Critical, CVSS 9.1 >= 9",
-    "covered by /blog/best-endpoint-protection-small-business-2026"
-   ],
-   "status": "duplicate",
-   "hash": "7ec10336",
-   "msrc": {
-    "cve": "CVE-2026-139933",
-    "kinds": [
-     "new"
-    ],
-    "month": "2026-12"
-   },
-   "post": "best-endpoint-protection-small-business-2026"
   },
   "msrc:CVE-2026-105519:exploited": {
    "title": "Microsoft Internet Information Services Remote Code Execution Vulnerability (CVE-2026-105519): Microsoft marks it exploited",
@@ -8444,23 +8364,6 @@
    "attempts": 1,
    "slug": "apple-ios-27-3-1-zero-day-update-what-to-do",
    "resultAt": "2026-12-22T03:42:09.743Z"
-  },
-  "https://blog.scalefusion.com/dns-filtering-vs-url-filtering": {
-   "title": "DNS Filtering vs. URL Filtering: Differences, Use Cases, and Limitations",
-   "link": "https://blog.scalefusion.com/dns-filtering-vs-url-filtering/",
-   "source": "scalefusion-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-22T08:09:58.000Z",
-   "updated": null,
-   "summary": "When an access policy must block an entire malicious domain, a broad content category, or only one page on an otherwise allowed site, IT and security administrators need a control that can see the required level of detail. Domain Name System (DNS) filtering makes allow or block decisions during doma",
-   "first": "2026-12-22T08:31:42.395Z",
-   "score": -2,
-   "reasons": [
-    "-2 source scalefusion-blog"
-   ],
-   "status": "below",
-   "hash": "2bc59361"
   },
   "https://tallysolutions.com/accounting/invoice-discounting-factoring-accounting-india": {
    "title": "Invoice Discounting and Factoring Accounting in India: Journal Entries, Charges and Receivable Treatment",
