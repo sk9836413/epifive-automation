@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-24T23:41:46.549Z",
+ "lastScan": "2026-12-25T00:41:55.144Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1716,27 +1716,6 @@
    "attempts": 1,
    "slug": "iis2bleed-cve-2026-145705-http-sys-iis-what-to-do",
    "resultAt": "2026-12-10T14:53:37.396Z"
-  },
-  "https://mc.merill.net/message/MC1587361": {
-   "title": "MC1587361: Microsoft Copilot Code is now rolling out",
-   "link": "https://mc.merill.net/message/MC1587361",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-10T23:18:25.000Z",
-   "updated": null,
-   "summary": "Microsoft Copilot Code is now generally available, expanding access beyond Frontier to eligible Microsoft 365 Copilot users starting mid-December 2026. New admin controls for execution location, Sandbox, and Work IQ permissions are introduced. Administrators should review policies, user eligibility,",
-   "first": "2026-12-11T00:35:43.232Z",
-   "score": 6,
-   "reasons": [
-    "-2 source mc-merill",
-    "+4 niche (copilot, microsoft 365)",
-    "+2 launch \"rolling out\"",
-    "+1 plans/price/availability \"eligible\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "8a043328"
   },
   "https://mc.merill.net/message/MC1586949": {
    "title": "MC1586949: Power Platform - Information regarding the deprecation of cross-environment comment import and export",
@@ -8546,84 +8525,6 @@
    "status": "below",
    "hash": "3e722cb8"
   },
-  "https://anthropic.com/news/piloting-a-speed-limit": {
-   "title": "Piloting a speed limit on AI self-improvement",
-   "link": "https://www.anthropic.com/news/piloting-a-speed-limit",
-   "source": "anthropic-news",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-21T00:00:00.000Z",
-   "updated": null,
-   "summary": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
-   "first": "2026-12-22T00:30:52.451Z",
-   "score": 4,
-   "reasons": [
-    "+1 source anthropic-news",
-    "+2 user steps \"enable\"",
-    "+1 plans/price/availability \"plan\""
-   ],
-   "status": "below",
-   "hash": "6060a0bc"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/custom-rule-limits": {
-   "title": "Amazon VPC now supports custom rule limits for individual security groups",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/custom-rule-limits/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-21T23:31:00.000Z",
-   "updated": null,
-   "summary": "Amazon Virtual Private Cloud (Amazon VPC) now lets you configure the maximum number of inbound or outbound rules for each security group. This way, you can set up different rule limits on different security groups. A security group acts as a virtual firewall for your EC2 instances and other AWS reso",
-   "first": "2026-12-22T00:30:52.451Z",
-   "score": 3,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"now supports\"",
-    "+2 user steps \"configure\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "303fd712"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-idle-worker-costs": {
-   "title": "AWS Deadline Cloud now includes idle worker costs in usage explorer and budget manager",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-idle-worker-costs/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-21T23:12:00.000Z",
-   "updated": null,
-   "summary": "AWS Deadline Cloud now tracks worker compute costs that accrue outside of job sessions, including worker startup, shutdown, and idle time between sessions. Deadline Cloud is a fully managed service that helps teams run compute-intensive workloads for visual effects, animation, product design, simula",
-   "first": "2026-12-22T00:30:52.451Z",
-   "score": -2,
-   "reasons": [
-    "-2 source aws-whats-new"
-   ],
-   "status": "below",
-   "hash": "1549dfd8"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock": {
-   "title": "Daybreak Red: GPT-6.2 Cyber from OpenAI is now available on Amazon Bedrock",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-21T16:00:00.000Z",
-   "updated": null,
-   "summary": "Starting today, eligible customers can access Daybreak Red: GPT-6.2 Cyber from OpenAI on Amazon Bedrock. GPT-6.2 Cyber is a part of Daybreak, the cyber defense initiative from OpenAI that gives defenders governed access to frontier AI for cybersecurity work. Daybreak Red: GPT-6.2 Cyber is built for ",
-   "first": "2026-12-22T00:30:52.451Z",
-   "score": 3,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+1 niche (openai)",
-    "+2 launch \"now available\"",
-    "+1 plans/price/availability \"eligible\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "a3ff54eb",
-   "story": "ai:gpt-6.2:release"
-  },
   "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra": {
    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
    "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
@@ -12717,6 +12618,46 @@
    ],
    "status": "below",
    "hash": "16da91c2"
+  },
+  "https://mc.merill.net/message/MC1605705": {
+   "title": "MC1605705: Create videos from PowerPoint with Copilot",
+   "link": "https://mc.merill.net/message/MC1605705",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-24T23:17:45.000Z",
+   "updated": null,
+   "summary": "PowerPoint will enable users to create narrated videos from presentations using Copilot and Clipchamp, generating AI-powered narration and allowing customization before exporting as MP4. This feature, rolling out globally from late December 2026 to mid-January 2027, requires Microsoft 365 Copilot li",
+   "first": "2026-12-25T00:41:55.144Z",
+   "score": 6,
+   "reasons": [
+    "-2 source mc-merill",
+    "+4 niche (copilot, microsoft 365, powerpoint)",
+    "+2 launch \"rolling out\"",
+    "+2 user steps \"enable\""
+   ],
+   "status": "below",
+   "hash": "e471e46c"
+  },
+  "https://mc.merill.net/message/MC1605704": {
+   "title": "MC1605704: Microsoft Teams: Event Highlights",
+   "link": "https://mc.merill.net/message/MC1605704",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-24T23:17:11.000Z",
+   "updated": null,
+   "summary": "Microsoft Teams will offer AI-generated Event Highlights for large-scale events with Microsoft 365 Copilot, providing summaries, key topics, Q&A, and speaker info. Organizers can edit highlights before publishing. Rollout begins and completes in late January 2027 worldwide. No action required; revie",
+   "first": "2026-12-25T00:41:55.144Z",
+   "score": 0,
+   "reasons": [
+    "-2 source mc-merill",
+    "+4 niche (copilot, microsoft 365, microsoft teams)",
+    "+1 plans/price/availability \"Rollout\"",
+    "-3 corporate/announcement \"Event\""
+   ],
+   "status": "below",
+   "hash": "df3804ff"
   }
  },
  "devices": {
