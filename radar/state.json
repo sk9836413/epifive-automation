@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-25T16:44:02.745Z",
+ "lastScan": "2026-12-25T17:44:03.812Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1829,45 +1829,6 @@
    "attempts": 1,
    "slug": "github-may-2026-incident-4300-repos-what-to-check",
    "resultAt": "2026-12-11T20:25:28.851Z"
-  },
-  "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition": {
-   "title": "Giving defenders the advantage in the AI transition",
-   "link": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
-   "source": "claude-articles",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-11T12:00:00.000Z",
-   "updated": null,
-   "summary": "Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take now to defend against AI-enabled attacks, and why he thinks AI will favor defenders in the long run.",
-   "first": "2026-12-11T17:38:22.878Z",
-   "score": 7,
-   "reasons": [
-    "+1 source claude-articles",
-    "+4 niche (outlook, claude, agents)",
-    "+2 user steps \"apply for\""
-   ],
-   "status": "below",
-   "hash": "9b57097d"
-  },
-  "https://bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw": {
-   "title": "FL Studio tells users 'please update' to fix code execution flaw",
-   "link": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-11T17:30:58.000Z",
-   "updated": null,
-   "summary": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a user's computer. The company says it had never seen a malicious project file until",
-   "first": "2026-12-11T17:38:22.878Z",
-   "score": 6,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+2 vulnerability \"flaw\"",
-    "+2 user action \"fix\"",
-    "+1 category (Security)"
-   ],
-   "status": "below",
-   "hash": "a8f10c07"
   },
   "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement": {
    "title": "GPT-6.3 Astra introduces a persistent mode in Codex and the Responses API, which OpenAI says lets it work independently for hours, sometimes more than a day",
@@ -8355,134 +8316,6 @@
    "resultAt": "2026-12-22T16:35:32.017Z",
    "skipReason": "RADAR-SKIP: different incident (PyMilvus 3.0.6 PyPI release-pipeline compromise is not the agent-framework incident in /blog/microsoft-agent-framework-pypi-compromise-check-rotate; needs its own guide"
   },
-  "https://blog.webex.com/workspaces/2026-review-from-better-meetings-to-more-intelligent-workplace-experience": {
-   "title": "2026 in Review: From Better Meetings to a More Intelligent ...",
-   "link": "https://blog.webex.com/workspaces/2026-review-from-better-meetings-to-more-intelligent-workplace-experience/",
-   "source": "webex-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-22T17:16:55.000Z",
-   "updated": null,
-   "summary": "As the year draws to a close and many of us get ready for the holidays, it’s a good time […] The post 2026 in Review: From Better Meetings to a More Intelligent ... appeared first on Webex Blog .",
-   "first": "2026-12-22T17:33:27.233Z",
-   "score": -1,
-   "reasons": [
-    "-1 source webex-blog"
-   ],
-   "status": "below",
-   "hash": "14bcf3e0"
-  },
-  "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks": {
-   "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
-   "link": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
-   "source": "cloudflare-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-22T17:10:18.000Z",
-   "updated": null,
-   "summary": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them.",
-   "first": "2026-12-22T17:33:27.233Z",
-   "score": 1,
-   "reasons": [
-    "-1 source cloudflare-blog",
-    "+2 user steps \"how to\""
-   ],
-   "status": "below",
-   "hash": "fb8a6bc1"
-  },
-  "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent": {
-   "title": "Secret scanning adds a detector for Confluent",
-   "link": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/",
-   "source": "github-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-22T17:07:53.000Z",
-   "updated": null,
-   "summary": "This update expands secret scanning's detection coverage: The post Secret scanning adds a detector for Confluent appeared first on The GitHub Blog .",
-   "first": "2026-12-22T17:33:27.233Z",
-   "score": -1,
-   "reasons": [
-    "-1 source github-changelog"
-   ],
-   "status": "below",
-   "hash": "4973aa71"
-  },
-  "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns": {
-   "title": "Public monitoring adds alerts for generic patterns",
-   "link": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns/",
-   "source": "github-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-22T17:03:34.000Z",
-   "updated": null,
-   "summary": "In your enterprise’s \"Public monitoring\" view, you can now see alerts for secrets that aren’t tied to a specific provider, such as private keys and database connection strings. The post Public monitoring adds alerts for generic patterns appeared first on The GitHub Blog .",
-   "first": "2026-12-22T17:33:27.233Z",
-   "score": 3,
-   "reasons": [
-    "-1 source github-changelog",
-    "+2 launch \"you can now\"",
-    "+2 user steps \"you can\""
-   ],
-   "status": "below",
-   "hash": "befaca22"
-  },
-  "https://docker.com/blog/my-2026-in-agents": {
-   "title": "My 2026 in Agents",
-   "link": "https://www.docker.com/blog/my-2026-in-agents/",
-   "source": "docker-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-22T17:00:00.000Z",
-   "updated": null,
-   "summary": "In March, I told a colleague: \"We won't give AI write access to our GitHub repos. Full stop.\" Now, in December, my team of agents pushes signed commits to my repos every day, and my part is mostly decisions. I changed my mind. In March, the only way I knew to keep an agent in...",
-   "first": "2026-12-22T17:33:27.233Z",
-   "score": 0,
-   "reasons": [
-    "-1 source docker-blog",
-    "+1 niche (agents)"
-   ],
-   "status": "below",
-   "hash": "bdf222fd"
-  },
-  "https://elevenlabs.io/blog/code-switching-for-mixed-language-speech": {
-   "title": "What is code-switching? Transcribing mixed-language speech",
-   "link": "https://elevenlabs.io/blog/code-switching-for-mixed-language-speech",
-   "source": "elevenlabs-blog",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-22T12:00:00.000Z",
-   "updated": null,
-   "summary": "Learn what code-switching is, its main types, and why it trips up speech recognition. See how Scribe transcribes mixed-language audio in batch and live.",
-   "first": "2026-12-22T17:33:27.233Z",
-   "score": -2,
-   "reasons": [
-    "-2 source elevenlabs-blog"
-   ],
-   "status": "below",
-   "hash": "729f80d9"
-  },
-  "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore": {
-   "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
-   "link": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
-   "source": "aws-ml-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-22T16:48:34.000Z",
-   "updated": null,
-   "summary": "The migrating-evaluators-to-agentcore skill in Agent Toolkit for AWS migrates your existing custom evaluators to Amazon Bedrock AgentCore Evaluations. It maps each evaluator to a deployment path, generates handlers, packages with AWS CDK, and validates every migration against your original scores.",
-   "first": "2026-12-22T17:33:27.233Z",
-   "score": 0,
-   "reasons": [
-    "-3 source aws-ml-blog",
-    "+1 niche (agent)",
-    "+2 launch \"Introducing\"",
-    "+2 user steps \"migration\"",
-    "+1 launch in the headline",
-    "-3 corporate/announcement \"evaluators\""
-   ],
-   "status": "below",
-   "hash": "3f043922"
-  },
   "https://techcommunity.microsoft.com/t5/microsoft-defender-blog/protect-against-agentic-offensive-frameworks-with-microsoft/ba-p/4583399": {
    "title": "Protect against Agentic Offensive Frameworks with Microsoft Defender and Microsoft Perception",
    "link": "https://techcommunity.microsoft.com/t5/microsoft-defender-blog/protect-against-agentic-offensive-frameworks-with-microsoft/ba-p/4583399",
@@ -11660,6 +11493,30 @@
    ],
    "status": "below",
    "hash": "25505262"
+  },
+  "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html": {
+   "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+   "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-25T15:53:47.000Z",
+   "updated": null,
+   "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisor",
+   "first": "2026-12-25T17:44:03.812Z",
+   "score": 10,
+   "reasons": [
+    "+1 source thn",
+    "+2 vulnerability \"Flaw\"",
+    "+5 critical flaw in widely used software \"Docker\" / \"Critical\"",
+    "+2 user action \"Fixes\""
+   ],
+   "status": "writing",
+   "hash": "5f0877e5",
+   "kind": "new",
+   "extra": false,
+   "taskAt": "2026-12-25T17:44:03.812Z",
+   "attempts": 1
   }
  },
  "devices": {
@@ -11804,33 +11661,6 @@
    "date": "2026-12-24T07:25:03.000Z",
    "score": 11,
    "ref": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers"
-  },
-  "milestone:openai|add4d1e4": {
-   "first": "2026-12-21T13:50:07.000Z",
-   "decision": "parked",
-   "key": "milestone:openai",
-   "title": "OpenAI launches Voyager, an initiative to give select corporate and research partners like AMD and Epic early access to unreleased AI models like GPT-Ada",
-   "titles": [
-    "OpenAI launches Voyager, an initiative to give select corporate and research partners like AMD and Epic early access to unreleased AI models like GPT-Ada",
-    "OpenAI just announced a program that will give select companies access to its most advanced models"
-   ],
-   "links": [
-    "https://www.bloomberg.com/news/articles/2026-12-21/openai-to-offer-select-customers-access-to-powerful-unreleased-ai-models",
-    "https://www.engadget.com/2352693/open-ai-voyager-will-give-select-companies-access-to-its-most-advanced-models/"
-   ],
-   "link": "https://www.bloomberg.com/news/articles/2026-12-21/openai-to-offer-select-customers-access-to-powerful-unreleased-ai-models",
-   "outlets": [
-    "Bloomberg",
-    "Engadget"
-   ],
-   "techmeme": true,
-   "category": "launch",
-   "topic": "ai-automation",
-   "parkOnly": false,
-   "last": "2026-12-21T17:17:57.000Z",
-   "date": "2026-12-21T17:17:57.000Z",
-   "score": 11,
-   "ref": "https://openai.com/index/voyager"
   },
   "security:openai|576813de": {
    "first": "2026-12-21T21:25:00.000Z",

@@ -2,7 +2,7 @@
  "date": "2026-12-25",
  "title": "Tech news today, 25 December 2026",
  "published": "2026-12-24T18:41:01.407Z",
- "updated": "2026-12-25T15:43:56.211Z",
+ "updated": "2026-12-25T17:44:03.812Z",
  "items": [
   {
    "id": "6ee06d69",
@@ -233,7 +233,35 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "6a479174",
+   "key": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+   "time": "2026-12-25T15:53:47.000Z",
+   "seen": "2026-12-25T17:44:03.812Z",
+   "kind": "security",
+   "tier": 1,
+   "headline": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+   "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships. Updating the usual",
+   "lines": [
+    "Reported by The Hacker News: Adminer has released version 6.3.4 to close a critical flaw that let a visitor without an account run code on the web server via the login page.",
+    "The attack goes through the PostgreSQL connection code. The maintainer rates the flaw 9.8 out of 10 in a security advisory, and the official Docker image is also affected as it ships.",
+    "IT teams running Adminer, including from the official Docker image, should check whether they are running an affected version."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 10,
+   "story": null
   }
  ],
- "description": "8 technology updates from official sources, updated hourly: iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap; Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals; PaperCut Warns of Active Exploitation of"
+ "description": "9 technology updates from official sources, updated hourly: Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version; iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap; Hackers Plant Card-Skimming Loaders on 300"
 }
