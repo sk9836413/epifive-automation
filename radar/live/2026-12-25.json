@@ -2,7 +2,7 @@
  "date": "2026-12-25",
  "title": "Tech news today, 25 December 2026",
  "published": "2026-12-24T18:41:01.407Z",
- "updated": "2026-12-25T00:41:55.144Z",
+ "updated": "2026-12-25T06:43:02.627Z",
  "items": [
   {
    "id": "6ee06d69",
@@ -146,7 +146,36 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "44d772f9",
+   "key": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+   "time": "2026-12-25T05:46:28.000Z",
+   "seen": "2026-12-25T06:43:02.627Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+   "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job",
+   "lines": [
+    "Reported by The Hacker News: Cybersecurity researchers disclosed a backdoor inserted into Debian's anacron that can run a small, preselected payload with root privileges.",
+    "The modification originally occurred in December 2025 and affects anacron versions 2.3-46 through 2.3-53.",
+    "Google security researcher Charlie Schaezlein reported the issue on the oss-security mailing list.",
+    "Because the backdoor runs with root privileges, IT teams running affected Debian or Ubuntu systems should review which anacron versions are installed."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "5 technology updates from official sources, updated hourly: Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals; PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers; Automations cron trigger and more in C"
+ "description": "6 technology updates from official sources, updated hourly: Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals; PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers; Automations cron trigger and more in C"
 }
