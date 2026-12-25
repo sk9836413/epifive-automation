@@ -2,7 +2,7 @@
  "date": "2026-12-25",
  "title": "Tech news today, 25 December 2026",
  "published": "2026-12-24T18:41:01.407Z",
- "updated": "2026-12-25T06:43:02.627Z",
+ "updated": "2026-12-25T07:42:49.624Z",
  "items": [
   {
    "id": "6ee06d69",
@@ -175,7 +175,35 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "b6ec0e3f",
+   "key": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+   "time": "2026-12-25T06:53:34.000Z",
+   "seen": "2026-12-25T07:42:49.624Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+   "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception. Research by the",
+   "lines": [
+    "Reported by The Hacker News: A certificate flaw in iOS let a nearby attacker pose as an iPhone owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, per security firm Calif.",
+    "Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The accompanying advisory described only a risk of traffic interception.",
+    "IT teams supporting iPhones should confirm devices run the fixed iOS release, since the advisory described a narrower risk than the attack the researchers reported."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 9,
+   "story": null
   }
  ],
- "description": "6 technology updates from official sources, updated hourly: Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals; PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers; Automations cron trigger and more in C"
+ "description": "7 technology updates from official sources, updated hourly: iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap; Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals; PaperCut Warns of Active Exploitation of"
 }
