@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-25T07:42:49.624Z",
+ "lastScan": "2026-12-25T08:10:19.666Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -12193,13 +12193,16 @@
     "+2 user action \"fixed\"",
     "covered by /blog/whatsapp-ios-update-required-iphone-malware-what-to-do"
    ],
-   "status": "writing",
+   "status": "skipped",
    "hash": "8e67ea88",
    "post": "whatsapp-ios-update-required-iphone-malware-what-to-do",
    "kind": "update",
    "extra": false,
    "taskAt": "2026-12-25T07:42:49.624Z",
-   "attempts": 1
+   "attempts": 1,
+   "slug": "whatsapp-ios-update-required-iphone-malware-what-to-do",
+   "resultAt": "2026-12-25T07:45:18.106Z",
+   "skipReason": "RADAR-SKIP: no material change (AirDrop certificate flaw CVE-2026-114015 is unrelated to the WhatsApp post; the CVE is already listed in /blog/apple-ios-27-3-1-zero-day-update-what-to-do)"
   }
  },
  "devices": {
