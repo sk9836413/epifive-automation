@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-25T20:44:13.939Z",
+ "lastScan": "2026-12-25T21:44:02.657Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -8336,43 +8336,6 @@
    "slug": "chatgpt-financial-services-gpt-6-3-astra-access",
    "resultAt": "2026-12-22T19:43:37.169Z"
   },
-  "https://netgate.com/blog/netgate-in-2026-a-year-of-upstream-work-in-freebsd-and-vpp": {
-   "title": "Netgate in 2026: A Year of Upstream Work in FreeBSD and VPP",
-   "link": "https://www.netgate.com/blog/netgate-in-2026-a-year-of-upstream-work-in-freebsd-and-vpp",
-   "source": "netgate-blog",
-   "topic": "security-identity",
-   "category": "launch",
-   "date": "2026-12-22T21:09:37.000Z",
-   "updated": null,
-   "summary": "Every year we put engineers to work on the open source projects underneath our products. pfSense ® software runs on FreeBSD. TNSR ® software runs on VPP, the FD.io Vector Packet Processor, and uses Clixon for its management plane. When we fix a bug or add a feature in one of these projects, we send ",
-   "first": "2026-12-22T21:34:20.177Z",
-   "score": -1,
-   "reasons": [
-    "-1 source netgate-blog"
-   ],
-   "status": "below",
-   "hash": "ec929197"
-  },
-  "https://blog.cloudflare.com/autonomous-waf": {
-   "title": "Introducing Autonomous WAF: The attack is in the pattern",
-   "link": "https://blog.cloudflare.com/autonomous-waf/",
-   "source": "cloudflare-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-22T20:50:57.000Z",
-   "updated": null,
-   "summary": "AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a rule to stop them. It’s available in closed beta and will be an optional feature of Cloudflare WAF.",
-   "first": "2026-12-22T21:34:20.177Z",
-   "score": 3,
-   "reasons": [
-    "-1 source cloudflare-blog",
-    "+1 niche (agents)",
-    "+2 launch \"Introducing\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "8f566a27"
-  },
   "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1": {
    "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
    "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
@@ -8401,25 +8364,6 @@
    "slug": "cisco-expressway-cve-2026-76466-exploited-patch",
    "resultAt": "2026-12-22T21:37:16.286Z",
    "skipReason": "RADAR-SKIP: no material change (Cisco's nginx advisory v1.13 does not list Expressway as affected; the post's CVE-2026-76466 facts are unchanged)"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/multi-party-approval-primary-email": {
-   "title": "AWS Organizations now protects primary email with multi-party approval",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/multi-party-approval-primary-email/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-22T08:00:00.000Z",
-   "updated": null,
-   "summary": "AWS Organizations now supports Multi-party approval for changes to the primary email address of your organizations’s management account. Until now, only the root user could change this email address, so whoever held the root user credentials could change it alone. With this launch, customers can ini",
-   "first": "2026-12-22T21:34:20.177Z",
-   "score": 2,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"now supports\"",
-    "+2 user steps \"configure\""
-   ],
-   "status": "below",
-   "hash": "23abec29"
   },
   "https://bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records": {
    "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
@@ -11236,14 +11180,15 @@
    },
    "trendDay": "2026-12-26",
    "hash": "c0dd4003",
-   "status": "writing",
+   "status": "skipped",
    "kind": "update",
    "extra": false,
    "taskAt": "2026-12-25T20:44:13.939Z",
    "attempts": 2,
    "slug": "anacron-backdoor-cve-2026-159651-ubuntu-debian-check",
-   "resultAt": "2026-12-25T19:54:46.135Z",
-   "updated": null
+   "resultAt": "2026-12-25T20:46:47.195Z",
+   "updated": null,
+   "skipReason": "RADAR-SKIP: no material change"
   },
   "https://mc.merill.net/message/MC1606436": {
    "title": "MC1606436: Microsoft Purview | Data Loss Prevention- Protect sensitive files in Cowork prompts and web search",
@@ -11372,28 +11317,6 @@
    "date": "2026-12-24T07:25:03.000Z",
    "score": 11,
    "ref": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers"
-  },
-  "security:openai|576813de": {
-   "first": "2026-12-21T21:25:00.000Z",
-   "decision": "covered",
-   "key": "security:openai",
-   "title": "OpenAI releases GPT-6.2 Cyber to select Daybreak customers, calling it its strongest model for finding exploits and patching bugs, even without source code",
-   "titles": [
-    "OpenAI releases GPT-6.2 Cyber to select Daybreak customers, calling it its strongest model for finding exploits and patching bugs, even without source code"
-   ],
-   "links": [
-    "https://openai.com/index/introducing-gpt-6-2-cyber"
-   ],
-   "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
-   "outlets": [],
-   "techmeme": true,
-   "category": "incident",
-   "topic": "security-identity",
-   "parkOnly": false,
-   "last": "2026-12-21T21:25:00.000Z",
-   "date": "2026-12-21T21:25:00.000Z",
-   "score": 11,
-   "post": "openai-australia-cyber-pledge-what-to-do"
   },
   "milestone:meta|587d4ca1": {
    "first": "2026-12-21T21:01:36.000Z",
