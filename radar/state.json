@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-25T13:43:40.364Z",
+ "lastScan": "2026-12-25T14:16:41.341Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1829,55 +1829,6 @@
    "attempts": 1,
    "slug": "github-may-2026-incident-4300-repos-what-to-check",
    "resultAt": "2026-12-11T20:25:28.851Z"
-  },
-  "https://ai.google.dev/gemini-api/docs/changelog#2026-12-11-upcoming-gemini-4-prompt-caching-updates-and-prici": {
-   "title": "Upcoming Gemini 4 prompt caching updates and pricing changes (effective January 12, 2027)",
-   "link": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-11-upcoming-gemini-4-prompt-caching-updates-and-prici",
-   "source": "gemini-api-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-11T12:00:00.000Z",
-   "updated": null,
-   "summary": "Starting January 12, 2027, cache writes on all Gemini 4 models cost 1.25x your service tier's base input rate. In exchange, prompt caching becomes more predictable with a default minimum 5-minute TTL for the 95% read discount (0.05x). See Upcoming Gemini 4 caching and pricing changes for details and",
-   "first": "2026-12-11T13:43:56.939Z",
-   "score": 5,
-   "reasons": [
-    "+3 niche (gemini, exchange)",
-    "+2 user steps \"how to\"",
-    "+1 plans/price/availability \"pricing\"",
-    "-1 in /news 2026-12-04-nginx-windows-boot-autopatch-finesse",
-    "covered by /blog/gemini-api-tool-retrieval-set-up"
-   ],
-   "status": "duplicate",
-   "hash": "e6f902c9",
-   "news": "2026-12-04-nginx-windows-boot-autopatch-finesse",
-   "post": "gemini-api-tool-retrieval-set-up"
-  },
-  "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html": {
-   "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-   "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-11T13:37:18.000Z",
-   "updated": null,
-   "summary": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots. The vulnerability is a high-severity",
-   "first": "2026-12-11T14:16:38.651Z",
-   "score": 15,
-   "reasons": [
-    "+1 source thn",
-    "+3 incident \"Hackers\"",
-    "+3 major platform (windows)",
-    "+2 large scale \"3,200 Servers\"",
-    "+2 exploited \"exploited\"",
-    "+2 user action \"patched\"",
-    "contains claims: label them as claims",
-    "+2 corroborated by okta-security (CVE-2026-145705)",
-    "covered by /blog/iis2bleed-cve-2026-145705-http-sys-iis-what-to-do"
-   ],
-   "status": "duplicate",
-   "hash": "7c72baec",
-   "post": "iis2bleed-cve-2026-145705-http-sys-iis-what-to-do"
   },
   "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition": {
    "title": "Giving defenders the advantage in the AI transition",
@@ -8354,23 +8305,6 @@
    "status": "parked",
    "parkedAt": "2026-12-22T12:32:23.514Z"
   },
-  "https://blog.scalefusion.com/data-at-rest-vs-data-in-motion": {
-   "title": "Data at Rest vs. Data in Motion: Differences, Risks, and Security Controls",
-   "link": "https://blog.scalefusion.com/data-at-rest-vs-data-in-motion/",
-   "source": "scalefusion-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-22T13:21:23.000Z",
-   "updated": null,
-   "summary": "Data at rest is a particular copy of information stored on a device, drive, database, backup, removable medium, or cloud storage system that is not actively being processed or transmitted. Data in motion is information being transferred between devices, applications, systems, or networks. Data in us",
-   "first": "2026-12-22T13:44:02.672Z",
-   "score": -2,
-   "reasons": [
-    "-2 source scalefusion-blog"
-   ],
-   "status": "below",
-   "hash": "15d538d3"
-  },
   "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents": {
    "title": "Bringing real-time security oversight to AI agents",
    "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
@@ -11888,6 +11822,23 @@
    ],
    "status": "below",
    "hash": "648deeaa"
+  },
+  "https://sentinelone.com/blog/the-best-the-worst-and-the-ugliest-in-cybersecurity-2026-edition": {
+   "title": "The Best, the Worst and the Ugliest in Cybersecurity | 2026 Edition",
+   "link": "https://www.sentinelone.com/blog/the-best-the-worst-and-the-ugliest-in-cybersecurity-2026-edition/",
+   "source": "sentinelone-blog",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-25T14:00:00.000Z",
+   "updated": null,
+   "summary": "In advance of the new year, SentinelOne reflects on some of the most formative cyber news stories that happened in 2026.",
+   "first": "2026-12-25T14:16:41.341Z",
+   "score": -1,
+   "reasons": [
+    "-1 source sentinelone-blog"
+   ],
+   "status": "below",
+   "hash": "25505262"
   }
  },
  "devices": {
@@ -12032,28 +11983,6 @@
    "date": "2026-12-24T07:25:03.000Z",
    "score": 11,
    "ref": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers"
-  },
-  "milestone:amazon|227b8d53": {
-   "first": "2026-12-21T14:01:00.000Z",
-   "decision": "parked",
-   "key": "milestone:amazon",
-   "title": "Amazon partners with AI assistant Instinct to roll out agentic shopping recommendations to Instinct users across the US via iMessage and RCS messaging",
-   "titles": [
-    "Amazon partners with AI assistant Instinct to roll out agentic shopping recommendations to Instinct users across the US via iMessage and RCS messaging"
-   ],
-   "links": [
-    "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping"
-   ],
-   "link": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping",
-   "outlets": [],
-   "techmeme": true,
-   "category": "launch",
-   "topic": "ai-automation",
-   "parkOnly": false,
-   "last": "2026-12-21T14:01:00.000Z",
-   "date": "2026-12-21T14:01:00.000Z",
-   "score": 11,
-   "ref": "https://dell.com/en-us/blog/agentic-ai-and-you-sizing-an-ai-workstation"
   },
   "milestone:openai|add4d1e4": {
    "first": "2026-12-21T13:50:07.000Z",
