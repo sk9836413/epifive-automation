@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-25T08:42:57.818Z",
+ "lastScan": "2026-12-25T09:43:02.979Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1774,68 +1774,6 @@
    "attempts": 1,
    "slug": "iis-cve-2026-105519-out-of-band-update-what-to-do",
    "resultAt": "2026-12-11T18:48:54.193Z"
-  },
-  "https://techcommunity.microsoft.com/t5/exchange-team-blog/released-exchange-subscription-edition-se-cumulative-update-1/ba-p/4581076": {
-   "title": "Released: Exchange Subscription Edition (SE) Cumulative Update 1",
-   "link": "https://techcommunity.microsoft.com/t5/exchange-team-blog/released-exchange-subscription-edition-se-cumulative-update-1/ba-p/4581076",
-   "source": "tc-exchange",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-10T18:17:33.000Z",
-   "updated": null,
-   "summary": "Today, we are announcing the availability of the Cumulative Update 1 (CU1) for Exchange Server Subscription Edition (SE). Exchange SE CU1 includes new features, fixes for customer reported issues, and incorporates previously released Security Updates (SUs). CU1 contains Exchange SE security changes ",
-   "first": "2026-12-11T09:37:00.656Z",
-   "score": 7,
-   "reasons": [
-    "+1 source tc-exchange",
-    "+1 niche (exchange)",
-    "+2 launch \"new features\"",
-    "+2 user steps \"install\"",
-    "+1 plans/price/availability \"Subscription\""
-   ],
-   "status": "below",
-   "hash": "58d496ac"
-  },
-  "https://bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days": {
-   "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-11T09:34:17.000Z",
-   "updated": null,
-   "summary": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
-   "first": "2026-12-11T09:37:00.656Z",
-   "score": 9,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+3 incident \"zero-days\"",
-    "+2 exploited \"zero-days\"",
-    "+2 user action \"patch\"",
-    "+1 category (Security)"
-   ],
-   "status": "below",
-   "hash": "3af434bb"
-  },
-  "https://manageengine.com/patch-management/blog/lessons-from-microsofts-december-2026-patch-tuesday.html": {
-   "title": "Lessons from Microsoft's December 2026 Patch Tuesday",
-   "link": "https://www.manageengine.com/patch-management/blog/lessons-from-microsofts-december-2026-patch-tuesday.html",
-   "source": "manageengine-blog",
-   "topic": "security-identity",
-   "category": "launch",
-   "date": "2026-12-11T12:00:00.000Z",
-   "updated": null,
-   "summary": "\"I'll have limited access to email\" is a reasonable thing to tell colleagues in December. It's less reasonable when one of this month's exploited zero-day vulnerabilities lets attackers read and send email as your users. Microsoft's December Patch Tuesday release covers 1,329 CVEs, including four ze",
-   "first": "2026-12-11T09:37:00.656Z",
-   "score": -1,
-   "reasons": [
-    "-2 source manageengine-blog",
-    "+1 niche (exchange)",
-    "covered by /blog/patch-tuesday-december-2026"
-   ],
-   "status": "duplicate",
-   "hash": "e03c107f",
-   "post": "patch-tuesday-december-2026"
   },
   "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html": {
    "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
@@ -8364,43 +8302,6 @@
    "attempts": 1,
    "slug": "apple-ios-27-3-1-zero-day-update-what-to-do",
    "resultAt": "2026-12-22T03:42:09.743Z"
-  },
-  "https://tallysolutions.com/accounting/invoice-discounting-factoring-accounting-india": {
-   "title": "Invoice Discounting and Factoring Accounting in India: Journal Entries, Charges and Receivable Treatment",
-   "link": "https://tallysolutions.com/accounting/invoice-discounting-factoring-accounting-india/",
-   "source": "tally-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-22T09:06:44.000Z",
-   "updated": null,
-   "summary": "Many businesses wait 60 or 90 days for customers to pay. During that time, the cash is stuck in unpaid invoices. Accounts receivable financing, also called invoice financing, releases part of that cash early. A lender or a factor pays you a share of the invoice value, and you pay a charge for it. Th",
-   "first": "2026-12-22T09:31:50.881Z",
-   "score": -1,
-   "reasons": [
-    "-2 source tally-blog",
-    "+1 plans/price/availability \"India\""
-   ],
-   "status": "below",
-   "hash": "1296585"
-  },
-  "https://tallysolutions.com/accounting/supplier-advance-accounting-journal-entries-gst-india": {
-   "title": "Supplier Advance Accounting in India: Journal Entries, Purchase Bill Adjustments and GST Treatment",
-   "link": "https://tallysolutions.com/accounting/supplier-advance-accounting-journal-entries-gst-india/",
-   "source": "tally-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-22T09:00:13.000Z",
-   "updated": null,
-   "summary": "Many businesses pay suppliers before the goods arrive. The payment secures stock, fixes a price, or helps the supplier start work. Until the supplier delivers, the money is not an expense. It is a balance owed to you by the supplier in goods or services. Advance to supplier accounting keeps this bal",
-   "first": "2026-12-22T09:31:50.881Z",
-   "score": 1,
-   "reasons": [
-    "-2 source tally-blog",
-    "+2 launch \"arrive\"",
-    "+1 plans/price/availability \"India\""
-   ],
-   "status": "below",
-   "hash": "c359fd41"
   },
   "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html": {
    "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
