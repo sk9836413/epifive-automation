@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-26T08:44:02.688Z",
+ "lastScan": "2026-12-26T09:44:05.428Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -10541,6 +10541,25 @@
    ],
    "status": "below",
    "hash": "9978027b"
+  },
+  "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html": {
+   "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+   "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-26T08:47:44.000Z",
+   "updated": null,
+   "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain p",
+   "first": "2026-12-26T09:44:05.428Z",
+   "score": 5,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"Breach\"",
+    "+1 user data or credentials exposed"
+   ],
+   "status": "below",
+   "hash": "763776e"
   }
  },
  "devices": {
