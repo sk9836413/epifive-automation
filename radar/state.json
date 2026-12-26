@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-25T23:44:04.904Z",
+ "lastScan": "2026-12-26T00:44:07.097Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1858,50 +1858,6 @@
    "attempts": 1,
    "slug": "gpt-6-3-astra-use-chatgpt-api-pricing",
    "resultAt": "2026-12-12T20:52:04.588Z"
-  },
-  "https://microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance": {
-   "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
-   "source": "ms-security-blog",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-11T21:40:18.000Z",
-   "updated": null,
-   "summary": "Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.NET on .NET Framework) and CVE-2026-105519 (IIS). Learn how the attacks work and how to patch, investigate, and detect them with Microsoft Defender. The post Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Micr",
-   "first": "2026-12-12T00:39:32.292Z",
-   "score": 6,
-   "reasons": [
-    "+2 vulnerability \"vulnerabilities\"",
-    "+2 user action \"mitigation\"",
-    "+2 corroborated by mc-merill, vmware-blog, ninjaone-blog (CVE-2026-105519, CVE-2026-142748)",
-    "same incident as \"Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impa\""
-   ],
-   "status": "duplicate",
-   "hash": "c96b32f2",
-   "post": "iis2bleed-cve-2026-145705-http-sys-iis-what-to-do"
-  },
-  "https://sec.okta.com/articles/2026/12/microsoft-iis-security-vulnerability-cve-2026-105519": {
-   "title": "Microsoft IIS Security Vulnerability (CVE-2026-105519)",
-   "link": "https://sec.okta.com/articles/2026/12/microsoft-iis-security-vulnerability-cve-2026-105519/",
-   "source": "okta-security",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-11T00:00:00.000Z",
-   "updated": null,
-   "summary": "What happened? Microsoft released an out-of-band security update for a critical vulnerability, CVE-2026-105519, in IIS. Okta’s response Our Security team has reviewed Microsoft’s IIS security advisory (CVE-2026-105519) published on December 10, 2026, ...",
-   "first": "2026-12-12T00:39:32.292Z",
-   "score": 8,
-   "reasons": [
-    "-1 source okta-security",
-    "+2 vulnerability \"Vulnerability\"",
-    "+3 major platform (okta)",
-    "+2 user action \"security update\"",
-    "+2 corroborated by mc-merill, ms-security-blog, thn (CVE-2026-105519)",
-    "same incident as \"Microsoft Internet Information Services Remote Code Executio\""
-   ],
-   "status": "duplicate",
-   "hash": "c66d5178",
-   "post": "iis-cve-2026-105519-out-of-band-update-what-to-do"
   },
   "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html": {
    "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
@@ -8366,23 +8322,6 @@
    "status": "below",
    "hash": "b11396fa"
   },
-  "https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha": {
-   "title": "Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)",
-   "link": "https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/",
-   "source": "kubernetes-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-22T18:30:00.000Z",
-   "updated": null,
-   "summary": "A seccomp profile restricts which system calls a container can make. Kubernetes v1.38 lets a Pod pull its seccomp profile from an OCI registry, the same way it pulls its container images. With the alpha SecurityProfileOCI feature gate enabled, you set the type of the seccompProfile to OCI and point ",
-   "first": "2026-12-23T00:34:46.710Z",
-   "score": -2,
-   "reasons": [
-    "-2 source kubernetes-blog"
-   ],
-   "status": "below",
-   "hash": "c271ead5"
-  },
   "https://microsoft.com/microsoft-365/roadmap?id=583886": {
    "title": "SharePoint: AI-powered workflows",
    "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583886",
@@ -11120,46 +11059,6 @@
   ]
  },
  "trends": {
-  "milestone:google|7691bbfb": {
-   "first": "2026-12-10T18:25:01.000Z",
-   "decision": "radar duplicate",
-   "key": "milestone:google",
-   "title": "Google launches Antigravity apps for Android and iOS, but excludes the European Economic Area, the UK, and Switzerland without giving a reason",
-   "titles": [
-    "Google launches Gemini Transcribe 1 and Transcribe Live 1, using a new naming system for Gemini Audio, with higher accuracy and support for ~1,000 custom terms",
-    "Google announces new agentic capabilities for Gemini Live on Android and iOS, powered by its new Gemini 4 Live model, rolling out globally in 70+ languages",
-    "Google unveils Gemini Titanium, its new frontier cybersecurity model, available to approved partners through Fairwind Beacon, a new tier of its Fairwind Program",
-    "Google launches new Gemini Titanium cyber model – and a ‘stricter’ tier for access",
-    "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
-    "Google launches Titanium, its first dedicated frontier cyber model",
-    "Google Rolls Out New Gemini Cybersecurity Model to Select Cyber Partners",
-    "Google launches upgraded ‘Gemini Live 1’ just 14 days after its last audio model",
-    "Google drops AI version numbers, announces Gemini Helium as new lightweight option",
-    "Google unveils Gemini Helium for high-volume workloads and complex tasks, saying it matches Hydrogen's top intelligence score with 40%+ fewer output tokens"
-   ],
-   "links": [
-    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-    "https://9to5google.com/2026/12/14/gemini-live-agentic-google-messages/",
-    "https://www.zdnet.com/innovation/google-gemini-titanium-model-cybersecurity/",
-    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbzFXM0RiSGFQZ21KUXBfSm9mZGVmTlZ4MGtrdGVSNl8wd2h1Y195dHJWZDF4RkxFbUFTdEtJNGI3WWQzZDZ1ek9TajBFNTljYXdwTWJXcV9KdklleUtydWEtZFlQdzFuT2p6WlpJQW85VmpNQUlsMWhDMDRBcndHYVEtNEtZQXfSAYwBQVVfeXFMT0FiVjlFYmx0V2pBdkRfU1NIN2RXcTF0VnFjWGdoU3otb2VLV1Y4dVVpVGFkTEZRR05WY1JrNUdVNXB2NHZIOXJ6Z3pEUHNoY2RmR0V2ejF4NDdFOWpwSWp0UEx0bDZyMEd2cGtFTnQ0dUlDX0FWd3paTTJJSlZHZjlqU3ZUSzlHY3N0cEw?oc=5",
-    "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZVBDQy1RbWZUSG41dlhaNFQ3QnRJMTBhOWYyRVRoWGZsX1l2dW5rT0pyc2FOM1pONXNMaVpzVWl6SWxoZ2c5cnNkLWx1S1ZFY2k2N2EzUmZIanRra3dLSXpIR2ZMWHh5cnRPMUlIbGJQVmVMNDhwU0lGZFQ3YlA1d3RJQ0o0RW5TeThRMV9vNjZGTWFOWV9EaUlIeloyYzlET2hGc2o4ZWNYX0FVT0E?oc=5",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTFNSalBoSUc3Nl9xSjF0UzVCT1BNWHVsN3E2Y213Q0tDam0yTExoaXVtSEhrX3UtM2gxbUxKcmhPcGFiWHZqREt4TUdYSDVsZ044VnMySjdDb0hqZGNNdTlrUkhvX3VaeTAzdkp3Y0dYc1NFc1h5eXR0V0FicnEtdlJFdEJySGRHZXp6Q1N1RURVanpyaC1SZ2VtRlE4YzR1WkE?oc=5",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1a2lTR2g4YTAwTnQybkRxeHJNSlpzMTI2YVRhWllRNjBKTHBIeW5QXzBuclF6R1hMcWhVNkd4ZFhwbmVVUEttQmFyeERfYzQ3S3pFOXduZTNHd2R3TVExNEtqMmQ4UQ?oc=5",
-    "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
-   ],
-   "link": "https://thenextweb.com/news/antigravity-mobile-app-android-ios-europe",
-   "outlets": [],
-   "techmeme": true,
-   "category": "launch",
-   "topic": "mobiles",
-   "parkOnly": false,
-   "last": "2026-12-21T23:55:01.000Z",
-   "date": "2026-12-21T23:55:01.000Z",
-   "score": 11,
-   "ref": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-10-gemini-transcribe-1-gemini-transcribe-1"
-  },
   "security:microsoft|951205f": {
    "first": "2026-12-21T05:01:34.000Z",
    "decision": "parked",
@@ -11185,32 +11084,6 @@
    "date": "2026-12-24T07:25:03.000Z",
    "score": 11,
    "ref": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers"
-  },
-  "milestone:meta|587d4ca1": {
-   "first": "2026-12-21T21:01:36.000Z",
-   "decision": "queued",
-   "key": "milestone:meta",
-   "title": "Meta launches Muse Network, letting users' personal AI agents work together",
-   "titles": [
-    "Meta launches Muse Network, letting users' Muse agents work with those of family, friends, and colleagues to compare calendars, coordinate plans, and more",
-    "Meta launches Muse Network, letting users' personal AI agents work together"
-   ],
-   "links": [
-    "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
-    "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/"
-   ],
-   "link": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/",
-   "outlets": [
-    "Engadget"
-   ],
-   "techmeme": true,
-   "category": "launch",
-   "topic": "ai-automation",
-   "parkOnly": false,
-   "last": "2026-12-21T23:50:55.000Z",
-   "date": "2026-12-21T23:50:55.000Z",
-   "score": 11,
-   "ref": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together"
   },
   "security:apple|4257f371": {
    "first": "2026-12-21T23:14:35.000Z",
