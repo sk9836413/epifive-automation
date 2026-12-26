@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-26T19:44:02.885Z",
+ "lastScan": "2026-12-26T20:44:01.642Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1858,28 +1858,6 @@
    "attempts": 1,
    "slug": "gpt-6-3-astra-use-chatgpt-api-pricing",
    "resultAt": "2026-12-12T20:52:04.588Z"
-  },
-  "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk": {
-   "title": "Decision models in GitHub Copilot",
-   "link": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
-   "source": "github-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-12T20:14:56.000Z",
-   "updated": null,
-   "summary": "You can now programmatically use decision models in public preview across the Copilot SDK and all clients. The post Decision models in GitHub Copilot appeared first on The GitHub Blog .",
-   "first": "2026-12-12T20:42:33.891Z",
-   "score": 6,
-   "reasons": [
-    "-1 source github-changelog",
-    "+3 niche (copilot, github copilot)",
-    "+2 launch \"You can now\"",
-    "+2 user steps \"You can\"",
-    "covered by /blog/copilot-claude-opus-4-8-fast-deprecated-switch-model"
-   ],
-   "status": "duplicate",
-   "hash": "ab21ac69",
-   "post": "copilot-claude-opus-4-8-fast-deprecated-switch-model"
   },
   "https://azure.status.microsoft/en-us/status": {
    "title": "Azure Storage experiencing issues across multiple regions",
@@ -8512,123 +8490,6 @@
    ],
    "status": "below",
    "hash": "fa215fb0"
-  },
-  "https://blog.cloudflare.com/tepd-disaggregation": {
-   "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
-   "link": "https://blog.cloudflare.com/tepd-disaggregation/",
-   "source": "cloudflare-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-23T20:11:04.000Z",
-   "updated": null,
-   "summary": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
-   "first": "2026-12-23T20:37:39.092Z",
-   "score": 1,
-   "reasons": [
-    "-1 source cloudflare-blog",
-    "+2 user steps \"enable\""
-   ],
-   "status": "below",
-   "hash": "542bbbb5"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/c9gd-instances-europe-stockholm": {
-   "title": "Amazon EC2 C9gd instances are now available in Europe (Stockholm)",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/c9gd-instances-europe-stockholm/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-22T15:50:00.000Z",
-   "updated": null,
-   "summary": "Amazon Elastic Compute Cloud (Amazon EC2) C9gd instances are now available in the Europe (Stockholm) region. These instances are powered by AWS Graviton5 processors, the fifth generation of custom-designed CPUs, which deliver the best price performance for a broad range of workloads running on Amazo",
-   "first": "2026-12-23T20:37:39.092Z",
-   "score": 2,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"now available\"",
-    "+1 plans/price/availability \"region\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "ef3cc561"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/m8gd-in-additional-regions": {
-   "title": "Amazon EC2 M8gd instances are now available in additional regions",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/m8gd-in-additional-regions/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-22T15:47:00.000Z",
-   "updated": null,
-   "summary": "Amazon Elastic Compute Cloud (Amazon EC2) M8gd instances with up to 11.4 TB of local NVMe-based SSD block-level storage are now available in Asia Pacific (Osaka) and Israel (Tel Aviv) AWS Regions. These instances are powered by AWS Graviton4 processors, delivering up to 30% better performance over G",
-   "first": "2026-12-23T20:37:39.092Z",
-   "score": 2,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"now available\"",
-    "+1 plans/price/availability \"regions\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "2311753b"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-m9gd-instances-europe-stockholm": {
-   "title": "Amazon EC2 M9gd instances are now available in Europe (Stockholm)",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-m9gd-instances-europe-stockholm/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-22T15:40:00.000Z",
-   "updated": null,
-   "summary": "Amazon Elastic Compute Cloud (Amazon EC2) M9gd instances , powered by AWS Graviton5 processors, are now available in Europe (Stockholm) region. AWS Graviton5 processors are the fifth generation of custom-designed AWS processors, delivering the best price performance for general purpose workloads run",
-   "first": "2026-12-23T20:37:39.092Z",
-   "score": 2,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"now available\"",
-    "+1 plans/price/availability \"region\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "948fd478"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c8id-instances-europe-regions": {
-   "title": "Amazon EC2 C8id instances now available in Europe (Ireland) and Europe (London)",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c8id-instances-europe-regions/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-22T15:37:00.000Z",
-   "updated": null,
-   "summary": "Amazon EC2 C8id instances with up to 22.8 TB of local NVMe-based SSD block-level storage are now available in Europe (Ireland) and Europe (London). C8id instances offer 3 times more vCPUs, memory, and local storage compared to previous sixth-generation instances. These instances deliver up to 43% hi",
-   "first": "2026-12-23T20:37:39.092Z",
-   "score": 1,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"now available\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "3ae2b3ff"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c8gd-instances-europe-paris": {
-   "title": "Amazon EC2 C8gd instances now available in Europe (Paris) Region",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c8gd-instances-europe-paris/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-22T15:34:00.000Z",
-   "updated": null,
-   "summary": "Amazon Elastic Compute Cloud (Amazon EC2) C8gd instances with up to 11.4 TB of local NVMe-based SSD block-level storage are now available in Europe (Paris) Region. These instances are powered by AWS Graviton4 processors, delivering up to 30% better performance over Graviton3-based instances. They ha",
-   "first": "2026-12-23T20:37:39.092Z",
-   "score": 2,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"now available\"",
-    "+1 plans/price/availability \"Region\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "b2dcdf9f"
   },
   "https://bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records": {
    "title": "Casio says Yotpo breach exposed 1.35 million customer records",
