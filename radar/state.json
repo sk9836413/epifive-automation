@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-26T13:16:57.998Z",
+ "lastScan": "2026-12-26T13:43:58.038Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -8468,25 +8468,6 @@
    "status": "duplicate",
    "hash": "fca561ab",
    "post": "linux-kernel-dirty-wrap-cve-2026-145930-check"
-  },
-  "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html": {
-   "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
-   "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-23T12:09:21.000Z",
-   "updated": null,
-   "summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers. Which ",
-   "first": "2026-12-23T13:17:00.725Z",
-   "score": 5,
-   "reasons": [
-    "+1 source thn",
-    "+3 incident \"Stolen\"",
-    "+1 user data or credentials exposed"
-   ],
-   "status": "below",
-   "hash": "dfc0bf9f"
   },
   "https://bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users": {
    "title": "Game marketplace itch.io discloses data breach affecting early users",
