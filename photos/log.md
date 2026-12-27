@@ -45,3 +45,4 @@
 - 2026-12-24 | asobi-ps5-cloud-streaming-blocked-what-still-works | slides 8 (top traffic) | fb: https://www.facebook.com/1428744796978054_122135876043497479 | ig: https://www.instagram.com/p/DhUldzqD_Au/
 - 2026-12-25 | malwarebytes-vs-microsoft-defender-small-business | slides 8 (recent) | fb: https://www.facebook.com/1428744796978054_122136205707497479 | ig: https://www.instagram.com/p/DhXKqqooJO1/
 - 2026-12-26 | windows-11-hotpatch-kb5132043-apps-not-opening-0xc0000099-fix | slides 7 (top traffic) | fb: https://www.facebook.com/1428744796978054_122136392451497479 | ig: https://www.instagram.com/p/DhZvdYjDYF1/
+- 2026-12-27 | entra-connect-sync-application-based-authentication | slides 7 (top traffic) | fb: https://www.facebook.com/1428744796978054_122136635655497479 | ig: https://www.instagram.com/p/DhcUSJADirb/
