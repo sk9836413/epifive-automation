@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-27T04:43:55.866Z",
+ "lastScan": "2026-12-27T05:13:36.375Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -9674,53 +9674,6 @@
    "date": "2026-12-23T19:25:01.000Z",
    "score": 11,
    "ref": "https://bloomberg.com/news/features/2026-12-22/ai-cyberattacks-are-overwhelming-the-world-s-cyber-defense-firms"
-  },
-  "security:anthropic|79be849f": {
-   "first": "2026-12-23T05:10:01.000Z",
-   "decision": "parked",
-   "key": "security:anthropic",
-   "title": "Anthropic says its OSS Scanner initiative has enrolled 594 open-source projects and sent 85,077 vulnerability reports, with maintainers patching 21,337 issues",
-   "titles": [
-    "Anthropic says its OSS Scanner initiative has enrolled 594 open-source projects and sent 85,077 vulnerability reports, with maintainers patching 21,337 issues"
-   ],
-   "links": [
-    "https://www.anthropic.com/research/oss-scanner-dec-2026"
-   ],
-   "link": "https://www.anthropic.com/research/oss-scanner-dec-2026",
-   "outlets": [],
-   "techmeme": true,
-   "category": "incident",
-   "topic": "security-identity",
-   "parkOnly": false,
-   "last": "2026-12-23T05:10:01.000Z",
-   "date": "2026-12-23T05:10:01.000Z",
-   "score": 11,
-   "ref": "https://anthropic.com/research/oss-scanner-dec-2026"
-  },
-  "security:ivanti|27568360": {
-   "first": "2026-12-23T04:50:01.000Z",
-   "decision": "covered",
-   "key": "security:ivanti",
-   "title": "Ivanti takes its entire cloud-hosted IT Service Management platform offline after an AI-powered attack gives hackers access to customers' IT credentials",
-   "titles": [
-    "Ivanti takes its entire cloud-hosted IT Service Management (ITSM) platform offline after an AI-powered attack gives hackers access to customers' IT credentials",
-    "Ivanti takes its entire cloud-hosted IT Service Management platform offline after an AI-powered attack gives hackers access to customers' IT credentials"
-   ],
-   "links": [
-    "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108"
-   ],
-   "link": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
-   "outlets": [
-    "The Register"
-   ],
-   "techmeme": true,
-   "category": "incident",
-   "topic": "security-identity",
-   "parkOnly": false,
-   "last": "2026-12-23T04:50:01.000Z",
-   "date": "2026-12-23T04:50:01.000Z",
-   "score": 11,
-   "post": "ivanti-itsm-cve-2026-126124-patch-check"
   },
   "security:cloudflare|5e85f508": {
    "first": "2026-12-23T21:05:03.000Z",
