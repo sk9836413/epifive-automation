@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-27T15:37:08.372Z",
+ "lastScan": "2026-12-27T16:44:03.233Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -9255,13 +9255,57 @@
    "updated": null,
    "summary": "",
    "first": "2026-12-27T15:37:08.372Z",
-   "score": 3,
+   "score": 4,
    "reasons": [
     "+1 source deepmind-blog",
-    "+2 niche (gemini)"
+    "+2 niche (gemini)",
+    "+1 also on techmeme",
+    "re-scored (was 3)"
    ],
    "status": "below",
    "hash": "1e3565e1"
+  },
+  "https://bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers": {
+   "title": "Vodafone data breach exposes banking details of some UK customers",
+   "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-27T16:40:59.000Z",
+   "updated": null,
+   "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+   "first": "2026-12-27T16:44:03.233Z",
+   "score": 9,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+3 incident \"breach\"",
+    "+2 large scale \"25,000 UK customers\"",
+    "+1 user data or credentials exposed",
+    "+1 category (Security)",
+    "+1 autocomplete (9)"
+   ],
+   "status": "below",
+   "hash": "b67a304a"
+  },
+  "https://bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers": {
+   "title": "Rogers warns of data breach impacting internet and TV customers",
+   "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-27T15:37:46.000Z",
+   "updated": null,
+   "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+   "first": "2026-12-27T16:44:03.233Z",
+   "score": 6,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+3 incident \"breach\"",
+    "+1 user data or credentials exposed",
+    "+1 category (Security)"
+   ],
+   "status": "below",
+   "hash": "aab5bd21"
   }
  },
  "devices": {
