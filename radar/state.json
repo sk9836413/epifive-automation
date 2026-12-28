@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-28T05:13:22.678Z",
+ "lastScan": "2026-12-28T05:43:59.711Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1909,87 +1909,6 @@
    "attempts": 1,
    "resultAt": "2026-12-14T05:34:49.936Z",
    "skipReason": "RADAR-SKIP: Azure Storage incident YG6T-SK8 (13 Dec 2026) is already mitigated per the Azure status history (recovery finished 04:30 UTC, 14 Dec), so it is no longer an ongoing outage; a resolved outa"
-  },
-  "https://reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14": {
-   "title": "Downdetector: thousands of US users report that Instagram, Facebook, Muse, and WhatsApp have been down since around 11:36pm ET",
-   "link": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/",
-   "source": "techmeme",
-   "topic": "how-to-tips",
-   "category": "outage",
-   "date": "2026-12-14T05:35:00.000Z",
-   "updated": null,
-   "summary": "Meta Platforms' (META.O) Instagram, Facebook, Muse and WhatsApp were down for thousands of users in the US on Sunday, according to outage-tracking website Downdetector.com.",
-   "first": "2026-12-14T05:43:32.017Z",
-   "score": 10,
-   "reasons": [
-    "+6 outage \"been down\"",
-    "+3 major platform (whatsapp)",
-    "+1 scale \"thousands\"",
-    "user reports (Downdetector) are claims: label them"
-   ],
-   "status": "skipped",
-   "hash": "41403926",
-   "families": [
-    "whatsapp"
-   ],
-   "kind": "new",
-   "extra": true,
-   "taskAt": "2026-12-14T06:31:49.877Z",
-   "attempts": 1,
-   "resultAt": "2026-12-14T06:36:15.929Z",
-   "skipReason": "RADAR-SKIP: Meta has not acknowledged the 14 Dec 2026 Instagram/Facebook/WhatsApp outage; only Downdetector user reports exist (Reuters blocked, metastatus.com shows no incident)"
-  },
-  "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMjdNM2JfSFJMSU4ycVR5ckVfNTBOdjQ5Vjhma1BGSDEySm1BRnNDNkNneHRFMzdQeEhDdTJTTkpjbWg0U3drTXRhWmxlRzNRT2RJalgzN2hic194Z2JxaHMzZFJJbHl4WE82VWxEejdTT05qeXVReHVMNUVabEZNN0IzamhBY3RQSFBMalF3LTdPNzBLbS1PYnd1Wm5PUWhMRzNlelJnWFRMRENfUV9HaTVhQ1VETDBZQUs2T1pn0gHGAUFVX3lxTE0tMTJPZnN3Qi02TTNPY210d2NsamVQRnVWeE00LVJKSTAxYmtQd0tvWmNXSmRqN2RPWHFjYllTdi1jay10UE1Ra3hSR1YwTnlQa3NfamlkUVczellzbU5QOWExVG9ZdXNqMTJUeGpZQkxPSTVGclk2QkpTUnVTdzVGa2NaU1N0RjVRNkpzajk5QVYxOXBid3VSS20xYVhNcnBTLTZyazdDcE9BUk81ckR1LVYwSFZrbmQyeWhkbUMtZ1ZTdS1Mdw?oc=5": {
-   "title": "Kotak Mahindra Bank Services Hit By Outage; UPI, Net Banking And Apps Affected",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMjdNM2JfSFJMSU4ycVR5ckVfNTBOdjQ5Vjhma1BGSDEySm1BRnNDNkNneHRFMzdQeEhDdTJTTkpjbWg0U3drTXRhWmxlRzNRT2RJalgzN2hic194Z2JxaHMzZFJJbHl4WE82VWxEejdTT05qeXVReHVMNUVabEZNN0IzamhBY3RQSFBMalF3LTdPNzBLbS1PYnd1Wm5PUWhMRzNlelJnWFRMRENfUV9HaTVhQ1VETDBZQUs2T1pn0gHGAUFVX3lxTE0tMTJPZnN3Qi02TTNPY210d2NsamVQRnVWeE00LVJKSTAxYmtQd0tvWmNXSmRqN2RPWHFjYllTdi1jay10UE1Ra3hSR1YwTnlQa3NfamlkUVczellzbU5QOWExVG9ZdXNqMTJUeGpZQkxPSTVGclk2QkpTUnVTdzVGa2NaU1N0RjVRNkpzajk5QVYxOXBid3VSS20xYVhNcnBTLTZyazdDcE9BUk81ckR1LVYwSFZrbmQyeWhkbUMtZ1ZTdS1Mdw?oc=5",
-   "source": "gnews-infra",
-   "topic": "online-safety",
-   "category": "outage",
-   "date": "2026-12-14T02:13:05.000Z",
-   "updated": null,
-   "summary": "",
-   "first": "2026-12-14T05:43:32.017Z",
-   "score": 8,
-   "reasons": [
-    "-1 source gnews-infra",
-    "+6 outage \"Outage\"",
-    "+3 major platform (upi, kotak)",
-    "same outage as \"Kotak Bank faces major outage across India, UPI, net banking\"",
-    "covered by /blog/kotak-bank-outage-december-2026-what-to-do"
-   ],
-   "status": "duplicate",
-   "hash": "917a077b",
-   "families": [
-    "upi",
-    "kotak"
-   ],
-   "post": "kotak-bank-outage-december-2026-what-to-do"
-  },
-  "https://news.google.com/rss/articles/CBMiekFVX3lxTE1zWTA5TkFHcjlpODk5WU1zSkp6U05lU2xTN0tLSUYwRW9SYlVpQjBmLThhS0RLcUQtdVN1b2xQekVzN2xWeDJJTmtnY3UzalpHaFVWWlRKOU45R1U4R1lPYVAwckVfMzVLZ3lVTXgxMWdfOEVJN25INkZ3?oc=5": {
-   "title": "Kotak outage disrupts UPI and ATMs as IndiGo cancels 269 flights",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1zWTA5TkFHcjlpODk5WU1zSkp6U05lU2xTN0tLSUYwRW9SYlVpQjBmLThhS0RLcUQtdVN1b2xQekVzN2xWeDJJTmtnY3UzalpHaFVWWlRKOU45R1U4R1lPYVAwckVfMzVLZ3lVTXgxMWdfOEVJN25INkZ3?oc=5",
-   "source": "gnews-infra",
-   "topic": "online-safety",
-   "category": "outage",
-   "date": "2026-12-14T05:37:33.000Z",
-   "updated": null,
-   "summary": "",
-   "first": "2026-12-14T05:43:32.017Z",
-   "score": 8,
-   "reasons": [
-    "-1 source gnews-infra",
-    "+6 outage \"outage\"",
-    "+3 major platform (upi, kotak)",
-    "same outage as \"Kotak Bank faces major outage across India, UPI, net banking\"",
-    "covered by /blog/kotak-bank-outage-december-2026-what-to-do"
-   ],
-   "status": "duplicate",
-   "hash": "797ac86f",
-   "families": [
-    "upi",
-    "kotak"
-   ],
-   "post": "kotak-bank-outage-december-2026-what-to-do"
   },
   "https://azure.status.microsoft/en-us/status/history?trackingId=YG6T-SK8": {
    "title": "https://azure.status.microsoft/en-us/status/history?trackingId=YG6T-SK8",
@@ -9253,12 +9172,33 @@
     "+5 critical flaw in widely used software \"Apache\" / \"Critical\"",
     "+2 user action \"fixed\""
    ],
-   "status": "writing",
+   "status": "parked",
    "hash": "2088bf47",
    "kind": "new",
    "extra": false,
    "taskAt": "2026-12-28T05:13:22.678Z",
-   "attempts": 1
+   "attempts": 1,
+   "resultAt": "2026-12-28T05:16:11.442Z",
+   "skipReason": "RADAR-SKIP: could not verify against a primary source (Apache ActiveMQ advisory page does not list CVE-2026-149118 or fixed versions 5.19.13/6.4.1; only The Hacker News reports it)",
+   "parkedAt": "2026-12-28T05:43:59.711Z"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64258": {
+   "title": "Overseas Direct Investment for October 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64258",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-28T11:00:00.000Z",
+   "updated": null,
+   "summary": "The Reserve Bank of India has today released the data on Overseas Direct Investment , both under Automatic Route and the Approval Route, for the month of November 2026. Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1780",
+   "first": "2026-12-28T05:43:59.711Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"India\""
+   ],
+   "status": "below",
+   "hash": "6b2f3b2f"
   }
  },
  "devices": {
