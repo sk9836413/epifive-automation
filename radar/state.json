@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-28T09:44:01.331Z",
+ "lastScan": "2026-12-28T10:44:02.813Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1956,52 +1956,6 @@
    "attempts": 1,
    "slug": "vite-cve-2026-140097-sw-rpc-backdoor-what-to-do",
    "resultAt": "2026-12-14T19:55:13.752Z"
-  },
-  "https://bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info": {
-   "title": "Deloitte discloses data breach affecting employee payroll info",
-   "link": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-14T10:40:07.000Z",
-   "updated": null,
-   "summary": "Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. [...]",
-   "first": "2026-12-14T10:43:58.849Z",
-   "score": 6,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+3 incident \"breach\"",
-    "+1 user data or credentials exposed",
-    "+1 category (Security)"
-   ],
-   "status": "below",
-   "hash": "7dfd09e0"
-  },
-  "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTDlRM1ZNaF94TElxaGFfOW5NaEpDeGhXQTJZTDA3T3BTWnQ5X2ZVRmZETkdQMVlxSE4xV2tMNzFyZjlEc1JLb0ZQM1ZfS2dDZFRXcjBsdGk0NTkzSVNsMTJza2toZ1p0Z0c0azNRQndSeDJPbDFwSnNPZVMybEtzUkFIOF8wa08xX2FrazVEMFE1eHhMZmhocXlMWDNMVHFZejZiRVpPNXVlNFdVQWoyTkdBSDlVUdIBtgFBVV95cUxPTDlRM1ZNaF94TElxaGFfOW5NaEpDeGhXQTJZTDA3T3BTWnQ5X2ZVRmZETkdQMVlxSE4xV2tMNzFyZjlEc1JLb0ZQM1ZfS2dDZFRXcjBsdGk0NTkzSVNsMTJza2toZ1p0Z0c0azNRQndSeDJPbDFwSnNPZVMybEtzUkFIOF8wa08xX2FrazVEMFE1eHhMZmhocXlMWDNMVHFZejZiRVpPNXVlNFdVQWoyTkdBSDlVUQ?oc=5": {
-   "title": "Kotak Bank Outage: UPI, ATM, Net Banking Down; What Customers Should Know",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTDlRM1ZNaF94TElxaGFfOW5NaEpDeGhXQTJZTDA3T3BTWnQ5X2ZVRmZETkdQMVlxSE4xV2tMNzFyZjlEc1JLb0ZQM1ZfS2dDZFRXcjBsdGk0NTkzSVNsMTJza2toZ1p0Z0c0azNRQndSeDJPbDFwSnNPZVMybEtzUkFIOF8wa08xX2FrazVEMFE1eHhMZmhocXlMWDNMVHFZejZiRVpPNXVlNFdVQWoyTkdBSDlVUdIBtgFBVV95cUxPTDlRM1ZNaF94TElxaGFfOW5NaEpDeGhXQTJZTDA3T3BTWnQ5X2ZVRmZETkdQMVlxSE4xV2tMNzFyZjlEc1JLb0ZQM1ZfS2dDZFRXcjBsdGk0NTkzSVNsMTJza2toZ1p0Z0c0azNRQndSeDJPbDFwSnNPZVMybEtzUkFIOF8wa08xX2FrazVEMFE1eHhMZmhocXlMWDNMVHFZejZiRVpPNXVlNFdVQWoyTkdBSDlVUQ?oc=5",
-   "source": "gnews-infra",
-   "topic": "online-safety",
-   "category": "outage",
-   "date": "2026-12-14T08:06:45.000Z",
-   "updated": null,
-   "summary": "",
-   "first": "2026-12-14T10:43:58.849Z",
-   "score": 8,
-   "reasons": [
-    "-1 source gnews-infra",
-    "+6 outage \"Outage\"",
-    "+3 major platform (upi, kotak)",
-    "same outage as \"Kotak Bank faces major outage across India, UPI, net banking\"",
-    "covered by /blog/kotak-bank-outage-december-2026-what-to-do"
-   ],
-   "status": "duplicate",
-   "hash": "9d05f9e1",
-   "families": [
-    "upi",
-    "kotak"
-   ],
-   "post": "kotak-bank-outage-december-2026-what-to-do"
   },
   "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMDZZWXFIcUN5MDBSU0tLTG1Gd3AxT21TcEhIRHJGb0pyblRIajJ1V3l6VTFPRDAyMFVNY2ZjdEY2d2JKMnF4WU14aTNNSXJGTVRQRXdiYWVYYzJKRXZzeXY2M1pmX1lyMFBmVWxwVG9YYW56RFdnWnJJaGkxOVZuMHh5OGwzdFVjYWREQ1lxdmR1YV9hTWZLa0hsMm1NcTJId2NaQzRB0gGrAUFVX3lxTE5IUjZmcXV5cUh2eTRyZUNTQWxRWGQ4c0tQd1lERVJYLXFWc0JBT0xJZTZ5UXlXRG9vWXhDaW1LNXotMGhCX3VmMm9LN2l3SzcyNlM5a1E2RWFUVVNxclNjUEpsWl81RURLRlhvWF9mZHFuRlhTWXpONGt1M3VPNndKeHUzQzBERGNJSEptRVI1UXVRV1Q0Mm9xMEl2VnZjM2UwLS15WHFyM2RiRQ?oc=5": {
    "title": "Kotak Mahindra Bank Outage: UPI, Net Banking Impacted",
@@ -7526,40 +7480,6 @@
    "resultAt": "2026-12-25T07:45:18.106Z",
    "skipReason": "RADAR-SKIP: no material change (AirDrop certificate flaw CVE-2026-114015 is unrelated to the WhatsApp post; the CVE is already listed in /blog/apple-ios-27-3-1-zero-day-update-what-to-do)"
   },
-  "https://manageengine.com/patch-management/blog/thirdparty-patch-management-for-schools-colleges-and-universities.html": {
-   "title": "Third-party patch management for schools, colleges, and universities",
-   "link": "https://www.manageengine.com/patch-management/blog/thirdparty-patch-management-for-schools-colleges-and-universities.html",
-   "source": "manageengine-blog",
-   "topic": "security-identity",
-   "category": "launch",
-   "date": "2026-12-24T22:30:00.000Z",
-   "updated": null,
-   "summary": "On a typical campus, the operating system (OS) is only one layer of what runs on a device. Students open coursework in a browser, staff sign forms in a PDF reader, lecturers teach over video conferencing, and research groups depend on specialist analysis tools. Each of these applications ships its o",
-   "first": "2026-12-25T10:43:14.716Z",
-   "score": -2,
-   "reasons": [
-    "-2 source manageengine-blog"
-   ],
-   "status": "below",
-   "hash": "9e1b55b0"
-  },
-  "https://manageengine.com/blog/general/top-tips-whats-really-happening-when-you-plug-into-a-public-charging-station.html": {
-   "title": "Top Tips: What's really happening when you plug into a public charging station?",
-   "link": "https://www.manageengine.com/blog/general/top-tips-whats-really-happening-when-you-plug-into-a-public-charging-station.html",
-   "source": "manageengine-blog",
-   "topic": "security-identity",
-   "category": "launch",
-   "date": "2026-12-24T17:30:00.000Z",
-   "updated": null,
-   "summary": "Top Tips is a weekly column where we highlight what's trending in the tech world and share practical ways to make smarter technology choices. This week, we're looking at what you should know before plugging your devices into public USB charging stations.Imagine this: Your phone is at 7%. You're at a",
-   "first": "2026-12-25T10:43:14.716Z",
-   "score": -2,
-   "reasons": [
-    "-2 source manageengine-blog"
-   ],
-   "status": "below",
-   "hash": "569f7531"
-  },
   "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64256": {
    "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
    "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64256",
@@ -8494,6 +8414,98 @@
    ],
    "status": "duplicate",
    "hash": "665d71a5",
+   "families": [
+    "hdfc"
+   ]
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64262": {
+   "title": "Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 - Innovative Co-operative Urban Bank Limited, New Delhi - Extension of Period",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64262",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-28T15:55:00.000Z",
+   "updated": null,
+   "summary": "The Reserve Bank of India issued Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 to Innovative Co-operative Urban Bank Limited, New Delhi vide Directive No. DEL.DOS.EXG_SSM.No.S143/12-10-005/2025-2026 dated July 03, 2025 for a period of 06 months from close of b",
+   "first": "2026-12-28T10:44:02.813Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"India\""
+   ],
+   "status": "below",
+   "hash": "7c522a87"
+  },
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPT0l1REl0S0lXSGM3UTBXNDJFTG9OV3J5SDJRMk5Qa0JOUnc4WllqMzl2aWF1QnBEZnNSWUxfUXV3TEVFRDRYT0I2Y0RCT1Z6ME1SN0FWbmh5VWhQcHVCZ0tkMVFJdnJNWmNNcGg4eUxDbGV4M1U0c0FsQWdiXzdBODR4T29XckZl?oc=5": {
+   "title": "HDFC Bank Outage Disrupts Merchant Services",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPT0l1REl0S0lXSGM3UTBXNDJFTG9OV3J5SDJRMk5Qa0JOUnc4WllqMzl2aWF1QnBEZnNSWUxfUXV3TEVFRDRYT0I2Y0RCT1Z6ME1SN0FWbmh5VWhQcHVCZ0tkMVFJdnJNWmNNcGg4eUxDbGV4M1U0c0FsQWdiXzdBODR4T29XckZl?oc=5",
+   "source": "gnews-infra",
+   "topic": "online-safety",
+   "category": "outage",
+   "date": "2026-12-28T10:14:46.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-28T10:44:02.813Z",
+   "score": 11,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"Outage\"",
+    "+3 major platform (hdfc)",
+    "+3 trending \"hdfc merchant services disruption news\", autocomplete (9)"
+   ],
+   "status": "writing",
+   "hash": "a4e3ca35",
+   "families": [
+    "hdfc"
+   ],
+   "kind": "new",
+   "extra": true,
+   "taskAt": "2026-12-28T10:44:02.813Z",
+   "attempts": 1
+  },
+  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ1B0cGVuc1RzdVZFR2RRRDllMmxDOFljVzFNWERoNjN2Z01SQ1RMRTlkQlhUbjJYQ2cwLWthSWoxcU93Vkp1V3JVb0NwcWN6UjJvTElJei10R0hpaFFocWtMUmQ3TkNPd3pOc3FBNVZxRFRFUHUzNkRvcFc2UE85RDU5R1RvWUNCM2VMVHg4THBLRmZWeHRnRV8zaU91bTZtUkpfdHluLXNIWWY2VEdMZGxGS3VqN0Fva1pza19iUFbSAcYBQVVfeXFMTUoxVVJwbXlOdUhoVFlEaVRQUVlMbXdFMDBVRnVxODljTUM2UUw3SEVpWHh3V1RDN0hiNkFuOGF2QjZTbnNhTWRWT0tkQ25aR2ZHRXVoLWsxWXFJUnRuQ2FFNDFZN2ViX09oUmpxRnQzZ3NrWWNTX1p4M1ZDNmJmUGdhX3VIQ0F5MlpPbmRxRk5GT3BUdWMwRDN0dVU4UnZ6NldUa1h3OW94eVBDa0tpQUg5enZQVnJLNTloSFlKNjMxTk4xcU1R?oc=5": {
+   "title": "HDFC Bank Outage: Users face issues with soundboxes, merchant services - Is UPI working?",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ1B0cGVuc1RzdVZFR2RRRDllMmxDOFljVzFNWERoNjN2Z01SQ1RMRTlkQlhUbjJYQ2cwLWthSWoxcU93Vkp1V3JVb0NwcWN6UjJvTElJei10R0hpaFFocWtMUmQ3TkNPd3pOc3FBNVZxRFRFUHUzNkRvcFc2UE85RDU5R1RvWUNCM2VMVHg4THBLRmZWeHRnRV8zaU91bTZtUkpfdHluLXNIWWY2VEdMZGxGS3VqN0Fva1pza19iUFbSAcYBQVVfeXFMTUoxVVJwbXlOdUhoVFlEaVRQUVlMbXdFMDBVRnVxODljTUM2UUw3SEVpWHh3V1RDN0hiNkFuOGF2QjZTbnNhTWRWT0tkQ25aR2ZHRXVoLWsxWXFJUnRuQ2FFNDFZN2ViX09oUmpxRnQzZ3NrWWNTX1p4M1ZDNmJmUGdhX3VIQ0F5MlpPbmRxRk5GT3BUdWMwRDN0dVU4UnZ6NldUa1h3OW94eVBDa0tpQUg5enZQVnJLNTloSFlKNjMxTk4xcU1R?oc=5",
+   "source": "gnews-infra",
+   "topic": "online-safety",
+   "category": "outage",
+   "date": "2026-12-28T09:24:28.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-28T10:44:02.813Z",
+   "score": 8,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"Outage\"",
+    "+3 major platform (upi, hdfc)",
+    "same outage as \"HDFC Bank Outage Disrupts Merchant Services\""
+   ],
+   "status": "duplicate",
+   "hash": "e27a77b5",
+   "families": [
+    "upi",
+    "hdfc"
+   ]
+  },
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV3hlSnJZNWJ0TklOQTczbEFnUmV0MlZhal9lOVJIQXhLS0l3cmtwMGMwakl6XzVrV3M0dzVrVVkyS1pJaEl5ak9TUWMxTXlCaFpJblA5amp4QjVIa1ZZSDNmbGhzV2tzM2tCc3pTeWwzT290UDFXMUU2VTg5Y0FlamFPRHZwUWRwd1lOcWFmOGRxUXZuTE9EQS10VWlucHhwelRTTjlYdktsX2s?oc=5": {
+   "title": "HDFC Bank outage: Soundbox and merchant app services disrupted",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV3hlSnJZNWJ0TklOQTczbEFnUmV0MlZhal9lOVJIQXhLS0l3cmtwMGMwakl6XzVrV3M0dzVrVVkyS1pJaEl5ak9TUWMxTXlCaFpJblA5amp4QjVIa1ZZSDNmbGhzV2tzM2tCc3pTeWwzT290UDFXMUU2VTg5Y0FlamFPRHZwUWRwd1lOcWFmOGRxUXZuTE9EQS10VWlucHhwelRTTjlYdktsX2s?oc=5",
+   "source": "gnews-infra",
+   "topic": "online-safety",
+   "category": "outage",
+   "date": "2026-12-28T09:56:57.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-28T10:44:02.813Z",
+   "score": 8,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"outage\"",
+    "+3 major platform (hdfc)",
+    "same outage as \"HDFC Bank Outage Disrupts Merchant Services\""
+   ],
+   "status": "duplicate",
+   "hash": "3f828d0f",
    "families": [
     "hdfc"
    ]
