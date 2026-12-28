@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-28T19:44:21.848Z",
+ "lastScan": "2026-12-28T20:44:04.062Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1985,67 +1985,6 @@
    "attempts": 1,
    "slug": "claude-custom-home-screen-widgets-iphone-android",
    "resultAt": "2026-12-14T20:58:32.338Z"
-  },
-  "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjalZubm5iXzk4WmZESUpBX3Z6SnZtTXBGd3BhSWU4bHVHY29SUzlVZ0l2YndfeUl4Q3hJSHEyWFpscUVWTnBhZEJQTTVOOGk3eEpQN0gtZlRfTmtuR0p2UQ?oc=5": {
-   "title": "Kotak Bank Server Down: UPI, Net Banking and App Outage – Latest Update and What to DoKotak Bank",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjalZubm5iXzk4WmZESUpBX3Z6SnZtTXBGd3BhSWU4bHVHY29SUzlVZ0l2YndfeUl4Q3hJSHEyWFpscUVWTnBhZEJQTTVOOGk3eEpQN0gtZlRfTmtuR0p2UQ?oc=5",
-   "source": "gnews-infra",
-   "topic": "online-safety",
-   "category": "outage",
-   "date": "2026-12-14T13:47:17.000Z",
-   "updated": null,
-   "summary": "",
-   "first": "2026-12-14T20:44:00.416Z",
-   "score": 8,
-   "reasons": [
-    "-1 source gnews-infra",
-    "+6 outage \"Outage\"",
-    "+3 major platform (upi, kotak)",
-    "same outage as \"Kotak Bank faces major outage across India, UPI, net banking\"",
-    "covered by /blog/kotak-bank-outage-december-2026-what-to-do"
-   ],
-   "status": "duplicate",
-   "hash": "81ac79b0",
-   "families": [
-    "upi",
-    "kotak"
-   ],
-   "post": "kotak-bank-outage-december-2026-what-to-do"
-  },
-  "https://bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues": {
-   "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
-   "source": "bleepingcomputer",
-   "topic": "how-to-tips",
-   "category": "launch",
-   "date": "2026-12-14T08:44:29.000Z",
-   "summary": "Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update. [...]",
-   "first": "2026-12-14T20:44:00.416Z",
-   "score": 12,
-   "reasons": [
-    "+2 trending: Ars Technica, ZDNet, The Register, BleepingComputer"
-   ],
-   "trending": {
-    "key": "milestone:microsoft",
-    "titles": [
-     "Microsoft releases emergency fix for Windows Bluetooth issues"
-    ],
-    "links": [
-     "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
-     "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNHBRamxIZmYtMjZGU0xmT1dSZWx0RF96bHc2WG5LRmlnRHIxUDlEOVN3cXpFbHRDV0VFaGdFeUVSVElYdTZxQlMxSDBSaGhvcUNoOEdOTFo0bjR3eGFKeFYzS252S0psdko5cXlWWnYtNmdOblhDS2xydFI5UVNjZXlVbnhtTUJudkhwSEZrQ2RWZEQ1Y2RoeU1adTU3cXdYaFVZeE9mWmxaQlNoYjJr0gG0AUFVX3lxTE1VVVFjVlhJRnQ4RXc1MDNpZldPR2cyNDZyWmg5aklINElNd0lkeHd3T1FxNW94R0NBZTl1ejNpaHVhOE94LXhxUXRqZk0tMl9OdGR3QjhwcXRoV25ZTzdmWGphVm15Q1BRT1U3NTBiV2laTXh0RHM0Q3Bha0kwV0lrVFNOT1JaQ0M4OTVKeldnOTBkQ2swTUQ4bEcybUJQSGRxYmZ3M1pUY0lEaTVqNC1yeHpiZg?oc=5"
-    ],
-    "outlets": [
-     "Ars Technica",
-     "ZDNet",
-     "The Register",
-     "BleepingComputer"
-    ],
-    "techmeme": false
-   },
-   "trendDay": "2026-12-15",
-   "hash": "57254a37",
-   "status": "parked",
-   "parkedAt": "2026-12-14T20:44:00.416Z"
   },
   "https://claude.com/resources/articles/introducing-reseller-program": {
    "title": "Introducing the reseller program for the Claude Partner Network",
@@ -8173,6 +8112,25 @@
    ],
    "status": "below",
    "hash": "33f54fa8"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain": {
+   "title": "AWS IoT Core now supports P-384 server certificates for custom domains",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-28T18:31:00.000Z",
+   "updated": null,
+   "summary": "AWS IoT Core now supports server certificates that use the Elliptic Curve Digital Signature Algorithm (ECDSA) P-384 keys for custom domains . With custom domains, your devices connect to AWS IoT Core through a domain name you own, using a server certificate you provide. P-384 certificates improve th",
+   "first": "2026-12-28T20:44:04.062Z",
+   "score": 1,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now supports\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "50b321c"
   }
  },
  "devices": {

@@ -1,0 +1,65 @@
+{
+ "date": "2026-12-29",
+ "title": "Tech news today, 29 December 2026",
+ "published": "2026-12-28T20:44:04.062Z",
+ "updated": "2026-12-28T20:44:04.062Z",
+ "items": [
+  {
+   "id": "18871744",
+   "key": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain",
+   "time": "2026-12-28T18:31:00.000Z",
+   "seen": "2026-12-28T20:44:04.062Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "AWS IoT Core now supports P-384 server certificates for custom domains",
+   "summary": "AWS IoT Core now supports server certificates that use the Elliptic Curve Digital Signature Algorithm (ECDSA) P-384 keys for custom domains . With custom domains, your devices connect to AWS IoT Core through a domain name you own, using a server certificate you provide. P-384 certificates improve the security posture of your custom domains, helping you better protect device connections and meet security and compliance requirements that call for P-384. When your devices or other clients connect to an AWS IoT Core endpoint over TLS, AWS IoT Core presents a certificate chain that the devices use to verify that they're communicating with AWS IoT Core and not a server impersonating it. Until now,",
+   "lines": [
+    "AWS IoT Core now supports server certificates that use ECDSA P-384 keys for custom domains, where devices connect through a domain name the customer owns.",
+    "P-384 certificates strengthen custom domain connections and can help meet security and compliance requirements that call for P-384."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "AWS What's New",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain/"
+   },
+   "sourceId": "aws-whats-new",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "c1da67f8",
+   "key": "https://bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks",
+   "time": "2026-12-28T19:59:35.000Z",
+   "seen": "2026-12-28T20:44:04.062Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+   "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
+   "lines": [
+    "Reported by BleepingComputer: Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after exploit code became publicly available.",
+    "HaloPSA urges self-hosted users to go offline amid these zero-day attacks.",
+    "IT service providers running unpatched self-hosted HaloPSA face active exploitation, so patching status and exposure should be reviewed."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  }
+ ],
+ "description": "2 technology updates from official sources, updated hourly: AWS IoT Core now supports P-384 server certificates for custom domains; HaloPSA urges self-hosted users to go offline amid zero-day attacks."
+}
