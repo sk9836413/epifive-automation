@@ -2,7 +2,7 @@
  "date": "2026-12-28",
  "title": "Tech news today, 28 December 2026",
  "published": "2026-12-28T01:44:03.105Z",
- "updated": "2026-12-28T01:44:03.105Z",
+ "updated": "2026-12-28T03:24:47.400Z",
  "items": [
   {
    "id": "88997744",
@@ -32,7 +32,36 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "04d851f1",
+   "key": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+   "time": "2026-12-28T03:04:29.000Z",
+   "seen": "2026-12-28T03:24:47.400Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+   "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw. The flaw, tracked as CVE-2026-160591 and rated 8.5 (High) on the",
+   "lines": [
+    "Reported by The Hacker News: Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned.",
+    "Vim's strict modeline setting, which limits what a file is allowed to change, does not prevent this flaw.",
+    "Patch 9.2.1608 fixes the flaw, tracked as CVE-2026-160591 and rated 8.5 (High).",
+    "For IT teams, vulnerable Vim installations are exposed to command execution from a single opened file, so patching matters for users who open untrusted files."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 5,
+   "story": null
   }
  ],
- "description": "1 technology update from official sources, updated hourly: Samsung To Showcase Diverse HVAC Solutions at CES 2027."
+ "description": "2 technology updates from official sources, updated hourly: Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks; Samsung To Showcase Diverse HVAC Solutions at CES 2027."
 }

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-28T02:44:00.679Z",
+ "lastScan": "2026-12-28T03:24:47.400Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -9431,6 +9431,25 @@
    ],
    "status": "below",
    "hash": "a342774f"
+  },
+  "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html": {
+   "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+   "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-28T03:04:29.000Z",
+   "updated": null,
+   "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it.",
+   "first": "2026-12-28T03:24:47.400Z",
+   "score": 5,
+   "reasons": [
+    "+1 source thn",
+    "+2 vulnerability \"Flaw\"",
+    "+2 user action \"Patch\""
+   ],
+   "status": "below",
+   "hash": "b862ca29"
   }
  },
  "devices": {
