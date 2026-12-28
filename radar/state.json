@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-28T05:43:59.711Z",
+ "lastScan": "2026-12-28T06:44:01.707Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -8316,78 +8316,6 @@
    "status": "below",
    "hash": "e471e46c"
   },
-  "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html": {
-   "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-   "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-25T06:09:38.000Z",
-   "updated": null,
-   "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against",
-   "first": "2026-12-25T06:43:02.627Z",
-   "score": 5,
-   "reasons": [
-    "+1 source thn",
-    "+3 incident \"Leaked\"",
-    "+1 user data or credentials exposed",
-    "contains claims: label them as claims"
-   ],
-   "status": "below",
-   "hash": "e103d91a"
-  },
-  "https://zoho.com/blog/calendar/work-holiday-calendar.html": {
-   "title": "Before you sign off for the holidays: Five ways to get your work calendar holiday-ready",
-   "link": "https://www.zoho.com/blog/calendar/work-holiday-calendar.html",
-   "source": "zoho-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-24T17:54:08.000Z",
-   "updated": null,
-   "summary": "There’s something about the last few weeks of December. Conversations turn to holiday plans, out-of-office messages start appearing, and the office gradually gets a little quieter. Even the most enthusiastic meeting organizers seem to develop a newfound appreciation for the words, “Let’s pick this u",
-   "first": "2026-12-25T06:43:02.627Z",
-   "score": 1,
-   "reasons": [
-    "+1 plans/price/availability \"plans\""
-   ],
-   "status": "below",
-   "hash": "b49ea950"
-  },
-  "https://zoho.com/blog/sign/legal-leaders.html": {
-   "title": "Introducing LegalTech leaders in conversation by Zoho Sign",
-   "link": "https://www.zoho.com/blog/sign/legal-leaders.html",
-   "source": "zoho-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-24T12:24:11.000Z",
-   "updated": null,
-   "summary": "The best way to be part of a conversation is to start one.We wanted Zoho Sign to find its way into the right rooms, among people whose work and influence extend beyond their immediate circles. We wanted the product to be seen, questioned, and considered. There's a difference between being present in",
-   "first": "2026-12-25T06:43:02.627Z",
-   "score": 3,
-   "reasons": [
-    "+2 launch \"Introducing\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "fe1214af"
-  },
-  "https://zoho.com/blog/bigin/wrap_up_2026.html": {
-   "title": "AI Agents, advanced automation, and more: the features that made 2026 special!",
-   "link": "https://www.zoho.com/blog/bigin/wrap_up_2026.html",
-   "source": "zoho-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-24T10:11:16.000Z",
-   "updated": null,
-   "summary": "2026 was a tumultuous year, to say the least! The AI landscape kept changing and, in fact, kept getting more overwhelming by the day.In the storm of apps popping up from everywhere, each one promising what amounts to everything, we tried to stay anchored to one thing: you.This year, we focused less ",
-   "first": "2026-12-25T06:43:02.627Z",
-   "score": 1,
-   "reasons": [
-    "+1 niche (agents)"
-   ],
-   "status": "below",
-   "hash": "45446907"
-  },
   "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html": {
    "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
    "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
@@ -9199,6 +9127,49 @@
    ],
    "status": "below",
    "hash": "6b2f3b2f"
+  },
+  "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html": {
+   "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+   "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-28T05:46:55.000Z",
+   "updated": null,
+   "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory, published yesterday on th",
+   "first": "2026-12-28T06:44:01.707Z",
+   "score": 13,
+   "reasons": [
+    "+1 source thn",
+    "+2 vulnerability \"Flaw\"",
+    "+3 major platform (github)",
+    "+5 critical flaw in widely used software \"Nginx\" / \"Critical\"",
+    "+2 user action \"advisory\""
+   ],
+   "status": "writing",
+   "hash": "57fe3775",
+   "kind": "new",
+   "extra": false,
+   "taskAt": "2026-12-28T06:44:01.707Z",
+   "attempts": 1
+  },
+  "https://tallysolutions.com/tally/tallyprime-gst-setup-checklist": {
+   "title": "TallyPrime Setup Checklist: Get GST and Audit Settings Right First Time",
+   "link": "https://tallysolutions.com/tally/tallyprime-gst-setup-checklist/",
+   "source": "tally-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-28T06:30:28.000Z",
+   "updated": null,
+   "summary": "For new users and businesses moving from the older Tally ERP version, the first week with accounting software often decides how smooth GST filing and audits will be for the rest of the year. Small setup choices, like where a GST rate is defined, whether a party’s GSTIN is correct, or whether changes",
+   "first": "2026-12-28T06:44:01.707Z",
+   "score": 0,
+   "reasons": [
+    "-2 source tally-blog",
+    "+2 user steps \"Setup\""
+   ],
+   "status": "below",
+   "hash": "8b9708e3"
   }
  },
  "devices": {
