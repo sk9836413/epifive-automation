@@ -2,7 +2,7 @@
  "date": "2026-12-28",
  "title": "Tech news today, 28 December 2026",
  "published": "2026-12-28T01:44:03.105Z",
- "updated": "2026-12-28T03:24:47.400Z",
+ "updated": "2026-12-28T05:13:22.678Z",
  "items": [
   {
    "id": "88997744",
@@ -61,7 +61,91 @@
    "ai": null,
    "score": 5,
    "story": null
+  },
+  {
+   "id": "a2bc4c99",
+   "key": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+   "time": "2026-12-28T04:16:20.000Z",
+   "seen": "2026-12-28T05:13:22.678Z",
+   "kind": "security",
+   "tier": 1,
+   "headline": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+   "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages. The vulnerability, tracked as",
+   "lines": [
+    "Reported by The Hacker News: A critical flaw in Apache ActiveMQ Classic can let an attacker run code without logging in on any installation with a WebSocket connector enabled and reachable.",
+    "Fixed releases 5.19.13 and 6.4.1 were already out when Apache disclosed the flaw over the weekend.",
+    "Teams running ActiveMQ Classic with WebSocket connectors enabled face unauthenticated code execution risk, so checking the connector and applying the fixed releases matters."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 10,
+   "story": null
+  },
+  {
+   "id": "42157154",
+   "key": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+   "time": "2026-12-28T04:34:56.000Z",
+   "seen": "2026-12-28T05:13:22.678Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+   "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have held a customer's source code from GitHub repositories, files uploaded to Vibe,",
+   "lines": [
+    "Reported by The Hacker News: An unidentified intruder accessed a limited number of Vibe sandboxes used by the French company Mistral AI in early November, the company told affected customers in an email last week.",
+    "Vibe sandboxes are temporary cloud workspaces where the Vibe assistant runs coding and office tasks, and an affected sandbox may have held customer source code from GitHub repositories and uploaded files.",
+    "Business users and IT teams that use Vibe may need to review what data was stored in those workspaces while the exposure of customer code and secrets remains unresolved."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 8,
+   "story": null
+  },
+  {
+   "id": "0fdbf3fd",
+   "key": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+   "time": "2026-12-28T03:49:24.000Z",
+   "seen": "2026-12-28T05:13:22.678Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+   "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is a platform that managed service providers (MSPs) and IT teams use to manage support tickets, billing, and client work, and its servers can",
+   "lines": [
+    "Reported by The Hacker News: Attackers can run code on HaloPSA servers without signing in, using an exploit chain published yesterday that includes working proof-of-concept code.",
+    "Halo has taken its entire hosted PSA platform offline after the exploit for HaloPSA went public.",
+    "MSPs and IT teams that use HaloPSA for support tickets, billing and client work face disruption to those workflows while the platform is offline."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "2 technology updates from official sources, updated hourly: Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks; Samsung To Showcase Diverse HVAC Solutions at CES 2027."
+ "description": "5 technology updates from official sources, updated hourly: Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled; Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved; Vim Flaw Can Run Commands When Users Open a Text F"
 }
