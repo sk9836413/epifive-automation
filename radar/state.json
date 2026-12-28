@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-28T18:44:03.947Z",
+ "lastScan": "2026-12-28T19:44:21.848Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1957,26 +1957,6 @@
    "slug": "vite-cve-2026-140097-sw-rpc-backdoor-what-to-do",
    "resultAt": "2026-12-14T19:55:13.752Z"
   },
-  "https://apple.com/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available": {
-   "title": "The redesigned Apple Health app is now available",
-   "link": "https://www.apple.com/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available/",
-   "source": "apple-newsroom",
-   "topic": "mobiles",
-   "category": "launch",
-   "date": "2026-12-14T18:16:05.552Z",
-   "updated": "2026-12-14T18:16:05.552Z",
-   "summary": "New health and fitness features and experiences are available today with iOS 27.3 and iPadOS 27.3 to support users throughout 2027 and beyond.",
-   "first": "2026-12-14T18:44:09.217Z",
-   "score": 6,
-   "reasons": [
-    "+1 source apple-newsroom",
-    "+2 niche (ios 27)",
-    "+2 launch \"now available\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "47d0ecae"
-  },
   "https://claude.com/resources/articles/make-widgets": {
    "title": "Make your own phone widgets with Claude",
    "link": "https://claude.com/resources/articles/make-widgets",
@@ -2005,158 +1985,6 @@
    "attempts": 1,
    "slug": "claude-custom-home-screen-widgets-iphone-android",
    "resultAt": "2026-12-14T20:58:32.338Z"
-  },
-  "https://openai.com/index/meet-skydive": {
-   "title": "Meet Skydive",
-   "link": "https://openai.com/index/meet-skydive",
-   "source": "openai-news",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-14T18:00:00.000Z",
-   "updated": null,
-   "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-   "first": "2026-12-14T19:44:00.094Z",
-   "score": 11,
-   "reasons": [
-    "+2 source openai-news",
-    "+4 niche (chatgpt, mac)",
-    "+2 category (Product)",
-    "+3 trending \"skydive\", autocomplete (2)"
-   ],
-   "status": "skipped",
-   "hash": "dd233b",
-   "kind": "new",
-   "extra": false,
-   "taskAt": "2026-12-15T19:44:07.159Z",
-   "attempts": 1,
-   "resultAt": "2026-12-15T19:46:36.183Z",
-   "skipReason": "RADAR-SKIP: covered by /blog/openai-skydive-chatgpt-mac-voice-computer-use-setup"
-  },
-  "https://workspaceupdates.googleblog.com/2026/12/find-your-next-meeting-faster-customize-your-theme-with-dark-mode-and-connect-with-guests-from-the-Google-Meet-homepage.html": {
-   "title": "Find your next meeting faster, customize your theme with dark mode, and connect with guests from the Google Meet homepage",
-   "link": "http://workspaceupdates.googleblog.com/2026/12/find-your-next-meeting-faster-customize-your-theme-with-dark-mode-and-connect-with-guests-from-the-Google-Meet-homepage.html",
-   "source": "workspace-updates",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-14T19:03:06.804Z",
-   "updated": "2026-12-14T19:03:06.804Z",
-   "summary": "Earlier this year, we introduced a new Google Meet homepage to help you prepare for your day and access meeting attachments. Now, we’re making three updates for Google Meet on the web that make your homepage easier to scan, personalize, and act on: Dark mode and appearance preferences: You can now c",
-   "first": "2026-12-14T19:44:00.094Z",
-   "score": 6,
-   "reasons": [
-    "+1 source workspace-updates",
-    "+1 niche (google meet)",
-    "+2 launch \"introduced\"",
-    "+2 user steps \"You can\""
-   ],
-   "status": "below",
-   "hash": "3866729c"
-  },
-  "https://mc.merill.net/message/MC1592118": {
-   "title": "MC1592118: Enhanced data sanitization in Windows",
-   "link": "https://mc.merill.net/message/MC1592118",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-14T18:25:12.000Z",
-   "updated": null,
-   "summary": "What and why:A new IT capability is now available on Windows 11 as part of Cloud rebuild: enhanced data sanitization. With this capability, you can securely remove existing data before retiring, reassigning, or reusing Windows devices. Enhanced data sanitization is a stronger option than standard fi",
-   "first": "2026-12-14T19:44:00.094Z",
-   "score": 7,
-   "reasons": [
-    "-2 source mc-merill",
-    "+3 niche (windows 11, windows)",
-    "+2 launch \"now available\"",
-    "+2 user steps \"you can\"",
-    "+1 plans/price/availability \"Rollout\"",
-    "+1 retirement/migration"
-   ],
-   "status": "below",
-   "hash": "a99d2006"
-  },
-  "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OVEpZVDE1bnJEc3RNOFk5ZUFBMjh3T3M4RllPVV96aEVzaFFjU1NUcDd3LUdqMDhXSWNmYTJ0OVdwWFN3ZFJ4X09JcWNvOFNTdXJMYV91Q09oZlkyRzl3RQ?oc=5": {
-   "title": "Microsoft Confirms New Microsoft 365 Network Outage",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OVEpZVDE1bnJEc3RNOFk5ZUFBMjh3T3M4RllPVV96aEVzaFFjU1NUcDd3LUdqMDhXSWNmYTJ0OVdwWFN3ZFJ4X09JcWNvOFNTdXJMYV91Q09oZlkyRzl3RQ?oc=5",
-   "source": "gnews-infra",
-   "topic": "microsoft-365",
-   "category": "outage",
-   "date": "2026-12-14T18:42:00.000Z",
-   "updated": null,
-   "summary": "",
-   "first": "2026-12-14T19:44:00.094Z",
-   "score": 8,
-   "reasons": [
-    "-1 source gnews-infra",
-    "+6 outage \"Outage\"",
-    "+3 major platform (microsoft)",
-    "backlog saas-outage-plan-small-business-microsoft-365-jira-slack-down-one-page-us",
-    "covered by /blog/outlook-com-cant-send-email-ndr-december-2026"
-   ],
-   "status": "update-candidate",
-   "hash": null,
-   "families": [
-    "microsoft"
-   ],
-   "backlog": "saas-outage-plan-small-business-microsoft-365-jira-slack-down-one-page-us",
-   "post": "outlook-com-cant-send-email-ndr-december-2026"
-  },
-  "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fLWZjZWlYd2NrVnJGelZXWE9fUDF0Q20tdThuUTZYRWxnUThDNlBWUm1GVF9iam82czRaTWRpM1pISV9mUkZMUVU2c08yUEh2b3pqT3BZNTVWb21IdmZqOXJKd0lXM3RzMTZBMzVDS0hsVzk4?oc=5": {
-   "title": "Microsoft 365 Suffers Network Outage After Azure Disruption",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fLWZjZWlYd2NrVnJGelZXWE9fUDF0Q20tdThuUTZYRWxnUThDNlBWUm1GVF9iam82czRaTWRpM1pISV9mUkZMUVU2c08yUEh2b3pqT3BZNTVWb21IdmZqOXJKd0lXM3RzMTZBMzVDS0hsVzk4?oc=5",
-   "source": "gnews-infra",
-   "topic": "microsoft-365",
-   "category": "outage",
-   "date": "2026-12-14T18:42:00.000Z",
-   "updated": null,
-   "summary": "",
-   "first": "2026-12-14T19:44:00.094Z",
-   "score": 8,
-   "reasons": [
-    "-1 source gnews-infra",
-    "+6 outage \"Outage\"",
-    "+3 major platform (microsoft)",
-    "backlog saas-outage-plan-small-business-microsoft-365-jira-slack-down-one-page-us",
-    "same outage as \"Microsoft Confirms New Microsoft 365 Network Outage\"",
-    "covered by /blog/outlook-com-cant-send-email-ndr-december-2026"
-   ],
-   "status": "duplicate",
-   "hash": "cd639942",
-   "families": [
-    "microsoft"
-   ],
-   "backlog": "saas-outage-plan-small-business-microsoft-365-jira-slack-down-one-page-us",
-   "post": "outlook-com-cant-send-email-ndr-december-2026"
-  },
-  "https://axios.com/2026/12/14/openai-skydive-speech-computing": {
-   "title": "OpenAI launches Skydive, a ChatGPT computer use tool driven by voice or text that it says responds 17x faster than before, for Pro and Business Premium on macOS",
-   "link": "https://www.axios.com/2026/12/14/openai-skydive-speech-computing",
-   "source": "techmeme",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-14T19:10:02.000Z",
-   "summary": "Since personal computers took off nearly 50 years ago, using them has meant learning an array of commands, shortcuts and clicks to get them to do what we want.",
-   "first": "2026-12-14T19:44:00.094Z",
-   "score": 11,
-   "reasons": [
-    "+1 trending: Techmeme top headline, Axios"
-   ],
-   "trending": {
-    "key": "milestone:openai",
-    "titles": [
-     "OpenAI launches Skydive, a ChatGPT computer use tool driven by voice or text that it says responds 17x faster than before, for Pro and Business Premium on macOS"
-    ],
-    "links": [
-     "https://www.axios.com/2026/12/14/openai-skydive-speech-computing"
-    ],
-    "outlets": [
-     "Axios"
-    ],
-    "techmeme": true
-   },
-   "trendDay": "2026-12-15",
-   "hash": "7dc8a74b",
-   "status": "parked",
-   "parkedAt": "2026-12-14T20:44:00.416Z"
   },
   "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjalZubm5iXzk4WmZESUpBX3Z6SnZtTXBGd3BhSWU4bHVHY29SUzlVZ0l2YndfeUl4Q3hJSHEyWFpscUVWTnBhZEJQTTVOOGk3eEpQN0gtZlRfTmtuR0p2UQ?oc=5": {
    "title": "Kotak Bank Server Down: UPI, Net Banking and App Outage – Latest Update and What to DoKotak Bank",
@@ -8314,14 +8142,16 @@
    "updated": null,
    "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started w",
    "first": "2026-12-28T18:44:03.947Z",
-   "score": 5,
+   "score": 6,
    "reasons": [
     "+1 source thn",
     "+3 incident \"0-Day\"",
     "+3 major platform (iphone)",
     "+2 exploited \"0-Day\"",
     "+1 user data or credentials exposed",
-    "-5 not an incident report \"Recap\""
+    "-5 not an incident report \"Recap\"",
+    "+1 also on gnews-tech",
+    "re-scored (was 5)"
    ],
    "status": "below",
    "hash": "e3d151be"
