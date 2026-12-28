@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-28T20:44:04.062Z",
+ "lastScan": "2026-12-28T21:44:03.696Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1985,48 +1985,6 @@
    "attempts": 1,
    "slug": "claude-custom-home-screen-widgets-iphone-android",
    "resultAt": "2026-12-14T20:58:32.338Z"
-  },
-  "https://claude.com/resources/articles/introducing-reseller-program": {
-   "title": "Introducing the reseller program for the Claude Partner Network",
-   "link": "https://claude.com/resources/articles/introducing-reseller-program",
-   "source": "claude-articles",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-14T12:00:00.000Z",
-   "updated": null,
-   "summary": "",
-   "first": "2026-12-14T21:43:56.702Z",
-   "score": 9,
-   "reasons": [
-    "+1 source claude-articles",
-    "+2 niche (claude)",
-    "+2 launch \"Introducing\"",
-    "+2 user steps \"Businesses can\"",
-    "+1 launch in the headline",
-    "+1 autocomplete (3)"
-   ],
-   "status": "below",
-   "hash": "dda3c91a"
-  },
-  "https://workspaceupdates.googleblog.com/2026/12/more-control-over-workspace-studio-flows-with-per-step-approvals-custom-Gmail-label-triggers-and-webhook-headers.html": {
-   "title": "More control over Workspace Studio flows with per-step approvals, custom Gmail label triggers, and webhook headers",
-   "link": "http://workspaceupdates.googleblog.com/2026/12/more-control-over-workspace-studio-flows-with-per-step-approvals-custom-Gmail-label-triggers-and-webhook-headers.html",
-   "source": "workspace-updates",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-14T20:09:18.659Z",
-   "updated": "2026-12-14T20:09:18.659Z",
-   "summary": "We’re introducing several updates in Google Workspace Studio to give flow creators finer control over how automations are triggered, reviewed, and connected to external services: Per-step approval controls (“My approval required”): You can now require your manual approval before any individual actio",
-   "first": "2026-12-14T21:43:56.702Z",
-   "score": 9,
-   "reasons": [
-    "+1 source workspace-updates",
-    "+4 niche (google workspace, gmail)",
-    "+2 launch \"introducing\"",
-    "+2 user steps \"You can\""
-   ],
-   "status": "below",
-   "hash": "ba1cba32"
   },
   "https://techcommunity.microsoft.com/t5/windows-it-pro-blog/enhanced-data-sanitization-in-windows/ba-p/4581495": {
    "title": "Enhanced data sanitization in Windows",
@@ -6787,25 +6745,6 @@
    "updated": null,
    "skipReason": "RADAR-SKIP: no material change"
   },
-  "https://mc.merill.net/message/MC1606436": {
-   "title": "MC1606436: Microsoft Purview | Data Loss Prevention- Protect sensitive files in Cowork prompts and web search",
-   "link": "https://mc.merill.net/message/MC1606436",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-25T19:33:18.000Z",
-   "updated": null,
-   "summary": "Microsoft Purview Data Loss Prevention (DLP) policies now protect files uploaded or referenced in Microsoft Copilot Cowork prompts, blocking sensitive information types and unlabeled files from processing or web search. Rolling out from January to March 2027, admins must review and update DLP polici",
-   "first": "2026-12-25T20:44:13.939Z",
-   "score": 2,
-   "reasons": [
-    "-2 source mc-merill",
-    "+2 niche (copilot)",
-    "+2 launch \"Rolling out\""
-   ],
-   "status": "below",
-   "hash": "be28886b"
-  },
   "https://mc.merill.net/message/MC1603749": {
    "title": "MC1603749: [Copilotforce] Salesforce Plugin in Microsoft Copilot (public preview)",
    "link": "https://mc.merill.net/message/MC1603749",
@@ -8131,6 +8070,26 @@
    ],
    "status": "below",
    "hash": "50b321c"
+  },
+  "https://bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage": {
+   "title": "Blackboard confirms security breach behind global LMS outage",
+   "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-28T21:37:41.000Z",
+   "updated": null,
+   "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
+   "first": "2026-12-28T21:44:03.696Z",
+   "score": 6,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+3 incident \"breach\"",
+    "+1 user data or credentials exposed",
+    "+1 category (Security, Education)"
+   ],
+   "status": "below",
+   "hash": "bdb6912e"
   }
  },
  "devices": {
