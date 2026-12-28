@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-28T14:44:02.057Z",
+ "lastScan": "2026-12-28T15:44:14.252Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1956,116 +1956,6 @@
    "attempts": 1,
    "slug": "vite-cve-2026-140097-sw-rpc-backdoor-what-to-do",
    "resultAt": "2026-12-14T19:55:13.752Z"
-  },
-  "https://status.cloud.microsoft/#2026-12-14-some-users-may-be-unable-to-access-multiple-microsoft-365-se": {
-   "title": "Some users may be unable to access multiple Microsoft 365 services",
-   "link": "https://status.cloud.microsoft/#2026-12-14-some-users-may-be-unable-to-access-multiple-microsoft-365-se",
-   "source": "status-m365-admin",
-   "topic": "microsoft-365",
-   "category": "outage",
-   "date": "2026-12-14T14:58:26.000Z",
-   "updated": "2026-12-14T14:58:26.000Z",
-   "summary": "ID: MO1591835 User impact: Users may be unable to access multiple Microsoft 365 services More info: Users able to access Microsoft 365 services, may experience issues will various functionalities. Impacted services include, but are not limited to: - SharePoint Online - OneDrive for Business - Micros",
-   "first": "2026-12-14T14:59:50.047Z",
-   "score": 11,
-   "reasons": [
-    "+6 status-page incident \"service degradation\"",
-    "+3 major platform (microsoft)",
-    "+2 large incident (impact major, 1 service(s), multi-service/region)",
-    "backlog saas-outage-plan-small-business-microsoft-365-jira-slack-down-one-page-us",
-    "covered by /blog/outlook-com-cant-send-email-ndr-december-2026"
-   ],
-   "status": "skipped",
-   "hash": "7da4bbd9",
-   "families": [
-    "microsoft"
-   ],
-   "backlog": "saas-outage-plan-small-business-microsoft-365-jira-slack-down-one-page-us",
-   "post": "outlook-com-cant-send-email-ndr-december-2026",
-   "slug": "outlook-com-cant-send-email-ndr-december-2026",
-   "kind": "update",
-   "extra": false,
-   "taskAt": "2026-12-14T14:59:50.047Z",
-   "attempts": 1,
-   "update": "progress",
-   "resultAt": "2026-12-14T15:01:33.367Z",
-   "skipReason": "RADAR-SKIP: different incident (MO1591835, West Europe network issue across Microsoft 365, posted 2026-12-14 14:58 UTC) is not the closed Outlook.com sending problem in /blog/outlook-com-cant-send-ema"
-  },
-  "https://news.google.com/rss/articles/CBMirgFBVV95cUxPekwwM3BUeEdaRktWV2l1Y1Y3blBFRWU4RVVnb3pWc2xpV0FMTW5DZnVKQUE0bVVnSWFMejVRYmlzWkNOY291MXdQWnNvX1I1bmwwRU9LdjMtRGxhS19fMWI5b0x3NzgyOU5MLWpJREctSE9jMjhXUVkyRmdSamdLTDNpQklOSlA1MjIyRnFqN014UlpnVGlrMkVfS0VkVWZVa0FaZDdXM1NTSmhKUlHSAbABQVVfeXFMTlpuTnFjdEJDczhRTE1UX082WlktaDRROXpWaTQwZHV2QmtmT0xRVHlpSmg5elFndDJBWE1qeDdoYmo4d3ZUWDBlRmRYSHJYbmlyVWVfRGh1SDhWR0pIRWI5MTU0YnN0RVdXSzVEZ2ZjaDl1bXA4bUJ2MXh5TFRuTk50cFQ5bng4a1R4ektObTR4YUNTOEw2QXNHa2tqSEsxWFQ3MElFRFRnYV8wRFE1bF8?oc=5": {
-   "title": "Cloud Security Incident Triggers 19-Hour Kotak Bank Services Outage",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPekwwM3BUeEdaRktWV2l1Y1Y3blBFRWU4RVVnb3pWc2xpV0FMTW5DZnVKQUE0bVVnSWFMejVRYmlzWkNOY291MXdQWnNvX1I1bmwwRU9LdjMtRGxhS19fMWI5b0x3NzgyOU5MLWpJREctSE9jMjhXUVkyRmdSamdLTDNpQklOSlA1MjIyRnFqN014UlpnVGlrMkVfS0VkVWZVa0FaZDdXM1NTSmhKUlHSAbABQVVfeXFMTlpuTnFjdEJDczhRTE1UX082WlktaDRROXpWaTQwZHV2QmtmT0xRVHlpSmg5elFndDJBWE1qeDdoYmo4d3ZUWDBlRmRYSHJYbmlyVWVfRGh1SDhWR0pIRWI5MTU0YnN0RVdXSzVEZ2ZjaDl1bXA4bUJ2MXh5TFRuTk50cFQ5bng4a1R4ektObTR4YUNTOEw2QXNHa2tqSEsxWFQ3MElFRFRnYV8wRFE1bF8?oc=5",
-   "source": "gnews-infra",
-   "topic": "online-safety",
-   "category": "outage",
-   "date": "2026-12-14T15:16:08.000Z",
-   "updated": null,
-   "summary": "",
-   "first": "2026-12-14T15:43:58.105Z",
-   "score": 8,
-   "reasons": [
-    "-1 source gnews-infra",
-    "+6 outage \"Outage\"",
-    "+3 major platform (kotak)",
-    "same outage as \"Kotak Bank faces major outage across India, UPI, net banking\"",
-    "covered by /blog/kotak-bank-outage-december-2026-what-to-do"
-   ],
-   "status": "duplicate",
-   "hash": "a32e1515",
-   "families": [
-    "kotak"
-   ],
-   "post": "kotak-bank-outage-december-2026-what-to-do"
-  },
-  "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMTRXczNSWkNZLW1IVlBHWGZKQTl0TmdRd1luTm9KTGJnUU1CTHA1V25fVmxOUE53ek5mUE4yMEVsM0MwWFNzWEhMM0FUdDhmSFNIOEx0XzltanpkdHZtbG0wYnhqYWtNTlNjZmhPQV95TlJYYk50Z3RmWmtuTWh3YWJlc2xmWWs4eXdqa3FzeVpHYTVCRVFPcHFJZERxY3ZGcm5QYlUwaGo0M1FQZFhR0gG0AUFVX3lxTE85RE9tQU9lRGU4VEk1dzA1TThKclhGTTF0LWZjMF85b3N6Z3BGdWtReXQzUnU2cmtwa0p6ckZkRG9Ka0dXMTZ3WG5obWN3T0hkOE9yN2JHNzBicmdOdERvY2VzbXUwM0hnUGo5alBPekYzN1o5NzlPQWNYQlUyYjI3TGhCejE2UncySjc1ZkxFV203SnNrTEFXb1NOZU9fOGswWjM0Q1FNNXY5Nm1VTmNlMVhLSQ?oc=5": {
-   "title": "Kotak Bank Outage: Suspicious Cloud Activity Halts Services",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMTRXczNSWkNZLW1IVlBHWGZKQTl0TmdRd1luTm9KTGJnUU1CTHA1V25fVmxOUE53ek5mUE4yMEVsM0MwWFNzWEhMM0FUdDhmSFNIOEx0XzltanpkdHZtbG0wYnhqYWtNTlNjZmhPQV95TlJYYk50Z3RmWmtuTWh3YWJlc2xmWWs4eXdqa3FzeVpHYTVCRVFPcHFJZERxY3ZGcm5QYlUwaGo0M1FQZFhR0gG0AUFVX3lxTE85RE9tQU9lRGU4VEk1dzA1TThKclhGTTF0LWZjMF85b3N6Z3BGdWtReXQzUnU2cmtwa0p6ckZkRG9Ka0dXMTZ3WG5obWN3T0hkOE9yN2JHNzBicmdOdERvY2VzbXUwM0hnUGo5alBPekYzN1o5NzlPQWNYQlUyYjI3TGhCejE2UncySjc1ZkxFV203SnNrTEFXb1NOZU9fOGswWjM0Q1FNNXY5Nm1VTmNlMVhLSQ?oc=5",
-   "source": "gnews-infra",
-   "topic": "online-safety",
-   "category": "outage",
-   "date": "2026-12-14T15:21:10.000Z",
-   "updated": null,
-   "summary": "",
-   "first": "2026-12-14T15:43:58.105Z",
-   "score": 8,
-   "reasons": [
-    "-1 source gnews-infra",
-    "+6 outage \"Outage\"",
-    "+3 major platform (kotak)",
-    "same outage as \"Kotak Bank faces major outage across India, UPI, net banking\"",
-    "covered by /blog/kotak-bank-outage-december-2026-what-to-do"
-   ],
-   "status": "duplicate",
-   "hash": "450bc9bd",
-   "families": [
-    "kotak"
-   ],
-   "post": "kotak-bank-outage-december-2026-what-to-do"
-  },
-  "https://news.google.com/rss/articles/CBMiekFVX3lxTE9laTVCNk1MR2hSWUFVYVEwUnRXWDFUZHRuWXg5RGs2QmtlN2hQVlZFNmxTUXRzVUlrd0FYTG1sMGpVaV9fWXZ4VS1rOVhNeVZtSEFaaGIyQjZ1MHRtcHBHY0tqdmt2Wm1tRHlhamdoNm1HRDZfbDROdHBn?oc=5": {
-   "title": "Kotak Mahindra Bank outage ends after 19 hours",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9laTVCNk1MR2hSWUFVYVEwUnRXWDFUZHRuWXg5RGs2QmtlN2hQVlZFNmxTUXRzVUlrd0FYTG1sMGpVaV9fWXZ4VS1rOVhNeVZtSEFaaGIyQjZ1MHRtcHBHY0tqdmt2Wm1tRHlhamdoNm1HRDZfbDROdHBn?oc=5",
-   "source": "gnews-infra",
-   "topic": "online-safety",
-   "category": "outage",
-   "date": "2026-12-14T15:31:28.000Z",
-   "updated": null,
-   "summary": "",
-   "first": "2026-12-14T15:43:58.105Z",
-   "score": 8,
-   "reasons": [
-    "-1 source gnews-infra",
-    "+6 outage \"outage\"",
-    "+3 major platform (kotak)",
-    "resolved or retrospective: may update an existing outage guide, never a new one",
-    "same outage as \"Kotak Bank faces major outage across India, UPI, net banking\"",
-    "covered by /blog/kotak-bank-outage-december-2026-what-to-do"
-   ],
-   "status": "duplicate",
-   "hash": "649e01d3",
-   "families": [
-    "kotak"
-   ],
-   "post": "kotak-bank-outage-december-2026-what-to-do"
   },
   "https://fortiguard.fortinet.com/psirt/FG-IR-26-297": {
    "title": "SSHole password authentication bypass (CVE-2026-123158)",
