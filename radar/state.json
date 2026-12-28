@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-28T14:16:38.597Z",
+ "lastScan": "2026-12-28T14:44:02.057Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1956,71 +1956,6 @@
    "attempts": 1,
    "slug": "vite-cve-2026-140097-sw-rpc-backdoor-what-to-do",
    "resultAt": "2026-12-14T19:55:13.752Z"
-  },
-  "https://cloud.google.com/blog/products/ai-machine-learning/how-pyltech-automated-its-project-delivery-governance-with-the-gemini-agent": {
-   "title": "How Pyl.Tech automated its project delivery governance with the Gemini agent",
-   "link": "https://cloud.google.com/blog/products/ai-machine-learning/how-pyltech-automated-its-project-delivery-governance-with-the-gemini-agent/",
-   "source": "gcloud-blog",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-14T14:00:00.000Z",
-   "updated": null,
-   "summary": "At a glance Pyl.Tech saw an estimated 6% of project margin protected in the first three weeks, by catching budget drift and scope creep early. The director of engineering saved about 8 hours a week on manual delivery tracking, timesheet chasing, and spreadsheet reconciliation. More than 20 data sour",
-   "first": "2026-12-14T14:16:40.304Z",
-   "score": 6,
-   "reasons": [
-    "-1 source gcloud-blog",
-    "+4 niche (gemini, google workspace, agent)",
-    "+2 user steps \"configure\"",
-    "+1 plans/price/availability \"price\""
-   ],
-   "status": "below",
-   "hash": "19886aec"
-  },
-  "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build": {
-   "title": "Don't let infrastructure slow down your agent build",
-   "link": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
-   "source": "claude-articles",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-14T12:00:00.000Z",
-   "updated": null,
-   "summary": "Enterprise agent projects are rarely delayed because the agent is too hard to build. More often, they are blocked on data, access, and infrastructure.",
-   "first": "2026-12-14T14:44:00.737Z",
-   "score": 6,
-   "reasons": [
-    "+1 source claude-articles",
-    "+3 niche (claude, agent)",
-    "+2 user steps \"You can\""
-   ],
-   "status": "below",
-   "hash": "26880dff"
-  },
-  "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbjhiMnk3MkVxUXRjTDFIMGFVd0xJR0NZQmg5SWU2bUs2R2xCS205SGxHX0hDMFVveGZqYXdXRG9UOHZBOHRHT0dGejZWa1FyS2RWZ2N4a1pEQ2thWHpPOTY2WWtEaVJFU3BYSDRPSEJWdlZJLTlmSjNTM2oxNEc5VzY1SllLMmJ3d2JPM1U4N1gzVWVFT25uRGM0TkxTNkgtWDNJ0gGoAUFVX3lxTE50SDlBckxsUEpWekNqc3FoTzhDWGlVTmgwaDhBVFFGdlJvTGVGcTEtWkRVUUNiaUxxUUtpY2w3LTZHS1doLWlPMmxycS1RUnVSeWdpRVJoUDl5UlZXdXoyOVlOaE45dUMzZFVJd19XNDZVSmY2WjZuMU9RVjZqR0lPUFBzLWV0Z0dkbC1ZalUzeHZOTjhQNmYtbm9aaXRweXRsX1UzeHNpSA?oc=5": {
-   "title": "Kotak Mahindra Bank outage hits UPI and net banking services",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbjhiMnk3MkVxUXRjTDFIMGFVd0xJR0NZQmg5SWU2bUs2R2xCS205SGxHX0hDMFVveGZqYXdXRG9UOHZBOHRHT0dGejZWa1FyS2RWZ2N4a1pEQ2thWHpPOTY2WWtEaVJFU3BYSDRPSEJWdlZJLTlmSjNTM2oxNEc5VzY1SllLMmJ3d2JPM1U4N1gzVWVFT25uRGM0TkxTNkgtWDNJ0gGoAUFVX3lxTE50SDlBckxsUEpWekNqc3FoTzhDWGlVTmgwaDhBVFFGdlJvTGVGcTEtWkRVUUNiaUxxUUtpY2w3LTZHS1doLWlPMmxycS1RUnVSeWdpRVJoUDl5UlZXdXoyOVlOaE45dUMzZFVJd19XNDZVSmY2WjZuMU9RVjZqR0lPUFBzLWV0Z0dkbC1ZalUzeHZOTjhQNmYtbm9aaXRweXRsX1UzeHNpSA?oc=5",
-   "source": "gnews-infra",
-   "topic": "online-safety",
-   "category": "outage",
-   "date": "2026-12-14T11:58:20.000Z",
-   "updated": null,
-   "summary": "",
-   "first": "2026-12-14T14:44:00.737Z",
-   "score": 8,
-   "reasons": [
-    "-1 source gnews-infra",
-    "+6 outage \"outage\"",
-    "+3 major platform (upi, kotak)",
-    "same outage as \"Kotak Bank faces major outage across India, UPI, net banking\"",
-    "covered by /blog/kotak-bank-outage-december-2026-what-to-do"
-   ],
-   "status": "duplicate",
-   "hash": "164a50e6",
-   "families": [
-    "upi",
-    "kotak"
-   ],
-   "post": "kotak-bank-outage-december-2026-what-to-do"
   },
   "https://status.cloud.microsoft/#2026-12-14-some-users-may-be-unable-to-access-multiple-microsoft-365-se": {
    "title": "Some users may be unable to access multiple Microsoft 365 services",
@@ -7325,23 +7260,6 @@
    "resultAt": "2026-12-25T07:45:18.106Z",
    "skipReason": "RADAR-SKIP: no material change (AirDrop certificate flaw CVE-2026-114015 is unrelated to the WhatsApp post; the CVE is already listed in /blog/apple-ios-27-3-1-zero-day-update-what-to-do)"
   },
-  "https://sentinelone.com/blog/the-best-the-worst-and-the-ugliest-in-cybersecurity-2026-edition": {
-   "title": "The Best, the Worst and the Ugliest in Cybersecurity | 2026 Edition",
-   "link": "https://www.sentinelone.com/blog/the-best-the-worst-and-the-ugliest-in-cybersecurity-2026-edition/",
-   "source": "sentinelone-blog",
-   "topic": "security-identity",
-   "category": "launch",
-   "date": "2026-12-25T14:00:00.000Z",
-   "updated": null,
-   "summary": "In advance of the new year, SentinelOne reflects on some of the most formative cyber news stories that happened in 2026.",
-   "first": "2026-12-25T14:16:41.341Z",
-   "score": -1,
-   "reasons": [
-    "-1 source sentinelone-blog"
-   ],
-   "status": "below",
-   "hash": "25505262"
-  },
   "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html": {
    "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
    "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
@@ -7681,9 +7599,11 @@
    "updated": null,
    "summary": "For decades, television has been one of the most influential technologies in our lives, bringing families together, connecting people to the world, and transforming how we experience entertainment, information, and culture. The evolution of the TV has been remarkable. From advances in display techno",
    "first": "2026-12-28T01:44:03.105Z",
-   "score": -4,
+   "score": -3,
    "reasons": [
-    "-4 customer story"
+    "+1 also on samsung-india",
+    "-4 customer story",
+    "re-scored (was -4)"
    ],
    "status": "below",
    "hash": "292d649e"
