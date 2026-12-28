@@ -2,7 +2,7 @@
  "date": "2026-12-28",
  "title": "Tech news today, 28 December 2026",
  "published": "2026-12-28T01:44:03.105Z",
- "updated": "2026-12-28T15:44:14.252Z",
+ "updated": "2026-12-28T16:44:01.816Z",
  "items": [
   {
    "id": "88997744",
@@ -455,7 +455,91 @@
    "families": [],
    "score": 4,
    "story": null
+  },
+  {
+   "id": "a9ff98a3",
+   "key": "https://bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
+   "time": "2026-12-28T15:45:22.000Z",
+   "seen": "2026-12-28T16:44:01.816Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Mistral AI discloses breach, asks users to rotate credentials",
+   "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+   "lines": [
+    "Reported by BleepingComputer: Paris-based AI company Mistral AI notified customers that attackers accessed their Vibe sandboxes in early November.",
+    "Mistral AI asks users to rotate their credentials.",
+    "IT teams with Mistral AI accounts may need to rotate credentials as the company requests."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 7,
+   "story": null
+  },
+  {
+   "id": "8ca00648",
+   "key": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+   "time": "2026-12-28T16:27:40.000Z",
+   "seen": "2026-12-28T16:44:01.816Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+   "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed by Broadcom's cybersecurity division, took place between October 10 and 16, 2026. It involved a single IP address (\"",
+   "lines": [
+    "Reported by The Hacker News: Cybersecurity researchers disclosed a campaign in which an unknown threat actor stole a LiteLLM master key and created a virtual key with a $1 million budget.",
+    "The activity took place between October 10 and 16, 2026, and involved a single IP address, according to Broadcom's cybersecurity division.",
+    "IT teams running AI infrastructure may want to review stored credentials and cloud account access."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 7,
+   "story": null
+  },
+  {
+   "id": "32969aff",
+   "key": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+   "time": "2026-12-28T16:09:24.000Z",
+   "seen": "2026-12-28T16:44:01.816Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+   "summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on December 24, 2026, involved backdoored versions 1.1.5 to 1.1.13 that run a credential stealer targeting artificial intelligence (AI) API keys, cloud credentials, SSH",
+   "lines": [
+    "Reported by The Hacker News: Unknown threat actors pushed nine malicious versions of the Python library adalflow over two hours, with a credential stealer, according to StepSecurity.",
+    "The incident took place on December 24, 2026. Backdoored versions 1.1.5 to 1.1.13 run a stealer that targets AI API keys, cloud credentials and SSH data.",
+    "The stealer can survive uninstallation, so IT teams that installed these versions may need to check systems and rotate exposed credentials."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "15 technology updates from official sources, updated hourly: Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups; Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled; Investors say OpenAI must boost revenue substant"
+ "description": "18 technology updates from official sources, updated hourly: Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups; Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled; Investors say OpenAI must boost revenue substant"
 }
