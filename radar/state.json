@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-28T17:44:04.631Z",
+ "lastScan": "2026-12-28T18:44:03.947Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -8303,6 +8303,46 @@
    ],
    "status": "below",
    "hash": "8431906"
+  },
+  "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html": {
+   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+   "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-28T17:00:39.000Z",
+   "updated": null,
+   "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started w",
+   "first": "2026-12-28T18:44:03.947Z",
+   "score": 5,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"0-Day\"",
+    "+3 major platform (iphone)",
+    "+2 exploited \"0-Day\"",
+    "+1 user data or credentials exposed",
+    "-5 not an incident report \"Recap\""
+   ],
+   "status": "below",
+   "hash": "e3d151be"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore": {
+   "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+   "link": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+   "source": "aws-ml-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-28T18:05:17.000Z",
+   "updated": null,
+   "summary": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and Splunk, with every ac",
+   "first": "2026-12-28T18:44:03.947Z",
+   "score": -2,
+   "reasons": [
+    "-3 source aws-ml-blog",
+    "+1 niche (agents)"
+   ],
+   "status": "below",
+   "hash": "33f54fa8"
   }
  },
  "devices": {
@@ -8319,11 +8359,6 @@
   }
  },
  "trendBudget": {
-  "2026-12-21": [
-   "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
-   "Amazon partners with AI assistant Instinct to roll out agentic shopping recommen",
-   "OpenAI launches Voyager, an initiative to give select corporate and research par"
-  ],
   "2026-12-22": [
    "Meta launches Muse Network, letting users' Muse agents work with those of family",
    "Palo Alto Networks, LevelBlue, TeamT5, and other cybersecurity incident response",
@@ -8341,7 +8376,8 @@
    "Google finds a year-old backdoor in Linux utility Anacron that lets local attack"
   ],
   "2026-12-27": [],
-  "2026-12-28": []
+  "2026-12-28": [],
+  "2026-12-29": []
  },
  "trends": {
   "security:google|9b7f3cfd": {
