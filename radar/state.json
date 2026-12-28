@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-28T13:17:15.794Z",
+ "lastScan": "2026-12-28T13:44:13.857Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -1956,32 +1956,6 @@
    "attempts": 1,
    "slug": "vite-cve-2026-140097-sw-rpc-backdoor-what-to-do",
    "resultAt": "2026-12-14T19:55:13.752Z"
-  },
-  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81TGpRdmMxWGR0VFJTYmE2WjZESEs1d0NkRVg5SWw5em1pYTMyb2xOMFE4MVNjeG5xWFhLdnp0R0RGOFBhVVF3ZUh2ZWdCYUJwa3ZmUE5qYngxaXB2bk1WbV96UW4yQQ?oc=5": {
-   "title": "After IndiGo chaos, Kotak Bank outage hits UPI, ATMs and net banking; what happened?",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81TGpRdmMxWGR0VFJTYmE2WjZESEs1d0NkRVg5SWw5em1pYTMyb2xOMFE4MVNjeG5xWFhLdnp0R0RGOFBhVVF3ZUh2ZWdCYUJwa3ZmUE5qYngxaXB2bk1WbV96UW4yQQ?oc=5",
-   "source": "gnews-infra",
-   "topic": "online-safety",
-   "category": "outage",
-   "date": "2026-12-14T10:34:00.000Z",
-   "updated": null,
-   "summary": "",
-   "first": "2026-12-14T13:43:58.357Z",
-   "score": 8,
-   "reasons": [
-    "-1 source gnews-infra",
-    "+6 outage \"outage\"",
-    "+3 major platform (upi, kotak)",
-    "same outage as \"Kotak Bank faces major outage across India, UPI, net banking\"",
-    "covered by /blog/kotak-bank-outage-december-2026-what-to-do"
-   ],
-   "status": "duplicate",
-   "hash": "fee97c64",
-   "families": [
-    "upi",
-    "kotak"
-   ],
-   "post": "kotak-bank-outage-december-2026-what-to-do"
   },
   "https://cloud.google.com/blog/products/ai-machine-learning/how-pyltech-automated-its-project-delivery-governance-with-the-gemini-agent": {
    "title": "How Pyl.Tech automated its project delivery governance with the Gemini agent",
@@ -8528,6 +8502,24 @@
    ],
    "status": "below",
    "hash": "50bb2ad0"
+  },
+  "https://news.samsung.com/in/editorial-reimagining-television-in-the-age-of-agentic-ai": {
+   "title": "[Editorial] Reimagining Television in the Age of Agentic AI",
+   "link": "https://news.samsung.com/in/editorial-reimagining-television-in-the-age-of-agentic-ai",
+   "source": "samsung-india",
+   "topic": "mobiles",
+   "category": "launch",
+   "date": "2026-12-28T17:46:01.000Z",
+   "updated": null,
+   "summary": "For decades, television has been one of the most influential technologies in our lives, bringing families together, connecting people to the world, and transforming how we experience entertainment, information, and culture. The evolution of the TV has been remarkable. From advances in display techno",
+   "first": "2026-12-28T13:44:13.857Z",
+   "score": -3,
+   "reasons": [
+    "+1 also on samsung-global",
+    "-4 customer story"
+   ],
+   "status": "below",
+   "hash": "292d649e"
   }
  },
  "devices": {
