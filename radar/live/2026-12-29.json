@@ -2,7 +2,7 @@
  "date": "2026-12-29",
  "title": "Tech news today, 29 December 2026",
  "published": "2026-12-28T20:44:04.062Z",
- "updated": "2026-12-29T14:44:18.622Z",
+ "updated": "2026-12-29T15:44:02.664Z",
  "items": [
   {
    "id": "18871744",
@@ -708,7 +708,63 @@
    "ai": null,
    "score": 8,
    "story": "device:vivo y32 5g"
+  },
+  {
+   "id": "b9373d87",
+   "key": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+   "time": "2026-12-29T14:00:00.000Z",
+   "seen": "2026-12-29T15:44:02.664Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Unauthorized exfiltration from a testing environment",
+   "summary": "Security teams recently identified unauthorized external access to a standalone testing environment. Here's what we know.",
+   "lines": [
+    "Security teams identified unauthorized external access to a standalone testing environment.",
+    "IT teams may want to review access controls and monitoring for non-production systems, since test environments can be reached by unauthorized parties."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Google: The Keyword",
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+   },
+   "sourceId": "google-keyword",
+   "reported": false,
+   "also": [
+    "techmeme"
+   ],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "3e02aa29",
+   "key": "https://bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach",
+   "time": "2026-12-29T15:00:16.000Z",
+   "seen": "2026-12-29T15:44:02.664Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Google confirms hackers stole Gemini 4 AI model code in breach",
+   "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
+   "lines": [
+    "Reported by BleepingComputer: Google disclosed a cybersecurity incident in which a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models.",
+    "IT and security teams may want to review protections for cloud testing environments and for source code tied to AI models."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "24 technology updates from official sources, updated hourly: Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code; Microsoft, DHL-backed delivery software firm FarEye Technologies files IPO papers with Sebi; CISA confirms SonicWall auth bypass now exploite"
+ "description": "26 technology updates from official sources, updated hourly: Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code; Microsoft, DHL-backed delivery software firm FarEye Technologies files IPO papers with Sebi; CISA confirms SonicWall auth bypass now exploite"
 }
