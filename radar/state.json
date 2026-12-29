@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-29T22:44:00.697Z",
+ "lastScan": "2026-12-29T23:44:21.095Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -2157,71 +2157,6 @@
    "attempts": 1,
    "slug": "hostile-harbor-microsoft-365-rogue-authenticator-check",
    "resultAt": "2026-12-15T21:54:37.270Z"
-  },
-  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2": {
-   "title": "Gemini Decision 2: A frontier decision model",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-   "source": "gemini-blog",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-15T21:00:00.000Z",
-   "updated": null,
-   "summary": "Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.",
-   "first": "2026-12-15T22:44:02.947Z",
-   "score": 6,
-   "reasons": [
-    "+1 source gemini-blog",
-    "+2 niche (gemini)",
-    "+2 user steps \"upgrade\"",
-    "+1 also on deepmind-blog, google-keyword"
-   ],
-   "status": "below",
-   "hash": "eccbc75e"
-  },
-  "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026": {
-   "title": "GitHub Copilot models deprecated on December 14, 2026",
-   "link": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
-   "source": "github-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-15T21:59:30.000Z",
-   "updated": null,
-   "summary": "As of December 14, 2026, we have deprecated the following models across most GitHub Copilot experiences, including Copilot Chat, inline edits, ask and agent modes, and code completions. Claude Haiku… The post GitHub Copilot models deprecated on December 14, 2026 appeared first on The GitHub Blog .",
-   "first": "2026-12-15T22:44:02.947Z",
-   "score": 11,
-   "reasons": [
-    "-1 source github-changelog",
-    "+4 niche (copilot, claude, github copilot, agent)",
-    "+1 retirement/migration",
-    "+7 M365 retirement due in 0 days",
-    "covered by /blog/github-copilot-model-deprecation-december-2026"
-   ],
-   "status": "duplicate",
-   "hash": "3e3035f2",
-   "post": "github-copilot-model-deprecation-december-2026"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-haiku-india-cris": {
-   "title": "Amazon Bedrock now supports Claude Haiku 5.5 through India geographic cross-Region inference",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-haiku-india-cris/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-15T08:00:00.000Z",
-   "updated": null,
-   "summary": "Amazon Bedrock now offers Claude Haiku 5.5 through India geographic cross-Region inference in the Asia Pacific (Mumbai) and Asia Pacific (Hyderabad) Regions. With India geographic cross-Region inference, inference requests are processed within India, helping customers in regulated industries and the",
-   "first": "2026-12-15T22:44:02.947Z",
-   "score": 7,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+3 niche (claude, agent)",
-    "+2 launch \"now supports\"",
-    "+2 user steps \"get started\"",
-    "+1 plans/price/availability \"India\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "833995ce",
-   "story": "ai:claude haiku 5.5:release"
   },
   "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/what-s-new-in-microsoft-entra-pim-just-in-time-access-for-the/ba-p/4582060": {
    "title": "What's new in Microsoft Entra PIM: just-in-time access for the teams around you",
@@ -8594,11 +8529,13 @@
    },
    "trendDay": "2026-12-30",
    "hash": "25fdb168",
-   "status": "writing",
+   "status": "published",
    "kind": "new",
    "extra": false,
    "taskAt": "2026-12-29T22:44:00.697Z",
-   "attempts": 1
+   "attempts": 1,
+   "slug": "glibc-output-charset-cve-2026-136270-su-root-patch",
+   "resultAt": "2026-12-29T22:53:53.485Z"
   }
  },
  "devices": {
