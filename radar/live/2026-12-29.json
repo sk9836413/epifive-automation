@@ -2,7 +2,7 @@
  "date": "2026-12-29",
  "title": "Tech news today, 29 December 2026",
  "published": "2026-12-28T20:44:04.062Z",
- "updated": "2026-12-29T02:44:01.571Z",
+ "updated": "2026-12-29T03:44:07.175Z",
  "items": [
   {
    "id": "18871744",
@@ -202,7 +202,35 @@
    "ai": null,
    "score": 5,
    "story": null
+  },
+  {
+   "id": "d8967b69",
+   "key": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+   "time": "2026-12-29T03:01:25.000Z",
+   "seen": "2026-12-29T03:44:07.175Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+   "summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets anyone read files inside the SOGo container without signing in, and it says the information in those files can give access to every mailbox on the server. The only release with",
+   "lines": [
+    "Reported by The Hacker News: mailcow warned that attackers are exploiting a flaw in SOGo, the webmail and calendar service that the mailcow mail server suite turns on by default.",
+    "The flaw lets anyone read files inside the SOGo container without signing in, and the information in those files can give access to every mailbox on the server.",
+    "For IT teams running mailcow, this means mailbox data on the server may be exposed to unauthenticated readers until the issue is addressed."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "7 technology updates from official sources, updated hourly: Blackboard confirms security breach behind global LMS outage; MC1609347: Microsoft 365 Education portfolio update: select offerings retirement and transition guidance; AI’s gift to workers in 2027 could be more security holes to patch."
+ "description": "8 technology updates from official sources, updated hourly: Blackboard confirms security breach behind global LMS outage; MC1609347: Microsoft 365 Education portfolio update: select offerings retirement and transition guidance; AI’s gift to workers in 2027 could be more security holes to patch."
 }
