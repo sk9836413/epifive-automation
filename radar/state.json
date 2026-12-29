@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-29T13:44:05.108Z",
+ "lastScan": "2026-12-29T14:16:43.260Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -2074,59 +2074,6 @@
    "attempts": 1,
    "slug": "netscaler-svm-cve-2026-141110-exploited-patch-now",
    "resultAt": "2026-12-15T13:25:41.644Z"
-  },
-  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE44MUU5RF9kMU5zbXFmN2xGUncyQ2EyX0hyZ2tXc25PMmNCb1pESkI1MnpwS1NKSlNZR3dGVU44djJkRHBXMXM3OE9QNlFWc0lqb0E?oc=5": {
-   "title": "Uday Kotak, founder and director of Kotak Mahindra Bank, urged Indian businesses to fight back amid AI disruption, geopolitical uncertainty and shifting global capital flows, emphasising the need to strengthen their technological, human and institutional capab",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE44MUU5RF9kMU5zbXFmN2xGUncyQ2EyX0hyZ2tXc25PMmNCb1pESkI1MnpwS1NKSlNZR3dGVU44djJkRHBXMXM3OE9QNlFWc0lqb0E?oc=5",
-   "source": "gnews-ipo",
-   "topic": "online-safety",
-   "category": "outage",
-   "date": "2026-12-15T14:15:14.000Z",
-   "updated": null,
-   "summary": "",
-   "first": "2026-12-15T14:16:38.945Z",
-   "score": 7,
-   "reasons": [
-    "-1 source gnews-ipo",
-    "+4 outage \"disruption\"",
-    "+3 major platform (kotak)",
-    "+1 scale \"global\"",
-    "same outage as \"Kotak Bank faces major outage across India, UPI, net banking\"",
-    "covered by /blog/kotak-bank-outage-december-2026-what-to-do"
-   ],
-   "status": "duplicate",
-   "hash": "3cf1323a",
-   "families": [
-    "kotak"
-   ],
-   "post": "kotak-bank-outage-december-2026-what-to-do"
-  },
-  "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNWdDOWgyYUotSm94MlNmZUc2cWFPdW9xWTA4LURMR2NKQlQ5NTQxel8tb3FNdWhPVXhmenJMcnBFNnllS2oyYzloMmpYZnA5eEtiQ0tpaDFTeTBtTmhxZ3AyY1Q0TkhxTWNtY1lvV3ZWdWVSSUMwNExyVDJFcmROVENR?oc=5": {
-   "title": "Microsoft 365 Services Hit by Network Outage in West Europe; Teams, OneDrive and SharePoint Affected",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNWdDOWgyYUotSm94MlNmZUc2cWFPdW9xWTA4LURMR2NKQlQ5NTQxel8tb3FNdWhPVXhmenJMcnBFNnllS2oyYzloMmpYZnA5eEtiQ0tpaDFTeTBtTmhxZ3AyY1Q0TkhxTWNtY1lvV3ZWdWVSSUMwNExyVDJFcmROVENR?oc=5",
-   "source": "gnews-infra",
-   "topic": "microsoft-365",
-   "category": "outage",
-   "date": "2026-12-15T11:20:00.000Z",
-   "updated": null,
-   "summary": "",
-   "first": "2026-12-15T14:16:38.945Z",
-   "score": 9,
-   "reasons": [
-    "-1 source gnews-infra",
-    "+6 outage \"Outage\"",
-    "+3 major platform (microsoft)",
-    "+1 several services (microsoft 365, teams, onedrive, sharepoint)",
-    "backlog saas-outage-plan-small-business-microsoft-365-jira-slack-down-one-page-us",
-    "covered by /blog/outlook-com-cant-send-email-ndr-december-2026"
-   ],
-   "status": "duplicate",
-   "hash": "55c1f103",
-   "families": [
-    "microsoft"
-   ],
-   "backlog": "saas-outage-plan-small-business-microsoft-365-jira-slack-down-one-page-us",
-   "post": "outlook-com-cant-send-email-ndr-december-2026"
   },
   "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html": {
    "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
@@ -8224,12 +8171,14 @@
    "updated": null,
    "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instan",
    "first": "2026-12-29T05:13:19.450Z",
-   "score": 8,
+   "score": 9,
    "reasons": [
     "+1 source thn",
     "+3 incident \"Hackers\"",
     "+2 exploited \"zero-day\"",
-    "+2 user action \"patched\""
+    "+2 user action \"patched\"",
+    "+1 also on gnews-tech",
+    "re-scored (was 8)"
    ],
    "status": "below",
    "hash": "3bfff0d5"
@@ -8362,12 +8311,14 @@
    "updated": null,
    "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
    "first": "2026-12-29T08:44:04.767Z",
-   "score": 7,
+   "score": 8,
    "reasons": [
     "+1 source bleepingcomputer",
     "+3 incident \"breach\"",
     "+2 user action \"urges customers\"",
-    "+1 category (Security)"
+    "+1 also on gnews-tech",
+    "+1 category (Security)",
+    "re-scored (was 7)"
    ],
    "status": "below",
    "hash": "4bf55975"
@@ -8667,16 +8618,18 @@
    "source": "rbi-press",
    "topic": "online-safety",
    "category": "launch",
-   "date": "2026-12-29T19:10:00.000Z",
+   "date": "2026-12-29T19:05:00.000Z",
    "updated": null,
-   "summary": "",
+   "summary": "The Reserve Bank of India (RBI) has, by an order dated December 24, 2026, imposed a monetary penalty of ₹15 lakh (Rupees Fifteen lakh only) on Shri Chatrapati Shivaji Maharaj Sahakari Bank Niyamith, Gulbarga, Karnataka (the bank) for contravention of provisions of Section 31 read with Section 56 of ",
    "first": "2026-12-29T13:44:05.108Z",
-   "score": -1,
+   "score": 0,
    "reasons": [
-    "-1 source rbi-press"
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"India\"",
+    "re-scored (was -1)"
    ],
    "status": "below",
-   "hash": "309d81ee"
+   "hash": "5c533f58"
   },
   "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64281": {
    "title": "RBI imposes monetary penalty on Sree Harihareshwara Urban Co-operative Bank Limited, Harihar, Karnataka",
@@ -8684,16 +8637,18 @@
    "source": "rbi-press",
    "topic": "online-safety",
    "category": "launch",
-   "date": "2026-12-29T19:05:00.000Z",
+   "date": "2026-12-29T19:00:00.000Z",
    "updated": null,
-   "summary": "",
+   "summary": "The Reserve Bank of India (RBI) has, by an order dated December 24, 2026, imposed a monetary penalty of ₹10 lakh (Rupees Ten lakh only) on Sree Harihareshwara Urban Co-operative Bank Limited, Harihar, Karnataka (the bank) for contravention of provisions of Section 31 read with Section 56 of the Bank",
    "first": "2026-12-29T13:44:05.108Z",
-   "score": -1,
+   "score": 0,
    "reasons": [
-    "-1 source rbi-press"
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"India\"",
+    "re-scored (was -1)"
    ],
    "status": "below",
-   "hash": "28b8a713"
+   "hash": "a732742f"
   },
   "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64280": {
    "title": "RBI imposes monetary penalty on Aroodh Jyoti Pattana Sahakara Bank Niyamitha, Athani, Karnataka",
@@ -8703,14 +8658,16 @@
    "category": "launch",
    "date": "2026-12-29T18:55:00.000Z",
    "updated": null,
-   "summary": "",
+   "summary": "The Reserve Bank of India (RBI) has, by an order dated December 24, 2026, imposed a monetary penalty of ₹5 lakh (Rupees Five lakh only) on Aroodh Jyoti Pattana Sahakara Bank Niyamitha, Athani, Karnataka (the bank) for contravention of provisions of Section 31 read with Section 56 of the Banking Regu",
    "first": "2026-12-29T13:44:05.108Z",
-   "score": -1,
+   "score": 0,
    "reasons": [
-    "-1 source rbi-press"
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"India\"",
+    "re-scored (was -1)"
    ],
    "status": "below",
-   "hash": "affe9119"
+   "hash": "5e11d8d7"
   },
   "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64279": {
    "title": "RBI imposes monetary penalty on The Belagavi District Central Co-operative Bank Ltd., Karnataka",
@@ -8720,14 +8677,85 @@
    "category": "launch",
    "date": "2026-12-29T18:50:00.000Z",
    "updated": null,
-   "summary": "",
+   "summary": "The Reserve Bank of India (RBI) has, by an order dated December 24, 2026, imposed a monetary penalty of ₹35 lakh (Rupees Thirty five lakh only) on The Belagavi District Central Co-operative Bank Ltd., Karnataka (the bank) for contravention of provisions of Section 20 read with Section 56 of the Bank",
    "first": "2026-12-29T13:44:05.108Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"India\"",
+    "re-scored (was -1)"
+   ],
+   "status": "below",
+   "hash": "c32d3491"
+  },
+  "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment": {
+   "title": "Unauthorized exfiltration from a testing environment",
+   "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+   "source": "google-keyword",
+   "topic": "how-to-tips",
+   "category": "launch",
+   "date": "2026-12-29T14:00:00.000Z",
+   "updated": null,
+   "summary": "Security teams recently identified unauthorized external access to a standalone testing environment. Here's what we know.",
+   "first": "2026-12-29T14:16:43.260Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "bb0bb7c9"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64283": {
+   "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 30, 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64283",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-29T19:10:00.000Z",
+   "updated": null,
+   "summary": "On a review of current and evolving liquidity conditions, it has been decided to conduct a Variable Rate Repo (VRR) auction on Wednesday, December 30, 2026, as under: Sl. No. Notified Amount (₹ crore) Tenor (day) Window Timing Date of Reversal 1 1,50,000 14 09:30 AM to 10:00 AM January 13, 2027 (Wed",
+   "first": "2026-12-29T14:16:43.260Z",
    "score": -1,
    "reasons": [
     "-1 source rbi-press"
    ],
    "status": "below",
-   "hash": "7c8866c4"
+   "hash": "19d47e93"
+  },
+  "https://salesforce.com/blog/accessibility-by-design-governance": {
+   "title": "Accessible by Design: Using Governance, Collaboration, and AI to Sustain Inclusivity",
+   "link": "https://www.salesforce.com/blog/accessibility-by-design-governance/",
+   "source": "salesforce-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-29T14:00:00.000Z",
+   "updated": null,
+   "summary": "A design that is accessible on launch day can stop being accessible by the next release: a new custom component does not follow the conventions, a seasonal update changes behavior, or an AI…",
+   "first": "2026-12-29T14:16:43.260Z",
+   "score": -3,
+   "reasons": [
+    "-1 source salesforce-blog",
+    "+2 launch \"launch\"",
+    "-4 customer story"
+   ],
+   "status": "below",
+   "hash": "afb2091e"
+  },
+  "https://salesforce.com/blog/small-business/linkedin-newsletter-tips-your-startups": {
+   "title": "How to Spin Up a LinkedIn Newsletter for Your Startup (And Make it Awesome)",
+   "link": "https://www.salesforce.com/blog/small-business/linkedin-newsletter-tips-your-startups/",
+   "source": "salesforce-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-29T14:00:00.000Z",
+   "updated": null,
+   "summary": "A LinkedIn newsletter puts your best ideas in front of people who asked to hear from you — here's how to start one this week.",
+   "first": "2026-12-29T14:16:43.260Z",
+   "score": 1,
+   "reasons": [
+    "-1 source salesforce-blog",
+    "+2 user steps \"How to\""
+   ],
+   "status": "below",
+   "hash": "ba877f20"
   }
  },
  "devices": {
