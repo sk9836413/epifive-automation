@@ -2,7 +2,7 @@
  "date": "2026-12-29",
  "title": "Tech news today, 29 December 2026",
  "published": "2026-12-28T20:44:04.062Z",
- "updated": "2026-12-29T08:44:04.767Z",
+ "updated": "2026-12-29T09:44:01.222Z",
  "items": [
   {
    "id": "18871744",
@@ -404,7 +404,70 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "8c27f4e1",
+   "key": "https://bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks",
+   "time": "2026-12-29T09:16:32.000Z",
+   "seen": "2026-12-29T09:44:01.222Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "CISA confirms SonicWall auth bypass now exploited in attacks",
+   "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
+   "lines": [
+    "Reported by BleepingComputer: The US Cybersecurity and Infrastructure Security Agency (CISA) confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks.",
+    "CISA ordered federal agencies to secure their systems by Thursday.",
+    "IT teams running SonicWall products may want to confirm that the patch is applied, since the flaw is already being used in attacks."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": "sonicwall-sma1000-auth-bypass-cve-2026-152654-patch",
+   "device": null,
+   "ai": null,
+   "score": 9,
+   "story": null
+  },
+  {
+   "id": "10153621",
+   "key": "https://gsmarena.com/oppo_reno17_series_launches_january_7_here_are_some_camera_samples-news-76091.php",
+   "time": "2026-12-29T09:24:38.000Z",
+   "seen": "2026-12-29T09:44:01.222Z",
+   "kind": "device",
+   "tier": 2,
+   "headline": "Oppo Reno17 series launches January 7. Here are some camera samples",
+   "summary": "Oppo has announced that it will be launching its Reno17 series in India on January 7. This will include the Reno17 as well as the Reno17c. We have been using the Reno17 for some time, and here are some sample images from the cameras. The Reno17 has a quad 50MP camera system, with each of the main, ultra-wide, telephoto, and front camera featuring a 50MP sensor capable of 4K video. Starting with the main camera, we have a 50MP Sony LYT-600 sensor with f1.8 aperture and OIS. Here are some samples from that camera. Main camera samples Next, we have the 50MP...",
+   "lines": [
+    "Reported by GSMArena news: Oppo will launch its Reno17 series in India on January 7, including the Reno17 and Reno17c.",
+    "The Reno17 has a quad 50MP camera system, with the main, ultra-wide, telephoto and front cameras each using a 50MP sensor capable of 4K video.",
+    "The main camera uses a 50MP Sony LYT-600 sensor with f1.8 aperture and OIS.",
+    "Business users comparing phones for work may find the camera details useful, though the report covers only camera features."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "GSMArena news",
+    "url": "https://www.gsmarena.com/oppo_reno17_series_launches_january_7_here_are_some_camera_samples-news-76091.php"
+   },
+   "sourceId": "gsmarena-news",
+   "sourceMax": 3,
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": {
+    "model": "Oppo Reno17",
+    "brand": "OPPO",
+    "category": "phone",
+    "key": "oppo reno17"
+   },
+   "ai": null,
+   "score": 7,
+   "story": "device:oppo reno17"
   }
  ],
- "description": "14 technology updates from official sources, updated hourly: Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers; Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One; Hackers Breached Ansible Galaxy and Planted Code Targe"
+ "description": "16 technology updates from official sources, updated hourly: CISA confirms SonicWall auth bypass now exploited in attacks; Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers; Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still U"
 }

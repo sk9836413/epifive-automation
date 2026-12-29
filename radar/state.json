@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-29T08:44:04.767Z",
+ "lastScan": "2026-12-29T09:44:01.222Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -2019,31 +2019,6 @@
    "attempts": 1,
    "update": "progress",
    "resultAt": "2026-12-15T00:53:25.379Z"
-  },
-  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZUFIby1yeloxN0szd3ozVVg5R1ZaVElzV3BOWGd5YXBOdjk1RWxIQzZ2SWk5bW1HeURla0VtR1JHbUs3aDZrNUg4MTlaSlhxV0pZSzI0WHktVHdlM1VOTlo2WGYxVWF4N2Z5VDYzY1M3THlfS2JKSmwzQ1V3QUZodWtBZV9keWZsOGNnTm04UFYtNHJxNEFjOTVZZnBxZWNWZkFDdWFId3NqMEXSAbABQVVfeXFMTV9vR3VyNmtpRkdnS28zMnNNdS1OQkl6blhtZW9UbTk3czBtUGtxQTF0ZWNxbEdHLTFCeFBxTmhLaFYtX0UyNjNHejh5N2NxM281Q1FDU2kyRG5pbDVDOENPbkVsd0VOaS0yQ3NGQnZkbjNOZTNXbXVDbG41czZEQlhkT3QxT2tId1NwdUhIcHp4Q2s3NmxwRWpFSG5ma2JqRG14dnNNQVJ6Ny1iblVZVXY?oc=5": {
-   "title": "Kotak Mahindra Bank outage hits services after cloud alert",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZUFIby1yeloxN0szd3ozVVg5R1ZaVElzV3BOWGd5YXBOdjk1RWxIQzZ2SWk5bW1HeURla0VtR1JHbUs3aDZrNUg4MTlaSlhxV0pZSzI0WHktVHdlM1VOTlo2WGYxVWF4N2Z5VDYzY1M3THlfS2JKSmwzQ1V3QUZodWtBZV9keWZsOGNnTm04UFYtNHJxNEFjOTVZZnBxZWNWZkFDdWFId3NqMEXSAbABQVVfeXFMTV9vR3VyNmtpRkdnS28zMnNNdS1OQkl6blhtZW9UbTk3czBtUGtxQTF0ZWNxbEdHLTFCeFBxTmhLaFYtX0UyNjNHejh5N2NxM281Q1FDU2kyRG5pbDVDOENPbkVsd0VOaS0yQ3NGQnZkbjNOZTNXbXVDbG41czZEQlhkT3QxT2tId1NwdUhIcHp4Q2s3NmxwRWpFSG5ma2JqRG14dnNNQVJ6Ny1iblVZVXY?oc=5",
-   "source": "gnews-infra",
-   "topic": "online-safety",
-   "category": "outage",
-   "date": "2026-12-14T15:42:01.000Z",
-   "updated": null,
-   "summary": "",
-   "first": "2026-12-15T09:43:57.729Z",
-   "score": 8,
-   "reasons": [
-    "-1 source gnews-infra",
-    "+6 outage \"outage\"",
-    "+3 major platform (kotak)",
-    "same outage as \"Kotak Bank faces major outage across India, UPI, net banking\"",
-    "covered by /blog/kotak-bank-outage-december-2026-what-to-do"
-   ],
-   "status": "duplicate",
-   "hash": "b8750aad",
-   "families": [
-    "kotak"
-   ],
-   "post": "kotak-bank-outage-december-2026-what-to-do"
   },
   "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html": {
    "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
@@ -8430,6 +8405,51 @@
    "reasons": [],
    "status": "below",
    "hash": "579b66c9"
+  },
+  "https://bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks": {
+   "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-29T09:16:32.000Z",
+   "updated": null,
+   "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
+   "first": "2026-12-29T09:44:01.222Z",
+   "score": 9,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+3 incident \"flaw\"",
+    "+2 exploited \"exploited\"",
+    "+2 user action \"patched\"",
+    "+1 category (Security)",
+    "covered by /blog/sonicwall-sma1000-auth-bypass-cve-2026-152654-patch"
+   ],
+   "status": "writing",
+   "hash": "16ffe830",
+   "post": "sonicwall-sma1000-auth-bypass-cve-2026-152654-patch",
+   "kind": "update",
+   "extra": false,
+   "taskAt": "2026-12-29T09:44:01.222Z",
+   "attempts": 1
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64273": {
+   "title": "Result of Yield/Price Based Auction of State Government Securities",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64273",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-29T15:05:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-29T09:44:01.222Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"Price\""
+   ],
+   "status": "below",
+   "hash": "f1e5d665"
   }
  },
  "devices": {
