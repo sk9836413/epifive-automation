@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-29T17:44:02.361Z",
+ "lastScan": "2026-12-29T18:44:03.660Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -2157,64 +2157,6 @@
    "attempts": 1,
    "slug": "hostile-harbor-microsoft-365-rogue-authenticator-check",
    "resultAt": "2026-12-15T21:54:37.270Z"
-  },
-  "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4": {
-   "title": "Introducing Lyria 4 in Google Flow Music",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
-   "source": "google-keyword",
-   "topic": "how-to-tips",
-   "category": "launch",
-   "date": "2026-12-15T18:00:00.000Z",
-   "updated": null,
-   "summary": "Lyria 4 launches in Google Flow Music with precise editing, audio references, stem separation, lyric translation, and more.",
-   "first": "2026-12-15T18:43:57.812Z",
-   "score": 11,
-   "reasons": [
-    "+2 launch \"Introducing\"",
-    "+1 launch in the headline",
-    "+1 trending: Techmeme top headline, Ars Technica"
-   ],
-   "status": "parked",
-   "hash": "5a68de20",
-   "trending": {
-    "key": "milestone:google",
-    "titles": [
-     "Google announces Lyria 4 music AI with more \"creative control\"",
-     "Google launches Lyria 4, a music generation model that plans a timestamped song outline before rendering audio and lets users edit one section or instrument"
-    ],
-    "links": [
-     "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
-     "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
-    ],
-    "outlets": [
-     "Ars Technica"
-    ],
-    "techmeme": true
-   },
-   "trendDay": "2026-12-16",
-   "parkedAt": "2026-12-15T19:44:07.159Z"
-  },
-  "https://sec.okta.com/articles/2026/12/apache-http-server-vulnerabilities-cve-2026-130807-advisory": {
-   "title": "Apache HTTP Server Vulnerabilities (CVE-2026-130807 / 2.4.72 Advisory)",
-   "link": "https://sec.okta.com/articles/2026/12/apache-http-server-vulnerabilities-cve-2026-130807-advisory/",
-   "source": "okta-security",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-15T00:00:00.000Z",
-   "updated": null,
-   "summary": "On December 9, 2026, the Apache Software Foundation published a security advisory regarding 14 vulnerabilities fixed in Apache HTTP Server 2.4.72. Read on for Okta's response.",
-   "first": "2026-12-15T18:43:57.812Z",
-   "score": 6,
-   "reasons": [
-    "-1 source okta-security",
-    "+2 vulnerability \"Vulnerabilities\"",
-    "+3 major platform (okta)",
-    "+2 user action \"Advisory\"",
-    "covered by /blog/apache-http-server-http2-rce-cve-2026-119618-patch"
-   ],
-   "status": "duplicate",
-   "hash": "8d78acfa",
-   "post": "apache-http-server-http2-rce-cve-2026-119618-patch"
   },
   "https://claude.com/resources/articles/claude-science-easier-to-use-and-share": {
    "title": "Making Claude Science easier to use and share",
@@ -8583,6 +8525,69 @@
    ],
    "status": "below",
    "hash": "e775a3"
+  },
+  "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026": {
+   "title": "60 of our biggest announcements in 2026",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "source": "gemini-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-29T15:00:00.000Z",
+   "updated": null,
+   "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+   "first": "2026-12-29T18:44:03.660Z",
+   "score": 7,
+   "reasons": [
+    "+1 source gemini-blog",
+    "+3 niche (gemini, pixel)",
+    "+2 launch \"launches\"",
+    "+1 also on google-keyword"
+   ],
+   "status": "below",
+   "hash": "6f6ab83d"
+  },
+  "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026": {
+   "title": "The latest AI news we announced in December 2026",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "source": "gemini-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-29T15:00:00.000Z",
+   "updated": null,
+   "summary": "Here are Google’s latest AI updates from December 2026",
+   "first": "2026-12-29T18:44:03.660Z",
+   "score": 2,
+   "reasons": [
+    "+1 source gemini-blog",
+    "+1 also on google-keyword"
+   ],
+   "status": "below",
+   "hash": "4ae13be6"
+  },
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbmlYdkZudWRaVVJNVmxkc1BYaTNNeWZDSjI5MXgtSnplSnktajlsRHZjekVMYVRqR3hybm5xN2hpcDBod3NMWGZiZEl4X0JKZjlFbHNVRFpTV0FEU2dua3RZbFVaQU5PRDdnQ2F0a3pvbmU4TUdPZEU2U0tadXBQTk9DZW1fYXZxX3FTaWl0T0xnNlU1ZF91RlR2MF9oZzJENlN0Q0hBajlCeGw1QWpB?oc=5": {
+   "title": "Microsoft 365 Hit by Network Outage, Users Unable to Access Multiple Services",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbmlYdkZudWRaVVJNVmxkc1BYaTNNeWZDSjI5MXgtSnplSnktajlsRHZjekVMYVRqR3hybm5xN2hpcDBod3NMWGZiZEl4X0JKZjlFbHNVRFpTV0FEU2dua3RZbFVaQU5PRDdnQ2F0a3pvbmU4TUdPZEU2U0tadXBQTk9DZW1fYXZxX3FTaWl0T0xnNlU1ZF91RlR2MF9oZzJENlN0Q0hBajlCeGw1QWpB?oc=5",
+   "source": "gnews-infra",
+   "topic": "microsoft-365",
+   "category": "outage",
+   "date": "2026-12-29T14:39:05.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-29T18:44:03.660Z",
+   "score": 9,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"Outage\"",
+    "+3 major platform (microsoft)",
+    "backlog saas-outage-plan-small-business-microsoft-365-jira-slack-down-one-page-us",
+    "+1 autocomplete (9)"
+   ],
+   "status": "below",
+   "hash": "2b0c3b4a",
+   "families": [
+    "microsoft"
+   ],
+   "backlog": "saas-outage-plan-small-business-microsoft-365-jira-slack-down-one-page-us"
   }
  },
  "devices": {
@@ -8599,12 +8604,6 @@
   }
  },
  "trendBudget": {
-  "2026-12-22": [
-   "Meta launches Muse Network, letting users' Muse agents work with those of family",
-   "Palo Alto Networks, LevelBlue, TeamT5, and other cybersecurity incident response",
-   "Turn ideas into physical objects with Claude 3D Builds",
-   "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak"
-  ],
   "2026-12-23": [
    "Anthropic says its OSS Scanner initiative has enrolled 594 open-source projects "
   ],
@@ -8619,7 +8618,8 @@
   "2026-12-28": [],
   "2026-12-29": [
    "Rein Security says it was able to manipulate Amazon's Health AI assistant to ide"
-  ]
+  ],
+  "2026-12-30": []
  },
  "trends": {
   "security:google|9b7f3cfd": {
