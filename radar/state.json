@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-29T06:44:02.886Z",
+ "lastScan": "2026-12-29T07:44:03.113Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -2019,53 +2019,6 @@
    "attempts": 1,
    "update": "progress",
    "resultAt": "2026-12-15T00:53:25.379Z"
-  },
-  "https://bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info": {
-   "title": "Barnes & Noble discloses data breach exposing customer info",
-   "link": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-15T07:29:12.000Z",
-   "updated": null,
-   "summary": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]",
-   "first": "2026-12-15T07:43:58.001Z",
-   "score": 6,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+3 incident \"breach\"",
-    "+1 user data or credentials exposed",
-    "+1 category (Security)"
-   ],
-   "status": "below",
-   "hash": "6ed5feea"
-  },
-  "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMEp0Z3loTmQ1Rk1qYU1YOG5JUEZhMlpCQTdQSGtKbmtZUXA1NjNSWFZPU3RHbWowOWNyVEd6dzdpRExLenNTRHRYczIxaWpFQ1RHM090Q3htRXAyajl1Wk9WWWtjendWVlEtRnNBa2g5Y3p4aWFyWGFMUFh3NUszODFscWkxeEloTkNEWHhIR1lUcGktdW4xbHZLM01NeDZLcHROMHpoVUJoV25aVTJoVNIBtgFBVV95cUxPOFVWVXVCdG9DZWgzZmNrczhFNzlxUnBrSHd4V3pyLXdSRjlYNjBDb3JtQ2hGbVN2YkR0ODEtSmdseFppQi1ZSnhOb3hDMlVCQ05md2JzTHQ5WlFWLWo5ZFJGRDJYcHduVGRxQnp5dVdxa0xXeXA4c2U2WXBJTDJrbi03bll1V2FoSXFaRnFYc1hKT0NRendjcmdSZEFqUWJiUHBDRWZ6akFzbHotNU5nYWVvRmNZZw?oc=5": {
-   "title": "Kotak Bank outage disrupts UPI, ATMs and banking services across India",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMEp0Z3loTmQ1Rk1qYU1YOG5JUEZhMlpCQTdQSGtKbmtZUXA1NjNSWFZPU3RHbWowOWNyVEd6dzdpRExLenNTRHRYczIxaWpFQ1RHM090Q3htRXAyajl1Wk9WWWtjendWVlEtRnNBa2g5Y3p4aWFyWGFMUFh3NUszODFscWkxeEloTkNEWHhIR1lUcGktdW4xbHZLM01NeDZLcHROMHpoVUJoV25aVTJoVNIBtgFBVV95cUxPOFVWVXVCdG9DZWgzZmNrczhFNzlxUnBrSHd4V3pyLXdSRjlYNjBDb3JtQ2hGbVN2YkR0ODEtSmdseFppQi1ZSnhOb3hDMlVCQ05md2JzTHQ5WlFWLWo5ZFJGRDJYcHduVGRxQnp5dVdxa0xXeXA4c2U2WXBJTDJrbi03bll1V2FoSXFaRnFYc1hKT0NRendjcmdSZEFqUWJiUHBDRWZ6akFzbHotNU5nYWVvRmNZZw?oc=5",
-   "source": "gnews-infra",
-   "topic": "online-safety",
-   "category": "outage",
-   "date": "2026-12-15T07:38:42.000Z",
-   "updated": null,
-   "summary": "",
-   "first": "2026-12-15T07:43:58.001Z",
-   "score": 9,
-   "reasons": [
-    "-1 source gnews-infra",
-    "+6 outage \"outage\"",
-    "+3 major platform (upi, kotak)",
-    "+1 scale \"across India\"",
-    "same outage as \"Kotak Bank faces major outage across India, UPI, net banking\"",
-    "covered by /blog/kotak-bank-outage-december-2026-what-to-do"
-   ],
-   "status": "duplicate",
-   "hash": "7f0d3fda",
-   "families": [
-    "upi",
-    "kotak"
-   ],
-   "post": "kotak-bank-outage-december-2026-what-to-do"
   },
   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZUFIby1yeloxN0szd3ozVVg5R1ZaVElzV3BOWGd5YXBOdjk1RWxIQzZ2SWk5bW1HeURla0VtR1JHbUs3aDZrNUg4MTlaSlhxV0pZSzI0WHktVHdlM1VOTlo2WGYxVWF4N2Z5VDYzY1M3THlfS2JKSmwzQ1V3QUZodWtBZV9keWZsOGNnTm04UFYtNHJxNEFjOTVZZnBxZWNWZkFDdWFId3NqMEXSAbABQVVfeXFMTV9vR3VyNmtpRkdnS28zMnNNdS1OQkl6blhtZW9UbTk3czBtUGtxQTF0ZWNxbEdHLTFCeFBxTmhLaFYtX0UyNjNHejh5N2NxM281Q1FDU2kyRG5pbDVDOENPbkVsd0VOaS0yQ3NGQnZkbjNOZTNXbXVDbG41czZEQlhkT3QxT2tId1NwdUhIcHp4Q2s3NmxwRWpFSG5ma2JqRG14dnNNQVJ6Ny1iblVZVXY?oc=5": {
    "title": "Kotak Mahindra Bank outage hits services after cloud alert",
