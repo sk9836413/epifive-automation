@@ -2,7 +2,7 @@
  "date": "2026-12-29",
  "title": "Tech news today, 29 December 2026",
  "published": "2026-12-28T20:44:04.062Z",
- "updated": "2026-12-29T03:44:07.175Z",
+ "updated": "2026-12-29T05:13:19.450Z",
  "items": [
   {
    "id": "18871744",
@@ -230,7 +230,151 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "6444a55b",
+   "key": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+   "time": "2026-12-29T04:18:04.000Z",
+   "seen": "2026-12-29T05:13:19.450Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+   "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,\" the company said in an update. \"Hosted instances are all patched and show no evidence of",
+   "lines": [
+    "Reported by The Hacker News: Halo said it is seeing limited exploitation of a newly disclosed critical security flaw in its HaloPSA Professional Services Automation platform.",
+    "Halo said exploitation of the zero-day, published yesterday, has been observed in some unpatched self-hosted instances.",
+    "Halo said its hosted instances are all patched.",
+    "Teams running self-hosted HaloPSA should confirm whether their servers have the fix applied."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 8,
+   "story": null
+  },
+  {
+   "id": "6cf32472",
+   "key": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+   "time": "2026-12-29T04:07:44.000Z",
+   "seen": "2026-12-29T05:13:19.450Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+   "summary": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There is no public evidence that anyone has used the key to push a fake update. The developers left the key in place on",
+   "lines": [
+    "Reported by The Hacker News: Lantern, a nonprofit VPN built to get around internet censorship, kept signing its Android app on its own download channel with a key exposed in its December breach.",
+    "A test build released Sunday still carries that signature, a check by The Hacker News confirmed.",
+    "There is no public evidence that anyone has used the key to push a fake update.",
+    "IT teams that allow Lantern builds from direct downloads may want to verify app signatures before installing."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 8,
+   "story": null
+  },
+  {
+   "id": "58daf600",
+   "key": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+   "time": "2026-12-29T03:17:05.000Z",
+   "seen": "2026-12-29T05:13:19.450Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+   "summary": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday. The last of the uploads queries Galaxy's database for users' GitHub OAuth tokens, the access keys created when someone signs in to Galaxy with a GitHub account.",
+   "lines": [
+    "Reported by The Hacker News: Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, StepSecurity said.",
+    "The last of the uploads queries Galaxy's database for users' GitHub OAuth tokens.",
+    "GitHub OAuth tokens are the access keys created when someone signs in to Galaxy with a GitHub account.",
+    "IT teams that pull Ansible collections from Galaxy should review the collections they use and consider accounts that signed in with GitHub."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 8,
+   "story": null
+  },
+  {
+   "id": "4b7d2ccd",
+   "key": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+   "time": "2026-12-29T03:48:40.000Z",
+   "seen": "2026-12-29T05:13:19.450Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+   "summary": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of them: rotate every credential configured through the service, even at organizations the company has not contacted. The service stores secrets that",
+   "lines": [
+    "Reported by The Hacker News: An attacker broke into Citrix Endpoint Management (CEM), a cloud service companies use to manage employee devices, and copied customer data last Thursday, Citrix said Monday.",
+    "The theft affected some customers, but Citrix advises all customers to rotate every credential configured through the service, even if the company has not contacted them.",
+    "Admins who use CEM should plan to rotate credentials configured in the service."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 6,
+   "story": null
+  },
+  {
+   "id": "45e9d404",
+   "key": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+   "time": "2026-12-29T03:36:54.000Z",
+   "seen": "2026-12-29T05:13:19.450Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+   "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 and 25.0.15, went out today and address seven vulnerabilities, two of them rated critical. The company is aware of a small number of targeted attacks and has not",
+   "lines": [
+    "Reported by The Hacker News: PaperCut released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers.",
+    "The updates, versions 26.0.8 and 25.0.15, address seven vulnerabilities, two of them rated critical.",
+    "PaperCut said it is aware of a small number of targeted attacks.",
+    "IT teams running PaperCut NG or MF, especially on internet-facing servers, should apply the updates."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 5,
+   "story": null
   }
  ],
- "description": "8 technology updates from official sources, updated hourly: Blackboard confirms security breach behind global LMS outage; MC1609347: Microsoft 365 Education portfolio update: select offerings retirement and transition guidance; AI’s gift to workers in 2027 could be more security holes to patch."
+ "description": "13 technology updates from official sources, updated hourly: Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers; Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One; Hackers Breached Ansible Galaxy and Planted Code Targe"
 }

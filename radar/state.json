@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-29T04:24:07.487Z",
+ "lastScan": "2026-12-29T05:13:19.450Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -2019,32 +2019,6 @@
    "attempts": 1,
    "update": "progress",
    "resultAt": "2026-12-15T00:53:25.379Z"
-  },
-  "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUEhHVmdOVkQ4WkdjMHo1QzZDMGNQM3U4WF8wUlpJd0FCblJ6bFN2UEw0amlYQkNCVFhlcmhvb3pycEw1RHAtcHJlY19SLVVGZnM1X2FxQzc2a1o4MWRlVVp2STJKSmd5U1hsYTdwcndxOXotNk9pWWJlTmxZTy1OQ2MyamxyaG9ZZkVaZGMtZFNtLTRPaFNPMG82NUdmalFYaUE?oc=5": {
-   "title": "Microsoft 365 Hit by Network Outage, Users Unable to Access Multiple Services",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUEhHVmdOVkQ4WkdjMHo1QzZDMGNQM3U4WF8wUlpJd0FCblJ6bFN2UEw0amlYQkNCVFhlcmhvb3pycEw1RHAtcHJlY19SLVVGZnM1X2FxQzc2a1o4MWRlVVp2STJKSmd5U1hsYTdwcndxOXotNk9pWWJlTmxZTy1OQ2MyamxyaG9ZZkVaZGMtZFNtLTRPaFNPMG82NUdmalFYaUE?oc=5",
-   "source": "gnews-infra",
-   "topic": "microsoft-365",
-   "category": "outage",
-   "date": "2026-12-15T01:36:55.000Z",
-   "updated": null,
-   "summary": "",
-   "first": "2026-12-15T04:43:54.917Z",
-   "score": 8,
-   "reasons": [
-    "-1 source gnews-infra",
-    "+6 outage \"Outage\"",
-    "+3 major platform (microsoft)",
-    "backlog saas-outage-plan-small-business-microsoft-365-jira-slack-down-one-page-us",
-    "covered by /blog/outlook-com-cant-send-email-ndr-december-2026"
-   ],
-   "status": "duplicate",
-   "hash": "2b0c3b4a",
-   "families": [
-    "microsoft"
-   ],
-   "backlog": "saas-outage-plan-small-business-microsoft-365-jira-slack-down-one-page-us",
-   "post": "outlook-com-cant-send-email-ndr-december-2026"
   },
   "https://bloomberg.com/news/articles/2026-12-15/openai-vows-to-help-australia-s-defenses-as-cyberattacks-drag-on": {
    "title": "OpenAI pledges to help Australia fight cyberattacks, offering its most advanced security models, and reviewing hackers' use of models from OpenAI and other labs",
@@ -8399,6 +8373,129 @@
    ],
    "status": "below",
    "hash": "8f92bbaa"
+  },
+  "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html": {
+   "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+   "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-29T04:18:04.000Z",
+   "updated": null,
+   "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instan",
+   "first": "2026-12-29T05:13:19.450Z",
+   "score": 8,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"Hackers\"",
+    "+2 exploited \"zero-day\"",
+    "+2 user action \"patched\""
+   ],
+   "status": "below",
+   "hash": "3bfff0d5"
+  },
+  "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html": {
+   "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+   "link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-29T04:07:44.000Z",
+   "updated": null,
+   "summary": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There is no public evidence ",
+   "first": "2026-12-29T05:13:19.450Z",
+   "score": 8,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"Breach\"",
+    "+3 major platform (android)",
+    "+1 user data or credentials exposed"
+   ],
+   "status": "below",
+   "hash": "a27cb884"
+  },
+  "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html": {
+   "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+   "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-29T03:48:40.000Z",
+   "updated": null,
+   "summary": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of them: rotate every credential configured through the ",
+   "first": "2026-12-29T05:13:19.450Z",
+   "score": 6,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"Hacker\"",
+    "+2 user action \"rotate\"",
+    "covered by /blog/password-manager-pro-vs-pam360-differences"
+   ],
+   "status": "duplicate",
+   "hash": "68e4d841",
+   "post": "password-manager-pro-vs-pam360-differences"
+  },
+  "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html": {
+   "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+   "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-29T03:36:54.000Z",
+   "updated": null,
+   "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 and 25.0.15, went out today and address seven vulnerabilities, two of ",
+   "first": "2026-12-29T05:13:19.450Z",
+   "score": 5,
+   "reasons": [
+    "+1 source thn",
+    "+2 vulnerability \"Flaws\"",
+    "+2 user action \"Patches\""
+   ],
+   "status": "below",
+   "hash": "7c787418"
+  },
+  "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html": {
+   "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+   "link": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-29T03:17:05.000Z",
+   "updated": null,
+   "summary": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday. The last of the uploads queries Galaxy's database for users' GitHub",
+   "first": "2026-12-29T05:13:19.450Z",
+   "score": 8,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"Hackers\"",
+    "+3 major platform (github)",
+    "+1 user data or credentials exposed"
+   ],
+   "status": "below",
+   "hash": "b8b6c75a"
+  },
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMUlQaEtCaTlwNE1NOFp5bmlydkFGZTN3WFY1NnVINDBfanlCUkg2ZmdlVEQzRnJDY3RlOTMwYlE2Yy1pY3laNTI1Qml6T3g0M2d5MVhDWlhjR21KcVFuQ2owRFkwLXJ6VUlzQkd0SXFkdXA4ZjZKZjNPV2RjLUN0MWhkMDA0M0hqTFNNakJYMmw?oc=5": {
+   "title": "HDFC Bank Outage Exposes Hidden Risks in Digital Payments",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMUlQaEtCaTlwNE1NOFp5bmlydkFGZTN3WFY1NnVINDBfanlCUkg2ZmdlVEQzRnJDY3RlOTMwYlE2Yy1pY3laNTI1Qml6T3g0M2d5MVhDWlhjR21KcVFuQ2owRFkwLXJ6VUlzQkd0SXFkdXA4ZjZKZjNPV2RjLUN0MWhkMDA0M0hqTFNNakJYMmw?oc=5",
+   "source": "gnews-infra",
+   "topic": "online-safety",
+   "category": "outage",
+   "date": "2026-12-28T13:36:38.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-29T05:13:19.450Z",
+   "score": 9,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"Outage\"",
+    "+3 major platform (hdfc)",
+    "+1 autocomplete (9)"
+   ],
+   "status": "below",
+   "hash": "57fcd3f8",
+   "families": [
+    "hdfc"
+   ]
   }
  },
  "devices": {
