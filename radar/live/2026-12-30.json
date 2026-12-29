@@ -2,7 +2,7 @@
  "date": "2026-12-30",
  "title": "Tech news today, 30 December 2026",
  "published": "2026-12-29T18:44:03.660Z",
- "updated": "2026-12-29T20:42:41.879Z",
+ "updated": "2026-12-29T21:44:02.539Z",
  "items": [
   {
    "id": "4ada43d4",
@@ -272,7 +272,36 @@
    "ai": null,
    "score": 9,
    "story": null
+  },
+  {
+   "id": "46220d04",
+   "key": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-blue-green-encryption-changes",
+   "time": "2026-12-29T17:00:13.000Z",
+   "seen": "2026-12-29T21:44:02.539Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Amazon RDS Blue/Green Deployments now support changing database encryption with minimal downtime",
+   "summary": "Amazon Relational Database Service (Amazon RDS) Blue/Green Deployments now support encrypting the green environment with a different AWS Key Management Service (KMS) key than the blue environment. You can use this to encrypt an unencrypted database with an AWS managed key or a customer managed key, or to change an encrypted database from one KMS key to another. Previously, changing the encryption configuration of a production database meant taking a snapshot and restoring it with a different KMS key, which required extended downtime and manual coordination. Now you can create a Blue/Green deployment with your target KMS key, let the green environment stay in sync with the blue environment th",
+   "lines": [
+    "Amazon RDS Blue/Green Deployments now support encrypting the green environment with a different AWS Key Management Service (KMS) key than the blue environment.",
+    "The feature lets users encrypt an unencrypted database with an AWS managed key or a customer managed key, or change an encrypted database from one KMS key to another.",
+    "Previously, changing encryption on a production database required a snapshot and restore with a different KMS key, which meant extended downtime and manual coordination. IT teams can now make this change with minimal downtime."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "AWS What's New",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-blue-green-encryption-changes/"
+   },
+   "sourceId": "aws-whats-new",
+   "sourceMax": 6,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "9 technology updates from official sources, updated hourly: Filing: SpaceX seeks FCC approval to launch Lunarlink, a 605-satellite constellation to provide communication services for operations on and near the moon; Experts call the Google hack the first publicly known code theft from a leading AI c"
+ "description": "10 technology updates from official sources, updated hourly: Filing: SpaceX seeks FCC approval to launch Lunarlink, a 605-satellite constellation to provide communication services for operations on and near the moon; Experts call the Google hack the first publicly known code theft from a leading AI "
 }

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-29T20:42:41.879Z",
+ "lastScan": "2026-12-29T21:44:02.539Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -2157,29 +2157,6 @@
    "attempts": 1,
    "slug": "hostile-harbor-microsoft-365-rogue-authenticator-check",
    "resultAt": "2026-12-15T21:54:37.270Z"
-  },
-  "https://ai.google.dev/gemini-api/docs/changelog#2026-12-15-gemini-decision-2-gemini-decision-2": {
-   "title": "Gemini Decision 2 (gemini-decision-2)",
-   "link": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-15-gemini-decision-2-gemini-decision-2",
-   "source": "gemini-api-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-15T12:00:00.000Z",
-   "updated": null,
-   "summary": "Released Gemini Decision 2 alongside Gemini Decision 1 on the Decisions API (v1beta). Gemini Decision 2 evaluates text, images, video, audio, and PDFs with zero output tokens, returning yes/no (noul) probabilities across [0, 1] and score confidence that reflects how tightly predictions cluster aroun",
-   "first": "2026-12-15T21:44:00.000Z",
-   "score": 4,
-   "reasons": [
-    "+2 niche (gemini)",
-    "+2 user steps \"migration\"",
-    "+1 plans/price/availability \"Pricing\"",
-    "-1 in /news 2026-12-04-nginx-windows-boot-autopatch-finesse",
-    "covered by /blog/gemini-api-tool-retrieval-set-up"
-   ],
-   "status": "duplicate",
-   "hash": "d36778f6",
-   "news": "2026-12-04-nginx-windows-boot-autopatch-finesse",
-   "post": "gemini-api-tool-retrieval-set-up"
   },
   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2": {
    "title": "Gemini Decision 2: A frontier decision model",
@@ -6012,23 +5989,6 @@
    "status": "below",
    "hash": "9978027b"
   },
-  "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors": {
-   "title": "Secret scanning adds Anthropic and Baseten detectors",
-   "link": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
-   "source": "github-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-26T20:43:11.000Z",
-   "updated": null,
-   "summary": "This update expands secret scanning's detection coverage: The post Secret scanning adds Anthropic and Baseten detectors appeared first on The GitHub Blog .",
-   "first": "2026-12-26T21:44:02.047Z",
-   "score": -1,
-   "reasons": [
-    "-1 source github-changelog"
-   ],
-   "status": "below",
-   "hash": "c930f6d9"
-  },
   "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini": {
    "title": "Dedicated cryptanalysis safeguards for Gemini",
    "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
@@ -8551,6 +8511,43 @@
    ],
    "status": "below",
    "hash": "8616b250"
+  },
+  "https://intel.com/content/www/us/en/newsroom/news/client-computing/the-best-employee-experiences-start-with-technology-that-works-together.html": {
+   "title": "Best Experiences Start with Technology That Works",
+   "link": "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/the-best-employee-experiences-start-with-technology-that-works-together.html",
+   "source": "intel-newsroom",
+   "topic": "laptops-hardware",
+   "category": "launch",
+   "date": null,
+   "updated": null,
+   "summary": "Client Computing",
+   "first": "2026-12-29T21:44:02.539Z",
+   "score": -1,
+   "reasons": [
+    "-1 source intel-newsroom"
+   ],
+   "status": "below",
+   "hash": "81a9c14c"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-blue-green-encryption-changes": {
+   "title": "Amazon RDS Blue/Green Deployments now support changing database encryption with minimal downtime",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-blue-green-encryption-changes/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-29T17:00:13.000Z",
+   "updated": null,
+   "summary": "Amazon Relational Database Service (Amazon RDS) Blue/Green Deployments now support encrypting the green environment with a different AWS Key Management Service (KMS) key than the blue environment. You can use this to encrypt an unencrypted database with an AWS managed key or a customer managed key, ",
+   "first": "2026-12-29T21:44:02.539Z",
+   "score": 3,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now support\"",
+    "+2 user steps \"You can\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "c73c8cf7"
   }
  },
  "devices": {
