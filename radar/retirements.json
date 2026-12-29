@@ -1,45 +1,13 @@
 {
- "generated": "2026-12-28T21:56:48.179Z",
+ "generated": "2026-12-29T03:57:38.370Z",
  "about": "Microsoft 365 / Azure / GitHub retirements for https://www.epifive.com/microsoft-365-retirements. Built by radar/retirements.mjs from official notices; see that file for sources and date rules.",
  "sources": {
-  "message-center": 103,
+  "message-center": 104,
   "azure": 80,
   "github": 3
  },
  "errors": [],
  "items": [
-  {
-   "id": "AZ565393",
-   "source": "azure-updates",
-   "product": "azure",
-   "title": "Azure VPN Client for Linux (Preview) will be retired on August 31, 2026",
-   "date": "2026-08-31",
-   "precision": "day",
-   "dateText": "Retirement: Azure VPN Client for Linux (Preview) will be retired on August 31, 2026",
-   "dateBasis": "stated",
-   "affected": "Customers using Virtual WAN, VPN Gateway.",
-   "action": "Recommended action: To help ensure uninterrupted connectivity, transition your Azure VPN Gateway Point-to-Site (P2S) configuration to support alternative Linux VPN clients and distribute said clients to users before September 1, 2026.",
-   "url": "https://azure.microsoft.com/en-us/updates?id=565393",
-   "published": "2026-06-10T16:15:16.386Z",
-   "guide": null,
-   "firstSeen": "2026-11-19T04:58:43.152Z"
-  },
-  {
-   "id": "MC1421920",
-   "source": "message-center",
-   "product": "copilot",
-   "title": "Surveys agent retirement and transition to Copilot in Microsoft Forms",
-   "date": "2026-08-31",
-   "precision": "day",
-   "dateText": "Retirement completion: Surveys agent is no longer available for new users as of August 31, 2026 (removed from Agent Store)",
-   "dateBasis": "stated",
-   "affected": "All users who currently use the Surveys agent in Microsoft 365 Copilot",
-   "url": "https://admin.microsoft.com/#/MessageCenter/:/messages/MC1421920",
-   "mirror": "https://mc.merill.net/message/MC1421920",
-   "published": "2026-07-09T21:37:15Z",
-   "guide": null,
-   "firstSeen": "2026-11-19T04:58:43.152Z"
-  },
   {
    "id": "AZ568661",
    "source": "azure-updates",
@@ -2746,6 +2714,22 @@
    "published": "2026-12-15T00:50:53Z",
    "guide": null,
    "firstSeen": "2026-12-16T03:05:21.139Z"
+  },
+  {
+   "id": "MC1609347",
+   "source": "message-center",
+   "product": "microsoft-365",
+   "title": "Microsoft 365 Education portfolio update: select offerings retirement and transition guidance",
+   "date": "2027-05-01",
+   "precision": "day",
+   "dateText": "May 1, 2027: Office 365 A1 end of sale.",
+   "dateBasis": "stated",
+   "affected": "Affected offerings can't be bought, renewed, or extended after these dates. Users need replacement licenses to keep access. Storage is based on total paid licenses and assigned as a pool to the organizations' tenant.",
+   "url": "https://admin.microsoft.com/#/MessageCenter/:/messages/MC1609347",
+   "mirror": "https://mc.merill.net/message/MC1609347",
+   "published": "2026-12-29T01:50:34Z",
+   "guide": null,
+   "firstSeen": "2026-12-29T03:57:38.370Z"
   },
   {
    "id": "AZ548497",
