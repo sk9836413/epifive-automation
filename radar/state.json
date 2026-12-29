@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-29T14:16:43.260Z",
+ "lastScan": "2026-12-29T14:44:18.622Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -8579,11 +8579,13 @@
    "updated": null,
    "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called BunkerBuster and tracked as CVE-2026-157642, needs its own fix, separate",
    "first": "2026-12-29T13:16:59.647Z",
-   "score": 5,
+   "score": 6,
    "reasons": [
     "+1 source thn",
     "+2 vulnerability \"Flaw\"",
-    "+2 user action \"fix\""
+    "+2 user action \"fix\"",
+    "+1 also on gnews-tech",
+    "re-scored (was 5)"
    ],
    "status": "below",
    "hash": "313054c9"
@@ -8846,6 +8848,33 @@
    "date": "2026-12-29T00:50:32.000Z",
    "score": 11,
    "ref": "https://ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b?token=7c110fc0-0ca1-4912-9081-4922bc14786f&syn-25a6b1a6=1"
+  },
+  "security:citrix|8fbf5de7": {
+   "first": "2026-12-29T08:14:58.000Z",
+   "decision": "radar duplicate",
+   "key": "security:citrix",
+   "title": "Citrix discloses breach, urges customers to rotate credentials",
+   "titles": [
+    "Citrix discloses breach, urges customers to rotate credentials"
+   ],
+   "links": [
+    "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdGZ3VXZXS3pTVnhkWnpIY2tuc2h3MXVSamJzRDFzeXNCU09meEttTzVfNjR4SDdNelB2WjFubDEwOFI0Q0VJNXpwLXNzekJyc2MyNmQ1ZVBLWEhwNGktNzNld05Fc3MtVEdCZnFOOHEtVy1MMGdGVXNvTzJnSld3OUg3bFdVMlNhYTd0MWc0bjlTOE9hUVRTaHlERGFEdUJvbHdjY3kxd2tjaU9oN2lZNU9BWngzSkFvR1A3QWxza9IBxAFBVV95cUxQblE3YWFXUTlJcnFDTGU2QXNFUjZqTEVMLXM5a3B6Y2dYc1FucnlsTGhjMldGNTZmUlRqd1AtTlhLaU9TTUFHLWVwRjBZbHg3ajdvemtPWDliLURGRjNIbTJyUlFSdEhRTjNXWEdqWVQ5d2FualZPVDI5RTV3cVA2UFJDVi1ueUhkNTZJM1BBNmpaaGJ4SUVvQVpQZ1hHdmJlRUprRGtqM1lJVUJkVnluQk1FWkJqLUpEbGFhVDRoUVZNTzlJ?oc=5"
+   ],
+   "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+   "outlets": [
+    "BleepingComputer",
+    "The Hacker News",
+    "SecurityWeek"
+   ],
+   "techmeme": false,
+   "category": "incident",
+   "topic": "security-identity",
+   "parkOnly": false,
+   "last": "2026-12-29T08:14:58.000Z",
+   "date": "2026-12-29T08:14:58.000Z",
+   "score": 11,
+   "ref": "https://bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach"
   }
  },
  "missedCheck": {
