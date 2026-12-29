@@ -1,0 +1,42 @@
+# Read only: where the channel's YouTube views come from, month by month, and its best Shorts. Changes nothing.
+name: Channel health
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  health:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          cat > h.mjs <<'J'
+          const e = process.env;
+          const t = (await (await fetch('https://oauth2.googleapis.com/token', { method: 'POST', body: new URLSearchParams({ client_id: e.YT_CLIENT_ID, client_secret: e.YT_CLIENT_SECRET, refresh_token: e.YT_REFRESH_TOKEN, grant_type: 'refresh_token' }) })).json()).access_token;
+          const g = async (u) => (await fetch(u, { headers: { Authorization: `Bearer ${t}` } })).json();
+          const q = async (o) => { const j = await g('https://youtubeanalytics.googleapis.com/v2/reports?' + new URLSearchParams({ ids: 'channel==MINE', ...o })); return j.error ? [[j.error.message]] : j.rows || []; };
+          const D = 'https://www.googleapis.com/youtube/v3';
+          const day = (n) => new Date(Date.now() - n * 864e5).toISOString().slice(0, 10);
+          const ch = (await g(`${D}/channels?part=contentDetails,statistics,snippet&mine=true`)).items[0];
+          console.log('HEALTH', ch.snippet.title, 'created', ch.snippet.publishedAt.slice(0, 10));
+          const vids = []; let page = '';
+          do { const p = await g(`${D}/playlistItems?part=contentDetails&maxResults=50&playlistId=${ch.contentDetails.relatedPlaylists.uploads}${page && '&pageToken=' + page}`);
+            const v = await g(`${D}/videos?part=snippet,statistics,status&id=${p.items.map((x) => x.contentDetails.videoId).join(',')}`); vids.push(...v.items); page = p.nextPageToken || ''; } while (page && vids.length < 600);
+          const pub = vids.filter((x) => x.status.privacyStatus === 'public');
+          const later = vids.filter((x) => x.status.publishAt && x.status.privacyStatus === 'private');
+          console.log('SCHEDULED', later.length); for (const x of later) console.log('  ', x.status.publishAt, x.snippet.title.slice(0, 60));
+          const med = (a) => a.sort((x, y) => x - y)[a.length >> 1];
+          const m = {}; for (const x of pub) (m[x.snippet.publishedAt.slice(0, 7)] ||= []).push(+x.statistics.viewCount || 0);
+          for (const k of Object.keys(m).sort()) { const a = m[k]; console.log('MONTH', k, 'videos', a.length, 'avg', Math.round(a.reduce((s, x) => s + x, 0) / a.length), 'median', med(a), 'best', Math.max(...a)); }
+          for (const [a, b] of [[90, 61], [60, 31], [30, 17], [16, 3]]) { const r = { startDate: day(a), endDate: day(b) };
+            const [tot, src] = await Promise.all([q({ ...r, metrics: 'views,engagedViews,averageViewPercentage,averageViewDuration' }), q({ ...r, dimensions: 'insightTrafficSourceType', metrics: 'views', sort: '-views' })]);
+            console.log('SOURCES', r.startDate, r.endDate, 'views/engaged/avg%/avgsec', JSON.stringify(tot[0]), src.slice(0, 6).map((x) => x.join(':')).join(' ')); }
+          const n = new Map(vids.map((x) => [x.id, x]));
+          const show = (r) => console.log('  ', r.slice(1).map((x) => Math.round(x)).join(' / '), n.get(r[0])?.snippet.publishedAt.slice(0, 10), (n.get(r[0])?.snippet.title || r[0]).slice(0, 60));
+          console.log('TOP 60 days: views / engaged / avg% / avg sec'); (await q({ startDate: day(60), endDate: day(2), dimensions: 'video', metrics: 'views,engagedViews,averageViewPercentage,averageViewDuration', sort: '-views', maxResults: '12' })).forEach(show);
+          J
+          node h.mjs
