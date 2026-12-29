@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-29T01:44:03.185Z",
+ "lastScan": "2026-12-29T02:44:01.571Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -2019,62 +2019,6 @@
    "attempts": 1,
    "update": "progress",
    "resultAt": "2026-12-15T00:53:25.379Z"
-  },
-  "https://microsoft.com/microsoft-365/roadmap?id=583088": {
-   "title": "Microsoft Copilot (Microsoft 365): AI in SharePoint",
-   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583088",
-   "source": "m365-roadmap",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-15T00:07:57.000Z",
-   "updated": "2026-12-15T00:07:57.000Z",
-   "summary": "AI in SharePoint transforms how teams build solutions, publish content, and organize information using AI. With AI in SharePoint, you start with intent, describe it in natural language, and move directly to working solutions that reflect how your business actually operates. This is a multi‑turn, col",
-   "first": "2026-12-15T01:44:06.889Z",
-   "score": -1,
-   "reasons": [
-    "-1 source m365-roadmap",
-    "+4 niche (copilot, microsoft 365, sharepoint)",
-    "-4 category (In development, General Availability, DoD)",
-    "backlog sharepoint-restore-deleted-site",
-    "covered by /blog/business-central-microsoft-365-integration"
-   ],
-   "status": "duplicate",
-   "hash": "1e5972f4",
-   "backlog": "sharepoint-restore-deleted-site",
-   "post": "business-central-microsoft-365-integration"
-  },
-  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQXQ3M3J1TDNkNkZoeUhJelpSTkt6TVlGTUNUOVF0NWdPYlhSdVNMU2JxVnRDMGMzLTYzZ1F6T3lwcXFnRGl6aEQtYUZIdnVBZkQ0enJ2a0laUVFrX0o2MVg4VWJWS2ZtMGZlZHRaeU16T2QxU1RPQVBfNWZ5bEtQektGQlZnWFNu?oc=5": {
-   "title": "Apple indefinitely delays launch of some AI-powered smartwatch features, Bloomberg News reports",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQXQ3M3J1TDNkNkZoeUhJelpSTkt6TVlGTUNUOVF0NWdPYlhSdVNMU2JxVnRDMGMzLTYzZ1F6T3lwcXFnRGl6aEQtYUZIdnVBZkQ0enJ2a0laUVFrX0o2MVg4VWJWS2ZtMGZlZHRaeU16T2QxU1RPQVBfNWZ5bEtQektGQlZnWFNu?oc=5",
-   "source": "gnews-tech",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-14T21:08:38.000Z",
-   "summary": "",
-   "first": "2026-12-15T02:32:21.104Z",
-   "score": 11,
-   "reasons": [
-    "+1 trending: Reuters, Bloomberg, WSJ"
-   ],
-   "trending": {
-    "key": "milestone:apple",
-    "titles": [
-     "Apple indefinitely delays launch of some AI-powered smartwatch features, Bloomberg News reports"
-    ],
-    "links": [
-     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQXQ3M3J1TDNkNkZoeUhJelpSTkt6TVlGTUNUOVF0NWdPYlhSdVNMU2JxVnRDMGMzLTYzZ1F6T3lwcXFnRGl6aEQtYUZIdnVBZkQ0enJ2a0laUVFrX0o2MVg4VWJWS2ZtMGZlZHRaeU16T2QxU1RPQVBfNWZ5bEtQektGQlZnWFNu?oc=5"
-    ],
-    "outlets": [
-     "Reuters",
-     "Bloomberg",
-     "WSJ"
-    ],
-    "techmeme": false
-   },
-   "trendDay": "2026-12-15",
-   "hash": "8e1c6bfc",
-   "status": "parked",
-   "parkedAt": "2026-12-15T02:32:21.104Z"
   },
   "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUEhHVmdOVkQ4WkdjMHo1QzZDMGNQM3U4WF8wUlpJd0FCblJ6bFN2UEw0amlYQkNCVFhlcmhvb3pycEw1RHAtcHJlY19SLVVGZnM1X2FxQzc2a1o4MWRlVVp2STJKSmd5U1hsYTdwcndxOXotNk9pWWJlTmxZTy1OQ2MyamxyaG9ZZkVaZGMtZFNtLTRPaFNPMG82NUdmalFYaUE?oc=5": {
    "title": "Microsoft 365 Hit by Network Outage, Users Unable to Access Multiple Services",
@@ -8411,11 +8355,33 @@
    },
    "trendDay": "2026-12-29",
    "hash": "196712b2",
-   "status": "writing",
+   "status": "skipped",
    "kind": "new",
    "extra": false,
    "taskAt": "2026-12-29T01:44:03.185Z",
-   "attempts": 1
+   "attempts": 1,
+   "resultAt": "2026-12-29T01:46:23.424Z",
+   "skipReason": "RADAR-SKIP: news only (paywalled FT report, no primary source found, Amazon already fixed it, nothing concrete for readers to do)"
+  },
+  "https://mc.merill.net/message/MC1609347": {
+   "title": "MC1609347: Microsoft 365 Education portfolio update: select offerings retirement and transition guidance",
+   "link": "https://mc.merill.net/message/MC1609347",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-29T01:51:49.000Z",
+   "updated": null,
+   "summary": "Microsoft 365 Education is retiring select offerings like Office 365 A1 and free Exchange Online for Alumni by January 1, 2028. Institutions must review licenses, confirm renewal dates, and plan transitions. Rollout begins January 2028, completing by January 2029, with no identified compliance issue",
+   "first": "2026-12-29T02:44:01.571Z",
+   "score": 3,
+   "reasons": [
+    "-2 source mc-merill",
+    "+3 niche (microsoft 365, exchange)",
+    "+1 plans/price/availability \"free\"",
+    "+1 retirement/migration"
+   ],
+   "status": "below",
+   "hash": "675c506f"
   }
  },
  "devices": {
