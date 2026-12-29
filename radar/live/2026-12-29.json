@@ -2,7 +2,7 @@
  "date": "2026-12-29",
  "title": "Tech news today, 29 December 2026",
  "published": "2026-12-28T20:44:04.062Z",
- "updated": "2026-12-29T15:44:02.664Z",
+ "updated": "2026-12-29T16:44:03.087Z",
  "items": [
   {
    "id": "18871744",
@@ -758,6 +758,36 @@
    },
    "sourceId": "bleepingcomputer",
    "reported": true,
+   "also": [
+    "Engadget"
+   ],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "670ef88a",
+   "key": "https://sophos.com/en-us/security-advisories/sophos-sa-20261118-nginx2root",
+   "time": "2026-12-29T00:00:00.000Z",
+   "seen": "2026-12-29T16:44:03.087Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Advisory: NGINX Vulnerabilities - nginx2root (CVE-2026-123007 and others)",
+   "summary": "Severity: Informational CVE: CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-121810, CVE-2026-113425 First Published: Wed, 18 Nov 2026 16:55:00 GMT Updated: Tue, 29 Dec 2026 00:00:00 GMT Publication ID: sophos-sa-20261118-nginx2root Article Version: 6",
+   "lines": [
+    "Sophos published a security advisory on NGINX vulnerabilities, called nginx2root, listing five CVEs including CVE-2026-123007. The advisory's severity is rated Informational.",
+    "The advisory was first published on November 18, 2026 and updated on December 29, 2026.",
+    "IT teams that run NGINX may want to review the advisory and its listed CVEs to assess their exposure."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Sophos Security Advisories",
+    "url": "https://www.sophos.com/en-us/security-advisories/sophos-sa-20261118-nginx2root"
+   },
+   "sourceId": "sophos-advisories",
+   "reported": false,
    "also": [],
    "post": null,
    "device": null,
@@ -766,5 +796,5 @@
    "story": null
   }
  ],
- "description": "26 technology updates from official sources, updated hourly: Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code; Microsoft, DHL-backed delivery software firm FarEye Technologies files IPO papers with Sebi; CISA confirms SonicWall auth bypass now exploite"
+ "description": "27 technology updates from official sources, updated hourly: Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code; Microsoft, DHL-backed delivery software firm FarEye Technologies files IPO papers with Sebi; CISA confirms SonicWall auth bypass now exploite"
 }
