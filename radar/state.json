@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-29T18:44:03.660Z",
+ "lastScan": "2026-12-29T19:44:02.532Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -8588,6 +8588,25 @@
     "microsoft"
    ],
    "backlog": "saas-outage-plan-small-business-microsoft-365-jira-slack-down-one-page-us"
+  },
+  "https://salesforce.com/blog/datablazer-monthly-roundup": {
+   "title": "Datablazer Roundup: December",
+   "link": "https://www.salesforce.com/blog/datablazer-monthly-roundup/",
+   "source": "salesforce-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-29T18:29:17.000Z",
+   "updated": null,
+   "summary": "Datablazers priced it, profiled it, and questioned it so you can build smarter. This month's community picks, plus Agent Memory news and Zero Copy for Microsoft Fabric OneLake.",
+   "first": "2026-12-29T19:44:02.532Z",
+   "score": 2,
+   "reasons": [
+    "-1 source salesforce-blog",
+    "+1 niche (agent)",
+    "+2 user steps \"you can\""
+   ],
+   "status": "below",
+   "hash": "b9625b07"
   }
  },
  "devices": {
@@ -8626,7 +8645,7 @@
    "first": "2026-12-25T05:46:00.000Z",
    "decision": "queued",
    "key": "security:google",
-   "title": "Google says its cloud-testing environment breach happened over Christmas and there is no sign of model tampering or unauthorized access to user or training data",
+   "title": "Experts call the Google hack the first publicly known code theft from a leading AI company; it was disclosed days after Mistral announced a \"security incident\"",
    "titles": [
     "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
     "Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10",
@@ -8634,7 +8653,8 @@
     "Google confirms hackers stole Gemini 4 AI model code in breach",
     "Google says an attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code",
     "Google says its cloud-testing environment breach happened over Christmas and there is no sign of model tampering or unauthorized access to user or training data",
-    "Google says an attacker used a flaw involving an employee credential to steal \"copies of code\" from Gemini 4 Hydrogen and Carbon models in a testing environment"
+    "Google says an attacker used a flaw involving an employee credential to steal \"copies of code\" from Gemini 4 Hydrogen and Carbon models in a testing environment",
+    "Experts call the Google hack the first publicly known code theft from a leading AI company; it was disclosed days after Mistral announced a \"security incident\""
    ],
    "links": [
     "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
@@ -8642,10 +8662,12 @@
     "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUkNVb1RJdXhFdUM5Z0ZheUVJekV6c2ZVeVJoU1hDYXdmNmVuNmxiTDM5X1Blb2JtRk5RSkpwQ3EwdjBkcHF2Q1hHSVBCTXl0MktHLVNwSzMwV3lNNHNqcGJDQXl2RnU0dXZ2UWIzUjY0T2tVd0Z0M3lnd1VoRlJKdjBaM3JHTTU2R3dhd2lTNEk1OXduQy1MUlRaQVFqbnJxLVdhaGZ2TjVtRVQ2UjdCQlRXaEhaVHVZUDluTEpR?oc=5",
     "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
     "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-    "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code"
+    "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code",
+    "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/"
    ],
-   "link": "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code",
+   "link": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
    "outlets": [
+    "Reuters",
     "Bloomberg",
     "BleepingComputer"
    ],
@@ -8653,9 +8675,9 @@
    "category": "incident",
    "topic": "security-identity",
    "parkOnly": false,
-   "last": "2026-12-29T16:05:00.000Z",
-   "date": "2026-12-29T16:05:00.000Z",
-   "score": 11,
+   "last": "2026-12-29T18:55:01.000Z",
+   "date": "2026-12-29T18:55:01.000Z",
+   "score": 12,
    "ref": "https://bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux"
   },
   "security:amazon|196712b2": {

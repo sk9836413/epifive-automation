@@ -2,7 +2,7 @@
  "date": "2026-12-30",
  "title": "Tech news today, 30 December 2026",
  "published": "2026-12-29T18:44:03.660Z",
- "updated": "2026-12-29T18:44:03.660Z",
+ "updated": "2026-12-29T19:44:02.532Z",
  "items": [
   {
    "id": "4ada43d4",
@@ -183,7 +183,68 @@
    "ai": null,
    "score": 5,
    "story": null
+  },
+  {
+   "id": "229d81c8",
+   "key": "https://reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29",
+   "time": "2026-12-29T18:55:01.000Z",
+   "seen": "2026-12-29T19:44:02.532Z",
+   "kind": "trending",
+   "topic": "milestone",
+   "tier": 2,
+   "trending": true,
+   "trendKey": "milestone:google",
+   "techmeme": true,
+   "headline": "Experts call the Google hack the first publicly known code theft from a leading AI company; it was disclosed days after Mistral announced a \"security incident\"",
+   "summary": "A hacker stole software code from two of Google's widely available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon …",
+   "lines": [
+    "Reported by Reuters: A hacker stole software code from two of Google's widely available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon.",
+    "Experts call it the first publicly known code theft from a leading AI company. It was disclosed days after Mistral announced a \"security incident.\"",
+    "For IT teams and business users, the report shows that the code behind AI models can be a target of theft, which bears on how AI vendors are evaluated."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Reuters",
+    "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/"
+   },
+   "sourceId": "techmeme",
+   "sourceMax": 4,
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 10,
+   "story": "trend:milestone:google"
+  },
+  {
+   "id": "70130888",
+   "key": "https://bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent",
+   "time": "2026-12-29T19:17:32.000Z",
+   "seen": "2026-12-29T19:44:02.532Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+   "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+   "lines": [
+    "Reported by BleepingComputer: A critical vulnerability, CVE-2026-81735, in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks.",
+    "The flaw lets attackers execute commands without authentication.",
+    "IT teams that run UI-TARS should check whether it is deployed in their environment and assess their exposure to this vulnerability."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "6 technology updates from official sources, updated hourly: Filing: SpaceX seeks FCC approval to launch Lunarlink, a 605-satellite constellation to provide communication services for operations on and near the moon; Microsoft 365 Hit by Network Outage, Users Unable to Access Multiple Services; 60 of"
+ "description": "8 technology updates from official sources, updated hourly: Filing: SpaceX seeks FCC approval to launch Lunarlink, a 605-satellite constellation to provide communication services for operations on and near the moon; Experts call the Google hack the first publicly known code theft from a leading AI c"
 }
