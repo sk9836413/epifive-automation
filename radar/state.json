@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-29T09:44:01.222Z",
+ "lastScan": "2026-12-29T10:44:02.836Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -6495,25 +6495,6 @@
    "status": "below",
    "hash": "9978027b"
   },
-  "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html": {
-   "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-   "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-26T08:47:44.000Z",
-   "updated": null,
-   "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain p",
-   "first": "2026-12-26T09:44:05.428Z",
-   "score": 5,
-   "reasons": [
-    "+1 source thn",
-    "+3 incident \"Breach\"",
-    "+1 user data or credentials exposed"
-   ],
-   "status": "below",
-   "hash": "763776e"
-  },
   "https://intel.com/content/www/us/en/newsroom/news/client-computing/the-best-employee-experiences-start-with-technology-that-works-together.html": {
    "title": "Best Experiences Start with Technology That Works",
    "link": "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/the-best-employee-experiences-start-with-technology-that-works-together.html",
@@ -8425,13 +8406,15 @@
     "+1 category (Security)",
     "covered by /blog/sonicwall-sma1000-auth-bypass-cve-2026-152654-patch"
    ],
-   "status": "writing",
+   "status": "updated",
    "hash": "16ffe830",
    "post": "sonicwall-sma1000-auth-bypass-cve-2026-152654-patch",
    "kind": "update",
    "extra": false,
    "taskAt": "2026-12-29T09:44:01.222Z",
-   "attempts": 1
+   "attempts": 1,
+   "slug": "sonicwall-sma1000-auth-bypass-cve-2026-152654-patch",
+   "resultAt": "2026-12-29T09:55:37.437Z"
   },
   "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64273": {
    "title": "Result of Yield/Price Based Auction of State Government Securities",
@@ -8450,6 +8433,80 @@
    ],
    "status": "below",
    "hash": "f1e5d665"
+  },
+  "https://medianama.com/2026/12/223-indian-express-data-breach-users-exposed": {
+   "title": "Indian Express hit by data breach, phone numbers and email IDs of users exposed",
+   "link": "https://www.medianama.com/2026/12/223-indian-express-data-breach-users-exposed/",
+   "source": "medianama",
+   "topic": "online-safety",
+   "category": "incident",
+   "date": "2026-12-29T10:15:21.000Z",
+   "updated": null,
+   "summary": "Nearly a month after an API breach, The Indian Express warned readers that hackers may have accessed their email addresses and phone numbers. Why did it take long to notify them? The post Indian Express hit by data breach, phone numbers and email IDs of users exposed appeared first on MEDIANAMA .",
+   "first": "2026-12-29T10:44:02.836Z",
+   "score": 5,
+   "reasons": [
+    "+1 source medianama",
+    "+3 incident \"breach\"",
+    "+1 user data or credentials exposed"
+   ],
+   "status": "below",
+   "hash": "12825828"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64275": {
+   "title": "Government Sponsored Schemes – Implementation",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64275",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-29T16:05:00.000Z",
+   "updated": null,
+   "summary": "The Reserve Bank of India has, from time to time, issued guidelines/instructions to banks on the implementation of various Government Sponsored Schemes. These instructions are contained in multiple circulars/master circulars issued at different points in time. With a view to improving ease of refere",
+   "first": "2026-12-29T10:44:02.836Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"India\""
+   ],
+   "status": "below",
+   "hash": "ecb3ae0d"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64274": {
+   "title": "RBI issues Amendment Directions for Reserve Bank of India (Undertaking of Financial Services) Directions, 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64274",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-29T16:00:00.000Z",
+   "updated": null,
+   "summary": "Under Section O.3, Chapter IV of the Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Directions, 2025 , Nominated banks are authorized to function as Special Category Clients (SCC) at the India International Bullion Exchange (IIBX). 2. In light of the International Finan",
+   "first": "2026-12-29T10:44:02.836Z",
+   "score": 1,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 niche (exchange)",
+    "+1 plans/price/availability \"India\""
+   ],
+   "status": "below",
+   "hash": "49d4e0a2"
+  },
+  "https://elevenlabs.io/blog/ai-human-handoff": {
+   "title": "How AI agent handoff to human works in ElevenAgents",
+   "link": "https://elevenlabs.io/blog/ai-human-handoff",
+   "source": "elevenlabs-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-28T12:00:00.000Z",
+   "updated": null,
+   "summary": "Make every AI agent handoff to human simple. Set clear transfer rules, brief your team with warm transfers, and track escalations with ElevenAgents.",
+   "first": "2026-12-29T10:44:02.836Z",
+   "score": -1,
+   "reasons": [
+    "-2 source elevenlabs-blog",
+    "+1 niche (agent)"
+   ],
+   "status": "below",
+   "hash": "d1486e2f"
   }
  },
  "devices": {
