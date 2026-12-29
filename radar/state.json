@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-29T21:44:02.539Z",
+ "lastScan": "2026-12-29T22:44:00.697Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -8548,6 +8548,57 @@
    ],
    "status": "below",
    "hash": "c73c8cf7"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org": {
+   "title": "Amazon EC2 supports Organizations and OUs in Allowed AMIs",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-29T19:50:00.000Z",
+   "updated": null,
+   "summary": "Amazon EC2 now allows customers to stamp their organization path onto Amazon Machine Images (AMIs), and use that path in Allowed AMIs to allowlist AMIs from an organization or organizational units (OUs). This makes it easy to enforce AMI governance at scale through a single configuration instead of ",
+   "first": "2026-12-29T22:44:00.697Z",
+   "score": 1,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 user steps \"turn on\"",
+    "+1 plans/price/availability \"Region\""
+   ],
+   "status": "below",
+   "hash": "9267c366"
+  },
+  "https://glibchit.com/": {
+   "title": "Researchers detail a now-patched 26-year-old glibc bug that lets local users exploit UTF-7 text encoding to get root on major Linux distros without a password",
+   "link": "https://glibchit.com/",
+   "source": "techmeme",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-29T21:50:00.000Z",
+   "summary": "For 26 years, any user on most Linux systems could pick the character set su uses for its error messages.",
+   "first": "2026-12-29T22:44:00.697Z",
+   "score": 11,
+   "reasons": [
+    "+1 trending: Techmeme top headline, no reputable outlet named"
+   ],
+   "trending": {
+    "key": "security:glibc",
+    "titles": [
+     "Researchers detail a now-patched 26-year-old glibc bug that lets local users exploit UTF-7 text encoding to get root on major Linux distros without a password"
+    ],
+    "links": [
+     "https://glibchit.com/"
+    ],
+    "outlets": [],
+    "techmeme": true
+   },
+   "trendDay": "2026-12-30",
+   "hash": "25fdb168",
+   "status": "writing",
+   "kind": "new",
+   "extra": false,
+   "taskAt": "2026-12-29T22:44:00.697Z",
+   "attempts": 1
   }
  },
  "devices": {
@@ -8579,7 +8630,9 @@
   "2026-12-29": [
    "Rein Security says it was able to manipulate Amazon's Health AI assistant to ide"
   ],
-  "2026-12-30": []
+  "2026-12-30": [
+   "Researchers detail a now-patched 26-year-old glibc bug that lets local users exp"
+  ]
  },
  "trends": {
   "security:google|9b7f3cfd": {
@@ -8673,6 +8726,28 @@
    "date": "2026-12-29T08:14:58.000Z",
    "score": 11,
    "ref": "https://bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach"
+  },
+  "security:glibc|25fdb168": {
+   "first": "2026-12-29T21:50:00.000Z",
+   "decision": "queued",
+   "key": "security:glibc",
+   "title": "Researchers detail a now-patched 26-year-old glibc bug that lets local users exploit UTF-7 text encoding to get root on major Linux distros without a password",
+   "titles": [
+    "Researchers detail a now-patched 26-year-old glibc bug that lets local users exploit UTF-7 text encoding to get root on major Linux distros without a password"
+   ],
+   "links": [
+    "https://glibchit.com/"
+   ],
+   "link": "https://glibchit.com/",
+   "outlets": [],
+   "techmeme": true,
+   "category": "incident",
+   "topic": "security-identity",
+   "parkOnly": false,
+   "last": "2026-12-29T21:50:00.000Z",
+   "date": "2026-12-29T21:50:00.000Z",
+   "score": 11,
+   "ref": "https://glibchit.com/"
   }
  },
  "missedCheck": {
