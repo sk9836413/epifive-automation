@@ -2,7 +2,7 @@
  "date": "2026-12-29",
  "title": "Tech news today, 29 December 2026",
  "published": "2026-12-28T20:44:04.062Z",
- "updated": "2026-12-29T05:13:19.450Z",
+ "updated": "2026-12-29T08:44:04.767Z",
  "items": [
   {
    "id": "18871744",
@@ -339,7 +339,9 @@
    },
    "sourceId": "thn",
    "reported": true,
-   "also": [],
+   "also": [
+    "BleepingComputer"
+   ],
    "post": null,
    "device": null,
    "ai": null,
@@ -374,7 +376,35 @@
    "ai": null,
    "score": 5,
    "story": null
+  },
+  {
+   "id": "ce95b0a4",
+   "key": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+   "time": "2026-12-29T07:50:25.000Z",
+   "seen": "2026-12-29T08:44:04.767Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+   "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server. According to Pluto Security,",
+   "lines": [
+    "Reported by The Hacker News: Hackers are actively exploiting CVE-2026-81735, a maximum-severity flaw (CVSS score: 10.0) in ByteDance UI-TARS, an open-source AI agent, and the flaw is still unpatched in 3 npm packages.",
+    "The flaw is a missing authentication check on a critical function, which could allow arbitrary command execution as the user running the server.",
+    "IT teams that use UI-TARS or these npm packages may need to check their exposure and apply mitigations while no patch is available."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "13 technology updates from official sources, updated hourly: Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers; Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One; Hackers Breached Ansible Galaxy and Planted Code Targe"
+ "description": "14 technology updates from official sources, updated hourly: Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers; Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One; Hackers Breached Ansible Galaxy and Planted Code Targe"
 }
