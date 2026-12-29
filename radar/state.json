@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-29T12:44:03.052Z",
+ "lastScan": "2026-12-29T13:16:59.647Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -8617,6 +8617,49 @@
    ],
    "status": "below",
    "hash": "1a2695a8"
+  },
+  "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html": {
+   "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+   "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-29T12:46:39.000Z",
+   "updated": null,
+   "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called BunkerBuster and tracked as CVE-2026-157642, needs its own fix, separate",
+   "first": "2026-12-29T13:16:59.647Z",
+   "score": 5,
+   "reasons": [
+    "+1 source thn",
+    "+2 vulnerability \"Flaw\"",
+    "+2 user action \"fix\""
+   ],
+   "status": "below",
+   "hash": "313054c9"
+  },
+  "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html": {
+   "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+   "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-29T12:31:15.000Z",
+   "updated": null,
+   "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77",
+   "first": "2026-12-29T13:16:59.647Z",
+   "score": 16,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"Flaw\"",
+    "+3 major platform (github)",
+    "+2 exploited \"exploited\"",
+    "+5 critical flaw in widely used software \"PHP\" / \"Critical\"",
+    "+2 user action \"Patches\"",
+    "covered by /blog/ssl-certificate-expired-apache-linux-fix"
+   ],
+   "status": "duplicate",
+   "hash": "315cb017",
+   "post": "ssl-certificate-expired-apache-linux-fix"
   }
  },
  "devices": {
@@ -8710,8 +8753,8 @@
   }
  },
  "missedCheck": {
-  "day": "2026-12-28",
-  "at": "2026-12-28T13:17:15.794Z",
+  "day": "2026-12-29",
+  "at": "2026-12-29T13:16:59.647Z",
   "checked": 0,
   "covered": 0,
   "items": []
