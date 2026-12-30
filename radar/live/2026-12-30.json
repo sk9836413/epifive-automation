@@ -2,7 +2,7 @@
  "date": "2026-12-30",
  "title": "Tech news today, 30 December 2026",
  "published": "2026-12-29T18:44:03.660Z",
- "updated": "2026-12-30T14:16:40.612Z",
+ "updated": "2026-12-30T15:44:05.624Z",
  "items": [
   {
    "id": "4ada43d4",
@@ -614,7 +614,90 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "1228b1df",
+   "key": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+   "time": "2026-12-30T15:18:58.000Z",
+   "seen": "2026-12-30T15:44:05.624Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+   "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints located in 69 countries for CVE-2026-19490 (CVSS score: 9.3), an authentication bypass vulnerability that was patched by",
+   "lines": [
+    "Reported by The Hacker News: A mass exploitation campaign targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass flaw, according to SOCRadar findings.",
+    "On December 24, 2026, the activity scanned 9,337 NetScaler endpoints in 69 countries for CVE-2026-19490 (CVSS score: 9.3), per the report.",
+    "IT teams running Citrix NetScaler should confirm that their endpoints carry the patch for this authentication bypass flaw."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 13,
+   "story": null
+  },
+  {
+   "id": "f0dfc643",
+   "key": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+   "time": "2026-12-30T15:07:26.000Z",
+   "seen": "2026-12-30T15:44:05.624Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+   "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-severity flaws is below - CVE-2026-162355 (CVSS score: 9.6) - An external control of file name or path vulnerability that could be exploited by an attacker with access to the",
+   "lines": [
+    "Reported by The Hacker News: Ubiquiti released security updates to fix 10 security flaws in UniFi OS, including critical bugs that could expose sensitive information and bypass authentication.",
+    "The critical- and high-severity list includes CVE-2026-162355 (CVSS score: 9.6), a file name or path vulnerability exploitable by an attacker with access to the device.",
+    "Administrators of UniFi routers, gateways, and firewalls should check whether their devices have received these updates."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 12,
+   "story": null
+  },
+  {
+   "id": "0151995a",
+   "key": "https://bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes",
+   "time": "2026-12-30T15:26:18.000Z",
+   "seen": "2026-12-30T15:44:05.624Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+   "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
+   "lines": [
+    "Reported by BleepingComputer: An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes.",
+    "Business users and help desk staff should verify unexpected IT support requests, since campaigns like this can move large data volumes quickly."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "21 technology updates from official sources, updated hourly: New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions; Filing: SpaceX seeks FCC approval to launch Lunarlink, a 605-satellite constellation to provide communication services for operations on and near "
+ "description": "24 technology updates from official sources, updated hourly: New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions; Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds; Ubiquiti Patches Critical Authentication Bypass Fl"
 }

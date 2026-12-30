@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-30T14:44:02.774Z",
+ "lastScan": "2026-12-30T15:44:05.624Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -5672,26 +5672,6 @@
    "status": "below",
    "hash": "9978027b"
   },
-  "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini": {
-   "title": "Dedicated cryptanalysis safeguards for Gemini",
-   "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-   "source": "deepmind-blog",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-27T14:50:31.000Z",
-   "updated": null,
-   "summary": "",
-   "first": "2026-12-27T15:37:08.372Z",
-   "score": 4,
-   "reasons": [
-    "+1 source deepmind-blog",
-    "+2 niche (gemini)",
-    "+1 also on techmeme",
-    "re-scored (was 3)"
-   ],
-   "status": "below",
-   "hash": "1e3565e1"
-  },
   "https://bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers": {
    "title": "Vodafone data breach exposes banking details of some UK customers",
    "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
@@ -8833,6 +8813,66 @@
    ],
    "status": "below",
    "hash": "dc90ef83"
+  },
+  "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html": {
+   "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+   "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-30T15:18:58.000Z",
+   "updated": null,
+   "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints located in 69 countries fo",
+   "first": "2026-12-30T15:44:05.624Z",
+   "score": 13,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"Hacker\"",
+    "+2 exploited \"mass exploitation\"",
+    "+5 critical flaw in widely used software \"Citrix\" / \"Critical\"",
+    "+2 user action \"patched\""
+   ],
+   "status": "queued",
+   "hash": "c12cdc90"
+  },
+  "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html": {
+   "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+   "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-30T15:07:26.000Z",
+   "updated": null,
+   "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-severity flaws is below - CVE-2026-162355 (CVSS score: 9.6) - An external control of",
+   "first": "2026-12-30T15:44:05.624Z",
+   "score": 12,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"Flaw\"",
+    "+4 major platform (ubiquiti, unifi)",
+    "+2 exploited \"exploited\"",
+    "+2 user action \"Patches\""
+   ],
+   "status": "queued",
+   "hash": "d6d0c40d"
+  },
+  "https://salesforce.com/blog/ai-in-government-mission-in-mind": {
+   "title": "Making the Mission Possible: Modernizing Government without Starting Over",
+   "link": "https://www.salesforce.com/blog/ai-in-government-mission-in-mind/",
+   "source": "salesforce-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-30T15:05:30.000Z",
+   "updated": null,
+   "summary": "Behind every backlog is a person waiting for an answer. Here's how agencies are putting trusted AI to work where it matters most.",
+   "first": "2026-12-30T15:44:05.624Z",
+   "score": -4,
+   "reasons": [
+    "-1 source salesforce-blog",
+    "-3 corporate/announcement \"Mission\""
+   ],
+   "status": "below",
+   "hash": "8c0fbdb8"
   }
  },
  "devices": {
