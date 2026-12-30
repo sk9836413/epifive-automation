@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-30T07:44:01.139Z",
+ "lastScan": "2026-12-30T08:42:33.550Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -2199,26 +2199,6 @@
    "attempts": 1,
    "slug": "meta-muse-india-launch-whatsapp-ios-price-set-up",
    "resultAt": "2026-12-16T18:43:23.006Z"
-  },
-  "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html": {
-   "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
-   "link": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-16T06:26:32.000Z",
-   "updated": null,
-   "summary": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthly security update, and Xint, the security firm that discovered it, calls it \"Ora",
-   "first": "2026-12-16T07:44:05.403Z",
-   "score": 10,
-   "reasons": [
-    "+1 source thn",
-    "+2 vulnerability \"Flaw\"",
-    "+5 critical flaw in widely used software \"Oracle24Shell\" / \"Oracle24Shell\"",
-    "+2 user action \"fixed\""
-   ],
-   "status": "expired",
-   "hash": "3086fb88"
   },
   "https://ai.google.dev/gemini-api/docs/changelog#2026-12-15-gemini-4-argon-deprecation": {
    "title": "Gemini 4 Argon deprecation",
@@ -7920,13 +7900,14 @@
    "updated": null,
    "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called BunkerBuster and tracked as CVE-2026-157642, needs its own fix, separate",
    "first": "2026-12-29T13:16:59.647Z",
-   "score": 6,
+   "score": 8,
    "reasons": [
     "+1 source thn",
     "+2 vulnerability \"Flaw\"",
     "+2 user action \"fix\"",
     "+1 also on gnews-tech",
-    "re-scored (was 5)"
+    "+2 corroborated by bleepingcomputer (linux kernel)",
+    "re-scored (was 6)"
    ],
    "status": "below",
    "hash": "313054c9"
@@ -8769,6 +8750,24 @@
    ],
    "status": "below",
    "hash": "2d2dd3c8"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64286": {
+   "title": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64286",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-30T14:00:00.000Z",
+   "updated": null,
+   "summary": "T-Bill 91-Day 182-Day 364-Day I. Total Face Value Notified ₹8,000 Crore ₹8,000 Crore ₹7,000 Crore II. Cut-off Price (₹) and Implicit Yield at Cut-Off Price 98.5051 (YTM: 6.0870%) 96.8049 (YTM: 6.6192%) 93.7292 (YTM: 6.7087%) III. Total Face Value Accepted ₹8,000 Crore ₹8,000 Crore ₹7,000 Crore Ajit ",
+   "first": "2026-12-30T08:42:33.550Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"₹8\""
+   ],
+   "status": "below",
+   "hash": "c00ff8e3"
   }
  },
  "devices": {
