@@ -2,7 +2,7 @@
  "date": "2026-12-30",
  "title": "Tech news today, 30 December 2026",
  "published": "2026-12-29T18:44:03.660Z",
- "updated": "2026-12-30T10:44:03.440Z",
+ "updated": "2026-12-30T12:44:02.981Z",
  "items": [
   {
    "id": "4ada43d4",
@@ -501,7 +501,63 @@
    "ai": null,
    "score": 4,
    "story": null
+  },
+  {
+   "id": "5f9fafd4",
+   "key": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+   "time": "2026-12-30T11:42:48.000Z",
+   "seen": "2026-12-30T12:44:02.981Z",
+   "kind": "security",
+   "tier": 1,
+   "headline": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+   "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware can steal browser passwords, cryptocurrency wallet data, and credentials for artificial intelligence (AI) coding tools, including Claude Code, Codex, and",
+   "lines": [
+    "Reported by The Hacker News: Cybersecurity researchers disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater.",
+    "According to Jamf Threat Labs, the malware can steal browser passwords, cryptocurrency wallet data, and credentials for AI coding tools such as Claude Code and Codex.",
+    "Because the stealer targets browser passwords and developer tool credentials on Macs, it is a concern for IT teams that manage macOS endpoints."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 10,
+   "story": null
+  },
+  {
+   "id": "ba7aed3a",
+   "key": "https://theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+   "time": "2026-12-30T12:00:00.000Z",
+   "seen": "2026-12-30T12:44:02.981Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "The year AI hacked it all",
+   "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week […]",
+   "lines": [
+    "Reported by The Verge: AI cybersecurity incidents came fast in 2026, starting in April, with a new headline or disclosure every month, if not every week.",
+    "The article describes AI security disasters, and the efforts to stop them, as a defining theme of the year."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic"
+   },
+   "sourceId": "the-verge",
+   "sourceMax": 3,
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
   }
  ],
- "description": "17 technology updates from official sources, updated hourly: Filing: SpaceX seeks FCC approval to launch Lunarlink, a 605-satellite constellation to provide communication services for operations on and near the moon; Experts call the Google hack the first publicly known code theft from a leading AI "
+ "description": "19 technology updates from official sources, updated hourly: New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions; Filing: SpaceX seeks FCC approval to launch Lunarlink, a 605-satellite constellation to provide communication services for operations on and near "
 }

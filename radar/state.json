@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-30T11:44:00.637Z",
+ "lastScan": "2026-12-30T12:44:02.981Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -2254,39 +2254,6 @@
    "attempts": 1,
    "slug": "sap-netweaver-cve-2026-120017-saml-bypass-patch-check",
    "resultAt": "2026-12-16T19:54:03.495Z"
-  },
-  "https://nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html?unlocked_article_code=1.YVE.h_oJ.3KVLEMxCn8M8": {
-   "title": "US state AGs sue OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba, DeepSeek, and Moonshot over \"ultrahazardous activity\", seeking to halt new advanced AI models",
-   "link": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html?unlocked_article_code=1.YVE.h_oJ.3KVLEMxCn8M8",
-   "source": "techmeme",
-   "topic": "how-to-tips",
-   "category": "launch",
-   "date": "2026-12-16T12:30:01.000Z",
-   "summary": "A group of states led by New Mexico urged a federal court to force OpenAI, Anthropic and others to more safely develop technology …",
-   "first": "2026-12-16T12:43:58.081Z",
-   "score": 11,
-   "reasons": [
-    "+1 trending: Techmeme top headline, The New York Times"
-   ],
-   "trending": {
-    "key": "product-legal:openai",
-    "titles": [
-     "US state AGs sue OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba, DeepSeek, and Moonshot over \"ultrahazardous activity\", seeking to halt new advanced AI models",
-     "4 states sue OpenAI, Anthropic, Google to halt AI training"
-    ],
-    "links": [
-     "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html?unlocked_article_code=1.YVE.h_oJ.3KVLEMxCn8M8",
-     "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYWE5ak10Wm5Dc0dINDRKeWtRdmREc2dFOGppcUZISkdILVZDUENweEVYUXZMeUdwa0pma1ZwN1l4U25VbWZJOUlwN2FyU3JQT1B3eV9XSmZUZ0Izem92VGhlcXV4NmNOYVd6aFd2MzNYcVEzdFNoczhlSi0yd1FNeG9GNmhtTy1aVjBGUQ?oc=5"
-    ],
-    "outlets": [
-     "The New York Times"
-    ],
-    "techmeme": true
-   },
-   "trendDay": "2026-12-16",
-   "hash": "8b96a622",
-   "status": "parked",
-   "parkedAt": "2026-12-16T12:43:58.081Z"
   },
   "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html": {
    "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
@@ -8805,6 +8772,47 @@
    ],
    "status": "below",
    "hash": "4a72dce7"
+  },
+  "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html": {
+   "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+   "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-30T11:42:48.000Z",
+   "updated": null,
+   "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware can steal browser passwords, cryptocurrency wallet data, and c",
+   "first": "2026-12-30T12:44:02.981Z",
+   "score": 10,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"Stealer\"",
+    "+4 major platform (macos, chrome, google)",
+    "+2 user action \"Update to\""
+   ],
+   "status": "writing",
+   "hash": "6633e7b",
+   "kind": "new",
+   "extra": true,
+   "taskAt": "2026-12-30T12:44:02.981Z",
+   "attempts": 1
+  },
+  "https://news.samsung.com/in/samsung-to-showcase-diverse-hvac-solutions-at-ces-2027": {
+   "title": "Samsung To Showcase Diverse HVAC Solutions at CES 2027",
+   "link": "https://news.samsung.com/in/samsung-to-showcase-diverse-hvac-solutions-at-ces-2027",
+   "source": "samsung-india",
+   "topic": "mobiles",
+   "category": "launch",
+   "date": "2026-12-30T16:32:43.000Z",
+   "updated": null,
+   "summary": "Samsung Electronics today announced that it will showcase heating, ventilation, and air conditioning (HVAC) solutions designed to enhance energy efficiency and indoor comfort at CES 2027 in Las Vegas, Nevada. This year’s exhibition will highlight the company’s core HVAC technologies, including the h",
+   "first": "2026-12-30T12:44:02.981Z",
+   "score": 1,
+   "reasons": [
+    "+1 also on samsung-global"
+   ],
+   "status": "below",
+   "hash": "d3b0e761"
   }
  },
  "devices": {
