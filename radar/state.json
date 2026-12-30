@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-30T18:44:18.766Z",
+ "lastScan": "2026-12-30T19:44:03.455Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -8539,12 +8539,14 @@
     "+5 critical flaw in widely used software \"Citrix\" / \"Critical\"",
     "+2 user action \"patched\""
    ],
-   "status": "writing",
+   "status": "published",
    "hash": "c12cdc90",
    "kind": "new",
    "extra": false,
    "taskAt": "2026-12-30T18:44:18.766Z",
-   "attempts": 1
+   "attempts": 1,
+   "slug": "netscaler-cve-2026-19490-mass-scan-patch-check",
+   "resultAt": "2026-12-30T18:56:42.629Z"
   },
   "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html": {
    "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
@@ -8564,8 +8566,12 @@
     "+2 exploited \"exploited\"",
     "+2 user action \"Patches\""
    ],
-   "status": "queued",
-   "hash": "d6d0c40d"
+   "status": "writing",
+   "hash": "d6d0c40d",
+   "kind": "new",
+   "extra": true,
+   "taskAt": "2026-12-30T19:44:03.455Z",
+   "attempts": 1
   },
   "https://salesforce.com/blog/ai-in-government-mission-in-mind": {
    "title": "Making the Mission Possible: Modernizing Government without Starting Over",
@@ -8717,6 +8723,42 @@
    ],
    "status": "below",
    "hash": "ca2eac89"
+  },
+  "https://veeam.com/blog/disaster-recovery-testing-smb.html": {
+   "title": "SMB disaster recovery testing playbook: Prove your business can recover",
+   "link": "https://www.veeam.com/blog/disaster-recovery-testing-smb.html",
+   "source": "veeam-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-30T19:16:44.000Z",
+   "updated": null,
+   "summary": "Every recovery plan sounds flawless in a meeting. You'll find out what it’s really worth in the middle of an outage, with email down and customers waiting. The post SMB disaster recovery testing playbook: Prove your business can recover appeared first on Veeam Software Official Blog .",
+   "first": "2026-12-30T19:44:03.455Z",
+   "score": 0,
+   "reasons": [
+    "-1 source veeam-blog",
+    "+1 plans/price/availability \"plan\""
+   ],
+   "status": "below",
+   "hash": "ea649bd4"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore": {
+   "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+   "link": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+   "source": "aws-ml-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-30T19:26:23.000Z",
+   "updated": null,
+   "summary": "Senpex, a last-mile delivery platform across the US and Canada, built a self-serve logistics agent on Amazon Bedrock AgentCore. Dispatchers now query live operational data in plain language, often in under 60 seconds, and driver performance reports generate automatically. See how New Math Data built",
+   "first": "2026-12-30T19:44:03.455Z",
+   "score": -2,
+   "reasons": [
+    "-3 source aws-ml-blog",
+    "+1 niche (agent)"
+   ],
+   "status": "below",
+   "hash": "e8548d4c"
   }
  },
  "devices": {
@@ -8755,7 +8797,7 @@
    "first": "2026-12-25T05:46:00.000Z",
    "decision": "queued",
    "key": "security:google",
-   "title": "Experts call the Google hack the first publicly known code theft from a leading AI company; it was disclosed days after Mistral announced a \"security incident\"",
+   "title": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
    "titles": [
     "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
     "Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10",
@@ -8764,7 +8806,9 @@
     "Google says an attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code",
     "Google says its cloud-testing environment breach happened over Christmas and there is no sign of model tampering or unauthorized access to user or training data",
     "Google says an attacker used a flaw involving an employee credential to steal \"copies of code\" from Gemini 4 Hydrogen and Carbon models in a testing environment",
-    "Experts call the Google hack the first publicly known code theft from a leading AI company; it was disclosed days after Mistral announced a \"security incident\""
+    "Experts call the Google hack the first publicly known code theft from a leading AI company; it was disclosed days after Mistral announced a \"security incident\"",
+    "Google’s Gemini AI code breach is being investigated by the FBI",
+    "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says"
    ],
    "links": [
     "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
@@ -8773,19 +8817,22 @@
     "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
     "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
     "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code",
-    "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/"
+    "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
+    "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5"
    ],
-   "link": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
    "outlets": [
     "Reuters",
+    "The Verge",
     "BleepingComputer"
    ],
-   "techmeme": true,
+   "techmeme": false,
    "category": "incident",
    "topic": "security-identity",
    "parkOnly": false,
-   "last": "2026-12-29T18:55:01.000Z",
-   "date": "2026-12-29T18:55:01.000Z",
+   "last": "2026-12-30T18:43:15.000Z",
+   "date": "2026-12-30T18:43:15.000Z",
    "score": 11,
    "ref": "https://bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux"
   },
