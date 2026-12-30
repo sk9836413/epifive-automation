@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-30T16:38:07.370Z",
+ "lastScan": "2026-12-30T17:03:46.438Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -2280,72 +2280,6 @@
    "attempts": 1,
    "slug": "intune-cname-autodiscovery-windows-mdm-enrollment-ends",
    "resultAt": "2026-12-17T19:55:54.110Z"
-  },
-  "https://anthropic.com/news/model-hardware-standard-arm": {
-   "title": "Advancing the Model Hardware Standard with Arm",
-   "link": "https://www.anthropic.com/news/model-hardware-standard-arm",
-   "source": "anthropic-news",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-16T00:00:00.000Z",
-   "updated": null,
-   "summary": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
-   "first": "2026-12-16T16:44:04.604Z",
-   "score": 6,
-   "reasons": [
-    "+1 source anthropic-news",
-    "+3 niche (claude, agents)",
-    "+2 user steps \"how to\""
-   ],
-   "status": "below",
-   "hash": "f5a3e1a9"
-  },
-  "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-notice-j8koP0jH?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Advance%20Notification%20for%20Publication%20of%20December%2016,%202026,%20Security%20Advisories%26vs_k=1": {
-   "title": "Cisco Advance Notification for Publication of December 16, 2026, Security Advisories",
-   "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-notice-j8koP0jH?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Advance%20Notification%20for%20Publication%20of%20December%2016,%202026,%20Security%20Advisories%26vs_k=1",
-   "source": "cisco-psirt",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-16T16:00:53.000Z",
-   "updated": null,
-   "summary": "On December 16, 2026, the Cisco Product Security Incident Response Team (PSIRT) published the following advisories: Cisco Security Advisory CVE ID Security Impact Rating CVSS Base Score Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software VPN Web Server Remot",
-   "first": "2026-12-16T16:44:04.604Z",
-   "score": 10,
-   "reasons": [
-    "-1 source cisco-psirt",
-    "+2 vulnerability \"Vulnerability\"",
-    "+5 critical flaw in widely used software \"Cisco\" / \"Remote Code Execution\"",
-    "+2 user action \"Advisory\"",
-    "+2 corroborated by bleepingcomputer (cisco)",
-    "re-scored (was 8)",
-    "covered by /blog/java4shell-cve-2026-114938-openjdk-check-patch-workaround"
-   ],
-   "status": "duplicate",
-   "hash": "d3b65a66",
-   "post": "java4shell-cve-2026-114938-openjdk-check-patch-workaround"
-  },
-  "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Firewall%20Adaptive%20Security%20Appliance%20and%20Secure%20Firewall%20Threat%20Defense%20Software%20SSL%20VPN%20Vulnerabilities%26vs_k=1": {
-   "title": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software SSL VPN Vulnerabilities",
-   "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Firewall%20Adaptive%20Security%20Appliance%20and%20Secure%20Firewall%20Threat%20Defense%20Software%20SSL%20VPN%20Vulnerabilities%26vs_k=1",
-   "source": "cisco-psirt",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-16T16:00:00.000Z",
-   "updated": null,
-   "summary": "Multiple vulnerabilities in the remote access SSL VPN feature of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to bypass authentication and obtain a valid VPN connection. For mo",
-   "first": "2026-12-16T16:44:04.604Z",
-   "score": 11,
-   "reasons": [
-    "-1 source cisco-psirt",
-    "+2 vulnerability \"Vulnerabilities\"",
-    "+5 critical flaw in widely used software \"Cisco\" / \"unauthenticated\"",
-    "+2 user action \"advisory\"",
-    "+2 corroborated by bleepingcomputer (cisco)",
-    "re-scored (was 9)",
-    "+1 autocomplete (9)"
-   ],
-   "status": "expired",
-   "hash": "a468d4bc"
   },
   "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts": {
    "title": "How the Claude Code team uses Artifacts",
