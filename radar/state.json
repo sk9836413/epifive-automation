@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-30T10:44:03.440Z",
+ "lastScan": "2026-12-30T11:44:00.637Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -2199,29 +2199,6 @@
    "attempts": 1,
    "slug": "meta-muse-india-launch-whatsapp-ios-price-set-up",
    "resultAt": "2026-12-16T18:43:23.006Z"
-  },
-  "https://bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates": {
-   "title": "Microsoft fixes Windows Hello issues caused by December updates",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
-   "source": "bleepingcomputer",
-   "topic": "cloud",
-   "category": "incident",
-   "date": "2026-12-16T10:54:04.000Z",
-   "updated": null,
-   "summary": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
-   "first": "2026-12-16T11:43:56.747Z",
-   "score": 12,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+5 broken Microsoft update \"issues\"",
-    "+3 major platform (windows)",
-    "+2 Microsoft-confirmed \"Microsoft fixes\"",
-    "+1 user action \"fixes\"",
-    "covered by /blog/azure-apim-classic-pingidm-kev-what-to-do"
-   ],
-   "status": "duplicate",
-   "hash": "d479acb5",
-   "post": "azure-apim-classic-pingidm-kev-what-to-do"
   },
   "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html": {
    "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
@@ -8811,6 +8788,23 @@
    ],
    "status": "below",
    "hash": "90d3bd22"
+  },
+  "https://manageengine.com/products/ad-manager/blog/one-workforce-two-directories-keeping-sistercompany-accounts-in-sync-without-the-manual-work.html": {
+   "title": "One workforce, two directories: Keeping sister-company accounts in sync without the manual work",
+   "link": "https://www.manageengine.com/products/ad-manager/blog/one-workforce-two-directories-keeping-sistercompany-accounts-in-sync-without-the-manual-work.html",
+   "source": "manageengine-blog",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-29T22:30:00.000Z",
+   "updated": null,
+   "summary": "Creating a user account is straightforward. Creating a second account for the same person in another Active Directory domain isn’t particularly difficult either. The challenge begins when both accounts need to stay up to date throughout that person’s time with the organization.Think about what usual",
+   "first": "2026-12-30T11:44:00.637Z",
+   "score": -2,
+   "reasons": [
+    "-2 source manageengine-blog"
+   ],
+   "status": "below",
+   "hash": "4a72dce7"
   }
  },
  "devices": {
