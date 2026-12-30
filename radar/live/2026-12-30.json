@@ -2,7 +2,7 @@
  "date": "2026-12-30",
  "title": "Tech news today, 30 December 2026",
  "published": "2026-12-29T18:44:03.660Z",
- "updated": "2026-12-30T12:44:02.981Z",
+ "updated": "2026-12-30T13:17:01.132Z",
  "items": [
   {
    "id": "4ada43d4",
@@ -524,7 +524,7 @@
    "sourceId": "thn",
    "reported": true,
    "also": [],
-   "post": null,
+   "post": "rpg-stealer-macos-fake-chrome-updater-check",
    "device": null,
    "ai": null,
    "score": 10,
@@ -557,7 +557,62 @@
    "ai": null,
    "score": 4,
    "story": null
+  },
+  {
+   "id": "aa14f325",
+   "key": "https://bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros",
+   "time": "2026-12-30T12:51:52.000Z",
+   "seen": "2026-12-30T13:17:01.132Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "26-year-old Linux glibc flaw gives hackers root on most distros",
+   "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
+   "lines": [
+    "Reported by BleepingComputer: A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) lets unprivileged local attackers gain root on default installations of major Linux distributions.",
+    "IT teams running major Linux distributions may need to assess their exposure to this flaw, since it affects default installations."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "aa24ae2f",
+   "key": "https://medianama.com/2026/12/223-meity-online-safety-tiered-takedown-grievances",
+   "time": "2026-12-30T12:46:44.000Z",
+   "seen": "2026-12-30T13:17:01.132Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "MeitY’s online safety paper proposes new tiered takedown grievances, no prior hearing for ‘unverified’ users",
+   "summary": "According to MeitY's online safety paper, a verified user should approach the platform first, then the State-level mechanism, then the national level mechanism and finally the High Court in case of takedowns but an unverified user faces immediate takedown. The post MeitY’s online safety paper proposes new tiered takedown grievances, no prior hearing for ‘unverified’ users. appeared first on MEDIANAMA .",
+   "lines": [
+    "Reported by MediaNama: MeitY's online safety paper proposes a tiered takedown grievance process: a verified user approaches the platform first, then a State-level mechanism, then a national-level mechanism, and finally the High Court.",
+    "According to the paper, an unverified user faces immediate takedown with no prior hearing.",
+    "Business users and platform operators may need to track how user verification status could affect takedown and grievance steps."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "MediaNama",
+    "url": "https://www.medianama.com/2026/12/223-meity-online-safety-tiered-takedown-grievances/"
+   },
+   "sourceId": "medianama",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "19 technology updates from official sources, updated hourly: New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions; Filing: SpaceX seeks FCC approval to launch Lunarlink, a 605-satellite constellation to provide communication services for operations on and near "
+ "description": "21 technology updates from official sources, updated hourly: New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions; Filing: SpaceX seeks FCC approval to launch Lunarlink, a 605-satellite constellation to provide communication services for operations on and near "
 }

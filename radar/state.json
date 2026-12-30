@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-30T12:44:02.981Z",
+ "lastScan": "2026-12-30T13:17:01.132Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -8790,12 +8790,14 @@
     "+4 major platform (macos, chrome, google)",
     "+2 user action \"Update to\""
    ],
-   "status": "writing",
+   "status": "published",
    "hash": "6633e7b",
    "kind": "new",
    "extra": true,
    "taskAt": "2026-12-30T12:44:02.981Z",
-   "attempts": 1
+   "attempts": 1,
+   "slug": "rpg-stealer-macos-fake-chrome-updater-check",
+   "resultAt": "2026-12-30T12:54:30.189Z"
   },
   "https://news.samsung.com/in/samsung-to-showcase-diverse-hvac-solutions-at-ces-2027": {
    "title": "Samsung To Showcase Diverse HVAC Solutions at CES 2027",
@@ -8813,6 +8815,27 @@
    ],
    "status": "below",
    "hash": "d3b0e761"
+  },
+  "https://bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough": {
+   "title": "Webinar: Why protecting passwords is no longer enough",
+   "link": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-30T13:10:18.000Z",
+   "updated": null,
+   "summary": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
+   "first": "2026-12-30T13:17:01.132Z",
+   "score": 1,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+3 incident \"steal\"",
+    "+1 user data or credentials exposed",
+    "-5 not an incident report \"Webinar\"",
+    "+1 category (Security)"
+   ],
+   "status": "below",
+   "hash": "a5611561"
   }
  },
  "devices": {
@@ -8964,8 +8987,8 @@
   }
  },
  "missedCheck": {
-  "day": "2026-12-29",
-  "at": "2026-12-29T13:16:59.647Z",
+  "day": "2026-12-30",
+  "at": "2026-12-30T13:17:01.132Z",
   "checked": 0,
   "covered": 0,
   "items": []
