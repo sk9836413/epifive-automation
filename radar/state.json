@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-30T19:44:03.455Z",
+ "lastScan": "2026-12-30T20:44:02.475Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -2308,73 +2308,6 @@
    "attempts": 1,
    "slug": "java4shell-cve-2026-114938-openjdk-check-patch-workaround",
    "resultAt": "2026-12-16T17:54:33.345Z"
-  },
-  "https://ai.google.dev/gemini-api/docs/changelog#2026-12-16-gemini-live-1-gemini-live-1-generally-available-ga": {
-   "title": "Gemini Live 1 (gemini-live-1) generally available (GA)",
-   "link": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-16-gemini-live-1-gemini-live-1-generally-available-ga",
-   "source": "gemini-api-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-16T12:00:00.000Z",
-   "updated": null,
-   "summary": "Released Gemini Live 1, our production real-time conversational audio and video model on both the Free and Paid tiers. Serves on both the Live Interactions API (WebRTC and WebSocket) and BidiGenerateContent (WebSocket). Delivers stronger multi-step tool completion, smoother spoken narration during b",
-   "first": "2026-12-16T20:09:07.155Z",
-   "score": 5,
-   "reasons": [
-    "+2 niche (gemini)",
-    "+2 launch \"generally available\"",
-    "+1 plans/price/availability \"Free\"",
-    "+1 launch in the headline",
-    "-1 in /news 2026-12-04-nginx-windows-boot-autopatch-finesse",
-    "covered by /blog/gemini-api-tool-retrieval-set-up"
-   ],
-   "status": "duplicate",
-   "hash": "d371265f",
-   "news": "2026-12-04-nginx-windows-boot-autopatch-finesse",
-   "post": "gemini-api-tool-retrieval-set-up"
-  },
-  "https://ai.google.dev/gemini-api/docs/changelog#2026-12-16-gemini-live-duplex-1-gemini-live-duplex-1": {
-   "title": "Gemini Live Duplex 1 (gemini-live-duplex-1)",
-   "link": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-16-gemini-live-duplex-1-gemini-live-duplex-1",
-   "source": "gemini-api-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-16T12:00:00.000Z",
-   "updated": null,
-   "summary": "Released Gemini Live Duplex 1 on v1beta via the Live Interactions API (WebRTC and WebSocket only; limited Free Tier trial quotas on the Gemini API, paid API key required in Google AI Studio, tiered concurrent-session caps, not for always-on applications). Listens, sees live 1 FPS camera or screen vi",
-   "first": "2026-12-16T20:09:07.155Z",
-   "score": 2,
-   "reasons": [
-    "+2 niche (gemini)",
-    "+1 plans/price/availability \"Free\"",
-    "-1 in /news 2026-12-04-nginx-windows-boot-autopatch-finesse",
-    "covered by /blog/gemini-api-tool-retrieval-set-up"
-   ],
-   "status": "duplicate",
-   "hash": "e146b67b",
-   "news": "2026-12-04-nginx-windows-boot-autopatch-finesse",
-   "post": "gemini-api-tool-retrieval-set-up"
-  },
-  "https://ai.google.dev/gemini-api/docs/changelog#2026-12-16-live-interactions-api-webrtc-and-websocket": {
-   "title": "Live Interactions API (WebRTC and WebSocket)",
-   "link": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-16-live-interactions-api-webrtc-and-websocket",
-   "source": "gemini-api-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-16T12:00:00.000Z",
-   "updated": null,
-   "summary": "Added real-time WebRTC (/v1beta/interactions/{id}:webrtc) and WebSocket (wss://generativelanguage.googleapis.com/v1beta/interactions/live) streaming with interaction-scoped ephemeral auth_tokens and InteractionWebRTCTransport in @google/genai. See the Live Interactions API guide.",
-   "first": "2026-12-16T20:09:07.155Z",
-   "score": -2,
-   "reasons": [
-    "-1 narrow audience \"API\"",
-    "-1 in /news 2026-12-04-nginx-windows-boot-autopatch-finesse",
-    "covered by /blog/gemini-api-tool-retrieval-set-up"
-   ],
-   "status": "duplicate",
-   "hash": "aa4b805b",
-   "news": "2026-12-04-nginx-windows-boot-autopatch-finesse",
-   "post": "gemini-api-tool-retrieval-set-up"
   },
   "https://bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts": {
    "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
@@ -8566,12 +8499,15 @@
     "+2 exploited \"exploited\"",
     "+2 user action \"Patches\""
    ],
-   "status": "writing",
+   "status": "parked",
    "hash": "d6d0c40d",
    "kind": "new",
    "extra": true,
    "taskAt": "2026-12-30T19:44:03.455Z",
-   "attempts": 1
+   "attempts": 1,
+   "resultAt": "2026-12-30T19:45:42.164Z",
+   "skipReason": "RADAR-SKIP: Ubiquiti advisory (Bulletin 075) and help.ui.com blocked automated fetch (JS shell/403); CVE list and fixed versions only from one outlet (The Hacker News), no official update steps verifi",
+   "parkedAt": "2026-12-30T20:44:02.475Z"
   },
   "https://salesforce.com/blog/ai-in-government-mission-in-mind": {
    "title": "Making the Mission Possible: Modernizing Government without Starting Over",
@@ -8759,6 +8695,56 @@
    ],
    "status": "below",
    "hash": "e8548d4c"
+  },
+  "https://microsoft.ai/news/mai-2026-year-in-review": {
+   "title": "Mai 2026 year in review",
+   "link": "https://microsoft.ai/news/mai-2026-year-in-review/",
+   "source": "microsoft-ai",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-30T20:40:20.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-30T20:44:02.475Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "1754b84"
+  },
+  "https://veeam.com/blog/cloud-backup-vs-disaster-recovery.html": {
+   "title": "Cloud backup vs disaster recovery: key differences",
+   "link": "https://www.veeam.com/blog/cloud-backup-vs-disaster-recovery.html",
+   "source": "veeam-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-30T20:10:18.000Z",
+   "updated": null,
+   "summary": "Ask a room of IT teams whether they’re ready for a disaster, and plenty will answer, “We have cloud backup.” That answer feels safe. It’s also one of the more expensive assumptions in cloud data protection. The post Cloud backup vs disaster recovery: key differences appeared first on Veeam Software ",
+   "first": "2026-12-30T20:44:02.475Z",
+   "score": -1,
+   "reasons": [
+    "-1 source veeam-blog"
+   ],
+   "status": "below",
+   "hash": "ddbe877c"
+  },
+  "https://veeam.com/blog/agentic-ai-governance.html": {
+   "title": "AI agent governance: When approved agents still get it wrong",
+   "link": "https://www.veeam.com/blog/agentic-ai-governance.html",
+   "source": "veeam-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-30T20:08:41.000Z",
+   "updated": null,
+   "summary": "Your shadow AI program works. You’ve found the unsanctioned tools, published an approved list, put DLP and access controls at the data layer, and built an approval gate every agent must clear before it reaches production. And incidents are still getting through. The post AI agent governance: When ap",
+   "first": "2026-12-30T20:44:02.475Z",
+   "score": 0,
+   "reasons": [
+    "-1 source veeam-blog",
+    "+1 niche (agent)"
+   ],
+   "status": "below",
+   "hash": "cf75023e"
   }
  },
  "devices": {
@@ -8797,7 +8783,7 @@
    "first": "2026-12-25T05:46:00.000Z",
    "decision": "queued",
    "key": "security:google",
-   "title": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
+   "title": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
    "titles": [
     "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
     "Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10",
@@ -8831,8 +8817,8 @@
    "category": "incident",
    "topic": "security-identity",
    "parkOnly": false,
-   "last": "2026-12-30T18:43:15.000Z",
-   "date": "2026-12-30T18:43:15.000Z",
+   "last": "2026-12-30T19:59:09.000Z",
+   "date": "2026-12-30T19:59:09.000Z",
    "score": 11,
    "ref": "https://bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux"
   },
