@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-30T17:44:02.533Z",
+ "lastScan": "2026-12-30T18:44:18.766Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -2308,66 +2308,6 @@
    "attempts": 1,
    "slug": "java4shell-cve-2026-114938-openjdk-check-patch-workaround",
    "resultAt": "2026-12-16T17:54:33.345Z"
-  },
-  "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html": {
-   "title": "Bringing the Gemini agent and new admin controls to Google Workspace Business plans",
-   "link": "http://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html",
-   "source": "workspace-updates",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-16T17:36:05.685Z",
-   "updated": "2026-12-16T18:00:57.534Z",
-   "summary": "We’re now including Gemini for business, Google’s AI assistant and agent for multi-step work with business privacy and admin controls, in eligible Google Workspace Business plans. Using the Gemini agent across web, mobile, and Workspace apps, teams can turn Gmail threads and Drive files into reports",
-   "first": "2026-12-16T18:33:38.335Z",
-   "score": 6,
-   "reasons": [
-    "+1 source workspace-updates",
-    "+4 niche (gemini, google workspace, gmail, agent)",
-    "+1 plans/price/availability \"plans\"",
-    "covered by /blog/google-gemini-agent-workspace-plan-admin-controls"
-   ],
-   "status": "duplicate",
-   "hash": "5f29805f",
-   "post": "google-gemini-agent-workspace-plan-admin-controls"
-  },
-  "https://bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks": {
-   "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-16T15:28:51.000Z",
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
-   "first": "2026-12-16T18:33:38.335Z",
-   "score": 12,
-   "reasons": [
-    "+2 trending: The Register, BleepingComputer, The Hacker News, SecurityWeek"
-   ],
-   "trending": {
-    "key": "security:vmware",
-    "titles": [
-     "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-     "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-     "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks"
-    ],
-    "links": [
-     "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
-     "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
-     "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOTNuNHdZeV9aYmlrTG9IcGJhUlpsTUZacjJxclp0Qlh4TFhzWERvV3FtN2w5T3Mtc2t2ZmVhTzdSdGRZMWFtbWhrdVBnWGRRXzhwM2RXVWZUNTZLTDNTa2JyUkFhdzd5bFZzU1ROaGVGVE9RN29jdFNhd2x4Q1VHVmNEUQ?oc=5",
-     "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZTF0SlhJTGNJOUFXVXlzRDhqREhEWEExRVhwUjZFQm1GbXQ4NjBsS1BJS19PczY4bDZKaEpSRUUwNWQtYUFnN2ZYNU40eDRLdkFQSjRqUEtLblo4cnNHbGhGNmZqQy1uMi0xTl9rQkU4OWZ6eTg3Z0dHdkRIeWlpT2RHcWRiQktZY1hVUndTWWZqSTNUOUtVSlFIVC1IeF9EcnRlQUdjWmUzXzlzd0xkeUFn0gG3AUFVX3lxTE9PeUlSbnMwR2FFRGl4TDlJcEVhSnVJZ0xIZ01Sb0JzLUx5OVBNTjU1SkVTMXJvXzdvMXN3a1d2V0xXRDVfWkc3MHQ5WHdwODVuUGhEMmtzLUszYUZOT1FqbHhvaFdBUmFXSndIcE1TbDUwMmQ1QncyTGRuR3NlR2doSTdWMUtodUxod1EwczdKOG4yc1dIaFlaek5hejB5cmVydHkwd191eFk5bXVQMzB3U0hRMXR1UQ?oc=5"
-    ],
-    "outlets": [
-     "The Register",
-     "BleepingComputer",
-     "The Hacker News",
-     "SecurityWeek"
-    ],
-    "techmeme": false
-   },
-   "trendDay": "2026-12-17",
-   "hash": "28303382",
-   "status": "parked",
-   "parkedAt": "2026-12-16T19:08:52.656Z"
   },
   "https://ai.google.dev/gemini-api/docs/changelog#2026-12-16-gemini-live-1-gemini-live-1-generally-available-ga": {
    "title": "Gemini Live 1 (gemini-live-1) generally available (GA)",
@@ -8599,8 +8539,12 @@
     "+5 critical flaw in widely used software \"Citrix\" / \"Critical\"",
     "+2 user action \"patched\""
    ],
-   "status": "queued",
-   "hash": "c12cdc90"
+   "status": "writing",
+   "hash": "c12cdc90",
+   "kind": "new",
+   "extra": false,
+   "taskAt": "2026-12-30T18:44:18.766Z",
+   "attempts": 1
   },
   "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html": {
    "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
@@ -8735,6 +8679,44 @@
    ],
    "status": "below",
    "hash": "ce01e005"
+  },
+  "https://mc.merill.net/message/MC1480870": {
+   "title": "MC1480870: New SharePoint Mobile Experience on iOS and Android",
+   "link": "https://mc.merill.net/message/MC1480870",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-30T17:28:35.000Z",
+   "updated": null,
+   "summary": "The SharePoint mobile app for iOS and Android now features a personalized Discover home with improved site browsing, file previews, refreshed news, search, dark mode, and better performance. iOS rollout is complete; Android finishes by January 2027. No admin action or compliance concerns are require",
+   "first": "2026-12-30T18:44:18.766Z",
+   "score": 2,
+   "reasons": [
+    "-2 source mc-merill",
+    "+3 niche (android, sharepoint)",
+    "+1 plans/price/availability \"rollout\""
+   ],
+   "status": "below",
+   "hash": "54bae4a9"
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-iam-roles-personal": {
+   "title": "Amazon WorkSpaces now supports Identity and Access Management (IAM) roles for WorkSpaces Personal",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-iam-roles-personal/",
+   "source": "aws-whats-new",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-29T17:10:00.000Z",
+   "updated": null,
+   "summary": "Amazon WorkSpaces Personal now supports AWS Identity and Access Management (IAM) roles, so a WorkSpace, or every WorkSpace in a directory, can access AWS services without long-term access keys stored on the desktop. Previously, reaching services such as Amazon S3 or Amazon CloudWatch meant creating ",
+   "first": "2026-12-30T18:44:18.766Z",
+   "score": 1,
+   "reasons": [
+    "-2 source aws-whats-new",
+    "+2 launch \"now supports\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "ca2eac89"
   }
  },
  "devices": {
@@ -8751,9 +8733,6 @@
   }
  },
  "trendBudget": {
-  "2026-12-23": [
-   "Anthropic says its OSS Scanner initiative has enrolled 594 open-source projects "
-  ],
   "2026-12-24": [
    "Cloudflare says calls to its cyberattack response team have jumped 3,000% since "
   ],
@@ -8768,7 +8747,8 @@
   ],
   "2026-12-30": [
    "Researchers detail a now-patched 26-year-old glibc bug that lets local users exp"
-  ]
+  ],
+  "2026-12-31": []
  },
  "trends": {
   "security:google|9b7f3cfd": {
