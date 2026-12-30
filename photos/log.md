@@ -48,3 +48,4 @@
 - 2026-12-27 | entra-connect-sync-application-based-authentication | slides 7 (top traffic) | fb: https://www.facebook.com/1428744796978054_122136635655497479 | ig: https://www.instagram.com/p/DhcUSJADirb/
 - 2026-12-28 | llm-prompt-injection-defense-checklist | slides 7 (top traffic) | fb: https://www.facebook.com/1428744796978054_122136913293497479 | ig: https://www.instagram.com/p/Dhe5L4vlq0o/
 - 2026-12-29 | find-bitlocker-recovery-key | slides 8 (top traffic) | fb: https://www.facebook.com/1428744796978054_122137214337497479 | ig: https://www.instagram.com/p/Dhhd1rbDP9j/
+- 2026-12-30 | new-employee-it-onboarding-checklist | slides 8 (top traffic) | fb: https://www.facebook.com/1428744796978054_122137527051497479 | ig: https://www.instagram.com/p/Dhj9zBBDdl6/
