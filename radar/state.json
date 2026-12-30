@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-29T23:44:21.095Z",
+ "lastScan": "2026-12-30T00:44:04.784Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -2157,47 +2157,6 @@
    "attempts": 1,
    "slug": "hostile-harbor-microsoft-365-rogue-authenticator-check",
    "resultAt": "2026-12-15T21:54:37.270Z"
-  },
-  "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/what-s-new-in-microsoft-entra-pim-just-in-time-access-for-the/ba-p/4582060": {
-   "title": "What's new in Microsoft Entra PIM: just-in-time access for the teams around you",
-   "link": "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/what-s-new-in-microsoft-entra-pim-just-in-time-access-for-the/ba-p/4582060",
-   "source": "tc-entra",
-   "topic": "security-identity",
-   "category": "launch",
-   "date": "2026-12-15T17:19:58.000Z",
-   "updated": null,
-   "summary": "As organizations accelerate cloud and AI adoption, controlling privileged access securely, without slowing work, is a top priority. Microsoft Entra Privileged Identity Management (PIM) helps teams do both, providing time-bound, just-in-time permissions so elevated access is available only when the j",
-   "first": "2026-12-16T00:43:55.777Z",
-   "score": 9,
-   "reasons": [
-    "+4 niche (microsoft 365, entra, agents)",
-    "+2 launch \"general availability\"",
-    "+2 launch works with Microsoft 365 \"Microsoft 365\"",
-    "+1 autocomplete (9)"
-   ],
-   "status": "parked",
-   "hash": "aef54939",
-   "parkedAt": "2026-12-17T13:12:03.350Z"
-  },
-  "https://mc.merill.net/message/MC1594987": {
-   "title": "MC1594987: Microsoft Excel for Windows and Microsoft 365 Apps: 3D Maps retirement",
-   "link": "https://mc.merill.net/message/MC1594987",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-16T00:23:51.000Z",
-   "updated": null,
-   "summary": "Microsoft is retiring 3D Maps in Excel for Windows and Microsoft 365 Apps due to the retirement of Bing Maps REST Services. From December 8, 2026, 3D Maps will be disabled by default, and fully retired by mid-March 2027, preventing users from creating or editing 3D map tours. Users should export tou",
-   "first": "2026-12-16T00:43:55.777Z",
-   "score": 11,
-   "reasons": [
-    "-2 source mc-merill",
-    "+4 niche (microsoft 365, excel, windows)",
-    "+1 retirement/migration",
-    "+8 M365 retirement due in 89 days"
-   ],
-   "status": "expired",
-   "hash": "425f9b29"
   },
   "https://workspaceupdates.googleblog.com/2026/12/simplify-and-manage-google-antigravity-usage-for-Google-Workspace-accounts-and-explore-Google-AI-in-the-new-AI-discovery-hub.html": {
    "title": "Simplify and manage Google Antigravity usage for Google Workspace accounts and explore Google AI in the new AI discovery hub",
@@ -8536,6 +8495,120 @@
    "attempts": 1,
    "slug": "glibc-output-charset-cve-2026-136270-su-root-patch",
    "resultAt": "2026-12-29T22:53:53.485Z"
+  },
+  "https://techcommunity.microsoft.com/t5/excel-blog/2026-year-in-review/ba-p/4573870": {
+   "title": "2026 Year in Review",
+   "link": "https://techcommunity.microsoft.com/t5/excel-blog/2026-year-in-review/ba-p/4573870",
+   "source": "tc-excel",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-29T16:19:22.000Z",
+   "updated": null,
+   "summary": "Excel in 2026: A Year of Community, Capability, and Copilot As 2026 comes to a close, one thing is clear: Excel is no longer just where you analyze work. It's where work gets done. And more importantly, it's where a global community comes together to compete, create, and celebrate what's possible in",
+   "first": "2026-12-30T00:44:04.784Z",
+   "score": 3,
+   "reasons": [
+    "+3 niche (copilot, excel)"
+   ],
+   "status": "below",
+   "hash": "2c2cea7d"
+  },
+  "https://newsroom.ibm.com/2026-12-29-ibm-to-collaborate-with-state-of-california-to-advance-its-quantum-ecosystem": {
+   "title": "IBM to Collaborate with State of California to Advance Its Quantum Ecosystem",
+   "link": "https://newsroom.ibm.com/2026-12-29-ibm-to-collaborate-with-state-of-california-to-advance-its-quantum-ecosystem",
+   "source": "ibm-newsroom",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-29T23:44:00.000Z",
+   "updated": null,
+   "summary": "State of California will draw on IBM’s quantum leadership to fuel quantum innovation, workforce development, and economic growth across the state",
+   "first": "2026-12-30T00:44:04.784Z",
+   "score": -5,
+   "reasons": [
+    "-1 source ibm-newsroom",
+    "-4 customer story"
+   ],
+   "status": "below",
+   "hash": "454ac19f"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=583883": {
+   "title": "Copilot Studio: Agent triggers for GCCHigh",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583883",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-30T00:00:14.000Z",
+   "updated": "2026-12-30T00:00:14.000Z",
+   "summary": "Triggers let agents respond to events or run on a schedule instead of waiting for someone to start a conversation. They can follow up on a new request, respond to a business update, or handle recurring tasks. This helps teams reduce manual effort, act sooner, and keep work moving. More info: https:/",
+   "first": "2026-12-30T00:44:04.784Z",
+   "score": -2,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+3 niche (copilot, agent)",
+    "-4 category (In development, General Availability, GCC High)",
+    "backlog copilot-studio-pricing-credits-explained",
+    "covered by /blog/copilot-studio-dlp-policies-environments"
+   ],
+   "status": "duplicate",
+   "hash": "7f90d1ed",
+   "backlog": "copilot-studio-pricing-credits-explained",
+   "post": "copilot-studio-dlp-policies-environments"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=582810": {
+   "title": "Dynamics 365 Contact Center: Unlock deeper insights with additional metrics and reporting capabilities in real time streaming analytics",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582810",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-29T23:57:37.000Z",
+   "updated": "2026-12-29T23:57:37.000Z",
+   "summary": "Enhance real-time streaming analytics with additional performance metrics and aggregated business unit insights to help supervisors monitor contact center operations more effectively. Key enhancements include: Additional performance metrics: Monitor Average Handle Time (AHT), Representative Transfer",
+   "first": "2026-12-30T00:44:04.784Z",
+   "score": -5,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
+   ],
+   "status": "below",
+   "hash": "e871a143"
+  },
+  "https://microsoft.com/microsoft-365/roadmap?id=582961": {
+   "title": "Microsoft Edge: Simpler downloads with completion pop-ups, direct Save As, and Undo for download history removal",
+   "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582961",
+   "source": "m365-roadmap",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-29T23:57:24.000Z",
+   "updated": "2026-12-29T23:57:24.000Z",
+   "summary": "Microsoft Edge is updating the downloads experience on Windows and macOS. When \"Ask where to save each file before downloading\" is turned on, Edge will open the system Save As dialog directly, instead of first asking users whether to ‘Open', 'Save as', or 'Save’. Today, Edge can show a pop-up when a",
+   "first": "2026-12-30T00:44:04.784Z",
+   "score": -1,
+   "reasons": [
+    "-1 source m365-roadmap",
+    "+2 niche (windows, macos)",
+    "+2 user steps \"download\"",
+    "-4 category (In development, General Availability, Worldwide (Standard Multi-Tenant))"
+   ],
+   "status": "below",
+   "hash": "f0916357"
+  },
+  "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput": {
+   "title": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations",
+   "link": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/",
+   "source": "kubernetes-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-29T18:30:00.000Z",
+   "updated": null,
+   "summary": "Whenever a large Kubernetes cluster slows down, etcd usually takes the blame. This however has not been the case for many years as Kubernetes stopped requesting multi-gigabyte unpaginated reads from etcd . Closing this gap exposed a very different bottleneck. With enough disk performance headroom, e",
+   "first": "2026-12-30T00:44:04.784Z",
+   "score": -3,
+   "reasons": [
+    "-2 source kubernetes-blog",
+    "-1 narrow audience \"API\""
+   ],
+   "status": "below",
+   "hash": "b97dc791"
   }
  },
  "devices": {
@@ -8599,7 +8672,6 @@
    "link": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
    "outlets": [
     "Reuters",
-    "Bloomberg",
     "BleepingComputer"
    ],
    "techmeme": true,
@@ -8608,7 +8680,7 @@
    "parkOnly": false,
    "last": "2026-12-29T18:55:01.000Z",
    "date": "2026-12-29T18:55:01.000Z",
-   "score": 12,
+   "score": 11,
    "ref": "https://bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux"
   },
   "security:amazon|196712b2": {
