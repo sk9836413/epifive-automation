@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-30T01:40:58.246Z",
+ "lastScan": "2026-12-30T02:44:04.868Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -2157,48 +2157,6 @@
    "attempts": 1,
    "slug": "hostile-harbor-microsoft-365-rogue-authenticator-check",
    "resultAt": "2026-12-15T21:54:37.270Z"
-  },
-  "https://workspaceupdates.googleblog.com/2026/12/simplify-and-manage-google-antigravity-usage-for-Google-Workspace-accounts-and-explore-Google-AI-in-the-new-AI-discovery-hub.html": {
-   "title": "Simplify and manage Google Antigravity usage for Google Workspace accounts and explore Google AI in the new AI discovery hub",
-   "link": "http://workspaceupdates.googleblog.com/2026/12/simplify-and-manage-google-antigravity-usage-for-Google-Workspace-accounts-and-explore-Google-AI-in-the-new-AI-discovery-hub.html",
-   "source": "workspace-updates",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-15T23:22:40.628Z",
-   "updated": "2026-12-15T23:22:40.628Z",
-   "summary": "Eligible Google Workspace customers can now enable their teams to use Google Antigravity with their existing Workspace accounts with no separate Google Cloud project required. Antigravity, Google's agentic development platform, is built to help your technical teams code with AI agents. With this upd",
-   "first": "2026-12-16T01:43:57.338Z",
-   "score": 9,
-   "reasons": [
-    "+1 source workspace-updates",
-    "+3 niche (google workspace, agents)",
-    "+2 launch \"launch\"",
-    "+2 user steps \"enable\"",
-    "+1 plans/price/availability \"Eligible\""
-   ],
-   "status": "below",
-   "hash": "5d7e176e"
-  },
-  "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat": {
-   "title": "On-demand secret scanning expands to VS Code Chat",
-   "link": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/",
-   "source": "github-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-16T02:12:13.000Z",
-   "updated": null,
-   "summary": "On-demand secret scanning now extends to VS Code Chat’s Copilot harness sessions, alongside existing support in Copilot CLI, the Copilot app, and supported Copilot SDK integrations. It remains opt-in… The post On-demand secret scanning expands to VS Code Chat appeared first on The GitHub Blog .",
-   "first": "2026-12-16T02:43:59.186Z",
-   "score": 6,
-   "reasons": [
-    "-1 source github-changelog",
-    "+2 niche (copilot)",
-    "+2 launch \"expands to\"",
-    "+2 user steps \"opt-in\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "94c4d130"
   },
   "https://bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks": {
    "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
@@ -8624,6 +8582,65 @@
    "reasons": [],
    "status": "below",
    "hash": "b7d241c7"
+  },
+  "https://mc.merill.net/message/MC1610559": {
+   "title": "MC1610559: SharePoint Knowledge Base",
+   "link": "https://mc.merill.net/message/MC1610559",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-30T01:52:19.000Z",
+   "updated": null,
+   "summary": "SharePoint Knowledge Base, in Frontier preview, helps organizations organize scattered information into structured, AI-enhanced topic pages. It supports manual and AI-assisted creation, updates, and Q&A with licensing and billing varying by task. Rollout begins February 2027, with compliance and gov",
+   "first": "2026-12-30T02:44:04.868Z",
+   "score": 0,
+   "reasons": [
+    "-2 source mc-merill",
+    "+1 niche (sharepoint)",
+    "+1 plans/price/availability \"Rollout\""
+   ],
+   "status": "below",
+   "hash": "2ad588b7"
+  },
+  "https://mc.merill.net/message/MC1610557": {
+   "title": "MC1610557: Microsoft Defender for Office 365: Attack simulation training reporting and naming updates",
+   "link": "https://mc.merill.net/message/MC1610557",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-30T01:49:54.000Z",
+   "updated": null,
+   "summary": "Microsoft Defender for Office 365 updates Attack simulation training reports for clearer percentages and prefixes automation-created simulation names. Rollout is mid-Jan to mid-Feb 2027. No config changes needed, but review scripts or reports using simulation names. Data and access controls remain u",
+   "first": "2026-12-30T02:44:04.868Z",
+   "score": 2,
+   "reasons": [
+    "-2 source mc-merill",
+    "+3 niche (office 365, defender)",
+    "+1 plans/price/availability \"Rollout\""
+   ],
+   "status": "below",
+   "hash": "571a2ef8"
+  },
+  "https://mc.merill.net/message/MC1610553": {
+   "title": "MC1610553: Microsoft AutoUpdate 4.87 is available for Mac: update by January 31",
+   "link": "https://mc.merill.net/message/MC1610553",
+   "source": "mc-merill",
+   "topic": "microsoft-365",
+   "category": "launch",
+   "date": "2026-12-30T01:47:31.000Z",
+   "updated": null,
+   "summary": "Microsoft AutoUpdate (MAU) 4.87 for Mac must be installed by January 31, 2027, to continue receiving Microsoft app updates. Older versions will fail due to Apple's retirement of the current installer certificate authority on February 1, 2027. The update rollout begins mid-December 2026.",
+   "first": "2026-12-30T02:44:04.868Z",
+   "score": 11,
+   "reasons": [
+    "-2 source mc-merill",
+    "+1 niche (mac)",
+    "+1 plans/price/availability \"rollout\"",
+    "+1 retirement/migration",
+    "+10 M365 retirement due in 32 days"
+   ],
+   "status": "queued",
+   "hash": "9ee5d2ea"
   }
  },
  "devices": {
