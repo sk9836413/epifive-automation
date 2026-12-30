@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-30T08:42:33.550Z",
+ "lastScan": "2026-12-30T09:44:01.861Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -8768,6 +8768,64 @@
    ],
    "status": "below",
    "hash": "c00ff8e3"
+  },
+  "https://bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers": {
+   "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+   "link": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-30T09:16:32.000Z",
+   "updated": null,
+   "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
+   "first": "2026-12-30T09:44:01.861Z",
+   "score": 6,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+3 incident \"hack\"",
+    "+1 user data or credentials exposed",
+    "+1 category (Security, CryptoCurrency)"
+   ],
+   "status": "below",
+   "hash": "b9b5c001"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64287": {
+   "title": "Treasury Bills: Full Auction Result",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64287",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-30T14:45:00.000Z",
+   "updated": null,
+   "summary": "(Amount in ₹ crore) Auction Results 91-Day 182-Day 364-Day I. Notified Amount 8,000 8,000 7,000 II. Competitive Bids Received (i) Number 71 101 119 (ii) Amount 31,827.350 23,175.160 27,030.200 III. Cut-off price (₹) / Yield 98.5051 96.8049 93.7292 (YTM: 6.0870%) (YTM: 6.6192%) (YTM: 6.7087%) IV. Com",
+   "first": "2026-12-30T09:44:01.861Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"price\""
+   ],
+   "status": "below",
+   "hash": "860bc61d"
+  },
+  "https://eset.com/blog/en/business-topics/identity-and-data-protection/data-breach": {
+   "title": "What is a data breach? Costs, causes and how to respond",
+   "link": "https://www.eset.com/blog/en/business-topics/identity-and-data-protection/data-breach/",
+   "source": "eset-welivesecurity",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-29T10:08:44.000Z",
+   "updated": null,
+   "summary": "A data breach can expose sensitive information, disrupt business operations, and undermine years of customer trust. Understanding how breaches happen, what they cost, and how to prevent and respond to them is essential to protecting your organization.",
+   "first": "2026-12-30T09:44:01.861Z",
+   "score": -2,
+   "reasons": [
+    "-1 source eset-welivesecurity",
+    "+3 incident \"breach\"",
+    "+1 user data or credentials exposed",
+    "-5 not an incident report \"What is\""
+   ],
+   "status": "below",
+   "hash": "e70c4ec4"
   }
  },
  "devices": {
