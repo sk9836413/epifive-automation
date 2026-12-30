@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-30T13:44:03.808Z",
+ "lastScan": "2026-12-30T14:16:40.612Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -2254,26 +2254,6 @@
    "attempts": 1,
    "slug": "sap-netweaver-cve-2026-120017-saml-bypass-patch-check",
    "resultAt": "2026-12-16T19:54:03.495Z"
-  },
-  "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html": {
-   "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
-   "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-16T12:54:08.000Z",
-   "updated": null,
-   "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Two of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages. Whe",
-   "first": "2026-12-16T14:16:39.262Z",
-   "score": 8,
-   "reasons": [
-    "+1 source thn",
-    "+3 incident \"Hijacked\"",
-    "+3 major platform (github)",
-    "+1 user data or credentials exposed"
-   ],
-   "status": "below",
-   "hash": "9430d8e6"
   },
   "https://techcommunity.microsoft.com/t5/intune-customer-success/preparing-for-end-of-support-for-cname-auto-discovery-in-windows/ba-p/4564973": {
    "title": "Preparing for end of support for CNAME auto-discovery in Windows MDM-only enrollment",
@@ -8836,6 +8816,23 @@
    ],
    "status": "below",
    "hash": "a5611561"
+  },
+  "https://salesforce.com/blog/small-business/tool-sprawl": {
+   "title": "Feeling Tool Sprawl in Your Growing Business? Try These",
+   "link": "https://www.salesforce.com/blog/small-business/tool-sprawl/",
+   "source": "salesforce-blog",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-30T14:00:00.000Z",
+   "updated": null,
+   "summary": "Too many apps, too little time — here are five ways to overcome tool sprawl before it costs you.",
+   "first": "2026-12-30T14:16:40.612Z",
+   "score": -1,
+   "reasons": [
+    "-1 source salesforce-blog"
+   ],
+   "status": "below",
+   "hash": "dc90ef83"
   }
  },
  "devices": {
