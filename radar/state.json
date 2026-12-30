@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-30T09:44:01.861Z",
+ "lastScan": "2026-12-30T10:44:03.440Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -2199,55 +2199,6 @@
    "attempts": 1,
    "slug": "meta-muse-india-launch-whatsapp-ios-price-set-up",
    "resultAt": "2026-12-16T18:43:23.006Z"
-  },
-  "https://ai.google.dev/gemini-api/docs/changelog#2026-12-15-gemini-4-argon-deprecation": {
-   "title": "Gemini 4 Argon deprecation",
-   "link": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-15-gemini-4-argon-deprecation",
-   "source": "gemini-api-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-15T12:00:00.000Z",
-   "updated": null,
-   "summary": "gemini-4-argon is deprecated and is no longer available to select in Google AI Studio. Effective December 15, 2026, API requests to gemini-4-argon from existing projects automatically route to gemini-4-carbon at Gemini 4 Carbon rates. New projects cannot call gemini-4-argon. Update your model string",
-   "first": "2026-12-16T09:44:02.229Z",
-   "score": 10,
-   "reasons": [
-    "+2 niche (gemini)",
-    "+2 user steps \"migration\"",
-    "+1 plans/price/availability \"available to\"",
-    "+1 retirement/migration",
-    "+5 AI model retirement due in 0 days (Gemini 4 Argon)",
-    "-1 in /news 2026-12-04-nginx-windows-boot-autopatch-finesse",
-    "covered by /blog/gemini-api-tool-retrieval-set-up"
-   ],
-   "status": "duplicate",
-   "hash": "deeb9df0",
-   "story": "ai:gemini 4 argon:retire",
-   "news": "2026-12-04-nginx-windows-boot-autopatch-finesse",
-   "post": "gemini-api-tool-retrieval-set-up"
-  },
-  "https://mc.merill.net/message/MC1595428": {
-   "title": "MC1595428: Agent Triggers in Copilot Studio",
-   "link": "https://mc.merill.net/message/MC1595428",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-16T09:35:38.000Z",
-   "updated": null,
-   "summary": "We are announcing the ability to use agent triggers in Copilot Studio. This feature reached general availability on December 15, 2026. How does this affect me? This feature enables agents to respond to events or run on a schedule. With this functionality, agents can reduce repetitive tasks, speed up",
-   "first": "2026-12-16T10:43:57.029Z",
-   "score": 3,
-   "reasons": [
-    "-2 source mc-merill",
-    "+3 niche (copilot, agent)",
-    "+2 launch \"general availability\"",
-    "backlog copilot-studio-pricing-credits-explained",
-    "covered by /blog/copilot-studio-dlp-policies-environments"
-   ],
-   "status": "duplicate",
-   "hash": "5f362d35",
-   "backlog": "copilot-studio-pricing-credits-explained",
-   "post": "copilot-studio-dlp-policies-environments"
   },
   "https://bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates": {
    "title": "Microsoft fixes Windows Hello issues caused by December updates",
@@ -8826,6 +8777,40 @@
    ],
    "status": "below",
    "hash": "e70c4ec4"
+  },
+  "https://proxmox.com/en/about/company-details/press-releases/proxmox-extends-24-7-support": {
+   "title": "Proxmox extends 24/7 support to Standard plans",
+   "link": "https://www.proxmox.com/en/about/company-details/press-releases/proxmox-extends-24-7-support",
+   "source": "proxmox-press",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-30T09:28:50.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-30T10:44:03.440Z",
+   "score": 1,
+   "reasons": [
+    "+1 plans/price/availability \"plans\""
+   ],
+   "status": "below",
+   "hash": "3768e79a"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64288": {
+   "title": "RBI releases the Financial Stability Report, December 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64288",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-30T16:00:00.000Z",
+   "updated": null,
+   "summary": "Today, the Reserve Bank released the December 2026 edition of the Financial Stability Report (FSR) . The FSR reflects the collective assessment of the Sub-Committee of the Financial Stability and Development Council (FSDC) on the resilience of the Indian financial system and risks to financial stabi",
+   "first": "2026-12-30T10:44:03.440Z",
+   "score": -1,
+   "reasons": [
+    "-1 source rbi-press"
+   ],
+   "status": "below",
+   "hash": "90d3bd22"
   }
  },
  "devices": {
