@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-30T17:03:46.438Z",
+ "lastScan": "2026-12-30T17:44:02.533Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -2280,176 +2280,6 @@
    "attempts": 1,
    "slug": "intune-cname-autodiscovery-windows-mdm-enrollment-ends",
    "resultAt": "2026-12-17T19:55:54.110Z"
-  },
-  "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts": {
-   "title": "How the Claude Code team uses Artifacts",
-   "link": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
-   "source": "claude-articles",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-16T12:00:00.000Z",
-   "updated": null,
-   "summary": "Some artifacts serve a purpose for a short period of time, others become lasting tools a team comes back to. This is how the Claude Code team tells them apart and keeps the lasting ones up to date.",
-   "first": "2026-12-16T17:44:00.513Z",
-   "score": 1,
-   "reasons": [
-    "+1 source claude-articles",
-    "+2 niche (claude)",
-    "+2 user steps \"you can\"",
-    "-4 customer story",
-    "covered by /blog/claude-explore-page-shared-artifacts-team-setup"
-   ],
-   "status": "duplicate",
-   "hash": "87aa5073",
-   "post": "claude-explore-page-shared-artifacts-team-setup"
-  },
-  "https://claude.com/resources/articles/connect-plugins-with-claude-account": {
-   "title": "Let users sign up and connect to your plugin with their Claude account",
-   "link": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
-   "source": "claude-articles",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-16T12:00:00.000Z",
-   "updated": null,
-   "summary": "Developers can now add Claude as a sign in option for their plugin. Available today in beta.",
-   "first": "2026-12-16T17:44:00.513Z",
-   "score": 12,
-   "reasons": [
-    "+1 source claude-articles",
-    "+4 niche (microsoft 365, claude)",
-    "+2 launch \"Available today\"",
-    "+2 user steps \"sign up\"",
-    "+1 plans/price/availability \"eligible\"",
-    "+2 launch works with Microsoft 365 \"Microsoft 365\""
-   ],
-   "status": "parked",
-   "hash": "14819ed8",
-   "parkedAt": "2026-12-16T19:40:24.834Z"
-  },
-  "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise": {
-   "title": "Advancing Claude for Microsoft 365",
-   "link": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
-   "source": "claude-articles",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-16T12:00:00.000Z",
-   "updated": null,
-   "summary": "",
-   "first": "2026-12-16T17:44:00.513Z",
-   "score": 8,
-   "reasons": [
-    "+1 source claude-articles",
-    "+4 niche (microsoft 365, outlook, claude, excel)",
-    "+2 user steps \"you can\"",
-    "+1 plans/price/availability \"paid\"",
-    "covered by /blog/claude-for-manufacturing-microsoft-365-setup"
-   ],
-   "status": "duplicate",
-   "hash": "58aad0e9",
-   "post": "claude-for-manufacturing-microsoft-365-setup"
-  },
-  "https://techcommunity.microsoft.com/t5/microsoft-365-blog/how-to-build-the-enterprise-learning-loop/ba-p/4582543": {
-   "title": "How to Build the Enterprise Learning Loop",
-   "link": "https://techcommunity.microsoft.com/t5/microsoft-365-blog/how-to-build-the-enterprise-learning-loop/ba-p/4582543",
-   "source": "tc-m365",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-16T17:00:00.000Z",
-   "updated": null,
-   "summary": "Executive summary: the learning loop is the advantage Most enterprises still build agents as isolated applications. They choose a model, write instructions, connect data and tools, launch, and then patch the visible failures. The feedback stays trapped in transcripts, support tickets, and personal w",
-   "first": "2026-12-16T17:44:00.513Z",
-   "score": 6,
-   "reasons": [
-    "+1 source tc-m365",
-    "+1 niche (agents)",
-    "+2 launch \"launch\"",
-    "+2 user steps \"How to\""
-   ],
-   "status": "below",
-   "hash": "a637d058"
-  },
-  "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html": {
-   "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-   "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-16T16:56:17.000Z",
-   "updated": null,
-   "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the maintainers do not belie",
-   "first": "2026-12-16T17:44:00.513Z",
-   "score": 10,
-   "reasons": [
-    "+1 source thn",
-    "+3 incident \"Hackers\"",
-    "+4 major platform (aws, pypi)",
-    "+2 user action \"mitigated\""
-   ],
-   "status": "expired",
-   "hash": "8dd66f2e"
-  },
-  "https://workspaceupdates.googleblog.com/2026/12/ai-agents-in-google-chat-now-support-message-streaming-and-sessions-for-an-improved-experience.html": {
-   "title": "AI agents in Google Chat now support message streaming and sessions for an improved experience",
-   "link": "http://workspaceupdates.googleblog.com/2026/12/ai-agents-in-google-chat-now-support-message-streaming-and-sessions-for-an-improved-experience.html",
-   "source": "workspace-updates",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-16T16:23:16.155Z",
-   "updated": "2026-12-16T16:23:16.155Z",
-   "summary": "With enhancements to the Google Chat API, developers can now build AI agents in Google Chat using real-time message streaming and conversation sessions to provide responsive, multi-turn agent experiences across web, Android, and iOS. Organize conversations into sessions Turning on Agentic features i",
-   "first": "2026-12-16T17:44:00.513Z",
-   "score": 10,
-   "reasons": [
-    "+1 source workspace-updates",
-    "+3 niche (android, agents)",
-    "+2 launch \"now support\"",
-    "+2 user steps \"You can\"",
-    "+1 launch in the headline",
-    "+1 autocomplete (9)"
-   ],
-   "status": "expired",
-   "hash": "47029a1e"
-  },
-  "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook": {
-   "title": "Make learning more engaging with Immersive Audio Overviews in Gemini Notebook.",
-   "link": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/",
-   "source": "google-keyword",
-   "topic": "how-to-tips",
-   "category": "launch",
-   "date": "2026-12-16T17:00:00.000Z",
-   "updated": null,
-   "summary": "Google introduces Immersive Audio Overviews in Gemini Notebook. Customize your audio with music, sound effects, and voices. Try it out today.",
-   "first": "2026-12-16T17:44:00.513Z",
-   "score": 6,
-   "reasons": [
-    "+2 niche (gemini)",
-    "+2 launch \"introduces\"",
-    "+2 user steps \"Try it\""
-   ],
-   "status": "below",
-   "hash": "6c7fe992"
-  },
-  "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview": {
-   "title": "MCP Apps in the GitHub Copilot app",
-   "link": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
-   "source": "github-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-16T16:50:08.000Z",
-   "updated": null,
-   "summary": "You can now use interactive Model Context Protocol (MCP) Apps in the GitHub Copilot app in public preview. The post MCP Apps in the GitHub Copilot app appeared first on The GitHub Blog .",
-   "first": "2026-12-16T17:44:00.513Z",
-   "score": 6,
-   "reasons": [
-    "-1 source github-changelog",
-    "+3 niche (copilot, github copilot)",
-    "+2 launch \"You can now\"",
-    "+2 user steps \"You can\"",
-    "covered by /blog/work-word-excel-powerpoint-file-github-copilot"
-   ],
-   "status": "duplicate",
-   "hash": "9efba894",
-   "post": "work-word-excel-powerpoint-file-github-copilot"
   },
   "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerability%20in%20Oracle%20OpenJDK%20(Java4Shell)%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1": {
    "title": "Vulnerability in Oracle OpenJDK (Java4Shell) Affecting Cisco Products: November 2026",
@@ -8324,8 +8154,11 @@
    "updated": null,
    "summary": "Samsung Electronics today announced that it will showcase its 2027 Odyssey gaming monitor lineup, featuring six models designed for a wide range of games and play styles, at CES® 2027. The lineup includes the 57-inch Odyssey Neo G9 and the 45-inch Odyssey OLED G9, as well as the 49-inch Odyssey OLED",
    "first": "2026-12-30T01:40:58.246Z",
-   "score": 0,
-   "reasons": [],
+   "score": 1,
+   "reasons": [
+    "+1 also on gnews-tech",
+    "re-scored (was 0)"
+   ],
    "status": "below",
    "hash": "b7d241c7"
   },
@@ -8885,6 +8718,23 @@
    ],
    "status": "below",
    "hash": "6e276994"
+  },
+  "https://bitwarden.com/blog/securing-physical-industries-why-visibility-and-human-judgment-still-come-first": {
+   "title": "Securing physical industries: Why visibility and human judgment still come first",
+   "link": "https://bitwarden.com/blog/securing-physical-industries-why-visibility-and-human-judgment-still-come-first/",
+   "source": "bitwarden-blog",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-30T00:00:00.000Z",
+   "updated": null,
+   "summary": "This panel focused on how teams protect critical assets when operational technology, legacy systems, and outside vendors all share the same environment.",
+   "first": "2026-12-30T17:44:02.533Z",
+   "score": -1,
+   "reasons": [
+    "-1 source bitwarden-blog"
+   ],
+   "status": "below",
+   "hash": "ce01e005"
   }
  },
  "devices": {
