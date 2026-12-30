@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-30T23:04:49.826Z",
+ "lastScan": "2026-12-30T23:44:14.743Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -2336,27 +2336,6 @@
    "attempts": 1,
    "slug": "fortiweb-cve-2026-142383-admin-bypass-patch",
    "resultAt": "2026-12-17T18:54:32.684Z"
-  },
-  "https://mc.merill.net/message/MC1539004": {
-   "title": "MC1539004: Work IQ expands memory capabilities to agents",
-   "link": "https://mc.merill.net/message/MC1539004",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-16T22:36:31.000Z",
-   "updated": null,
-   "summary": "Work IQ introduces a new memory profile path, /memory/me/coreMemories, giving authorized agents read-only access to personalized user memory data, including Custom Instructions, Saved Memories, and chat history insights. Rollout is mid-Dec 2026 to late Jan 2027. Admins can manage access via a defaul",
-   "first": "2026-12-16T23:43:57.076Z",
-   "score": 6,
-   "reasons": [
-    "-2 source mc-merill",
-    "+3 niche (microsoft 365, agents)",
-    "+2 launch \"introduces\"",
-    "+2 user steps \"Admins can\"",
-    "+1 plans/price/availability \"Rollout\""
-   ],
-   "status": "below",
-   "hash": "bed4509f"
   },
   "https://techcommunity.microsoft.com/t5/exchange-team-blog/reminder-smtp-auth-basic-authentication-will-be-disabled-by/ba-p/4583078": {
    "title": "Reminder: SMTP AUTH Basic Authentication Will Be Disabled by Default Soon",
@@ -8664,6 +8643,25 @@
    ],
    "status": "below",
    "hash": "ba17e322"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters": {
+   "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+   "link": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+   "source": "aws-ml-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-30T23:30:18.000Z",
+   "updated": null,
+   "summary": "Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters. A recommendation job benchmarks candidate serving configurations on a node it adds to your cluster, against your own traffic, and returns a ranked, deployment-ready Kubernetes manifest for each one.",
+   "first": "2026-12-30T23:44:14.743Z",
+   "score": 0,
+   "reasons": [
+    "-3 source aws-ml-blog",
+    "+2 launch \"now available\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "dfcccba7"
   }
  },
  "devices": {
