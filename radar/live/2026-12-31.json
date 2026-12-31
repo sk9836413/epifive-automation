@@ -2,7 +2,7 @@
  "date": "2026-12-31",
  "title": "Tech news today, 31 December 2026",
  "published": "2026-12-30T18:44:18.766Z",
- "updated": "2026-12-30T18:44:18.766Z",
+ "updated": "2026-12-31T01:43:57.769Z",
  "items": [
   {
    "id": "ae1fbb34",
@@ -34,7 +34,35 @@
    "ai": null,
    "score": 4,
    "story": null
+  },
+  {
+   "id": "cb09098b",
+   "key": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+   "time": "2026-12-31T01:14:13.000Z",
+   "seen": "2026-12-31T01:43:57.769Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+   "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites. It was observed on December 3, 2026, between 6:59 to 7:31 p.m. UTC, when anonymous POST \"/api/",
+   "lines": [
+    "Reported by The Hacker News: An AI-assisted operation abused the anonymous ticket-creation functionality in HaloPSA 24 days before details of Halo2Shell became public.",
+    "The activity involved Numa, an AI agent harness assessed to be used by a Russian-speaking operator to break into websites, and was observed on December 3, 2026, between 6:59 and 7:31 p.m. UTC.",
+    "IT teams running HaloPSA may want to review whether anonymous ticket creation is exposed in their environment."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "1 technology update from official sources, updated hourly: Samsung To Showcase Diverse HVAC Solutions at CES 2027."
+ "description": "2 technology updates from official sources, updated hourly: Samsung To Showcase Diverse HVAC Solutions at CES 2027; AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure."
 }
