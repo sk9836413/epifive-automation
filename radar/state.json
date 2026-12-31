@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-31T06:44:00.584Z",
+ "lastScan": "2026-12-31T07:44:01.241Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -2364,29 +2364,6 @@
    "attempts": 1,
    "slug": "smtp-auth-basic-auth-january-2027-exemption-check",
    "resultAt": "2026-12-18T19:28:45.842Z"
-  },
-  "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html": {
-   "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-   "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-17T07:14:15.000Z",
-   "updated": null,
-   "summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were released",
-   "first": "2026-12-17T07:43:57.580Z",
-   "score": 13,
-   "reasons": [
-    "+1 source thn",
-    "+3 incident \"Actively Exploited\"",
-    "+2 exploited \"Exploited\"",
-    "+5 critical flaw in widely used software \"Drupal\" / \"Critical\"",
-    "+2 user action \"Fixed\"",
-    "covered by /blog/orjson-unpatched-vulnerabilities-what-to-do"
-   ],
-   "status": "duplicate",
-   "hash": "d4680ae0",
-   "post": "orjson-unpatched-vulnerabilities-what-to-do"
   },
   "https://geekwire.com/2026/microsoft-says-its-own-security-scan-set-off-sundays-azure-storage-outage": {
    "title": "Microsoft says an internal security scan triggered a dormant bug that caused Sunday's Azure outage, disrupting flights, school software, and business apps",
@@ -5239,24 +5216,6 @@
    "attempts": 1,
    "slug": "cacti-nginx-auth-bypass-admin-account-check",
    "resultAt": "2026-12-28T06:58:26.738Z"
-  },
-  "https://tallysolutions.com/tally/tallyprime-gst-setup-checklist": {
-   "title": "TallyPrime Setup Checklist: Get GST and Audit Settings Right First Time",
-   "link": "https://tallysolutions.com/tally/tallyprime-gst-setup-checklist/",
-   "source": "tally-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-28T06:30:28.000Z",
-   "updated": null,
-   "summary": "For new users and businesses moving from the older Tally ERP version, the first week with accounting software often decides how smooth GST filing and audits will be for the rest of the year. Small setup choices, like where a GST rate is defined, whether a party’s GSTIN is correct, or whether changes",
-   "first": "2026-12-28T06:44:01.707Z",
-   "score": 0,
-   "reasons": [
-    "-2 source tally-blog",
-    "+2 user steps \"Setup\""
-   ],
-   "status": "below",
-   "hash": "8b9708e3"
   },
   "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64261": {
    "title": "Money Market Operations as on December 27, 2026",
@@ -8458,6 +8417,29 @@
    ],
    "status": "below",
    "hash": "bac4e4fe"
+  },
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbk02MndaMDR0cktkUG1HdTdCTTlrODNUdUZlMnRUMVhZY0YyQlJZUHVTdXE3YktPYUNEX0l2cEl0VXFGV2xRcXltcHV2dkNCSll1TXFjczNDVGRia2k0RUlvaXcwOUR0WktNd1pjMDgyS2NyT3l0MHdTeE9RN3FiaTlkZm9sU1ByOERwZ1ZFVEtfRllCTThGN3BMVW1yX2M0MWdjWm1R?oc=5": {
+   "title": "ICICI Bank outage disrupts app and online banking access",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbk02MndaMDR0cktkUG1HdTdCTTlrODNUdUZlMnRUMVhZY0YyQlJZUHVTdXE3YktPYUNEX0l2cEl0VXFGV2xRcXltcHV2dkNCSll1TXFjczNDVGRia2k0RUlvaXcwOUR0WktNd1pjMDgyS2NyT3l0MHdTeE9RN3FiaTlkZm9sU1ByOERwZ1ZFVEtfRllCTThGN3BMVW1yX2M0MWdjWm1R?oc=5",
+   "source": "gnews-infra",
+   "topic": "online-safety",
+   "category": "outage",
+   "date": "2026-12-31T07:32:14.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-31T07:44:01.241Z",
+   "score": 9,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"outage\"",
+    "+3 major platform (icici)",
+    "+1 autocomplete (9)"
+   ],
+   "status": "below",
+   "hash": "11cd9732",
+   "families": [
+    "icici"
+   ]
   }
  },
  "devices": {
