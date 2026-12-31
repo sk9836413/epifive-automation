@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-31T14:44:01.802Z",
+ "lastScan": "2026-12-31T15:44:09.995Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -2364,46 +2364,6 @@
    "attempts": 1,
    "slug": "smtp-auth-basic-auth-january-2027-exemption-check",
    "resultAt": "2026-12-18T19:28:45.842Z"
-  },
-  "https://bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware": {
-   "title": "NemesIIS exploitation: From reconnaissance to ransomware",
-   "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-17T15:01:11.000Z",
-   "updated": null,
-   "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]",
-   "first": "2026-12-17T15:12:29.553Z",
-   "score": 7,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+3 incident \"ransomware\"",
-    "+2 user action \"patches\"",
-    "+1 category (Security)"
-   ],
-   "status": "below",
-   "hash": "eb91d2ed"
-  },
-  "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html": {
-   "title": "PHP Patches Five Critical Flaws, Including Two Decades-Old Apache Command Execution Bugs",
-   "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-17T14:55:00.000Z",
-   "updated": null,
-   "summary": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today. Where a server's setup allows it, each of the two l",
-   "first": "2026-12-17T15:12:29.553Z",
-   "score": 10,
-   "reasons": [
-    "+1 source thn",
-    "+2 vulnerability \"Flaws\"",
-    "+5 critical flaw in widely used software \"PHP\" / \"Critical\"",
-    "+2 user action \"Patches\""
-   ],
-   "status": "expired",
-   "hash": "9c71efea"
   },
   "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html": {
    "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
@@ -9008,6 +8968,160 @@
    ],
    "status": "duplicate",
    "hash": "653dd19d",
+   "families": [
+    "icici"
+   ]
+  },
+  "https://bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts": {
+   "title": "Zoho confirms data breach after hackers compromise employee accounts",
+   "link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+   "source": "bleepingcomputer",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-31T14:45:30.000Z",
+   "updated": null,
+   "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+   "first": "2026-12-31T15:44:09.995Z",
+   "score": 13,
+   "reasons": [
+    "+1 source bleepingcomputer",
+    "+3 incident \"breach\"",
+    "+5 customer data at business software \"zoho\"",
+    "+1 user data or credentials exposed",
+    "+1 category (Security)",
+    "+2 corroborated by manageengine-blog, medianama, thn (zoho breach)",
+    "covered by /blog/zoho-data-breach-december-2026-what-to-do"
+   ],
+   "status": "writing",
+   "hash": "2cf885ff",
+   "post": "zoho-data-breach-december-2026-what-to-do",
+   "kind": "update",
+   "extra": false,
+   "taskAt": "2026-12-31T15:44:09.995Z",
+   "attempts": 1
+  },
+  "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore": {
+   "title": "Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore",
+   "link": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore/",
+   "source": "aws-ml-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-31T15:38:20.000Z",
+   "updated": null,
+   "summary": "Samsung Account's SRE team runs a multiagent AIOps system on Amazon Bedrock AgentCore to help operate a service used by about 2.1 billion people. In this second post, see how the system is used day to day, how the team's work has shifted toward agentic engineering, and how they're preparing for grea",
+   "first": "2026-12-31T15:44:09.995Z",
+   "score": -3,
+   "reasons": [
+    "-3 source aws-ml-blog"
+   ],
+   "status": "below",
+   "hash": "ce3ce360"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-multiagent-operations-automation-journey-with-amazon-bedrock-agentcore": {
+   "title": "Samsung Account AIOps: Multiagent operations automation journey with Amazon Bedrock AgentCore",
+   "link": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-multiagent-operations-automation-journey-with-amazon-bedrock-agentcore/",
+   "source": "aws-ml-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-31T15:38:00.000Z",
+   "updated": null,
+   "summary": "The Samsung Account SRE team built an agentic AIOps system on Amazon Bedrock AgentCore to operate a service used by 2.1 billion people. Part 1 covers the multiagent architecture and the foundations for dependable operations: managed runtime, observability, evaluation, and guardrails, with humans in ",
+   "first": "2026-12-31T15:44:09.995Z",
+   "score": -3,
+   "reasons": [
+    "-3 source aws-ml-blog"
+   ],
+   "status": "below",
+   "hash": "4d0970c5"
+  },
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ0tvc0kxWmVNNjJMY2ZZcWFVOTJPZzRfWW5pYS1WLXJPS1NfcExod05YYlQtdi13bHNNWlRYMTZFNDNCekUxbnF0Q3M4bHNqVUtaUFJtdXZEYms5aGwxdEpkdUtMcmU3dFVwOVVualJlLWQwX0gyZFNCcXdSWjBtQ2Z2dVM2WXdQX3ZpYlNpRkJCOEVBeXY4bFl3?oc=5": {
+   "title": "ICICI Bank outage draws 800 complaints, bank denies cyberattack",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ0tvc0kxWmVNNjJMY2ZZcWFVOTJPZzRfWW5pYS1WLXJPS1NfcExod05YYlQtdi13bHNNWlRYMTZFNDNCekUxbnF0Q3M4bHNqVUtaUFJtdXZEYms5aGwxdEpkdUtMcmU3dFVwOVVualJlLWQwX0gyZFNCcXdSWjBtQ2Z2dVM2WXdQX3ZpYlNpRkJCOEVBeXY4bFl3?oc=5",
+   "source": "gnews-infra",
+   "topic": "online-safety",
+   "category": "outage",
+   "date": "2026-12-31T14:12:59.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-31T15:44:09.995Z",
+   "score": 9,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"outage\"",
+    "+3 major platform (icici)",
+    "+1 autocomplete (9)"
+   ],
+   "status": "below",
+   "hash": "45dfdc57",
+   "families": [
+    "icici"
+   ]
+  },
+  "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQWhPX294cUx0SkRfTWpLWlB1TTQ2MkhnNTE1NjJUM0J4UFRtNXdaMGIyRVBUMzJlS2NGeFVNa1E1RmNTWVlqYUh6T0VXcEJ4OWNVaDZxM25UNVVuY1E1MXhkMGtraEVsOEZqdXViVmdBalNjbVJsMUZXSlRmRlYwdUZMZXhPOEMyRmVabFNWREROeHgySjhFOWZUOWFmQ1U5QmY1eWZSODRydzdLTDR6STFYVUdGcHNYLV9CTzlNc2ZUQzBVR1duNXRWdVFVTFRjbUZfQ0tST05yR1VDemNLX25mT21CMlhXZ1VqVtIB8gFBVV95cUxQNHRBTU5hTm1CQmZuYm53Q1lfNko3TEFwYXI5UDRBSmY3cTRJLTlfUEhucmhPLUdJYW5JYm1EWWZ3eDk5cHhvX01lQlFHaVMtd2VHOHJNOERralNhQi1IcWRzQ2tKTXZCdW1WOEZrRjhJN0MzTGVRUG43TVVGenZYVGMxWmI1OTdfelhGRnBEelVPSzdNZi1yXzZtMWk2eXhjQUp4ZF9SS1VjbFNNN0JyeUlfWGh1YUUzaGxUck4xVTNUTVZiUU5yVnFvcHVfMndmeVFEcE5lYjUxZUFtZzVla096bHBMb1JmT205dUxSS29BZw?oc=5": {
+   "title": "ICICI Bank outage: Digital services disrupted due to internal technical issue, not cyber breach, says bank sp",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQWhPX294cUx0SkRfTWpLWlB1TTQ2MkhnNTE1NjJUM0J4UFRtNXdaMGIyRVBUMzJlS2NGeFVNa1E1RmNTWVlqYUh6T0VXcEJ4OWNVaDZxM25UNVVuY1E1MXhkMGtraEVsOEZqdXViVmdBalNjbVJsMUZXSlRmRlYwdUZMZXhPOEMyRmVabFNWREROeHgySjhFOWZUOWFmQ1U5QmY1eWZSODRydzdLTDR6STFYVUdGcHNYLV9CTzlNc2ZUQzBVR1duNXRWdVFVTFRjbUZfQ0tST05yR1VDemNLX25mT21CMlhXZ1VqVtIB8gFBVV95cUxQNHRBTU5hTm1CQmZuYm53Q1lfNko3TEFwYXI5UDRBSmY3cTRJLTlfUEhucmhPLUdJYW5JYm1EWWZ3eDk5cHhvX01lQlFHaVMtd2VHOHJNOERralNhQi1IcWRzQ2tKTXZCdW1WOEZrRjhJN0MzTGVRUG43TVVGenZYVGMxWmI1OTdfelhGRnBEelVPSzdNZi1yXzZtMWk2eXhjQUp4ZF9SS1VjbFNNN0JyeUlfWGh1YUUzaGxUck4xVTNUTVZiUU5yVnFvcHVfMndmeVFEcE5lYjUxZUFtZzVla096bHBMb1JmT205dUxSS29BZw?oc=5",
+   "source": "gnews-infra",
+   "topic": "online-safety",
+   "category": "outage",
+   "date": "2026-12-31T14:57:19.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-31T15:44:09.995Z",
+   "score": 8,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"outage\"",
+    "+3 major platform (icici)",
+    "same outage as \"ICICI Bank outage draws 800 complaints, bank denies cyberatt\""
+   ],
+   "status": "duplicate",
+   "hash": "b4011111",
+   "families": [
+    "icici"
+   ]
+  },
+  "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQ084djJneWdYeUpmZWFXREVNd085VG9wTlVQemtMb051a2lxY0dPN0QwQ21qV09vdGNISXZSQmNrQUVOaW10UFJia1JpYjJxZ2I0U1MwQ083ZzNLY0FTZ3dkTFo0OFRsT0hNc183ODZBRE5IdVY5RHVBYy16dGZPTk1iWFNEVmhocVBoY3VsUGRoaXN3TGV1RkV5eUI0b3hsZjRieWVNOEx2U2ZzcVRDVFBWVzJwdm9jdTZHbUctUVJHVHFXN0HSAcwBQVVfeXFMTkZGUTRlYVd6QlpSNzdCQzBLeVRONlljb1lkQ3VWSG5sbmlwWUVST2VVV3BIeXR6MDBSRlZLWHdqRW5LeWRfX3VEU1hIbXFsZXc5SnFDeXg3a2VNek9QRDRULVQ0eWJsQlJVNEx0VHc5Um5FNGp5OVFDMm5oUFEzMDRoX1VXeTJPcDE1NEhvYjdGR2wtaVJyRzhIemxrSmFaWUY2Z1B0c1FibzdTSW9NemFjaTFpT0JnNDM0ck5JbDZvbS1VRVlTMkZ0UjF4?oc=5": {
+   "title": "ICICI Bank Outage: App Services Hit, Cyberattack Suspected. What We Know",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQ084djJneWdYeUpmZWFXREVNd085VG9wTlVQemtMb051a2lxY0dPN0QwQ21qV09vdGNISXZSQmNrQUVOaW10UFJia1JpYjJxZ2I0U1MwQ083ZzNLY0FTZ3dkTFo0OFRsT0hNc183ODZBRE5IdVY5RHVBYy16dGZPTk1iWFNEVmhocVBoY3VsUGRoaXN3TGV1RkV5eUI0b3hsZjRieWVNOEx2U2ZzcVRDVFBWVzJwdm9jdTZHbUctUVJHVHFXN0HSAcwBQVVfeXFMTkZGUTRlYVd6QlpSNzdCQzBLeVRONlljb1lkQ3VWSG5sbmlwWUVST2VVV3BIeXR6MDBSRlZLWHdqRW5LeWRfX3VEU1hIbXFsZXc5SnFDeXg3a2VNek9QRDRULVQ0eWJsQlJVNEx0VHc5Um5FNGp5OVFDMm5oUFEzMDRoX1VXeTJPcDE1NEhvYjdGR2wtaVJyRzhIemxrSmFaWUY2Z1B0c1FibzdTSW9NemFjaTFpT0JnNDM0ck5JbDZvbS1VRVlTMkZ0UjF4?oc=5",
+   "source": "gnews-infra",
+   "topic": "online-safety",
+   "category": "outage",
+   "date": "2026-12-31T11:45:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-31T15:44:09.995Z",
+   "score": 8,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"Outage\"",
+    "+3 major platform (icici)",
+    "same outage as \"Major Indian Banks Hit By Digital Outages And Cyberattacks\""
+   ],
+   "status": "duplicate",
+   "hash": "99f996e9",
+   "families": [
+    "icici"
+   ]
+  },
+  "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNb0dBQUhlOWwtODF1bmFOa05qWXV0OHhFQUdENkRLSjB3Tmp4ajhJUE1KeTBKdDFSRS1HOENkdGNOQkkzNDViUGc4Y1laRk9xeHE0NE0zalk1V1B6alFkbWFLS1p5NElYdEZHWkE5ZmswclBtdFdnNldLekhpRG5mbVF0SmNWcWJjaVhlMkJ1ZjkwaWR6RFEyNlYzZTRvMFBRRWM4YkN3TTdZWXpmOEdSckRMWG9jcVRxdGtlcUNwSkpFZDJERExyZXctSWoxcGczNjhfYnBB0gHcAUFVX3lxTE1PakladlV0Q2w4ZnlpXzVlX3JnUnp0Wk8tdWNsbVhvVFJEaDV4VXhra2RJaWFmWWdHRTkzajQ2UWFJZmFpRl9SM3ZZYnByM1FUNnliNG12V2RlOFN6MUtzei1OTWlPem1kUGJ5ZWZrOU5hRkg2RkZhSTN5aUppQ1V6YlhyNVJpWWpHa1hUR0pnNUxMVnd0Y2FrX2lWclBUSzdTOEczUmY2SFYzUEZpSXRHMzVFZ3ZKeG0zdGhjWEI2YmUyZ1BzcFZMTU04amtRS20yR1Z0aTFDZGhNNkQ?oc=5": {
+   "title": "ICICI Bank Confirms Technical Glitch Behind Digital Banking Outage, Rules Out Cyberattack",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNb0dBQUhlOWwtODF1bmFOa05qWXV0OHhFQUdENkRLSjB3Tmp4ajhJUE1KeTBKdDFSRS1HOENkdGNOQkkzNDViUGc4Y1laRk9xeHE0NE0zalk1V1B6alFkbWFLS1p5NElYdEZHWkE5ZmswclBtdFdnNldLekhpRG5mbVF0SmNWcWJjaVhlMkJ1ZjkwaWR6RFEyNlYzZTRvMFBRRWM4YkN3TTdZWXpmOEdSckRMWG9jcVRxdGtlcUNwSkpFZDJERExyZXctSWoxcGczNjhfYnBB0gHcAUFVX3lxTE1PakladlV0Q2w4ZnlpXzVlX3JnUnp0Wk8tdWNsbVhvVFJEaDV4VXhra2RJaWFmWWdHRTkzajQ2UWFJZmFpRl9SM3ZZYnByM1FUNnliNG12V2RlOFN6MUtzei1OTWlPem1kUGJ5ZWZrOU5hRkg2RkZhSTN5aUppQ1V6YlhyNVJpWWpHa1hUR0pnNUxMVnd0Y2FrX2lWclBUSzdTOEczUmY2SFYzUEZpSXRHMzVFZ3ZKeG0zdGhjWEI2YmUyZ1BzcFZMTU04amtRS20yR1Z0aTFDZGhNNkQ?oc=5",
+   "source": "gnews-infra",
+   "topic": "online-safety",
+   "category": "outage",
+   "date": "2026-12-31T15:12:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-31T15:44:09.995Z",
+   "score": 8,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"Outage\"",
+    "+3 major platform (icici)",
+    "same outage as \"Major Indian Banks Hit By Digital Outages And Cyberattacks\""
+   ],
+   "status": "duplicate",
+   "hash": "4cbdab52",
    "families": [
     "icici"
    ]
