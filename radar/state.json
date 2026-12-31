@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-31T09:43:59.679Z",
+ "lastScan": "2026-12-31T10:30:46.672Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -2364,74 +2364,6 @@
    "attempts": 1,
    "slug": "smtp-auth-basic-auth-january-2027-exemption-check",
    "resultAt": "2026-12-18T19:28:45.842Z"
-  },
-  "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html": {
-   "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-   "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-17T08:47:35.000Z",
-   "updated": null,
-   "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC. \"These releases are part of PHP's regular four-week relea",
-   "first": "2026-12-17T09:44:01.845Z",
-   "score": 10,
-   "reasons": [
-    "+1 source thn",
-    "+2 vulnerability \"vulnerabilities\"",
-    "+5 critical flaw in widely used software \"PHP\" / \"Critical\"",
-    "+2 user action \"advisory\"",
-    "covered by /blog/php-security-release-november-2026-update"
-   ],
-   "status": "skipped",
-   "hash": "4d482e4e",
-   "post": "php-security-release-november-2026-update",
-   "kind": "update",
-   "extra": false,
-   "taskAt": "2026-12-17T09:44:01.845Z",
-   "attempts": 1,
-   "slug": "php-security-release-november-2026-update",
-   "resultAt": "2026-12-17T09:45:37.790Z",
-   "skipReason": "RADAR-SKIP: no material change (php.net still shows only the 16 Dec pre-announcement, no version numbers; article already carries the 17 Dec note)"
-  },
-  "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html": {
-   "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-17T08:36:28.000Z",
-   "updated": null,
-   "summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filter an organization's email. The company has released a patch and said it has \"id",
-   "first": "2026-12-17T09:44:01.845Z",
-   "score": 8,
-   "reasons": [
-    "+1 source thn",
-    "+3 incident \"Hackers\"",
-    "+2 exploited \"Hackers Exploit\"",
-    "+2 user action \"remove\""
-   ],
-   "status": "below",
-   "hash": "648bb9e3"
-  },
-  "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html": {
-   "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-   "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-17T08:30:11.000Z",
-   "updated": null,
-   "summary": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory institutions that work with ",
-   "first": "2026-12-17T09:44:01.845Z",
-   "score": 6,
-   "reasons": [
-    "+1 source thn",
-    "+3 incident \"Hack\"",
-    "+2 user action \"advisory\""
-   ],
-   "status": "below",
-   "hash": "68087c56"
   },
   "https://techcommunity.microsoft.com/t5/windows-it-pro-blog/windows-365-and-azure-virtual-desktop-for-healthcare/ba-p/4582486": {
    "title": "Windows 365 and Azure Virtual Desktop for healthcare",
@@ -8244,16 +8176,23 @@
    "title": "Security incident involving some customers’ information: application data and logins unaffected",
    "link": "https://www.zoho.com/blog/general/security-notice.html",
    "source": "zoho-blog",
-   "topic": "small-business-it",
-   "category": "launch",
+   "topic": "security-identity",
+   "category": "incident",
    "date": "2026-12-30T23:05:33.000Z",
    "updated": null,
    "summary": "We are publishing this notice to notify Zoho customers about a security incident involving information we hold about them. We are also notifying affected customers directly through other channels.As a customer, your login credentials for Zoho applications, including passwords and tokens, and the bus",
    "first": "2026-12-31T06:44:00.584Z",
-   "score": 0,
-   "reasons": [],
-   "status": "below",
-   "hash": "fac76a5e"
+   "score": 10,
+   "reasons": [
+    "+3 incident \"Security incident\"",
+    "+2 the vendor's own notice",
+    "+5 customer data at business software \"Zoho\"",
+    "re-scored (was 0)",
+    "covered by /blog/zoho-data-breach-december-2026-what-to-do"
+   ],
+   "status": "duplicate",
+   "hash": "fac76a5e",
+   "post": "zoho-data-breach-december-2026-what-to-do"
   },
   "https://zoho.com/blog/books/banking-updates-zohobooks.html": {
    "title": "Manage bank transactions in fewer clicks with Zoho Books",
@@ -8377,14 +8316,19 @@
    "updated": null,
    "summary": "Alterning customers about the breach, Zoho said while their personal information, billing details, contracts & communications with Zoho support teams were exposed, their bank account & card details weren't affected. It also warned customers against anyone impersonating the company. The post Zoho say",
    "first": "2026-12-31T08:44:04.040Z",
-   "score": 5,
+   "score": 12,
    "reasons": [
     "+1 source medianama",
-    "+3 incident \"breach\"",
-    "+1 user data or credentials exposed"
+    "+3 incident \"compromising\"",
+    "+5 customer data at business software \"zoho\"",
+    "+1 user data or credentials exposed",
+    "+2 corroborated by thn (zoho breach)",
+    "re-scored (was 5)",
+    "covered by /blog/zoho-data-breach-december-2026-what-to-do"
    ],
-   "status": "below",
-   "hash": "8f3da27"
+   "status": "duplicate",
+   "hash": "8f3da27",
+   "post": "zoho-data-breach-december-2026-what-to-do"
   },
   "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64294": {
    "title": "Cross-border and FX services – Structured Customer Service interface mechanism with the Reserve Bank of India (RBI)",
@@ -8614,6 +8558,121 @@
    ],
    "status": "duplicate",
    "hash": "76328794",
+   "families": [
+    "icici"
+   ]
+  },
+  "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaW9jM2RtLVpINHFvRTJnSU1XbW5mTmd6cGljSXRlalh4SVJRaVpoa1dleklLOGFkbDFUU1FlM3VWU0V6dWRNalZWMl9kMDk2VVpFWm5zS2cwemRHdmRRam5naU5YZlVhV3cxM3hycUwyU2lhb3ppNC0wVFVWUm1sQkJmM0FweHRTQWlkV2hxb0tqVU5XZWMtZy1xOHRzck81Sk1YQ0JrMjFPZmFRdUJQdURvUDhoSnI2UHpWWU9PWnp1aHZBNXJ3Wk14VWVRblplWEJPcEdQUQ?oc=5": {
+   "title": "ICICI Bank Outage: App Services Hit, Cyberattack Suspected. What We Know",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaW9jM2RtLVpINHFvRTJnSU1XbW5mTmd6cGljSXRlalh4SVJRaVpoa1dleklLOGFkbDFUU1FlM3VWU0V6dWRNalZWMl9kMDk2VVpFWm5zS2cwemRHdmRRam5naU5YZlVhV3cxM3hycUwyU2lhb3ppNC0wVFVWUm1sQkJmM0FweHRTQWlkV2hxb0tqVU5XZWMtZy1xOHRzck81Sk1YQ0JrMjFPZmFRdUJQdURvUDhoSnI2UHpWWU9PWnp1aHZBNXJ3Wk14VWVRblplWEJPcEdQUQ?oc=5",
+   "source": "gnews-infra",
+   "topic": "online-safety",
+   "category": "outage",
+   "date": "2026-12-31T09:09:27.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-31T10:30:46.672Z",
+   "score": 9,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"Outage\"",
+    "+3 major platform (icici)",
+    "+1 autocomplete (9)"
+   ],
+   "status": "below",
+   "hash": "99f996e9",
+   "families": [
+    "icici"
+   ]
+  },
+  "https://news.google.com/rss/articles/CBMimgJBVV95cUxPUzRhbnlPTExQVl9EVldUcU1aTVR0RnBNbUVJUWdZOGhrazFwSkR0bkc0dWh2S2JHREx6UnM4QlE4SEFlbVJnSkcxNFl0MzNESVpqdXR1STJLTmtUY2ZvQ1l4UVFCYmY3ZHFmT3RvdE9ncVFMQ3BGQzl6c3g1WThUbFFkRlpUUV95SHBvaDRRc1BOVHVXY3pZdTNxaHQ1Q0NZNjZCSXhqMEpjR3dsRF8xc3NuVnRIWUV1enQtWjlvM2Jta2hFd2treUdWYWY0QXg4ZFVwLXBMRzMxTGlrbk5CR3JpOW5SdHdNbHhJZk1yUnUtWFI2cVN6RkE5clpRSGw3ZEFEWV9GdjRJMjRYZVhlRWMwUDlPZm9Bc0E?oc=5": {
+   "title": "ICICI Bank Outage Today, December 31: What Happened? iMobile App and Net Banking Face Disruption on New Year's Eve, Cyberattack Suspected",
+   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPUzRhbnlPTExQVl9EVldUcU1aTVR0RnBNbUVJUWdZOGhrazFwSkR0bkc0dWh2S2JHREx6UnM4QlE4SEFlbVJnSkcxNFl0MzNESVpqdXR1STJLTmtUY2ZvQ1l4UVFCYmY3ZHFmT3RvdE9ncVFMQ3BGQzl6c3g1WThUbFFkRlpUUV95SHBvaDRRc1BOVHVXY3pZdTNxaHQ1Q0NZNjZCSXhqMEpjR3dsRF8xc3NuVnRIWUV1enQtWjlvM2Jta2hFd2treUdWYWY0QXg4ZFVwLXBMRzMxTGlrbk5CR3JpOW5SdHdNbHhJZk1yUnUtWFI2cVN6RkE5clpRSGw3ZEFEWV9GdjRJMjRYZVhlRWMwUDlPZm9Bc0E?oc=5",
+   "source": "gnews-infra",
+   "topic": "online-safety",
+   "category": "outage",
+   "date": "2026-12-31T09:40:49.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-31T10:30:46.672Z",
+   "score": 8,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"Outage\"",
+    "+3 major platform (icici)",
+    "same outage as \"ICICI Bank Outage: App Services Hit, Cyberattack Suspected. \""
+   ],
+   "status": "duplicate",
+   "hash": "6b9a0c50",
+   "families": [
+    "icici"
+   ]
+  },
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTHd2SzVaWGtpVWx0dWNfOEpCaHloaG5sOFZ1aFE5aEtKM3dZdWNZZGJBYUdjS0xrdi1EbHdURHl4LVZqVzJuYWVxZzl4U2xtOUxXTkJ6bUxsUlFrc0c2MktJWFBDemFiNnRwQ09WUFR2MWY0dGh5cUE3a1h3a2I1MFU3bEEzdmtlRkU5bU92MWo3eTAxcVZhZk1saU5tQ3A0aE9KdFg3N1M?oc=5": {
+   "title": "ICICI Bank Outage: Customers Unable To Access Mobile And Online Banking",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTHd2SzVaWGtpVWx0dWNfOEpCaHloaG5sOFZ1aFE5aEtKM3dZdWNZZGJBYUdjS0xrdi1EbHdURHl4LVZqVzJuYWVxZzl4U2xtOUxXTkJ6bUxsUlFrc0c2MktJWFBDemFiNnRwQ09WUFR2MWY0dGh5cUE3a1h3a2I1MFU3bEEzdmtlRkU5bU92MWo3eTAxcVZhZk1saU5tQ3A0aE9KdFg3N1M?oc=5",
+   "source": "gnews-infra",
+   "topic": "online-safety",
+   "category": "outage",
+   "date": "2026-12-31T10:09:47.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-31T10:30:46.672Z",
+   "score": 8,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"Outage\"",
+    "+3 major platform (icici)",
+    "same outage as \"ICICI Bank Outage: App Services Hit, Cyberattack Suspected. \""
+   ],
+   "status": "duplicate",
+   "hash": "2e8fe5be",
+   "families": [
+    "icici"
+   ]
+  },
+  "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUGxGOGdieHB4VGRfSlNTamVxY1NnMk84RWlFdEtFVVNueE5hdXVGcG9GdFZkSTI1cUVmck10LXZJcUVxcTZpTklMOXhrQUlyOXMzc0NIUmhSV2FIS04yd2ZST2ZQU3VVWHZ5bmZsOFJkU2JQOENyclYxcnN0ZGpKb2lRamJvMVQ2Yjc2cUpuMzk3UmlJOE93UmJiZ3RYaWxiV3NRV29QdWFUa3l4QWNKNm53V2dGSVlScjZiVmtzV2hjbmFuYkp2Mm15SQ?oc=5": {
+   "title": "ICICI Bank outage: Customers report disruption in iMobile app and net banking services",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUGxGOGdieHB4VGRfSlNTamVxY1NnMk84RWlFdEtFVVNueE5hdXVGcG9GdFZkSTI1cUVmck10LXZJcUVxcTZpTklMOXhrQUlyOXMzc0NIUmhSV2FIS04yd2ZST2ZQU3VVWHZ5bmZsOFJkU2JQOENyclYxcnN0ZGpKb2lRamJvMVQ2Yjc2cUpuMzk3UmlJOE93UmJiZ3RYaWxiV3NRV29QdWFUa3l4QWNKNm53V2dGSVlScjZiVmtzV2hjbmFuYkp2Mm15SQ?oc=5",
+   "source": "gnews-infra",
+   "topic": "online-safety",
+   "category": "outage",
+   "date": "2026-12-31T09:54:01.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-31T10:30:46.672Z",
+   "score": 8,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"outage\"",
+    "+3 major platform (icici)",
+    "same outage as \"ICICI Bank Outage: App Services Hit, Cyberattack Suspected. \""
+   ],
+   "status": "duplicate",
+   "hash": "4982011c",
+   "families": [
+    "icici"
+   ]
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSjUzaUI3SGlBSk9xVGpEaEZzOUVHZzVmSzd3Z3dyUENUbDl4SkZNanpPSU1EdTY1WkVPZHJsYkZvbVRZejdUT2FUeTVkREhjUGRTSENGWDYtVXJGM3JhdDNyc3RXaVh6aHVGdk5RWUxkOVctVy1fOGJIUm5aRVotcnAyNDN3R2FYVEZid3NvcFdHR1R4QWc?oc=5": {
+   "title": "ICICI Bank Outage: Mobile App and Online Banking Hit",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSjUzaUI3SGlBSk9xVGpEaEZzOUVHZzVmSzd3Z3dyUENUbDl4SkZNanpPSU1EdTY1WkVPZHJsYkZvbVRZejdUT2FUeTVkREhjUGRTSENGWDYtVXJGM3JhdDNyc3RXaVh6aHVGdk5RWUxkOVctVy1fOGJIUm5aRVotcnAyNDN3R2FYVEZid3NvcFdHR1R4QWc?oc=5",
+   "source": "gnews-infra",
+   "topic": "online-safety",
+   "category": "outage",
+   "date": "2026-12-31T09:59:29.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-31T10:30:46.672Z",
+   "score": 8,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"Outage\"",
+    "+3 major platform (icici)",
+    "same outage as \"ICICI Bank Outage: App Services Hit, Cyberattack Suspected. \""
+   ],
+   "status": "duplicate",
+   "hash": "dd09587b",
    "families": [
     "icici"
    ]
