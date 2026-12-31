@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-31T18:43:59.288Z",
+ "lastScan": "2026-12-31T19:44:04.166Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -2391,228 +2391,6 @@
    "attempts": 1,
    "slug": "wechat-android-zero-click-exploit-update-check",
    "resultAt": "2026-12-18T19:55:41.848Z"
-  },
-  "https://sec.okta.com/articles/2026/12/linux-kernel-dirty%20wrap-security-update-cve-2026-145930": {
-   "title": "Linux Kernel (“Dirty Wrap”) Security Update CVE-2026-145930",
-   "link": "https://sec.okta.com/articles/2026/12/linux-kernel-dirty wrap-security-update-cve-2026-145930/",
-   "source": "okta-security",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-17T00:00:00.000Z",
-   "updated": null,
-   "summary": "On December 16, 2026, the Linux kernel project published CVE-2026-145930 (coined “Dirty Wrap”), alongside stable kernel security updates (Linux 6.1.195, 6.6.165, 6.12.122, 6.18.68, and 7.3.9). Read on for Okta's response.",
-   "first": "2026-12-17T18:44:07.402Z",
-   "score": 11,
-   "reasons": [
-    "-1 source okta-security",
-    "+2 vulnerability \"CVE-2026-145930\"",
-    "+3 major platform (okta)",
-    "+2 user action \"Security Update\"",
-    "+2 corroborated by thn (CVE-2026-145930)",
-    "+3 trending \"connected vehicle security act 2026\", autocomplete (9)"
-   ],
-   "status": "expired",
-   "hash": "c7a5c927"
-  },
-  "https://sec.okta.com/articles/2026/12/december-2026-php-critical-security-updates": {
-   "title": "December 2026 PHP Critical Security Updates (PHP 8.2 - 8.6)",
-   "link": "https://sec.okta.com/articles/2026/12/december-2026-php-critical-security-updates/",
-   "source": "okta-security",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-17T00:00:00.000Z",
-   "updated": null,
-   "summary": "On December 17, 2026, the PHP development team released security updates (PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14, and 8.6.1) addressing 15 industry-wide third-party vulnerabilities, including critical flaws. Read on for Okta's response.",
-   "first": "2026-12-17T18:44:07.402Z",
-   "score": 13,
-   "reasons": [
-    "-1 source okta-security",
-    "+2 vulnerability \"vulnerabilities\"",
-    "+3 major platform (okta)",
-    "+5 critical flaw in widely used software \"PHP\" / \"Critical\"",
-    "+2 user action \"Security Updates\"",
-    "+2 corroborated by thn, bleepingcomputer (php)",
-    "covered by /blog/php-security-release-november-2026-update"
-   ],
-   "status": "duplicate",
-   "hash": "3a507f40",
-   "post": "php-security-release-november-2026-update"
-  },
-  "https://mc.merill.net/message/MC1448373": {
-   "title": "MC1448373: Teams device management transition from Teams admin center to Teams Rooms Pro management portal",
-   "link": "https://mc.merill.net/message/MC1448373",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-17T17:51:32.000Z",
-   "updated": null,
-   "summary": "Teams device management in the Teams admin center (TAC) is being deprecated by January 2027, transitioning to the Teams Rooms Pro Management portal (PMP). Admins must complete migration steps, update devices, and ensure PMP connectivity to maintain full device management capabilities and avoid disru",
-   "first": "2026-12-17T18:44:07.402Z",
-   "score": 11,
-   "reasons": [
-    "-2 source mc-merill",
-    "+2 niche (teams admin)",
-    "+2 user steps \"migration\"",
-    "+1 retirement/migration",
-    "+8 M365 retirement due in 45 days",
-    "backlog mc1448373-team-device-management-transition-admin-center"
-   ],
-   "status": "expired",
-   "hash": "67cb0233",
-   "backlog": "mc1448373-team-device-management-transition-admin-center"
-  },
-  "https://mc.merill.net/message/MC1469551": {
-   "title": "MC1469551: Teams admin center device state rules and health alerts retire; use Teams Rooms Pro Management portal",
-   "link": "https://mc.merill.net/message/MC1469551",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-17T17:39:06.000Z",
-   "updated": null,
-   "summary": "Teams admin center's device state rules and health alerts will retire by January 2027, transitioning device health monitoring to the Teams Rooms Pro Management portal. Admins must reconfigure alerts and integrations in the new portal, as existing configurations and alerts in TAC won't migrate. End-u",
-   "first": "2026-12-17T18:44:07.402Z",
-   "score": 11,
-   "reasons": [
-    "-2 source mc-merill",
-    "+2 niche (teams admin)",
-    "+2 user steps \"migrate\"",
-    "+1 retirement/migration",
-    "+8 M365 retirement due in 45 days"
-   ],
-   "status": "expired",
-   "hash": "b88f7c12"
-  },
-  "https://anthropic.com/conjectures": {
-   "title": "Anthropic launches Claude Conjectures, an open catalog of hundreds of biological candidates discovered using Claude agents, and offers $100M in research grants",
-   "link": "https://www.anthropic.com/conjectures",
-   "source": "techmeme",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-17T17:35:01.000Z",
-   "summary": "Our scientists have been working with Claude to search public scientific data for noteworthy patterns.",
-   "first": "2026-12-17T18:44:07.402Z",
-   "score": 11,
-   "reasons": [
-    "+1 trending: Techmeme top headline, no reputable outlet named"
-   ],
-   "trending": {
-    "key": "milestone:anthropic",
-    "titles": [
-     "Anthropic launches Claude Conjectures, an open catalog of hundreds of biological candidates discovered using Claude agents, and offers $100M in research grants"
-    ],
-    "links": [
-     "https://www.anthropic.com/conjectures"
-    ],
-    "outlets": [],
-    "techmeme": true
-   },
-   "trendDay": "2026-12-18",
-   "hash": "2c6c2ede",
-   "status": "parked",
-   "parkedAt": "2026-12-17T19:13:04.913Z"
-  },
-  "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards": {
-   "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
-   "link": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
-   "source": "claude-articles",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-17T12:00:00.000Z",
-   "updated": null,
-   "summary": "",
-   "first": "2026-12-17T19:13:04.913Z",
-   "score": 7,
-   "reasons": [
-    "+1 source claude-articles",
-    "+3 niche (claude, agent)",
-    "+2 user steps \"you can\"",
-    "+1 plans/price/availability \"eligible\""
-   ],
-   "status": "below",
-   "hash": "4ad0911a"
-  },
-  "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html": {
-   "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-   "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-17T18:55:47.000Z",
-   "updated": null,
-   "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What's interesting this ",
-   "first": "2026-12-17T19:13:04.913Z",
-   "score": 6,
-   "reasons": [
-    "+1 source thn",
-    "+3 incident \"Hijack\"",
-    "+1 user data or credentials exposed",
-    "+1 also on gnews-tech",
-    "re-scored (was 5)"
-   ],
-   "status": "below",
-   "hash": "ac371f5d"
-  },
-  "https://azure.microsoft.com/updates?id=583435": {
-   "title": "[Launched] Generally Available: SqlClient | AI Skill for SDS to MDS migration and MDS to latest MDS",
-   "link": "https://azure.microsoft.com/updates?id=583435",
-   "source": "azure-updates",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-17T18:17:28.000Z",
-   "updated": "2026-12-17T18:17:28.000Z",
-   "summary": "A new agent skill for GitHub Copilot, Claude Code, Codex, and Cursor migrates .NET applications from System.Data.SqlClient to Microsoft.Data.SqlClient, or upgrades older Microsoft.Data.SqlClient versions. It builds a baseline, maps release-note changes to",
-   "first": "2026-12-17T19:13:04.913Z",
-   "score": 7,
-   "reasons": [
-    "-2 source azure-updates",
-    "+4 niche (copilot, claude, github copilot, agent)",
-    "+2 launch \"Launched\"",
-    "+2 user steps \"migration\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "df8a61d9"
-  },
-  "https://bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups": {
-   "title": "Redis suffers security breach exposing customer database backups",
-   "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-17T19:24:00.000Z",
-   "updated": null,
-   "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
-   "first": "2026-12-17T19:43:57.658Z",
-   "score": 6,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+3 incident \"breach\"",
-    "+1 user data or credentials exposed",
-    "+1 category (Security)"
-   ],
-   "status": "below",
-   "hash": "8424192a"
-  },
-  "https://workspaceupdates.googleblog.com/2026/12/filter-data-to-single-value-in-one-click-in-Google-Sheets.html": {
-   "title": "Filter data to a single value in one click in Google Sheets",
-   "link": "http://workspaceupdates.googleblog.com/2026/12/filter-data-to-single-value-in-one-click-in-Google-Sheets.html",
-   "source": "workspace-updates",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-17T18:32:44.381Z",
-   "updated": "2026-12-17T18:32:44.381Z",
-   "summary": "Google Sheets now lets you narrow a filter to a single value in one click with the new Only button. In the Filter by values menu , simply hover over any item and click the Only button to show just that value, saving you precious clicks. Note that this feature is only available in Sheets using a web ",
-   "first": "2026-12-17T19:43:57.658Z",
-   "score": 7,
-   "reasons": [
-    "+1 source workspace-updates",
-    "+1 niche (google sheets)",
-    "+2 launch \"now lets you\"",
-    "+2 user steps \"you can\"",
-    "+1 plans/price/availability \"region\""
-   ],
-   "status": "below",
-   "hash": "e599ebb4"
   },
   "https://dell.com/en-us/blog/are-your-servers-ready-for-post-quantum-cryptography-": {
    "title": "Are your servers ready for post-quantum cryptography?",
@@ -5119,24 +4897,6 @@
    ],
    "status": "below",
    "hash": "e3d151be"
-  },
-  "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore": {
-   "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
-   "link": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
-   "source": "aws-ml-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-28T18:05:17.000Z",
-   "updated": null,
-   "summary": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and Splunk, with every ac",
-   "first": "2026-12-28T18:44:03.947Z",
-   "score": -2,
-   "reasons": [
-    "-3 source aws-ml-blog",
-    "+1 niche (agents)"
-   ],
-   "status": "below",
-   "hash": "33f54fa8"
   },
   "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain": {
    "title": "AWS IoT Core now supports P-384 server certificates for custom domains",
@@ -8179,8 +7939,12 @@
     "+5 customer data at business software \"ManageEngine\"",
     "+2 corroborated by thn, medianama (zoho breach)"
    ],
-   "status": "queued",
-   "hash": "2ec53009"
+   "status": "writing",
+   "hash": "2ec53009",
+   "kind": "new",
+   "extra": false,
+   "taskAt": "2026-12-31T19:44:04.166Z",
+   "attempts": 1
   },
   "https://manageengine.com/blog/general/field-notes-from-2026-the-it-layers-beneath-a-year-of-growth.html": {
    "title": "Field notes from 2026: The IT layers beneath a year of growth",
@@ -8327,7 +8091,7 @@
     "+1 scale \"Major\"",
     "+1 autocomplete (10)"
    ],
-   "status": "writing",
+   "status": "skipped",
    "hash": "2b00ef",
    "families": [
     "bank-in"
@@ -8335,7 +8099,9 @@
    "kind": "new",
    "extra": false,
    "taskAt": "2026-12-31T18:43:59.288Z",
-   "attempts": 1
+   "attempts": 1,
+   "resultAt": "2026-12-31T18:46:50.187Z",
+   "skipReason": "RADAR-SKIP: news roundup of cyber incidents at many Indian banks over two weeks (counts and bank lists differ by outlet, Axis says services are normal), no single ongoing outage with a bank status pag"
   },
   "https://news.google.com/rss/articles/CBMisAFBVV95cUxPS0tRVDlYdUJFcVZOT0d2bmdTNWY5M3AyZzNiaHR6RFpHYktwaUNXOWF6eWpIcG82WFBpMHdnaHRYMjdGZlVKOUJ0V0I2YlFqdjlUVFAybVkyZC1IZzJSYXVnLVZtWE1PYVdtdmF1cVU1TzJRTkJhcThuRGgwODExVkZuSl9HLUprZUhJV3F3QzVHLWdMcWNQeWxhWndvZUF3YWRqLTh3ZkZOWXViQVpsRg?oc=5": {
    "title": "ICICI Bank Outage: Customers Report iMobile App Login and Transaction Issues",
@@ -9083,6 +8849,87 @@
    "families": [
     "icici"
    ]
+  },
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeUxfMTBSQ1JheEx1Z2l0TDNpY2RBMEJ5UkFNNEM3dHh2Zy05elA3UDB2dFlPLXJqdlFnWnpFcXg0YlVfRkxuNGZIZzNrcDFaLW9rV0tZZEJWRm50NHd2eFlGek1ETnVXbk9YbnQtdGxZN041czU0WGN3N3UzTHJNbk8xaURUY18zM0ZQbnMtazFOZVlhbThKcWZSMzk2NDdNSUZzdzQ5Y0o?oc=5": {
+   "title": "ICICI Bank outage disrupts mobile app and online banking services",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeUxfMTBSQ1JheEx1Z2l0TDNpY2RBMEJ5UkFNNEM3dHh2Zy05elA3UDB2dFlPLXJqdlFnWnpFcXg0YlVfRkxuNGZIZzNrcDFaLW9rV0tZZEJWRm50NHd2eFlGek1ETnVXbk9YbnQtdGxZN041czU0WGN3N3UzTHJNbk8xaURUY18zM0ZQbnMtazFOZVlhbThKcWZSMzk2NDdNSUZzdzQ5Y0o?oc=5",
+   "source": "gnews-infra",
+   "topic": "online-safety",
+   "category": "outage",
+   "date": "2026-12-31T09:41:48.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-31T19:44:04.166Z",
+   "score": 9,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"outage\"",
+    "+3 major platform (icici)",
+    "+1 autocomplete (9)"
+   ],
+   "status": "below",
+   "hash": "ec9dae00",
+   "families": [
+    "icici"
+   ]
+  },
+  "https://x.com/thsottiaux/status/2138705110570336332": {
+   "title": "OpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature",
+   "link": "https://x.com/thsottiaux/status/2138705110570336332",
+   "source": "techmeme",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-31T19:15:03.000Z",
+   "summary": "On https://github.com/... First, if you have training turned off in Codex, we don't use your data to train our models.",
+   "first": "2026-12-31T19:44:04.166Z",
+   "score": 11,
+   "reasons": [
+    "+1 trending: Techmeme top headline, no reputable outlet named"
+   ],
+   "trending": {
+    "key": "security:openai",
+    "titles": [
+     "OpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature"
+    ],
+    "links": [
+     "https://x.com/thsottiaux/status/2138705110570336332"
+    ],
+    "outlets": [],
+    "techmeme": true
+   },
+   "trendDay": "2027-01-01",
+   "hash": "f3069379",
+   "status": "parked",
+   "parkedAt": "2026-12-31T19:44:04.166Z"
+  },
+  "https://river.ai/river-1-base": {
+   "title": "xAI co-founder Igor Babuschkin's River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window",
+   "link": "https://river.ai/river-1-base",
+   "source": "techmeme",
+   "topic": "ai-automation",
+   "category": "launch",
+   "date": "2026-12-31T18:54:34.000Z",
+   "summary": "Open-Weight Pretraining Beyond Frontier Efficiency Today we are releasing River-1-Base, a 2.66-trillion-parameter open …",
+   "first": "2026-12-31T19:44:04.166Z",
+   "score": 11,
+   "reasons": [
+    "+1 trending: Techmeme top headline, no reputable outlet named"
+   ],
+   "trending": {
+    "key": "milestone:xai",
+    "titles": [
+     "xAI co-founder Igor Babuschkin's River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window"
+    ],
+    "links": [
+     "https://river.ai/river-1-base"
+    ],
+    "outlets": [],
+    "techmeme": true
+   },
+   "trendDay": "2027-01-01",
+   "hash": "690a6e08",
+   "status": "parked",
+   "parkedAt": "2026-12-31T19:44:04.166Z"
   }
  },
  "devices": {},
@@ -9100,7 +8947,10 @@
    "Researchers detail a now-patched 26-year-old glibc bug that lets local users exp"
   ],
   "2026-12-31": [],
-  "2027-01-01": []
+  "2027-01-01": [
+   "OpenAI says a bug from June caused the Codex app to send local code changes to i",
+   "xAI co-founder Igor Babuschkin's River AI releases River-1-Base, an open-weight "
+  ]
  },
  "trends": {
   "security:google|9b7f3cfd": {
@@ -9221,6 +9071,50 @@
    "date": "2026-12-29T21:50:00.000Z",
    "score": 11,
    "ref": "https://glibchit.com/"
+  },
+  "security:openai|f3069379": {
+   "first": "2026-12-31T19:15:03.000Z",
+   "decision": "parked",
+   "key": "security:openai",
+   "title": "OpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature",
+   "titles": [
+    "OpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature"
+   ],
+   "links": [
+    "https://x.com/thsottiaux/status/2138705110570336332"
+   ],
+   "link": "https://x.com/thsottiaux/status/2138705110570336332",
+   "outlets": [],
+   "techmeme": true,
+   "category": "incident",
+   "topic": "security-identity",
+   "parkOnly": false,
+   "last": "2026-12-31T19:15:03.000Z",
+   "date": "2026-12-31T19:15:03.000Z",
+   "score": 11,
+   "ref": "https://x.com/thsottiaux/status/2138705110570336332"
+  },
+  "milestone:xai|690a6e08": {
+   "first": "2026-12-31T18:54:34.000Z",
+   "decision": "parked",
+   "key": "milestone:xai",
+   "title": "xAI co-founder Igor Babuschkin's River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window",
+   "titles": [
+    "xAI co-founder Igor Babuschkin's River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window"
+   ],
+   "links": [
+    "https://river.ai/river-1-base"
+   ],
+   "link": "https://river.ai/river-1-base",
+   "outlets": [],
+   "techmeme": true,
+   "category": "launch",
+   "topic": "ai-automation",
+   "parkOnly": false,
+   "last": "2026-12-31T18:54:34.000Z",
+   "date": "2026-12-31T18:54:34.000Z",
+   "score": 11,
+   "ref": "https://river.ai/river-1-base"
   }
  },
  "missedCheck": {
