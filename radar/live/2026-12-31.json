@@ -2,7 +2,7 @@
  "date": "2026-12-31",
  "title": "Tech news today, 31 December 2026",
  "published": "2026-12-30T18:44:18.766Z",
- "updated": "2026-12-31T07:44:01.241Z",
+ "updated": "2026-12-31T08:44:04.040Z",
  "items": [
   {
    "id": "ae1fbb34",
@@ -84,7 +84,9 @@
    },
    "sourceId": "thn",
    "reported": true,
-   "also": [],
+   "also": [
+    "MediaNama"
+   ],
    "post": null,
    "device": null,
    "ai": null,
@@ -173,7 +175,11 @@
    },
    "sourceId": "gnews-infra",
    "reported": true,
-   "also": [],
+   "also": [
+    "LinkedIn",
+    "CNBC TV18",
+    "The Sunday Guardian"
+   ],
    "post": null,
    "device": null,
    "ai": null,
@@ -182,7 +188,64 @@
    ],
    "score": 8,
    "story": "outage:icici"
+  },
+  {
+   "id": "5f028458",
+   "key": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64294",
+   "time": "2026-12-31T08:44:04.040Z",
+   "seen": "2026-12-31T08:44:04.040Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Cross-border and FX services – Structured Customer Service interface mechanism with the Reserve Bank of India (RBI)",
+   "summary": "As announced in the Statement on Developmental and Regulatory Policies released along with the Monetary Policy Statement on December 04, 2026 , the Reserve Bank is putting in place a mechanism for a structured customer service interface with the Foreign Exchange Department (FED) across various Offices of the RBI, with effect from January 01, 2027. The details of the interface arrangement are elaborated in para 2 to 5. 2. Each FED office of RBI will have a dedicated 'help desk' available for one hour on all working days from 3.30 pm to 4.30 pm, where customers, their Authorised representatives, and Authorised Persons can seek clarifications and obtain guidance in person. In addition, the clar",
+   "lines": [
+    "The Reserve Bank of India is setting up a structured customer service interface with its Foreign Exchange Department (FED) across its various offices.",
+    "The interface takes effect January 01, 2027, and was announced with the Monetary Policy Statement on December 04, 2026.",
+    "Each FED office will have a dedicated help desk for one hour on all working days, from 3.30 pm to 4.30 pm, for in-person guidance.",
+    "Customers, authorised representatives and authorised persons can seek clarifications at the help desk, which may help businesses with foreign exchange matters."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Reserve Bank of India press releases",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64294"
+   },
+   "sourceId": "rbi-press",
+   "sourceMax": 3,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "96ade4e5",
+   "key": "https://bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened",
+   "time": "2026-12-31T08:15:23.000Z",
+   "seen": "2026-12-31T08:44:04.040Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Vim flaw lets a crafted text file run commands when opened",
+   "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
+   "lines": [
+    "Reported by BleepingComputer: A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems lets attackers run arbitrary operating system commands when users open specially crafted text files.",
+    "IT teams that run Vim on Linux or Unix-like systems may want to review their exposure, especially for files from untrusted sources."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "6 technology updates from official sources, updated hourly: OpenAI, Apple, and others are set to launch new AI-powered devices in 2027, with AI gadgets expected to feature prominently at CES 2027; ICICI Bank outage disrupts app and online banking access; Zoho Confirms Hackers Stole Customer Data Aft"
+ "description": "8 technology updates from official sources, updated hourly: OpenAI, Apple, and others are set to launch new AI-powered devices in 2027, with AI gadgets expected to feature prominently at CES 2027; ICICI Bank outage disrupts app and online banking access; Zoho Confirms Hackers Stole Customer Data Aft"
 }
