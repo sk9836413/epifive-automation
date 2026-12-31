@@ -2,7 +2,7 @@
  "date": "2026-12-31",
  "title": "Tech news today, 31 December 2026",
  "published": "2026-12-30T18:44:18.766Z",
- "updated": "2026-12-31T11:44:02.593Z",
+ "updated": "2026-12-31T12:44:01.470Z",
  "items": [
   {
    "id": "ae1fbb34",
@@ -189,7 +189,9 @@
     "Livemint",
     "The Federal",
     "Rediff Money",
-    "DeshGujarat"
+    "DeshGujarat",
+    "Firstpost",
+    "Deccan Herald"
    ],
    "post": null,
    "device": null,
@@ -403,7 +405,64 @@
    ],
    "score": 6,
    "story": "outage:bank-in+icici"
+  },
+  {
+   "id": "7881d3c4",
+   "key": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64302",
+   "time": "2026-12-31T12:44:01.470Z",
+   "seen": "2026-12-31T12:44:01.470Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Review of Ways and Means Advances to State Governments",
+   "summary": "The financial accommodation facilities extended by the Reserve Bank of India to State Governments/Union Territories (UTs) through Special Drawing Facility (SDF), Ways and Means Advances (WMA), and Overdraft (OD) were last reviewed and announced on January 09, 2026 . Based on the recommendations made by the Advisory Committee on Ways and Means Advances to State Governments (Chairman: Shri I S N Prasad), the financial accommodation facilities have been reviewed. The revised limits and changes would be effective from January 01, 2027. Ways and Means Advances The revised aggregate WMA limit for State Governments/UTs will be ₹67,839 crore as against the existing limit of ₹61,008 crore. Revised St",
+   "lines": [
+    "The Reserve Bank of India revised its financial accommodation facilities for State Governments and Union Territories, including the Special Drawing Facility, Ways and Means Advances and Overdraft.",
+    "The revised aggregate WMA limit will be ₹67,839 crore, up from the existing ₹61,008 crore, effective January 01, 2027.",
+    "Finance teams that work with state government or UT clients may need to note the revised limits and the January 2027 effective date."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Reserve Bank of India press releases",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64302"
+   },
+   "sourceId": "rbi-press",
+   "sourceMax": 3,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 4,
+   "story": null
+  },
+  {
+   "id": "f6437b1b",
+   "key": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+   "time": "2026-12-31T11:54:01.000Z",
+   "seen": "2026-12-31T12:44:01.470Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+   "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions workflows,\" Vladimir Fedorov, GitHub's Chief Technology Officer, said in an X post. \"We took",
+   "lines": [
+    "Reported by The Hacker News: GitHub disclosed on Wednesday that it took immediate action to address a potential security issue that could let a threat actor compromise certain Actions workflows.",
+    "GitHub's Chief Technology Officer, Vladimir Fedorov, said in an X post that the company became aware of the issue the previous night.",
+    "The headline notes the fix temporarily disrupted Actions, so teams that rely on GitHub Actions for CI/CD should check their workflows and any service notices."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 9,
+   "story": null
   }
  ],
- "description": "13 technology updates from official sources, updated hourly: OpenAI, Apple, and others are set to launch new AI-powered devices in 2027, with AI gadgets expected to feature prominently at CES 2027; Major Indian Banks Hit By Digital Outages And Cyberattacks; ICICI Bank outage disrupts app and online "
+ "description": "15 technology updates from official sources, updated hourly: OpenAI, Apple, and others are set to launch new AI-powered devices in 2027, with AI gadgets expected to feature prominently at CES 2027; Major Indian Banks Hit By Digital Outages And Cyberattacks; GitHub Rushes to Fix Flaw That Could Compr"
 }
