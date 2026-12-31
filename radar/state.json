@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-31T11:06:26.636Z",
+ "lastScan": "2026-12-31T11:44:02.593Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -2364,34 +2364,6 @@
    "attempts": 1,
    "slug": "smtp-auth-basic-auth-january-2027-exemption-check",
    "resultAt": "2026-12-18T19:28:45.842Z"
-  },
-  "https://bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited": {
-   "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-17T11:19:46.000Z",
-   "updated": null,
-   "summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
-   "first": "2026-12-17T11:43:58.269Z",
-   "score": 12,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+3 incident \"flaw\"",
-    "+3 major platform (windows)",
-    "+2 exploited \"exploited\"",
-    "+2 user action \"patched\"",
-    "+1 category (Microsoft, Security)"
-   ],
-   "status": "skipped",
-   "hash": "5c02424f",
-   "kind": "new",
-   "extra": true,
-   "taskAt": "2026-12-17T20:13:19.070Z",
-   "attempts": 1,
-   "resultAt": "2026-12-17T20:15:56.315Z",
-   "skipReason": "RADAR-SKIP: covered by /blog/iis2bleed-cve-2026-145705-http-sys-iis-what-to-do (exploitation news belongs in a dated update note on that post)"
   },
   "https://salesforce.com/blog/small-business/salesforce-vs-hubspot-crm-for-smb": {
    "title": "Salesforce Vs HubSpot for Small Business",
@@ -8650,6 +8622,234 @@
    ],
    "status": "below",
    "hash": "aa82224c",
+   "families": [
+    "icici"
+   ]
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64298": {
+   "title": "Sectoral Deployment of Credit by NBFC – November 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64298",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-31T17:00:00.000Z",
+   "updated": null,
+   "summary": "Data on sectoral deployment of credit by non-banking financial companies (NBFCs) for the month of November 2026, collected from major NBFCs and housing finance companies (HFCs), are set out in the Statement 1 . On a year-on-year (y-o-y) basis, NBFCs’ credit registered a growth of 15.7 per cent in No",
+   "first": "2026-12-31T11:44:02.593Z",
+   "score": -1,
+   "reasons": [
+    "-1 source rbi-press"
+   ],
+   "status": "below",
+   "hash": "c555f0f3"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64297": {
+   "title": "Sectoral Deployment of Bank Credit – November 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64297",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-31T17:00:00.000Z",
+   "updated": null,
+   "summary": "Data on sectoral deployment of bank credit for the month of November 2026, collected from 41 select scheduled commercial banks (SCBs), which together account for about 95 per cent of the total non-food credit by all SCBs 1 , are set out in Statements I and II . On a year-on-year (y-o-y) basis, non-f",
+   "first": "2026-12-31T11:44:02.593Z",
+   "score": -1,
+   "reasons": [
+    "-1 source rbi-press"
+   ],
+   "status": "below",
+   "hash": "5c472201"
+  },
+  "https://manageengine.com/blog/general/manageengine-customers-are-not-affected-by-the-zoho-security-incident.html": {
+   "title": "ManageEngine customers are not affected by the Zoho security incident",
+   "link": "https://www.manageengine.com/blog/general/manageengine-customers-are-not-affected-by-the-zoho-security-incident.html",
+   "source": "manageengine-blog",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-31T15:17:00.000Z",
+   "updated": null,
+   "summary": "We wish to formally confirm that neither ManageEngine nor its customers have been affected by the security incident announced by Zoho on December 30, 2026. Accordingly, ManageEngine customers are not required to take any action.About the incident According to Zoho’s security notice, two of its emplo",
+   "first": "2026-12-31T11:44:02.593Z",
+   "score": 12,
+   "reasons": [
+    "+3 incident \"security incident\"",
+    "+2 the vendor's own notice",
+    "+5 customer data at business software \"ManageEngine\"",
+    "+2 corroborated by thn, medianama (zoho breach)"
+   ],
+   "status": "queued",
+   "hash": "2ec53009"
+  },
+  "https://manageengine.com/blog/general/field-notes-from-2026-the-it-layers-beneath-a-year-of-growth.html": {
+   "title": "Field notes from 2026: The IT layers beneath a year of growth",
+   "link": "https://www.manageengine.com/blog/general/field-notes-from-2026-the-it-layers-beneath-a-year-of-growth.html",
+   "source": "manageengine-blog",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-30T22:30:00.000Z",
+   "updated": null,
+   "summary": "Nobody celebrates the outage that never happened, the laptop that stayed patched, or the sign-in that simply worked. Yet in 2026, as organizations scaled and AI moved from pilots into production, those unremarkable moments kept everything standing. IT carried more weight all year: more people to sup",
+   "first": "2026-12-31T11:44:02.593Z",
+   "score": -2,
+   "reasons": [
+    "-2 source manageengine-blog"
+   ],
+   "status": "below",
+   "hash": "bebf54cb"
+  },
+  "https://manageengine.com/blog/general/the-digital-clutter-problem-what-to-delete-archive-and-keep-in-your-workspace.html": {
+   "title": "The digital clutter problem: What to delete, archive, and keep in your workspace",
+   "link": "https://www.manageengine.com/blog/general/the-digital-clutter-problem-what-to-delete-archive-and-keep-in-your-workspace.html",
+   "source": "manageengine-blog",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-30T17:30:00.000Z",
+   "updated": null,
+   "summary": "Digital clutter builds gradually through downloaded files, outdated presentations, duplicate reports, forgotten screenshots, and folders that no one has opened in months. Each item seems harmless, so cleaning it up rarely feels urgent. Over time, however, these small accumulations make digital works",
+   "first": "2026-12-31T11:44:02.593Z",
+   "score": -2,
+   "reasons": [
+    "-2 source manageengine-blog"
+   ],
+   "status": "below",
+   "hash": "6eeb3c93"
+  },
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMTJzTTBJSGp4M2tEWFpnd211NTdlWk1VaE1IRzk5ZlliQVJINlVTcUZYZXJ3WHNqUTRWLXhrLTBLZVBJaFZNd04zN3UtWl9BUHYyYWFTNE95czFhTm8yM0YxQ1U3WERGcm56b18xeHRkSk14d0dBeDFlU1lYUHZtMnlhYTNHUlhqX1dkRVkyMVpJWk9seDFiZjJ2YnU3Z2RmRDJ5VUNTRUFFVkFwZE82V1pqd0IyTlU5?oc=5": {
+   "title": "ICICI Bank outage: Customers report iMobile login, transaction glitches",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMTJzTTBJSGp4M2tEWFpnd211NTdlWk1VaE1IRzk5ZlliQVJINlVTcUZYZXJ3WHNqUTRWLXhrLTBLZVBJaFZNd04zN3UtWl9BUHYyYWFTNE95czFhTm8yM0YxQ1U3WERGcm56b18xeHRkSk14d0dBeDFlU1lYUHZtMnlhYTNHUlhqX1dkRVkyMVpJWk9seDFiZjJ2YnU3Z2RmRDJ5VUNTRUFFVkFwZE82V1pqd0IyTlU5?oc=5",
+   "source": "gnews-infra",
+   "topic": "online-safety",
+   "category": "outage",
+   "date": "2026-12-31T11:31:13.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-31T11:44:02.593Z",
+   "score": 9,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"outage\"",
+    "+3 major platform (icici)",
+    "+1 autocomplete (9)"
+   ],
+   "status": "below",
+   "hash": "be106e19",
+   "families": [
+    "icici"
+   ]
+  },
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYndXVEN6d3Q5eXMtVF9hRnBFZ1lKNDN5NXdYMG9vWUY5YmJ6TlVqMHRrWXhYeS1lU3QwZXdxTE1XaFhFNmRkQTljSXVXMWtJUFF0Z3FkSDBkWW51UHlhWVJvUmszRFhCZzFrV3dSaGZzYVIxaHBya1l0amhpMFEwcWg3LXdjWnJNdWJCVGNDOUdrN2l2b0x2QjhyVTZNNmcyUnpzQWRHWGRJXzNCbTVHZURkQdIBuAFBVV95cUxPQk9PU1E5WVlOTjdZTkl1THVXZWI2WkhGZU1KcXdERUg2TFEzd1U3M0RxZTA3OVRKVDA1OTJJSHhZcWU3RkM5YVNVZEgzSW5FUGJUbmRPbWwzTFhpbjFxRkM4UEhuTlZRRHBUbWtXaUJIWS0tTXcxRnpsVmdPTUdkUktwZ0hsSE1pdnhiLWlXajNDZHhUUTk1Vm9WSHRCV1ZSc3RwYnNJMXkyMXpKR1E5a3B5Rkpva3JX?oc=5": {
+   "title": "ICICI Bank Outage Hits Digital Services Amid Cyberattack Wave",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYndXVEN6d3Q5eXMtVF9hRnBFZ1lKNDN5NXdYMG9vWUY5YmJ6TlVqMHRrWXhYeS1lU3QwZXdxTE1XaFhFNmRkQTljSXVXMWtJUFF0Z3FkSDBkWW51UHlhWVJvUmszRFhCZzFrV3dSaGZzYVIxaHBya1l0amhpMFEwcWg3LXdjWnJNdWJCVGNDOUdrN2l2b0x2QjhyVTZNNmcyUnpzQWRHWGRJXzNCbTVHZURkQdIBuAFBVV95cUxPQk9PU1E5WVlOTjdZTkl1THVXZWI2WkhGZU1KcXdERUg2TFEzd1U3M0RxZTA3OVRKVDA1OTJJSHhZcWU3RkM5YVNVZEgzSW5FUGJUbmRPbWwzTFhpbjFxRkM4UEhuTlZRRHBUbWtXaUJIWS0tTXcxRnpsVmdPTUdkUktwZ0hsSE1pdnhiLWlXajNDZHhUUTk1Vm9WSHRCV1ZSc3RwYnNJMXkyMXpKR1E5a3B5Rkpva3JX?oc=5",
+   "source": "gnews-infra",
+   "topic": "online-safety",
+   "category": "outage",
+   "date": "2026-12-31T11:24:21.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-31T11:44:02.593Z",
+   "score": 8,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"Outage\"",
+    "+3 major platform (icici)",
+    "same outage as \"Major Indian Banks Hit By Digital Outages And Cyberattacks\""
+   ],
+   "status": "duplicate",
+   "hash": "f8856310",
+   "families": [
+    "icici"
+   ]
+  },
+  "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOeWlYUmVJVjN1NVktMGhnb3VHbnAxN0JSM2lNOWFYYlhwWHdlRmVwVGxZSnN5MU5tZmhyUkxwNWtYVDExcXFlRl9xOEgyYXVtTTE2cXJmYVJteWhvTzFSb1dhQWMwQ0lSZ0JXVkhLaDlVblFESF85SlFJSzBxTGQ0YTZENG9SZkJVR0V0X2hTa25pbFdOSGhneHltanBvbmw3MWotSktLRXloSUF4Ykh5amplUC1MY2FYaUVYb3M0Y1hZZTl6SkNZT2FoaUlUWk9nZlZCbmVyUjZtYUxiUjVCWkJjLVrSAeoBQVVfeXFMTjl1U1pVYjRSZnpaYV9GRDJYV21VTTRBcGl2LVJWUkN2dHJ3ZS13aEgzNVA3Z2hzdTFuMHcyRF9fU01RTzVQQVhQR1hqVThPOEZaOWF5Ums4czRFaTFSVHNicHF2T3Rrc1prTDIteXBTMHItSVlOMHBPZW5HZE15RFI0cFhHNnBKei1ZMjhHclRoNVVJT2hFVDhXYk90V0ZLSVlRaGI4dS1BdU5yVVJMaVUyaHNTcFRqU0lOeFFXOE8wbXFNMFdxaGpWd0dfdjN5TTF0RjA1bE5TSDEtWjBxM01Tak5WeEdsUmRR?oc=5": {
+   "title": "ICICI Bank outage today: Customers report iMobile app issues- What happened on December 31?",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOeWlYUmVJVjN1NVktMGhnb3VHbnAxN0JSM2lNOWFYYlhwWHdlRmVwVGxZSnN5MU5tZmhyUkxwNWtYVDExcXFlRl9xOEgyYXVtTTE2cXJmYVJteWhvTzFSb1dhQWMwQ0lSZ0JXVkhLaDlVblFESF85SlFJSzBxTGQ0YTZENG9SZkJVR0V0X2hTa25pbFdOSGhneHltanBvbmw3MWotSktLRXloSUF4Ykh5amplUC1MY2FYaUVYb3M0Y1hZZTl6SkNZT2FoaUlUWk9nZlZCbmVyUjZtYUxiUjVCWkJjLVrSAeoBQVVfeXFMTjl1U1pVYjRSZnpaYV9GRDJYV21VTTRBcGl2LVJWUkN2dHJ3ZS13aEgzNVA3Z2hzdTFuMHcyRF9fU01RTzVQQVhQR1hqVThPOEZaOWF5Ums4czRFaTFSVHNicHF2T3Rrc1prTDIteXBTMHItSVlOMHBPZW5HZE15RFI0cFhHNnBKei1ZMjhHclRoNVVJT2hFVDhXYk90V0ZLSVlRaGI4dS1BdU5yVVJMaVUyaHNTcFRqU0lOeFFXOE8wbXFNMFdxaGpWd0dfdjN5TTF0RjA1bE5TSDEtWjBxM01Tak5WeEdsUmRR?oc=5",
+   "source": "gnews-infra",
+   "topic": "online-safety",
+   "category": "outage",
+   "date": "2026-12-31T10:30:40.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-31T11:44:02.593Z",
+   "score": 8,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"outage\"",
+    "+3 major platform (icici)",
+    "same outage as \"ICICI Bank outage: Customers report iMobile login, transacti\""
+   ],
+   "status": "duplicate",
+   "hash": "aa82224c",
+   "families": [
+    "icici"
+   ]
+  },
+  "https://news.google.com/rss/articles/CBMifEFVX3lxTE1FT2R6djVKcUs4cEJ4QmVqY0xYX2s2YjNhS0Rpd1J5S0p6WW1OTGh5VVAzMEdZU0hEdV9kd0NRLVg3dDZkTFVmT3hQZEtrOElaZHFRa25kQURvRWpyOTV6Mnh1WmhTVHU3b0tnWHBLU2IxazZyMWhqRVgyQ2w?oc=5": {
+   "title": "ICICI Bank Services Face Disruption as Cyberattacks on Indian Banks Raise Security Concerns",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1FT2R6djVKcUs4cEJ4QmVqY0xYX2s2YjNhS0Rpd1J5S0p6WW1OTGh5VVAzMEdZU0hEdV9kd0NRLVg3dDZkTFVmT3hQZEtrOElaZHFRa25kQURvRWpyOTV6Mnh1WmhTVHU3b0tnWHBLU2IxazZyMWhqRVgyQ2w?oc=5",
+   "source": "gnews-infra",
+   "topic": "online-safety",
+   "category": "outage",
+   "date": "2026-12-31T11:14:16.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-31T11:44:02.593Z",
+   "score": 6,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+4 outage \"Disruption\"",
+    "+3 major platform (icici, bank-in)",
+    "same outage as \"Major Indian Banks Hit By Digital Outages And Cyberattacks\""
+   ],
+   "status": "duplicate",
+   "hash": "729c2892",
+   "families": [
+    "icici",
+    "bank-in"
+   ]
+  },
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWEEzbVUwc3hvb0wtbEdTdGw3SXVmT3FOLU8zNHpxRkhvM3ZHY1ZlY3BSamk4dWdJcTU2X3M3WUlqTlJRc0pwd2Zxb2l4eXZteFpqTEQzeHg3NDFXaGllcUVzbXN6WW02QlNIZmZ5eUtIRHZNdm00akJaX216bXZ1ZHZUaVlHUC1tUVg1bC1yY0pWTlVEYThwSU1YUFY2M05ibldtOVNB0gGoAUFVX3lxTFB1Zy1SdUY1ZVNMTkc0SjN6V1lFVVBtZkpjdkY3eEI0MTh3YjRpcE55TE5wZVJUT1I5djd4VHZwT2lNY3phaXBjUnhJOHpqaktVcm14MWpJbm5PTTFFVWV5UVBWbEU2MDN0Q0szeTRld1pOQkVYYVVkci1QNjVrMXhfX0syYTNHZFo0VVg5cjgtSWxQS0owbWJLdnVvNEhfbXF4OGZnMVdkdg?oc=5": {
+   "title": "Major Indian Banks Hit By Digital Outages And Cyberattacks",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWEEzbVUwc3hvb0wtbEdTdGw3SXVmT3FOLU8zNHpxRkhvM3ZHY1ZlY3BSamk4dWdJcTU2X3M3WUlqTlJRc0pwd2Zxb2l4eXZteFpqTEQzeHg3NDFXaGllcUVzbXN6WW02QlNIZmZ5eUtIRHZNdm00akJaX216bXZ1ZHZUaVlHUC1tUVg1bC1yY0pWTlVEYThwSU1YUFY2M05ibldtOVNB0gGoAUFVX3lxTFB1Zy1SdUY1ZVNMTkc0SjN6V1lFVVBtZkpjdkY3eEI0MTh3YjRpcE55TE5wZVJUT1I5djd4VHZwT2lNY3phaXBjUnhJOHpqaktVcm14MWpJbm5PTTFFVWV5UVBWbEU2MDN0Q0szeTRld1pOQkVYYVVkci1QNjVrMXhfX0syYTNHZFo0VVg5cjgtSWxQS0owbWJLdnVvNEhfbXF4OGZnMVdkdg?oc=5",
+   "source": "gnews-infra",
+   "topic": "online-safety",
+   "category": "outage",
+   "date": "2026-12-31T11:19:07.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-31T11:44:02.593Z",
+   "score": 10,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"Outages\"",
+    "+3 major platform (bank-in)",
+    "+1 scale \"Major\"",
+    "+1 autocomplete (10)"
+   ],
+   "status": "queued",
+   "hash": "2b00ef",
+   "families": [
+    "bank-in"
+   ]
+  },
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxPS0tRVDlYdUJFcVZOT0d2bmdTNWY5M3AyZzNiaHR6RFpHYktwaUNXOWF6eWpIcG82WFBpMHdnaHRYMjdGZlVKOUJ0V0I2YlFqdjlUVFAybVkyZC1IZzJSYXVnLVZtWE1PYVdtdmF1cVU1TzJRTkJhcThuRGgwODExVkZuSl9HLUprZUhJV3F3QzVHLWdMcWNQeWxhWndvZUF3YWRqLTh3ZkZOWXViQVpsRg?oc=5": {
+   "title": "ICICI Bank Outage: Customers Report iMobile App Login and Transaction Issues",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPS0tRVDlYdUJFcVZOT0d2bmdTNWY5M3AyZzNiaHR6RFpHYktwaUNXOWF6eWpIcG82WFBpMHdnaHRYMjdGZlVKOUJ0V0I2YlFqdjlUVFAybVkyZC1IZzJSYXVnLVZtWE1PYVdtdmF1cVU1TzJRTkJhcThuRGgwODExVkZuSl9HLUprZUhJV3F3QzVHLWdMcWNQeWxhWndvZUF3YWRqLTh3ZkZOWXViQVpsRg?oc=5",
+   "source": "gnews-infra",
+   "topic": "online-safety",
+   "category": "outage",
+   "date": "2026-12-31T11:08:32.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-31T11:44:02.593Z",
+   "score": 8,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"Outage\"",
+    "+3 major platform (icici)",
+    "same outage as \"ICICI Bank outage: Customers report iMobile login, transacti\""
+   ],
+   "status": "duplicate",
+   "hash": "7520c504",
    "families": [
     "icici"
    ]
