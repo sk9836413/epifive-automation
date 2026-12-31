@@ -2,7 +2,7 @@
  "date": "2026-12-31",
  "title": "Tech news today, 31 December 2026",
  "published": "2026-12-30T18:44:18.766Z",
- "updated": "2026-12-31T15:44:09.995Z",
+ "updated": "2026-12-31T16:43:58.072Z",
  "items": [
   {
    "id": "ae1fbb34",
@@ -199,7 +199,9 @@
     "cedarnews.net",
     "The Siasat Daily",
     "India.com",
-    "The Daily Jagran"
+    "The Daily Jagran",
+    "varindia",
+    "Mathrubhumi English"
    ],
    "post": null,
    "device": null,
@@ -403,7 +405,9 @@
    },
    "sourceId": "gnews-infra",
    "reported": true,
-   "also": [],
+   "also": [
+    "News24Online"
+   ],
    "post": null,
    "device": null,
    "ai": null,
@@ -500,7 +504,90 @@
    ],
    "score": 6,
    "story": "outage:icici+sbi"
+  },
+  {
+   "id": "2b0992ce",
+   "key": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+   "time": "2026-12-31T15:17:26.000Z",
+   "seen": "2026-12-31T16:43:58.072Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+   "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted its internal network, databases and limited billing data, and potentially code repositories. In",
+   "lines": [
+    "Reported by The Hacker News: ZeroTier disclosed a breach in which unauthorized access to its systems exploited a suspected zero-day vulnerability in its Legacy Central platform.",
+    "The incident occurred between December 18 and 22, 2026, and targeted its internal network, databases, limited billing data, and potentially code repositories.",
+    "ZeroTier urges users to recreate their networks, so IT teams that rely on ZeroTier may need to plan for network rebuilds."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 8,
+   "story": null
+  },
+  {
+   "id": "3f0551de",
+   "key": "https://bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach",
+   "time": "2026-12-31T16:14:11.000Z",
+   "seen": "2026-12-31T16:43:58.072Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Anthropic confirms failed cyberattacks amid Google AI breach",
+   "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+   "lines": [
+    "Reported by BleepingComputer: Anthropic confirmed it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models.",
+    "For IT and security teams, the report shows that AI providers can face attack attempts at the same time as breaches at other AI vendors."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "bb6663a8",
+   "key": "https://bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests",
+   "time": "2026-12-31T15:49:47.000Z",
+   "seen": "2026-12-31T16:43:58.072Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+   "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+   "lines": [
+    "Reported by BleepingComputer: Nearly 9 million email addresses from Vail Resorts' systems were leaked after the Inception extortion gang published stolen data.",
+    "The headline says the breach exposed personal information of 8.9 million guests.",
+    "IT and business teams that hold guest contact data may want to review how that data is protected against misuse."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/"
+   },
+   "sourceId": "bleepingcomputer",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "16 technology updates from official sources, updated hourly: OpenAI, Apple, and others are set to launch new AI-powered devices in 2027, with AI gadgets expected to feature prominently at CES 2027; Major Indian Banks Hit By Digital Outages And Cyberattacks; GitHub Rushes to Fix Flaw That Could Compr"
+ "description": "19 technology updates from official sources, updated hourly: OpenAI, Apple, and others are set to launch new AI-powered devices in 2027, with AI gadgets expected to feature prominently at CES 2027; Major Indian Banks Hit By Digital Outages And Cyberattacks; GitHub Rushes to Fix Flaw That Could Compr"
 }

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-31T15:44:09.995Z",
+ "lastScan": "2026-12-31T16:43:58.072Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -2391,29 +2391,6 @@
    "attempts": 1,
    "slug": "wechat-android-zero-click-exploit-update-check",
    "resultAt": "2026-12-18T19:55:41.848Z"
-  },
-  "https://bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php": {
-   "title": "PHP fixes two critical RCE flaws in Apache mod_php",
-   "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-17T16:38:25.000Z",
-   "updated": null,
-   "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
-   "first": "2026-12-17T16:43:57.481Z",
-   "score": 13,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+2 vulnerability \"flaws\"",
-    "+5 critical flaw in widely used software \"PHP\" / \"critical\"",
-    "+2 user action \"fixes\"",
-    "+1 category (Security)",
-    "+2 corroborated by thn (php)",
-    "same incident as \"PHP Patches Five Critical Flaws, Including Two Decades-Old A\""
-   ],
-   "status": "duplicate",
-   "hash": "6bfa5ed4"
   },
   "https://mc.merill.net/message/MC1597155": {
    "title": "MC1597155: Retiring the LinkedIn sections from the Microsoft 365 profile card",
@@ -8992,13 +8969,16 @@
     "+2 corroborated by manageengine-blog, medianama, thn (zoho breach)",
     "covered by /blog/zoho-data-breach-december-2026-what-to-do"
    ],
-   "status": "writing",
+   "status": "skipped",
    "hash": "2cf885ff",
    "post": "zoho-data-breach-december-2026-what-to-do",
    "kind": "update",
    "extra": false,
    "taskAt": "2026-12-31T15:44:09.995Z",
-   "attempts": 1
+   "attempts": 1,
+   "slug": "zoho-data-breach-december-2026-what-to-do",
+   "resultAt": "2026-12-31T15:46:43.943Z",
+   "skipReason": "RADAR-SKIP: no material change"
   },
   "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore": {
    "title": "Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore",
@@ -9125,21 +9105,117 @@
    "families": [
     "icici"
    ]
+  },
+  "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html": {
+   "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+   "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-31T15:17:26.000Z",
+   "updated": null,
+   "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted it",
+   "first": "2026-12-31T16:43:58.072Z",
+   "score": 8,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"Breach\"",
+    "+2 exploited \"Zero-Day\"",
+    "+2 user action \"Urges Users\""
+   ],
+   "status": "below",
+   "hash": "9a9cf345"
+  },
+  "https://zscaler.com/blogs/company-news/what-2026-s-ot-security-reports-say-when-you-read-them-together": {
+   "title": "What 2026's OT Security Reports Say When You Read Them Together",
+   "link": "https://www.zscaler.com/blogs/company-news/what-2026-s-ot-security-reports-say-when-you-read-them-together",
+   "source": "zscaler-news",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-31T16:02:02.000Z",
+   "updated": null,
+   "summary": "For the past several years, attacks on industrial systems were something our industry talked about among ourselves. Somewhere around July that stopped being true.A milk brand's plants went quiet for eleven days. More than a hundred US water utilities had their controllers tampered with in a single w",
+   "first": "2026-12-31T16:43:58.072Z",
+   "score": -1,
+   "reasons": [
+    "-1 source zscaler-news"
+   ],
+   "status": "below",
+   "hash": "9d5347f7"
+  },
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxObTNCaUFfYzFNenlwU2N1SG0xNEluMnkyaFdmeUp2OU5XYnpXQnNSZEF4WUU3aFJ0c0lJbWZub19VZ3lpNFhCcFk0RGk3cnhUMXhEbUlRM1lGYXBiaVJHOHNRVFdWQlN4ODFPc0VYMHhUbXVMNTBRZ0J1MThDNUV1dEtMM2ZfWVRJUUVUd01ISEFEWlpiRXRTRVpheGoyNS1oNkpF?oc=5": {
+   "title": "ICICI Bank Outage Sparks Cyberattack Fears, Bank Blames Technical Glitch",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObTNCaUFfYzFNenlwU2N1SG0xNEluMnkyaFdmeUp2OU5XYnpXQnNSZEF4WUU3aFJ0c0lJbWZub19VZ3lpNFhCcFk0RGk3cnhUMXhEbUlRM1lGYXBiaVJHOHNRVFdWQlN4ODFPc0VYMHhUbXVMNTBRZ0J1MThDNUV1dEtMM2ZfWVRJUUVUd01ISEFEWlpiRXRTRVpheGoyNS1oNkpF?oc=5",
+   "source": "gnews-infra",
+   "topic": "online-safety",
+   "category": "outage",
+   "date": "2026-12-31T16:13:34.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-31T16:43:58.072Z",
+   "score": 8,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"Outage\"",
+    "+3 major platform (icici)",
+    "resolved or retrospective: may update an existing outage guide, never a new one",
+    "same outage as \"ICICI Bank outage: App, net banking disrupted, bank rules ou\""
+   ],
+   "status": "duplicate",
+   "hash": "25d2279f",
+   "families": [
+    "icici"
+   ]
+  },
+  "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPc1NGb1MzR3NzRW5QVFRGRDBiaVBHQVFNVXZpNS1LQUVoU084QmhiclRSaFAwaXdDR0RKYnVGVjVRVkZURzBzY1ctMFZnYUw2SHI1b3gzanlCMEJJYVFGc19HRGdhYktCbWZZeE12ZGJiZjNPWDVwREZCZW5EOExKQVpJd0lTQW1IYnhmVUlHeEt2NnJqUFcwbGxpMGhBUVNNOGZWUkNvemk5R2p1RW5FdWhTLVBJMmoyeERzRndPa2tDUGpLUlhPSU9CUkVqY3dPQ0pOZW1XQmtKZHMzVWxjbHlB0gHnAUFVX3lxTE9UYmdNUVk2a1ZheWUzS3o1MTlvR3A3bnBNUjJodWs3ZnhGV1FzQ2pCS3dHRjZRcHNyNEVOcDFtX1VVN0FSLU1GejFuRW83cUtEU19NQ2E1TVpROGo3OHR4dHYxWG9uYzVnemE1UFQtdHJ1YlgzZmRjS1dGNHNjcl8xRTR0TmhPX3FCNnV4Z3pBdVJNZ0xsRFpOOXlXd29aMDZicHRsMmFFdTVKaW9uQ1VqUThoRWc2bml3LWtEWTBEWXVLTFAxczJTcDJHcld6bEZ6WXZKSnJnYldKU09xWUtvcWJjSDd4MA?oc=5": {
+   "title": "ICICI Bank outage: App, net banking disrupted, bank rules out cyber breach",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPc1NGb1MzR3NzRW5QVFRGRDBiaVBHQVFNVXZpNS1LQUVoU084QmhiclRSaFAwaXdDR0RKYnVGVjVRVkZURzBzY1ctMFZnYUw2SHI1b3gzanlCMEJJYVFGc19HRGdhYktCbWZZeE12ZGJiZjNPWDVwREZCZW5EOExKQVpJd0lTQW1IYnhmVUlHeEt2NnJqUFcwbGxpMGhBUVNNOGZWUkNvemk5R2p1RW5FdWhTLVBJMmoyeERzRndPa2tDUGpLUlhPSU9CUkVqY3dPQ0pOZW1XQmtKZHMzVWxjbHlB0gHnAUFVX3lxTE9UYmdNUVk2a1ZheWUzS3o1MTlvR3A3bnBNUjJodWs3ZnhGV1FzQ2pCS3dHRjZRcHNyNEVOcDFtX1VVN0FSLU1GejFuRW83cUtEU19NQ2E1TVpROGo3OHR4dHYxWG9uYzVnemE1UFQtdHJ1YlgzZmRjS1dGNHNjcl8xRTR0TmhPX3FCNnV4Z3pBdVJNZ0xsRFpOOXlXd29aMDZicHRsMmFFdTVKaW9uQ1VqUThoRWc2bml3LWtEWTBEWXVLTFAxczJTcDJHcld6bEZ6WXZKSnJnYldKU09xWUtvcWJjSDd4MA?oc=5",
+   "source": "gnews-infra",
+   "topic": "online-safety",
+   "category": "outage",
+   "date": "2026-12-31T14:46:54.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-31T16:43:58.072Z",
+   "score": 9,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"outage\"",
+    "+3 major platform (icici)",
+    "+1 autocomplete (9)"
+   ],
+   "status": "below",
+   "hash": "b5cd9b64",
+   "families": [
+    "icici"
+   ]
+  },
+  "https://news.google.com/rss/articles/CBMijgJBVV95cUxNTUpGMTJpdEZaWGhBczFaN1VZUmIzZXd3T1VaV0x1bjd4M1dLUF8yNS0wSkF3U2tWSThzRnZOeTlnc2RnUVh3NmZ0NnJZMFdlVkdYdFFzeFNtb2FpRkNEMll6N21HZDRBRFFadkM0ZXBsWWkzd0J6NzljQndfckg4MWJmdGVTNWdUbFdmREE5eW4zVnU2S0I4dFdwUVNvUlJGazlsdXJzTUlsZEVlNkdocEFhQkZtR0xPcl9IMWdIOE45NE93SDZhX0xaN3dULVV6Y25nSkE5N01nT18zbW9helZzSVVSc0NyQ24xRGdBSlRpUS1MWGlRMUMxRDh5Mno0V0JXR3l2NEZnem9sZXfSAZICQVVfeXFMTWpQeG5RbE9adFFQSDZhVFpnSDBXaEVCdmJGaDMxajEwX3VXN3NqclFiSHcyRDhTdEJ5di1yTkJZWGNVNVlnb21UN1BCWDFwZWJEYjVMc3dYdzc3RWhseDZMMVlwOTFrNm04MnplYkk0YWh1MGlPQ1UtSGptY2hSQUtjYU5hMDJsT0xwSWtCU25uUDVQYWp6bERhSXQ0ZHl6UFdYQlYxNWZHcFVnQWNUcS1mcjRGLTlibnRIRUV0a0NFTHJMVmxjcGNBUXRfMC02ZkZ4cVZPb2M0aVNoWFdRaFdXZGEtWXpxTFhKOEE5Wk1OQllBakFZSU51MUxQTi1XV2pwbGotUTlGZ3ltWUV2UmxVQQ?oc=5": {
+   "title": "ICICI Bank outage: Indian banks hit by spate of cyber threats, services disrupted, RBI issues advisory amid rising concerns; what exactly happened? - News24 India",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNTUpGMTJpdEZaWGhBczFaN1VZUmIzZXd3T1VaV0x1bjd4M1dLUF8yNS0wSkF3U2tWSThzRnZOeTlnc2RnUVh3NmZ0NnJZMFdlVkdYdFFzeFNtb2FpRkNEMll6N21HZDRBRFFadkM0ZXBsWWkzd0J6NzljQndfckg4MWJmdGVTNWdUbFdmREE5eW4zVnU2S0I4dFdwUVNvUlJGazlsdXJzTUlsZEVlNkdocEFhQkZtR0xPcl9IMWdIOE45NE93SDZhX0xaN3dULVV6Y25nSkE5N01nT18zbW9helZzSVVSc0NyQ24xRGdBSlRpUS1MWGlRMUMxRDh5Mno0V0JXR3l2NEZnem9sZXfSAZICQVVfeXFMTWpQeG5RbE9adFFQSDZhVFpnSDBXaEVCdmJGaDMxajEwX3VXN3NqclFiSHcyRDhTdEJ5di1yTkJZWGNVNVlnb21UN1BCWDFwZWJEYjVMc3dYdzc3RWhseDZMMVlwOTFrNm04MnplYkk0YWh1MGlPQ1UtSGptY2hSQUtjYU5hMDJsT0xwSWtCU25uUDVQYWp6bERhSXQ0ZHl6UFdYQlYxNWZHcFVnQWNUcS1mcjRGLTlibnRIRUV0a0NFTHJMVmxjcGNBUXRfMC02ZkZ4cVZPb2M0aVNoWFdRaFdXZGEtWXpxTFhKOEE5Wk1OQllBakFZSU51MUxQTi1XV2pwbGotUTlGZ3ltWUV2UmxVQQ?oc=5",
+   "source": "gnews-infra",
+   "topic": "online-safety",
+   "category": "outage",
+   "date": "2026-12-31T16:16:52.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-31T16:43:58.072Z",
+   "score": 8,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"outage\"",
+    "+3 major platform (icici, bank-in)",
+    "same outage as \"Major Indian Banks Hit By Digital Outages And Cyberattacks\""
+   ],
+   "status": "duplicate",
+   "hash": "998a6bd",
+   "families": [
+    "icici",
+    "bank-in"
+   ]
   }
  },
- "devices": {
-  "samsung galaxy book6": {
-   "model": "Samsung Galaxy Book6",
-   "brand": "Samsung",
-   "category": "laptop",
-   "link": "https://news.samsung.com/in/power-through-your-day-with-the-new-galaxy-book6-built-with-the-performance-everyday-life-demands",
-   "date": "2026-12-01T16:03:16.142Z",
-   "first": "2026-12-01T16:03:16.142Z",
-   "status": "dispatched",
-   "slug": null,
-   "dispatchedAt": "2026-12-01T16:03:16.142Z"
-  }
- },
+ "devices": {},
  "trendBudget": {
   "2026-12-24": [
    "Cloudflare says calls to its cyberattack response team have jumped 3,000% since "
@@ -9163,7 +9239,7 @@
    "first": "2026-12-25T05:46:00.000Z",
    "decision": "queued",
    "key": "security:google",
-   "title": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
+   "title": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
    "titles": [
     "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
     "Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10",
@@ -9185,7 +9261,8 @@
     "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code",
     "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
     "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5"
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
+    "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/"
    ],
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
    "outlets": [
@@ -9197,8 +9274,8 @@
    "category": "incident",
    "topic": "security-identity",
    "parkOnly": false,
-   "last": "2026-12-30T19:59:09.000Z",
-   "date": "2026-12-30T19:59:09.000Z",
+   "last": "2026-12-31T16:14:11.000Z",
+   "date": "2026-12-31T16:14:11.000Z",
    "score": 11,
    "ref": "https://bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux"
   },
