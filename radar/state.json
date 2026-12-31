@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-31T17:44:01.759Z",
+ "lastScan": "2026-12-31T18:43:59.288Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -2391,88 +2391,6 @@
    "attempts": 1,
    "slug": "wechat-android-zero-click-exploit-update-check",
    "resultAt": "2026-12-18T19:55:41.848Z"
-  },
-  "https://mc.merill.net/message/MC1597155": {
-   "title": "MC1597155: Retiring the LinkedIn sections from the Microsoft 365 profile card",
-   "link": "https://mc.merill.net/message/MC1597155",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-17T16:51:47.000Z",
-   "updated": null,
-   "summary": "Summary: We have retired a component of the Microsoft 365 profile card, due to an issue identified within an underlying service. This change means the LinkedIn sections of the profile card will no longer be shown. Other profile card functionality will remain available. When this will happen? The dep",
-   "first": "2026-12-17T17:44:07.302Z",
-   "score": 11,
-   "reasons": [
-    "-2 source mc-merill",
-    "+2 niche (microsoft 365)",
-    "+1 retirement/migration",
-    "+10 M365 retirement due in 0 days"
-   ],
-   "status": "expired",
-   "hash": "31421b3d"
-  },
-  "https://claude.com/resources/articles/talk-instead-of-type": {
-   "title": "Talk instead of type with Claude in more apps and languages",
-   "link": "https://claude.com/resources/articles/talk-instead-of-type",
-   "source": "claude-articles",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-17T12:00:00.000Z",
-   "updated": null,
-   "summary": "Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.",
-   "first": "2026-12-17T18:12:57.426Z",
-   "score": 9,
-   "reasons": [
-    "+1 source claude-articles",
-    "+4 niche (iphone, android, claude, windows)",
-    "+2 user steps \"You can\"",
-    "+1 plans/price/availability \"Free\"",
-    "+1 autocomplete (3)"
-   ],
-   "status": "parked",
-   "hash": "b57c2dbb",
-   "parkedAt": "2026-12-18T13:15:55.020Z"
-  },
-  "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start": {
-   "title": "The path to an AI-native SDLC: where and how to start",
-   "link": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
-   "source": "claude-articles",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-17T12:00:00.000Z",
-   "updated": null,
-   "summary": "The prerequisites and three steps for getting started: agree on targets, find your biggest bottleneck, and fix it with one team.",
-   "first": "2026-12-17T18:12:57.426Z",
-   "score": 7,
-   "reasons": [
-    "+1 source claude-articles",
-    "+3 niche (claude, agents)",
-    "+2 user steps \"how to\"",
-    "+1 plans/price/availability \"plan\""
-   ],
-   "status": "below",
-   "hash": "522924e3"
-  },
-  "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles": {
-   "title": "Customize GitHub Copilot in the cloud with dotfiles",
-   "link": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
-   "source": "github-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-17T17:45:23.000Z",
-   "updated": null,
-   "summary": "You can now bring your personal skills, custom agents, and custom instructions into Copilot in the cloud by pushing them to your dotfiles repository. Your customizations follow you across cloud sessi… The post Customize GitHub Copilot in the cloud with dotfiles appeared first on The GitHub Blog .",
-   "first": "2026-12-17T18:12:57.426Z",
-   "score": 7,
-   "reasons": [
-    "-1 source github-changelog",
-    "+4 niche (copilot, github copilot, agents)",
-    "+2 launch \"You can now\"",
-    "+2 user steps \"You can\""
-   ],
-   "status": "below",
-   "hash": "31b53f45"
   },
   "https://sec.okta.com/articles/2026/12/linux-kernel-dirty%20wrap-security-update-cve-2026-145930": {
    "title": "Linux Kernel (“Dirty Wrap”) Security Update CVE-2026-145930",
@@ -5177,67 +5095,6 @@
    ],
    "status": "below",
    "hash": "b8730ab4"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west": {
-   "title": "AWS Quick brings Flows automation, research, upgraded agents, and a new web experience to AWS GovCloud (US-West)",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-28T15:00:00.000Z",
-   "updated": null,
-   "summary": "AWS Quick Flows, research, and upgraded chat agents are now available in the AWS GovCloud (US-West) Region. This launch builds on the dashboards, chat agents, and data Q&A that Quick customers in AWS GovCloud (US-West) already use. With Flows, you describe a process in chat and Quick builds an autom",
-   "first": "2026-12-28T17:44:04.631Z",
-   "score": 1,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+1 niche (agents)",
-    "+2 launch \"now available\"",
-    "+2 user steps \"you can\"",
-    "+1 plans/price/availability \"Region\"",
-    "-3 corporate/announcement \"research\""
-   ],
-   "status": "below",
-   "hash": "d65be0c6"
-  },
-  "https://azure.microsoft.com/updates?id=583246": {
-   "title": "[In preview] Public Preview: One click upgrade to Hyperscale",
-   "link": "https://azure.microsoft.com/updates?id=583246",
-   "source": "azure-updates",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-28T16:59:02.000Z",
-   "updated": "2026-12-28T16:59:02.000Z",
-   "summary": "The new upgrade to Azure SQL Database Hyperscale experience in SQL Server Management Studio (SSMS) provides an integrated, end-to-end path to modernize SQL Server databases to Azure. Directly from SSMS, you can assess your databases for Hyperscale readine",
-   "first": "2026-12-28T17:44:04.631Z",
-   "score": 0,
-   "reasons": [
-    "-2 source azure-updates",
-    "+2 user steps \"upgrade\""
-   ],
-   "status": "below",
-   "hash": "5a32e5c8"
-  },
-  "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview": {
-   "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
-   "link": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
-   "source": "aws-ml-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-28T17:08:11.000Z",
-   "updated": null,
-   "summary": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control. Learn what an agent i",
-   "first": "2026-12-28T17:44:04.631Z",
-   "score": 5,
-   "reasons": [
-    "-3 source aws-ml-blog",
-    "+3 niche (openai, codex, agents)",
-    "+2 launch \"Introducing\"",
-    "+2 user steps \"you can\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "8431906"
   },
   "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html": {
    "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
@@ -8470,11 +8327,15 @@
     "+1 scale \"Major\"",
     "+1 autocomplete (10)"
    ],
-   "status": "queued",
+   "status": "writing",
    "hash": "2b00ef",
    "families": [
     "bank-in"
-   ]
+   ],
+   "kind": "new",
+   "extra": false,
+   "taskAt": "2026-12-31T18:43:59.288Z",
+   "attempts": 1
   },
   "https://news.google.com/rss/articles/CBMisAFBVV95cUxPS0tRVDlYdUJFcVZOT0d2bmdTNWY5M3AyZzNiaHR6RFpHYktwaUNXOWF6eWpIcG82WFBpMHdnaHRYMjdGZlVKOUJ0V0I2YlFqdjlUVFAybVkyZC1IZzJSYXVnLVZtWE1PYVdtdmF1cVU1TzJRTkJhcThuRGgwODExVkZuSl9HLUprZUhJV3F3QzVHLWdMcWNQeWxhWndvZUF3YWRqLTh3ZkZOWXViQVpsRg?oc=5": {
    "title": "ICICI Bank Outage: Customers Report iMobile App Login and Transaction Issues",
@@ -9160,13 +9021,72 @@
     "icici",
     "bank-in"
    ]
+  },
+  "https://techcommunity.microsoft.com/t5/windows-server-news-and-best/windows-server-2028-is-here-in-preview-and-2027-is-going-to-be/ba-p/4587119": {
+   "title": "Windows Server 2028 Is Here in Preview, and 2027 Is Going to Be Big",
+   "link": "https://techcommunity.microsoft.com/t5/windows-server-news-and-best/windows-server-2028-is-here-in-preview-and-2027-is-going-to-be/ba-p/4587119",
+   "source": "tc-windows-server",
+   "topic": "cloud",
+   "category": "launch",
+   "date": "2026-12-31T18:37:18.000Z",
+   "updated": null,
+   "summary": "At Microsoft Ignite 2026, we announced that Windows Server 2028 is the next release of Windows Server, and it is already available in public preview. If you were in the room, or catching up on the announcements since, here is a quick refresher on what was shared and how you can start exploring it fo",
+   "first": "2026-12-31T18:43:59.288Z",
+   "score": 6,
+   "reasons": [
+    "+1 niche (windows)",
+    "+2 launch \"Is Here\"",
+    "+2 user steps \"you can\"",
+    "+1 launch in the headline"
+   ],
+   "status": "below",
+   "hash": "37df5bf7"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform": {
+   "title": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
+   "link": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
+   "source": "aws-ml-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-31T17:56:15.000Z",
+   "updated": null,
+   "summary": "Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space. AWS Transform recommends the right EBS volume type for each workload during a migration assessment and ",
+   "first": "2026-12-31T18:43:59.288Z",
+   "score": -5,
+   "reasons": [
+    "-3 source aws-ml-blog",
+    "+2 user steps \"migration\"",
+    "-4 customer story"
+   ],
+   "status": "below",
+   "hash": "d63eb4c3"
+  },
+  "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQ3J5MDZDLXl4eFZYY1dDRUJ5RmR2cEFyRmpfdDNjMFpQendFQTZlZ0lReFpqZGU0UUdTVHh4NEgxeUZSWEhRYnM3T3JkbWI5ZlJ6LVVWV3BLM0M5d1NXZjRaeW9iNDMwbTV0SjhsUkkxaXViV1prQk1DaDFMNmtZbUhGb2xIUDYxWU16MmRXaFBEcVRkV2pVbUc2NWNCdDNSOXZ3WnRud3RBa0NSeXcwWm85WXBkQUtOWmJ3QmtXMXQyOC1saE1GeGdaWlgxME5oZkN2MEhvanJFRVk?oc=5": {
+   "title": "ICICI Bank Outage Due To Cyber Attack? Unable To Access iMobile Or Net Banking; Check ICICI's Latest Update",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQ3J5MDZDLXl4eFZYY1dDRUJ5RmR2cEFyRmpfdDNjMFpQendFQTZlZ0lReFpqZGU0UUdTVHh4NEgxeUZSWEhRYnM3T3JkbWI5ZlJ6LVVWV3BLM0M5d1NXZjRaeW9iNDMwbTV0SjhsUkkxaXViV1prQk1DaDFMNmtZbUhGb2xIUDYxWU16MmRXaFBEcVRkV2pVbUc2NWNCdDNSOXZ3WnRud3RBa0NSeXcwWm85WXBkQUtOWmJ3QmtXMXQyOC1saE1GeGdaWlgxME5oZkN2MEhvanJFRVk?oc=5",
+   "source": "gnews-infra",
+   "topic": "online-safety",
+   "category": "outage",
+   "date": "2026-12-31T18:01:32.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-31T18:43:59.288Z",
+   "score": 9,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"Outage\"",
+    "+3 major platform (icici)",
+    "+1 autocomplete (9)"
+   ],
+   "status": "below",
+   "hash": "79d322e1",
+   "families": [
+    "icici"
+   ]
   }
  },
  "devices": {},
  "trendBudget": {
-  "2026-12-24": [
-   "Cloudflare says calls to its cyberattack response team have jumped 3,000% since "
-  ],
   "2026-12-25": [],
   "2026-12-26": [
    "Google finds a year-old backdoor in Linux utility Anacron that lets local attack"
@@ -9179,7 +9099,8 @@
   "2026-12-30": [
    "Researchers detail a now-patched 26-year-old glibc bug that lets local users exp"
   ],
-  "2026-12-31": []
+  "2026-12-31": [],
+  "2027-01-01": []
  },
  "trends": {
   "security:google|9b7f3cfd": {
