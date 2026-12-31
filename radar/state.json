@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-31T20:44:03.224Z",
+ "lastScan": "2026-12-31T21:44:00.233Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -4898,25 +4898,6 @@
    "status": "below",
    "hash": "e3d151be"
   },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain": {
-   "title": "AWS IoT Core now supports P-384 server certificates for custom domains",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-28T18:31:00.000Z",
-   "updated": null,
-   "summary": "AWS IoT Core now supports server certificates that use the Elliptic Curve Digital Signature Algorithm (ECDSA) P-384 keys for custom domains . With custom domains, your devices connect to AWS IoT Core through a domain name you own, using a server certificate you provide. P-384 certificates improve th",
-   "first": "2026-12-28T20:44:04.062Z",
-   "score": 1,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"now supports\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "50b321c"
-  },
   "https://bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage": {
    "title": "Blackboard confirms security breach behind global LMS outage",
    "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
@@ -6504,12 +6485,14 @@
     "+1 retirement/migration",
     "+10 M365 retirement due in 32 days"
    ],
-   "status": "writing",
+   "status": "published",
    "hash": "9ee5d2ea",
    "kind": "new",
    "extra": false,
    "taskAt": "2026-12-31T20:44:03.224Z",
-   "attempts": 1
+   "attempts": 1,
+   "slug": "microsoft-autoupdate-4-87-mac-update-by-january-31",
+   "resultAt": "2026-12-31T20:54:33.805Z"
   },
   "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64284": {
    "title": "Money Market Operations as on December 29, 2026",
