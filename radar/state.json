@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-31T05:44:13.374Z",
+ "lastScan": "2026-12-31T06:44:00.584Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -2364,33 +2364,6 @@
    "attempts": 1,
    "slug": "smtp-auth-basic-auth-january-2027-exemption-check",
    "resultAt": "2026-12-18T19:28:45.842Z"
-  },
-  "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html": {
-   "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-17T05:16:22.000Z",
-   "updated": null,
-   "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to b",
-   "first": "2026-12-17T06:10:36.317Z",
-   "score": 13,
-   "reasons": [
-    "+1 source thn",
-    "+3 incident \"Hackers\"",
-    "+2 exploited \"Hackers Exploit\"",
-    "+5 critical flaw in widely used software \"Fortinet\" / \"Critical\"",
-    "+2 user action \"Patching\""
-   ],
-   "status": "skipped",
-   "hash": "2215791d",
-   "kind": "new",
-   "extra": false,
-   "taskAt": "2026-12-17T19:13:04.913Z",
-   "attempts": 1,
-   "resultAt": "2026-12-17T19:15:45.543Z",
-   "skipReason": "RADAR-SKIP: covered by /blog/fortiweb-cve-2026-142383-admin-bypass-patch"
   },
   "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html": {
    "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
@@ -8383,6 +8356,108 @@
    ],
    "status": "below",
    "hash": "d2d886af"
+  },
+  "https://zoho.com/blog/general/security-notice.html": {
+   "title": "Security incident involving some customers’ information: application data and logins unaffected",
+   "link": "https://www.zoho.com/blog/general/security-notice.html",
+   "source": "zoho-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-30T23:05:33.000Z",
+   "updated": null,
+   "summary": "We are publishing this notice to notify Zoho customers about a security incident involving information we hold about them. We are also notifying affected customers directly through other channels.As a customer, your login credentials for Zoho applications, including passwords and tokens, and the bus",
+   "first": "2026-12-31T06:44:00.584Z",
+   "score": 0,
+   "reasons": [],
+   "status": "below",
+   "hash": "fac76a5e"
+  },
+  "https://zoho.com/blog/books/banking-updates-zohobooks.html": {
+   "title": "Manage bank transactions in fewer clicks with Zoho Books",
+   "link": "https://www.zoho.com/blog/books/banking-updates-zohobooks.html",
+   "source": "zoho-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-30T16:42:02.000Z",
+   "updated": null,
+   "summary": "You spot a familiar debit on your bank statement. Did you already record it? You check, confirm the match, and move on. Do that across a full month of transactions, and a few extra clicks on each line start to add up.We’ve redesigned Banking in Zoho Books around those everyday tasks. You can see whi",
+   "first": "2026-12-31T06:44:00.584Z",
+   "score": 2,
+   "reasons": [
+    "+2 user steps \"You can\""
+   ],
+   "status": "below",
+   "hash": "6c3711b1"
+  },
+  "https://zoho.com/blog/linkthread/linkthread%27s-year-in-review.html": {
+   "title": "One link, more possibilities: Linkthread's year in review",
+   "link": "https://www.zoho.com/blog/linkthread/linkthread%27s-year-in-review.html",
+   "source": "zoho-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-30T11:07:03.000Z",
+   "updated": null,
+   "summary": "A lot can happen through a single link. It can introduce your brand, bring your content together, direct visitors to your products, and help people discover what you have to offer.This year, we focused on making that one link even more useful.From introducing our first paid plan to bringing in more ",
+   "first": "2026-12-31T06:44:00.584Z",
+   "score": 3,
+   "reasons": [
+    "+2 launch \"introducing\"",
+    "+1 plans/price/availability \"paid\""
+   ],
+   "status": "below",
+   "hash": "73475820"
+  },
+  "https://zoho.com/blog/social/zoho-social-in-2026.html": {
+   "title": "Zoho Social in 2026: The year that was",
+   "link": "https://www.zoho.com/blog/social/zoho-social-in-2026.html",
+   "source": "zoho-blog",
+   "topic": "small-business-it",
+   "category": "launch",
+   "date": "2026-12-30T11:07:01.000Z",
+   "updated": null,
+   "summary": "2026 has been a year of making social media management more connected, flexible, and efficient. From welcoming new social networks to improving everyday publishing and engagement workflows, we've continued to build on what matters to businesses, agencies, and social media professionals.This year, we",
+   "first": "2026-12-31T06:44:00.584Z",
+   "score": 2,
+   "reasons": [
+    "+2 launch \"introduced\""
+   ],
+   "status": "below",
+   "hash": "ccc887c0"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64293": {
+   "title": "Result of the Overnight Variable Rate Repo (VRR) auction held on December 31, 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64293",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-31T11:25:00.000Z",
+   "updated": null,
+   "summary": "Tenor 1-day Notified Amount (in ₹ crore) 50,000 Total amount of bids received (in ₹ crore) 42,060 Amount allotted (in ₹ crore) 42,060 Cut off Rate (%) 6.02 Weighted Average Rate (%) 6.11 Partial Allotment Percentage of bids received at cut off rate (%) NA Ajit Prasad Deputy General Manager (Communic",
+   "first": "2026-12-31T06:44:00.584Z",
+   "score": -1,
+   "reasons": [
+    "-1 source rbi-press"
+   ],
+   "status": "below",
+   "hash": "87131a03"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64292": {
+   "title": "Underwriting Auction for sale of Government Securities for ₹36,000 crore on January 01, 2027",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64292",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-31T11:10:00.000Z",
+   "updated": null,
+   "summary": "Government of India has announced the sale (re-issue) of Government Securities, as detailed below, through auction to be held on January 01, 2027 (Friday). As per the extant scheme of underwriting commitment notified on November 14, 2007, the amounts of Minimum Underwriting Commitment (MUC) and the ",
+   "first": "2026-12-31T06:44:00.584Z",
+   "score": 0,
+   "reasons": [
+    "-1 source rbi-press",
+    "+1 plans/price/availability \"₹3\""
+   ],
+   "status": "below",
+   "hash": "bac4e4fe"
   }
  },
  "devices": {
