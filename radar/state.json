@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-31T08:44:04.040Z",
+ "lastScan": "2026-12-31T09:43:59.679Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -2364,31 +2364,6 @@
    "attempts": 1,
    "slug": "smtp-auth-basic-auth-january-2027-exemption-check",
    "resultAt": "2026-12-18T19:28:45.842Z"
-  },
-  "https://geekwire.com/2026/microsoft-says-its-own-security-scan-set-off-sundays-azure-storage-outage": {
-   "title": "Microsoft says an internal security scan triggered a dormant bug that caused Sunday's Azure outage, disrupting flights, school software, and business apps",
-   "link": "https://www.geekwire.com/2026/microsoft-says-its-own-security-scan-set-off-sundays-azure-storage-outage/",
-   "source": "techmeme",
-   "topic": "microsoft-365",
-   "category": "outage",
-   "date": "2026-12-17T08:50:02.000Z",
-   "updated": null,
-   "summary": "An internal Microsoft security scan led to the Azure outage that disrupted flights, school software and business apps on Sunday …",
-   "first": "2026-12-17T09:11:03.240Z",
-   "score": 9,
-   "reasons": [
-    "+6 outage \"outage\"",
-    "+3 major platform (microsoft)",
-    "backlog saas-outage-plan-small-business-microsoft-365-jira-slack-down-one-page-us",
-    "covered by /blog/azure-storage-outage-december-2026-what-to-do"
-   ],
-   "status": "duplicate",
-   "hash": "e0bcf6ca",
-   "families": [
-    "microsoft"
-   ],
-   "backlog": "saas-outage-plan-small-business-microsoft-365-jira-slack-down-one-page-us",
-   "post": "azure-storage-outage-december-2026-what-to-do"
   },
   "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html": {
    "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
@@ -8497,6 +8472,148 @@
    ],
    "status": "duplicate",
    "hash": "1ccb7b73",
+   "families": [
+    "icici"
+   ]
+  },
+  "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html": {
+   "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+   "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2026-12-31T08:51:31.000Z",
+   "updated": null,
+   "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter. There",
+   "first": "2026-12-31T09:43:59.679Z",
+   "score": 8,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"breach\"",
+    "+3 major platform (google)",
+    "+1 user data or credentials exposed"
+   ],
+   "status": "below",
+   "hash": "2a642dc1"
+  },
+  "https://news.samsung.com/in/samsung-to-showcase-c-lab-startups-at-ces-2027": {
+   "title": "Samsung To Showcase C-Lab Startups at CES 2027",
+   "link": "https://news.samsung.com/in/samsung-to-showcase-c-lab-startups-at-ces-2027",
+   "source": "samsung-india",
+   "topic": "mobiles",
+   "category": "launch",
+   "date": "2026-12-31T12:05:38.000Z",
+   "updated": null,
+   "summary": "Samsung Electronics today announced that it will operate a C-Lab exhibition at CES® 2027, taking place Jan. 6–9 in Las Vegas, to support the global expansion of startups nurtured through its C-Lab programs. The C-Lab exhibition at Eureka Park in Venetian Expo Hall G will feature 15 startups showcasi",
+   "first": "2026-12-31T09:43:59.679Z",
+   "score": 1,
+   "reasons": [
+    "+1 also on samsung-global"
+   ],
+   "status": "below",
+   "hash": "a562abfe"
+  },
+  "https://news.samsung.com/in/samsung-to-showcase-new-odyssey-gaming-monitor-lineup-at-ces-2027": {
+   "title": "Samsung To Showcase New Odyssey Gaming Monitor Lineup at CES 2027",
+   "link": "https://news.samsung.com/in/samsung-to-showcase-new-odyssey-gaming-monitor-lineup-at-ces-2027",
+   "source": "samsung-india",
+   "topic": "mobiles",
+   "category": "launch",
+   "date": "2026-12-31T12:02:55.000Z",
+   "updated": null,
+   "summary": "Samsung Electronics today announced that it will showcase its 2027 Odyssey gaming monitor lineup, featuring six models designed for a wide range of games and play styles, at CES® 2027. The lineup includes the 57-inch Odyssey Neo G9 and the 45-inch Odyssey OLED G9, as well as the 49-inch Odyssey OLED",
+   "first": "2026-12-31T09:43:59.679Z",
+   "score": 1,
+   "reasons": [
+    "+1 also on samsung-global"
+   ],
+   "status": "below",
+   "hash": "b7d241c7"
+  },
+  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64295": {
+   "title": "Foreign Direct Investment – Digitisation and Retrieval of Old Records",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64295",
+   "source": "rbi-press",
+   "topic": "online-safety",
+   "category": "launch",
+   "date": "2026-12-31T14:25:00.000Z",
+   "updated": null,
+   "summary": "Indian Companies receiving Foreign Direct Investment (FDI) are required to report the same on the FIRMS (Foreign Investment Reporting and Management System) Portal of the Reserve Bank of India through FC-GPR (Foreign Currency Gross Provisional Return) form. The FIRMS Portal was implemented and made ",
+   "first": "2026-12-31T09:43:59.679Z",
+   "score": 2,
+   "reasons": [
+    "-1 source rbi-press",
+    "+2 launch \"available in\"",
+    "+1 plans/price/availability \"India\""
+   ],
+   "status": "below",
+   "hash": "80dd9870"
+  },
+  "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOc2N5SEw3cWo1NndmNUxheUtBdG95MFpoZTZtWS1qNEJQYmpYUWJEZmMyTXRkUVh6aWpXOGZyY0hocGkzY1Axa2VpWTFHNnFXeGRBNmJwNDNMVDdFb2Q5ZC1VOHUyTFpnSU9XOWtxQlBfc3RKNzkwb0FrNjVyVE04VHd5RzNUandPUUZqa1EzOUQ0NkpIM3c0MVZ6TzlLZkU4eGFkNnAtUjQzRzM2UG80OG1WVFp2Q3g0MTlBMm5YLWp4LTdpeEd2YlRIWE1BSkpkSk1TWVY5cXBpLUFBSGZ0X3AtbTN4VFJ5dHdvNTNydTAzZmxE?oc=5": {
+   "title": "ICICI Bank outage: Customers report iMobile app and online banking issues",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOc2N5SEw3cWo1NndmNUxheUtBdG95MFpoZTZtWS1qNEJQYmpYUWJEZmMyTXRkUVh6aWpXOGZyY0hocGkzY1Axa2VpWTFHNnFXeGRBNmJwNDNMVDdFb2Q5ZC1VOHUyTFpnSU9XOWtxQlBfc3RKNzkwb0FrNjVyVE04VHd5RzNUandPUUZqa1EzOUQ0NkpIM3c0MVZ6TzlLZkU4eGFkNnAtUjQzRzM2UG80OG1WVFp2Q3g0MTlBMm5YLWp4LTdpeEd2YlRIWE1BSkpkSk1TWVY5cXBpLUFBSGZ0X3AtbTN4VFJ5dHdvNTNydTAzZmxE?oc=5",
+   "source": "gnews-infra",
+   "topic": "online-safety",
+   "category": "outage",
+   "date": "2026-12-31T09:14:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-31T09:43:59.679Z",
+   "score": 9,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"outage\"",
+    "+3 major platform (icici)",
+    "+1 autocomplete (9)"
+   ],
+   "status": "below",
+   "hash": "d79aabc6",
+   "families": [
+    "icici"
+   ]
+  },
+  "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaW9jM2RtLVpINHFvRTJnSU1XbW5mTmd6cGljSXRlalh4SVJRaVpoa1dleklLOGFkbDFUU1FlM3VWU0V6dWRNalZWMl9kMDk2VVpFWm5zS2cwemRHdmRRam5naU5YZlVhV3cxM3hycUwyU2lhb3ppNC0wVFVWUm1sQkJmM0FweHRTQWlkV2hxb0tqVU5XZWMtZy1xOHRzck81Sk1YQ0JrMjFPZmFRdUJQdURvUDhoSnI2UHpWWU9PWnp1aHZBNXJ3Wk14VWVRblplWEJPcEdQUdIB3wFBVV95cUxPcURHU0lMUnRKbExNVDdjY2lGZF91MTF1dHBIVGJlSHhxSVk5c2JMSkpvVnBYSVRCbGVYa29rVGhkSlo0bXVhRnJGV1JEaHRYa2lFODNHSTBYaUVJZkZ3clVVZW5kdUw1Tmxzb0JRcVFmTnRtMUdKMXNIS2RwSFdyUmVTWl9SaU4wTUl2YkpUeHNzWnBPM2VzMW55Yjl4a1BxR2FFU0U0NTRKVEFsbm90ZHlaN1lQYU9aQ01aZ1JRbmVRdlppS3k0UG8ybTFkc1BPaGtwT1MzNHpjT1hyVkZN?oc=5": {
+   "title": "ICICI Bank Outage: App Services Hit, Cyberattack Suspected. What We Know",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaW9jM2RtLVpINHFvRTJnSU1XbW5mTmd6cGljSXRlalh4SVJRaVpoa1dleklLOGFkbDFUU1FlM3VWU0V6dWRNalZWMl9kMDk2VVpFWm5zS2cwemRHdmRRam5naU5YZlVhV3cxM3hycUwyU2lhb3ppNC0wVFVWUm1sQkJmM0FweHRTQWlkV2hxb0tqVU5XZWMtZy1xOHRzck81Sk1YQ0JrMjFPZmFRdUJQdURvUDhoSnI2UHpWWU9PWnp1aHZBNXJ3Wk14VWVRblplWEJPcEdQUdIB3wFBVV95cUxPcURHU0lMUnRKbExNVDdjY2lGZF91MTF1dHBIVGJlSHhxSVk5c2JMSkpvVnBYSVRCbGVYa29rVGhkSlo0bXVhRnJGV1JEaHRYa2lFODNHSTBYaUVJZkZ3clVVZW5kdUw1Tmxzb0JRcVFmTnRtMUdKMXNIS2RwSFdyUmVTWl9SaU4wTUl2YkpUeHNzWnBPM2VzMW55Yjl4a1BxR2FFU0U0NTRKVEFsbm90ZHlaN1lQYU9aQ01aZ1JRbmVRdlppS3k0UG8ybTFkc1BPaGtwT1MzNHpjT1hyVkZN?oc=5",
+   "source": "gnews-infra",
+   "topic": "online-safety",
+   "category": "outage",
+   "date": "2026-12-31T09:09:27.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-31T09:43:59.679Z",
+   "score": 8,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"Outage\"",
+    "+3 major platform (icici)",
+    "same outage as \"ICICI Bank outage: Customers report iMobile app and online b\""
+   ],
+   "status": "duplicate",
+   "hash": "99f996e9",
+   "families": [
+    "icici"
+   ]
+  },
+  "https://news.google.com/rss/articles/CBMihgJBVV95cUxQU1RTLXFnSnptNnhmeGVVSHFsSUZDcFRKb1pQUG9LNnFsVE15ZWY2OUVUeDNJRTVXNm9wTFhBTzVkQVlxSGtMbnFxUUpvTW5HY0VGamZZRHZ0TC1GeTBYY3lEdlM2UVJBcmd4UnNOQWF1NkFqNlFobnpweUw1b3RVaTNlU2gyQ2NKMlY5bDFHT3BibGtaZ1Awal83dVNqS2FTa1RpcTl4T3dKN01td2FMQ19oMk9SdjMwek9WYjZFTWIxUlpGY1pfR3VJQmprRE9GWVdYLUhxM0QybTdCRHJxQmRHcDJaeE1qTWJ6MjA5VzNocUtLZFppOWhnVVJlZWpLcS1qZWhR0gGGAkFVX3lxTFBTVFMtcWdKem02eGZ4ZVVIcWxJRkNwVEpvWlBQb0s2cWxUTXllZjY5RVR4M0lFNVc2b3BMWEFPNWRBWXFIa0xucXFRSm9NbkdjRUZqZllEdnRMLUZ5MFhjeUR2UzZRUkFyZ3hSc05BYXU2QWo2UWhuenB5TDVvdFVpM2VTaDJDY0oyVjlsMUdPcGJsa1pnUDBqXzd1U2pLYVNrVGlxOXhPd0o3TW13YUxDX2gyT1J2MzB6T1ZiNkVNYjFSWkZjWl9HdUlCamtET0ZZV1gtSHEzRDJtN0JEcnFCZEdwMlp4TWpNYnoyMDlXM2hxS0tkWmk5aGdVUmVlaktxLWplaFE?oc=5": {
+   "title": "ICICI Bank services down: Multiple customers face issues with online banking facility",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQU1RTLXFnSnptNnhmeGVVSHFsSUZDcFRKb1pQUG9LNnFsVE15ZWY2OUVUeDNJRTVXNm9wTFhBTzVkQVlxSGtMbnFxUUpvTW5HY0VGamZZRHZ0TC1GeTBYY3lEdlM2UVJBcmd4UnNOQWF1NkFqNlFobnpweUw1b3RVaTNlU2gyQ2NKMlY5bDFHT3BibGtaZ1Awal83dVNqS2FTa1RpcTl4T3dKN01td2FMQ19oMk9SdjMwek9WYjZFTWIxUlpGY1pfR3VJQmprRE9GWVdYLUhxM0QybTdCRHJxQmRHcDJaeE1qTWJ6MjA5VzNocUtLZFppOWhnVVJlZWpLcS1qZWhR0gGGAkFVX3lxTFBTVFMtcWdKem02eGZ4ZVVIcWxJRkNwVEpvWlBQb0s2cWxUTXllZjY5RVR4M0lFNVc2b3BMWEFPNWRBWXFIa0xucXFRSm9NbkdjRUZqZllEdnRMLUZ5MFhjeUR2UzZRUkFyZ3hSc05BYXU2QWo2UWhuenB5TDVvdFVpM2VTaDJDY0oyVjlsMUdPcGJsa1pnUDBqXzd1U2pLYVNrVGlxOXhPd0o3TW13YUxDX2gyT1J2MzB6T1ZiNkVNYjFSWkZjWl9HdUlCamtET0ZZV1gtSHEzRDJtN0JEcnFCZEdwMlp4TWpNYnoyMDlXM2hxS0tkWmk5aGdVUmVlaktxLWplaFE?oc=5",
+   "source": "gnews-infra",
+   "topic": "online-safety",
+   "category": "outage",
+   "date": "2026-12-31T07:22:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2026-12-31T09:43:59.679Z",
+   "score": 8,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"services down\"",
+    "+3 major platform (icici)",
+    "same outage as \"ICICI Bank outage: Customers report iMobile app and online b\""
+   ],
+   "status": "duplicate",
+   "hash": "76328794",
    "families": [
     "icici"
    ]

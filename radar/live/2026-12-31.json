@@ -2,7 +2,7 @@
  "date": "2026-12-31",
  "title": "Tech news today, 31 December 2026",
  "published": "2026-12-30T18:44:18.766Z",
- "updated": "2026-12-31T08:44:04.040Z",
+ "updated": "2026-12-31T09:43:59.679Z",
  "items": [
   {
    "id": "ae1fbb34",
@@ -178,7 +178,10 @@
    "also": [
     "LinkedIn",
     "CNBC TV18",
-    "The Sunday Guardian"
+    "The Sunday Guardian",
+    "Mid-Day",
+    "NDTV",
+    "The Economic Times"
    ],
    "post": null,
    "device": null,
@@ -245,7 +248,93 @@
    "ai": null,
    "score": 3,
    "story": null
+  },
+  {
+   "id": "600285eb",
+   "key": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64295",
+   "time": "2026-12-31T09:43:59.679Z",
+   "seen": "2026-12-31T09:43:59.679Z",
+   "kind": "launch",
+   "tier": 2,
+   "headline": "Foreign Direct Investment – Digitisation and Retrieval of Old Records",
+   "summary": "Indian Companies receiving Foreign Direct Investment (FDI) are required to report the same on the FIRMS (Foreign Investment Reporting and Management System) Portal of the Reserve Bank of India through FC-GPR (Foreign Currency Gross Provisional Return) form. The FIRMS Portal was implemented and made available for use in 2018 and therefore, data pertaining to the period prior to 2018 was not available in an easily retrievable digitized format. 2. As announced in the Statement on Developmental and Regulatory Policies released along with Monetary Policy Statement on December 04, 2026 , the Reserve Bank of India has digitized the physical acknowledgement records of FC-GPR forms filed from June 1,",
+   "lines": [
+    "Indian companies that receive foreign direct investment must report it on the Reserve Bank of India's FIRMS Portal using the FC-GPR form.",
+    "The FIRMS Portal went live in 2018, so earlier data was not in an easily retrievable digital format.",
+    "The Reserve Bank of India has digitized physical acknowledgement records of FC-GPR forms filed from June 1, as announced in its December 04, 2026 policy statement.",
+    "For finance and compliance teams, this makes older foreign investment filings from before the portal existed easier to retrieve."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "Reserve Bank of India press releases",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64295"
+   },
+   "sourceId": "rbi-press",
+   "sourceMax": 3,
+   "reported": false,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
+  },
+  {
+   "id": "15855eda",
+   "key": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+   "time": "2026-12-31T08:51:31.000Z",
+   "seen": "2026-12-31T09:43:59.679Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+   "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter. There is no evidence that the incident had any material impact, with no source code, customer or",
+   "lines": [
+    "Reported by The Hacker News: Anthropic said it was unsuccessfully targeted by a cyber attack similar to a recent incident Google disclosed this week.",
+    "Anthropic detected and blocked the attempts to breach its systems, according to Reuters, which cited a person familiar with the matter.",
+    "The company said there is no evidence the incident had any material impact."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 8,
+   "story": null
+  },
+  {
+   "id": "4c9ce9fc",
+   "key": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+   "time": "2026-12-31T08:48:35.000Z",
+   "seen": "2026-12-31T09:43:59.679Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The Trellix HX Console flaws added to the KEV catalog are listed below - CVE-2026-107101 (CVSS score: 9.2) - An",
+   "lines": [
+    "Reported by The Hacker News: On Wednesday, CISA added eight security flaws in Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities catalog.",
+    "CISA cited evidence of active exploitation of the flaws.",
+    "IT teams running these products should review whether the flaws apply to their environments and prioritize patching."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "8 technology updates from official sources, updated hourly: OpenAI, Apple, and others are set to launch new AI-powered devices in 2027, with AI gadgets expected to feature prominently at CES 2027; ICICI Bank outage disrupts app and online banking access; Zoho Confirms Hackers Stole Customer Data Aft"
+ "description": "11 technology updates from official sources, updated hourly: OpenAI, Apple, and others are set to launch new AI-powered devices in 2027, with AI gadgets expected to feature prominently at CES 2027; ICICI Bank outage disrupts app and online banking access; Anthropic Also Faced Cyberattack Similar to "
 }
