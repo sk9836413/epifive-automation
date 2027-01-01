@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2027-01-01T18:44:06.334Z",
+ "lastScan": "2027-01-01T19:11:10.247Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -7925,7 +7925,7 @@
     "+3 major platform (icici)",
     "+3 trending \"icici bank holidays 2027\", autocomplete (10)"
    ],
-   "status": "writing",
+   "status": "skipped",
    "hash": "a849c451",
    "families": [
     "icici"
@@ -7933,7 +7933,9 @@
    "kind": "new",
    "extra": false,
    "taskAt": "2027-01-01T18:44:06.334Z",
-   "attempts": 1
+   "attempts": 1,
+   "resultAt": "2027-01-01T18:45:27.690Z",
+   "skipReason": "RADAR-SKIP: ICICI Bank outage was on 31 Dec 2026 and is already over by 2 Jan; no bank status source or restoration statement could be opened, only news reports (no ongoing outage to write up)"
   },
   "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zTHQ3TEhJYjFsZkgtaEc1QXdmOTV3UDFZYnltX3JDZUdOSWI0Z0ZDaWs5b0VpUG1LQmJZeGZXV1pnV1VKTGkwaGExQnlqTG94cEVpNHUzc0xIVUtmMGMyZU82SHZkUldFUFZUM09UMA?oc=5": {
    "title": "ICICI Bank Outage Not Linked to Cyberattack: What Customers Need to Know About the Digital Service Disruption",
