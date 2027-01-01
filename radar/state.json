@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2027-01-01T11:09:55.633Z",
+ "lastScan": "2027-01-01T11:43:58.424Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -2419,26 +2419,6 @@
    "attempts": 1,
    "slug": "sonicwall-sma1000-auth-bypass-cve-2026-152654-patch",
    "resultAt": "2026-12-18T18:53:49.419Z"
-  },
-  "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html": {
-   "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-   "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-18T11:13:35.000Z",
-   "updated": null,
-   "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip IP-based access rules",
-   "first": "2026-12-18T11:15:36.387Z",
-   "score": 7,
-   "reasons": [
-    "+1 source thn",
-    "+2 vulnerability \"Vulnerabilities\"",
-    "+2 user action \"Patches\"",
-    "+2 corroborated by bleepingcomputer (apache)"
-   ],
-   "status": "below",
-   "hash": "c277d4ce"
   },
   "https://bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks": {
    "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
@@ -8574,6 +8554,69 @@
    ],
    "status": "duplicate",
    "hash": "a677dfc4",
+   "families": [
+    "icici"
+   ]
+  },
+  "https://manageengine.com/blog/general/top-tips-5-tech-habits-to-start-the-year-right.html": {
+   "title": "Top tips: 5 tech habits to start the year right",
+   "link": "https://www.manageengine.com/blog/general/top-tips-5-tech-habits-to-start-the-year-right.html",
+   "source": "manageengine-blog",
+   "topic": "security-identity",
+   "category": "launch",
+   "date": "2026-12-31T22:30:00.000Z",
+   "updated": null,
+   "summary": "Top tips is a weekly column where we highlight what's trending in the tech world and list practical ways to explore these trends. This week, we're starting the new year with five small tech habits that can make your digital life a little safer, tidier, and easier to manage.A new year usually comes w",
+   "first": "2027-01-01T11:43:58.424Z",
+   "score": -2,
+   "reasons": [
+    "-2 source manageengine-blog"
+   ],
+   "status": "below",
+   "hash": "d5a90d2c"
+  },
+  "https://news.google.com/rss/articles/CBMiswJBVV95cUxQanR5X01zSU96cVMxUjlwV2tUVEVZY25CcGNhcWFNUE5CMlNFRTlrTld5eVQ5NmFpbEVwdUtCQkFCd3cwUEJsYUNKR2gzWmRuYU5KRjU2X1BVeXN4SzRWRXJmVG9BdF9aY3hYYlI4NnpMZTk0ZUhLM3VYeXI0VnpTZzlyZ0Vock5aTDJwbGpISXFubWxiWHh1Vm5oeTJtOEZwZFAyRUN0ejJKV3ZOTDJUUTF1bUlub1ZpUHQ3VjNMdXB4OXVOMS00ZDZNbTZqcXZiVGdTcTVLclZkejBqMXRaNXNodktRR1FfYWlUUGhvWGlxeC0zSEx2b2xxSGNQcnotazh3R05SUUItV1hycGU3djY0OXNuVGgyS0wwbDFkQm9LSkZGMk81RHRLblNrWGVualpJ0gG4AkFVX3lxTFBMTlR1SGczNThCeFZ4c1hzOWY1Rlc4WjBrSWlsQXEtNU5lcm9nMlFSSGtzaUJocUhrejkzQ08tckVSTUZ6VGhIOFRURUxmOHVlclBCeDZGT1RnTERQNTJLeTVfWk1neFl6Unl2b3hCcjIySmc0aG0xM3VjQlRvbmdPQjlKZEpqS3JqRFhvRlc5Wm1FU1E5VTRoT1JFcnVZYUQtMzVmTG1hR29MYjVCZzV1WXQ1elFoQU1zZ3NNOWNwN2YxM0dqZDIyLWNrZTNYallZYXRmMm9DNGRnVzlubjEza3ktSGM1b3p6a25nRWR2Q0l2WnpvdlB3SUtJZ2NyLTk5dnRBSHJ2VVJJeW5uSUJSQkVnckxzek1sN2FpX0djaU5tYUtGNUZ2b1Y5a2UyTHp3bFFkOUZ1dw?oc=5": {
+   "title": "ICICI Bank says digital banking ‘fully functional’ after hours-long outage that left many customers unabl",
+   "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQanR5X01zSU96cVMxUjlwV2tUVEVZY25CcGNhcWFNUE5CMlNFRTlrTld5eVQ5NmFpbEVwdUtCQkFCd3cwUEJsYUNKR2gzWmRuYU5KRjU2X1BVeXN4SzRWRXJmVG9BdF9aY3hYYlI4NnpMZTk0ZUhLM3VYeXI0VnpTZzlyZ0Vock5aTDJwbGpISXFubWxiWHh1Vm5oeTJtOEZwZFAyRUN0ejJKV3ZOTDJUUTF1bUlub1ZpUHQ3VjNMdXB4OXVOMS00ZDZNbTZqcXZiVGdTcTVLclZkejBqMXRaNXNodktRR1FfYWlUUGhvWGlxeC0zSEx2b2xxSGNQcnotazh3R05SUUItV1hycGU3djY0OXNuVGgyS0wwbDFkQm9LSkZGMk81RHRLblNrWGVualpJ0gG4AkFVX3lxTFBMTlR1SGczNThCeFZ4c1hzOWY1Rlc4WjBrSWlsQXEtNU5lcm9nMlFSSGtzaUJocUhrejkzQ08tckVSTUZ6VGhIOFRURUxmOHVlclBCeDZGT1RnTERQNTJLeTVfWk1neFl6Unl2b3hCcjIySmc0aG0xM3VjQlRvbmdPQjlKZEpqS3JqRFhvRlc5Wm1FU1E5VTRoT1JFcnVZYUQtMzVmTG1hR29MYjVCZzV1WXQ1elFoQU1zZ3NNOWNwN2YxM0dqZDIyLWNrZTNYallZYXRmMm9DNGRnVzlubjEza3ktSGM1b3p6a25nRWR2Q0l2WnpvdlB3SUtJZ2NyLTk5dnRBSHJ2VVJJeW5uSUJSQkVnckxzek1sN2FpX0djaU5tYUtGNUZ2b1Y5a2UyTHp3bFFkOUZ1dw?oc=5",
+   "source": "gnews-infra",
+   "topic": "online-safety",
+   "category": "outage",
+   "date": "2027-01-01T04:53:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2027-01-01T11:43:58.424Z",
+   "score": 8,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"outage\"",
+    "+3 major platform (icici)",
+    "same outage as \"ICICI Bank faces outage\""
+   ],
+   "status": "duplicate",
+   "hash": "fc090f61",
+   "families": [
+    "icici"
+   ]
+  },
+  "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzVkEtaTM0VzJjN3lXZ21ERG8xVzVVaXhYcVhnUHY4Q0hNU1FKbHlBLW5zdmRLNmJxOGVrR2N6eExXMHRFZURRQ2dNMHNMOWQ5WlpVbTUwbzQzczFSczloaHNoZVg0aW9pZEY5SGE4elNFaFNo?oc=5": {
+   "title": "ICICI Bank Customers Face Payment Failures as Digital Banking Services Disrupted",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzVkEtaTM0VzJjN3lXZ21ERG8xVzVVaXhYcVhnUHY4Q0hNU1FKbHlBLW5zdmRLNmJxOGVrR2N6eExXMHRFZURRQ2dNMHNMOWQ5WlpVbTUwbzQzczFSczloaHNoZVg0aW9pZEY5SGE4elNFaFNo?oc=5",
+   "source": "gnews-infra",
+   "topic": "online-safety",
+   "category": "outage",
+   "date": "2027-01-01T06:00:26.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2027-01-01T11:43:58.424Z",
+   "score": 6,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+4 outage \"Disrupted\"",
+    "+3 major platform (icici)",
+    "same outage as \"ICICI Bank faces outage\""
+   ],
+   "status": "duplicate",
+   "hash": "a9ef1351",
    "families": [
     "icici"
    ]
