@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2027-01-01T21:43:58.239Z",
+ "lastScan": "2027-01-01T22:11:38.276Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -2447,55 +2447,6 @@
    "slug": "copilot-researcher-report-viewer-retirement-export",
    "resultAt": "2026-12-19T20:30:47.023Z"
   },
-  "https://mc.merill.net/message/MC1598761": {
-   "title": "MC1598761: Power Platform - Auto-claim policy for Power Apps Premium will apply to apps running on Copilot Managed Runtime",
-   "link": "https://mc.merill.net/message/MC1598761",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-18T20:27:40.000Z",
-   "updated": null,
-   "summary": "We are announcing the ability to use the auto-claim policy for Power Apps Premium with apps running on Copilot Managed Runtime. This feature will begin deploying on February 1, 2027, and will reach general availability worldwide a few weeks later. How does this affect me? When enabled in the Microso",
-   "first": "2026-12-18T21:44:23.367Z",
-   "score": 6,
-   "reasons": [
-    "-2 source mc-merill",
-    "+4 niche (copilot, microsoft 365)",
-    "+2 launch \"general availability\"",
-    "+2 user steps \"claim\""
-   ],
-   "status": "below",
-   "hash": "d181a1e"
-  },
-  "https://thenewstack.io/meta-muse-glimmer-1-5-local": {
-   "title": "Meta unveils Muse Glimmer 1.5, a dense 30B open-weight model that it says is competitive with Haiku 5.5, and releases muse-inference, a local inference engine",
-   "link": "https://thenewstack.io/meta-muse-glimmer-1-5-local/",
-   "source": "techmeme",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-18T21:36:07.000Z",
-   "summary": "On Friday, Meta launched Muse Glimmer 1.5, a new dense 30B open-weight model that easily outperforms recent Chinese models in its class …",
-   "first": "2026-12-18T21:44:23.367Z",
-   "score": 11,
-   "reasons": [
-    "+1 trending: Techmeme top headline, no reputable outlet named"
-   ],
-   "trending": {
-    "key": "milestone:meta",
-    "titles": [
-     "Meta unveils Muse Glimmer 1.5, a dense 30B open-weight model that it says is competitive with Haiku 5.5, and releases muse-inference, a local inference engine"
-    ],
-    "links": [
-     "https://thenewstack.io/meta-muse-glimmer-1-5-local/"
-    ],
-    "outlets": [],
-    "techmeme": true
-   },
-   "trendDay": "2026-12-19",
-   "hash": "4c13c9a1",
-   "status": "parked",
-   "parkedAt": "2026-12-18T21:44:23.367Z"
-  },
   "https://bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients": {
    "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
    "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
@@ -4738,43 +4689,6 @@
    ],
    "status": "below",
    "hash": "6292c3b5"
-  },
-  "https://intel.com/content/www/us/en/newsroom/news/client-computing/the-best-employee-experiences-start-with-technology-that-works-together.html": {
-   "title": "Best Experiences Start with Technology That Works",
-   "link": "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/the-best-employee-experiences-start-with-technology-that-works-together.html",
-   "source": "intel-newsroom",
-   "topic": "laptops-hardware",
-   "category": "launch",
-   "date": null,
-   "updated": null,
-   "summary": "Client Computing",
-   "first": "2026-12-29T21:44:02.539Z",
-   "score": -1,
-   "reasons": [
-    "-1 source intel-newsroom"
-   ],
-   "status": "below",
-   "hash": "81a9c14c"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-blue-green-encryption-changes": {
-   "title": "Amazon RDS Blue/Green Deployments now support changing database encryption with minimal downtime",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-blue-green-encryption-changes/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-29T17:00:13.000Z",
-   "updated": null,
-   "summary": "Amazon Relational Database Service (Amazon RDS) Blue/Green Deployments now support encrypting the green environment with a different AWS Key Management Service (KMS) key than the blue environment. You can use this to encrypt an unencrypted database with an AWS managed key or a customer managed key, ",
-   "first": "2026-12-29T21:44:02.539Z",
-   "score": 3,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"now support\"",
-    "+2 user steps \"You can\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "c73c8cf7"
   },
   "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org": {
    "title": "Amazon EC2 supports Organizations and OUs in Allowed AMIs",
