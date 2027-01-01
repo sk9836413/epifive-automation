@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2027-01-01T06:09:16.321Z",
+ "lastScan": "2027-01-01T06:43:57.590Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -8528,6 +8528,33 @@
    "reasons": [],
    "status": "below",
    "hash": "f37cd024"
+  },
+  "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html": {
+   "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+   "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2027-01-01T05:47:13.000Z",
+   "updated": null,
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its Known Exploited Vuln",
+   "first": "2027-01-01T06:43:57.590Z",
+   "score": 10,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"flaw\"",
+    "+2 exploited \"Exploited\"",
+    "+2 government alert \"CISA Orders\"",
+    "+2 user action \"Patch\"",
+    "covered by /blog/sonicwall-sma1000-auth-bypass-cve-2026-152654-patch"
+   ],
+   "status": "writing",
+   "hash": "8b2c40f9",
+   "post": "sonicwall-sma1000-auth-bypass-cve-2026-152654-patch",
+   "kind": "update",
+   "extra": false,
+   "taskAt": "2027-01-01T06:43:57.590Z",
+   "attempts": 1
   }
  },
  "devices": {},
