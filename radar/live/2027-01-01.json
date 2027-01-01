@@ -2,7 +2,7 @@
  "date": "2027-01-01",
  "title": "Tech news today, 1 January 2027",
  "published": "2026-12-31T18:43:59.288Z",
- "updated": "2027-01-01T06:43:57.590Z",
+ "updated": "2027-01-01T07:09:22.106Z",
  "items": [
   {
    "id": "efd35ca6",
@@ -144,7 +144,63 @@
    "ai": null,
    "score": 10,
    "story": null
+  },
+  {
+   "id": "3546f62b",
+   "key": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+   "time": "2027-01-01T07:02:29.000Z",
+   "seen": "2027-01-01T07:09:22.106Z",
+   "kind": "security",
+   "tier": 1,
+   "headline": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+   "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials,\" the company said in an advisory.",
+   "lines": [
+    "Reported by The Hacker News: Foxit disclosed that it was the target of a coordinated cyber attack on its systems, including Foxit Admin Console, after reports of mass malicious sign-ins to FoxIT PDF SSO applications.",
+    "Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials, according to the company's advisory.",
+    "IT teams using Foxit integrations with Microsoft Entra may need to revoke app secrets, as the advisory urges."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 11,
+   "story": null
+  },
+  {
+   "id": "8ae965cc",
+   "key": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+   "time": "2027-01-01T06:54:38.000Z",
+   "seen": "2027-01-01T07:09:22.106Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+   "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records and Zap configuration data between March 30 and July 27, 2026. It did not",
+   "lines": [
+    "Reported by The Hacker News: Zapier disclosed a security incident involving customer records and configuration data.",
+    "An unauthorized third party used a Zapier team member's account to access Looker, its analytics tool, and query customer records and Zap configuration data between March 30 and July 27, 2026.",
+    "Business users and IT teams may want to review API keys and access tokens, which the headline says may have been compromised."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 5,
+   "story": null
   }
  ],
- "description": "5 technology updates from official sources, updated hourly: CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation; ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories; Windows Server 2028 Is Here in Preview, and 2027 Is Going to Be B"
+ "description": "7 technology updates from official sources, updated hourly: Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets; CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation; ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomwar"
 }

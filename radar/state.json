@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2027-01-01T06:43:57.590Z",
+ "lastScan": "2027-01-01T07:09:22.106Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -4949,21 +4949,6 @@
     "hdfc"
    ]
   },
-  "https://zoho.com/blog/people/zoho-people-in-2026.html": {
-   "title": "Zoho People in 2026: A look back at the key milestones and moments",
-   "link": "https://www.zoho.com/blog/people/zoho-people-in-2026.html",
-   "source": "zoho-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-28T12:36:22.000Z",
-   "updated": null,
-   "summary": "The world of HR continued to adjust to emerging technologies, AI capabilities, management strategies, and compliance requirements in 2026. HR teams constantly adapted to keep up with changing expectations, without compromising on employee experience.At Zoho People, we've been working to make these t",
-   "first": "2026-12-29T06:44:02.886Z",
-   "score": 0,
-   "reasons": [],
-   "status": "below",
-   "hash": "65052483"
-  },
   "https://bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach": {
    "title": "Citrix discloses breach, urges customers to rotate credentials",
    "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
@@ -8548,13 +8533,83 @@
     "+2 user action \"Patch\"",
     "covered by /blog/sonicwall-sma1000-auth-bypass-cve-2026-152654-patch"
    ],
-   "status": "writing",
+   "status": "skipped",
    "hash": "8b2c40f9",
    "post": "sonicwall-sma1000-auth-bypass-cve-2026-152654-patch",
    "kind": "update",
    "extra": false,
    "taskAt": "2027-01-01T06:43:57.590Z",
+   "attempts": 1,
+   "slug": "sonicwall-sma1000-auth-bypass-cve-2026-152654-patch",
+   "resultAt": "2027-01-01T06:46:17.023Z",
+   "skipReason": "RADAR-SKIP: different incident, not an update to the SonicWall SMA1000 post; CISA KEV HaloPSA CVE-2026-160777 (Halo2Shell) has no post yet and needs its own incident guide (https://thehackernews.com/2"
+  },
+  "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html": {
+   "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+   "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2027-01-01T07:02:29.000Z",
+   "updated": null,
+   "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and a",
+   "first": "2027-01-01T07:09:22.106Z",
+   "score": 11,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"Breach\"",
+    "+3 major platform (entra)",
+    "+2 exploited \"exploited\"",
+    "+2 user action \"Revoke\""
+   ],
+   "status": "writing",
+   "hash": "5a42fdbb",
+   "kind": "new",
+   "extra": true,
+   "taskAt": "2027-01-01T07:09:22.106Z",
    "attempts": 1
+  },
+  "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html": {
+   "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+   "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2027-01-01T06:54:38.000Z",
+   "updated": null,
+   "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query",
+   "first": "2027-01-01T07:09:22.106Z",
+   "score": 5,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"Breach\"",
+    "+1 user data or credentials exposed"
+   ],
+   "status": "below",
+   "hash": "bffd8781"
+  },
+  "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZ2pYV3RoNV9Na1VFTjFLdlpFdmZuNzJvblVzTFFzZ0RJWkRlS3J4UUVyX2N5TFc5NTdHNms4NzFjbmxIQTlKUHdJWmRLamVmOGFYZU1Ka1hvRjZKTTNnOXp5dkpGQ3dLMUg1Mm9JSDF1WU1vVTVaN1pBWUdWYTRXY0tEVTJuSC0yRDhNQ0tRalExYk55RTV3eEFyQ0IzVVRYc1pNc192MWVybXJxYTNBeFlFTDZ3RnYzRFZiNVdvRDljVGdiYjl5SHBSU2dhNEVyU0lsQUFrUWtsZ9IB3wFBVV95cUxNQVZVbmFBY1hYTk5wMl9mS2pKR3Y1ajJUNHg0VjlBSkkxcHdQNmdMV0U5cGRqa2xUYWxfa285Z0ZWYTRtOEo1bW1TZ3FJS3I5bm5SWHlCOHJzWDdjMTFvSFBjeGREZ3o3VWx3czI3NHh4X2k0cmhtN1Z3R0d4MHowdFV6M1JuUFU5RlhkbUdyaHJXUDA3R0xGdjdoWC1aM3pzeTExdFNnNFp2V2hlc0ZjZFdTZVJsV1ZOaUtQVG53UnpsSnpmSVhhSFFmVkkzSkxaWW5GcDBMWU8xaFZkS0dZ?oc=5": {
+   "title": "ICICI Bank restores digital banking services after New Year’s Eve outage, rules out cyber breach",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZ2pYV3RoNV9Na1VFTjFLdlpFdmZuNzJvblVzTFFzZ0RJWkRlS3J4UUVyX2N5TFc5NTdHNms4NzFjbmxIQTlKUHdJWmRLamVmOGFYZU1Ka1hvRjZKTTNnOXp5dkpGQ3dLMUg1Mm9JSDF1WU1vVTVaN1pBWUdWYTRXY0tEVTJuSC0yRDhNQ0tRalExYk55RTV3eEFyQ0IzVVRYc1pNc192MWVybXJxYTNBeFlFTDZ3RnYzRFZiNVdvRDljVGdiYjl5SHBSU2dhNEVyU0lsQUFrUWtsZ9IB3wFBVV95cUxNQVZVbmFBY1hYTk5wMl9mS2pKR3Y1ajJUNHg0VjlBSkkxcHdQNmdMV0U5cGRqa2xUYWxfa285Z0ZWYTRtOEo1bW1TZ3FJS3I5bm5SWHlCOHJzWDdjMTFvSFBjeGREZ3o3VWx3czI3NHh4X2k0cmhtN1Z3R0d4MHowdFV6M1JuUFU5RlhkbUdyaHJXUDA3R0xGdjdoWC1aM3pzeTExdFNnNFp2V2hlc0ZjZFdTZVJsV1ZOaUtQVG53UnpsSnpmSVhhSFFmVkkzSkxaWW5GcDBMWU8xaFZkS0dZ?oc=5",
+   "source": "gnews-infra",
+   "topic": "online-safety",
+   "category": "outage",
+   "date": "2027-01-01T06:53:00.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2027-01-01T07:09:22.106Z",
+   "score": 9,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"outage\"",
+    "+3 major platform (icici)",
+    "+1 autocomplete (10)"
+   ],
+   "status": "below",
+   "hash": "d83f852c",
+   "families": [
+    "icici"
+   ]
   }
  },
  "devices": {},
