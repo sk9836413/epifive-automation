@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2027-01-01T18:11:15.512Z",
+ "lastScan": "2027-01-01T18:44:06.334Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -2420,46 +2420,6 @@
    "slug": "sonicwall-sma1000-auth-bypass-cve-2026-152654-patch",
    "resultAt": "2026-12-18T18:53:49.419Z"
   },
-  "https://claude.com/resources/articles/seven-security-projects-defenders-start-now": {
-   "title": "Seven security projects for defenders to start now",
-   "link": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
-   "source": "claude-articles",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-18T12:00:00.000Z",
-   "updated": null,
-   "summary": "Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.",
-   "first": "2026-12-18T18:16:58.641Z",
-   "score": 7,
-   "reasons": [
-    "+1 source claude-articles",
-    "+3 niche (claude, agents)",
-    "+2 user steps \"you can\"",
-    "+1 plans/price/availability \"plans\""
-   ],
-   "status": "below",
-   "hash": "bbd93ebf"
-  },
-  "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html": {
-   "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-18T17:44:35.000Z",
-   "updated": null,
-   "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabilities is below - CV",
-   "first": "2026-12-18T18:16:58.641Z",
-   "score": 8,
-   "reasons": [
-    "+1 source thn",
-    "+3 incident \"Hackers\"",
-    "+2 exploited \"Hackers Exploit\"",
-    "+2 user action \"mitigate\""
-   ],
-   "status": "below",
-   "hash": "c6d14963"
-  },
   "https://mc.merill.net/message/MC1584662": {
    "title": "MC1584662: Microsoft 365 Copilot: Updates to reading and exporting Researcher reports",
    "link": "https://mc.merill.net/message/MC1584662",
@@ -4794,24 +4754,6 @@
    ],
    "status": "below",
    "hash": "6f6ab83d"
-  },
-  "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026": {
-   "title": "The latest AI news we announced in December 2026",
-   "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
-   "source": "gemini-blog",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-29T15:00:00.000Z",
-   "updated": null,
-   "summary": "Here are Google’s latest AI updates from December 2026",
-   "first": "2026-12-29T18:44:03.660Z",
-   "score": 2,
-   "reasons": [
-    "+1 source gemini-blog",
-    "+1 also on google-keyword"
-   ],
-   "status": "below",
-   "hash": "4ae13be6"
   },
   "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbmlYdkZudWRaVVJNVmxkc1BYaTNNeWZDSjI5MXgtSnplSnktajlsRHZjekVMYVRqR3hybm5xN2hpcDBod3NMWGZiZEl4X0JKZjlFbHNVRFpTV0FEU2dua3RZbFVaQU5PRDdnQ2F0a3pvbmU4TUdPZEU2U0tadXBQTk9DZW1fYXZxX3FTaWl0T0xnNlU1ZF91RlR2MF9oZzJENlN0Q0hBajlCeGw1QWpB?oc=5": {
    "title": "Microsoft 365 Hit by Network Outage, Users Unable to Access Multiple Services",
@@ -7983,11 +7925,15 @@
     "+3 major platform (icici)",
     "+3 trending \"icici bank holidays 2027\", autocomplete (10)"
    ],
-   "status": "queued",
+   "status": "writing",
    "hash": "a849c451",
    "families": [
     "icici"
-   ]
+   ],
+   "kind": "new",
+   "extra": false,
+   "taskAt": "2027-01-01T18:44:06.334Z",
+   "attempts": 1
   },
   "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zTHQ3TEhJYjFsZkgtaEc1QXdmOTV3UDFZYnltX3JDZUdOSWI0Z0ZDaWs5b0VpUG1LQmJZeGZXV1pnV1VKTGkwaGExQnlqTG94cEVpNHUzc0xIVUtmMGMyZU82SHZkUldFUFZUM09UMA?oc=5": {
    "title": "ICICI Bank Outage Not Linked to Cyberattack: What Customers Need to Know About the Digital Service Disruption",
@@ -8187,7 +8133,6 @@
  },
  "devices": {},
  "trendBudget": {
-  "2026-12-25": [],
   "2026-12-26": [
    "Google finds a year-old backdoor in Linux utility Anacron that lets local attack"
   ],
@@ -8203,7 +8148,8 @@
   "2027-01-01": [
    "OpenAI says a bug from June caused the Codex app to send local code changes to i",
    "xAI co-founder Igor Babuschkin's River AI releases River-1-Base, an open-weight "
-  ]
+  ],
+  "2027-01-02": []
  },
  "trends": {
   "security:google|9b7f3cfd": {
