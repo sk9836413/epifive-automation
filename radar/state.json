@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2026-12-31T23:25:06.708Z",
+ "lastScan": "2027-01-01T00:08:40.284Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -8939,6 +8939,46 @@
    ],
    "status": "below",
    "hash": "dd34c295"
+  },
+  "https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions": {
+   "title": "Kubernetes v1.38: Reporting Node Drain Progress",
+   "link": "https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/",
+   "source": "kubernetes-blog",
+   "topic": "ai-engineering",
+   "category": "launch",
+   "date": "2026-12-31T18:30:00.000Z",
+   "updated": null,
+   "summary": "When a Kubernetes administrator runs kubectl drain on a Node, the operation is visible through the command's output. There are also signs that the Node is cordoned and that Pods are being evicted, but there is no clear signal showing when the command completes or whether a drain is in fact ongoing. ",
+   "first": "2027-01-01T00:08:40.284Z",
+   "score": -2,
+   "reasons": [
+    "-2 source kubernetes-blog"
+   ],
+   "status": "below",
+   "hash": "bebb7341"
+  },
+  "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Bdi1nV1p0QU5ZUks5cVhWZU9WalhvWlljM0g0MWxOV2JUVlo2bTZwMkdvUTJDMlRjSHVCTjg0NG9zZGlZbGR4MDVjZ2hpUmV0T0ZhUHJ0bjdVT0lkdWFobDdiU2Y1aGh5SHB5cXU0Wk41aVBtemtqekpSeWZnUQ?oc=5": {
+   "title": "ICICI Bank outage linked to internal technical issue",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Bdi1nV1p0QU5ZUks5cVhWZU9WalhvWlljM0g0MWxOV2JUVlo2bTZwMkdvUTJDMlRjSHVCTjg0NG9zZGlZbGR4MDVjZ2hpUmV0T0ZhUHJ0bjdVT0lkdWFobDdiU2Y1aGh5SHB5cXU0Wk41aVBtemtqekpSeWZnUQ?oc=5",
+   "source": "gnews-infra",
+   "topic": "online-safety",
+   "category": "outage",
+   "date": "2026-12-31T23:49:25.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2027-01-01T00:08:40.284Z",
+   "score": 9,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"outage\"",
+    "+3 major platform (icici)",
+    "+1 autocomplete (9)"
+   ],
+   "status": "below",
+   "hash": "fd943260",
+   "families": [
+    "icici"
+   ]
   }
  },
  "devices": {},
