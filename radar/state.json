@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2027-01-01T16:10:43.731Z",
+ "lastScan": "2027-01-01T16:44:18.887Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -2419,94 +2419,6 @@
    "attempts": 1,
    "slug": "sonicwall-sma1000-auth-bypass-cve-2026-152654-patch",
    "resultAt": "2026-12-18T18:53:49.419Z"
-  },
-  "https://openai.com/index/introducing-gpt-live-1-2": {
-   "title": "Introducing GPT-Live-1.2 with full-duplex video",
-   "link": "https://openai.com/index/introducing-gpt-live-1-2",
-   "source": "openai-news",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-18T08:00:00.000Z",
-   "updated": null,
-   "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-   "first": "2026-12-18T16:16:35.890Z",
-   "score": 10,
-   "reasons": [
-    "+2 source openai-news",
-    "+4 niche (chatgpt, openai)",
-    "+2 launch \"Introducing\"",
-    "+1 launch in the headline",
-    "+1 autocomplete (4)"
-   ],
-   "status": "expired",
-   "hash": "bca5e618"
-  },
-  "https://ai.google.dev/gemini-api/docs/changelog#2026-12-18-gemini-helium-gemini-helium-generally-available-ga": {
-   "title": "Gemini Helium (gemini-helium) generally available (GA)",
-   "link": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-18-gemini-helium-gemini-helium-generally-available-ga",
-   "source": "gemini-api-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-18T12:00:00.000Z",
-   "updated": null,
-   "summary": "Released Gemini Helium (gemini-helium) on both the free and paid tiers in Google AI Studio and the Gemini API (across both the Interactions API and generateContent). Succeeding gemini-4-hydrogen, Helium delivers best-in-class intelligence with speed and efficiency for high-volume workloads, parallel",
-   "first": "2026-12-18T16:16:35.890Z",
-   "score": 5,
-   "reasons": [
-    "+2 niche (gemini)",
-    "+2 launch \"generally available\"",
-    "+1 plans/price/availability \"free\"",
-    "+1 launch in the headline",
-    "-1 in /news 2026-12-04-nginx-windows-boot-autopatch-finesse",
-    "covered by /blog/gemini-api-tool-retrieval-set-up"
-   ],
-   "status": "duplicate",
-   "hash": "e536b797",
-   "news": "2026-12-04-nginx-windows-boot-autopatch-finesse",
-   "post": "gemini-api-tool-retrieval-set-up"
-  },
-  "https://ai.google.dev/gemini-api/docs/changelog#2026-12-18-automatic-auto-video-processing-mode": {
-   "title": "Automatic (AUTO) video processing mode",
-   "link": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-18-automatic-auto-video-processing-mode",
-   "source": "gemini-api-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-18T12:00:00.000Z",
-   "updated": null,
-   "summary": "Added \"auto\" (media_processing=\"AUTO\" on generateContent) video processing so the server routes short clips through static processing and long videos through agentic processing without client-side duration checks. Supported Google GenAI SDK versions default to \"auto\" on gemini-helium, and you can op",
-   "first": "2026-12-18T16:16:35.890Z",
-   "score": 3,
-   "reasons": [
-    "+2 niche (gemini)",
-    "+2 user steps \"you can\"",
-    "-1 in /news 2026-12-04-nginx-windows-boot-autopatch-finesse",
-    "covered by /blog/gemini-api-tool-retrieval-set-up"
-   ],
-   "status": "duplicate",
-   "hash": "208c1075",
-   "news": "2026-12-04-nginx-windows-boot-autopatch-finesse",
-   "post": "gemini-api-tool-retrieval-set-up"
-  },
-  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium": {
-   "title": "Introducing Gemini Helium",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-   "source": "gemini-blog",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-18T16:00:00.000Z",
-   "updated": null,
-   "summary": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.",
-   "first": "2026-12-18T16:44:12.601Z",
-   "score": 7,
-   "reasons": [
-    "+1 source gemini-blog",
-    "+2 niche (gemini)",
-    "+2 launch \"Introducing\"",
-    "+1 launch in the headline",
-    "+1 also on deepmind-blog, google-keyword"
-   ],
-   "status": "below",
-   "hash": "7bfed208"
   },
   "https://blog.dropbox.com/topics/company/dropbox-chatgpt-for-marketing": {
    "title": "Take your next campaign from concept to launch with Dropbox in ChatGPT",
