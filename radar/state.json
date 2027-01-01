@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2027-01-01T07:09:22.106Z",
+ "lastScan": "2027-01-01T07:44:00.170Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -2391,26 +2391,6 @@
    "attempts": 1,
    "slug": "wechat-android-zero-click-exploit-update-check",
    "resultAt": "2026-12-18T19:55:41.848Z"
-  },
-  "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html": {
-   "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-18T06:00:54.000Z",
-   "updated": null,
-   "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an af",
-   "first": "2026-12-18T07:14:56.757Z",
-   "score": 8,
-   "reasons": [
-    "+1 source thn",
-    "+3 incident \"Hackers\"",
-    "+2 exploited \"Hackers Exploit\"",
-    "+2 user action \"fixed\""
-   ],
-   "status": "below",
-   "hash": "25b6854e"
   },
   "https://techcommunity.microsoft.com/t5/windows-server-news-and-best/ready-for-january-12-2027-prepare-for-your-windows-server-2016/ba-p/4583435": {
    "title": "Ready for January 12, 2027: Prepare for your Windows Server 2016 End of Support",
@@ -8562,12 +8542,14 @@
     "+2 exploited \"exploited\"",
     "+2 user action \"Revoke\""
    ],
-   "status": "writing",
+   "status": "published",
    "hash": "5a42fdbb",
    "kind": "new",
    "extra": true,
    "taskAt": "2027-01-01T07:09:22.106Z",
-   "attempts": 1
+   "attempts": 1,
+   "slug": "foxit-admin-console-breach-entra-secrets-revoke",
+   "resultAt": "2027-01-01T07:18:33.686Z"
   },
   "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html": {
    "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
@@ -8607,6 +8589,30 @@
    ],
    "status": "below",
    "hash": "d83f852c",
+   "families": [
+    "icici"
+   ]
+  },
+  "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQU2x6QkZTbVJHcWs0N0lSM0lpVUcwVW84WVU3bGFfVW93VEcyNEQ1dEFVV3FfU0tkdFRPUFhjX3NJMDR0ZzlOeEJ5QWNvOF9XRm9nS1lSTVptcnhqOHVTS1hiWW1zanFIVjNQVVJRSkdIRGozTXZXeHJmYW80WHVWZmxneU9FUEJPOUE1X3pqcHJ4X3RMWEY2dlpFQTEwX0N6SDE2eTk0R2Uwdy14QTVMcG1hVTRWSDNBaURFSElmVHlxQWI5Z2d6SWNycmg2QTFGOTJGanlrdFhfMXNuRTZlNGVyZGltQngyZDlDTnBPN1NXSEQxSnBMRkJ1aVlKWnM4QTdqc0pTUk_SAY4CQVVfeXFMTmNyY09nWW1NMVgyUGlTdnhGMno4dEhxb0FpV21wQWxjVkRPODRRVWwxbUlFT1d5NVFqb01waENKdGZ4cnlzbDZvUlNlbU5WWElXYlF6YWMta1pPVmlmTUZrVVdEQThZRS1jZkhZODRURW9zOE9Od0ZWeDRBMlROT0FLdkZ5djZHTzBnMDQ0eGY2eUZmajZEZjVvUU1ZTXl2U1RBbjhGUHZMM00xaTRZcmd5eHNLRFQyZXhUNk5hZkZLRVhXNDdWYWlyTndJTTJIUHdvYUpBSHMxSUR6MDBjUjRGNWFBQXE4VF9SdGZFYUN2N3h0SmJidlI3ZUxHakRVT1M1cVZZZk42ZWM3YVdn?oc=5": {
+   "title": "ICICI Bank outage resolved: iMobile app and digital banking services fully restored after December 31 disruption",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQU2x6QkZTbVJHcWs0N0lSM0lpVUcwVW84WVU3bGFfVW93VEcyNEQ1dEFVV3FfU0tkdFRPUFhjX3NJMDR0ZzlOeEJ5QWNvOF9XRm9nS1lSTVptcnhqOHVTS1hiWW1zanFIVjNQVVJRSkdIRGozTXZXeHJmYW80WHVWZmxneU9FUEJPOUE1X3pqcHJ4X3RMWEY2dlpFQTEwX0N6SDE2eTk0R2Uwdy14QTVMcG1hVTRWSDNBaURFSElmVHlxQWI5Z2d6SWNycmg2QTFGOTJGanlrdFhfMXNuRTZlNGVyZGltQngyZDlDTnBPN1NXSEQxSnBMRkJ1aVlKWnM4QTdqc0pTUk_SAY4CQVVfeXFMTmNyY09nWW1NMVgyUGlTdnhGMno4dEhxb0FpV21wQWxjVkRPODRRVWwxbUlFT1d5NVFqb01waENKdGZ4cnlzbDZvUlNlbU5WWElXYlF6YWMta1pPVmlmTUZrVVdEQThZRS1jZkhZODRURW9zOE9Od0ZWeDRBMlROT0FLdkZ5djZHTzBnMDQ0eGY2eUZmajZEZjVvUU1ZTXl2U1RBbjhGUHZMM00xaTRZcmd5eHNLRFQyZXhUNk5hZkZLRVhXNDdWYWlyTndJTTJIUHdvYUpBSHMxSUR6MDBjUjRGNWFBQXE4VF9SdGZFYUN2N3h0SmJidlI3ZUxHakRVT1M1cVZZZk42ZWM3YVdn?oc=5",
+   "source": "gnews-infra",
+   "topic": "online-safety",
+   "category": "outage",
+   "date": "2027-01-01T07:09:24.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2027-01-01T07:44:00.170Z",
+   "score": 9,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"outage\"",
+    "+3 major platform (icici)",
+    "resolved or retrospective: may update an existing outage guide, never a new one",
+    "+1 autocomplete (9)"
+   ],
+   "status": "below",
+   "hash": "e1fc61c0",
    "families": [
     "icici"
    ]
