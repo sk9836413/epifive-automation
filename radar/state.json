@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2027-01-01T22:44:00.026Z",
+ "lastScan": "2027-01-01T23:11:47.545Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -2447,28 +2447,6 @@
    "slug": "copilot-researcher-report-viewer-retirement-export",
    "resultAt": "2026-12-19T20:30:47.023Z"
   },
-  "https://bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients": {
-   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-   "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-18T22:41:27.000Z",
-   "updated": null,
-   "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
-   "first": "2026-12-18T22:44:20.215Z",
-   "score": 9,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+3 incident \"breach\"",
-    "+2 large scale \"2.45 million\"",
-    "+1 user data or credentials exposed",
-    "+1 category (Security, Healthcare)",
-    "+1 autocomplete (8)"
-   ],
-   "status": "below",
-   "hash": "3f0abbab"
-  },
   "https://anthropic.com/news/expanding-safeguards-ai-research": {
    "title": "Expanding our safeguards on AI research",
    "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
@@ -4689,25 +4667,6 @@
    ],
    "status": "below",
    "hash": "6292c3b5"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org": {
-   "title": "Amazon EC2 supports Organizations and OUs in Allowed AMIs",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-29T19:50:00.000Z",
-   "updated": null,
-   "summary": "Amazon EC2 now allows customers to stamp their organization path onto Amazon Machine Images (AMIs), and use that path in Allowed AMIs to allowlist AMIs from an organization or organizational units (OUs). This makes it easy to enforce AMI governance at scale through a single configuration instead of ",
-   "first": "2026-12-29T22:44:00.697Z",
-   "score": 1,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 user steps \"turn on\"",
-    "+1 plans/price/availability \"Region\""
-   ],
-   "status": "below",
-   "hash": "9267c366"
   },
   "https://glibchit.com/": {
    "title": "Researchers detail a now-patched 26-year-old glibc bug that lets local users exploit UTF-7 text encoding to get root on major Linux distros without a password",
