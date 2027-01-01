@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2027-01-01T11:43:58.424Z",
+ "lastScan": "2027-01-01T12:10:08.954Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -2419,27 +2419,6 @@
    "attempts": 1,
    "slug": "sonicwall-sma1000-auth-bypass-cve-2026-152654-patch",
    "resultAt": "2026-12-18T18:53:49.419Z"
-  },
-  "https://bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks": {
-   "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-18T11:24:48.000Z",
-   "updated": null,
-   "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
-   "first": "2026-12-18T11:44:04.840Z",
-   "score": 9,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+3 incident \"zero-day\"",
-    "+2 exploited \"exploited\"",
-    "+2 user action \"patches\"",
-    "+1 category (Security)"
-   ],
-   "status": "below",
-   "hash": "f8dd75c8"
   },
   "https://iru.com/blog/bitlocker-key-escrow": {
    "title": "BitLocker recovery key escrow: your keys are safe with us",
@@ -4960,76 +4939,6 @@
    "families": [
     "whatsapp"
    ]
-  },
-  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64277": {
-   "title": "State Government Securities - Full Auction Result",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64277",
-   "source": "rbi-press",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-12-29T16:50:00.000Z",
-   "updated": null,
-   "summary": "The result of the auction of State Government Securities held on December 29, 2026 is as under: (Amount in ₹ Crore) DELHI SGS 2035 DELHI SGS 2041 GOA SGS 2036* KARNATAKA SGS 2040 Notified Amount 500 1000 100 2000 Tenor Re-issue of 7.95% DELHI SGS 2035 issued on 02-DEC-2026 Re-issue of 8.12% DELHI SG",
-   "first": "2026-12-29T11:44:03.364Z",
-   "score": 0,
-   "reasons": [
-    "-1 source rbi-press",
-    "+1 plans/price/availability \"Price\""
-   ],
-   "status": "below",
-   "hash": "b37d5a0"
-  },
-  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64276": {
-   "title": "RBI issues Amendment Directions for entity-wise Digital Banking Channels Authorisation, Directions, 2025",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64276",
-   "source": "rbi-press",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-12-29T16:25:00.000Z",
-   "updated": null,
-   "summary": "The Reserve Bank has issued the entity-wise Digital Banking Channels Authorisation, Directions, 2025 by consolidating and updating the existing instructions on use of digital channels for providing banking services. 2. In view of the consolidated technological guidelines issued by Department of Supe",
-   "first": "2026-12-29T11:44:03.364Z",
-   "score": 0,
-   "reasons": [
-    "-1 source rbi-press",
-    "+1 plans/price/availability \"India\""
-   ],
-   "status": "below",
-   "hash": "ee846248"
-  },
-  "https://manageengine.com/products/applications_manager/blog/stop-playing-detective-meet-the-addm-map-in-applications-manager.html": {
-   "title": "Stop playing detective: Meet the ADDM Map in Applications Manager",
-   "link": "https://www.manageengine.com/products/applications_manager/blog/stop-playing-detective-meet-the-addm-map-in-applications-manager.html",
-   "source": "manageengine-blog",
-   "topic": "security-identity",
-   "category": "launch",
-   "date": "2026-12-28T22:30:00.000Z",
-   "updated": null,
-   "summary": "It's 2:40pm. The biggest sale of the year is live, and the support channel lights up: \"Checkout is crawling.\"The checkout service talks to an inventory database that tracks stock, an order database that records every purchase, a payment API, and a cloud message queue. Any one of them could be contri",
-   "first": "2026-12-29T11:44:03.364Z",
-   "score": -2,
-   "reasons": [
-    "-2 source manageengine-blog"
-   ],
-   "status": "below",
-   "hash": "a37814ab"
-  },
-  "https://manageengine.com/log-management/blog/aibased-alert-triage-in-log360-cutting-through-the-noise-between-detection-and-decision.html": {
-   "title": "AI-based alert triage in Log360: Cutting through the noise between detection and decision",
-   "link": "https://www.manageengine.com/log-management/blog/aibased-alert-triage-in-log360-cutting-through-the-noise-between-detection-and-decision.html",
-   "source": "manageengine-blog",
-   "topic": "security-identity",
-   "category": "launch",
-   "date": "2026-12-28T17:30:00.000Z",
-   "updated": null,
-   "summary": "AI-based alert triage in Log360: Cutting through the noise between detection and decisionAsk a SOC analyst how the day went and you rarely hear about a sophisticated attack. You often hear about the queue.The queue that never empties. A good share of the analyst's day goes there, and the research ag",
-   "first": "2026-12-29T11:44:03.364Z",
-   "score": -2,
-   "reasons": [
-    "-2 source manageengine-blog"
-   ],
-   "status": "below",
-   "hash": "883f1806"
   },
   "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64278": {
    "title": "RBI invites public comments on the Reserve Bank of India (Non-Banking Financial Companies – Branch Authorisation) Second Amendment Directions",
@@ -8617,6 +8526,29 @@
    ],
    "status": "duplicate",
    "hash": "a9ef1351",
+   "families": [
+    "icici"
+   ]
+  },
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQejhsSFhvdl9ZOU9la19oTVJYZFkyNWtOaTdTU3ZidGpiR09rNkNrcWFrYnk1a3RWc1I4WjRQa29VQldYWjFGdDRyangwWHlVSWZLWjlHUXB2MnlUMUJNNG9mZjF0X05Hdjl0V2JIVENZQVRwQ1V0TzNIR3JHZTNXQ2c0Y3RJRWdPSkZHLXYyeEZlaHV3S1NBRTJDb21KM05nOXplUDd2dFE3VHI3UTA3aTZ5VGk3TnFX0gG-AUFVX3lxTE9pbUlxNkZMWWNtXzk4Qzg5eUlyN0lLSE80bm5GUkVnc1Q5czdKV3ZvVUJaYVA4UzAtRUljTXROVGZtemFvZXlsaXItT1R3UVVXbE9nd3dOdkxfWVVZQjBWbVNPYUtCQ3JVQzdLdmpVVGJfcHlXSFhFb3FpSEZxZHJpV2p0eEJfbS1CbERDRnFpU3N1VWE1NEttZEQzTFBUSTJPbG5NbndyOVhIczk0Zmx6ekV4Z0ZDZzJrc01XLXc?oc=5": {
+   "title": "ICICI Bank faces outage, internet banking, mobile app down",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQejhsSFhvdl9ZOU9la19oTVJYZFkyNWtOaTdTU3ZidGpiR09rNkNrcWFrYnk1a3RWc1I4WjRQa29VQldYWjFGdDRyangwWHlVSWZLWjlHUXB2MnlUMUJNNG9mZjF0X05Hdjl0V2JIVENZQVRwQ1V0TzNIR3JHZTNXQ2c0Y3RJRWdPSkZHLXYyeEZlaHV3S1NBRTJDb21KM05nOXplUDd2dFE3VHI3UTA3aTZ5VGk3TnFX0gG-AUFVX3lxTE9pbUlxNkZMWWNtXzk4Qzg5eUlyN0lLSE80bm5GUkVnc1Q5czdKV3ZvVUJaYVA4UzAtRUljTXROVGZtemFvZXlsaXItT1R3UVVXbE9nd3dOdkxfWVVZQjBWbVNPYUtCQ3JVQzdLdmpVVGJfcHlXSFhFb3FpSEZxZHJpV2p0eEJfbS1CbERDRnFpU3N1VWE1NEttZEQzTFBUSTJPbG5NbndyOVhIczk0Zmx6ekV4Z0ZDZzJrc01XLXc?oc=5",
+   "source": "gnews-infra",
+   "topic": "online-safety",
+   "category": "outage",
+   "date": "2026-12-31T12:17:53.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2027-01-01T12:10:08.954Z",
+   "score": 8,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"outage\"",
+    "+3 major platform (icici)",
+    "same outage as \"ICICI Bank faces outage\""
+   ],
+   "status": "duplicate",
+   "hash": "3681dc1d",
    "families": [
     "icici"
    ]
