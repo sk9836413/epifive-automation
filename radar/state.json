@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2027-01-01T17:10:57.675Z",
+ "lastScan": "2027-01-01T17:43:57.228Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -2419,25 +2419,6 @@
    "attempts": 1,
    "slug": "sonicwall-sma1000-auth-bypass-cve-2026-152654-patch",
    "resultAt": "2026-12-18T18:53:49.419Z"
-  },
-  "https://blog.dropbox.com/topics/company/dropbox-chatgpt-for-marketing": {
-   "title": "Take your next campaign from concept to launch with Dropbox in ChatGPT",
-   "link": "https://blog.dropbox.com/topics/company/dropbox-chatgpt-for-marketing",
-   "source": "dropbox-blog",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-18T17:00:00.000Z",
-   "updated": null,
-   "summary": "Use Dropbox files in ChatGPT to turn past campaign insights into new concepts, on-brand channel drafts, and creative that’s ready to launch.",
-   "first": "2026-12-18T17:16:46.232Z",
-   "score": 6,
-   "reasons": [
-    "+3 niche (chatgpt)",
-    "+2 launch \"launch\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "ae13c3c6"
   },
   "https://openai.com/index/market-beyond-your-means": {
    "title": "Market beyond your means",
@@ -8320,6 +8301,29 @@
    ],
    "status": "below",
    "hash": "54737993"
+  },
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxNa21ONUtPUkdETHM5a2dMTFNPcFhvbi1jRWNLLTdFNmRFWHNTTThQYzVsQ0I1SlpKb2lYNkxWWkVhM3ZQVkFZNDRXdi1jRkd1LUpaQjNkbDZzNjhpUzNoQ3B1a2JnNzBIOWhrRmYtS2VBbUtiUTRoa1RBUkNISFp1STd4eE9leUJnd29NQzl2Q3Roa0xyMTFVWDJEMWlEU0hYX19uaVR0bUxKTDZ5OEtKU2QzZThUWmdGTGFJMG9LZw?oc=5": {
+   "title": "Unexplained 20-hour ICICI Bank outage rattles customers as DDoS error screens fuel speculation",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNa21ONUtPUkdETHM5a2dMTFNPcFhvbi1jRWNLLTdFNmRFWHNTTThQYzVsQ0I1SlpKb2lYNkxWWkVhM3ZQVkFZNDRXdi1jRkd1LUpaQjNkbDZzNjhpUzNoQ3B1a2JnNzBIOWhrRmYtS2VBbUtiUTRoa1RBUkNISFp1STd4eE9leUJnd29NQzl2Q3Roa0xyMTFVWDJEMWlEU0hYX19uaVR0bUxKTDZ5OEtKU2QzZThUWmdGTGFJMG9LZw?oc=5",
+   "source": "gnews-infra",
+   "topic": "online-safety",
+   "category": "outage",
+   "date": "2027-01-01T11:03:05.000Z",
+   "updated": null,
+   "summary": "",
+   "first": "2027-01-01T17:43:57.228Z",
+   "score": 8,
+   "reasons": [
+    "-1 source gnews-infra",
+    "+6 outage \"outage\"",
+    "+3 major platform (icici)",
+    "same outage as \"ICICI Bank faces outage\""
+   ],
+   "status": "duplicate",
+   "hash": "dbc5b8fb",
+   "families": [
+    "icici"
+   ]
   }
  },
  "devices": {},
