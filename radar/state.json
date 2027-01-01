@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2027-01-01T17:43:57.228Z",
+ "lastScan": "2027-01-01T18:11:15.512Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -2420,91 +2420,6 @@
    "slug": "sonicwall-sma1000-auth-bypass-cve-2026-152654-patch",
    "resultAt": "2026-12-18T18:53:49.419Z"
   },
-  "https://openai.com/index/market-beyond-your-means": {
-   "title": "Market beyond your means",
-   "link": "https://openai.com/index/market-beyond-your-means",
-   "source": "openai-news",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-18T00:00:00.000Z",
-   "updated": null,
-   "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-   "first": "2026-12-18T17:44:13.909Z",
-   "score": 7,
-   "reasons": [
-    "+2 source openai-news",
-    "+3 niche (chatgpt)",
-    "+2 category (Product)"
-   ],
-   "status": "below",
-   "hash": "3eb8de43"
-  },
-  "https://blogs.windows.com/windowsexperience/2026/12/18/moving-to-post-quantum-cryptography-with-windows": {
-   "title": "Moving to post-quantum cryptography with Windows",
-   "link": "https://blogs.windows.com/windowsexperience/2026/12/18/moving-to-post-quantum-cryptography-with-windows/",
-   "source": "windows-blog",
-   "topic": "how-to-tips",
-   "category": "launch",
-   "date": "2026-12-18T17:15:49.000Z",
-   "updated": null,
-   "summary": "How Windows helps organizations protect sensitive data with post-quantum cryptography algorithms and APIs, available today Cryptography is the foundation The post Moving to post-quantum cryptography with Windows appeared first on Windows Blog .",
-   "first": "2026-12-18T17:44:13.909Z",
-   "score": 4,
-   "reasons": [
-    "+1 source windows-blog",
-    "+1 niche (windows)",
-    "+2 launch \"available today\"",
-    "covered by /blog/windows-server-2028-post-quantum-crypto-certificate-management"
-   ],
-   "status": "duplicate",
-   "hash": "52d884a4",
-   "post": "windows-server-2028-post-quantum-crypto-certificate-management"
-  },
-  "https://workspaceupdates.googleblog.com/2026/12/introducing-gemini-helium-in-google-workspace.html": {
-   "title": "Introducing Gemini Helium in Google Workspace",
-   "link": "http://workspaceupdates.googleblog.com/2026/12/introducing-gemini-helium-in-google-workspace.html",
-   "source": "workspace-updates",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-18T16:41:46.842Z",
-   "updated": "2026-12-18T16:41:46.842Z",
-   "summary": "Starting today, we are bringing Gemini Helium , our newest model for best-in-class intelligence with speed and efficiency, to Google Workspace customers in the Gemini app and across select features in Google Docs, Sheets, Slides, and Apps Script. Gemini Helium excels at high-volume workloads and com",
-   "first": "2026-12-18T17:44:13.909Z",
-   "score": 8,
-   "reasons": [
-    "+1 source workspace-updates",
-    "+4 niche (gemini, google workspace, google docs)",
-    "+2 launch \"Introducing\"",
-    "+1 launch in the headline",
-    "backlog gemini-workspace-admin-controls-data-privacy",
-    "covered by /blog/gemini-google-workspace-plans-pricing-whats-included"
-   ],
-   "status": "duplicate",
-   "hash": "4ba4dda4",
-   "backlog": "gemini-workspace-admin-controls-data-privacy",
-   "post": "gemini-google-workspace-plans-pricing-whats-included"
-  },
-  "https://workspaceupdates.googleblog.com/2026/12/find-and-organize-your-ai-agents-in-new-Agents-section-in-Google-Chat.html": {
-   "title": "Find and organize your AI agents in the new Agents section in Google Chat",
-   "link": "http://workspaceupdates.googleblog.com/2026/12/find-and-organize-your-ai-agents-in-new-Agents-section-in-Google-Chat.html",
-   "source": "workspace-updates",
-   "topic": "small-business-it",
-   "category": "launch",
-   "date": "2026-12-18T16:18:56.232Z",
-   "updated": "2026-12-18T16:18:56.232Z",
-   "summary": "Agents are becoming an essential part of how teams and individuals get work done. To make them easier to find and use, we’ve added a dedicated Agents section to the conversation list in Google Chat on desktop, Android, and iOS. The Agents section gives you one place to find all your conversations wi",
-   "first": "2026-12-18T17:44:13.909Z",
-   "score": 10,
-   "reasons": [
-    "+1 source workspace-updates",
-    "+4 niche (gemini, android, agents)",
-    "+2 launch \"available in\"",
-    "+2 user steps \"You can\"",
-    "+1 autocomplete (5)"
-   ],
-   "status": "expired",
-   "hash": "fde260bf"
-  },
   "https://claude.com/resources/articles/seven-security-projects-defenders-start-now": {
    "title": "Seven security projects for defenders to start now",
    "link": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
@@ -4859,62 +4774,6 @@
    "status": "duplicate",
    "hash": "12635faa",
    "post": "cacti-nginx-auth-bypass-admin-account-check"
-  },
-  "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html": {
-   "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
-   "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
-   "source": "thn",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-29T16:07:53.000Z",
-   "updated": null,
-   "summary": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them. The flaw can allow an attacker with admin rights inside a virtual machine to run code on the host ma",
-   "first": "2026-12-29T17:44:02.361Z",
-   "score": 5,
-   "reasons": [
-    "+1 source thn",
-    "+2 vulnerability \"Flaw\"",
-    "+2 user action \"fix\""
-   ],
-   "status": "below",
-   "hash": "c227a18b"
-  },
-  "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room": {
-   "title": "Reuse Layer: What compounds when AI engineers leave the room",
-   "link": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
-   "source": "aws-ml-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-29T16:52:04.000Z",
-   "updated": null,
-   "summary": "When forward-deployed AI engineers rotate off, the prompts, pipelines, and reviews they tuned leave with them. This post lays out the architecture of a Reuse Layer, a governed catalog that ingests, enriches, and surfaces validated building blocks by intent, so both engineers and AI agents can find, ",
-   "first": "2026-12-29T17:44:02.361Z",
-   "score": -2,
-   "reasons": [
-    "-3 source aws-ml-blog",
-    "+1 niche (agents)"
-   ],
-   "status": "below",
-   "hash": "4e32742e"
-  },
-  "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore": {
-   "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
-   "link": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
-   "source": "aws-ml-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-29T16:50:05.000Z",
-   "updated": null,
-   "summary": "Coding agents increasingly run unattended, with no human present to complete a browser sign-in. This post shows how to give each agent its own short-lived, revocable machine identity and governed access to models through Amazon Bedrock AgentCore gateway inference targets, using the OAuth 2.0 client ",
-   "first": "2026-12-29T17:44:02.361Z",
-   "score": 0,
-   "reasons": [
-    "-3 source aws-ml-blog",
-    "+1 niche (agents)",
-    "+2 user steps \"how to\""
-   ],
-   "status": "below",
-   "hash": "e775a3"
   },
   "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026": {
    "title": "60 of our biggest announcements in 2026",
