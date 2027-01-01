@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2027-01-01T14:10:25.856Z",
+ "lastScan": "2027-01-01T14:44:01.524Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -2419,26 +2419,6 @@
    "attempts": 1,
    "slug": "sonicwall-sma1000-auth-bypass-cve-2026-152654-patch",
    "resultAt": "2026-12-18T18:53:49.419Z"
-  },
-  "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga": {
-   "title": "Separate policy for Copilot in GitHub Mobile",
-   "link": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
-   "source": "github-changelog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-18T13:32:36.000Z",
-   "updated": null,
-   "summary": "You can now control whether your teams can use GitHub Copilot in GitHub Mobile from an enterprise setting. The policy is generally available. The post Separate policy for Copilot in GitHub Mobile appeared first on The GitHub Blog .",
-   "first": "2026-12-18T14:16:18.404Z",
-   "score": 6,
-   "reasons": [
-    "-1 source github-changelog",
-    "+3 niche (copilot, github copilot)",
-    "+2 launch \"You can now\"",
-    "+2 user steps \"You can\""
-   ],
-   "status": "below",
-   "hash": "609feb48"
   },
   "https://openai.com/index/introducing-gpt-live-1-2": {
    "title": "Introducing GPT-Live-1.2 with full-duplex video",
@@ -4964,78 +4944,6 @@
    "status": "duplicate",
    "hash": "315cb017",
    "post": "ssl-certificate-expired-apache-linux-fix"
-  },
-  "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment": {
-   "title": "Unauthorized exfiltration from a testing environment",
-   "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-   "source": "google-keyword",
-   "topic": "how-to-tips",
-   "category": "launch",
-   "date": "2026-12-29T14:00:00.000Z",
-   "updated": null,
-   "summary": "Security teams recently identified unauthorized external access to a standalone testing environment. Here's what we know.",
-   "first": "2026-12-29T14:16:43.260Z",
-   "score": 1,
-   "reasons": [
-    "+1 also on techmeme",
-    "re-scored (was 0)"
-   ],
-   "status": "below",
-   "hash": "bb0bb7c9"
-  },
-  "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64283": {
-   "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 30, 2026",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64283",
-   "source": "rbi-press",
-   "topic": "online-safety",
-   "category": "launch",
-   "date": "2026-12-29T19:10:00.000Z",
-   "updated": null,
-   "summary": "On a review of current and evolving liquidity conditions, it has been decided to conduct a Variable Rate Repo (VRR) auction on Wednesday, December 30, 2026, as under: Sl. No. Notified Amount (₹ crore) Tenor (day) Window Timing Date of Reversal 1 1,50,000 14 09:30 AM to 10:00 AM January 13, 2027 (Wed",
-   "first": "2026-12-29T14:16:43.260Z",
-   "score": -1,
-   "reasons": [
-    "-1 source rbi-press"
-   ],
-   "status": "below",
-   "hash": "19d47e93"
-  },
-  "https://salesforce.com/blog/accessibility-by-design-governance": {
-   "title": "Accessible by Design: Using Governance, Collaboration, and AI to Sustain Inclusivity",
-   "link": "https://www.salesforce.com/blog/accessibility-by-design-governance/",
-   "source": "salesforce-blog",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-29T14:00:00.000Z",
-   "updated": null,
-   "summary": "A design that is accessible on launch day can stop being accessible by the next release: a new custom component does not follow the conventions, a seasonal update changes behavior, or an AI…",
-   "first": "2026-12-29T14:16:43.260Z",
-   "score": -3,
-   "reasons": [
-    "-1 source salesforce-blog",
-    "+2 launch \"launch\"",
-    "-4 customer story"
-   ],
-   "status": "below",
-   "hash": "afb2091e"
-  },
-  "https://salesforce.com/blog/small-business/linkedin-newsletter-tips-your-startups": {
-   "title": "How to Spin Up a LinkedIn Newsletter for Your Startup (And Make it Awesome)",
-   "link": "https://www.salesforce.com/blog/small-business/linkedin-newsletter-tips-your-startups/",
-   "source": "salesforce-blog",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-29T14:00:00.000Z",
-   "updated": null,
-   "summary": "A LinkedIn newsletter puts your best ideas in front of people who asked to hear from you — here's how to start one this week.",
-   "first": "2026-12-29T14:16:43.260Z",
-   "score": 1,
-   "reasons": [
-    "-1 source salesforce-blog",
-    "+2 user steps \"How to\""
-   ],
-   "status": "below",
-   "hash": "ba877f20"
   },
   "https://sophos.com/en-us/security-advisories/sophos-sa-20261118-nginx2root": {
    "title": "Advisory: NGINX Vulnerabilities - nginx2root (CVE-2026-123007 and others)",
