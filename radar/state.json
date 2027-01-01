@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2027-01-01T02:09:05.222Z",
+ "lastScan": "2027-01-01T02:43:57.891Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -8580,6 +8580,25 @@
    "families": [
     "icici"
    ]
+  },
+  "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html": {
+   "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+   "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2027-01-01T02:03:26.000Z",
+   "updated": null,
+   "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. AI ",
+   "first": "2027-01-01T02:43:57.891Z",
+   "score": 6,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"Breach\"",
+    "+2 user action \"Fixes\""
+   ],
+   "status": "below",
+   "hash": "c19c1237"
   }
  },
  "devices": {},
