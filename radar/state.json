@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2027-01-02T12:43:59.185Z",
+ "lastScan": "2027-01-02T13:16:58.845Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -4742,23 +4742,6 @@
    "slug": "rpg-stealer-macos-fake-chrome-updater-check",
    "resultAt": "2026-12-30T12:54:30.189Z"
   },
-  "https://news.samsung.com/in/samsung-to-showcase-diverse-hvac-solutions-at-ces-2027": {
-   "title": "Samsung To Showcase Diverse HVAC Solutions at CES 2027",
-   "link": "https://news.samsung.com/in/samsung-to-showcase-diverse-hvac-solutions-at-ces-2027",
-   "source": "samsung-india",
-   "topic": "mobiles",
-   "category": "launch",
-   "date": "2026-12-30T16:32:43.000Z",
-   "updated": null,
-   "summary": "Samsung Electronics today announced that it will showcase heating, ventilation, and air conditioning (HVAC) solutions designed to enhance energy efficiency and indoor comfort at CES 2027 in Las Vegas, Nevada. This year’s exhibition will highlight the company’s core HVAC technologies, including the h",
-   "first": "2026-12-30T12:44:02.981Z",
-   "score": 1,
-   "reasons": [
-    "+1 also on samsung-global"
-   ],
-   "status": "below",
-   "hash": "d3b0e761"
-  },
   "https://bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough": {
    "title": "Webinar: Why protecting passwords is no longer enough",
    "link": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
@@ -7453,6 +7436,46 @@
    ],
    "status": "below",
    "hash": "81a9c14c"
+  },
+  "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html": {
+   "title": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+   "link": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2027-01-02T12:25:16.000Z",
+   "updated": null,
+   "summary": "Attackers could send WhatsApp messages from the real numbers of banks, stores, and government agencies, using credentials collected in an ongoing campaign against the providers that send messages for businesses, cybersecurity company CloudSEK said today. A message sent with a stolen credential lands",
+   "first": "2027-01-02T13:16:58.845Z",
+   "score": 8,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"Hackers\"",
+    "+3 major platform (whatsapp)",
+    "+1 user data or credentials exposed"
+   ],
+   "status": "below",
+   "hash": "e81ddc73"
+  },
+  "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html": {
+   "title": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+   "link": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2027-01-02T12:00:38.000Z",
+   "updated": null,
+   "summary": "AlmaLinux has reset the passwords of every account that has ever signed in to its public bug tracker, after attackers compromised the site by exploiting a flaw in MantisBT, the software the tracker runs on, the community-run enterprise Linux distribution said yesterday. Those users must set a new pa",
+   "first": "2027-01-02T13:16:58.845Z",
+   "score": 7,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"Hackers\"",
+    "+2 exploited \"Zero-Day\"",
+    "+1 user data or credentials exposed"
+   ],
+   "status": "below",
+   "hash": "e607ac06"
   }
  },
  "devices": {},
@@ -7616,8 +7639,8 @@
   }
  },
  "missedCheck": {
-  "day": "2027-01-01",
-  "at": "2027-01-01T13:10:13.811Z",
+  "day": "2027-01-02",
+  "at": "2027-01-02T13:16:58.845Z",
   "checked": 0,
   "covered": 0,
   "items": []
