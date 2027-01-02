@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2027-01-02T18:44:04.662Z",
+ "lastScan": "2027-01-02T19:43:25.811Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -4793,44 +4793,6 @@
    ],
    "status": "below",
    "hash": "2a3cdd8a"
-  },
-  "https://mc.merill.net/message/MC1480870": {
-   "title": "MC1480870: New SharePoint Mobile Experience on iOS and Android",
-   "link": "https://mc.merill.net/message/MC1480870",
-   "source": "mc-merill",
-   "topic": "microsoft-365",
-   "category": "launch",
-   "date": "2026-12-30T17:28:35.000Z",
-   "updated": null,
-   "summary": "The SharePoint mobile app for iOS and Android now features a personalized Discover home with improved site browsing, file previews, refreshed news, search, dark mode, and better performance. iOS rollout is complete; Android finishes by January 2027. No admin action or compliance concerns are require",
-   "first": "2026-12-30T18:44:18.766Z",
-   "score": 2,
-   "reasons": [
-    "-2 source mc-merill",
-    "+3 niche (android, sharepoint)",
-    "+1 plans/price/availability \"rollout\""
-   ],
-   "status": "below",
-   "hash": "54bae4a9"
-  },
-  "https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-iam-roles-personal": {
-   "title": "Amazon WorkSpaces now supports Identity and Access Management (IAM) roles for WorkSpaces Personal",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-iam-roles-personal/",
-   "source": "aws-whats-new",
-   "topic": "cloud",
-   "category": "launch",
-   "date": "2026-12-29T17:10:00.000Z",
-   "updated": null,
-   "summary": "Amazon WorkSpaces Personal now supports AWS Identity and Access Management (IAM) roles, so a WorkSpace, or every WorkSpace in a directory, can access AWS services without long-term access keys stored on the desktop. Previously, reaching services such as Amazon S3 or Amazon CloudWatch meant creating ",
-   "first": "2026-12-30T18:44:18.766Z",
-   "score": 1,
-   "reasons": [
-    "-2 source aws-whats-new",
-    "+2 launch \"now supports\"",
-    "+1 launch in the headline"
-   ],
-   "status": "below",
-   "hash": "ca2eac89"
   },
   "https://veeam.com/blog/disaster-recovery-testing-smb.html": {
    "title": "SMB disaster recovery testing playbook: Prove your business can recover",
