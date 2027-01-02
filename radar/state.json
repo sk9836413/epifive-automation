@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastScan": "2027-01-02T15:43:57.275Z",
+ "lastScan": "2027-01-02T16:43:57.343Z",
  "seen": {
   "https://bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw": {
    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
@@ -2501,29 +2501,6 @@
    "slug": "linux-kernel-cve-2026-98432-tcp-uaf-patch-now",
    "resultAt": "2026-12-19T19:33:32.844Z"
   },
-  "https://bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware": {
-   "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
-   "link": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
-   "source": "bleepingcomputer",
-   "topic": "security-identity",
-   "category": "incident",
-   "date": "2026-12-19T15:26:32.000Z",
-   "updated": null,
-   "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
-   "first": "2026-12-19T16:20:44.828Z",
-   "score": 11,
-   "reasons": [
-    "+1 source bleepingcomputer",
-    "+3 incident \"malware\"",
-    "+4 major platform (github, openai, claude)",
-    "+2 user action \"fixes\"",
-    "+1 category (Security)",
-    "covered by /blog/vite-cve-2026-140097-sw-rpc-backdoor-what-to-do"
-   ],
-   "status": "duplicate",
-   "hash": "7637a4ab",
-   "post": "vite-cve-2026-140097-sw-rpc-backdoor-what-to-do"
-  },
   "https://bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware": {
    "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
    "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
@@ -4797,24 +4774,6 @@
    "skipReason": "RADAR-SKIP: Ubiquiti advisory (Bulletin 075) and help.ui.com blocked automated fetch (JS shell/403); CVE list and fixed versions only from one outlet (The Hacker News), no official update steps verifi",
    "parkedAt": "2026-12-30T20:44:02.475Z"
   },
-  "https://salesforce.com/blog/ai-in-government-mission-in-mind": {
-   "title": "Making the Mission Possible: Modernizing Government without Starting Over",
-   "link": "https://www.salesforce.com/blog/ai-in-government-mission-in-mind/",
-   "source": "salesforce-blog",
-   "topic": "ai-automation",
-   "category": "launch",
-   "date": "2026-12-30T15:05:30.000Z",
-   "updated": null,
-   "summary": "Behind every backlog is a person waiting for an answer. Here's how agencies are putting trusted AI to work where it matters most.",
-   "first": "2026-12-30T15:44:05.624Z",
-   "score": -4,
-   "reasons": [
-    "-1 source salesforce-blog",
-    "-3 corporate/announcement \"Mission\""
-   ],
-   "status": "below",
-   "hash": "8c0fbdb8"
-  },
   "https://bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data": {
    "title": "Princess Cruises phishing emails use real customer booking data",
    "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
@@ -4834,64 +4793,6 @@
    ],
    "status": "below",
    "hash": "2a3cdd8a"
-  },
-  "https://docker.com/blog/best-tools-claude-code": {
-   "title": "6 Best Tools to Pair with Claude Code",
-   "link": "https://www.docker.com/blog/best-tools-claude-code/",
-   "source": "docker-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-30T16:00:00.000Z",
-   "updated": null,
-   "summary": "Six tools that make Claude Code safer and more effective, with install commands: Docker Sandboxes, Context7, LSP plugins, Playwright MCP, gh, and ccusage.",
-   "first": "2026-12-30T16:38:07.370Z",
-   "score": 3,
-   "reasons": [
-    "-1 source docker-blog",
-    "+2 niche (claude)",
-    "+2 user steps \"install\""
-   ],
-   "status": "below",
-   "hash": "2a7e81ec"
-  },
-  "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick": {
-   "title": "Dropbox transforms product launch process with AWS Quick",
-   "link": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
-   "source": "aws-ml-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-30T16:32:47.000Z",
-   "updated": null,
-   "summary": "Learn how Dropbox used AWS Quick to automate product launch readiness. The Launch Readiness Content Orchestration Platform (LRCOP) replaces a 40-hour manual process of compiling release notes, FAQs, and support guides from more than 20 systems with an AI pipeline built on AWS Quick Flows and Knowled",
-   "first": "2026-12-30T16:38:07.370Z",
-   "score": -4,
-   "reasons": [
-    "-3 source aws-ml-blog",
-    "+2 launch \"launch\"",
-    "+1 launch in the headline",
-    "-4 customer story"
-   ],
-   "status": "below",
-   "hash": "96ef8e18"
-  },
-  "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru": {
-   "title": "From first sign-in to working app: AWS Quick User Group – Bengaluru",
-   "link": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/",
-   "source": "aws-ml-blog",
-   "topic": "ai-engineering",
-   "category": "launch",
-   "date": "2026-12-30T16:30:52.000Z",
-   "updated": null,
-   "summary": "Recap of the first AWS Quick User Group meetup in India and the APAC region, held in Bengaluru on October 13, 2026. Ninety-nine attendees, most seeing agentic AI for the first time, each built a working app in one afternoon. See how a consultant uses AWS Quick each week, what beginners built, and ho",
-   "first": "2026-12-30T16:38:07.370Z",
-   "score": 0,
-   "reasons": [
-    "-3 source aws-ml-blog",
-    "+2 user steps \"how to\"",
-    "+1 plans/price/availability \"India\""
-   ],
-   "status": "below",
-   "hash": "6e276994"
   },
   "https://bitwarden.com/blog/securing-physical-industries-why-visibility-and-human-judgment-still-come-first": {
    "title": "Securing physical industries: Why visibility and human judgment still come first",
@@ -7438,6 +7339,28 @@
    ],
    "status": "below",
    "hash": "e607ac06"
+  },
+  "https://thehackernews.com/2027/01/foxit-breach-may-have-exposed-identity.html": {
+   "title": "Foxit Breach May Have Exposed Identity Provider Credentials for Up to 5,000 Organizations",
+   "link": "https://thehackernews.com/2027/01/foxit-breach-may-have-exposed-identity.html",
+   "source": "thn",
+   "topic": "security-identity",
+   "category": "incident",
+   "date": "2027-01-02T15:34:53.000Z",
+   "updated": null,
+   "summary": "Foxit is recommending that users change their Foxit Account password immediately, as an ongoing investigation has identified unauthorized activity involving a number of its products, including Foxit eSign, Foxit Account, and certain internal systems, in addition to Foxit Admin Console. The scope of ",
+   "first": "2027-01-02T16:43:57.343Z",
+   "score": 7,
+   "reasons": [
+    "+1 source thn",
+    "+3 incident \"Breach\"",
+    "+2 large scale \"5,000 Organizations\"",
+    "+1 user data or credentials exposed",
+    "covered by /blog/foxit-admin-console-breach-entra-secrets-revoke"
+   ],
+   "status": "duplicate",
+   "hash": "5126858f",
+   "post": "foxit-admin-console-breach-entra-secrets-revoke"
   }
  },
  "devices": {},
