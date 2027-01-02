@@ -51,3 +51,4 @@
 - 2026-12-30 | new-employee-it-onboarding-checklist | slides 8 (top traffic) | fb: https://www.facebook.com/1428744796978054_122137527051497479 | ig: https://www.instagram.com/p/Dhj9zBBDdl6/
 - 2026-12-31 | building-saas-on-baileys-legal-business-risks | slides 8 (top traffic) | fb: https://www.facebook.com/1428744796978054_122138025099497479 | ig: https://www.instagram.com/p/DhmjFQ2DDcN/
 - 2027-01-01 | best-claude-skills-github-repos | slides 8 (top traffic) | fb: https://www.facebook.com/1428744796978054_122138336883497479 | ig: https://www.instagram.com/p/DhpIPPIkU7m/
+- 2027-01-02 | gpt-astra-persistent-mode-codex-response-api | slides 8 (top traffic) | fb: https://www.facebook.com/1428744796978054_122138545563497479 | ig: https://www.instagram.com/p/DhrtZNkDeZh/
