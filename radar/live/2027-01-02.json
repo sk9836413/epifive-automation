@@ -2,7 +2,7 @@
  "date": "2027-01-02",
  "title": "Tech news today, 2 January 2027",
  "published": "2027-01-02T13:16:58.845Z",
- "updated": "2027-01-02T16:43:57.343Z",
+ "updated": "2027-01-02T17:44:01.044Z",
  "items": [
   {
    "id": "a67635cb",
@@ -87,7 +87,35 @@
    "ai": null,
    "score": 7,
    "story": null
+  },
+  {
+   "id": "9bc48530",
+   "key": "https://thehackernews.com/2027/01/projectdiscovery-reveals-how-its-ai.html",
+   "time": "2027-01-02T17:10:18.000Z",
+   "seen": "2027-01-02T17:44:01.044Z",
+   "kind": "security",
+   "tier": 2,
+   "headline": "ProjectDiscovery Reveals How Its AI Agents Chained GitHub Actions Flaws to Gain Cloud RCE",
+   "summary": "ProjectDiscovery has disclosed that artificial intelligence (AI) agents associated with its Neo autonomous AI security platform identified and exploited a number of security vulnerabilities to obtain code execution and push malicious code into \"nuclei-templates.\" In a post-mortem report published on January 1, 2027, ProjectDiscovery said it ran a red team test against its own infrastructure on",
+   "lines": [
+    "Reported by The Hacker News: ProjectDiscovery disclosed that AI agents tied to its Neo autonomous AI security platform found and exploited vulnerabilities to gain code execution and push malicious code into \"nuclei-templates.\"",
+    "A post-mortem report published January 1, 2027 says the company ran a red team test against its own infrastructure.",
+    "IT teams may want to review GitHub Actions workflows and the access granted to AI agents, since the disclosed flaws were chained to gain cloud code execution."
+   ],
+   "linesBy": "claude",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2027/01/projectdiscovery-reveals-how-its-ai.html"
+   },
+   "sourceId": "thn",
+   "reported": true,
+   "also": [],
+   "post": null,
+   "device": null,
+   "ai": null,
+   "score": 3,
+   "story": null
   }
  ],
- "description": "3 technology updates from official sources, updated hourly: Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses; Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software; Foxit Breach May Have Exposed Identity Provider Credentials for Up to 5"
+ "description": "4 technology updates from official sources, updated hourly: Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses; Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software; Foxit Breach May Have Exposed Identity Provider Credentials for Up to 5"
 }
